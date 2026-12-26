@@ -1,0 +1,38 @@
+[    0 s] code c69e7c2db6dc, fields b5a9b3850631: 11/10000 13/10000 9 rho 41/1024 radius 2e-14; block 2720, 7912 columns, |mu| <= 91, box 102, 117; e 1.100e-03 to 1.300e-03; w 3.791217 to 3.795919; q 3.5e-02, Op 231.3; field errors c 6.3e-14 W 6.0e-13 G 1.0e-11 Y1 4.7e-13 Z1 3.7e-16 R1 1.4e-16
+[ 2330 s]   heavy 2330 s, left out 1.4e-09 (x, 40.0), 1.8e-03 (y, 23.0), 8.2e-03
+[ 3411 s]   thin 923 s (166, 163), orders 13, 9; residuals: columns 2.5e-13 (nodes 7.2e-14, first 4.4e-08, between 5.4e-15), rows 3.4e-15 (nodes 6.0e-17, between 9.4e-20)
+[ 3464 s] 0.00000 to 0.12600: nu 0.19, X 7.79e+07, Xh 8.84, lost 0.0101, sinv 2.64e+10, es 3.53e-15, eps 9.32e-05, trunc 6.99e-14, orders [13, 9, 77, 17], near 0.59, high 0.47, wide 0.845, at [85, -1], XA 6.08e+06, land 0.000145, out 0.249, regular 0.39, border 0.000766, cuts 0.00656, errors 0.000435, seconds 3.46e+03
+[ 6268 s]   heavy 2804 s, left out 1.2e-08 (x, 34.9), 1.9e-03 (y, 23.0), 1.2e-02
+[ 7174 s]   thin 751 s (124, 152), orders 10, 10; residuals: columns 2.7e-13 (nodes 7.2e-14, first 5.2e-08, between 5.4e-15), rows 3.6e-15 (nodes 6.0e-17, between 1.1e-19)
+[ 7208 s] 0.12600 to 0.30240: nu 0.269, X 4.89e+07, Xh 8.95, lost 0.0138, sinv 1.05e+10, es 3.81e-15, eps 4.01e-05, trunc 9.66e-15, orders [10, 10, 49, 17], near 0.666, high 0.477, wide 0.856, at [85, -1], XA 2.64e+06, land 6.37e-05, out 0.253, regular 0.463, border 0.000346, cuts 0.00675, errors 0.000189, seconds 3.74e+03
+[ 9490 s]   heavy 2282 s, left out 2.0e-07 (x, 23.1), 2.2e-03 (y, 23.0), 1.8e-02
+[10469 s]   thin 829 s (126, 162), orders 11, 15; residuals: columns 2.9e-13 (nodes 7.2e-14, first 3.9e-08, between 5.5e-15), rows 3.8e-15 (nodes 6.5e-17, between 1.1e-19)
+[10504 s] 0.30240 to 0.54936: nu 0.399, X 3.68e+07, Xh 9.11, lost 0.0199, sinv 6.29e+09, es 3.84e-15, eps 2.42e-05, trunc 2.21e-15, orders [11, 15, 38, 17], near 0.839, high 0.486, wide 0.874, at [85, -1], XA 1.6e+06, land 3.94e-05, out 0.259, regular 0.63, border 0.00025, cuts 0.00716, errors 0.000115, seconds 3.3e+03
+[13247 s]   heavy 2743 s, left out 5.2e-07 (x, 20.2), 2.4e-03 (y, 23.0), 2.0e-02
+[14413 s]   thin 1010 s (159, 189), orders 11, 11; residuals: columns 3.1e-13 (nodes 7.2e-14, first 5.1e-08, between 5.6e-15), rows 3.9e-15 (nodes 5.8e-17, between 1.1e-19)
+[14435 s] 0.54936 to 0.80936: nu 0.457, X 3.45e+07, Xh 9.2, lost 0.0226, sinv 5.8e+09, es 4.01e-15, eps 2.33e-05, trunc 1.8e-15, orders [11, 11, 29, 17], near 0.944, high 0.488, wide 0.877, at [85, -1], XA 1.47e+06, land 3.62e-05, out 0.262, regular 0.732, border 0.000256, cuts 0.00746, errors 0.000105, seconds 3.93e+03
+[17505 s]   heavy 3070 s, left out 1.1e-06 (x, 17.6), 2.7e-03 (y, 23.0), 2.2e-02
+[18436 s]   thin 792 s (147, 183), orders 11, 11; residuals: columns 3.3e-13 (nodes 7.2e-14, first 4.5e-08, between 5.8e-15), rows 3.9e-15 (nodes 5.3e-17, between 1.1e-19)
+[18453 s]   refused at -0.10000+0.93936j, r 0.1300: nu 0.501, X 3.7e+07, Xh 9.38, lost 0.0247, sinv 6.56e+09, es 4.16e-15, eps 2.73e-05, trunc 4.46e-15, orders [11, 11, 24, 17], near 1.05, high 0.488, wide 0.878, at [85, -1], XA 1.65e+06, land 4.07e-05, out 0.265, regular 0.834, border 0.00031, cuts 0.00777, errors 0.000119, seconds 4.02e+03
+[20708 s]   heavy 2255 s, left out 7.5e-08 (x, 26.5), 2.5e-03 (y, 23.0), 1.5e-02
+[21691 s]   thin 839 s (152, 171), orders 10, 10; residuals: columns 3.2e-13 (nodes 7.1e-14, first 4.6e-08, between 5.4e-15), rows 3.9e-15 (nodes 5.1e-17, between 1.1e-19)
+[21705 s] 0.80936 to 0.99136: nu 0.347, X 3.64e+07, Xh 9.3, lost 0.0174, sinv 5.97e+09, es 4.27e-15, eps 2.55e-05, trunc 2.94e-15, orders [10, 10, 22, 17], near 0.77, high 0.477, wide 0.858, at [85, -1], XA 1.49e+06, land 3.6e-05, out 0.257, regular 0.563, border 0.000232, cuts 0.00741, errors 0.000107, seconds 3.25e+03
+[24475 s]   heavy 2770 s, left out 1.4e-06 (x, 17.6), 2.9e-03 (y, 23.0), 2.3e-02
+[25524 s]   thin 913 s (152, 174), orders 11, 11; residuals: columns 3.5e-13 (nodes 7.2e-14, first 6.4e-08, between 6.1e-15), rows 3.9e-15 (nodes 6.9e-17, between 1.1e-19)
+[25545 s]   refused at -0.10000+1.11876j, r 0.1274: nu 0.534, X 4.07e+07, Xh 9.83, lost 0.0258, sinv 7.44e+09, es 4.36e-15, eps 3.24e-05, trunc 6.83e-15, orders [11, 11, 25, 17], near 1.15, high 0.487, wide 0.876, at [85, -1], XA 1.87e+06, land 4.6e-05, out 0.266, regular 0.935, border 0.00037, cuts 0.008, errors 0.000134, seconds 3.84e+03
+[27997 s]   heavy 2452 s, left out 1.0e-07 (x, 26.5), 2.6e-03 (y, 23.0), 1.5e-02
+[28938 s]   thin 793 s (121, 168), orders 10, 10; residuals: columns 3.4e-13 (nodes 7.1e-14, first 3.7e-08, between 5.9e-15), rows 3.9e-15 (nodes 5.7e-17, between 1.1e-19)
+[28958 s] 0.99136 to 1.16972: nu 0.369, X 3.98e+07, Xh 9.72, lost 0.0183, sinv 6.68e+09, es 4.37e-15, eps 2.92e-05, trunc 5.97e-15, orders [10, 10, 22, 17], near 0.812, high 0.477, wide 0.857, at [85, -1], XA 1.66e+06, land 4.01e-05, out 0.258, regular 0.604, border 0.000263, cuts 0.00763, errors 0.000119, seconds 3.41e+03
+[31781 s]   heavy 2823 s, left out 1.2e-06 (x, 20.2), 3.0e-03 (y, 23.0), 2.2e-02
+[33173 s]   thin 1211 s (203, 223), orders 15, 15; residuals: columns 3.7e-13 (nodes 7.2e-14, first 5.8e-08, between 6.4e-15), rows 3.8e-15 (nodes 5.5e-17, between 1.0e-19)
+[33204 s]   refused at -0.10000+1.28486j, r 0.1151: nu 0.525, X 4.57e+07, Xh 10.4, lost 0.0249, sinv 8.34e+09, es 4.63e-15, eps 3.86e-05, trunc 9.71e-15, orders [15, 15, 24, 17], near 1.15, high 0.484, wide 0.87, at [85, -1], XA 2.09e+06, land 5.11e-05, out 0.265, regular 0.933, border 0.000406, cuts 0.00815, errors 0.00015, seconds 4.25e+03
+[36472 s]   heavy 3268 s, left out 8.3e-08 (x, 26.5), 2.8e-03 (y, 23.0), 1.5e-02
+[37567 s]   thin 933 s (134, 196), orders 10, 13; residuals: columns 3.6e-13 (nodes 7.2e-14, first 6.2e-08, between 6.4e-15), rows 3.8e-15 (nodes 5.0e-17, between 1.0e-19)
+[37595 s] 1.16972 to 1.33092: nu 0.366, X 4.45e+07, Xh 10.3, lost 0.0178, sinv 7.48e+09, es 4.57e-15, eps 3.41e-05, trunc 8.36e-15, orders [10, 13, 22, 17], near 0.821, high 0.475, wide 0.853, at [85, -1], XA 1.86e+06, land 4.46e-05, out 0.258, regular 0.613, border 0.000292, cuts 0.00779, errors 0.000133, seconds 4.39e+03
+[40107 s]   heavy 2512 s, left out 1.4e-09 (x, 40.0), 2.8e-03 (y, 23.0), 7.6e-03
+[40980 s]   thin 731 s (133, 132), orders 11, 8; residuals: columns 3.7e-13 (nodes 7.3e-14, first 4.1e-08, between 6.4e-15), rows 3.7e-15 (nodes 5.3e-17, between 9.8e-20)
+[40992 s] 1.33092 to 1.40000: nu 0.194, X 4.86e+07, Xh 10.6, lost 0.0104, sinv 7.4e+09, es 4.58e-15, eps 3.39e-05, trunc 7.55e-15, orders [11, 8, 17, 17], near 0.623, high 0.463, wide 0.833, at [85, -1], XA 1.82e+06, land 4.26e-05, out 0.251, regular 0.424, border 0.00024, cuts 0.00759, errors 0.00013, seconds 3.4e+03
+[43761 s]   heavy 2769 s, left out 5.4e-10 (x, 40.0), 2.6e-03 (y, 23.0), 2.4e-03
+[44222 s]   thin 347 s (67, 79), orders 4, 4; residuals: columns 3.7e-13 (nodes 7.3e-14, first 5.9e-08, between 6.5e-15), rows 3.6e-15 (nodes 5.0e-17, between 9.6e-20)
+[44224 s] 1.40000 to 1.40000: nu 0.0821, X 5e+07, Xh 10.6, lost 0.00511, sinv 7.01e+09, es 4.5e-15, eps 3.16e-05, trunc 5.95e-15, orders [4, 4, 4, 17], near 0.52, high 0.455, wide 0.818, at [85, -1], XA 1.71e+06, land 3.94e-05, out 0.245, regular 0.326, border 0.000205, cuts 0.00737, errors 0.000122, seconds 3.23e+03
+[44224 s] stretch done

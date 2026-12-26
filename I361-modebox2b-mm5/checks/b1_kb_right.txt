@@ -1,0 +1,5 @@
+R 2e-14, w at the center 3.798276125, w lowest 3.795916148; k - 1 of the run 5.3291e-15, needed 5.2688e-15: run minus needed +6.03e-17 (+1.14% of k - 1)
+if k - 1 were 3.33e-16 smaller (the worst rounding of the two operations): moved_by's fields at most 5.5% larger
+18 pieces: largest column 0.9680, largest `errors` 6.349e-06; largest column + 0.055 errors = 0.968042, increase 2.89e-07 against 1 - column = 0.0320
+with main's + 1e-15: k - 1 is 18.8% larger, so the fields' moved terms are at most that much larger and the columns by at most 1.19e-06
+PASS

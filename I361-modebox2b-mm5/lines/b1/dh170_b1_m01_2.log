@@ -1,0 +1,9 @@
+[    0 s] code c69e7c2db6dc, fields 3808a4806e6a: 9/10000 11/10000 9 rho 41/1024 radius 2e-14; block 2336, 6808 columns, |mu| <= 91, box 90, 117; e 9.000e-04 to 1.100e-03; w 3.795916 to 3.800639; q 3.0e-02, Op 230.5; field errors c 6.2e-14 W 6.0e-13 G 1.0e-11 Y1 4.7e-13 Z1 3.1e-16 R1 1.2e-16
+[ 2721 s]   heavy 2721 s, left out 3.5e-07 (x, 23.1), 3.1e-03 (y, 23.0), 1.3e-02
+[ 4008 s]   thin 1173 s (186, 219), orders 10, 10; residuals: columns 3.9e-13 (nodes 7.5e-14, first 5.8e-08, between 6.1e-15), rows 3.7e-15 (nodes 5.7e-17, between 9.6e-20)
+[ 4021 s] 1.40000 to 1.58000: nu 0.39, X 5.02e+07, Xh 10.6, lost 0.0159, sinv 8.81e+09, es 5.23e-15, eps 4.61e-05, trunc 9.99e-15, orders [10, 10, 23, 17], near 0.874, high 0.53, wide 0.799, at [73, -1], XA 2.2e+06, land 5.28e-05, out 0.254, regular 0.648, border 0.000353, cuts 0.00765, errors 0.000157, seconds 4.02e+03
+[ 8012 s]   heavy 3991 s, left out 7.4e-06 (x, 15.4), 3.8e-03 (y, 23.0), 2.0e-02
+[10281 s]   thin 2116 s (333, 408), orders 11, 11; residuals: columns 4.4e-13 (nodes 7.7e-14, first 5.2e-08, between 5.8e-15), rows 3.8e-15 (nodes 5.1e-17, between 1.1e-19)
+[10303 s]   refused at -0.10000+1.70600j, r 0.1260: nu 0.571, X 6.17e+07, Xh 9.53, lost 0.0239, sinv 1.23e+10, es 5.55e-15, eps 6.8e-05, trunc 5.26e-15, orders [11, 11, 26, 17], near 1.21, high 0.541, wide 0.815, at [73, -1], XA 3.09e+06, land 7.55e-05, out 0.262, regular 0.979, border 0.000635, cuts 0.00834, errors 0.000222, seconds 6.28e+03
+/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-emv91obd', '/mp-xgy7nb23', '/mp-jdrsxlp9', '/mp-2_ivp_k8', '/mp-7ubt3o11'}
+  warnings.warn(
