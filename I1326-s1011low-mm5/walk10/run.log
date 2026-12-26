@@ -16,3 +16,40 @@ solution 10 D 47: Delta 2.046993690299  M 65 step -5.4e-08  J 360 step -7.9e-07 
 solution 10 D 44 M 57 J 340 a 0.0304: coefficients 5.3e-04 at 0.7 J, 2.1e-03 at J, ratio 3.9
 solution 10 D 44 M 65 J 340 a 0.0304: coefficients 5.3e-04 at 0.7 J, 2.1e-03 at J, ratio 3.9
 solution 10 D 44 M 65 J 400 a 0.0304: coefficients 3.8e-04 at 0.7 J, 2.0e-03 at J, ratio 5.3
+solution 10 D 44 M 65 J 400 a 0.0284: coefficients 4.3e-04 at 0.7 J, 1.1e-03 at J, ratio 2.5
+solution 10 D 44: Delta 2.125138292256  M 65 step -1.7e-07  J 400 step -1.2e-07  a 0.0304 step +1.4e-12  cubic -2.4e-06  loo +9.4e-07  140 s
+solution 10 D 44 M 65 J 340 a 0.0304: coefficients 5.3e-04 at 0.7 J, 2.1e-03 at J, ratio 3.9
+solution 10 D 44 M 73 J 340 a 0.0304: coefficients 5.3e-04 at 0.7 J, 2.1e-03 at J, ratio 3.9
+solution 10 D 44 M 73 J 400 a 0.0304: coefficients 3.8e-04 at 0.7 J, 2.0e-03 at J, ratio 5.3
+solution 10 D 44 M 73 J 400 a 0.0284: coefficients 4.3e-04 at 0.7 J, 1.1e-03 at J, ratio 2.5
+solution 10 D 44: Delta 2.125138291281  M 73 step -9.7e-10  J 400 step -1.2e-07  a 0.0304 step +1.4e-12  cubic -2.4e-06  loo +9.4e-07  138 s
+solution 10 D 41 M 65 J 380 a 0.031: coefficients 3.5e-04 at 0.7 J, 3.4e-03 at J, ratio 9.5
+solution 10 D 41 M 73 J 380 a 0.031: coefficients 3.5e-04 at 0.7 J, 3.4e-03 at J, ratio 9.5
+solution 10 D 41 M 73 J 440 a 0.031: coefficients 2.8e-04 at 0.7 J, 6.1e-04 at J, ratio 2.2
+solution 10 D 41 M 73 J 440 a 0.029: coefficients 3.0e-04 at 0.7 J, 9.6e-04 at J, ratio 3.2
+solution 10 D 41: Delta 2.216137820044  M 73 step -2.0e-09  J 440 step -1.0e-07  a 0.031 step +7.0e-11  cubic -3.5e-06  loo -1.6e-06  226 s
+solution 10 D 38 M 65 J 420 a 0.0316: coefficients 2.6e-04 at 0.7 J, 3.5e-03 at J, ratio 13
+solution 10 D 38 M 73 J 420 a 0.0316: coefficients 2.6e-04 at 0.7 J, 3.5e-03 at J, ratio 13
+solution 10 D 38 M 73 J 500 a 0.0316: coefficients 1.8e-04 at 0.7 J, 6.7e-04 at J, ratio 3.7
+solution 10 D 38 M 73 J 500 a 0.0296: coefficients 1.9e-04 at 0.7 J, 1.2e-03 at J, ratio 6.1
+solution 10 D 38: Delta 2.323458477346  M 73 step -2.7e-09  J 500 step -5.0e-07  a 0.0316 step +7.8e-11  cubic -5.2e-06  loo +1.0e-06  259 s
+solution 10 D 38: lead at M 33 J 340 a 0.0304: no solve, exit 1, 14 s
+solution 10 D 38: not taken, the lead-in at small M failed
+solution 10 D 39.44: lead at M 33 J 340 a 0.0304: no solve, exit 1, 16 s
+solution 10 D 39.44: not taken, the lead-in at small M failed
+solution 10 D 40.2041 M 33 J 340 a 0.0304: coefficients 8.7e-04 at 0.7 J, 1.2e-02 at J, ratio 14
+solution 10 D 40.2041: lead at M 33 J 340 a 0.0304: Delta 2.239837, 9 s
+solution 10 D 40.2041 M 33 J 340 a 0.031967: coefficients 5.5e-04 at 0.7 J, 9.1e-03 at J, ratio 17
+solution 10 D 40.2041: lead at M 33 J 340 a 0.031967: Delta 2.240504, 9 s
+solution 10 D 40.2041 M 33 J 340 a 0.033533: coefficients 3.5e-04 at 0.7 J, 6.8e-03 at J, ratio 19
+solution 10 D 40.2041: lead at M 33 J 340 a 0.033533: Delta 2.240499, 10 s
+solution 10 D 40.2041 M 33 J 340 a 0.0351: coefficients 3.7e-04 at 0.7 J, 4.8e-03 at J, ratio 13
+solution 10 D 40.2041: lead at M 33 J 340 a 0.0351: Delta 2.240495, 6 s
+solution 10 D 38 M 33 J 340 a 0.0304: coefficients 2.8e-03 at 0.7 J, 1.2e-02 at J, ratio 4.2
+solution 10 D 38: lead at M 33 J 340 a 0.0304: Delta 2.291244, 15 s
+solution 10 D 38 M 33 J 340 a 0.032267: coefficients 2.6e-03 at 0.7 J, 1.1e-02 at J, ratio 4.3
+solution 10 D 38: lead at M 33 J 340 a 0.032267: Delta 2.306020, 14 s
+solution 10 D 38 M 33 J 340 a 0.034133: coefficients 1.7e-03 at 0.7 J, 1.0e-02 at J, ratio 6.1
+solution 10 D 38: lead at M 33 J 340 a 0.034133: Delta 2.317538, 10 s
+solution 10 D 38 M 33 J 340 a 0.036: coefficients 9.5e-04 at 0.7 J, 8.0e-03 at J, ratio 8.4
+solution 10 D 38: lead at M 33 J 340 a 0.036: Delta 2.318144, 8 s

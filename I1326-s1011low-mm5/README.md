@@ -7,3 +7,10 @@ Solver: `solver/inner_conv/ladder_newton_n.cpp` of main 8504e0040, `clang++ -O3 
 and mpfr. Walk: `solver/inner_conv/series_low_a.py` of `wip/i1326-s89-low` (c8f79ea63). Start states: folder `I1326-s10-win2`
 of the first raw repository, `nodes10/` and `nodes11/`. `control/` holds the D 56 solves from the D 57.1163 states, `walk10/`
 and `walk11/` the walks (the states of counted points only).
+- walk10, D 44: the point first taken at M 65 J 400 is in walk.jsonl.superseded; it was redone at M 73.
+- walk11_d50: D 50 of solution 11 again at M 73 J 400, since its J step at J 360 was 9.99e-7. It replaces the walk11 point.
+- walk10, D 38: first taken at a 0.0316 with a J step of 5.0e-7 (walk.jsonl.superseded), redone at a 0.036.
+- From D 41 (11) and D 38 (10) on: a raised by 0.0004 per unit of D, cap 0.044, lead-in at M 33, J 340.
+- From this point the solver stops Newton at a step below 1e-7, not the 1e-6 the walk script passes: a solve whose last step was
+  2.7e-7 to 7.8e-7 ended at |R| 3.5e-12 to 4.5e-11, over its own 1e-12 bar, and wrote nothing (solver.log of walk10, D 38, and
+  walk11, D 44). The 1e-12 bar is unchanged.
