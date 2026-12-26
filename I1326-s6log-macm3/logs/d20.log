@@ -1,0 +1,11 @@
+2026-12-26 23:27 log_colloc.py solve seeds/s6_D20_M57_J450_a0.062.txt 20 57:112:1.3:auto 57:128:1.3:auto --show --out=st/s6
+  it 1: step 3.13e+00  dw -1.54e-01  damping 0.65  Delta 3.2414167225119  21.9 s  LU 9.2 s, 3 passes to 4e-30 in 8.1 s, small system 8e+01 to 2e-19
+  it 2: step 2.28e+01  dw -2.42e+00  damping 0.041  Delta 3.4177333097474  22.2 s  LU 9.7 s, 3 passes to 6e-31 in 8.0 s, small system 5e+00 to 2e-18
+  it 3: step 6.64e+00  dw +5.68e-01  damping 0.18  Delta 3.2414167225119  21.3 s  LU 8.9 s, 3 passes to 8e-30 in 7.9 s, small system 5e+01 to 6e-18
+  it 4: step 1.15e+01  dw +3.03e-01  damping 0.33  Delta 3.0823995828776  21.6 s  LU 9.3 s, 3 passes to 5e-31 in 7.8 s, small system 5e+00 to 2e-18
+  it 5: step 7.05e+00  dw +1.02e-01  damping 0.71  Delta 2.9764844168794  21.2 s  LU 8.9 s, 3 passes to 1e-30 in 7.8 s, small system 2e+01 to 2e-18
+  it 6: step 1.02e+01  dw -7.70e-01  damping 0.13  Delta 3.1244988670953  21.1 s  LU 8.8 s, 3 passes to 9e-31 in 7.9 s, small system 2e+01 to 1e-18
+  it 7: step 1.01e+01  dw -2.85e-01  damping 0.35  Delta 3.2880045742316  21.1 s  LU 8.8 s, 3 passes to 1e-30 in 7.8 s, small system 2e+01 to 5e-19
+  it 8: step 3.21e+00  dw +2.99e-01  damping 0.33  Delta 3.1244988670953  21.1 s  LU 8.8 s, 3 passes to 3e-30 in 7.8 s, small system 4e+01 to 7e-19
+D 20 M 57 N 112 uend 1.3 u0 0.207 bend n1: Delta 3.1244988670953 NOT SOLVED  start off by -4.2e-02    8 steps (8 LU), last 3e+00  tails N 2e-32 M 1e-10  cone 0.176 to 0.259  181 s, 2.4 GB  LU 8.8 s, 3 passes to 3e-30 in 7.8 s, small system 4e+01 to 7e-19
+exit 1 2026-12-26 23:30

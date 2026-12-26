@@ -1,0 +1,11 @@
+# I1326-s6log-macm3: solution 6 by collocation in a logarithmic radius
+
+Machine: macm3 (M3 Air), 4 threads. Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1326
+
+Code: branch `wip/i1326-s6-log` of choptuik-large-d, `solver/inner_conv/log_colloc.py` as at f1d087a73, unchanged.
+Python: `venv-1328s4`.
+
+- `st/s6.jsonl`: one record per solve. `st/s6_*.npz`: the solved states.
+- `logs/`: the output of each command; its first line is the command.
+- `forecast.md`: forecasts and scores. `RESUME.md`: where the work stands.
+- The first start is the series state `s6_D20_M57_J450_a0.062.txt` of the #1326 series walk (copied to `seeds/`).
