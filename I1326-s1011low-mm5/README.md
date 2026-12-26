@@ -16,3 +16,6 @@ and `walk11/` the walks (the states of counted points only).
   walk11, D 44). The 1e-12 bar is unchanged.
 - Solution 11 from D 38 on: the M step at D 38 was 6.1e-7 at M 73, near the 1e-6 limit. series_low_a_topM.diff lets the M redo
   reach M 89 (the script stops at M 81), and D 38 was redone at M 81 (the M 73 line is in walk11/walk.jsonl.superseded).
+- walk10_a: ascan walks the D 35 and D 32 states of solution 10 up to a 0.044 (Delta moves by under 3e-8); also/ holds those states,
+  which the walk takes as guesses (--also). Below D 32 (10) and D 35 (11) the guesses come from the states above with no
+  lead-in (--leadM=0): the lead-in at M 33, J 340 did not converge or landed on another root (run.log, rejected.jsonl).
