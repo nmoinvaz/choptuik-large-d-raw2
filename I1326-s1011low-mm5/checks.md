@@ -43,6 +43,8 @@ solution 10: stopped before D 30.718, the last point is D 30.9655
 solution 10 D 29: M step +1.5e-06 at M 73, again
 solution 10 D 27: J step +2.3e-06 at J 680, again
 solution 10 D 24: not taken, Delta 3.362167 at M 73 J 840 is another root, 3.261551 expected
+solution 10 D 23: J step +1.3e-04 at J 980, again
+solution 10 D 23: M step -1.8e-06 at M 81, again
 ```
 
 ## walk11
