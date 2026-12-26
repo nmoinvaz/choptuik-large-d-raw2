@@ -24,3 +24,5 @@ and `walk11/` the walks (the states of counted points only).
 From 2026-12-26 22:08 UTC: the top M of the script copy is 97 (`series_low_a_topM.diff`, the whole change), the walks take
 `--Jmax=1600`, and the solver wrapper `ladder_tol.sh` (copy here) stops a walk when a point is over 3600 s or a solve used
 more than 10 GB, and records each solve's time and peak memory.
+
+The checks that fired, and what each was, are in `checks.md`.
