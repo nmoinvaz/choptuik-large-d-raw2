@@ -1,0 +1,11 @@
+all70 exit 1
+all90 exit 1
+d2csv 70 91 exit 0
+d2csv 70 147 exit 0
+verify 70 exit 0
+verify 90 exit 0
+check exit 0
+explain 70 exit 0
+d2csv 90 91 exit 0
+d2_90_147 exit 0
+d2csv 90 147 exit 0

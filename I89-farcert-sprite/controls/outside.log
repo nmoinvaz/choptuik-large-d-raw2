@@ -1,0 +1,9 @@
+ok   K: exact sums above the brute-force double sum for every class (smallest ratio 1.000000000000)
+ok   K: computed sup 45.166 <= 2^s |w^-1|_2 = 105.097 (s 2: the factor 2^s is 4, with |w^-1|_2 26.274)
+ok   T: coarse grid (Ng 16) bound 3.51648 >= fine-grid maximum 2.30000
+ok   D1: bound 0.52326 >= the norm 0.52326 of a map that is B on each sign and adds the images
+ok   hash: the coefficients used are the coefficients hashed
+ok   Lemma C: arb recursion 0.6771373563 against float64 0.6771373563
+ok   Lemma B: multiplier norm bound 68.4632 >= dense section 23.5620 (eps_s 51.4718)
+FAIL fixed point: |exact product - array|_Om 1.175e+03 <= remainder 7.965e-76
+controls FAIL
