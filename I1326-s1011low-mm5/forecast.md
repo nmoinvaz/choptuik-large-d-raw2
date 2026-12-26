@@ -19,3 +19,20 @@ Time per point at the lowest D: solution 10, D 27: 947 s with one J retry (M 81,
 
 M step of 11 at M 81: 7e-9, 6e-8, 2e-7, 6e-7 at D 33, 32, 31, 30. At the top M 89 it may pass 1e-6 near D 25; 10 is at 3e-8
 at D 27. The script's --Jmax is 1000 by default; the walks below D 27 (10) and D 30 (11) take 1600.
+
+## 2026-12-26 22:08 UTC: before the runs below D 30 (11) and D 26 (10)
+
+J and M of the value, seconds per point (retries in).
+
+| D (11) | J    | M  | s    | D (10) | J    | M  | s    |
+|--------|------|----|------|--------|------|----|------|
+| 29     | 880  | 89 | 700  | 25     | 1000 | 81 | 900  |
+| 28     | 920  | 89 | 750  | 24     | 1100 | 81 | 950  |
+| 27     | 960  | 89 | 800  | 23     | 1220 | 81 | 1050 |
+| 26     | 1040 | 89 | 850  | 22     | 1340 | 81 | 1150 |
+| 25     | 1120 | 89 | 900  |        |      |    |      |
+| 24     | 1240 | 97 | 1900 |        |      |    |      |
+| 23     | 1380 | 97 | 1600 |        |      |    |      |
+| 22     | 1520 | 97 | 1800 |        |      |    |      |
+
+Solution 10 D 26 is running (M 81, J 800 or 920).

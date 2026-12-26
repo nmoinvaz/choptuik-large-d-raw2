@@ -20,3 +20,7 @@ and `walk11/` the walks (the states of counted points only).
   which the walk takes as guesses (--also). Below D 32 (10) and D 35 (11) the guesses come from the states above with no
   lead-in (--leadM=0): the lead-in at M 33, J 340 did not converge or landed on another root (run.log, rejected.jsonl).
 - walk11, D 30: first taken at J 820 with a J step of 5.6e-7 (walk.jsonl.superseded), redone at M 89 J 860.
+
+From 2026-12-26 22:08 UTC: the top M of the script copy is 97 (`series_low_a_topM.diff`, the whole change), the walks take
+`--Jmax=1600`, and the solver wrapper `ladder_tol.sh` (copy here) stops a walk when a point is over 3600 s or a solve used
+more than 10 GB, and records each solve's time and peak memory.
