@@ -1,0 +1,4 @@
+check  exit 0
+check --mutate=lastdigit exit 1
+check --mutate=cap exit 1
+calibrate exit 0
