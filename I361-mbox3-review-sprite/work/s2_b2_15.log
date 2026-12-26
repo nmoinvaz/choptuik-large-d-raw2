@@ -1,0 +1,63 @@
+== /home/sprite/venv/bin/python mode_box2_check.py review back /home/sprite/inmb3/center/poly_b2.json --box=11/10000,13/10000 (19:48:38)
+review back: x = (e - 0.0012) / 0.0001
+e 0.001100  w 3.795918716069010  residual 2.4e-15
+e 0.001150  w 3.794741931994697  residual 2.0e-15
+e 0.001200  w 3.793566425032751  residual 1.8e-15
+e 0.001250  w 3.792392192836398  residual 2.5e-15
+e 0.001300  w 3.791219233065072  residual 1.7e-15
+PASS
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review back /home/sprite/inmb3/center/poly_b2.json --box=11/10000,13/10000 --mutate=box (19:48:40)
+review back: x = (e - 0.00025) / 0.00025
+e 0.000000  w 3.795918716069010  residual 3.6e-02
+e 0.000125  w 3.794741931994697  residual 3.4e-02
+e 0.000250  w 3.793566425032751  residual 3.1e-02
+e 0.000375  w 3.792392192836398  residual 2.9e-02
+e 0.000500  w 3.791219233065072  residual 2.6e-02
+FAIL
+rc=1
+== /home/sprite/venv/bin/python mode_box2_check.py review node /home/sprite/inmb3/center/poly_b2.json --box=11/10000,13/10000 (19:48:41)
+review node: x = (e - 0.0012) / 0.0001
+e 0.00120 lam (-0.1+0.3j): |K h (mine) - K h (Node)| / |K h| = 2.0e-16
+e 0.00120 lam (1.5+2.9j): |K h (mine) - K h (Node)| / |K h| = 1.9e-16
+e 0.00120 lam (0.4-1.7j): |K h (mine) - K h (Node)| / |K h| = 2.0e-16
+e 0.00130 lam (-0.1+0.3j): |K h (mine) - K h (Node)| / |K h| = 1.9e-16
+e 0.00130 lam (1.5+2.9j): |K h (mine) - K h (Node)| / |K h| = 1.9e-16
+e 0.00130 lam (0.4-1.7j): |K h (mine) - K h (Node)| / |K h| = 2.1e-16
+PASS worst 2.1e-16
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review node /home/sprite/inmb3/center/poly_b2.json --box=11/10000,13/10000 --mutate=noE (19:48:43)
+review node: x = (e - 0.0012) / 0.0001
+e 0.00120 lam (-0.1+0.3j): |K h (mine) - K h (Node)| / |K h| = 1.8e-01
+e 0.00120 lam (1.5+2.9j): |K h (mine) - K h (Node)| / |K h| = 2.0e-01
+e 0.00120 lam (0.4-1.7j): |K h (mine) - K h (Node)| / |K h| = 1.8e-01
+e 0.00130 lam (-0.1+0.3j): |K h (mine) - K h (Node)| / |K h| = 1.7e-01
+e 0.00130 lam (1.5+2.9j): |K h (mine) - K h (Node)| / |K h| = 1.7e-01
+e 0.00130 lam (0.4-1.7j): |K h (mine) - K h (Node)| / |K h| = 1.8e-01
+FAIL worst 2.0e-01
+rc=1
+== /home/sprite/venv/bin/python mode_box2_check.py review norms /home/sprite/inmb3/center/poly_b2.json /home/sprite/outmbox3rev/work/sel_b2_1.5.jsonl --box=11/10000,13/10000 --J=30 --points=8 --e=12/10000 (19:48:44)
+review norms: x = (e - 0.0012) / 0.0001
+lam 1.50000+0.09000j: |(1-K)^-1| 1.606553e+06, record X 1.606570e+06, -0.001%
+lam 1.50000+0.56200j: |(1-K)^-1| 1.039868e+06, record X 1.039880e+06, -0.001%
+lam 1.50000+1.08200j: |(1-K)^-1| 8.351501e+05, record X 8.351519e+05, -0.000%
+lam 1.50000+1.34200j: |(1-K)^-1| 8.635967e+05, record X 8.635890e+05, +0.001%
+lam 1.50000+1.60200j: |(1-K)^-1| 9.175819e+05, record X 9.175847e+05, -0.000%
+lam 1.50000+2.17975j: |(1-K)^-1| 1.095198e+06, record X 1.095177e+06, +0.002%
+lam 1.50000+3.02000j: |(1-K)^-1| 1.397851e+06, record X 1.397859e+06, -0.001%
+lam 1.50000+3.73399j: |(1-K)^-1| 1.529740e+06, record X 1.529726e+06, +0.001%
+PASS worst 0.002%
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review norms /home/sprite/inmb3/center/poly_b2.json /home/sprite/outmbox3rev/work/sel_b2_1.5.jsonl --box=11/10000,13/10000 --J=30 --points=8 --e=12/10000 --mutate=noE (19:49:12)
+review norms: x = (e - 0.0012) / 0.0001
+lam 1.50000+0.09000j: |(1-K)^-1| 4.334244e+04, record X 1.606570e+06, -97.302%
+lam 1.50000+0.56200j: |(1-K)^-1| 6.428706e+04, record X 1.039880e+06, -93.818%
+lam 1.50000+1.08200j: |(1-K)^-1| 9.529708e+04, record X 8.351519e+05, -88.589%
+lam 1.50000+1.34200j: |(1-K)^-1| 1.136998e+05, record X 8.635890e+05, -86.834%
+lam 1.50000+1.60200j: |(1-K)^-1| 1.339902e+05, record X 9.175847e+05, -85.398%
+lam 1.50000+2.17975j: |(1-K)^-1| 1.839434e+05, record X 1.095177e+06, -83.204%
+lam 1.50000+3.02000j: |(1-K)^-1| 2.562779e+05, record X 1.397859e+06, -81.666%
+lam 1.50000+3.73399j: |(1-K)^-1| 2.808819e+05, record X 1.529726e+06, -81.638%
+FAIL worst 97.302%
+rc=1
+done

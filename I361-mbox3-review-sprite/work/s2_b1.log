@@ -1,0 +1,91 @@
+== /home/sprite/venv/bin/python mode_box2_check.py review back /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 (19:37:13)
+review back: x = (e - 0.001) / 0.0001
+e 0.000900  w 3.800638670643847  residual 1.8e-15
+e 0.000950  w 3.799456754527442  residual 3.8e-15
+e 0.001000  w 3.798276124972995  residual 3.1e-15
+e 0.001050  w 3.797096779608693  residual 2.5e-15
+e 0.001100  w 3.795918716069010  residual 3.7e-15
+PASS
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review back /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --mutate=box (19:37:14)
+review back: x = (e - 0.00025) / 0.00025
+e 0.000000  w 3.800638670643847  residual 3.0e-02
+e 0.000125  w 3.799456754527442  residual 2.7e-02
+e 0.000250  w 3.798276124972995  residual 2.5e-02
+e 0.000375  w 3.797096779608693  residual 2.2e-02
+e 0.000500  w 3.795918716069010  residual 2.0e-02
+FAIL
+rc=1
+== /home/sprite/venv/bin/python mode_box2_check.py review node /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 (19:37:16)
+review node: x = (e - 0.001) / 0.0001
+e 0.00100 lam (-0.1+0.3j): |K h (mine) - K h (Node)| / |K h| = 1.8e-16
+e 0.00100 lam (1.5+2.9j): |K h (mine) - K h (Node)| / |K h| = 1.8e-16
+e 0.00100 lam (0.4-1.7j): |K h (mine) - K h (Node)| / |K h| = 2.0e-16
+e 0.00110 lam (-0.1+0.3j): |K h (mine) - K h (Node)| / |K h| = 2.0e-16
+e 0.00110 lam (1.5+2.9j): |K h (mine) - K h (Node)| / |K h| = 1.9e-16
+e 0.00110 lam (0.4-1.7j): |K h (mine) - K h (Node)| / |K h| = 2.0e-16
+PASS worst 2.0e-16
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review node /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --mutate=noE (19:37:17)
+review node: x = (e - 0.001) / 0.0001
+e 0.00100 lam (-0.1+0.3j): |K h (mine) - K h (Node)| / |K h| = 1.8e-01
+e 0.00100 lam (1.5+2.9j): |K h (mine) - K h (Node)| / |K h| = 2.0e-01
+e 0.00100 lam (0.4-1.7j): |K h (mine) - K h (Node)| / |K h| = 1.8e-01
+e 0.00110 lam (-0.1+0.3j): |K h (mine) - K h (Node)| / |K h| = 1.7e-01
+e 0.00110 lam (1.5+2.9j): |K h (mine) - K h (Node)| / |K h| = 1.7e-01
+e 0.00110 lam (0.4-1.7j): |K h (mine) - K h (Node)| / |K h| = 1.8e-01
+FAIL worst 2.0e-01
+rc=1
+== /home/sprite/venv/bin/python mode_box2_check.py review norms /home/sprite/inmb3/center/poly_b1.json /home/sprite/outmbox3rev/work/sel_b1_-0.1.jsonl --box=9/10000,11/10000 --J=30 --points=10 --e=1/1000 (19:37:18)
+review norms: x = (e - 0.001) / 0.0001
+lam -0.10000+0.06300j: |(1-K)^-1| 7.261591e+07, record X 7.260130e+07, +0.020%
+lam -0.10000+2.14571j: |(1-K)^-1| 1.009069e+08, record X 1.009093e+08, -0.002%
+lam -0.10000+2.97877j: |(1-K)^-1| 2.814835e+08, record X 2.814801e+08, +0.001%
+lam -0.10000+3.16587j: |(1-K)^-1| 3.421199e+08, record X 3.422681e+08, -0.043%
+lam -0.10000+3.28893j: |(1-K)^-1| 3.814924e+08, record X 3.809581e+08, +0.140%
+lam -0.10000+3.43266j: |(1-K)^-1| 4.226821e+08, record X 4.221500e+08, +0.126%
+lam -0.10000+3.56515j: |(1-K)^-1| 4.520691e+08, record X 4.522536e+08, -0.041%
+lam -0.10000+3.75614j: |(1-K)^-1| 4.731882e+08, record X 4.738149e+08, -0.132%
+lam -0.10000+3.79867j: |(1-K)^-1| 4.739256e+08, record X 4.745522e+08, -0.132%
+lam -0.10000+3.83000j: |(1-K)^-1| 4.735074e+08, record X 4.725347e+08, +0.206%
+PASS worst 0.206%
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review norms /home/sprite/inmb3/center/poly_b1.json /home/sprite/outmbox3rev/work/sel_b1_-0.1.jsonl --box=9/10000,11/10000 --J=30 --points=10 --e=1/1000 --mutate=noE (19:37:52)
+review norms: x = (e - 0.001) / 0.0001
+lam -0.10000+0.06300j: |(1-K)^-1| 1.483966e+07, record X 7.260130e+07, -79.560%
+lam -0.10000+2.14571j: |(1-K)^-1| 3.079822e+07, record X 1.009093e+08, -69.479%
+lam -0.10000+2.97877j: |(1-K)^-1| 6.883943e+07, record X 2.814801e+08, -75.544%
+lam -0.10000+3.16587j: |(1-K)^-1| 8.085090e+07, record X 3.422681e+08, -76.378%
+lam -0.10000+3.28893j: |(1-K)^-1| 8.879766e+07, record X 3.809581e+08, -76.691%
+lam -0.10000+3.43266j: |(1-K)^-1| 9.735260e+07, record X 4.221500e+08, -76.939%
+lam -0.10000+3.56515j: |(1-K)^-1| 1.036663e+08, record X 4.522536e+08, -77.078%
+lam -0.10000+3.75614j: |(1-K)^-1| 1.083391e+08, record X 4.738149e+08, -77.135%
+lam -0.10000+3.79867j: |(1-K)^-1| 1.085046e+08, record X 4.745522e+08, -77.135%
+lam -0.10000+3.83000j: |(1-K)^-1| 1.084107e+08, record X 4.725347e+08, -77.058%
+FAIL worst 79.560%
+rc=1
+== /home/sprite/venv/bin/python mode_box2_check.py review norms /home/sprite/inmb3/center/poly_b1.json /home/sprite/outmbox3rev/work/sel_b1_1.5.jsonl --box=9/10000,11/10000 --J=30 --points=8 --e=1/1000 (19:38:26)
+review norms: x = (e - 0.001) / 0.0001
+lam 1.50000+0.09000j: |(1-K)^-1| 1.528737e+06, record X 1.528715e+06, +0.001%
+lam 1.50000+1.08200j: |(1-K)^-1| 7.895249e+05, record X 7.895258e+05, -0.000%
+lam 1.50000+2.38200j: |(1-K)^-1| 1.105903e+06, record X 1.105896e+06, +0.001%
+lam 1.50000+2.64200j: |(1-K)^-1| 1.198322e+06, record X 1.198348e+06, -0.002%
+lam 1.50000+3.08140j: |(1-K)^-1| 1.341014e+06, record X 1.341022e+06, -0.001%
+lam 1.50000+3.29980j: |(1-K)^-1| 1.395384e+06, record X 1.395398e+06, -0.001%
+lam 1.50000+3.78697j: |(1-K)^-1| 1.450582e+06, record X 1.450574e+06, +0.001%
+lam 1.50000+3.83000j: |(1-K)^-1| 1.450379e+06, record X 1.450372e+06, +0.000%
+PASS worst 0.002%
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review norms /home/sprite/inmb3/center/poly_b1.json /home/sprite/outmbox3rev/work/sel_b1_1.5.jsonl --box=9/10000,11/10000 --J=30 --points=8 --e=1/1000 --mutate=noE (19:38:52)
+review norms: x = (e - 0.001) / 0.0001
+lam 1.50000+0.09000j: |(1-K)^-1| 4.092680e+04, record X 1.528715e+06, -97.323%
+lam 1.50000+1.08200j: |(1-K)^-1| 9.010633e+04, record X 7.895258e+05, -88.587%
+lam 1.50000+2.38200j: |(1-K)^-1| 1.915269e+05, record X 1.105896e+06, -82.681%
+lam 1.50000+2.64200j: |(1-K)^-1| 2.143771e+05, record X 1.198348e+06, -82.111%
+lam 1.50000+3.08140j: |(1-K)^-1| 2.465193e+05, record X 1.341022e+06, -81.617%
+lam 1.50000+3.29980j: |(1-K)^-1| 2.573569e+05, record X 1.395398e+06, -81.557%
+lam 1.50000+3.78697j: |(1-K)^-1| 2.664889e+05, record X 1.450574e+06, -81.629%
+lam 1.50000+3.83000j: |(1-K)^-1| 2.664631e+05, record X 1.450372e+06, -81.628%
+FAIL worst 97.323%
+rc=1
+done

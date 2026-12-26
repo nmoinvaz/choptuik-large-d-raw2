@@ -1,0 +1,39 @@
+== /home/sprite/venv/bin/python mode_box2_check.py poly /home/sprite/outmbox3rev/work/box2p.poly.json /home/sprite/inmb3/center/poly_b2.json 1/2000 13/10000 11/10000 13/10000 --rcert=1.31e-14 --rfields=2e-14
+e = 1/2000: Y 1.52e-32 (rho-weighted 3.07e-33), E-hat 5.16e-34 (2.87e-35), w 4.15e-45
+e = 1/1700: Y 1.52e-32 (rho-weighted 3.07e-33), E-hat 4.8e-34 (2.56e-35), w 4.15e-45
+e = 1/1500: Y 1.52e-32 (rho-weighted 3.07e-33), E-hat 4.49e-34 (2.28e-35), w 4.15e-45
+e = 7/10000: Y 1.51e-32 (rho-weighted 3.07e-33), E-hat 4.36e-34 (2.16e-35), w 4.15e-45
+e = 3/4000: Y 1.51e-32 (rho-weighted 3.07e-33), E-hat 4.17e-34 (1.98e-35), w 4.15e-45
+e = 1/1250: Y 1.51e-32 (rho-weighted 3.06e-33), E-hat 3.98e-34 (1.8e-35), w 4.15e-45
+e = 9/10000: Y 1.51e-32 (rho-weighted 3.06e-33), E-hat 3.62e-34 (1.45e-35), w 4.15e-45
+largest difference in the norm |Y| + |w|: 1.52e-32; with E-hat: 1.52e-32
+rcert 1.31e-14 + difference 1.52e-32 = 1.31e-14 against rfields 2.0e-14
+PASS
+rc=0
+rcert 1.31e-14 + difference 2.85e-11 = 2.85086e-11 against rfields 2.0e-14
+FAIL
+rc=1
+rcert 1.31e-14 + difference 1.43e-13 = 1.56306e-13 against rfields 2.0e-14
+FAIL
+rc=1
+rcert 1.31e-14 + difference 1.52e-32 = 1.31e-14 against rfields 1.31e-14
+FAIL
+rc=1
+== /home/sprite/venv/bin/python mode_box2_check.py fields /home/sprite/inmb3/center/f2b2.npz /home/sprite/inmb3/center/poly_b2.json 11/10000 13/10000
+node 0: e - e(y) 8.7e-20, sum |Y_file - Y_poly| 3.81e-15, |w_file - w_poly| 1.94e-15
+node 1: e - e(y) 5.9e-20, sum |Y_file - Y_poly| 9.64e-15, |w_file - w_poly| 2.19e-15
+node 2: e - e(y) 5.9e-21, sum |Y_file - Y_poly| 1.44e-14, |w_file - w_poly| 4.14e-15
+node 3: e - e(y) 2.7e-20, sum |Y_file - Y_poly| 1.76e-14, |w_file - w_poly| 4.8e-15
+node 4: e - e(y) 5.6e-20, sum |Y_file - Y_poly| 5.6e-15, |w_file - w_poly| 1.3e-15
+node 5: e - e(y) 6.6e-20, sum |Y_file - Y_poly| 7.54e-15, |w_file - w_poly| 1.93e-15
+node 6: e - e(y) 6.1e-20, sum |Y_file - Y_poly| 3.6e-15, |w_file - w_poly| 1.3e-15
+node 7: e - e(y) 2.9e-20, sum |Y_file - Y_poly| 5.45e-15, |w_file - w_poly| 1.09e-15
+node 8: e - e(y) 2.0e-20, sum |Y_file - Y_poly| 2.37e-15, |w_file - w_poly| 6.53e-16
+node 9: e - e(y) 1.0e-20, sum |Y_file - Y_poly| 5.19e-15, |w_file - w_poly| 4.95e-16
+node 10: e - e(y) 5.3e-20, sum |Y_file - Y_poly| 8.07e-15, |w_file - w_poly| 1.47e-15
+node 11: e - e(y) 8.0e-20, sum |Y_file - Y_poly| 1.25e-14, |w_file - w_poly| 4.1e-15
+largest 2.24e-14 against 1.0e-13
+PASS
+rc=0
+FAIL
+rc=1

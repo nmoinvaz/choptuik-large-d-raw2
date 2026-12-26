@@ -1,0 +1,11 @@
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=9/10000 --a=-0.1 --b=100 --want=3 (20:03:41)
+review count: x = (e - 0.001) / 0.0001
+e 0.000900 J 20 M 31 mutate None: rectangle -0.1 .. 100.0 x -3.3006 .. 4.3006: count 3.000000, 158 determinants, smallest log|det| -7.75
+PASS want 3
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b2.json --box=11/10000,13/10000 --e=13/10000 --a=-0.1 --b=110 --want=3 (20:06:04)
+review count: x = (e - 0.0012) / 0.0001
+e 0.001300 J 20 M 31 mutate None: rectangle -0.1 .. 110.0 x -3.2912 .. 4.2912: count 3.000000, 158 determinants, smallest log|det| -7.86
+PASS want 3
+rc=0
+done

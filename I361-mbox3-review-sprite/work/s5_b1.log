@@ -1,0 +1,41 @@
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=9/10000 --a=-0.1 --want=3 (19:40:17)
+review count: x = (e - 0.001) / 0.0001
+e 0.000900 J 20 M 31 mutate None: rectangle -0.1 .. 90.0 x -3.3006 .. 4.3006: count 3.000000, 158 determinants, smallest log|det| -7.75
+PASS want 3
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=9/10000 --a=1.5 --want=1 (19:42:50)
+review count: x = (e - 0.001) / 0.0001
+e 0.000900 J 20 M 31 mutate None: rectangle 1.5 .. 90.0 x -3.3006 .. 4.3006: count 1.000000, 145 determinants, smallest log|det| -9.44
+PASS want 1
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=1/1000 --a=-0.1 --want=3 (19:45:08)
+review count: x = (e - 0.001) / 0.0001
+e 0.001000 J 20 M 31 mutate None: rectangle -0.1 .. 90.0 x -3.2983 .. 4.2983: count 3.000000, 158 determinants, smallest log|det| -7.78
+PASS want 3
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=1/1000 --a=1.5 --want=1 (19:48:15)
+review count: x = (e - 0.001) / 0.0001
+e 0.001000 J 20 M 31 mutate None: rectangle 1.5 .. 90.0 x -3.2983 .. 4.2983: count 1.000000, 145 determinants, smallest log|det| -9.47
+PASS want 1
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=11/10000 --a=-0.1 --want=3 (19:50:40)
+review count: x = (e - 0.001) / 0.0001
+e 0.001100 J 20 M 31 mutate None: rectangle -0.1 .. 90.0 x -3.2959 .. 4.2959: count 3.000000, 158 determinants, smallest log|det| -7.80
+PASS want 3
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=11/10000 --a=1.5 --want=1 (19:54:49)
+review count: x = (e - 0.001) / 0.0001
+e 0.001100 J 20 M 31 mutate None: rectangle 1.5 .. 90.0 x -3.2959 .. 4.2959: count 1.000000, 145 determinants, smallest log|det| -9.49
+PASS want 1
+rc=0
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=9/10000 --a=-0.1 --want=2 (19:57:02)
+review count: x = (e - 0.001) / 0.0001
+e 0.000900 J 20 M 31 mutate None: rectangle -0.1 .. 90.0 x -3.3006 .. 4.3006: count 3.000000, 158 determinants, smallest log|det| -7.75
+FAIL want 2
+rc=1
+== /home/sprite/venv/bin/python mode_box2_check.py review count /home/sprite/inmb3/center/poly_b1.json --box=9/10000,11/10000 --e=9/10000 --a=-0.1 --want=3 --mutate=noE (19:59:24)
+review count: x = (e - 0.001) / 0.0001
+e 0.000900 J 20 M 31 mutate noE: rectangle -0.1 .. 90.0 x -3.3006 .. 4.3006: count 1.000000, 152 determinants, smallest log|det| -10.12
+FAIL want 3
+rc=1
+done

@@ -1,0 +1,16 @@
+== /home/sprite/outmbox3rev/work/runcode/mode_box.py sides b1 J 72 re -0.1 (19:39:01) sha c69e7c2db6dc
+|K| <= 0.9814 for Re lam >= 99.1; for Re lam >= -0.1 the columns beyond the powers 151 and the harmonics 201 have norms below 0.2768, 0.4690
+PASS
+rc=0
+== /home/sprite/outmbox3rev/work/runcode/mode_box.py sides b1 J 72 re 1.5 (19:39:02) sha c69e7c2db6dc
+|K| <= 0.9814 for Re lam >= 99.1; for Re lam >= 1.5 the columns beyond the powers 151 and the harmonics 201 have norms below 0.2616, 0.4262
+PASS
+rc=0
+== /home/sprite/wmbox3rev/solver/inner_conv/mode_box.py sides b1 J 72 re -0.1 (19:39:02) sha c7c0ff53252c
+|K| <= 0.9814 for Re lam >= 99.1; for Re lam >= -0.1 the columns beyond the powers 151 and the harmonics 201 have norms below 0.2768, 0.4690
+PASS
+rc=0
+== /home/sprite/wmbox3rev/solver/inner_conv/mode_box.py sides b1 J 72 re 1.5 (19:39:03) sha c7c0ff53252c
+|K| <= 0.9814 for Re lam >= 99.1; for Re lam >= 1.5 the columns beyond the powers 151 and the harmonics 201 have norms below 0.2616, 0.4262
+PASS
+rc=0
