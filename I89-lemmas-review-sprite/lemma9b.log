@@ -1,0 +1,12 @@
+mutate None
+ok   [Lemma 9 second order, S 0.05, J0 3] largest even part found 6.5276e-04 <= (g(S) + g(-S) - 2 g(0))/2 = 7.2606e-03 (ratio 0.090); |v^2|_w/|v|_w^2 reached 0.995 (K 3.47)
+mutate K2
+ok   [Lemma 9 second order, S 0.05, J0 3] largest even part found 6.5276e-04 <= (g(S) + g(-S) - 2 g(0))/2 = 6.5872e-03 (ratio 0.099); |v^2|_w/|v|_w^2 reached 0.995 (K 3.47)
+mutate None
+ok   [Lemma 9 second order, S 0.2, J0 3] largest even part found 1.0447e-02 <= (g(S) + g(-S) - 2 g(0))/2 = 1.1671e-01 (ratio 0.090); |v^2|_w/|v|_w^2 reached 0.995 (K 3.47)
+mutate K2
+ok   [Lemma 9 second order, S 0.2, J0 3] largest even part found 1.0447e-02 <= (g(S) + g(-S) - 2 g(0))/2 = 1.0559e-01 (ratio 0.099); |v^2|_w/|v|_w^2 reached 0.995 (K 3.47)
+mutate None
+ok   [Lemma 9 second order, S 0.2, J0 2] largest even part found 1.3255e-02 <= (g(S) + g(-S) - 2 g(0))/2 = 1.4692e-01 (ratio 0.090); |v^2|_w/|v|_w^2 reached 0.762 (K 2.55)
+mutate K2
+ok   [Lemma 9 second order, S 0.2, J0 2] largest even part found 1.3255e-02 <= (g(S) + g(-S) - 2 g(0))/2 = 1.3499e-01 (ratio 0.098); |v^2|_w/|v|_w^2 reached 0.762 (K 2.55)

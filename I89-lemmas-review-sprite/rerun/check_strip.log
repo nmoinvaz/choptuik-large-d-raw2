@@ -1,0 +1,31 @@
+ok   [J0 90] product |fg|_w/(|f|_w|g|_w): random 0.972, alternating maximum 8.370 <= K of the section's reach 29.324 <= proved 2^s|w^-1|_2 209.01
+ok   [J0 45] product |fg|_w/(|f|_w|g|_w): random 0.894, alternating maximum 7.830 <= K of the section's reach 22.916 <= proved 2^s|w^-1|_2 105.10
+ok   [J0 3] product |fg|_w/(|f|_w|g|_w): random 0.081, alternating maximum 2.798 <= K of the section's reach 3.471 <= proved 2^s|w^-1|_2 8.44
+ok   [J0 90] sharp K over p <= 900, |mu| <= 900: 89.958 at (p, mu) = (348, 235), |n|_1 = 583; K at |n|_1 >= 1200: 86.41; parity K 63.61
+ok   [J0 3 s 2 j 0] section norm of g -> fg 5.5905 <= M_s(f; j) = 17.1934 (ratio 0.325)
+ok   [J0 3 s 2 j 2] section norm of g -> fg 4.4617 <= M_s(f; j) = 10.4967 (ratio 0.425)
+ok   [J0 6 s 2 j 0] section norm of g -> fg 6.0641 <= M_s(f; j) = 13.5363 (ratio 0.448)
+ok   [J0 2 s 1.5 j 1] section norm of g -> fg 3.4800 <= M_s(f; j) = 10.0414 (ratio 0.347)
+ok   [J0 90 s 2 j 0] section norm of g -> fg 4.4192 <= M_s(f; j) = 5.4548 (ratio 0.810)
+ok   [J0 3 s 2 j 0] a single mode (2, 3): section norm 7.1111 <= M_s = 7.1418; the commutator term is the whole bound (7.1111)
+ok   [J0 3 s 2 j 2] a single mode (1, -4): section norm 4.0000 <= M_s = 4.0307; the commutator term is the whole bound (4.0000)
+ok   [J0 90 s 2 j 0] a single mode (3, 3): section norm 1.1378 <= M_s = 1.1746; the commutator term is the whole bound (1.1378)
+ok   P3: (fgh)_{<=N} = (f g_{<=N} h_{<=N})_{<=N} = (f_{<=N} g h)_{<=N}
+ok   [J0 90] u raises the weight by at most 1.022346 <= (1 + 1/J0)^s = 1.022346
+ok   [J0 90] |B g|_w 234.9555 <= |g|_w / r = 382.8992 (a shift down, also at p = 0)
+ok   [J0 3] u raises the weight by at most 1.777778 <= (1 + 1/J0)^s = 1.777778
+ok   [J0 3] |B g|_w 2267.4238 <= |g|_w / r = 4485.9442 (a shift down, also at p = 0)
+ok   P6: T and eps at radius 0.6 are at most their values at radius 1
+ok   the stored centre solves Y = Phi(Y) in my own code (harmonics cut at 14 as conv.py cuts them): rows p < 3 residual 9.0e-16, all rows 1.6e-08 (the rows from p = 3 carry the cut's own error)
+ok   d Phi h by the causal system equals the difference quotient: 2.2e-10
+ok   D2: the kernel of absolute values dominates every entry of d Phi, inputs of both signs (worst excess 2.3e-15)
+ok   the kernel is symmetric in the shift (max asymmetry 3.8e-15), so both signs of the input share one row sum
+ok   D2 Schur: singular value of the section 0.1191 <= sqrt(C R) = 0.8573 (C 1.0766 R 0.6827); the largest column in |.|_w is 0.1090
+ok   the largest column norm 0.1090 is below the operator norm 0.1191: a column norm is not a bound
+ok   D1 strip sigma 0.2: block rows of far-harmonic inputs |.|_w = 1.791e-03 <= Op_sigma e^(-sigma (nu1 + 1 - M)) = 6.487e+00 (Op_sigma 32.130)
+ok   D1 strip sigma 0.5: block rows of far-harmonic inputs |.|_w = 1.791e-03 <= Op_sigma e^(-sigma (nu1 + 1 - M)) = 5.885e-01 (Op_sigma 32.130)
+ok   D1 strip sigma 1.0: block rows of far-harmonic inputs |.|_w = 1.791e-03 <= Op_sigma e^(-sigma (nu1 + 1 - M)) = 1.078e-02 (Op_sigma 32.130)
+FAIL D1 strip sigma 1.5: block rows of far-harmonic inputs |.|_w = 1.791e-03 <= Op_sigma e^(-sigma (nu1 + 1 - M)) = 1.974e-04 (Op_sigma 32.130)
+FAIL D1 strip sigma 2.0: block rows of far-harmonic inputs |.|_w = 1.791e-03 <= Op_sigma e^(-sigma (nu1 + 1 - M)) = 3.616e-06 (Op_sigma 32.130)
+FAIL D1 strip sigma 3.0: block rows of far-harmonic inputs |.|_w = 1.791e-03 <= Op_sigma e^(-sigma (nu1 + 1 - M)) = 1.213e-09 (Op_sigma 32.130)
+ok   D1: Op_sigma is finite at 6 of 6 strip weights

@@ -1,0 +1,10 @@
+== --K90=89.958 --K45=45.166
+price J0 90 L 14: K 89.9580; costs Y c Z E P 8.3730 1.2586 53.6427 31.8316 33.2247; Z2~ 343.7879 (S 0.01), 85.1031 (S->0); K Z2~ 30926.5, 7655.7
+   net a_dag K Z2~(S->0) 7.462e+11 with a_dag 9.747e+07 (CSV, the block of the author); Y0 thresholds (1-Z)^2/(2 net): Z 0.6: 1.07e-13, Z 0.7: 6.03e-14, Z 0.8: 2.68e-14
+price J0 45 L 14: K 45.1660; costs Y c Z E P 9.1850 1.3018 61.6218 36.4597 38.2856; Z2~ 609.8978 (S 0.01), 150.4045 (S->0); K Z2~ 27546.6, 6793.2
+   net a_dag K Z2~(S->0) 4.810e+11 with a_dag 7.080e+07 (CSV, the block of the author); Y0 thresholds (1-Z)^2/(2 net): Z 0.6: 1.66e-13, Z 0.7: 9.36e-14, Z 0.8: 4.16e-14
+== --K90=209.01 --K45=105.10
+price J0 90 L 14: K 209.0100; costs Y c Z E P 8.3730 1.2586 53.6427 31.8316 33.2247; Z2~ 341.8113 (S 0.01), 84.6138 (S->0); K Z2~ 71442.0, 17685.1
+   net a_dag K Z2~(S->0) 1.724e+12 with a_dag 9.747e+07 (CSV, the block of the author); Y0 thresholds (1-Z)^2/(2 net): Z 0.6: 4.64e-14, Z 0.7: 2.61e-14, Z 0.8: 1.16e-14
+price J0 45 L 14: K 105.1000; costs Y c Z E P 9.1850 1.3018 61.6218 36.4597 38.2856; Z2~ 604.6794 (S 0.01), 149.1187 (S->0); K Z2~ 63551.8, 15672.4
+   net a_dag K Z2~(S->0) 1.110e+12 with a_dag 7.080e+07 (CSV, the block of the author); Y0 thresholds (1-Z)^2/(2 net): Z 0.6: 7.21e-14, Z 0.7: 4.06e-14, Z 0.8: 1.80e-14

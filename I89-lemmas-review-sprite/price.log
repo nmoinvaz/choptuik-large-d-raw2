@@ -1,0 +1,15 @@
+== 
+price J0 90 L 14: K 88.5536; costs Y c Z E P 8.3730 1.2586 53.6427 31.8316 33.2247; Z2~ 343.8430 (S 0.01), 85.1167 (S->0); K Z2~ 30448.5, 7537.4
+   net a_dag K Z2~(S->0) 7.347e+11 with a_dag 9.747e+07 (CSV, the block of the author); Y0 thresholds (1-Z)^2/(2 net): Z 0.6: 1.09e-13, Z 0.7: 6.13e-14, Z 0.8: 2.72e-14
+price J0 45 L 14: K 44.7185; costs Y c Z E P 9.1850 1.3018 61.6218 36.4597 38.2856; Z2~ 609.9894 (S 0.01), 150.4270 (S->0); K Z2~ 27277.8, 6726.9
+   net a_dag K Z2~(S->0) 4.763e+11 with a_dag 7.080e+07 (CSV, the block of the author); Y0 thresholds (1-Z)^2/(2 net): Z 0.6: 1.68e-13, Z 0.7: 9.45e-14, Z 0.8: 4.20e-14
+== --K90=89.958 --K45=45.166
+  File "/home/sprite/wfarrev/solver/inner_conv/far_weighted_review.py", line 351, in cmd_price
+    n = int(3 * J0 + 40); K = float(o["K" + str(int(J0))]) if "K" + str(int(J0)) in o else float(K_grid(J0, 2.0, n - 1, n, n, trunc=n).max())
+                              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: '89.958 --K45=45.166'
+== --K90=209.01 --K45=105.10
+  File "/home/sprite/wfarrev/solver/inner_conv/far_weighted_review.py", line 351, in cmd_price
+    n = int(3 * J0 + 40); K = float(o["K" + str(int(J0))]) if "K" + str(int(J0)) in o else float(K_grid(J0, 2.0, n - 1, n, n, trunc=n).max())
+                              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: '209.01 --K45=105.10'
