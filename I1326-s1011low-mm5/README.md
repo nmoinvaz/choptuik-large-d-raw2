@@ -14,3 +14,5 @@ and `walk11/` the walks (the states of counted points only).
 - From this point the solver stops Newton at a step below 1e-7, not the 1e-6 the walk script passes: a solve whose last step was
   2.7e-7 to 7.8e-7 ended at |R| 3.5e-12 to 4.5e-11, over its own 1e-12 bar, and wrote nothing (solver.log of walk10, D 38, and
   walk11, D 44). The 1e-12 bar is unchanged.
+- Solution 11 from D 38 on: the M step at D 38 was 6.1e-7 at M 73, near the 1e-6 limit. series_low_a_topM.diff lets the M redo
+  reach M 89 (the script stops at M 81), and D 38 was redone at M 81 (the M 73 line is in walk11/walk.jsonl.superseded).

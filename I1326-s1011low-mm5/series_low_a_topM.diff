@@ -1,0 +1,11 @@
+--- /Users/nathan/Source/out-1326s1011/series_low_a.py.orig	2026-12-26 12:26:45
++++ /Users/nathan/Source/out-1326s1011/series_low_a.py	2026-12-26 12:26:45
+@@ -328,7 +328,7 @@
+                 print(f"solution {sol} D {D}: J step {Js:+.1e} at J {J + dJ_n}, again", flush=True)
+                 J += dJ_n
+                 continue
+-            if abs(Ms) >= 1e-6 and M + 8 <= 73:
++            if abs(Ms) >= 1e-6 and M + 8 <= 81:
+                 print(f"solution {sol} D {D}: M step {Ms:+.1e} at M {M + 8}, again", flush=True)
+                 M += 8
+                 continue
