@@ -1,0 +1,120 @@
+=== amplitude 1e-06, N = 7..10
+solution 1 order, N 7 flat: norm ratio 3.989, median ratio 4.006
+solution 1 order, N 7 x6: norm ratio 3.801, median ratio 4.017
+solution 1 order, N 8 flat: norm ratio 4.013, median ratio 4.004
+solution 1 order, N 8 x6: norm ratio 3.966, median ratio 4.003
+solution 1 order, N 9 flat: norm ratio 4.013, median ratio 4.003
+solution 1 order, N 9 x6: norm ratio 3.993, median ratio 4.003
+solution 1 order, N 10 flat: norm ratio 4.006, median ratio 4.001
+solution 1 order, N 10 x6: norm ratio 4.001, median ratio 4.003
+solution 2 order, N 7 flat: norm ratio 3.923, median ratio 4.013
+solution 2 order, N 7 x6: norm ratio 3.526, median ratio 3.927
+solution 2 order, N 8 flat: norm ratio 3.928, median ratio 4.000
+solution 2 order, N 8 x6: norm ratio 3.560, median ratio 3.999
+solution 2 order, N 9 flat: norm ratio 3.978, median ratio 3.999
+solution 2 order, N 9 x6: norm ratio 3.757, median ratio 3.997
+solution 2 order, N 10 flat: norm ratio 3.998, median ratio 3.998
+solution 2 order, N 10 x6: norm ratio 3.904, median ratio 4.000
+full: floor F = 16.51 (largest false |mu| of solution 1)
+solution 1, full 4096 cells, weight flat: none
+solution 1, full 8192 cells, weight flat: none
+solution 1, full 4096 cells, weight x6: none
+solution 1, full 8192 cells, weight x6: none
+solution 1, full: at least 0 growing modes found with |mu| > F = 16.51, 0 candidates not decided; exactly that many only if none lies below F_c = nan
+FAIL: solution 1, full: 0 modes, not 1
+solution 2, full 4096 cells, weight flat: none
+solution 2, full 8192 cells, weight flat: none
+solution 2, full 4096 cells, weight x6: none
+solution 2, full 8192 cells, weight x6: none
+solution 2, full: at least 0 growing modes found with |mu| > F = 16.51, 0 candidates not decided; exactly that many only if none lies below F_c = nan
+=== amplitude scaled, N = 10..13
+solution 1 order, N 10 flat: norm ratio 4.005, median ratio 4.005
+solution 1 order, N 10 x6: norm ratio 4.254, median ratio 2.989
+solution 1 order, N 11 flat: norm ratio 3.987, median ratio 4.000
+solution 1 order, N 11 x6: norm ratio 4.064, median ratio 1.881
+solution 1 order, N 12 flat: norm ratio 4.056, median ratio 3.982
+solution 1 order, N 12 x6: norm ratio 3.028, median ratio 3.174
+solution 1 order, N 13 flat: norm ratio 4.073, median ratio 3.997
+solution 1 order, N 13 x6: norm ratio 3.278, median ratio 2.186
+full: floor F = 11.44 (largest false |mu| of solution 1)
+solution 1, full 4096 cells, weight flat: none
+solution 1, full 8192 cells, weight flat: none
+solution 1, full 4096 cells, weight x6: none
+solution 1, full 8192 cells, weight x6: none
+solution 1, full: at least 0 growing modes found with |mu| > F = 11.44, 0 candidates not decided; exactly that many only if none lies below F_c = nan
+solution 1's mode is not stable over N = 10..13: this range does not decide solution 2
+=== amplitude scaled, N = 7..10
+solution 1 order, N 7 flat: norm ratio 3.995, median ratio 4.006
+solution 1 order, N 7 x6: norm ratio 4.156, median ratio 4.034
+solution 1 order, N 8 flat: norm ratio 4.010, median ratio 4.002
+solution 1 order, N 8 x6: norm ratio 3.929, median ratio 3.899
+solution 1 order, N 9 flat: norm ratio 4.019, median ratio 4.011
+solution 1 order, N 9 x6: norm ratio 4.284, median ratio 4.115
+solution 1 order, N 10 flat: norm ratio 4.005, median ratio 4.005
+solution 1 order, N 10 x6: norm ratio 4.254, median ratio 2.989
+full: floor F = 16.49 (largest false |mu| of solution 1)
+solution 1, full 4096 cells, weight flat: none
+solution 1, full 8192 cells, weight flat: none
+solution 1, full 4096 cells, weight x6: none
+solution 1, full 8192 cells, weight x6: none
+solution 1, full: at least 0 growing modes found with |mu| > F = 16.49, 0 candidates not decided; exactly that many only if none lies below F_c = nan
+FAIL: solution 1, full: 0 modes, not 1
+misfit solution 1 T flat: 6:1.0e-05 7:2.5e-06 8:9.2e-07 9:2.3e-07 10:4.4e-08 11:6.1e-09 12:7.2e-10 13:2.4e-10 14:7.3e-11 15:1.6e-11 16:2.8e-12 17:4.0e-13 18:1.7e-13 19:1.7e-13 20:1.7e-13 21:1.6e-13 22:1.6e-13 23:1.6e-13 24:1.6e-13
+misfit solution 2 T flat: 6:2.0e-04 7:4.0e-05 8:1.8e-05 9:7.7e-06 10:2.6e-06 11:7.1e-07 12:1.6e-07 13:3.0e-08 14:1.1e-08 15:4.6e-09 16:1.6e-09 17:4.7e-10 18:1.1e-10 19:2.2e-11 20:8.6e-12 21:6.8e-12 22:6.7e-12 23:6.7e-12 24:6.6e-12
+misfit solution 1 T x6: 6:3.6e-06 7:4.5e-07 8:1.5e-07 9:4.3e-08 10:9.3e-09 11:1.6e-09 12:1.9e-10 13:3.2e-11 14:1.1e-11 15:2.9e-12 16:6.1e-13 17:1.6e-13 18:1.3e-13 19:1.3e-13 20:1.3e-13 21:1.3e-13 22:1.3e-13 23:1.3e-13 24:1.3e-13
+misfit solution 2 T x6: 6:5.4e-05 7:1.1e-05 8:2.3e-06 9:9.3e-07 10:3.7e-07 11:1.2e-07 12:3.2e-08 13:7.1e-09 14:1.4e-09 15:4.8e-10 16:2.0e-10 17:6.8e-11 18:2.1e-11 19:8.0e-12 20:6.6e-12 21:6.6e-12 22:6.5e-12 23:6.5e-12 24:6.5e-12
+misfit solution 1 scale flat: 6:1.6e-05 7:1.8e-06 8:4.0e-07 9:1.5e-07 10:3.8e-08 11:7.3e-09 12:1.1e-09 13:1.2e-10 14:3.7e-11 15:1.2e-11 16:2.7e-12 17:4.8e-13 18:6.7e-14 19:2.7e-14 20:2.6e-14 21:2.6e-14 22:2.6e-14 23:2.6e-14 24:2.6e-14
+misfit solution 2 scale flat: 6:2.0e-04 7:4.1e-05 8:8.8e-06 9:4.0e-06 10:1.7e-06 11:5.5e-07 12:1.5e-07 13:3.2e-08 14:6.3e-09 15:2.3e-09 16:1.0e-09 17:3.4e-10 18:9.8e-11 19:2.3e-11 20:4.7e-12 21:2.1e-12 22:1.8e-12 23:1.6e-12 24:1.6e-12
+misfit solution 1 scale x6: 6:4.5e-06 7:6.3e-07 8:7.6e-08 9:2.3e-08 10:7.0e-09 11:1.6e-09 12:2.7e-10 13:3.5e-11 14:5.3e-12 15:1.8e-12 16:4.7e-13 17:1.0e-13 18:2.6e-14 19:2.1e-14 20:2.2e-14 21:2.2e-14 22:2.1e-14 23:2.1e-14 24:2.1e-14
+misfit solution 2 scale x6: 6:4.5e-05 7:1.1e-05 8:2.2e-06 9:5.1e-07 10:2.1e-07 11:8.1e-08 12:2.6e-08 13:6.8e-09 14:1.5e-09 15:3.1e-10 16:1.1e-10 17:4.3e-11 18:1.5e-11 19:4.4e-12 20:1.9e-12 21:1.7e-12 22:1.7e-12 23:1.6e-12 24:1.6e-12
+solution 2 reaches solution 1's misfit at N = 7 from N = 11 on (flat 11, x6 10)
+solution 2 reaches solution 1's misfit at N = 10 from N = 13 on (flat 13, x6 13)
+solution 1, 4096 cells, symmetry T: lambda 0.999648
+solution 1, 8192 cells, symmetry T: lambda 0.999901
+solution 1, 4096 cells, symmetry scale: lambda 0.000369
+solution 1, 8192 cells, symmetry scale: lambda 0.000097
+solution 1, 4096 cells, alpha from the runs -0.12964, t*/c0 - 1 = -0.12980
+solution 1, 8192 cells, alpha from the runs -0.12976, t*/c0 - 1 = -0.12980
+solution 2, 4096 cells, first shapes: T lambda 0.997003
+solution 2, 4096 cells, first shapes: scale lambda 0.005309, alpha -0.18514, share of T 0.00212
+solution 2, 8192 cells, first shapes: T lambda 0.997889
+solution 2, 8192 cells, first shapes: scale lambda 0.004300, alpha -0.18553, share of T 0.00173
+solution 2, 4096 cells, symmetry T: lambda 0.998812
+solution 2, 8192 cells, symmetry T: lambda 0.999693
+solution 2, 4096 cells, symmetry scale: lambda 0.001303
+solution 2, 8192 cells, symmetry scale: lambda 0.000297
+solution 2, 4096 cells, alpha from the runs -0.18676, t*/c0 - 1 = -0.18726
+solution 2, 8192 cells, alpha from the runs -0.18715, t*/c0 - 1 = -0.18726
+every value, deflated 4096 N 7 flat: -22.029-15.156j [not stable], -22.029+15.156j [not stable], 7.662-9.087j [not stable], 7.662+9.087j [not stable], -11.781 [not stable], 2.991-3.711j [not stable], 2.991+3.711j [not stable]
+every value, deflated 4096 N 7 x6: -19.182-9.863j [not stable], -19.182+9.863j [not stable], -5.177 [not stable], 3.993-2.683j [not stable], 3.993+2.683j [not stable], 0.727-4.224j [not stable], 0.727+4.224j [not stable]
+every value, deflated 4096 N 8 flat: -27.550 [not stable], -4.021-17.685j [not stable], -4.021+17.685j [not stable], 18.054 [not stable], -12.036+12.733j [not stable], -12.036-12.733j [not stable], 4.457 [not stable], 2.023 [not stable]
+every value, deflated 4096 N 8 x6: -16.184-7.415j [not stable], -16.184+7.415j [not stable], -13.575 [not stable], -0.201-8.621j [not stable], -0.201+8.621j [not stable], 4.873-0.804j [not stable], 4.873+0.804j [not stable], 1.480 [not stable]
+every value, deflated 4096 N 9 flat: -26.304-18.106j [not stable], -26.304+18.106j [not stable], 15.587-19.827j [not stable], 15.587+19.827j [not stable], -5.665-7.098j [not stable], -5.665+7.098j [not stable], -7.256 [not stable], 2.468 [not stable], 2.254 [not stable]
+every value, deflated 4096 N 9 x6: -23.595 [not stable], -10.341-12.050j [not stable], -10.341+12.050j [not stable], 6.680-6.550j [not stable], 6.680+6.550j [not stable], -4.967-5.306j [not stable], -4.967+5.306j [not stable], 2.904 [not stable], 2.261 [not stable]
+every value, deflated 4096 N 10 flat: -45.974 [not stable], -4.469-37.380j [not stable], -4.469+37.380j [not stable], 33.453 [not stable], -15.819 [not stable], -2.298-11.655j [not stable], -2.298+11.655j [not stable], 3.140-0.606j [not stable], 3.140+0.606j [not stable], -1.840 [not stable]
+every value, deflated 4096 N 10 x6: -23.077 [not stable], -2.477-13.162j [not stable], -2.477+13.162j [not stable], -10.811-6.922j [not stable], -10.811+6.922j [not stable], 12.490 [not stable], -2.690-2.168j [not stable], -2.690+2.168j [not stable], 2.270-1.546j [not stable], 2.270+1.546j [not stable]
+every value, deflated 8192 N 7 flat: -22.239-15.808j [not stable], -22.239+15.808j [not stable], 8.737 [not stable], -7.434 [not stable], 3.105-5.530j [not stable], 3.105+5.530j [not stable], 3.187 [not stable]
+every value, deflated 8192 N 7 x6: -19.189-9.855j [not stable], -19.189+9.855j [not stable], 5.320 [not stable], 0.626-4.457j [not stable], 0.626+4.457j [not stable], -3.066-1.493j [not stable], -3.066+1.493j [not stable], 2.640 [not stable]
+every value, deflated 8192 N 8 flat: -24.552 [not stable], -12.939-10.721j [not stable], -12.939+10.721j [not stable], -0.838-13.389j [not stable], -0.838+13.389j [not stable], 9.556 [not stable], 5.445 [not stable], 1.936 [not stable]
+every value, deflated 8192 N 8 x6: -17.227-7.761j [not stable], -17.227+7.761j [not stable], -10.249 [not stable], 1.542-7.040j [not stable], 1.542+7.040j [not stable], 3.304-2.313j [not stable], 3.304+2.313j [not stable]
+every value, deflated 8192 N 9 flat: -16.873-11.929j [not stable], -16.873+11.929j [not stable], -19.282 [not stable], 10.150-12.022j [not stable], 10.150+12.022j [not stable], -4.184-8.611j [not stable], -4.184+8.611j [not stable], 2.715 [not stable], 2.405 [not stable]
+every value, deflated 8192 N 9 x6: -24.915 [not stable], -9.462-13.134j [not stable], -9.462+13.134j [not stable], -3.619-4.545j [not stable], -3.619+4.545j [not stable], 4.902-2.757j [not stable], 4.902+2.757j [not stable], 3.834 [not stable], 1.984 [not stable]
+every value, deflated 8192 N 10 flat: -34.637 [not stable], -4.400-25.368j [not stable], -4.400+25.368j [not stable], 22.868 [not stable], -4.648-7.210j [not stable], -4.648+7.210j [not stable], -7.867 [not stable], -4.588 [not stable], 2.212-1.323j [not stable], 2.212+1.323j [not stable]
+every value, deflated 8192 N 10 x6: -18.519-6.885j [not stable], -18.519+6.885j [not stable], -1.383-9.486j [not stable], -1.383+9.486j [not stable], 7.790 [not stable], -6.410 [not stable], -1.871-3.214j [not stable], -1.871+3.214j [not stable], 2.039-1.736j [not stable], 2.039+1.736j [not stable]
+every value, extrapolated 4096* N 7 flat: -22.300-16.028j [not stable], -22.300+16.028j [not stable], 11.534 [not stable], 2.257-5.099j [not stable], 2.257+5.099j [not stable], -3.606-2.375j [not stable], -3.606+2.375j [not stable]
+every value, extrapolated 4096* N 7 x6: -19.192-9.853j [not stable], -19.192+9.853j [not stable], 6.071 [not stable], 0.552-4.500j [not stable], 0.552+4.500j [not stable], -3.067-2.166j [not stable], -3.067+2.166j [not stable], 2.028 [not stable]
+every value, extrapolated 4096* N 8 flat: -22.244 [not stable], -12.403-8.734j [not stable], -12.403+8.734j [not stable], 3.298-10.399j [not stable], 3.298+10.399j [not stable], 3.376-2.369j [not stable], 3.376+2.369j [not stable], -2.265 [not stable]
+every value, extrapolated 4096* N 8 x6: -17.513-7.922j [not stable], -17.513+7.922j [not stable], -8.812 [not stable], 2.681-6.965j [not stable], 2.681+6.965j [not stable], 2.622-2.085j [not stable], 2.622+2.085j [not stable], -2.941 [not stable]
+every value, extrapolated 4096* N 9 flat: -26.758 [not stable], -9.215-15.598j [not stable], -9.215+15.598j [not stable], 10.463 [not stable], -3.407-5.821j [not stable], -3.407+5.821j [not stable], 2.735-0.850j [not stable], 2.735+0.850j [not stable]
+every value, extrapolated 4096* N 9 x6: -25.299 [not stable], -9.210-13.482j [not stable], -9.210+13.482j [not stable], 7.676 [not stable], -2.530-4.479j [not stable], -2.530+4.479j [not stable], 2.607-1.286j [not stable], 2.607+1.286j [not stable]
+every value, extrapolated 4096* N 10 flat: -20.225-7.806j [not stable], -20.225+7.806j [not stable], -3.318-9.760j [not stable], -3.318+9.760j [not stable], 2.707-6.736j [not stable], 2.707+6.736j [not stable], 5.568 [not stable], -4.258 [not stable], 1.561-0.147j [not stable], 1.561+0.147j [not stable]
+every value, extrapolated 4096* N 10 x6: -19.388-8.315j [not stable], -19.388+8.315j [not stable], -3.217-7.197j [not stable], -3.217+7.197j [not stable], 2.868-5.728j [not stable], 2.868+5.728j [not stable], -3.504 [not stable], 2.691 [not stable], 1.657-0.881j [not stable], 1.657+0.881j [not stable]
+every value, extrapolated 8192* N 7 flat: -22.296-16.023j [not stable], -22.296+16.023j [not stable], 11.532 [not stable], 2.261-5.104j [not stable], 2.261+5.104j [not stable], -3.608-2.363j [not stable], -3.608+2.363j [not stable]
+every value, extrapolated 8192* N 7 x6: -19.191-9.853j [not stable], -19.191+9.853j [not stable], 6.069 [not stable], 0.559-4.501j [not stable], 0.559+4.501j [not stable], -3.069-2.153j [not stable], -3.069+2.153j [not stable], 2.015 [not stable]
+every value, extrapolated 8192* N 8 flat: -22.248 [not stable], -12.392-8.738j [not stable], -12.392+8.738j [not stable], 3.294-10.384j [not stable], 3.294+10.384j [not stable], 3.373-2.368j [not stable], 3.373+2.368j [not stable], -2.270 [not stable]
+every value, extrapolated 8192* N 8 x6: -17.499-7.911j [not stable], -17.499+7.911j [not stable], -8.844 [not stable], 2.687-6.960j [not stable], 2.687+6.960j [not stable], 2.621-2.091j [not stable], 2.621+2.091j [not stable], -2.936 [not stable]
+every value, extrapolated 8192* N 9 flat: -26.746 [not stable], -9.225-15.583j [not stable], -9.225+15.583j [not stable], 10.405 [not stable], -3.365-5.771j [not stable], -3.365+5.771j [not stable], 2.715-0.859j [not stable], 2.715+0.859j [not stable]
+every value, extrapolated 8192* N 9 x6: -25.296 [not stable], -9.208-13.478j [not stable], -9.208+13.478j [not stable], 7.689 [not stable], -2.527-4.481j [not stable], -2.527+4.481j [not stable], 2.600-1.282j [not stable], 2.600+1.282j [not stable]
+every value, extrapolated 8192* N 10 flat: -20.160-7.626j [not stable], -20.160+7.626j [not stable], -3.240-9.881j [not stable], -3.240+9.881j [not stable], 2.420-6.379j [not stable], 2.420+6.379j [not stable], 5.770 [not stable], -3.973 [not stable], 1.465-0.323j [not stable], 1.465+0.323j [not stable]
+every value, extrapolated 8192* N 10 x6: -19.386-8.313j [not stable], -19.386+8.313j [not stable], -3.220-7.195j [not stable], -3.220+7.195j [not stable], 2.873-5.726j [not stable], 2.873+5.726j [not stable], -3.500 [not stable], 2.681 [not stable], 1.658-0.879j [not stable], 1.658+0.879j [not stable]
+{"part": "spectrum", "mutate": "full", "failed": 2, "passed": false}

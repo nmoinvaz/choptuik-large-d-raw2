@@ -1,0 +1,33 @@
+2048 cells, degree 4 (the mode: -9.2822): flat -9.244, x2 -9.247, x6 -9.235, x12 -9.232, x18 -9.233, 1-x2 -9.236, 1-x2/2 -9.243
+2048 cells, degree 5 (the mode: -9.2822): flat -9.152, x2 -9.143, x6 -9.197, x12 -9.233, x18 -9.249, 1-x2 -9.174, 1-x2/2 -9.154
+2048 cells, degree 6 (the mode: -9.2822): flat -9.254, x2 -9.338, x6 -9.323, x12 -9.301, x18 -9.290, 1-x2 -9.076, 1-x2/2 -9.231
+2048 cells, degree 7 (the mode: -9.2822): flat -9.377, x2 -9.282, x6 -9.274, x12 -9.281, x18 -9.284, 1-x2 -9.751, 1-x2/2 -9.416
+2048 cells, degree 8 (the mode: -9.2822): flat -9.684, x2 -9.433, x6 -9.329, x12 -9.296, x18 -9.286, 1-x2 -9.601, 1-x2/2 -9.707
+2048 cells, degree 9 (the mode: -9.2822): flat -7.840, x2 -8.399, x6 -9.125, x12 -9.243, x18 -9.860, 1-x2 6.771, 1-x2/2 -8.104
+2048 cells, degree 10 (the mode: -9.2822): flat -13.208, x2 -10.531, x6 -9.556, x12 -8.423, x18 -9.774, 1-x2 -15.815, 1-x2/2 -13.690
+4096 cells, degree 4 (the mode: -9.2822): flat -9.263, x2 -9.256, x6 -9.240, x12 -9.236, x18 -9.236, 1-x2 -9.267, 1-x2/2 -9.265
+4096 cells, degree 5 (the mode: -9.2822): flat -9.084, x2 -9.121, x6 -9.190, x12 -9.230, x18 -9.249, 1-x2 -9.036, 1-x2/2 -9.074
+4096 cells, degree 6 (the mode: -9.2822): flat -9.385, x2 -9.376, x6 -9.333, x12 -9.304, x18 -9.292, 1-x2 -9.389, 1-x2/2 -9.387
+4096 cells, degree 7 (the mode: -9.2822): flat -9.284, x2 -9.270, x6 -9.278, x12 -9.285, x18 -9.288, 1-x2 -9.358, 1-x2/2 -9.290
+4096 cells, degree 8 (the mode: -9.2822): flat -9.405, x2 -9.319, x6 -9.290, x12 -9.282, x18 -9.283, 1-x2 -9.408, 1-x2/2 -9.417
+4096 cells, degree 9 (the mode: -9.2822): flat -8.326, x2 -9.098, x6 -9.241, x12 -9.279, x18 -9.857, 1-x2 -7.418, 1-x2/2 -8.040
+4096 cells, degree 10 (the mode: -9.2822): flat -10.724, x2 -9.658, x6 -9.361, x12 -8.557, x18 -9.718, 1-x2 -11.951, 1-x2/2 -10.938
+8192 cells, degree 4 (the mode: -9.2822): flat -9.268, x2 -9.259, x6 -9.241, x12 -9.237, x18 -9.237, 1-x2 -9.274, 1-x2/2 -9.270
+8192 cells, degree 5 (the mode: -9.2822): flat -9.066, x2 -9.116, x6 -9.189, x12 -9.230, x18 -9.249, 1-x2 -9.001, 1-x2/2 -9.054
+8192 cells, degree 6 (the mode: -9.2822): flat -9.417, x2 -9.385, x6 -9.336, x12 -9.306, x18 -9.292, 1-x2 -9.465, 1-x2/2 -9.426
+8192 cells, degree 7 (the mode: -9.2822): flat -9.261, x2 -9.267, x6 -9.280, x12 -9.287, x18 -9.289, 1-x2 -9.261, 1-x2/2 -9.260
+8192 cells, degree 8 (the mode: -9.2822): flat -9.313, x2 -9.288, x6 -9.280, x12 -9.277, x18 -9.279, 1-x2 -9.318, 1-x2/2 -9.317
+8192 cells, degree 9 (the mode: -9.2822): flat -9.091, x2 -9.234, x6 -9.268, x12 -9.279, x18 -9.867, 1-x2 -8.867, 1-x2/2 -9.057
+8192 cells, degree 10 (the mode: -9.2822): flat -9.724, x2 -9.378, x6 -9.294, x12 -8.642, x18 -9.687, 1-x2 -10.228, 1-x2/2 -9.804
+degree 8, flat: (4 v8192 - v4096) / 3 = -9.282
+FAIL: degree 7, weight flat, 2048 cells: -9.377122 is not within 1%
+FAIL: degree 7, weight 1-x2, 2048 cells: -9.751132 is not within 1%
+FAIL: degree 7, weight 1-x2/2, 2048 cells: -9.416210 is not within 1%
+FAIL: degree 8, weight flat, 2048 cells: -9.684227 is not within 1%
+FAIL: degree 8, weight x2, 2048 cells: -9.433381 is not within 1%
+FAIL: degree 8, weight 1-x2, 2048 cells: -9.600840 is not within 1%
+FAIL: degree 8, weight 1-x2/2, 2048 cells: -9.707259 is not within 1%
+degree 6: the matrix -9.384966, a direct pass of its eigenvector -9.380552 at cos 0.99999998
+degree 8: the matrix -9.405417, a direct pass of its eigenvector -9.411180 at cos 0.99999996
+degree 10: the matrix -10.723683, a direct pass of its eigenvector -10.752545 at cos 1.00000000
+{"part": "matrix", "mutate": "coarse", "failed": 7, "passed": false}

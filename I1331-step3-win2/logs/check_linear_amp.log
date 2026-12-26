@@ -1,0 +1,21 @@
+solution 1, largest image r12, passes at 1e-06 (1.0e-06) against 1.0e-10: 2.852e-03
+FAIL: solution 1: r12 at 1.0e-06 is not linear to 1e-05
+solution 1, smallest image r0, passes at scaled (1.3e-08) against 1.0e-13: 1.067e-04
+FAIL: solution 1: r0 at 1.3e-08 is not linear to 1e-05
+solution 1, smallest image r0, passes at 1e-11 (1.0e-11) against 1.0e-10: 9.482e-07
+solution 1, largest image r13, passes at 1e-11 (1.0e-11) against 1.0e-10: 2.863e-07
+solution 2, largest image q10, passes at 1e-06 (1.0e-06) against 1.0e-10: 4.160e-03
+FAIL: solution 2: q10 at 1.0e-06 is not linear to 1e-05
+solution 2, largest image q10, passes at 1e-06 (1.0e-06) against 1.0e-11: 4.160e-03
+FAIL: solution 2: q10 at 1.0e-06 is not linear to 1e-05
+solution 2, largest image q10, passes at 1e-06 (1.0e-06) against 1.0e-12: 4.160e-03
+FAIL: solution 2: q10 at 1.0e-06 is not linear to 1e-05
+solution 2, largest image q10, passes at 1e-06 (1.0e-06) against 1.0e-08: 4.119e-03
+FAIL: solution 2: q10 at 1.0e-06 is not linear to 1e-05
+solution 2, largest image q10, passes at 1e-06 (1.0e-06) against 1.0e-09: 4.156e-03
+FAIL: solution 2: q10 at 1.0e-06 is not linear to 1e-05
+solution 2, other image r10, passes at 1e-06 (1.0e-06) against 1.0e-08: 5.256e-03
+FAIL: solution 2: r10 at 1.0e-06 is not linear to 1e-05
+solution 2, other image r10, passes at 1e-06 (1.0e-06) against 1.0e-09: 5.303e-03
+FAIL: solution 2: r10 at 1.0e-06 is not linear to 1e-05
+{"part": "linear", "mutate": "amp", "failed": 9, "passed": false}
