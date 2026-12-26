@@ -1,0 +1,13 @@
+d2_ok | exit 0 | D2: my sqrt(CR) is within 1e-4 below the author's certified one in every case
+d2_noPE | exit 1 | D2: DIFFERENT
+lip_ok | exit 0 | q at eps 0 from the formulas of section 3: 0.715077; norm of the derivative of G on single coefficients: 0.157065 at (p, mu) = (0, 0); the author's q at his eps: 0.715077
+lip_lipq | exit 1 | q at eps 0 from the formulas of section 3: 0.102247; norm of the derivative of G on single coefficients: 0.157065 at (p, mu) = (0, 0); the author's q at his eps: 0.715077
+dom_ok | exit 0 | domination: largest excess of |d Phi| over Phi^abs, relative to the largest entry of Phi^abs, over inputs (p', nu) in [0, 30, 71] x [92, 100, -92, -120] and every output (p, s): 8.422e-16 at (p', nu, s) = (0, -92, 0); largest ratio |d Phi|/Phi^abs among the en
+dom_mmin | exit 1 | domination: largest excess of |d Phi| over Phi^abs, relative to the largest entry of Phi^abs, over inputs (p', nu) in [0, 30, 71] x [92, 100, -92, -120] and every output (p, s): 2.692e-01 at (p', nu, s) = (30, 92, 0); largest ratio |d Phi|/Phi^abs among the en
+boxref_ok | exit 0 | largest ratio 0.1468 (must be <= 1)
+boxref_plant | exit 1 | largest ratio 1.4296 (must be <= 1)
+d2box_ok | exit 0 | box (100, 30), input powers 0..3: author's C 0.119463552 R 0.155041740; mine on the large box C 0.083670539 R 0.030707955; ratios 1.427785126 5.048911212
+d2box_plant | exit 1 | box (100, 30), input powers 0..3: author's C 0.083669832 R 0.030707955; mine on the large box C 0.083670539 R 0.030707955; ratios 0.999991542 1.000000001
+bounds90_ok | exit 0 | 236 constants recomputed: author/mine between 1.000000000 and 1.000000010 (must be >= 1 up to the 9 printed digits)
+cmpms90_ok | exit 0 | M_s: author's certified / my bound over 48 rows: smallest 1.000000000, largest 1.000000000
+done

@@ -1,0 +1,17 @@
+  p 0: delta E 0.000e+00 c 0.000e+00 Z 0.000e+00 [0 s]
+  p 10: delta E 1.479e-86 c 6.124e-90 Z 1.049e-85 [2 s]
+  p 20: delta E 8.976e-72 c 7.327e-75 Z 7.398e-71 [7 s]
+  p 30: delta E 2.938e-61 c 3.498e-64 Z 2.595e-60 [15 s]
+  p 40: delta E 2.353e-53 c 3.524e-56 Z 2.111e-52 [27 s]
+  p 50: delta E 2.939e-47 c 5.065e-50 Z 2.589e-46 [41 s]
+  p 60: delta E 1.714e-42 c 3.208e-45 Z 1.450e-41 [58 s]
+  p 70: delta E 9.517e-39 c 1.863e-41 Z 7.627e-38 [78 s]
+  p 80: delta E 8.216e-36 c 1.639e-38 Z 6.186e-35 [102 s]
+  p 90: delta E 1.566e-33 c 3.129e-36 Z 1.103e-32 [132 s]
+  p 100: delta E 8.543e-32 c 1.689e-34 Z 5.619e-31 [176 s]
+  c: largest |mine - theirs| / (my radius + his remainder per coefficient) = 9.498e-07 (|diff| 4.836e-22; largest |diff| 1.182e-21); my delta at p = 100: 1.689e-34
+  W: largest |mine - theirs| / (my radius + his remainder per coefficient) = 4.688e-07 (|diff| 3.625e-32; largest |diff| 7.828e-21); my delta at p = 100: 2.248e-32
+  Z: largest |mine - theirs| / (my radius + his remainder per coefficient) = 2.784e-07 (|diff| 8.339e-20; largest |diff| 1.945e-19); my delta at p = 99: 5.619e-31
+  P: largest |mine - theirs| / (my radius + his remainder per coefficient) = 4.088e-06 (|diff| 4.399e-31; largest |diff| 1.313e-21); my delta at p = 100: 1.844e-31
+  E: largest |mine - theirs| / (my radius + his remainder per coefficient) = 3.916e-05 (|diff| 4.637e-19; largest |diff| 1.264e-18); my delta at p = 100: 8.543e-32
+fields p <= 100: overlap in every coefficient (author's remainder 8.212e-14) [177 s]

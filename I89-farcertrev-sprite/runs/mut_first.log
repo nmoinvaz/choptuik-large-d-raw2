@@ -1,0 +1,20 @@
+cmpk_ok | exit 0 | J0 45 even_odd: author/mine over every (l <= 300, P): smallest 0.999999996608 at (300, 299), largest 1.000000031187
+cmpk_noL | exit 1 | J0 45 even_odd: author/mine over every (l <= 300, P): smallest 1.424766369336 at (89, 0), largest 17.902644622947
+kball_ok | exit 0 | kball J0 45: my float64 T over the arb ball: smallest ratio 1.000000000000 (must be >= 1), largest ratio 1.000000017297 (the margins)
+kball_noL | exit 1 | kball J0 45: my float64 T over the arb ball: smallest ratio 0.000000000000 (must be >= 1), largest ratio 0.678305883677 (the margins)
+tail_ok | exit 0 | 
+tail_tail2 | exit 1 | 
+cmpm_ok | exit 0 | J0 45: the author's M with margins over my exact finite sum: smallest ratio 1.000000001000 (must be >= 1)
+cmpm_cmpm | exit 1 | J0 45: the author's M with margins over my exact finite sum: smallest ratio 0.999900010999 (must be >= 1)
+unpack_ok | exit 0 | unpack: largest |mine - conv.Conv.unpack scaled by (r/rho)^p| = 7.367e-60; omega 3.6006246112780134 = 3.6006246112780134: True; e 0.01020408163265306
+unpack_mut | exit 1 | unpack: largest |mine - conv.Conv.unpack scaled by (r/rho)^p| = 1.084e-19; omega 3.6006246112780134 = 3.6006246112780134: True; e 0.01020408163265306
+cmpf_ok | exit 0 | fields p <= 20: overlap in every coefficient (author's remainder 8.212e-14) [4 s]
+cmpf_H | exit 1 | fields p <= 20: NO OVERLAP (author's remainder 8.212e-14) [4 s]
+d2_ok | exit 0 | D2: my sqrt(CR) is within 1e-3 below the author's certified one in every case
+d2_noPE | exit 0 | D2: my sqrt(CR) is within 1e-3 below the author's certified one in every case
+bounds_ok | exit 0 | 236 constants recomputed: author/mine between 1.000000000 and 1.000000010 (must be >= 1 up to the 9 printed digits)
+bounds_alpha | exit 1 | 236 constants recomputed: author/mine between 0.994265159 and 1.000000010 (must be >= 1 up to the 9 printed digits)
+bounds_z2 | exit 1 | 236 constants recomputed: author/mine between 1.000000000 and 1.111111111 (must be >= 1 up to the 9 printed digits)
+cmpms_ok | exit 0 | M_s: author's certified / my bound over 24 rows: smallest 1.000000000, largest 1.000000000
+cmpms_lip | exit 1 | M_s: author's certified / my bound over 24 rows: smallest 1.001077106, largest 1.006644911
+done

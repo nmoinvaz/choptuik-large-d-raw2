@@ -1,0 +1,9 @@
+  p 0: delta E 0.000e+00 c 0.000e+00 Z 0.000e+00 [0 s]
+  p 10: delta E 7.370e-45 c 1.140e-47 Z 1.277e-43 [1 s]
+  p 20: delta E 2.211e-34 c 5.168e-37 Z 3.607e-33 [4 s]
+  c: largest |mine - theirs| / (my radius + his remainder per coefficient) = 4.276e+07 (|diff| 1.480e-07; largest |diff| 1.480e-07); my delta at p = 20: 5.168e-37
+  W: largest |mine - theirs| / (my radius + his remainder per coefficient) = 1.05e+07 (|diff| 5.734e-07; largest |diff| 5.734e-07); my delta at p = 20: 1.443e-34
+  Z: largest |mine - theirs| / (my radius + his remainder per coefficient) = 5.099e+06 (|diff| 6.961e-06; largest |diff| 6.961e-06); my delta at p = 19: 3.607e-33
+  P: largest |mine - theirs| / (my radius + his remainder per coefficient) = 6.419e+05 (|diff| 4.782e-08; largest |diff| 4.782e-08); my delta at p = 20: 2.914e-34
+  E: largest |mine - theirs| / (my radius + his remainder per coefficient) = 9.014e+07 (|diff| 7.402e-06; largest |diff| 7.402e-06); my delta at p = 20: 2.211e-34
+fields p <= 20: NO OVERLAP (author's remainder 8.212e-14) [4 s]
