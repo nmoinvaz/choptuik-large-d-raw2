@@ -1,0 +1,11 @@
+gram exit 1 7 FAIL lines: FAIL gram: op_upper of a planted matrix is above 128 and wit;FAIL a_dag: certified is above float64 and within 5 % (matri;FAIL bN: certified is above float64 and within 5 % (matrix p;FAIL c: certified is above float64 and within 5 % (matrix pa;FAIL dN: certified is above float64 and within 5 % (matrix p;FAIL a: certified a is below 1e-3 (it is the residual of the;FAIL bQ: certified D1 is not below the float64 value on the ;
+box exit 1 1 FAIL lines: FAIL box: observed change from the harmonic box 131 to 31 is;
+tail exit 1 1 FAIL lines: FAIL tail: the rows beyond harmonic 31 of the block columns ;
+a exit 1 1 FAIL lines: FAIL a: residual_upper of a planted pair is above the 2-norm;
+weight exit 1 2 FAIL lines: FAIL a_dag: certified is above float64 and within 5 % (matri;FAIL bQ: certified D1 is not below the float64 value on the ;
+round exit 1 1 FAIL lines: FAIL round: observed difference of a complex64 and a complex;
+field exit 1 1 FAIL lines: FAIL field: observed change of the section from perturbed fi;
+sqrt2 exit 1 1 FAIL lines: FAIL bQ: certified D1 is not below the float64 value on the ;
+iter exit 1 1 FAIL lines: FAIL iter: observed change from stopping the iteration after;
+strip exit 1 1 FAIL lines: FAIL bQ: certified D1 is not below the float64 value on the ;
+y0 exit 1 1 FAIL lines: FAIL y0: certified defect of the centre is above the float64;

@@ -1,0 +1,17 @@
+  iter 0: defect 4.136e+00 (array 4.136e+00, remainder 4.443e-12) [49.2 s]
+  iter 1: defect 3.213e-02 (array 3.213e-02, remainder 7.351e-12) [51.6 s]
+  iter 2: defect 2.391e-04 (array 2.391e-04, remainder 7.512e-12) [53.8 s]
+  iter 3: defect 1.926e-06 (array 1.926e-06, remainder 7.511e-12) [50.4 s]
+  iter 4: defect 1.819e-08 (array 1.818e-08, remainder 7.511e-12) [70.1 s]
+  iter 5: defect 2.004e-10 (array 1.929e-10, remainder 7.511e-12) [58.7 s]
+  iter 6: defect 9.656e-12 (array 2.145e-12, remainder 7.511e-12) [51.5 s]
+Traceback (most recent call last):
+  File "/home/sprite/wfarblock/solver/inner_conv/far_weighted_cert.py", line 893, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "/home/sprite/wfarblock/solver/inner_conv/far_weighted_cert.py", line 884, in main
+    res = solve_fields(ct, iters=int(o.get("iters", 12)), tol=float(o.get("tol", 1e-30)))
+  File "/home/sprite/wfarblock/solver/inner_conv/far_weighted_cert.py", line 418, in solve_fields
+    assert q < 1 and eps >= d / (1 - q), (q, eps, d)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (np.float64(1.3941437749650618), np.float64(-2.4744224064305986e-11), np.float64(9.656219684561704e-12))
