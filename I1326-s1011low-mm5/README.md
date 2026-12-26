@@ -19,3 +19,4 @@ and `walk11/` the walks (the states of counted points only).
 - walk10_a: ascan walks the D 35 and D 32 states of solution 10 up to a 0.044 (Delta moves by under 3e-8); also/ holds those states,
   which the walk takes as guesses (--also). Below D 32 (10) and D 35 (11) the guesses come from the states above with no
   lead-in (--leadM=0): the lead-in at M 33, J 340 did not converge or landed on another root (run.log, rejected.jsonl).
+- walk11, D 30: first taken at J 820 with a J step of 5.6e-7 (walk.jsonl.superseded), redone at M 89 J 860.
