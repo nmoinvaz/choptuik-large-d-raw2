@@ -11,6 +11,8 @@ lc = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(lc)
 
 path, D, M, N, uend, u0, steps = sys.argv[1:]
+u0 = f"{lc.CENTER / lc.near_scale(D, M, uend, path):.3g}" if u0 == "auto" else u0
+print(f"u0 {u0}", flush=True)
 s = lc.Log(D, int(M), int(N), uend, u0, "n1")
 x = lc.start(s, path)
 s.join(x)

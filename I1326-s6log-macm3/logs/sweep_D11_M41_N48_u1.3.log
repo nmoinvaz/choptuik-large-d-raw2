@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/choptuik-large-d-raw2/I1326-s6log-macm3/diag4.py", line 14, in <module>
+    u0 = f"{lc.CENTER / lc.near_scale(D, M, uend, path):.3g}" if u0 == "auto" else u0
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/wip-i1326-s6-log/solver/inner_conv/log_colloc.py", line 407, in near_scale
+    s = Log(D, int(M), 16, ue, "0.05", "0"); return float(np.exp(s.unpack(start(s, path))[2].h[0]))
+                                                                          ~~~~~^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/wip-i1326-s6-log/solver/inner_conv/log_colloc.py", line 342, in start
+    a, w, Y, Z = series(path); k = min(2 * s.K, Y.shape[1]); B = s.B[:, :k]; aa = float(a)
+                 ~~~~~~^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/wip-i1326-s6-log/solver/inner_conv/log_colloc.py", line 294, in series
+    with open(path) as f: h = f.readline().split(); v = np.array([parts(q) for q in f.read().split()])
+         ~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'seeds/s6_D11_M73_J2930_a0.075.txt'
