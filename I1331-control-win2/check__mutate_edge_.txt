@@ -1,0 +1,4 @@
+causality, ray 1.3, diff_all: 2048 cells 4.69e+00 (3.8e+05 of the distance), 4096 cells 4.69e+00 (1.4e+06 of the distance)
+FAIL: causality, ray 1.3 diff_all: differs by more than the truncation error
+FAIL: causality, ray 1.3 diff_all: does not improve with cells
+{"mutate": "edge", "failed": 2, "passed": false}

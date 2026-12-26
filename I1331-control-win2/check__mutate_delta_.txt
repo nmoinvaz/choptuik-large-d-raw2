@@ -1,0 +1,12 @@
+indelta_2048: start distance 6.115e-03 (bar 1e-06), at Delta/16 1.3516e-02, ran to t 0.216427, Delta none (bar 2.11114 +- 1%), status 3
+FAIL: indelta_2048: the start is not the solution
+indelta_4096: start distance 6.115e-03 (bar 1e-06), at Delta/16 1.3280e-02, ran to t 0.215623, Delta none (bar 2.11114 +- 1%), status 3
+FAIL: indelta_4096: the start is not the solution
+FAIL: indelta_4096: period missed
+order of convergence to 4096 cells at Delta/16: 0.025; at Delta/4, /2, 3/4, 1: none, none, none, none
+FAIL: order-indelta_4096: does not converge
+rate-indelta_2048: lobe ratio none, gamma none
+FAIL: rate-indelta_2048: rate missed
+rate-indelta_4096: lobe ratio none, gamma none
+FAIL: rate-indelta_4096: rate missed
+{"mutate": "delta", "failed": 6, "passed": false}

@@ -1,0 +1,17 @@
+I, grid difference, 4096 cells: ratio -9.22626 (the mode: -9.2822), gamma 0.475043, +0.27% of 0.473754 (bar +- 1%)
+I, grid difference, 8192 cells: ratio -9.13633 (the mode: -9.2822), gamma 0.477146, +0.72% of 0.473754 (bar +- 1%)
+K, grid difference, 4096 cells: ratio -9.82907 (the mode: -9.2822), gamma 0.461887, -2.50% of 0.473754 (bar +- 1%)
+FAIL: K, grid difference, 4096 cells: rate missed
+K, grid difference, 8192 cells: ratio -9.69077 (the mode: -9.2822), gamma 0.464768, -1.90% of 0.473754 (bar +- 1%)
+FAIL: K, grid difference, 8192 cells: rate missed
+K, grid difference, lobes 2 to 3, 8192 cells: ratio -9.84549 (the mode: -9.2822), gamma 0.461550, -2.58% of 0.473754 (bar +- 1%)
+FAIL: K, grid difference, lobes 2 to 3, 8192 cells: rate missed
+K, mode shape, lobes 2 to 3, 4096 cells: ratio -6.11049 (the mode: -9.2822), gamma 0.583186, +23.10% of 0.473754 (bar +- 1%)
+FAIL: K, mode shape, lobes 2 to 3, 4096 cells: rate missed
+K, mode shape, lobes 2 to 3, 8192 cells: ratio -6.09268 (the mode: -9.2822), gamma 0.584128, +23.30% of 0.473754 (bar +- 1%)
+FAIL: K, mode shape, lobes 2 to 3, 8192 cells: rate missed
+K, bump, lobes 2 to 3, 4096 cells: ratio -1.28287 (the mode: -9.2822), gamma 4.237546, +794.46% of 0.473754 (bar +- 1%)
+FAIL: K, bump, lobes 2 to 3, 4096 cells: rate missed
+K, bump, lobes 2 to 3, 8192 cells: ratio -1.27032 (the mode: -9.2822), gamma 4.411700, +831.22% of 0.473754 (bar +- 1%)
+FAIL: K, bump, lobes 2 to 3, 8192 cells: rate missed
+{"part": "rate", "mutate": "", "failed": 7, "passed": false}

@@ -1,0 +1,11 @@
+rate-scale_2048: lobe ratio -12.82275, gamma 0.413751
+FAIL: rate-scale_2048: rate missed
+rate-scale_4096: lobe ratio -12.80590, gamma 0.413964
+FAIL: rate-scale_4096: rate missed
+growth-scale_2048: start distance 8.314e-03 (bar 1e-06), growth per echo 272.0699 (the mode: 86.16)
+FAIL: growth-scale_2048: the start is not the solution
+FAIL: growth-scale_2048: rate missed
+growth-scale_4096: start distance 8.314e-03 (bar 1e-06), growth per echo 263.5397 (the mode: 86.16)
+FAIL: growth-scale_4096: the start is not the solution
+FAIL: growth-scale_4096: rate missed
+{"mutate": "scale", "failed": 6, "passed": false}

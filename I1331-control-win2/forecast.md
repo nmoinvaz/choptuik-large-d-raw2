@@ -136,3 +136,71 @@ before) exists on 4096 too; I_3 only on 8192. Lobe 1 to 2 is not a rate: the sta
   2048 and 4096 go non-finite or trap before the fourth zero; K on 4096 - 8192 gives -9.85 (6 % off).
 - F14: FAILED (80 %). Lobe 1 to 2 of the mode shape is +741.
 - F15: FAILED on both. Mode shape -6.1 (70 %); bump -1.27 (50 %).
+
+## F16. Power iteration (written 2026-12-26 19:21 UTC, before the code and any pass)
+End from x = 1.15 to the centre at tau0 + 30 Delta/16 (speed 1.161, x = 1.073 at k = 8), data window 1.2 to 1.4. Shape
+fitted on x <= 1.05 and faded out over 1.02 to 1.05. One pass: control and control + E shape to k = 8, replayed.
+growth = -sign(<next, previous>) |next| / |previous| (rms of (p, m), x <= 1, symmetry directions out), mode -9.2822.
+Bars, t5's: B1 last pass within 1 % of -9.2822 from both starts (shape guess, bump); B2 their last shapes within 1 %
+rms; B3 4096 and 8192 cells within 1 % (growth and shape); B4 E = 1e-6 and 1e-7 within 1 %. "Settles" = the pass from
+which growth stays within 1 %.
+Mine: from the shape guess it settles at pass 3 to 5 (70 %); from the bump at pass 6 to 9 (50 %), since the bump holds
+about 1e-5 of the mode the guess holds. B1 75 %, B2 75 %, B3 80 %, B4 90 %. Without the projection (from the bump): the
+same final value, settling at least 2 passes later (the T* part falls by only 0.31 a pass). Sign not turned: +9.28.
+One pass: 3 to 6 min on 4096 cells, 6 to 12 on 8192.
+Full run with the last shape (lobes 1 to 2 and 2 to 3, I and K): all within 1 % of -9.28 if the mode is pure (60 %).
+
+## F17. Why the chains diverged (written 2026-12-26 19:39 UTC, before the test)
+Score of F16 so far: FAILED. All chains blow up at passes 3 to 4 (-25, -1935), the same at both sizes and grids. My
+fade over x = 1.02 to 1.05 is 0.03 wide; the responses to shapes that carry it need degree 20 to 36, the first pass 8.
+Test: pass 2 of chain A again with the fade over 1.10 to 1.25 (nothing else changed). Hypothesis holds if its growth
+is -9.28 within 5 % and its round trip at degree 8 is below 1e-4; else it is not the fade. I put 60 % on it.
+
+## F18. Chains restarted with the fade over 1.10 to 1.25 and the lowest degree meeting 1e-4 (written 2026-12-26 19:41 UTC)
+F17 score: half right. The fade does not change the interior (growth -8.449501 both ways) but it left structure at x =
+1 to 1.047 that the fit chased to degree 36; with the wide fade degree 8 closes to 1.4e-5. The diverged runs are kept
+as sharp-*. Bars B1 to B4 unchanged. Forecast: A settles within 1 % by pass 4 to 6 (60 %); B1 65 %, B2 65 %, B3 75 %.
+
+## F19. The pass map on a whole basis (written 2026-12-26 19:56 UTC, before the runs)
+Chains so far: A oscillates (-6.4 to -9.8), its passes' span has a clean-looking eigenvalue -8.14 (not -9.28) and a
+pair of size 5.46. Test: apply one pass to each of x T_k(u), T_k(u), k = 0..12 (u on x <= 1.25), and take the
+eigenvalues at degrees 6, 8, 10, 12. Forecast: degree 8 gives -8.14 within 2 % (60 %). Degrees 10 and 12: within 1 % of
+-9.282 (25 %), stay near -8.14 (25 %), or keep moving with the degree, which would mean the map in this norm has no
+usable dominant eigenvalue (50 %).
+
+## F20. The eigenvalue against the grid (written 2026-12-26 20:04 UTC, before any basis result)
+Passes' span: 8.11 to 8.14 on 4096 cells (both starts, both sizes), 8.74 so far on 8192 (4 passes). Basis at degree 10:
+2048 near 4.7, 4096 near 8.14, 8192 near 9.0 (second order to 9.28): (4 v8192 - v4096) / 3 within 2 % of 9.282 (50 %).
+
+## F21. The matrix eigenvectors run directly (written 2026-12-26 20:17 UTC, before the runs)
+F19 score: failed at degree 8 (-9.40, not -8.14); degrees 10 and 12 keep moving (-10.8, -50), as the 50 % branch said.
+Test: one pass of the degree-6, 8 and 10 eigenvectors themselves. The matrix is right for a degree if the pass returns
+its eigenvalue within 1 % with cos 1.000. Forecast: degrees 6 and 8 pass (55 %), 10 fails (70 %). If the direct run
+disagrees, the matrix superposes something not linear or not projected out and its eigenvalues do not count.
+
+## F22. Grid study of the matrix (written 2026-12-26 20:20 UTC, before the 2048 and 8192 matrices)
+4096: degree 6 -9.384, degree 8 -9.404, degree 10 -10.766; direct passes agree to 0.1 %. Forecast: degrees 6 and 8
+converge to within 1 % of -9.282 on (4 v8192 - v4096) / 3 (60 % for 6, 45 % for 8), and 2048, 4096, 8192 differ by
+ratios of 3 to 5 (40 %). Degree 10 does not converge (65 %).
+
+## F23. Full runs with a matrix eigenvector (written 2026-12-26 20:21 UTC, before the runs)
+No shape converged by power iteration. I take the degree-8 eigenvector of the 4096 matrix (the degree the passes' fit
+chose; fixed here, before the runs), --ray-k=30 --kend=25 on long_4096 and long_8192, E = 1e-7 and 1e-8. Forecast: I and
+K, lobes 1 to 2, within 2 % of its matrix value -9.40 (55 %); all four ratios within 1 % of -9.282 on 8192 (25 %).
+
+## F24. Full runs with the x^6-weight eigenvector (written 2026-12-26 20:42 UTC, before the runs)
+F23 score: I and K agree with each other and with the matrix (-9.41 to -9.47 on both grids), not within 1 % of -9.282.
+So the ratio follows the shape. Test (a second try, chosen after seeing this): degree 8, weight x^6 (in the first list
+of weights), same runs, kinds wpow7 and wpow8. Forecast: lobes 1 to 2 within 0.5 % of its matrix value, -9.287, on both
+grids (65 %); all ratios within 1 % of -9.282 (55 %). Either way the two shapes' ratios differ by over 1 % (80 %).
+
+## Scores (written 2026-12-26 20:54 UTC, from check__part_*.txt and check__part_matrix_.txt)
+F16 and F18, the bars: B1 (within 1 % from both starts) FAILED, no chain settles (last -8.07 to -8.53). B2 (the two
+starts agree to 1 %) FAILED, shapes 2.7 % apart up to sign, growth 5.0 %. B3 (4096 and 8192) met, 0.2 % and 0.4 %, but
+of unsettled chains. B4 (E 1e-6 and 1e-7) met. noproj: forecast the same value two passes later, wrong: it never
+settles and swings from -25 to +75. noturn: +8.497 against -8.497, the sign flips as forecast.
+F22: degree 8 extrapolates to -9.280 (met), degree 6 to -9.43 (missed); change ratios 3.0 and 4.0 (met); degree 10 is
+not converged on 8192 (-9.74).
+F21: degrees 6 and 8 met; degree 10 also passed, against my 70 %.
+F23: I and K agree, but -9.41 to -9.47, not within 1 %.
+F24: all three parts met.

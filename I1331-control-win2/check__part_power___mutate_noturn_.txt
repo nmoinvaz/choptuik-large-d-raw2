@@ -1,0 +1,15 @@
+chain A, 4096 cells, growth per pass: -25.4177 -8.4495 -6.3800 -9.7508 -8.9629 -7.5064 -8.1422 -8.4967; within 1% of -9.2822 from pass None
+the last pass of A with the sign not turned: growth 8.4967
+FAIL: chain A: the last growth, 8.4967, is not within 1% of -9.2822
+chain B, 4096 cells, growth per pass: 0.0405 -0.7255 55.3624 51.5888 -8.7975 -6.2805 -9.5114 -9.0184 -7.4942 -8.0745; within 1% of -9.2822 from pass None
+FAIL: chain B: the last growth, -8.0745, is not within 1% of -9.2822
+chain C, 4096 cells, growth per pass: -25.4172 -8.4587 -6.3772 -9.7439 -8.9543 -7.4936 -8.1344 -8.4885; within 1% of -9.2822 from pass None
+FAIL: chain C: the last growth, -8.4885, is not within 1% of -9.2822
+chain D, 8192 cells, growth per pass: -25.4166 -8.4494 -6.3812 -9.8296 -8.9578 -7.4810 -8.1831 -8.5286; within 1% of -9.2822 from pass None
+FAIL: chain D: the last growth, -8.5286, is not within 1% of -9.2822
+chain N, 4096 cells, growth per pass: -0.3707 12.6096 -2.7964 75.0449 1.7571 -11.4853 34.3755 -1.5890 -19.3954 -25.1757; within 1% of -9.2822 from pass None
+the two starts: last shapes differ by 2.706e-02 rms, growth by -4.970e-02 (bar 0.01)
+FAIL: the two starts disagree
+4096 and 8192 cells: last shapes differ by 2.115e-03 rms, growth by +3.753e-03 (bar 0.01)
+E 1e-6 and 1e-7: last shapes differ by 2.045e-04 rms, growth by -9.758e-04 (bar 0.01)
+{"part": "power", "mutate": "noturn", "failed": 5, "passed": false}

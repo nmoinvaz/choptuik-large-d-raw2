@@ -1,0 +1,21 @@
+lpow7, 4096 cells (the mode: -9.2822): K 1 to 2 -9.41305, K 2 to 3 -9.46884
+  gamma 0.470796 (-0.62%), 0.469558 (-0.89%); growth per echo 88.606, 89.659
+FAIL: lpow7, 4096 cells: k_ratio -9.41305 is not within 1%
+FAIL: lpow7, 4096 cells: k_ratio_23 -9.46884 is not within 1%
+lpow7, 8192 cells (the mode: -9.2822): I 1 to 2 -9.41043, I 2 to 3 -9.44770, K 1 to 2 -9.41039, K 2 to 3 -9.44213
+  gamma 0.470855 (-0.61%), 0.470149 (-0.76%); growth per echo 88.555, 89.154; I against K +0.00%; I against K +0.06%
+FAIL: lpow7, 8192 cells: lobe_ratio -9.41043 is not within 1%
+FAIL: lpow7, 8192 cells: lobe_ratio_23 -9.44770 is not within 1%
+FAIL: lpow7, 8192 cells: k_ratio -9.41039 is not within 1%
+FAIL: lpow7, 8192 cells: k_ratio_23 -9.44213 is not within 1%
+lpow8, 4096 cells (the mode: -9.2822): K 1 to 2 -9.41024, K 2 to 3 -9.44204
+  gamma 0.470859 (-0.61%), 0.470151 (-0.76%); growth per echo 88.553, 89.152
+FAIL: lpow8, 4096 cells: k_ratio -9.41024 is not within 1%
+FAIL: lpow8, 4096 cells: k_ratio_23 -9.44204 is not within 1%
+lpow8, 8192 cells (the mode: -9.2822): I 1 to 2 -9.40747, I 2 to 3 -9.41969, K 1 to 2 -9.40775, K 2 to 3 -9.41534
+  gamma 0.470914 (-0.60%), 0.470745 (-0.64%); growth per echo 88.506, 88.649; I against K -0.00%; I against K +0.05%
+FAIL: lpow8, 8192 cells: lobe_ratio -9.40747 is not within 1%
+FAIL: lpow8, 8192 cells: lobe_ratio_23 -9.41969 is not within 1%
+FAIL: lpow8, 8192 cells: k_ratio -9.40775 is not within 1%
+FAIL: lpow8, 8192 cells: k_ratio_23 -9.41534 is not within 1%
+{"part": "pure", "mutate": "", "failed": 12, "passed": false}

@@ -1,0 +1,12 @@
+in_2048: start distance 1.049e-16 (bar 1e-06), at Delta/16 2.1553e-06, ran to t 0.756892, Delta 2.111565 (bar 2.11114 +- 1%), status 0
+in_4096: start distance 1.049e-16 (bar 1e-06), at Delta/16 4.8609e-07, ran to t 0.756892, Delta 2.111263 (bar 2.11114 +- 1%), status 0
+in_8192: start distance 1.049e-16 (bar 1e-06), at Delta/16 1.0838e-07, ran to t 0.756892, Delta 2.111175 (bar 2.11114 +- 1%), status 0
+order of convergence to 4096 cells at Delta/16: 2.149; at Delta/4, /2, 3/4, 1: 1.875, 1.829, 1.867, 1.806
+order of convergence to 8192 cells at Delta/16: 2.165; at Delta/4, /2, 3/4, 1: 1.884, 1.847, 1.878, 1.817
+2048 cells: growth per echo 0.1140 at 1e-6 and 0.1228 at 1e-7 (the mode: 86.16); over half an echo their ratio is 0.9634 (bar 1 +- 0.05); over the floor 1.3e-05 (under 30); rate -1.028819 and 1.110577
+4096 cells: growth per echo 34.3973 at 1e-6 and 5.7408 at 1e-7 (the mode: 86.16); over half an echo their ratio is 2.4478 (bar 1 +- 0.05); over the floor 0.0243 (under 30); rate 1.675861 and 1.075807
+FAIL: 4096 cells: not linear in the size
+8192 cells: growth per echo 29.9825 at 1e-6 and 7.0486 at 1e-7 (the mode: 86.16); over half an echo their ratio is 2.0624 (bar 1 +- 0.05); over the floor 162 (above 30); rate 1.610795 and 1.375215
+FAIL: 8192 cells: not linear in the size
+rate on 8192 cells over 4096: 0.9612 (bar 1 +- 0.05)
+{"mutate": "f64", "failed": 2, "passed": false}

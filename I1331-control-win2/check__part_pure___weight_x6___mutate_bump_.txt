@@ -1,0 +1,11 @@
+lbump6, 4096 cells (the mode: -9.2822): K 1 to 2 -0.09438, K 2 to 3 -1.28287
+  gamma -0.447185 (-194.39%), 4.237546 (+794.46%); growth per echo 0.009, 1.646
+FAIL: lbump6, 4096 cells: k_ratio -0.09438 is not within 1%
+FAIL: lbump6, 4096 cells: k_ratio_23 -1.28287 is not within 1%
+lbump6, 8192 cells (the mode: -9.2822): I 1 to 2 -0.14805, I 2 to 3 -0.94974, K 1 to 2 -0.09485, K 2 to 3 -1.27032
+  gamma -0.448144 (-194.59%), 4.411700 (+831.22%); growth per echo 0.009, 1.614; I against K +56.09%; I against K -25.24%
+FAIL: lbump6, 8192 cells: lobe_ratio -0.14805 is not within 1%
+FAIL: lbump6, 8192 cells: lobe_ratio_23 -0.94974 is not within 1%
+FAIL: lbump6, 8192 cells: k_ratio -0.09485 is not within 1%
+FAIL: lbump6, 8192 cells: k_ratio_23 -1.27032 is not within 1%
+{"part": "pure", "mutate": "bump", "failed": 6, "passed": false}
