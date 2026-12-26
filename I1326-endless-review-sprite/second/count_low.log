@@ -1,0 +1,6 @@
+  edges (rad): {'bottom': 5.375, 'right': 39.708, 'top': -39.682, 'left': -5.401}  winding 0.0000
+PASS right-edge: change of arg D(2.1, w) on w in [1.5, 3.9]: traced 39.71 rad, A2 predicts w^2 pi R/2 + w ln|S_T| = 38.55 (difference below 4 rad, no lost turn of 2 pi)
+PASS winding-integer: winding of D on 0 <= xi <= 2.1, 1.5 <= w <= 3.9 is 0.0000
+PASS sum-of-indices: 0 zeros, sum of indices 0, winding 0.000
+FAIL known-zero: the zero of matter/CSS.md (0.50382367, 3.97896951) is among them
+exit 1

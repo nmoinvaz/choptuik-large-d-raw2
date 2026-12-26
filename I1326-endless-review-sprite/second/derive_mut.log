@@ -1,0 +1,9 @@
+  PDE 1 residual 2*T**(-I*omega - 2)*a_*omega**2/C_
+  PDE 2 residual 2*T**(I*omega - 2)*b_*omega**2/C_
+  PDE 3 residual 0
+  (4.1) u_tau residual 0
+  (4.1) nu_tau residual 0
+  (4.1) gamma_tau residual 0
+  (4.1) r0_tau residual 0
+FAIL derive: a residual is not zero
+derive mutate exit 1

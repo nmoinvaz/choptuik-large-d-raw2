@@ -1,0 +1,5 @@
+FAIL A3-U_P: xi = 0.1799-0.1691i (e = (1+0.6j)): V = -0.3762 (Re P 0.0238, Re Q_- -0.1913); (ln|D| - V w^2)/w for w = 3..8: max 4.86, w=8 minus w=5 +0.91 (must be <= 4 and <= 0.2)
+FAIL A3-U_Q: xi = 0.3012-0.5766i (e = (0.2+0.6j)): V = -0.1949 (Re P 0.0796, Re Q_- 0.2051); (ln|D| - V w^2)/w for w = 3..8: max 6.04, w=8 minus w=5 +1.28 (must be <= 4 and <= 0.2); with b = pi - Im ln(e^xi E1(xi)/2) = 2.469 fixed, residual of c ln w + d: 2.621 (< 0.15)
+FAIL A3-strip: xi = 0.2781-0.3582i (e = (0.5+0.6j)): V = -0.3463 (Re P 0.0460, Re Q_- -0.0152); (ln|D| - V w^2)/w for w = 3..8: max 5.66, w=8 minus w=5 +1.11 (must be <= 4 and <= 0.2)
+FAIL A3-near-0: ln|D|/w at xi = 0.02-0.02i and 0.05-0.1i, w = 4, 6, 8, 10: 1.71, 1.70, 1.69, 1.67, 1.89, 1.87, 1.78, 1.73 (must be <= 1.0; D(0, w) has ln|D| = 1.66 w)
+exit 1

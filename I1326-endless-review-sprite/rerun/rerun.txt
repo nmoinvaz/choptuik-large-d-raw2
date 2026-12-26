@@ -1,0 +1,72 @@
+rc 0 1 s | ladder_endless.py derive | T0 P0 F0
+rc 1 2 s | ladder_endless.py derive --mutate=derive | T0 P0 F0
+rc 0 2 s | ladder_endless.py amplitude | T0 P0 F0
+rc 1 2 s | ladder_endless.py amplitude --mutate=amplitude | T0 P0 F0
+rc 0 4 s | ladder_endless.py slow | T0 P0 F0
+rc 1 4 s | ladder_endless.py slow --mutate=slow | T0 P0 F0
+rc 0 50 s | ladder_endless.py region | T0 P0 F0
+rc 1 50 s | ladder_endless.py region --mutate=region | T0 P0 F0
+rc 0 1 s | ladder_endless.py counts | T0 P0 F0
+rc 1 1 s | ladder_endless.py counts --mutate=counts | T0 P0 F0
+rc 1 3 s | ladder_endless.py ratio --mutate=ratio | T0 P0 F0
+rc 0 3 s | ladder_endless.py ratio | T0 P0 F0
+rc 0 1 s | ladder_endless.py outward | T0 P0 F0
+rc 1 3 s | ladder_endless.py outward --mutate=outward | T0 P0 F0
+rc 0 164 s | ladder_endless.py transport | T0 P0 F0
+rc 1 165 s | ladder_endless.py transport --mutate=transport | T0 P0 F0
+rc 0 1 s | ladder_endless.py geometry c1 | T0 P0 F0
+rc 1 1 s | ladder_endless.py geometry c1 --mutate=c1 | T0 P0 F0
+rc 0 31 s | ladder_endless.py geometry c2 | T0 P0 F0
+rc 1 33 s | ladder_endless.py geometry c2 --mutate=c2 | T0 P0 F0
+rc 0 48 s | ladder_endless.py geometry c3 | T0 P0 F0
+rc 1 1 s | ladder_endless.py geometry c3 --mutate=c3 | T0 P0 F0
+rc 0 240 s | ladder_endless.py height | T0 P0 F0
+rc 1 239 s | ladder_endless.py height --mutate=height | T0 P0 F0
+rc 0 16 s | ladder_endless.py geometry c4 | T0 P0 F0
+rc 1 18 s | ladder_endless.py geometry c4 --mutate=c4 | T0 P0 F0
+rc 0 48 s | ladder_endless.py geometry c5 | T0 P0 F0
+rc 1 48 s | ladder_endless.py geometry c5 --mutate=c5 | T0 P0 F0
+rc 1 206 s | ladder_endless.py height --mutate=circles | T0 P0 F0
+rc 1 377 s | ladder_endless.py flux --mutate=flux | T0 P0 F0
+rc 0 378 s | ladder_endless.py flux | T0 P0 F0
+rc 0 3 s | ladder_endless_review.py derive | T0 P1 F0
+rc 1 2 s | ladder_endless_review.py derive --mutate=eq | T0 P0 F1
+rc 0 53 s | ladder_endless_review.py dtest | T0 P5 F0
+rc 1 62 s | ladder_endless_review.py dtest --mutate=sign | T0 P1 F4
+rc 1 81 s | ladder_endless.py zeros --mutate=zeros | T0 P0 F0
+rc 0 1 s | ladder_endless_review.py consts c1 | T0 P1 F0
+rc 1 1 s | ladder_endless_review.py consts c1 --mutate=c1 | T0 P0 F1
+rc 0 4 s | ladder_endless_review.py consts c2 | T0 P3 F0
+rc 1 5 s | ladder_endless_review.py consts c2 --mutate=c2 | T0 P0 F3
+rc 0 81 s | ladder_endless_review.py levels | T0 P7 F0
+rc 1 80 s | ladder_endless_review.py levels --mutate=levels | T0 P0 F7
+rc 0 7 s | ladder_endless_review.py consts c4 | T0 P1 F0
+rc 1 8 s | ladder_endless_review.py consts c4 --mutate=c4 | T0 P0 F1
+rc 0 13 s | ladder_endless_review.py consts c5 | T0 P1 F0
+rc 1 13 s | ladder_endless_review.py consts c5 --mutate=c5 | T0 P0 F1
+rc 0 232 s | ladder_endless_review.py consts c3 | T0 P1 F0
+rc 1 237 s | ladder_endless_review.py consts c3 --mutate=c3 | T0 P0 F1
+rc 0 2 s | ladder_endless_review.py cont | T0 P1 F0
+rc 0 191 s | ladder_endless_review.py consts c6 | T0 P1 F0
+rc 1 10 s | ladder_endless_review.py cont --mutate=off | T0 P0 F1
+rc 0 14 s | ladder_endless_review.py sheet | T0 P3 F0
+rc 0 1 s | ladder_endless_review.py stokes | T0 P3 F0
+rc 1 1 s | ladder_endless_review.py stokes --mutate=rec | T0 P2 F1
+rc 1 14 s | ladder_endless_review.py sheet --mutate=sheet | T0 P1 F2
+rc 0 66 s | ladder_endless_review.py index | T0 P1 F0
+rc 0 3 s | ladder_endless_review.py far | T0 P1 F0
+rc 1 2 s | ladder_endless_review.py far --mutate=far | T0 P0 F1
+rc 1 66 s | ladder_endless_review.py index --mutate=index | T0 P0 F1
+rc 1 185 s | ladder_endless_review.py consts c6 --mutate=c6 | T0 P0 F1
+rc 0 49 s | ladder_endless_review.py lemma11 | T0 P8 F0
+rc 1 49 s | ladder_endless_review.py lemma11 --mutate=l11 | T0 P7 F1
+rc 0 679 s | ladder_endless.py geometry c6 | T0 P0 F0
+rc 1 673 s | ladder_endless.py geometry c6 --mutate=c6 | T0 P0 F0
+rc 1 326 s | ladder_endless_review.py a2range ~/rvendout/a2rm.csv --xis=1.6 --mutate=q | T0 P0 F1
+rc 124 1500 s | ladder_endless.py zeros --n=30 | T0 P0 F0
+rc 124 1500 s | ladder_endless_review.py a2range ~/rvendout/a2r.csv | T0 P3 F0
+
+The two runs with rc 124 met the 1500 s cap. Run again with a longer one, the range check in two halves beside its first three values:
+rc 0 4039 s | ladder_endless.py zeros --n=30, alone, cap 9000 s
+rc 0 493 s | ladder_endless_review.py a2range --xis=1.9, cap 5400 s | 1 PASS 0 FAIL
+rc 0 555 s | ladder_endless_review.py a2range --xis=2.0, cap 5400 s | 1 PASS 0 FAIL

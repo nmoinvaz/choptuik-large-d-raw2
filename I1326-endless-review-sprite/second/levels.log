@@ -1,0 +1,19 @@
+e (1+0.6j) region U_P: L_other(grid) -0.0124, -ReP -0.0238 -> V_grid 0.0238 ; claimed V: ReP 0.0238, ReQ- -0.1913 (U_P 0.0238); ReH -0.2151
+Traceback (most recent call last):
+  File "/home/sprite/outendlessrev/scratch/lv3.py", line 7, in <module>
+    G=L.setup(e,nchi=200,nrho=220)
+  File "/home/sprite/outendlessrev/scratch/levels.py", line 10, in setup
+    xi = complex(mp.findroot(lambda z: mp.e1(z) - e, mp.mpc(0.4, -0.3)))
+                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sprite/venv/lib/python3.14/site-packages/mpmath/calculus/optimization.py", line 985, in findroot
+    raise ValueError('Could not find root within given tolerance. '
+    ...<2 lines>...
+                     % (norm(f(*xl))**2, tol))
+ValueError: Could not find root within given tolerance. (4.08999999999999999334 > 2.16840434497100886801e-19)
+Try another starting point or tweak arguments.
+e (2+0.3j) region U_P: L_other(grid) 0.0233, -ReP -0.0097 -> V_grid 0.0097 ; claimed V: ReP 0.0097, ReQ- -0.2712 (U_P 0.0097); ReH -0.2809
+e (0.2+0.6j) region U_Q: L_other(grid) -0.2062, -ReP -0.0796 -> V_grid 0.2062 ; claimed V: ReP 0.0796, ReQ- 0.2051 (U_Q 0.2051); ReH 0.1255
+e (0.15+0.45j) region U_Q: L_other(grid) -0.2930, -ReP -0.0949 -> V_grid 0.2930 ; claimed V: ReP 0.0949, ReQ- 0.2920 (U_Q 0.2920); ReH 0.1971
+e (0.5+0.6j) region strip: L_other(grid) -0.0430, -ReP -0.0460 -> V_grid 0.0460 ; claimed V: ReP 0.0460, ReQ- -0.0152 (strip 0.0460); ReH -0.0611
+e (0.3905+0.6j) region strip: L_other(grid) -0.0572, -ReP -0.0554 -> V_grid 0.0572 ; claimed V: ReP 0.0554, ReQ- 0.0554 (strip 0.0554); ReH -0.0000
+e (0.35+0.45j) region strip: L_other(grid) -0.0593, -ReP -0.0587 -> V_grid 0.0593 ; claimed V: ReP 0.0587, ReQ- 0.0587 (strip 0.0587); ReH 0.0001

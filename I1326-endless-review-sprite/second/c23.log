@@ -1,0 +1,5 @@
+PASS C2: min of Re psi(-s) - Re psi(T0) on the cut at xi = 1.57: 0.0356 (note's margin 0.0105); Re psi(T0) = 0.179357 against -Re Q_- = 0.179360
+PASS C2: min of Re psi(-s) - Re psi(T0) on the cut at xi = 1.8: 0.0631 (note's margin 0.0105); Re psi(T0) = 0.042491 against -Re Q_- = 0.042496
+PASS C2: min of Re psi(-s) - Re psi(T0) on the cut at xi = 2.1: 0.1251 (note's margin 0.0105); Re psi(T0) = -0.158625 against -Re Q_- = -0.158613
+FAIL C3: smallest max(0, Re H) - (Re psi(inf) - Re psi(corner)) on 14 x 11 points: -5.4779 at e = 0.40+0.02i, corner 1.929i (gap 5.4779, max(0, Re H) 0.0000)
+exit 1

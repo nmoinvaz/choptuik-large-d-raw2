@@ -1,0 +1,7 @@
+  Q_-(2.1) = (0.15877016 + 3.2986014j), Q_-(2.1-0.05i) = (0.23684741 + 3.2632207j)
+PASS A2-size: ln|D(2.1,w)| - w^2 Re Q_- - pi w = c ln w + d on w in [4.5, 8]: c = 2.73, d = -1.72, max residual 5.7e-03 (Re Q_- = 0.15877, pi from Re(i w ln S_T) at xi = R)
+PASS A2-argument: arg D(2.1,w), followed in w: arg - w^2 pi R/2 - w ln|S_T| = c ln w + d on w in [4.5, 8]: c = 0.26, max residual 2.0e-02 rad (ln|S_T| = -1.7487); the residual moves by 0.44 rad between w = 3 and 8
+PASS A2-no-zero: min |D(2.1,w)| on w in [3, 8] is 1.83e+05
+PASS A2-complex: ln|D(2.1-0.05i,w)| - w^2 Re Q_- - w (pi - Im ln S) = c ln w + d: residual 5.4e-03 (Re Q_- = 0.23685); u_w - Re Q_- at w = 6 is 0.609 and at 8 0.452
+PASS A2-w10: out of sample at w = 10 (K = 2703, spread 8.0e-05): ln|D| = 51.832 against the w in [4.5, 8] model 51.858, arg = 2.115 against 2.168 mod 2 pi
+exit 0

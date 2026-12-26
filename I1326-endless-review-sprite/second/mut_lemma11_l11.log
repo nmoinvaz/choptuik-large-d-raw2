@@ -1,0 +1,9 @@
+FAIL L11-28: xi with Re H(e) <= 0.0088 (xi <= 1.5688, where Re H = 0.0088): min over the grid of 1/(4(V - Re P + 1e-4)) = 28.09 (the note: 28); the largest Re H in the set is 0.00880 at xi 1.57; at xi = 1.5 the tip T_1 stands 0.00678 above Re P
+PASS L11-tips: for xi above that (Re H > 0.0088, to xi = 2.1): Re H exceeds the tip height, the smallest gap is 0.0031; every tip height is below ln 2/(8 pi^2) = 0.00878 (the largest here 0.00746)
+PASS L11-exact: with the exact slow flow (C0 = e^(xi - N0) >= 1) the loops stay in the slow flow to S >= 125 on the same grid
+PASS L11-zero: omega 3.9790 xi 0.503824: analytic solution to S = 60 in 70 steps, no collapse; u = 0.1576+0.1511i, C = 1.7014
+PASS L11-zero: omega 4.5125 xi 0.704940: analytic solution to S = 60 in 72 steps, no collapse; u = 0.1868+0.1712i, C = 2.0803
+PASS L11-zero: omega 4.9576 xi 0.822512: analytic solution to S = 60 in 71 steps, no collapse; u = 0.2081+0.1848i, C = 2.3345
+PASS L11-zero: omega 5.3466 xi 0.902623: analytic solution to S = 60 in 70 steps, no collapse; u = 0.2252+0.1950i, C = 2.5235
+PASS L11-zero: omega 5.6963 xi 0.961961: analytic solution to S = 60 in 69 steps, no collapse; u = 0.2395+0.2032i, C = 2.6725
+exit 1

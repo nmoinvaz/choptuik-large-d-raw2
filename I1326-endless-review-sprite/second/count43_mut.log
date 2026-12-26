@@ -1,0 +1,6 @@
+  edges (rad): {'bottom': 0.0, 'right': 49.884, 'top': -29.924, 'left': -6.486}  winding 2.1445
+FAIL winding-integer: winding of D on 0 <= xi <= 2.1, 1.5 <= w <= 4.3 is 2.1445
+  zero xi 0.503823671 w 3.978969507 |D| 4.2e-11 index +1
+FAIL sum-of-indices: 1 zeros, sum of indices 1, winding 2.145 (zeros from a Newton ladder; --full finds them by subdividing the rectangle)
+PASS known-zero: the zero of matter/CSS.md (0.50382367, 3.97896951) is among them
+exit 1

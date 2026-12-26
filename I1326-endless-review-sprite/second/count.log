@@ -1,0 +1,11 @@
+  edges (rad): {'bottom': 5.375, 'right': 104.797, 'top': -67.276, 'left': -11.481}  winding 5.0000
+PASS right-edge: change of arg D(2.1, w) on w in [1.5, 6]: traced 104.80 rad, A2 predicts w^2 pi R/2 + w ln|S_T| = 103.46 (difference below 4 rad, no lost turn of 2 pi)
+PASS winding-integer: winding of D on 0 <= xi <= 2.1, 1.5 <= w <= 6 is 5.0000
+  zero xi 0.503823671 w 3.978969507 |D| 4.2e-11 index +1
+  zero xi 0.704940037 w 4.512481007 |D| 6.0e-13 index +1
+  zero xi 0.822511508 w 4.957568549 |D| 9.0e-13 index +1
+  zero xi 0.902623438 w 5.346576611 |D| 8.1e-13 index +1
+  zero xi 0.961961285 w 5.696280408 |D| 3.0e-11 index +1
+PASS sum-of-indices: 5 zeros, sum of indices 5, winding 5.000 (zeros from a Newton ladder; --full finds them by subdividing the rectangle)
+PASS known-zero: the zero of matter/CSS.md (0.50382367, 3.97896951) is among them
+exit 0

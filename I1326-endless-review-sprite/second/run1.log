@@ -1,0 +1,50 @@
+Ignoring 8 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/sprite/choptuik-large-d"].hasTrustDialogAccepted: true in /home/sprite/.claude.json.
+I found no error in the proof. Theorem 1 claims more than the proof gives in three places. The review and checking script are committed on `wip/i1326-endless-review` (7 commits from cf9c9b1f5).
+
+## What the review found
+
+1. **Theorem 1 counts a sum of signed indices, not solutions.**
+   - Step 5 proves a zero of D above every ω₁, so infinitely many solutions follow. It does not prove at least 0.051 Ω² solutions, because an index is +1 or −1.
+   - For ω ≤ 6 I found five zeros, all of index +1. Nothing cancels there.
+2. **"Smooth" means analytic at S = 0 only.**
+   - The continuation to S > 0 is not treated, and it is a real condition. With ω moved 0.05 off the first zero, the continuation blows up at S = 2.7. At the first zero it stays regular to S = 60.
+3. **The proof of A3 is a sketch.** The constants' dependence on h is not tracked. Every number it implies held in my tests.
+
+Wording points, all in the review file:
+- U_Q must lie in Im ξ < 0.
+- A half circle is not damped at its ends.
+- Hörmander's theorem number is unverified; I could not read it.
+- The corner margin in Lemma 1 is 0.0009.
+
+## What I recomputed
+
+All of it with code that shares nothing with `ladder_endless.py`:
+
+- **Equations:** (1.1), (1.2) and (4.1) hold by sympy.
+- **D, two ways:** from a half-circle Taylor solve and from the growth of the formal series. They agree to 5.4×10⁻³.
+- **Known zero:** the zero of matter/CSS.md at (ξ, ω) = (0.50382367, 3.97896951) is a zero of my D, and A1's closed form holds to 10⁻⁹.
+- **A2 at ξ = 2.1:** ln|D| = ω² Re Q₋ + πω + O(ln ω) to 0.006 on [4.5, 8]. An out-of-sample check at ω = 10 gives 51.832 against a model value of 51.858.
+- **A3:** the bound V holds at three complex ξ. The loops of Re ψ reproduce V at seven values of e.
+- **Constants:** C1, C2, C4, C5 and C6 all pass. C3 is not recomputed.
+- **Zeros with ω ≤ 6:** the winding of D on 0 ≤ ξ ≤ 2.1, 1.5 ≤ ω ≤ 6 is 5, matching five zeros of index +1, at ω = 3.979, 4.512, 4.958, 5.347 and 5.696. Only the first is in the note.
+
+My first count gave 6, which was wrong: the tracing had lost whole turns. A rectangle with winding −2 exposed it. I fixed the tracing and kept the old behavior as `--mutate=coarse`.
+
+## What is not done
+
+- **`count --full`:** the exhaustive zero search was not rerun on [1.5, 6] after I rewrote its Newton step. The default run finds zeros by a Newton ladder and checks that their index sum equals the winding, so a cancelling pair would not show.
+- **`check_csv_makers.py`:** it exits 1 on two files I did not add, `ladder_endless_gain_forecast*.csv`. I add no CSV to the repository.
+- **Untested limits:**
+  - A3 is tested only to ω ≤ 8, with a resolution in V of about 0.1.
+  - Lemmas 8 to 10 are checked only through A2.
+  - The real field is untouched.
+
+I exited 0 on every check and 1 on each mutation. The lints `wrap_prose.py --since`, `proof_status_lint.py`, `check_links.py`, `make_doc_index.py check` and `check_la_sites.py` all exit 0.
+
+Everything is in `~/outendlessrev/`:
+- `FIRST.md` — the first verdict, with an addendum
+- `REPORT.md` — the full report, including the proposed findings row and issue comment
+- `patches/` — the format-patch files
+
+The review itself is `proof/LADDER_ENDLESS_REVIEW.md` (140 lines) and the script is `solver/inner_conv/ladder_endless_review.py`.
+exit 0

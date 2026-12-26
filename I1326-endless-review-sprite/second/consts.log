@@ -1,0 +1,6 @@
+PASS C1: max -q/q' 1.6272 (note <= 1.6493), where q >= 1/1.67 0.7306 (<= 0.8291), min Re N -0.37251 (>= -0.3731)
+PASS C2: min of Re psi(-s) - Re psi(T0) on the cut at xi = 2.1: 0.1251 (note's margin 0.0105); Re psi(T0) = -0.158625 against -Re Q_- = -0.158613
+PASS C4: max Re H on the edge of [0.72, 3.9] x [0, 1.19] = -0.0489 (note: <= -0.045)
+PASS C5: min Re H on the edge of the first set 0.0215 (note > 0.0134), of the second 0.1644 (> 0.15)
+PASS C6: slope -0.282 (note <= -0.280), Im H at b(y) >= 0.4718 (>= 0.468), integral of w0 on the discs 0.00072, loss 0.1359 (<= 0.147), c >= 0.0535 (>= 0.0511)
+exit 0

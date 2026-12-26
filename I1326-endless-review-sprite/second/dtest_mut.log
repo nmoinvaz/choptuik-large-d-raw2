@@ -1,0 +1,6 @@
+FAIL zero: |D| at the zero of matter/CSS.md (omega 3.9789695074, xi = 2 f(0)^2) is 4.7e-15 of |D| 0.01 away
+FAIL dval-vs-dlarge: D(4, 0.7): dlarge (4.2231718115489575e-12+8.16037540952974e-12j), dval at rho 0.015 and 0.01 extrapolated linearly in ln D to rho = 0: (68.46651139131316-514.3702167707696j), relative difference 5.6e+13
+PASS conj: D* + conj(D) relative 0.0e+00 at (4, 0.7), rho 0.01
+FAIL A1-closed-form: D(0, 3) against 2 pi (w^2/4)^(i w) / (Gamma(i w/2) Gamma((1+i w)/2)): relative 1.0e+00
+FAIL A1-closed-form: D(0, 5) against 2 pi (w^2/4)^(i w) / (Gamma(i w/2) Gamma((1+i w)/2)): relative 1.0e+00
+exit 1
