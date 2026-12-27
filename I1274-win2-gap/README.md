@@ -14,3 +14,5 @@
 - `g_C.jsonl`: D 169 (state at M 48), a test of that. `forecast_169.txt` is its value from the 12, 14, 16 and 18 nearest readings without D 170, `rc_169.txt` the
   forecast and its time, written before the run. The reading is 4.5e-23 away.
 - `*.log`, `rc.txt`: the runs' output and exit codes.
+- `g_kf170.jsonl`, `g_kf170.log`, `rc_kf170.txt`: D 170 again with the harmonics above 19 and above 15 frozen. The readings are 1.4e-19 and 4.0e-20 from the value of the
+  neighbors, 2.0169336786918535949647, written down before the runs; with 23 it was 3.4e-16. So the noise sat in harmonics 21 and 23 of the state at M 64.
