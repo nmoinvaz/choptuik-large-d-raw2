@@ -1,0 +1,12 @@
+s5_D10_N64: start residual Y 6.6e-07 Z 1.3e-05 cone 6.0e-06; first step 1.86e+00 (norm 1.10e+01)
+  first step: {"radius": {"U<=0.5": 0.9936573605989514, "0.5<U<0.95": 0.0035633804574446183, "|U-1|<=0.05": 0.0004578809981711623, "U>1.05": 0.0017179542103038467}, "points": {"U<=0.5": 44, "0.5<U<0.95": 9, "|U-1|<=0.05": 2, "U>1.05": 10}, "harmonic": {"m=1": 0.6140984391142308, "m=3..9": 0.350484209999242, "m=11..21": 0.03466361689198453, "m>=23": 0.00015031025941378813}, "lnh": 0.00016918358884142044, "w": 0.00043424014628730986}
+  newton 1: residual 1.3e-05 step 1.86e+00 damping 0.43 period 5.7441760890
+  newton 2: residual 9.7e-02 step 1.44e+00 damping 1 period 5.9486943258
+  newton 3: residual 1.2e+00 step 2.58e+00 damping 0.32 period 6.5707934666
+  newton 4: residual 1.0e+00 step 9.95e-01 damping 0.93 period 5.9486943258
+  newton 5: residual 1.5e-01 step 3.82e-01 damping 1 period 6.0286978270
+  newton 6: residual 1.3e-01 step 1.87e+00 damping 1 period 6.0622001402
+  newton 7: residual 2.5e+00 step 1.90e+00 damping 1 period 5.5446143047
+  newton 8: residual 4.9e+00 step 5.52e+00 damping 0.53 period 6.0812564688
+  off the table's period 5.263023135955 by +1.6e-01
+  peak 0.63 GB

@@ -1,0 +1,8 @@
+s6_D11_N64: start residual Y 1.2e-06 Z 2.5e-05 cone 6.7e-06; first step 1.60e+00 (norm 1.03e+01)
+  first step: {"radius": {"U<=0.5": 0.990966035292181, "0.5<U<0.95": 0.005169587968366303, "|U-1|<=0.05": 0.0006618402556222583, "U>1.05": 0.0024703463900133944}, "points": {"U<=0.5": 44, "0.5<U<0.95": 9, "|U-1|<=0.05": 2, "U>1.05": 10}, "harmonic": {"m=1": 0.6100504879631847, "m=3..9": 0.3476801684710685, "m=11..21": 0.04128530002338934, "m>=23": 0.0002518534485403251}, "lnh": 0.00036386258725860167, "w": 0.00036832750655837847}
+  damped 1: residual 2.5e-05 step 1.60e+00 damping 0.1 period 5.2295077578
+  damped 2: residual 4.7e-03 step 1.59e+00 damping 0.1 period 5.1475416026
+  damped 3: residual 8.3e-03 step 1.55e+00 damping 0.1 period 5.0704829665
+  damped 4: residual 1.1e-02 step 1.49e+00 damping 0.1 period 4.9984023001
+  damped 5: residual 1.4e-02 step 1.27e+00 damping 0.1 period 4.9381651956
+  peak 0.63 GB

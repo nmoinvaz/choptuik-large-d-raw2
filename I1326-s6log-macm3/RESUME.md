@@ -42,3 +42,13 @@ or at 2026-12-27 06:00.
 An M step and a step in N, each below 1e-6; a return from a start at least 1e-5 off; `leave` all positive; steps in
 ln(D - 3) of at most 0.2; uend 1.3 only from states of the same map, else 1.2 first. Report each point's miss against
 the prediction from the 6 nearest rows, with the sum of the weights.
+
+## First-step probe (00:18 to 00:31 UTC, done)
+
+- `probe_table.md` holds the tables. Solution 4 at D 12 (M 41, N 48 and 64) converges from a first step of 1e-3 or
+  less. Solution 5 at D 10 (M 41, N 64) fails like solution 6 (first step 1.86); the note has it working at M 57.
+- The big step sits inside U = 0.5, not at the cone. At D 12, N 64 solution 6's smallest singular value of the
+  row-scaled Jacobian is 1.7e-28 (solution 4: 3.6e-23), and the whole first step lies along that one vector.
+- The float64 SVD failed its own check (noise level); `probe.py --svd` now uses double-double inverse iteration.
+  Control `--mutate=left` exits 1.
+- Not tested: what the smallest vector is (time shift, family direction or other). Nothing built.

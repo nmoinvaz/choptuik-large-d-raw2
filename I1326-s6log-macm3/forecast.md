@@ -20,3 +20,18 @@ Under 30 min for the eight runs, peak under 2 GB.
 Score (00:16, sweep_table.md): mostly wrong. N 88 did not converge at D 12 but did at D 11, on solution 4. D 11 at N 48
 and 56 did not converge. D 12 at N 48 converged, near solution 5. Held: neither point is solved on solution 6, no two N
 agree below 1e-6 (D 11 N 64 and 88 differ by 3.0e-06), and the eight runs took under 30 min. Peak memory was not recorded.
+
+## F3, written 2026-12-27 00:18, the first step (probe.py)
+
+Working: solution 4 at D 12 (N 48, 64) and solution 5 at D 10 (N 64), M 41. Failing: solution 6 at D 12 and 11, N 64.
+Forecast: the working cases have a first step below 0.3 and converge to the table within 1e-4. Solution 6's smallest
+singular value at D 12 is at least 10 times below solution 4's, and most of its big step sits at U above 0.95. With
+steps of 0.1 the step stays above 0.3 for all five. Under 15 min in all, peak under 4 GB.
+
+Score of the forecast above (probe.jsonl, probe_table.md, logs/probe_*.log), 2026-12-27 00:31 UTC.
+- Working cases, first step below 0.3 and table within 1e-4: held for solution 4 (9.3e-4 and 1.2e-4). Wrong for
+  solution 5 at D 10, M 41 N 64: first step 1.86, Newton fails.
+- Smallest singular value of solution 6 at least 10 times below solution 4's: held (2.1e5 times, after row scaling).
+- Most of the big step at U above 0.95: wrong. 98.5% or more is inside U = 0.5.
+- Damped step stays above 0.3: held (smallest 1.27).
+- Under 15 min: held. Peak under 4 GB: wrong, the double-double singular solve took 5.89 GB.
