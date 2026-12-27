@@ -46,6 +46,7 @@ solution 10 D 24: not taken, Delta 3.362167 at M 73 J 840 is another root, 3.261
 solution 10 D 23: J step +1.3e-04 at J 980, again
 solution 10 D 23: M step -1.8e-06 at M 81, again
 solution 10 D 22: J step +3.9e-05 at J 1140, again
+solution 10 D 21: J step +3.1e-05 at J 1320, again
 ```
 
 ## walk11
@@ -75,4 +76,6 @@ solution 11 D 33: J step -1.4e-06 at J 660, again
 solution 11 D 29: J step -2.4e-06 at J 860, again
 solution 11 D 27: J step -8.9e-06 at J 1000, again
 solution 11 D 25: J step -1.2e-05 at J 1200, again
+solution 11 D 24: J step -3.2e-06 at J 1380, again
+solution 11 D 24: M step -2.0e-06 at M 89, again
 ```
