@@ -335,3 +335,10 @@ Planted race, chosen 02:50 UTC after single probe runs and before its bisection:
 (black hole, t = 0.7421) and -0.0096 (halted, 0.469 deep). Forecast: the bisection converges near p = -0.0097 at t about
 0.743, and the smallest scale stops falling: called a race. A wider bracket from 0 would stop in a band of shallow runs
 near p = -0.012.
+
+## Step 4, solution 2. Written 03:14 UTC, before its runs
+
+Labels and bar as in the note (one change of label over bracket and scan). h = 1/1024, pair a. For E = 1e-5 and then E = 0:
+scan 17 values of p from -0.008 to 0.008, then bisect from the first pair of neighbours, counted from -0.008, whose labels
+differ. Forecast unchanged: first full echo within 2 % of 2.902559, then two full echoes within 1 % of 2.389189 with the
+distance to solution 1 under 0.02; a threshold.
