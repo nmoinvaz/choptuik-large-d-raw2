@@ -1,0 +1,7 @@
+ok   X'(F(x0 + d) - F(x0)) = -d: relative error 5.30e-11 (|d| 2.881e-11)
+ok   norms: the planted step's omega part 1.000734e-11 against 1.000000e-11
+FAIL G at lambda 0.4: 2.69258, largest of 200000 random vectors 3.49868
+FAIL G at lambda 1.0: 1.41421, largest of 200000 random vectors 1.99997
+FAIL G at lambda 2.5: 1.07703, largest of 200000 random vectors 1.52291
+exit 1 37 s
+rc 1

@@ -1,0 +1,42 @@
+  iter 0: defect 1.855e+00 (array 1.855e+00, remainder 4.214e-22) [60.4 s]
+  iter 1: defect 1.129e-02 (array 1.129e-02, remainder 6.686e-22) [76.4 s]
+  iter 2: defect 6.381e-05 (array 6.381e-05, remainder 6.755e-22) [93.5 s]
+  iter 3: defect 4.216e-07 (array 4.216e-07, remainder 6.753e-22) [93.2 s]
+  iter 4: defect 3.327e-09 (array 3.327e-09, remainder 6.753e-22) [96.0 s]
+  iter 5: defect 2.906e-11 (array 2.906e-11, remainder 6.753e-22) [131.3 s]
+  iter 6: defect 2.630e-13 (array 2.630e-13, remainder 6.753e-22) [204.3 s]
+  iter 7: defect 2.393e-15 (array 2.393e-15, remainder 6.753e-22) [213.0 s]
+  iter 8: defect 2.160e-17 (array 2.160e-17, remainder 6.753e-22) [193.8 s]
+  iter 9: defect 1.931e-19 (array 1.924e-19, remainder 6.753e-22) [102.8 s]
+  iter 10: defect 2.362e-21 (array 1.687e-21, remainder 6.753e-22) [113.0 s]
+  iter 11: defect 6.898e-22 (array 1.454e-23, remainder 6.753e-22) [124.4 s]
+{'d': np.float64(6.897989553526337e-22), 'q': np.float64(0.6106732508242776), 'eps': np.float64(1.7894915938378184e-21), 'seconds': 1629.18506193161}
+Y norm 16.559305862863837 remainder 8.762470987161245e-59
+E norm 77.17661866416205 remainder 1.7894915938378184e-21
+c norm 1.759869944094105 remainder 8.820430438578783e-23
+W norm 18.1391071601387 remainder 1.4959625243390125e-21
+Z norm 127.53613520841584 remainder 3.116588595489531e-20
+P norm 83.45662007856745 remainder 2.2706380821926573e-21
+	Command being timed: "venv-1326n/bin/python far_weighted_cert.py fields --center=../c90_73_90_100.npz --N=200 --L=160 --X=1.2 --SG=0.02 --out=../f90x12.pkl"
+	User time (seconds): 1551.65
+	System time (seconds): 70.68
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 27:09.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 375448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 37517941
+	Voluntary context switches: 3
+	Involuntary context switches: 10704
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

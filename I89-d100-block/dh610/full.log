@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "out-farblock/inner_conv/far_weighted_block.py", line 34, in <module>
+    import far_weighted_whole as fwh  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "out-farblock/inner_conv/far_weighted_whole.py", line 34, in <module>
+    import far_weighted as fw  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "out-farblock/inner_conv/far_weighted.py", line 35, in <module>
+    from raw_out import require_raw  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'raw_out'
+Command exited with non-zero status 1
+	Command being timed: "venv-1326n/bin/python -u far_weighted_block.py bounds ../c90_73_90_100.npz ../f90.pkl --fields_x=../f90x12.pkl --J=90 --M=33 --M2=167 --Lm=225 --N1=140 --J0=90 --out=../blk_full.json"
+	User time (seconds): 2.09
+	System time (seconds): 0.08
+	Percent of CPU this job got: 169%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 119716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 19382
+	Voluntary context switches: 12
+	Involuntary context switches: 185
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

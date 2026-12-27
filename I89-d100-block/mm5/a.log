@@ -1,0 +1,15 @@
+N 200 L 160: ||F|| 1.5471e-15; block 1.5086e-15; rest 3.4294e-16: powers above J 1.2559e-20, harmonics above M 3.4294e-16; pin 0.0e+00; 3 s
+  ||F|| at powers <= J, harmonics above 35: 3.429e-16
+  ||F|| at powers <= J, harmonics above 41: 3.429e-16
+  ||F|| at powers <= J, harmonics above 51: 3.429e-16
+  ||F|| at powers <= J, harmonics above 61: 3.429e-16
+  ||F|| at powers <= J, harmonics above 73: 3.429e-16
+  ||F|| at powers <= J, harmonics above 81: 7.242e-18
+n 3094, a_dag 8.900204e+07, a 2.60e-07; 114 s
+block: ||P F|| 1.5086e-15, ||X' P F|| 4.6354e-13 (Y part 3.4475e-13, omega part 3.0987e-13); a_dag ||P F|| would be 1.343e-07
+  rows of P F at powers >= 0: ||P F|| 1.509e-15, ||X' of them|| 4.635e-13
+  rows of P F at powers >= 30: ||P F|| 1.679e-22, ||X' of them|| 1.722e-17
+  rows of P F at powers >= 60: ||P F|| 2.009e-29, ||X' of them|| 2.056e-29
+  rows of P F at powers >= 80: ||P F|| 2.203e-32, ||X' of them|| 2.366e-32
+  rows of P F at powers >= 90: ||P F|| 1.384e-34, ||X' of them|| 1.483e-34
+||A' F|| estimate (block and rest): 4.6354e-13; 114 s

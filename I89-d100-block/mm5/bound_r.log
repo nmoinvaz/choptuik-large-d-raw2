@@ -1,0 +1,30 @@
+  iter 0: defect 7.501e-01 (array 7.501e-01, remainder 1.951e-49) [16.4 s]
+  iter 1: defect 3.038e-03 (array 3.038e-03, remainder 3.450e-49) [16.3 s]
+  iter 2: defect 1.165e-05 (array 1.165e-05, remainder 3.449e-49) [15.2 s]
+  iter 3: defect 5.446e-08 (array 5.446e-08, remainder 3.449e-49) [14.8 s]
+  iter 4: defect 3.021e-10 (array 3.021e-10, remainder 3.449e-49) [14.7 s]
+  iter 5: defect 1.844e-12 (array 1.844e-12, remainder 3.449e-49) [14.5 s]
+  iter 6: defect 1.175e-14 (array 1.175e-14, remainder 3.449e-49) [13.9 s]
+  iter 7: defect 7.608e-17 (array 7.608e-17, remainder 3.449e-49) [13.6 s]
+  iter 8: defect 4.939e-19 (array 4.939e-19, remainder 3.449e-49) [13.5 s]
+  iter 9: defect 3.193e-21 (array 3.193e-21, remainder 3.449e-49) [14.0 s]
+  iter 10: defect 2.047e-23 (array 2.047e-23, remainder 3.449e-49) [16.6 s]
+  iter 11: defect 1.299e-25 (array 1.299e-25, remainder 3.449e-49) [18.2 s]
+  iter 12: defect 8.144e-28 (array 8.144e-28, remainder 3.449e-49) [16.3 s]
+  iter 13: defect 5.039e-30 (array 5.039e-30, remainder 3.449e-49) [14.4 s]
+  iter 14: defect 3.075e-32 (array 3.075e-32, remainder 3.449e-49) [15.0 s]
+  iter 15: defect 1.850e-34 (array 1.850e-34, remainder 3.449e-49) [14.0 s]
+  iter 16: defect 1.097e-36 (array 1.097e-36, remainder 3.449e-49) [14.9 s]
+  iter 17: defect 6.413e-39 (array 6.413e-39, remainder 3.449e-49) [13.8 s]
+  iter 18: defect 3.693e-41 (array 3.693e-41, remainder 3.449e-49) [14.6 s]
+  iter 19: defect 2.095e-43 (array 2.095e-43, remainder 3.449e-49) [14.7 s]
+  iter 20: defect 1.172e-45 (array 1.172e-45, remainder 3.449e-49) [15.0 s]
+  iter 21: defect 6.800e-48 (array 6.455e-48, remainder 3.449e-49) [16.3 s]
+  iter 22: defect 3.799e-49 (array 3.505e-50, remainder 3.449e-49) [15.1 s]
+[362 s] fields modulo power 92: d 3.80e-49, q 0.241, eps 5.06e-49, remainder of c Z 1.380e-47
+[526 s] block n 3094
+[535 s] |X''| 8.900204e+07 (float 8.900204e+07)
+[537 s] |1 - X''A|: Frobenius 2.47e-04, with the section's errors 2.25e-02 (round 2.4e-10, iter 6.3e-13, field 8.5e-14, leave 3.5e-14)
+[537 s] ||X''P F||: value 2.5044e-16, rounding 1.76e-22, remainder 4.31e-24; sum 2.5044e-16
+[537 s] ||X'P F|| <= 2.6134e-16 for every X' with |1 - X'A| <= 0.02
+rc 0
