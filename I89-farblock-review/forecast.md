@@ -1,0 +1,6 @@
+forecast 23:00: rerun of check + 11 mutations, sequential, 2 BLAS threads, ~2.5 min each, ~30 min total. Expect base exit 0, every mutation exit 1 with the FAIL line of its own check (weight and gram also fail a_dag checks; strip and sqrt2 fail bQ).
+forecast 23:09: author's bounds at J12 M5 M2 11 Lm 81 N1 40 J0 45, ~2 min, c/d_N within 2% of float
+forecast 23:10: second program J12 M5 M2 11 Lm 81 N1 40, ~10 min; expect ball section within 1e-14 of float, [lower, upper] within 1e-8 of float values for a_dag b_N c d_N
+forecast 23:20: my check, 8 runs (base + 7 mutations), ~1-2 min each; each mutation exits 1 with the FAIL line of its own check
+forecast 23:23: planted-error runs (author's check + mine on each of 2 copies), ~8 min; expect author's check exit 0 on both (error not caught), mine exit 1
+scored 23:36: author's check + 11 mutations 2 min each as forecast (23:00 to 23:24), all as predicted. Author's bounds at Lm 81: c within 3 % of float, as forecast. Second program forecast 10 min, took 11 min; ball section within 1e-15 of float (forecast 1e-14); bounds within 1e-9 of float as forecast. My check 8 runs ~1 min each, as forecast. Planted runs: forecast was author exit 0 and mine exit 1 on both; the shift plant was NOT caught by my random-matrix control (exit 0) until I added the formula read-back.

@@ -1,0 +1,43 @@
+ok   R factors J0 1.0 sigma 0.0 x 1.0: every weighted column and row sum is at most its bound: 1.0000000000000002
+ok   R factors J0 1.0 sigma 0.19 x 1.0: every weighted column and row sum is at most its bound: 1.0000000000000002
+ok   R factors J0 1.0 sigma 0.0 x 1.19: every weighted column and row sum is at most its bound: 1.0000000000000002
+ok   R factors J0 45.0 sigma 0.0 x 1.0: every weighted column and row sum is at most its bound: 1.0000000000000002
+ok   R factors J0 45.0 sigma 0.19 x 1.0: every weighted column and row sum is at most its bound: 1.0000000000000002
+ok   R factors J0 45.0 sigma 0.0 x 1.19: every weighted column and row sum is at most its bound: 1.0000000000000002
+ok   R kernel (real fields cut at 8 powers, 9 harmonics) sigma 0.0 x 1.0: max(column, row) <= Op1, omega column <= its bound: (np.float64(10.627), np.float64(11.0645), 99.5767, np.float64(7.4688), 23.5668)
+ok   R kernel (real fields cut at 8 powers, 9 harmonics) sigma 0.19 x 1.0: max(column, row) <= Op1, omega column <= its bound: (np.float64(12.2292), np.float64(10.0507), 926.4838, np.float64(11.0706), 146.5288)
+ok   R kernel (real fields cut at 8 powers, 9 harmonics) sigma 0.0 x 1.19: max(column, row) <= Op1, omega column <= its bound: (np.float64(14.8134), np.float64(12.0306), 428.5079, np.float64(9.8579), 79.9062)
+ok   R kernel planted sparse fields J0 1.0 sigma 0.0 x 1.0: (np.float64(69.256), 4211.008)
+ok   R kernel planted sparse fields J0 1.0 sigma 0.19 x 1.0: (np.float64(95.015), 9029.122)
+ok   R kernel planted sparse fields J0 1.0 sigma 0.0 x 1.19: (np.float64(81.876), 6285.768)
+ok   R kernel planted sparse fields J0 3.0 sigma 0.0 x 1.0: (np.float64(56.409), 422.056)
+ok   R kernel planted sparse fields J0 3.0 sigma 0.19 x 1.0: (np.float64(69.322), 628.259)
+ok   R kernel planted sparse fields J0 3.0 sigma 0.0 x 1.19: (np.float64(56.354), 513.45)
+ok   linearization: d Phi along a unit column from the formulas equals the central difference of the nonlinear map: (np.float64(3.257224559145828e-10), np.float64(0.8356346282992919))
+ok   linearization: d Phi / d omega from the formulas equals the central difference: (np.float64(5.158530550912108e-10), np.float64(1.3903827194342053))
+ok   leave exponent leave_out at Lm 161, M 5, M2 11: the code's k 151.0000 is at most the least path variation 152: (151.0, 152)
+ok   leave exponent leave_blk at Lm 161, M 5, M2 11: the code's k 308.0000 is at most the least path variation 308: (308.0, 308)
+ok   leave exponent leave_bb at Lm 161, M 5, M2 11: the code's k 314.0000 is at most the least path variation 314: (314.0, 314)
+ok   leave exponent leave_out_b at Lm 161, M 5, M2 11: the code's k 157.0000 is at most the least path variation 158: (157.0, 158)
+ok   leave exponent leave_omega at Lm 161, M 5, M2 11: the code's k 162.0000 is at most the least path variation 163: (162.0, 163)
+ok   leave exponent leave_omega_b at Lm 161, M 5, M2 11: the code's k 319.0000 is at most the least path variation 319: (319.0, 319)
+ok   leave exponent leave_out at Lm 225, M 33, M2 167: the code's k 59.0000 is at most the least path variation 60: (59.0, 60)
+ok   leave exponent leave_blk at Lm 225, M 33, M2 167: the code's k 252.0000 is at most the least path variation 252: (252.0, 252)
+ok   leave exponent leave_bb at Lm 225, M 33, M2 167: the code's k 386.0000 is at most the least path variation 386: (386.0, 386)
+ok   leave exponent leave_out_b at Lm 225, M 33, M2 167: the code's k 193.0000 is at most the least path variation 194: (193.0, 194)
+ok   leave exponent leave_omega at Lm 225, M 33, M2 167: the code's k 226.0000 is at most the least path variation 227: (226.0, 227)
+ok   leave exponent leave_omega_b at Lm 225, M 33, M2 167: the code's k 419.0000 is at most the least path variation 419: (419.0, 419)
+ok   leave exponent leave_out at Lm 81, M 5, M2 11: the code's k 71.0000 is at most the least path variation 72: (71.0, 72)
+ok   leave exponent leave_blk at Lm 81, M 5, M2 11: the code's k 148.0000 is at most the least path variation 148: (148.0, 148)
+ok   leave exponent leave_bb at Lm 81, M 5, M2 11: the code's k 154.0000 is at most the least path variation 154: (154.0, 154)
+ok   leave exponent leave_out_b at Lm 81, M 5, M2 11: the code's k 77.0000 is at most the least path variation 78: (77.0, 78)
+ok   leave exponent leave_omega at Lm 81, M 5, M2 11: the code's k 82.0000 is at most the least path variation 83: (82.0, 83)
+ok   leave exponent leave_omega_b at Lm 81, M 5, M2 11: the code's k 159.0000 is at most the least path variation 159: (159.0, 159)
+ok   gram: op_upper is at least the exact upper bound / (1 + 2e-9) on 200 random and structured matrices (ball Cholesky): (1.000000001468756, 200)
+ok   gram: op_upper is within 3e-8 above the exact upper bound on the same matrices: 1.4689056637706699e-09
+ok   gram: op_upper of a planted exact matrix of order 1024 (norm exactly max s) is above it and within 1e-7: (1.0, 1.0000000015538213, 1.000000000000001)
+FAIL gram shift: on an indefinite dense matrix that LAPACK's Cholesky completes on, verified_pd says False (the control masks in at least one of 8): (2, 2)
+FAIL gram shift: the shift verified_pd subtracts is at least Rump's gamma_{n+1} tr / (1 - n gamma_{n+1}) (n 300): (0.0, 2.0035192665120097e-11)
+ok   ball section against the float section: largest entry difference below 1e-13: (np.float64(9.694605782913356e-16), np.float64(4.086031038353112))
+ok   a_dag: the ball bounds [lower, upper] contain the float value of far_weighted_whole (to 1e-9) and are 1e-8 wide: (231.5497381767631, 231.54973818399912, 231.54973817676304)
+exit 1

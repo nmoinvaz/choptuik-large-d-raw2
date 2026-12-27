@@ -1,0 +1,8 @@
+base exit 0 start 23:20 end 23:22 0 FAIL: 
+shift exit 1 start 23:22 end 23:23 6 FAIL: FAIL R factors J0 1.0 sigma 0.0 x 1.0: every weighted column and row s;FAIL R factors J0 1.0 sigma 0.19 x 1.0: every weighted column and row ;FAIL R factors J0 1.0 sigma 0.0 x 1.19: every weighted column and row ;
+noweight exit 1 start 23:23 end 23:24 6 FAIL: FAIL R factors J0 1.0 sigma 0.0 x 1.0: every weighted column and row s;FAIL R factors J0 1.0 sigma 0.19 x 1.0: every weighted column and row ;FAIL R factors J0 1.0 sigma 0.0 x 1.19: every weighted column and row ;
+fdformula exit 1 start 23:24 end 23:25 1 FAIL: FAIL linearization: d Phi along a unit column from the formulas equals;
+leave exit 1 start 23:25 end 23:26 18 FAIL: FAIL leave exponent leave_out at Lm 161, M 5, M2 11: the code's k 303.;FAIL leave exponent leave_blk at Lm 161, M 5, M2 11: the code's k 616.;FAIL leave exponent leave_bb at Lm 161, M 5, M2 11: the code's k 628.0;
+gramlow exit 1 start 23:26 end 23:27 2 FAIL: FAIL gram: op_upper is at least the exact upper bound / (1 + 2e-9) on ;FAIL gram: op_upper of a planted exact matrix of order 1024 (norm exac;
+gramshift exit 1 start 23:27 end 23:28 1 FAIL: FAIL gram shift: on an indefinite dense matrix that LAPACK's Cholesky ;
+dropW exit 1 start 23:28 end 23:29 1 FAIL: FAIL ball section against the float section: largest entry difference ;

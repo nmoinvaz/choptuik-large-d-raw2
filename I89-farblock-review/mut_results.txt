@@ -1,0 +1,12 @@
+base exit 0 start 23:00 end 23:02 0 FAIL lines: 
+gram exit 1 start 23:02 end 23:04 7 FAIL lines: FAIL gram: op_upper of a planted matrix is above 1;FAIL a_dag: certified is above float64 and within ;FAIL bN: certified is above float64 and within 5 %;FAIL c: certified is above float64 and within 5 % ;FAIL dN: certified is above float64 and within 5 %;FAIL a: certified a is below 1e-3 (it is the resid;FAIL bQ: certified D1 is not below the float64 val;
+a exit 1 start 23:04 end 23:06 1 FAIL lines: FAIL a: residual_upper of a planted pair is above ;
+weight exit 1 start 23:06 end 23:08 2 FAIL lines: FAIL a_dag: certified is above float64 and within ;FAIL bQ: certified D1 is not below the float64 val;
+field exit 1 start 23:08 end 23:10 1 FAIL lines: FAIL field: observed change of the section from pe;
+iter exit 1 start 23:10 end 23:12 1 FAIL lines: FAIL iter: observed change from stopping the itera;
+box exit 1 start 23:12 end 23:14 1 FAIL lines: FAIL box: observed change from the harmonic box 13;
+tail exit 1 start 23:14 end 23:16 1 FAIL lines: FAIL tail: the rows beyond harmonic 31 of the bloc;
+round exit 1 start 23:16 end 23:18 1 FAIL lines: FAIL round: observed difference of a complex64 and;
+sqrt2 exit 1 start 23:18 end 23:20 1 FAIL lines: FAIL bQ: certified D1 is not below the float64 val;
+strip exit 1 start 23:20 end 23:22 1 FAIL lines: FAIL bQ: certified D1 is not below the float64 val;
+y0 exit 1 start 23:22 end 23:24 1 FAIL lines: FAIL y0: certified defect of the centre is above t;

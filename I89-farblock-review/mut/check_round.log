@@ -1,0 +1,17 @@
+ok   gram: op_upper of a planted matrix is above 128 and within 1e-6: (128.00000019200317, 127.99999999999999)
+ok   exact_matmul equals numpy to 1e-13, radius 0: (np.float64(1.5888218580782548e-14), 0.0)
+ok   a: residual_upper of a planted pair is above the 2-norm and within 2x: (0.005477225591483071, 0.0050990195135923976)
+ok   the enclosed arrays equal the float64 fields of far_weighted.Fields: {'c': 2.083309404006724e-17, 'Y': 1.1102230246251565e-16, 'Z': 4.0570210325970465e-15, 'E': 9.176509649405012e-16, 'P': 8.881784197001252e-16}
+ok   a_dag: certified is above float64 and within 5 % (matrix part 2.261381e+03): (2261.3810685875364, 2261.3810651954363, 1.0000000015000126)
+ok   bN: certified is above float64 and within 5 % (matrix part 3.292584e+03): (np.float64(3292.5844714251525), 3292.5844664775177, np.float64(1.00000000150266))
+ok   c: certified is above float64 and within 5 % (matrix part 2.776170e-01): (np.float64(0.27762064119326324), 0.2776169800353186, np.float64(1.0000131878026488))
+ok   dN: certified is above float64 and within 5 % (matrix part 7.789858e-01): (np.float64(0.7789947534262778), 0.7789857767580134, np.float64(1.0000115235329479))
+ok   a: certified a is below 1e-3 (it is the residual of the float inverse, not compared to the float value): (np.float64(9.267891218029117e-09), 6.905228842019425e-13)
+ok   field: observed change of the section from perturbed fields is below the Op1 difference: (1.0554488562822016e-09, 3.819940495475394e-05)
+FAIL round: observed difference of a complex64 and a complex128 chain (complex64) is below gamma Amax Op1 at u 2^-24: (1.9845872471860957e-07, 1e-18)
+ok   iter: observed change from stopping the iteration after 2 steps (not 8) is below E_iter: (6.421608807140997e-06, np.float64(29.024278153964133), 0.09234282102821376)
+ok   box: observed change from the harmonic box 131 to 31 is below leave_out: (1.1308248989326446e-07, np.float64(30.291898992770328))
+ok   tail: the rows beyond harmonic 31 of the block columns are below the strip bound: (6.360321865958702e-07, 0.5701844171346108)
+ok   bQ: certified D1 is not below the float64 value on the same grid (and within 5 %): (57637.89710977075, (57637.90621309799, 0.19))
+ok   y0: certified defect of the centre is above the float64 one: ((3.0939154092337432e-12, 1.4391118461498876e-12, 1.6548035630838556e-12), 1.4391206985365978e-12)
+exit 1

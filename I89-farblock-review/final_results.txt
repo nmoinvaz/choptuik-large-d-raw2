@@ -1,0 +1,4 @@
+base exit 0 nfail 0 
+gramshift exit 1 nfail 2 FAIL gram shift: on an indefinite dense matrix that LAPACK's Cholesky completes on, verifi;FAIL gram shift: the shift verified_pd subtracts is at least Rump's gamma_{n+1} tr / (1 - ;
+plant_shift exit 1 nfail 1 FAIL gram shift: the shift verified_pd subtracts is at least Rump's gamma_{n+1} tr / (1 - ;
+plant_leave exit 1 nfail 3 FAIL leave exponent leave_out at Lm 161, M 5, M2 11: the code's k 302.0000 is at most the ;FAIL leave exponent leave_out at Lm 225, M 33, M2 167: the code's k 118.0000 is at most th;
