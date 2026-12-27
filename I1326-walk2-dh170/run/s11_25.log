@@ -1,0 +1,85 @@
+start 2026-12-27 19:36:56
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+D 25 M 113 N 2x56+104 uend 1.6 u0 0.177 bend n1: Delta 3.2795316698791  start off by +2.5e-10    2 steps (1 LU), last 4e-12, residual 5e-21 (floor 3e-58)  tails N 7e-34 M 3e-14  cone 0.242 to 0.390  576 s, 13.0 GB  factors 131.6 s (LU 103.6), 7.24 GB and 0.21 of columns, 5 passes to 2e-35 in 100.5 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 5e-65 in 197 s, smallest singular value about 4e-52, residual of the whole system 2e-45, the last of 1 sweeps changed the step by 5e-13, at the cone the last coefficients are 4e-56, 1.1e-04 of that value
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_chain.py solve st/c11_D25_M113_N2x50+104_1.6_0.177_n1.npz 25 113:2x56+104:1.6:0.177:n1:0.2 --exact --it=20 --tol=1e-11 --out=st/c11"
+	User time (seconds): 2241.02
+	System time (seconds): 37.05
+	Percent of CPU this job got: 393%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:39.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12710336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4850
+	Minor (reclaiming a frame) page faults: 9505390
+	Voluntary context switches: 625632
+	Involuntary context switches: 42183
+	Swaps: 0
+	File system inputs: 38808
+	File system outputs: 3360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+D 25: 3.2795316698791  M 113 2x56+104  step in M +1.7e-10, in points -2.5e-10
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 1: step 2.92e-04  dw -1.94e-05  damping 1  Delta 3.2795320029407  480.6 s  factors 122.4 s (LU 103.2), 7.24 GB and 0.21 of columns, 5 passes to 5e-35 in 97.7 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 2e-64 in 189 s, smallest singular value about 1e-45, residual of the whole system 5e-54, the last of 1 sweeps changed the step by 4e-18
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 2: step 6.91e-04  dw -6.19e-05  damping 1  Delta 3.2796379549636  520.0 s  factors 123.2 s (LU 103.4), 7.24 GB and 0.21 of columns, 5 passes to 2e-33 in 98.8 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 9e-63 in 201 s, smallest singular value about 3e-49, residual of the whole system 1e-51, the last of 1 sweeps changed the step by 4e-16
+  it 3: step 3.81e-07  dw +1.46e-08  damping 1  Delta 3.2796379299049  25.3 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 3e-09 with a shift of 144
+  it 4: step 6.68e-04  dw +6.08e-05  damping 1  Delta 3.2795338177815  506.3 s  factors 123.1 s (LU 103.4), 7.24 GB and 0.21 of columns, 5 passes to 5e-35 in 100.2 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 6e-66 in 186 s, smallest singular value about 4e-52, residual of the whole system 2e-49, the last of 1 sweeps changed the step by 1e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 5: step 3.21e-05  dw +1.38e-06  damping 1  Delta 3.2795314588359  521.5 s  factors 123.8 s (LU 104.3), 7.24 GB and 0.21 of columns, 5 passes to 3e-33 in 101.0 s, small system 260 with condition 5e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 2e-62 in 200 s, smallest singular value about 3e-52, residual of the whole system 7e-53, the last of 1 sweeps changed the step by 2e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 6: step 3.14e-06  dw -1.23e-07  damping 1  Delta 3.2795316694626  519.4 s  factors 123.6 s (LU 104.0), 7.24 GB and 0.21 of columns, 5 passes to 1e-32 in 97.7 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 1e-61 in 200 s, smallest singular value about 4e-52, residual of the whole system 6e-53, the last of 1 sweeps changed the step by 2e-13
+  it 7: step 3.88e-09  dw -2.41e-10  damping 1  Delta 3.2795316698745  25.2 s  old factors
+  it 8: step 4.08e-11  dw -3.17e-12  damping 1  Delta 3.2795316698800  25.0 s  old factors
+  it 9: step 2.04e-12  dw -9.22e-14  damping 1  Delta 3.2795316698801  25.1 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 10: step 5.48e-12  dw +2.45e-13  damping 1  Delta 3.2795316698797  520.8 s  factors 123.2 s (LU 103.8), 7.24 GB and 0.21 of columns, 5 passes to 9e-33 in 99.5 s, small system 260 with condition 5e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 9e-62 in 200 s, smallest singular value about 4e-52, residual of the whole system 1e-50, the last of 1 sweeps changed the step by 5e-14
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 11: step 3.20e-12  dw -1.04e-13  damping 1  Delta 3.2795316698799  521.7 s  factors 124.0 s (LU 104.4), 7.24 GB and 0.21 of columns, 5 passes to 3e-33 in 98.7 s, small system 260 with condition 5e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 4e-62 in 200 s, smallest singular value about 4e-52, residual of the whole system 3e-45, the last of 1 sweeps changed the step by 3e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 12: step 1.99e-12  dw +1.70e-13  damping 1  Delta 3.2795316698796  522.5 s  factors 123.2 s (LU 103.5), 7.24 GB and 0.21 of columns, 5 passes to 9e-34 in 100.8 s, small system 260 with condition 5e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 3e-63 in 200 s, smallest singular value about 4e-52, residual of the whole system 2e-45, the last of 1 sweeps changed the step by 1e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 13: step 8.40e-13  dw -7.01e-14  damping 1  Delta 3.2795316698797  505.6 s  factors 124.0 s (LU 104.4), 7.24 GB and 0.21 of columns, 5 passes to 7e-35 in 98.7 s, small system 260 with condition 3e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 7e-64 in 184 s, smallest singular value about 4e-52, residual of the whole system 4e-43, the last of 1 sweeps changed the step by 6e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 14: step 3.37e-12  dw -2.97e-13  damping 1  Delta 3.2795316698802  505.9 s  factors 124.8 s (LU 105.0), 7.24 GB and 0.21 of columns, 5 passes to 7e-34 in 97.7 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 4e-63 in 185 s, smallest singular value about 4e-52, residual of the whole system 3e-43, the last of 1 sweeps changed the step by 2e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 15: step 2.63e-12  dw +2.47e-13  damping 1  Delta 3.2795316698798  523.0 s  factors 123.7 s (LU 104.3), 7.24 GB and 0.21 of columns, 5 passes to 3e-33 in 98.8 s, small system 260 with condition 5e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 3e-62 in 202 s, smallest singular value about 4e-52, residual of the whole system 2e-44, the last of 1 sweeps changed the step by 3e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 16: step 2.83e-12  dw +1.86e-13  damping 1  Delta 3.2795316698795  520.7 s  factors 123.6 s (LU 104.3), 7.24 GB and 0.21 of columns, 5 passes to 3e-32 in 99.8 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 4e-61 in 199 s, smallest singular value about 4e-52, residual of the whole system 5e-44, the last of 1 sweeps changed the step by 2e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 17: step 2.89e-12  dw -1.71e-13  damping 1  Delta 3.2795316698798  505.7 s  factors 123.3 s (LU 104.0), 7.24 GB and 0.21 of columns, 5 passes to 4e-34 in 99.8 s, small system 260 with condition 5e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 1e-63 in 184 s, smallest singular value about 4e-52, residual of the whole system 3e-44, the last of 1 sweeps changed the step by 4e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+Command exited with non-zero status 124
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_inputs.py back st/c11_D25_M113_N2x56+104_1.6_0.177_n1.npz --off=1e-5 --points=st/c11_points.jsonl"
+	User time (seconds): 30015.53
+	System time (seconds): 198.60
+	Percent of CPU this job got: 419%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:00:00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 13084096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 55318802
+	Voluntary context switches: 7884581
+	Involuntary context switches: 511809
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 124
+exit 124
+end 2026-12-27 21:46:36

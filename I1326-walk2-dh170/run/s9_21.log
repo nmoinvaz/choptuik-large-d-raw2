@@ -1,2 +1,32 @@
 start 2026-12-27 18:25:08
   blocks, 1/condition (bound 1e-12): 0: 6e-11, 1: 3e-08, 2: 2e-08, 3: 5e-09 with a shift of 120
+D 21 M 89 N 3x40+70 uend 1.3 u0 0.141 bend n1: Delta 3.4953975150677  start off by -6.0e-07    4 steps (1 LU), last 2e-17, residual 2e-21 (floor 2e-58)  tails N 1e-33 M 2e-14  cone 0.297 to 0.499  238 s, 5.7 GB  factors 27.3 s (LU 19.8), 2.59 GB and 0.12 of columns, 4 passes to 4e-31 in 41.9 s, small system 212 with condition 3e+16 (bound 5e+27), 212 weak columns in quad-double 5 passes to 2e-61 in 73 s, smallest singular value about 5e-46, residual of the whole system 7e-35, the last of 1 sweeps changed the step by 1e-19, at the cone the last coefficients are 1e-47, 2.5e-02 of that value
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 2e-08, 2: 2e-08, 3: 2e-08 with a shift of 128
+D 21 M 97 N 3x40+70 uend 1.3 u0 0.141 bend n1: Delta 3.4953975150858  start off by -1.8e-11  change +1.8e-11  4 steps (1 LU), last 8e-20, residual 2e-28 (floor 2e-58)  tails N 1e-33 M 7e-16  cone 0.297 to 0.499  285 s, 6.7 GB  factors 33.8 s (LU 25.1), 3.07 GB and 0.14 of columns, 4 passes to 2e-30 in 47.0 s, small system 228 with condition 2e+16 (bound 4e+27), 228 weak columns in quad-double 5 passes to 1e-61 in 91 s, smallest singular value about 1e-45, residual of the whole system 2e-55, the last of 1 sweeps changed the step by 2e-19, at the cone the last coefficients are 1e-45, 1.4e+00 of that value
+  blocks, 1/condition (bound 1e-12): 0: 3e-11, 1: 5e-08, 2: 2e-08, 3: 2e-08 with a shift of 128
+D 21 M 97 N 3x44+78 uend 1.3 u0 0.141 bend n1: Delta 3.4953975150669  start off by +1.9e-11  change -1.9e-11  2 steps (1 LU), last 2e-17, residual 2e-26 (floor 2e-58)  tails N 1e-33 M 7e-16  cone 0.297 to 0.499  299 s, 7.8 GB  factors 44.8 s (LU 33.7), 3.75 GB and 0.15 of columns, 4 passes to 5e-30 in 53.7 s, small system 228 with condition 3e+16 (bound 2e+27), 228 weak columns in quad-double 5 passes to 5e-61 in 105 s, smallest singular value about 9e-47, residual of the whole system 2e-38, the last of 1 sweeps changed the step by 2e-17, at the cone the last coefficients are 8e-53, 8.1e-07 of that value
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_chain.py solve st/x9_D21_M89_N3x40+70_1.3_0.141_n1.npz 21 89:3x40+70:1.3:0.141 97:3x40+70:1.3:0.141 97:3x44+78:1.3:0.141 --exact --it=20 --out=st/c9"
+	User time (seconds): 3114.59
+	System time (seconds): 21.96
+	Percent of CPU this job got: 379%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:47.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7627300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4253910
+	Voluntary context switches: 2088221
+	Involuntary context switches: 129853
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 7880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+end 2026-12-27 18:38:56

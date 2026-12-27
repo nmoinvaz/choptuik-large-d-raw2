@@ -1,0 +1,74 @@
+start 2026-12-27 22:05:23
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 4e-08, 2: 3e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 4e-08, 2: 3e-09 with a shift of 128
+D 22 M 97 N 2x50+78 uend 1.6 u0 0.14 bend n1: Delta 3.5177067259690  start off by +2.8e-08    6 steps (2 LU), last 4e-20, residual 4e-25 (floor 1e-58)  tails N 1e-33 M 2e-13  cone 0.300 to 0.508  616 s, 7.2 GB  factors 42.8 s (LU 33.6), 3.49 GB and 0.13 of columns, 5 passes to 4e-35 in 54.7 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 6 passes to 5e-64 in 96 s, smallest singular value about 2e-43, residual of the whole system 6e-52, the last of 1 sweeps changed the step by 1e-20, at the cone the last coefficients are 3e-43, 2.2e+00 of that value
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 3e-08, 2: 4e-09 with a shift of 136
+D 22 M 105 N 2x50+78 uend 1.6 u0 0.14 bend n1: Delta 3.5177067551765  start off by -2.9e-08  change +2.9e-08  4 steps (1 LU), last 3e-20, residual 7e-26 (floor 1e-58)  tails N 1e-33 M 2e-14  cone 0.300 to 0.508  336 s, 8.3 GB  factors 52.9 s (LU 41.9), 4.09 GB and 0.15 of columns, 4 passes to 3e-30 in 51.9 s, small system 244 with condition 2e+16 (bound 3e+27), 244 weak columns in quad-double 5 passes to 4e-61 in 106 s, smallest singular value about 3e-44, residual of the whole system 2e-53, the last of 1 sweeps changed the step by 1e-21, at the cone the last coefficients are 1e-44, 3.7e-01 of that value
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_chain.py solve st/s10_D22_M89_J1320_a0.048.txt 22 97:2x50+78:1.6:auto:n1:0.2 105:2x50+78:1.6:auto:n1:0.2 --exact --it=20 --out=st/c10"
+	User time (seconds): 3599.13
+	System time (seconds): 24.49
+	Percent of CPU this job got: 379%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:55.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8065800
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 48
+	Minor (reclaiming a frame) page faults: 6994287
+	Voluntary context switches: 1685091
+	Involuntary context switches: 107991
+	Swaps: 0
+	File system inputs: 32576
+	File system outputs: 5040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0 D 22
+2026-12-27 22:21:19
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 4e-08, 2: 1e-08 with a shift of 128
+D 23 M 97 N 2x50+78 uend 1.6 u0 0.159 bend n1: Delta 3.3827580760126  start off by -7.2e-10    7 steps (1 LU), last 2e-20, residual 1e-24 (floor 2e-58)  tails N 9e-34 M 2e-13  cone 0.267 to 0.439  368 s, 7.2 GB  factors 42.4 s (LU 33.1), 3.49 GB and 0.13 of columns, 4 passes to 1e-31 in 50.0 s, small system 228 with condition 2e+16 (bound 4e+27), 228 weak columns in quad-double 5 passes to 7e-63 in 92 s, smallest singular value about 7e-44, residual of the whole system 1e-53, the last of 1 sweeps changed the step by 9e-21, at the cone the last coefficients are 1e-44, 1.7e-01 of that value
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 3e-08, 2: 8e-09 with a shift of 136
+D 23 M 105 N 2x50+78 uend 1.6 u0 0.159 bend n1: Delta 3.3827580755688  start off by +4.4e-10  change -4.4e-10  3 steps (1 LU), last 7e-20, residual 6e-27 (floor 2e-58)  tails N 1e-33 M 2e-14  cone 0.267 to 0.439  316 s, 8.4 GB  factors 52.4 s (LU 41.6), 4.09 GB and 0.15 of columns, 4 passes to 9e-31 in 51.9 s, small system 244 with condition 2e+16 (bound 4e+27), 244 weak columns in quad-double 5 passes to 3e-62 in 106 s, smallest singular value about 3e-44, residual of the whole system 1e-54, the last of 1 sweeps changed the step by 1e-20, at the cone the last coefficients are 3e-46, 8.8e-03 of that value
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_chain.py solve st/s10_D23_M89_J1140_a0.048.txt 23 97:2x50+78:1.6:auto:n1:0.2 105:2x50+78:1.6:auto:n1:0.2 --exact --it=20 --out=st/c10"
+	User time (seconds): 2533.44
+	System time (seconds): 16.40
+	Percent of CPU this job got: 370%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:27.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8204616
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5444755
+	Voluntary context switches: 1267578
+	Involuntary context switches: 76980
+	Swaps: 0
+	File system inputs: 7464
+	File system outputs: 5040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0 D 23
+2026-12-27 22:32:47
+states st/c10_D21_M105_N2x50+78_1.6_0.121_n1.npz,st/c10_D22_M105_N2x50+78_1.6_0.14_n1.npz,st/c10_D23_M105_N2x50+78_1.6_0.159_n1.npz
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 2e-08, 2: 2e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 2e-08, 2: 2e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 2e-08, 2: 9e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 2e-08, 2: 3e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 2e-08, 2: 1e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 2e-08, 2: 2e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 2e-08, 2: 1e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 3e-08, 2: 1e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 3e-08, 2: 3e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 3e-08, 2: 1e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 3e-08, 2: 3e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 3e-08, 2: 2e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 3e-08, 2: 7e-09 with a shift of 136

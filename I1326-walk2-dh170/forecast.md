@@ -53,3 +53,32 @@ Written 2026-12-27 18:13 UTC, before the run.
 ## Solution 11 at D 25 (finishing: 113:2x56+104) and then the return test
 - Series row 3.279531683 against ours 3.279531670: forecast from 26 to 30 is 3.27953106 (miss -6e-7 against ours).
 - Memory: a 112, c 104: 5.9 GB of factors, peak 9.5 to 16.5 GB (the 2x50+104 solve had 14.9 GB); time 15 min plus 12 min for the return test.
+
+Score, solution 9 at D 21 (18:25 to 18:39 UTC): period 3.4953975150669, forecast 3.49539584 (5 points): miss -1.68e-6 (forecast -1.7e-6); the series row says 3.495397514611, ours is +4.6e-10 from it.
+Steps: M 89 to 97 +1.8e-11, points -1.9e-11. Start -6.0e-7 off. Time 822 s of solves (13.8 min wall; forecast 15), peak 7.63 GB (`time -v`; forecast 8 to 10 GB, below it).
+The return test (back.sh) runs next, then solution 10 at D 20.2 in the same unit (w2b9).
+
+Score, solution 10 at D 20.2 (18:55 to 19:36 UTC): NOT SOLVED. First solve (M 105, 2x50+78) from the single D 21 state (period 3.6688373174) did 9 steps (9 LU), last step 1e+00,
+residual 2e+00, 2486 s, 8.4 GB; it ended at 3.6074 while the forecast was 3.8034 (the period at 22 is 3.5177, so it rises 0.15 per unit of D and the start was 0.135 away,
+3.5%). The step 21 to 20.2 is too long for a start with no second state to extrapolate from. Cause stated: one state, no extrapolation; the solve walked away from the forecast.
+Next: a step of half the length, D 20.6 (forecast below), then 20.2 from the two states 20.6 and 21 (extrapolated in ln(D - 3)). The three later solves of the failed run were skipped
+(the run stops at the first failed grid).
+
+## Solution 10 at D 20.6
+- Polynomial in ln(D - 3), 5 points 21 to 24.4889: see fc.py below; expected miss 5e-6 (one third of the 20.2 spread); memory as above (8.4 GB for the first solve,
+  peak of the run 8.2 GB resident by `time -v`); time of a converging run: 4 solves, 45 min.
+
+Change of plan, written 2026-12-27 19:38 UTC: D 20.6 would start 1.8% off in the period, D 20.8 starts 0.8% off. The failed run was 3.5% off. Use D 20.8 (D - 3 = 17.8, 0.989 of 18) first,
+then D 20.4 from the states of 21 and 20.8, then 20.2 from three states. Forecast of the period at 20.8: see the line below. A solve that fails again at 0.8% goes to D 20.9. Each failed
+solve costs about 35 min; I limit the run to --it=8.
+
+Solution 11 at D 25 (19:37 to 19:46 UTC): period 3.2795316698791, forecast (from 26 to 30) 3.27953106, miss -6.1e-7. Steps: M +1.7e-10, points -2.5e-10. Solve 576 s, 13.0 GB, peak 12.7 GB by `time -v`
+(forecast 9.5 to 16.5 GB, inside). The return test with log_inputs.py back TIMED OUT at 2 h (exit 124, 13.1 GB): its Newton stops at 1e-14, the floor here is 3e-12,
+so it ran 17 of its 20 iterations at 520 s each. I run it again with a stop at 1e-11, the stop of this solve's own `--tol=1e-11` (back11.py, queued as unit w2q1).
+
+Score, solution 10 at D 20.8 (21:46 to 22:04 UTC): NOT SOLVED again. First solve ended at 3.6729 against a forecast of 3.7013, last step 2e-1, residual 3e-1, 4 steps (4 LU), 1078 s, 8.4 GB.
+The start was 0.8% off in the period and the step in D 0.2: so the distance is not the cause. The one state start with no extrapolation does not converge at any step I tried (D 20.2 and D 20.8 both fail).
+Cause stated: no extrapolation. The series states of 10 at D 22 and 23 ARE in raw2 (`I1326-s1011low-mm5/walk10/states/s10_D22_M89_J1320_a0.048.txt`, `s10_D23_M89_J1140_a0.048.txt`),
+so the note's recipe can be followed: solve D 22 and D 23 at M 97 and 105 with 2x50+78, then D 20.2 from the three states 21, 22, 23 (solve10c.sh, unit w2s10c). Written 2026-12-27 22:05 UTC.
+Forecast for D 20.2 then: 3.80341 (5 points), expected miss 1e-5 (the three states give an extrapolation, not a polynomial of five points); the start's miss is the number to watch.
+The return test of 11 (back11.sh) follows in the same unit.

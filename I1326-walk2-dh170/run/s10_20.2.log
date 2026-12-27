@@ -1,0 +1,37 @@
+start 2026-12-27 18:55:27
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 3e-08, 2: 4e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 1e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 5e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 5e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 9e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 6e-10 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 3e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 1e-08, 2: 9e-09 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 1e-08, 2: 1e-08 with a shift of 136
+D 20.2 M 105 N 2x50+78 uend 1.6 u0 0.121 bend n1: Delta 3.6074093580569 NOT SOLVED  start off by +6.1e-02    9 steps (9 LU), last 1e+00, residual 2e+00 (floor 1e-58)  tails N 1e-33 M 8e-16  cone 0.367 to 0.653  2486 s, 8.4 GB  factors 53.6 s (LU 42.6), 4.09 GB and 0.15 of columns, 4 passes to 4e-31 in 51.4 s, small system 244 with condition 3e+16 (bound 4e+27), 244 weak columns in quad-double 5 passes to 7e-62 in 107 s, smallest singular value about 2e-42, residual of the whole system 3e-51, the last of 1 sweeps changed the step by 7e-23, at the cone the last coefficients are 2e-41, 1.1e+01 of that value
+Command exited with non-zero status 1
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_chain.py solve st/c10_D21_M113_N2x56+86_1.6_0.121_n1.npz 20.2 105:2x50+78:1.6:auto:n1:0.2 113:2x50+78:1.6:auto:n1:0.2 113:2x56+86:1.6:auto:n1:0.2 113:2x62+96:1.6:auto:n1:0.2 --exact --it=20 --out=st/c10"
+	User time (seconds): 10223.59
+	System time (seconds): 48.64
+	Percent of CPU this job got: 412%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 41:28.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8226576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 8234549
+	Voluntary context switches: 4047233
+	Involuntary context switches: 203254
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+end 2026-12-27 19:36:55
