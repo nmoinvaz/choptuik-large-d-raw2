@@ -46,3 +46,13 @@ ok   a smooth change: comes back within 1.8e-22 (residual of the whole system 1e
 ok   a random z: comes back within 1.6e-21 (residual of the whole system 1e-57, the last of 1 sweeps changed the step by 1e-20)
 back 8 D 17.6: exit 0
 06:00:16
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 9e-08, 2: 3e-08, 3: 3e-08 with a shift of 112
+  factors 21.8 s (LU 16.5), 2.09 GB and 0.10 of columns, 4 passes to 1e-32 in 34.3 s, small system 196 with condition 3e+16 (bound 5e+27)  166 s
+  the equations not solved for at the cuts leave 6.3e-24
+  the weakest direction: tangent times it is 4.3e-33, from a random right side 4e-33
+  Newton's step here 1.05e-23, dw -4.69e-28, of the right side 6.3e-24 it leaves 1.4e-84  residual of the whole system 6e-58, the last of 1 sweeps changed the step by 6e-34
+ok   the weakest direction: comes back within 2.8e-31 (residual of the whole system 3e-24, the last of 1 sweeps changed the step by 1e-31)
+ok   a smooth change: comes back within 1.1e-29 (residual of the whole system 1e-56, the last of 1 sweeps changed the step by 3e-28)
+ok   a random z: comes back within 1.3e-28 (residual of the whole system 8e-58, the last of 1 sweeps changed the step by 2e-28)
+solver 8 D 19: exit 0
+06:04:11

@@ -1,0 +1,17 @@
+solver 8 D 19: exit 0
+06:04:11
+x8_D17.6_M89_N3x36+64_1.3_0.098_n1.npz: four parts
+  at the cone the last coefficients are 6.0e-41, the weakest singular value 2e-40, the ratio 3.0e-01
+x8_D17.6_M97_N3x36+64_1.3_0.098_n1.npz: four parts
+  at the cone the last coefficients are 4.9e-39, the weakest singular value 8e-41, the ratio 6.1e+01
+x8_D17.6_M97_N3x39+71_1.3_0.098_n1.npz: four parts
+  at the cone the last coefficients are 2.6e-44, the weakest singular value 3e-41, the ratio 8.5e-04
+06:04:27
+  blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 9e-09, 2: 3e-08 with a shift of 128
+  factors 39.1 s (LU 31.6), 2.94 GB and 0.12 of columns, 4 passes to 2e-33 in 54.6 s, small system 228 with condition 3e+16 (bound 4e+27)  245 s
+D 18.3 M 97 2x42+76: 3.7415614794451, one step 6.9e-25 -> 3.7415614794451 (+0.0e+00), 1 steps 7e-25 -> 3.7415614794451 (+0.0e+00), residual 1e-25 -> 2.7e-49, floor 2e-58, last coefficients at the cone 3.4e-42, weakest value 2e-33, ratio 1.4e-09, 270 s
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 9e-08, 2: 3e-08, 3: 3e-08 with a shift of 112
+  factors 29.6 s (LU 16.6), 2.09 GB and 0.10 of columns, 4 passes to 1e-32 in 36.6 s, small system 196 with condition 3e+16 (bound 5e+27)  181 s
+D 19 M 81 3x40+68: 3.6183846284091, one step 1.1e-23 -> 3.6183846284091 (+0.0e+00), 1 steps 1e-23 -> 3.6183846284091 (+0.0e+00), residual 6e-24 -> 4.8e-49, floor 2e-58, last coefficients at the cone 2.9e-46, weakest value 2e-33, ratio 2.0e-13, 208 s
+steps: exit 0
+06:12:26

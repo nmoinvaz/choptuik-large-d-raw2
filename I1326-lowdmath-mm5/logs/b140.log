@@ -1,0 +1,22 @@
+9 at D 20: exit 0
+06:25:52
+  blocks, 1/condition (bound 1e-12): 0: 3e-12, 1: 2e-08, 2: 2e-08, 3: 2e-08 with a shift of 128
+  factors 11.7 s (LU 9.4), 3.04 GB and 0.14 of columns, 4 passes to 2e-30 in 22.3 s, small system 228 with condition 4e+16 (bound 4e+27)  98 s
+D 17.6 M 97 3x39+71: 3.8772956017725, one step 1.7e-10 -> 3.8772956018145 (+4.2e-11), 2 steps 2e-19 -> 3.8772956018145 (+4.2e-11), residual 5e-31 -> 7.0e-29, floor 2e-58, last coefficients at the cone 2.6e-44, weakest value 3e-41, ratio 8.0e-04, 123 s
+  blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 9e-09, 2: 3e-08 with a shift of 128
+  factors 12.4 s (LU 10.2), 2.94 GB and 0.12 of columns, 4 passes to 6e-32 in 19.4 s, small system 228 with condition 3e+16 (bound 4e+27)  90 s
+D 18.3 M 97 2x42+76: 3.7415614794451, one step 3.8e-18 -> 3.7415614794451 (+0.0e+00), 1 steps 4e-18 -> 3.7415614794451 (+0.0e+00), residual 1e-25 -> 7.2e-36, floor 2e-58, last coefficients at the cone 3.4e-42, weakest value 2e-33, ratio 1.4e-09, 103 s
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 9e-08, 2: 3e-08, 3: 3e-08 with a shift of 112
+  factors 7.7 s (LU 6.0), 2.09 GB and 0.10 of columns, 4 passes to 3e-31 in 15.2 s, small system 196 with condition 3e+16 (bound 5e+27)  68 s
+D 19 M 81 3x40+68: 3.6183846284091, one step 9.5e-19 -> 3.6183846284091 (+0.0e+00), 1 steps 9e-19 -> 3.6183846284091 (+0.0e+00), residual 6e-24 -> 2.6e-37, floor 2e-58, last coefficients at the cone 2.9e-46, weakest value 2e-33, ratio 2.0e-13, 78 s
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 6e-08, 2: 9e-08, 3: 7e-08, 4: 3e-09, 5: 3e-10 with a shift of 128
+  factors 18.7 s (LU 15.0), 4.58 GB and 0.20 of columns, 6 passes to 8e-29 in 42.9 s, small system 228 with condition 3e+16 (bound 1e+26)  191 s
+D 12.7 M 97 5x39+83: 4.9941913166301, one step 2.1e-14 -> 4.9941913166300 (-8.9e-15), 2 steps 4e-27 -> 4.9941913166300 (-8.9e-15), residual 1e-38 -> 3.4e-40, floor 1e-58, last coefficients at the cone 2.2e-43, weakest value 1e-36, ratio 2.2e-07, 237 s
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 5e-08, 2: 8e-08, 3: 4e-09, 4: 7e-11, 5: 6e-10 with a shift of 128
+  factors 22.6 s (LU 18.7), 4.79 GB and 0.20 of columns, 6 passes to 1e-30 in 45.1 s, small system 228 with condition 3e+16 (bound 4e+27)  185 s
+D 12.2 M 97 5x39+87: 5.2183909460172, one step 7.5e-15 -> 5.2183909460172 (+2.7e-15), 1 steps 7e-15 -> 5.2183909460172 (+2.7e-15), residual 2e-36 -> 9.0e-28, floor 1e-58, last coefficients at the cone 1.3e-43, weakest value 5e-36, ratio 2.5e-08, 214 s
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 6e-09, 2: 5e-11, 3: 4e-13 -> 8e-11 with a shift of 8, 4: 2e-10, 5: 6e-08 with a shift of 128
+  factors 9.0 s (LU 6.4), 1.83 GB and 0.14 of columns, 4 passes to 4e-29 in 26.7 s, small system 236 with condition 5e+16 (bound 2e+26)  110 s
+D 9.4 M 97 28+28+28+28+28+42: 6.4014674182060, one step 1.6e-15 -> 6.4014674182060 (+0.0e+00), 1 steps 2e-15 -> 6.4014674182060 (+0.0e+00), residual 6e-25 -> 3.3e-29, floor 5e-59, last coefficients at the cone 1.4e-31, weakest value 1e-31, ratio 1.0e+00, 119 s
+steps: exit 0
+06:40:27

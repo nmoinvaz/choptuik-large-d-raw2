@@ -89,3 +89,30 @@ FORECAST known vectors on 11's 82-point state: if they fail the state is no solu
 FORECAST 9 at D 20 from its series (M 81, then 89): closes in 4 to 8 min a solve on 2 threads; within the series' error at M 81
 2026-12-27 06:00 UTC RESULT one step on 11's 82-point state: +5.0e-8, then nothing: 3.2800606752764, 5.3e-4 above the series
 2026-12-27 06:00 UTC RESULT 8 at D 17.6: back from -3.9e-5 to all 13 digits, vectors within 1.6e-21: complete
+2026-12-27 06:06 UTC RESULT gam x 1.01, 6 at D 9.4 M 97: -1.02e-10. 8 at D 19: vectors within 1.3e-28: complete
+2026-12-27 06:10 UTC RESULT 9 at D 20 M 81: 3.6500954012779, start 1.5e-7 off, 251 s, 5.2 GB on 2 threads
+FORECAST its M 89 within 1e-7; 9 at D 21 the same way, 4 min a solve on 4 threads
+2026-12-27 06:12 UTC RESULT 7 at D 12.2: 5.2183909460172, M step +1.0e-8, in points +2.2e-12, start 1.9e-7 off, 1149 s, 10.2 GB on 4 threads. 8 at D 18.3: one step moves nothing, ratio 1.4e-9
+2026-12-27 06:13 UTC RESULT 9 at D 20 M 89: 3.6500954025955, step in M +1.3e-9
+FORECAST 9 at D 20 and 21, 3x44+78: step in points below 1e-7, 4 min each
+2026-12-27 06:17 UTC RESULT 9 at D 20, 3x44+78: 3.6501087670525, +1.3e-5 from 3x40+70 (which is 1.4e-7 from the series): forecast WRONG. Residual 2e-21, one factoring
+FORECAST one step with new factors: if it comes back to 3.6500954 the stop rule is at fault (old factors stop short), if not the grid is. I expect the grid, as with 10 on 3x44+68
+RESULT 9 at D 21 M 81: 3.4953969107293, 6.0e-7 below the series 3.495397514611, whose error is 2.9e-7: OUTSIDE
+2026-12-27 06:20 UTC RESULT new factors on 9 at D 20, 3x44+78: -1.4e-11: not the stop rule. D 21, 3x44+78: +4.2e-5
+CAUSE FOUND: log_colloc.cheb caches its tables by N alone; the double-double grid, built first, makes them with 50 digits (points off by 1.5e-51, d/dU by 7.2e-47), and the quad-double grid takes those. 1.3e-5 times the weakest value 2e-46 is 3e-51. My 'tables' check builds its grid alone and did not see it; the review found 5e-50 and called it harmless at solution 6
+FORECAST with cheb always at 80 digits: 9 at D 20, 3x44+78 comes back to 3.65009540 within 1e-7; 11 at D 25, 2x50+82 to 3.2795317 within 1e-6
+2026-12-27 06:27 UTC RESULT with the mended tables 9 at D 20, M 89: 3x44+78 3.6500955489007, 3x40+70 3.6500955489000 (7.2e-13 apart, before 1.3e-5), +2.3e-9 from the series 3.650095546557 (error 2.1e-7): CAUSE CONFIRMED there
+FORECAST one step with mended tables: 8 at D 17.6, 18.3, 19 below 1e-9 (weakest of the small system 3e-41 to 5e-42 times 1e-50 relative), 7 and 6 below 1e-14
+RESULT tables check in a solve's order: ok 6.7e-76; --mutate=cache FAIL 2.7e-50 exit 1; --mutate=entry FAIL exit 1. Before, the reference took the same cached tables: a self-comparison (differences of exactly 0)
+2026-12-27 06:32 UTC RESULT 11 at D 25, 2x50+82, M 105, mended tables: 3.27953167032, -1.3e-8 from the series 3.279531683471 (before: 5.3e-4)
+RESULT one step with mended tables: 8 at D 17.6 +4.2e-11 (stated error 5.8e-10), D 18.3 0, D 19 0
+FORECAST 9 at D 19: M 89 to 97 below 1e-9, 3x40+70 to 3x44+78 below 1e-9, within 4.5e-7 of the series; 10 at D 21: M 105 to 113 below 1e-7, 2x50+78 to 2x56+86 below 1e-9, within 1e-7 of 3.668837312; 11: 94 and 104 points below 1e-9, M 113 below 1e-7
+2026-12-27 06:40 UTC RESULT one step with mended tables: 7 at D 12.7 -8.9e-15, D 12.2 +2.7e-15, 6 at D 9.4 0. 9 at D 19 M 89 3x40+70: 3.8255439938033, +2.8e-8 from the old, +1.2e-8 from the series
+2026-12-27 06:43 UTC RESULT 9 at D 19: M 97 -8.9e-11, 3x44+78 -5.6e-12: 3.8255439937086 (+1.2e-8 from the series). 11 at D 25 with 94 points -4.1e-10: 3.2795316699102 (it went to 3.2092 with the old tables)
+2026-12-27 06:50 UTC RESULT 10 at D 21, mended tables, 2x50+78: M 105 3.6688373290822 (+3.4e-9 from the old), M 113 3.6688373176997 (-1.14e-8)
+2026-12-27 06:50 UTC 11 with 94 points repeated with new factors at steps of 3e-14 to 1e-13: rounding (1e-58 over 4e-46), above --tol=1e-14. Stopped, run again with --tol=1e-12 (the bound of AGENTS.md for a step at the floor)
+2026-12-27 06:55 UTC RESULT 10 at D 21 M 113: 2x56+86 3.6688373173936, -3.1e-10 from 2x50+78, +5.1e-9 from the series
+2026-12-27 06:58 UTC RESULT 11 at D 25 with 104 points, M 105: 3.2795316699576, +4.7e-11 from 94 points: both steps in points below 1e-9
+2026-12-27 07:04 UTC 11 with 104 points: new factors give steps of 1.5e-12 and 2.3e-12 in turn with the period at 3.279531669958 to 1e-13: rounding over the weakest value is above --tol=1e-12, so the solve would run its 20 steps (56 min). Stopped; the same solves again with --tol=1e-11. The bar (steps of the period below 1e-6) does not change
+2026-12-27 07:14 UTC RESULT 10 at D 21 M 113 2x56+86: back from 1e-5 off, change 0, three vectors within 1.3e-19 to 3.2e-18, residual 5.6e-27. 11 at D 25, 2x50+104: M 105 3.2795316699576, M 113 3.2795316701314 (+1.7e-10), -1.33e-8 from the series, whose own step in M is -4.1e-7; weakest value there 1.1e-52, ratio 44
+2026-12-27 07:22 UTC RESULT 9 at D 19 M 97 3x44+78: back from 1e-5 off, change 0, three vectors within 2.0e-18 to 8.6e-17, residual 5.9e-21. Last run; nothing of mine runs on the Mac mini or dh370

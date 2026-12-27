@@ -1,0 +1,32 @@
+07:05:19
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 3e-10 with a shift of 136
+  it 1: step 3.12e-10  dw -2.77e-11  damping 1  Delta 3.2795316699576  187.3 s  factors 33.4 s (LU 28.9), 5.80 GB and 0.17 of columns, 5 passes to 5e-34 in 31.6 s, small system 244 with condition 4e+16 (bound 4e+27), 244 weak columns in quad-double 6 passes to 3e-62 in 77 s, smallest singular value about 1e-52, residual of the whole system 8e-44, the last of 1 sweeps changed the step by 2e-13
+  it 2: step 1.37e-12  dw +1.74e-16  damping 1  Delta 3.2795316699576  21.1 s  old factors
+D 25 M 105 N 2x50+104 uend 1.6 u0 0.177 bend n1: Delta 3.2795316699576  start off by -4.7e-11    2 steps (1 LU), last 1e-12, residual 1e-21 (floor 3e-58)  tails N 2e-33 M 3e-13  cone 0.242 to 0.390  241 s, 11.8 GB  factors 33.4 s (LU 28.9), 5.80 GB and 0.17 of columns, 5 passes to 5e-34 in 31.6 s, small system 244 with condition 4e+16 (bound 4e+27), 244 weak columns in quad-double 6 passes to 3e-62 in 77 s, smallest singular value about 1e-52, residual of the whole system 8e-44, the last of 1 sweeps changed the step by 2e-13, at the cone the last coefficients are 4e-52, 3.0e+00 of that value
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 4e-08, 2: 1e-09 with a shift of 144
+  it 1: step 3.08e-09  dw -1.01e-10  damping 1  Delta 3.2795316701311  202.5 s  factors 39.9 s (LU 34.6), 6.71 GB and 0.19 of columns, 4 passes to 5e-31 in 37.6 s, small system 260 with condition 3e+16 (bound 4e+27), 260 weak columns in quad-double 5 passes to 8e-62 in 77 s, smallest singular value about 1e-52, residual of the whole system 7e-54, the last of 1 sweeps changed the step by 3e-13
+  it 2: step 4.75e-12  dw -1.68e-13  damping 1  Delta 3.2795316701314  20.3 s  old factors
+D 25 M 113 N 2x50+104 uend 1.6 u0 0.177 bend n1: Delta 3.2795316701314  start off by -1.7e-10  change +1.7e-10  2 steps (1 LU), last 5e-12, residual 4e-19 (floor 3e-58)  tails N 2e-33 M 3e-14  cone 0.242 to 0.390  253 s, 14.9 GB  factors 39.9 s (LU 34.6), 6.71 GB and 0.19 of columns, 4 passes to 5e-31 in 37.6 s, small system 260 with condition 3e+16 (bound 4e+27), 260 weak columns in quad-double 5 passes to 8e-62 in 77 s, smallest singular value about 1e-52, residual of the whole system 7e-54, the last of 1 sweeps changed the step by 3e-13, at the cone the last coefficients are 5e-51, 4.4e+01 of that value
+11 at D 25, steps: exit 0
+07:13:37
+  blocks, 1/condition (bound 1e-12): 0: 3e-11, 1: 6e-08, 2: 6e-09, 3: 1e-08 with a shift of 128
+  it 1: step 2.51e-04  dw -6.26e-06  damping 1  Delta 3.8255203134926  113.1 s  factors 14.4 s (LU 11.7), 3.75 GB and 0.15 of columns, 5 passes to 1e-34 in 22.5 s, small system 228 with condition 4e+16 (bound 4e+27), 228 weak columns in quad-double 6 passes to 1e-64 in 46 s, smallest singular value about 5e-43, residual of the whole system 3e-55, the last of 1 sweeps changed the step by 3e-20
+  it 2: step 3.25e-06  dw +7.88e-08  damping 1  Delta 3.8255201298516  12.5 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 3e-11, 1: 6e-08, 2: 6e-09, 3: 1e-08 with a shift of 128
+  it 3: step 2.69e-04  dw -1.02e-05  damping 1  Delta 3.8255439203457  122.3 s  factors 14.6 s (LU 11.9), 3.75 GB and 0.15 of columns, 4 passes to 5e-30 in 21.6 s, small system 228 with condition 3e+16 (bound 2e+27), 228 weak columns in quad-double 5 passes to 7e-61 in 45 s, smallest singular value about 3e-46, residual of the whole system 2e-51, the last of 1 sweeps changed the step by 1e-18
+  it 4: step 3.19e-06  dw -1.14e-07  damping 1  Delta 3.8255441863373  11.8 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 3e-11, 1: 6e-08, 2: 6e-09, 3: 9e-09 with a shift of 128
+  it 5: step 3.11e-06  dw +8.27e-08  damping 1  Delta 3.8255439937460  122.4 s  factors 14.3 s (LU 11.7), 3.75 GB and 0.15 of columns, 4 passes to 3e-29 in 21.7 s, small system 228 with condition 2e+16 (bound 4e+26), 228 weak columns in quad-double 6 passes to 1e-66 in 47 s, smallest singular value about 3e-46, residual of the whole system 1e-53, the last of 1 sweeps changed the step by 3e-18
+  it 6: step 1.12e-09  dw +1.63e-11  damping 1  Delta 3.8255439937082  11.9 s  old factors
+  it 7: step 9.28e-12  dw -1.62e-13  damping 1  Delta 3.8255439937086  11.8 s  old factors
+  it 8: step 8.67e-15  dw +7.09e-17  damping 1  Delta 3.8255439937086  11.9 s  old factors
+  it 9: step 5.14e-17  dw -1.76e-19  damping 1  Delta 3.8255439937086  11.8 s  old factors
+ok   D 19 M 97 3x44+78: from -3.8e-05 off back to 3.8255439937086, +0.0e+00 from the stored 3.8255439937086, last step 5e-17, residual 5.9e-21, floor 1.9e-58
+  the equations not solved for at the cuts leave 5.9e-21
+  the weakest direction: tangent times it is 8.5e-45, from a random right side 8e-45
+  Newton's step here 1.42e-17, dw -1.08e-18, of the right side 5.9e-21 it leaves 1.0e-77  residual of the whole system 3e-53, the last of 1 sweeps changed the step by 6e-19
+ok   the weakest direction: comes back within 2.0e-18 (residual of the whole system 1e-12, the last of 1 sweeps changed the step by 8e-19)
+ok   a smooth change: comes back within 3.5e-17 (residual of the whole system 6e-57, the last of 1 sweeps changed the step by 5e-17)
+ok   a random z: comes back within 8.6e-17 (residual of the whole system 5e-57, the last of 1 sweeps changed the step by 1e-15)
+back 9: exit 0
+07:22:00
