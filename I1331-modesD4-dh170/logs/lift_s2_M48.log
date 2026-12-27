@@ -1,0 +1,30 @@
+== states/s2_d4p13_M48.rts --scan=0.7,0.8,2 23:22:59
+modes: D 4.1312500000000085 M 48 mu 0.2018014486564170 Delta 7.42431744288493077105141824
+  plans: order 60 at 1e-38, 24 steps; the coarser, order 50 at 1e-34, 29 steps
+  scan 0.7 ln|det| 363.176473365 sign +
+  scan 0.8 ln|det| 484.789820403 sign +
+  2 values, 121.5 s, ratio to a coarser plan within 0.0e0 of 1
+rc 0
+bey/v_s2_M48_e1.bin: 5 of 5 vectors, M 32 to 48
+lift e1 rc 0
+== states/s2_d4p13_M48.rts --vectors=bey/v_s2_M48_e1.bin --refine=2 --out=bey/r_s2_M48_e1.bin 23:25:01
+modes: D 4.1312500000000085 M 48 mu 0.2018014486564170 Delta 7.42431744288493077105141824
+  vector 0: rate 0.6552827912903822 -0.0000000000000000i, lambda 1.109129085052559 -0.000000000000000i, 1/lambda 0.901608310048611, last step 9.2e-14, |M v| / |M| |v| 5.3e-17; 401 s
+    by segment: 8.4e-18 8.1e-18 8.1e-18 4.8e-18 5.2e-18 5.5e-18 6.7e-18 1.2e-17 5.3e-17
+  vector 1: rate 1.0358535763155337 -0.0000000000000000i, lambda 1.753281704658938 -0.000000000000000i, 1/lambda 0.570359000121163, last step 1.6e-13, |M v| / |M| |v| 4.3e-17; 396 s
+    by segment: 3.6e-17 1.6e-17 1.8e-17 1.6e-17 1.2e-17 1.9e-17 2.9e-17 2.4e-17 4.3e-17
+  vector 2: rate 1.6845354583804295 +0.0000000000000000i, lambda 2.851238116619683 +0.000000000000000i, 1/lambda 0.350724828687953, last step 2.6e-13, |M v| / |M| |v| 3.9e-17; 393 s
+    by segment: 3.3e-17 2.3e-17 3.9e-17 2.3e-17 1.3e-17 9.1e-18 1.4e-17 2.9e-17 1.6e-18
+  vector 3: rate -0.0611131113898691 +0.1470321853313063i, lambda -0.103439812889155 +0.248866100800019i, 1/lambda -9.667457549170029, last step 1.8e-1, |M v| / |M| |v| 5.4e-3; 389 s
+    by segment: 1.2e-3 1.3e-3 1.3e-3 1.3e-3 1.2e-3 9.6e-4 1.3e-3 2.1e-3 5.4e-3
+  vector 4: rate 0.3038633681226434 +0.5000000000000157i, lambda 0.514317946307104 +0.846298040933211i, 1/lambda 1.944322587185963, last step 3.0e-13, |M v| / |M| |v| 7.2e-17; 383 s
+    by segment: 7.2e-17 5.0e-17 3.6e-17 3.1e-17 1.8e-17 1.6e-17 1.8e-17 1.3e-17 6.5e-17
+rc 0
+bey/v_s2_M48_g.bin: 1 of 1 vectors, M 32 to 48
+lift g rc 0
+== states/s2_d4p13_M48.rts --vectors=bey/v_s2_M48_g.bin --refine=2 --out=bey/r_s2_M48_g.bin 23:57:44
+modes: D 4.1312500000000085 M 48 mu 0.2018014486564170 Delta 7.42431744288493077105141824
+  vector 0: rate 0.2018014486564242 +0.0000000000000000i, lambda 0.341568341310821 +0.000000000000000i, 1/lambda 2.927671798160060, last step 2.8e-14, |M v| / |M| |v| 3.9e-17; 207 s
+    by segment: 6.2e-18 7.7e-18 7.5e-18 7.0e-18 7.9e-18 6.3e-18 3.1e-18 3.7e-18 3.9e-17
+rc 0
+lift done Sun Dec 27 12:01:12 AM UTC 2026
