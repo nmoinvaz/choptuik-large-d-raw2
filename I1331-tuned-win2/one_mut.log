@@ -1,8 +1,48 @@
-floor.npz
-        t    floor X, Pt 32 in from end  2m/r end    end r
-    0.550  1.5e-06    1.17e-03      647  0.00e+00  0.14131 FAIL
-    0.590  1.5e-06    9.97e-04     1039  0.00e+00  0.05862 FAIL
-    0.597  3.0e-06    1.31e-03     1238  0.00e+00  0.03683 FAIL
-    0.602  8.5e-06    1.42e-03     1180  0.00e+00  0.02960 FAIL
-    0.606  3.6e-05    2.39e-03     1402  0.00e+00  0.01883 FAIL
-5 times missed (mutated: shift)
+PASS regrid test, K = 512: 2 half periods within 0.1 % of solution 1's [2.389076, 2.388839], d1 <= 0.001
+PASS regrid test, K = 1024: 2 half periods within 0.1 % of solution 1's [2.389161, 2.389096], d1 <= 0.0003
+PASS free solution 1, K = 512: first full echo [2.389078] within 1 % of 2.389189
+PASS free solution 1, K = 512: largest 2m/r [0.0545] under 0.4
+PASS free solution 1, K = 1024: first full echo [2.389162] within 1 % of 2.389189
+PASS free solution 1, K = 1024: largest 2m/r [0.0545] under 0.4
+PASS free solution 2, K = 512: first full echo [2.918662] within 1 % of 2.902559
+PASS free solution 2, K = 512: largest 2m/r [0.0777] under 0.4
+PASS free solution 2, K = 1024: first full echo [2.90666] within 1 % of 2.902559
+PASS free solution 2, K = 1024: largest 2m/r [0.0773] under 0.4
+PASS a shallow crossing that goes on to a deep one is a black hole: [('-0.2', '1.05', 'bh', '29')]
+PASS with the change switched off the same runs are undecided: ['undecided']
+PASS with the change switched off the planted race's four runs are undecided: ['undecided', 'undecided', 'undecided', 'undecided']
+PASS with it they halt at the end with under 0.5 deep: ['no deep collapse', 'no deep collapse', 'no deep collapse', 'no deep collapse']
+PASS planted race (end from r = 1.075): not a threshold: 15 changes of label among the runs farther than 1e-13 from p* (at distances 5.9e-13 to 1.1e-05), 2 closer, at 0.0e+00, 4.8e-14; the smallest scale falls towards p* by 1 (bh), 1 (no deep collapse)
+PASS a planted race was run
+PASS solution 1, K = 512, pair a, E = 1e-3: 5 of 5 full echoes within 1 % of 2.389189
+PASS solution 1, K = 512, pair a, E = 1e-3: one echo per factor 170.1 in |p - p*| (177.3 +- 20 %)
+PASS solution 1, K = 512, pair a, E = 1e-3: p off by 1e-3 (off+), periods [2.388393, 2.389386, 2.350146, 1.918699]: no two echoes within 1 % of 2.389189
+PASS solution 1, K = 512, pair a, E = 1e-3: p off by 1e-3 (off-), periods [2.389386, 2.395361, 2.427979]: no two echoes within 1 % of 2.389189
+PASS solution 1, K = 512, pair a, E = 1e-3: 0 undecided runs
+PASS solution 1, K = 512, pair a, E = 1e-3: 0 dispersals judged against a peak of M next to the end
+PASS solution 1, K = 512, pair a, E = 1e-3: 134 labels (0 halted) agree with the stored 2m/r (0 do not); 0 labels changed from the first test; 0 labels changed from the test before this
+PASS solution 1, K = 512, pair a, E = 1e-3: threshold: 1 change of label among the runs farther than 1e-13 from p*, none closer; the smallest scale falls towards p* by 243 (bh), 53 (no deep collapse)
+PASS solution 1, K = 1024, pair a, E = 1e-3: 5 of 5 full echoes within 1 % of 2.389189
+PASS solution 1, K = 1024, pair a, E = 1e-3: one echo per factor 173.2 in |p - p*| (177.3 +- 20 %)
+PASS solution 1, K = 1024, pair a, E = 1e-3: p off by 1e-3 (off+), periods [2.388516, 2.389488, 2.350198, 1.918747]: no two echoes within 1 % of 2.389189
+PASS solution 1, K = 1024, pair a, E = 1e-3: p off by 1e-3 (off-), periods [2.389508, 2.395466, 2.428005]: no two echoes within 1 % of 2.389189
+PASS solution 1, K = 1024, pair a, E = 1e-3: 0 undecided runs
+PASS solution 1, K = 1024, pair a, E = 1e-3: 0 dispersals judged against a peak of M next to the end
+PASS solution 1, K = 1024, pair a, E = 1e-3: 134 labels (0 halted) agree with the stored 2m/r (0 do not)
+PASS solution 1, K = 1024, pair a, E = 1e-3: threshold: 1 change of label among the runs farther than 1e-13 from p*, 2 closer, at 1.1e-15, 1.1e-15; the smallest scale falls towards p* by 75.4 (bh), 61.7 (no deep collapse)
+PASS solution 2, K = 1024, pair a, E = 1e-5: first full echo [2.89547] within 2 % of 2.902559
+FAIL solution 2, K = 1024, pair a, E = 1e-5: after leaving solution 2 (zero 6), two full echoes within 1 % of 2.389189 with the distance to solution 1 under 0.02: []
+FAIL solution 2, K = 1024, pair a, E = 1e-5: p off by 1e-3 (off+), periods []: no two echoes within 1 % of 2.389189
+FAIL solution 2, K = 1024, pair a, E = 1e-5: p off by 1e-3 (off-), periods []: no two echoes within 1 % of 2.389189
+PASS solution 2, K = 1024, pair a, E = 1e-5: 0 undecided runs
+PASS solution 2, K = 1024, pair a, E = 1e-5: 0 dispersals judged against a peak of M next to the end
+PASS solution 2, K = 1024, pair a, E = 1e-5: 94 labels (52 halted) agree with the stored 2m/r (0 do not)
+FAIL solution 2, K = 1024, pair a, E = 1e-5: not a threshold: 5 changes of label among the runs farther than 1e-13 from p* (at distances 0.0e+00 to 8.2e-10), none closer; the smallest scale falls towards p* by 2.96 (bh), 1.39 (no deep collapse)
+FAIL A1: 6 changes of label among the 84 runs that ended (0 did not), p* = 0.00018740485757406152 +- 3.4e-12
+FAIL A2: p* is 4.29e-06 from step 0.15's (at most 1.4e-06)
+FAIL A3: smallest s 1.29e-03 (bh), 1.01e-02 (no deep collapse), under 4.1e-05
+     A lo: first echo [2.895446] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: none
+     A hi: first echo [2.895446] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: none
+FAIL A4: both runs next to p* go from solution 2's echo to two periods of solution 1's
+RESULT: not decided, step 0.15 is not converged
+5 conditions missed or batches absent (mutated: ab)

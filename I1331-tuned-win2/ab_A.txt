@@ -1,0 +1,7 @@
+FAIL A1: 5 changes of label among the 84 runs that ended (0 did not), p* = 0.00018740485757406152 +- 3.4e-12
+PASS A2: p* is 8.81e-08 from step 0.15's (at most 1.4e-06)
+PASS A3: smallest s 1.29e-06 (bh), 1.01e-05 (no deep collapse), under 4.1e-05
+     A lo: first echo [2.895446] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: 2.3795 from zero 6, 2.3910 from zero 7
+     A hi: first echo [2.895446] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: 2.3794 from zero 6, 2.3895 from zero 7
+PASS A4: both runs next to p* go from solution 2's echo to two periods of solution 1's
+RESULT: not decided, step 0.15 is not converged

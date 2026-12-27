@@ -1,0 +1,16 @@
+PASS A1: 1 changes of label among the 182 runs that ended (0 did not), p* = 0.00018749296588274633 +- 9.7e-14
+PASS A2: p* is 0.00e+00 from step 0.15's (at most 1.4e-06)
+PASS A3: smallest s 2.40e-07 (bh), 2.07e-06 (no deep collapse), under 4.1e-05
+     A lo: first echo [2.895445] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: 2.3795 from zero 6, 2.3907 from zero 7, 2.3888 from zero 8
+     A hi: first echo [2.895445] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: 2.3795 from zero 6, 2.3906 from zero 7, 2.3882 from zero 8
+PASS A4: both runs next to p* go from solution 2's echo to two periods of solution 1's
+RESULT: A passes; B not graded
+{'A': []}
+FAIL A1: 2 changes of label among the 182 runs that ended (0 did not), p* = 0.00018749296588274633 +- 9.7e-14
+FAIL A2: p* is 4.20e-06 from step 0.15's (at most 1.4e-06)
+FAIL A3: smallest s 2.40e-04 (bh), 2.07e-03 (no deep collapse), under 4.1e-05
+     A lo: first echo [2.895445] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: none
+     A hi: first echo [2.895445] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: none
+FAIL A4: both runs next to p* go from solution 2's echo to two periods of solution 1's
+RESULT: not decided, step 0.15 is not converged
+{'A': [1, 2, 3, 4]}

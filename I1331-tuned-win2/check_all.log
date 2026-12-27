@@ -47,8 +47,15 @@ FAIL step 0.15, solution 2: deep 2m/r from 0.0771 to 0.5042 across them, largest
 PASS step 0.15, solution 2: first full echo [2.895445] within 2 % of 2.902559, then two within 1 % of 2.389189 with the distance to solution 1 under 0.02: [(2.379457, 2.388773)]
      the test for having left solution 2 (distance to it over 0.1) is first met at zero None; distances to it: 0.000 0.001 0.006 0.092 0.091 0.095 0.092 0.093 0.091 0.091
      not the ruling, the 04:34 wording: the label rule says threshold (step 0.3: not a threshold); changes: 1, within 1.4e-06 of 0.00018611; s fails; 2m/r fails
+FAIL A1: 5 changes of label among the 84 runs that ended (0 did not), p* = 0.00018740485757406152 +- 3.4e-12
+PASS A2: p* is 8.81e-08 from step 0.15's (at most 1.4e-06)
+PASS A3: smallest s 1.29e-06 (bh), 1.01e-05 (no deep collapse), under 4.1e-05
+     A lo: first echo [2.895446] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: 2.3795 from zero 6, 2.3910 from zero 7
+     A hi: first echo [2.895446] with distance to solution 2 up to 0.0061; later periods within 1 % at distance to solution 1 <= 0.01: 2.3794 from zero 6, 2.3895 from zero 7
+PASS A4: both runs next to p* go from solution 2's echo to two periods of solution 1's
+RESULT: not decided, step 0.15 is not converged
 FAIL solution 2, K = 512, pair a: no bisection, the end p = 0.0 is undecided (halt, t = 0.637983)
 FAIL solution 2, pair a, E = 1e-3 on two grids: []
 PASS solution 2, E = 1e-5: a bisection was made
 FAIL solution 2, E = 0: a bisection was made
-9 bars missed
+10 bars missed

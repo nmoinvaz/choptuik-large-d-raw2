@@ -17,6 +17,9 @@ Code: `solver/matter/near_tuned.py` (branch wip/i1331-tuned), note: notes/NEAR_S
   p = 0.000186919 and 0.0001875.
 - `bis/s1_K512_a_cfl0.15`, `bis/s2_K1024_a_E1e-5_cfl0.15`: the same two at time step 0.15 (`control15.sh`,
   `step15.sh`).
+- `bis/s2_K1024_a_E1e-5_cfl0.1`: the last run, at time step 0.1, graded by conditions fixed before it (`ab.sh`;
+  `ab_A.txt`, `changes_A.txt`, `ab_run.log`). The run on h = 1/2048 that was to follow was not made; `timing/` holds
+  three runs that timed it, one of them on h = 1/2048.
 - `x0pick/`: the end started nearer than 1.15, against the run from 1.15 (`x0pick.sh`, `cmp.sh`).
 - `mend/`: the mended ends, the floor runs and the runs at other steps (`mend.sh`; `near_tuned.py mend`; `grades*.txt`,
   `bins*.txt`).

@@ -350,3 +350,6 @@ distance to solution 1 under 0.02; a threshold.
 - 05:21 UTC. Scored: 13 more runs took 2 min (said 10): all disperse, 2m/r .077 to .18, s falls to 1.9e-4; the rule then reads threshold (13.5 on this side). Mostly as forecast, but the 13.5-fold fall was not expected.
 - 05:21 UTC. Deeper bisection at step .15 to 1e-12. Time: 40 min. Result: two or more echoes within 1 % of 2.389189 with distance to solution 1 under 0.02 in the bh run next to p*.
 - 05:46 UTC. Scored: deeper bisection took 25 min (said 40): p* = 0.000187492966, periods 2.379, 2.391, 2.389 with distance to solution 1 at most 0.001. As forecast.
+- 05:50 UTC. Scored: the step test ended not decided; the result at step .3 did not survive the smaller step, which was not foreseen.
+- 06:01 UTC. A (step .1) and B (h = 1/2048), one script. Time: A 50 min, B 1.7 h, 2.6 h in all. Result: A passes (p* within 1.4e-6, both runs to solution 1); B passes too, with p* lower by 1e-5 to 1e-4.
+- 06:31 UTC. Scored: A took 29 min (said 50) and fails condition 1: two round-0 runs 5e-6 and 8e-6 above p* are black holes from next to the end. p* is 8.8e-8 from step .15, s and both paths pass. B not run. Not as forecast.
