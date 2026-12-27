@@ -1,0 +1,14 @@
+FAIL random 3 6 8.44121478034653 7.581033249042561
+FAIL random 5 9 12.712028575863828 11.265275410607355
+FAIL random 8 12 11.699073513734357 10.039479819301897
+FAIL random 11 16 16.45345267280314 14.020212722354652
+FAIL random 14 40 18.031333305913137 17.019664739492583
+FAIL random 20 61 19.307214336600392 18.564627885735646
+FAIL random complex matrix polynomials, true max / bound at most 1: largest ratio 1.1736
+FAIL planted d 5 N 9: true max 4.3718 between nodes (node max 3.0000, ratio 1.4573); bound 3.0000: factor 1.5557
+FAIL planted d 11 N 16: true max 5.0789 between nodes (node max 3.0000, ratio 1.6930); bound 3.0000: factor 2.1214
+FAIL planted d 14 N 40: true max 3.4894 between nodes (node max 3.0000, ratio 1.1631); bound 3.0000: factor 1.1728
+FAIL planted d 20 N 61: true max 3.4280 between nodes (node max 3.0000, ratio 1.1427); bound 3.0000: factor 1.1490
+FAIL planted d 60 N 61: true max 10.7388 between nodes (node max 3.0000, ratio 3.5796); bound 3.0000: factor 38.8381
+ok   the whole inequality (cut at degree 8, ellipse) holds on a pole at 1.6: true 3.7435 <= 4.5919
+exit 1

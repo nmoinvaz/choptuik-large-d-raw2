@@ -1,0 +1,7 @@
+FAIL a_dag: mine 132803389.8 float of blk_full3 89002035.29 (+4.9e-01)
+FAIL bN: mine 0.5525509993 float of blk_full3 0.5447284043 (+1.4e-02)
+FAIL c: mine 0.06962162713 float of blk_full3 0.07069961863 (-1.5e-02)
+ok   dN: mine 0.354891979 float of blk_full3 0.3523992001 (+7.1e-03)
+ok   a: mine 3.6e-07, blk_full3 2.13e-07 (rounding of the float product, below 1e-6 in both)
+exit 1
+rc 1
