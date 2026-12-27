@@ -1,0 +1,6 @@
+s1_K512_a: p* -0.009061437582616415 +- 1.1e-15, 13 shared zeros, T* 0.7467416690
+  half-echo periods 2.38889 2.39238 2.38934 2.38930 2.38900 2.38899 2.38911 2.38911 2.38893 2.38912 2.38917
+  full-echo periods 2.39068 2.38928 2.38901 2.38909 2.38905
+  departure: -ln(T* - t) = c + 0.4651 ln(1/|p - p*|), 88 runs, rms 0.094
+  off by +1.0e-03: disperse, 6 zeros, 3 shared, periods 2.3844
+  off by -1.0e-03: bh, 5 zeros, 3 shared, periods 2.3968

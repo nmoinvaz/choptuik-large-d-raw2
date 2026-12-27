@@ -4,11 +4,12 @@ cd /d/choptuik-1331control-out/tuned
 NB=D:/choptuik-1331control-venv/Scripts/python.exe
 PY=C:/Users/nathan/Source/venv-forms-rate/Scripts/python.exe
 S=D:/choptuik-1331control/solver/matter/near_tuned.py
-D=bis/s$1_K$2_$3
+D=bis/s$1_K$2_$3$4
 P=$($PY -c "import json,sys; b=json.load(open(sys.argv[1])); m=(b['lo']+b['hi'])/2; print(repr(m+1e-3), repr(m-1e-3))" $D/bisect.json)
-set -- $1 $2 $3 $P
-timeout 1800 $NB $S run --data=st/s$1_K$2.npz --p=$4 --pair=$3 --zeros=40 --out=$D/off_plus.npz > $D/off_plus.log 2>&1 &
-timeout 1800 $NB $S run --data=st/s$1_K$2.npz --p=$5 --pair=$3 --zeros=40 --out=$D/off_minus.npz > $D/off_minus.log 2>&1 &
+E=$($PY -c "import json,sys; print(json.load(open(sys.argv[1]))['settings']['E'])" $D/bisect.json)
+set -- $1 $2 $3 $P $E
+timeout 1800 $NB $S run --data=st/s$1_K$2.npz --p=$4 --E=$6 --pair=$3 --zeros=40 --out=$D/off_plus.npz > $D/off_plus.log 2>&1 &
+timeout 1800 $NB $S run --data=st/s$1_K$2.npz --p=$5 --E=$6 --pair=$3 --zeros=40 --out=$D/off_minus.npz > $D/off_minus.log 2>&1 &
 wait
 timeout 900 $PY $S analyze $D $D/off_plus.npz $D/off_minus.npz > $D/analysis.log 2>&1
 cat $D/analysis.log
