@@ -9,3 +9,6 @@ Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1326
 
 D 9.1, 8.8, 8.5 and 8.25 are solved. D 8 is not: two layouts of its points give 7.92799 and 7.92796 with either set of
 tables. The layout with 44 points at the cone stalls at D 8.8.
+
+- `end/`: the last runs of solution 6. `back6.log` has the return tests at D 9.4 and 8.5 (both pass), `st6.log` five steps at D 8 on the first layout, `lay8.log` D 8 on a second layout of more points
+  (7.9279538935746, 1.5e-6 from the first), `r6.jsonl`, `l8.jsonl` every solve and `r6_points.jsonl` the finished points.
