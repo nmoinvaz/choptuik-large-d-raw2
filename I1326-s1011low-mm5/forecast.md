@@ -49,3 +49,6 @@ Scored so far (J of the value, seconds): 10 D 25/24/23/22 = 980/980/1140/1320 an
 | 20     | 1520 | 89 | 3000 |
 
 D 20 may not finish: the cap of the task is 03:41 UTC.
+
+Score: 10 D 21 gave J 1520 and 3627 s, D 20 gave J 1760 and 4246 s (forecast 1520/3200 s and 1520/3000 s). Lowest D
+reached by 03:41 UTC: 20 for solution 10 and 25 counted for solution 11 (the forecast of 19:43 UTC said 22 for both).

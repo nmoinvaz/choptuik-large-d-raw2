@@ -47,6 +47,7 @@ solution 10 D 23: J step +1.3e-04 at J 980, again
 solution 10 D 23: M step -1.8e-06 at M 81, again
 solution 10 D 22: J step +3.9e-05 at J 1140, again
 solution 10 D 21: J step +3.1e-05 at J 1320, again
+solution 10 D 20: J step +7.6e-05 at J 1520, again
 ```
 
 ## walk11

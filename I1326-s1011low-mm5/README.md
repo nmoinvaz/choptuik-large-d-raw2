@@ -30,3 +30,6 @@ The checks that fired, and what each was, are in `checks.md`.
 Solution 11 at D 24 is not a counted point: the 3600 s limit stopped the walk before the step in a. Its solves are in
 `walk11/d24_solves.csv`: at M 97, J 1600 Delta is 3.398575376291, the M step from 89 is -3.4e-8 (from 81 to 89 it was
 -2.0e-6) and the J step -3.1e-10.
+
+Solution 10 at D 20 (Delta 3.839196209321, M 89, J 1760, 4246 s): the steps pass (M -1.4e-7, J -4.1e-9, a 8.9e-12),
+but leave-one-out with points above only misses by 6.2e-6, so `rows` writes no row. A point below D 20 would test it.
