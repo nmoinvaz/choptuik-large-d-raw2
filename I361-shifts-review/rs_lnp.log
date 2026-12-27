@@ -1,0 +1,8 @@
+review_shifts.py mutate=lnp
+  [FAIL] cover: max |lhs - rhs| = 0.231 (< 1e-20)
+  [ok] deriv: max error 1.37e-19 (< 1e-15)
+  [ok] norm: max relative difference 0.00e+00 (exact, must be 0)
+  [ok] jump k=1: slope with P_k jumping (m=1) -0.500 (want -0.5), with m=2 -0.000 (want 0)
+  [ok] jump k=2: slope with P_k jumping (m=2) -0.500 (want -0.5), with m=3 -0.000 (want 0)
+  [ok] domain: p=1.01: margin at s=0 1.008e-02, least s 0.0167; p=1.03: margin at s=0 3.025e-02, least s 0.0485
+FAIL

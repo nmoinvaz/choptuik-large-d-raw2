@@ -1,0 +1,37 @@
+quadratic_remainder.py kmax=4 mutate=- base=rough
+  [ok] k = 0: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 0, none of h or q above 1 (and none of the other field) 
+  [ok] k = 0: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [ok] k = 0: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: []
+     terms in F^Pi_k and F^Psi_k: 34, of degree 2 or 3 in the perturbation: 24
+     rough base, F^Pi_k: monomials with the free jet Bq (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+     rough base, F^Psi_k: monomials with the free jet Bh (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+  [ok] k = 0: rough base: the linearization about a base with P_(k+1) Psi_0 not in L2 contains it (degree 1 coefficient of Bq) 
+  [ok] k = 1: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 1, none of h or q above 2 (and none of the other field) 
+  [ok] k = 1: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [ok] k = 1: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: []
+     terms in F^Pi_k and F^Psi_k: 60, of degree 2 or 3 in the perturbation: 46
+     rough base, F^Pi_k: monomials with the free jet Bq (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+     rough base, F^Psi_k: monomials with the free jet Bh (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+  [ok] k = 1: rough base: the linearization about a base with P_(k+1) Psi_0 not in L2 contains it (degree 1 coefficient of Bq) 
+  [ok] k = 2: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 2, none of h or q above 3 (and none of the other field) 
+  [ok] k = 2: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [ok] k = 2: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: []
+     terms in F^Pi_k and F^Psi_k: 94, of degree 2 or 3 in the perturbation: 76
+     rough base, F^Pi_k: monomials with the free jet Bq (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+     rough base, F^Psi_k: monomials with the free jet Bh (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+  [ok] k = 2: rough base: the linearization about a base with P_(k+1) Psi_0 not in L2 contains it (degree 1 coefficient of Bq) 
+  [ok] k = 3: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 3, none of h or q above 4 (and none of the other field) 
+  [ok] k = 3: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [ok] k = 3: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: []
+     terms in F^Pi_k and F^Psi_k: 140, of degree 2 or 3 in the perturbation: 118
+     rough base, F^Pi_k: monomials with the free jet Bq (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+     rough base, F^Psi_k: monomials with the free jet Bh (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+  [ok] k = 3: rough base: the linearization about a base with P_(k+1) Psi_0 not in L2 contains it (degree 1 coefficient of Bq) 
+  [ok] k = 4: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 4, none of h or q above 5 (and none of the other field) 
+  [ok] k = 4: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [ok] k = 4: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: []
+     terms in F^Pi_k and F^Psi_k: 196, of degree 2 or 3 in the perturbation: 170
+     rough base, F^Pi_k: monomials with the free jet Bq (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+     rough base, F^Psi_k: monomials with the free jet Bh (order k + 1 of the base), by degree in the perturbation: {1: 1, 2: 1, 3: 1}
+  [ok] k = 4: rough base: the linearization about a base with P_(k+1) Psi_0 not in L2 contains it (degree 1 coefficient of Bq) 
+ok

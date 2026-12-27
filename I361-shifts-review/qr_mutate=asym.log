@@ -1,0 +1,40 @@
+quadratic_remainder.py kmax=4 mutate=asym base=smooth
+  [ok] identity: P_l (I f) = P_(l-1) (e x f), l = 1 to 5, f of type S as E is (exact) 
+  [ok] identity: P_k (H f) = (n - 1) int_0^1 t^(n+k) (P_k f)(t x) dt, k = 0 to 5, both types (exact) 
+  [ok] j = 0: E level: P^S_j G has no jet of (h, q, dE) above order 0; the coefficients of e_0 and h_0 are R1 = e1 u (P - 2E) and (1 + e1 u E) Pi of the full solution 
+  [ok] j = 1: E level: P^S_j G has no jet of (h, q, dE) above order 1; the coefficients of e_1 and h_1 are R1 = e1 u (P - 2E) and (1 + e1 u E) Pi of the full solution 
+  [ok] j = 2: E level: P^S_j G has no jet of (h, q, dE) above order 2; the coefficients of e_2 and h_2 are R1 = e1 u (P - 2E) and (1 + e1 u E) Pi of the full solution 
+  [ok] j = 3: E level: P^S_j G has no jet of (h, q, dE) above order 3; the coefficients of e_3 and h_3 are R1 = e1 u (P - 2E) and (1 + e1 u E) Pi of the full solution 
+  [ok] j = 4: E level: P^S_j G has no jet of (h, q, dE) above order 4; the coefficients of e_4 and h_4 are R1 = e1 u (P - 2E) and (1 + e1 u E) Pi of the full solution 
+  [ok] j = 5: E level: P^S_j G has no jet of (h, q, dE) above order 5; the coefficients of e_5 and h_5 are R1 = e1 u (P - 2E) and (1 + e1 u E) Pi of the full solution 
+  [ok] k = 0: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 0, none of h or q above 1 (and none of the other field) 
+  [ok] k = 0: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [FAIL] k = 0: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: [0, 1]
+  [ok] k = 0: terms of F^Pi_k with q_1 (k + 1 derivatives of the perturbation): only g0^m q_1, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+  [ok] k = 0: terms of F^Psi_k with h_1 (k + 1 derivatives of the perturbation): only g0^m h_1, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+     terms in F^Pi_k and F^Psi_k: 28, of degree 2 or 3 in the perturbation: 20
+  [ok] k = 1: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 1, none of h or q above 2 (and none of the other field) 
+  [ok] k = 1: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [FAIL] k = 1: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: [1, 2]
+  [ok] k = 1: terms of F^Pi_k with q_2 (k + 1 derivatives of the perturbation): only g0^m q_2, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+  [ok] k = 1: terms of F^Psi_k with h_2 (k + 1 derivatives of the perturbation): only g0^m h_2, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+     terms in F^Pi_k and F^Psi_k: 54, of degree 2 or 3 in the perturbation: 42
+  [ok] k = 2: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 2, none of h or q above 3 (and none of the other field) 
+  [ok] k = 2: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [FAIL] k = 2: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: [2, 3]
+  [ok] k = 2: terms of F^Pi_k with q_3 (k + 1 derivatives of the perturbation): only g0^m q_3, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+  [ok] k = 2: terms of F^Psi_k with h_3 (k + 1 derivatives of the perturbation): only g0^m h_3, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+     terms in F^Pi_k and F^Psi_k: 88, of degree 2 or 3 in the perturbation: 72
+  [ok] k = 3: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 3, none of h or q above 4 (and none of the other field) 
+  [ok] k = 3: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [FAIL] k = 3: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: [3, 4]
+  [ok] k = 3: terms of F^Pi_k with q_4 (k + 1 derivatives of the perturbation): only g0^m q_4, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+  [ok] k = 3: terms of F^Psi_k with h_4 (k + 1 derivatives of the perturbation): only g0^m h_4, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+     terms in F^Pi_k and F^Psi_k: 134, of degree 2 or 3 in the perturbation: 114
+  [ok] k = 4: jets: F^Pi_k and F^Psi_k contain no jet of dE above order 4, none of h or q above 5 (and none of the other field) 
+  [ok] k = 4: symmetry: F^Pi_k minus the full-c principal and (k+1) c_x terms has no jet of q of order k or k + 1 orders left: []
+  [FAIL] k = 4: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1 orders left: [4, 5]
+  [ok] k = 4: terms of F^Pi_k with q_5 (k + 1 derivatives of the perturbation): only g0^m q_5, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+  [ok] k = 4: terms of F^Psi_k with h_5 (k + 1 derivatives of the perturbation): only g0^m h_5, one in each degree 1, 2, 3 [(1, 1), (2, 1), (3, 1)]
+     terms in F^Pi_k and F^Psi_k: 190, of degree 2 or 3 in the perturbation: 166
+FAIL k = 0: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1, k = 1: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1, k = 2: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1, k = 3: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1, k = 4: symmetry: F^Psi_k minus the full-c principal and (k+1) c_x terms has no jet of h of order k or k + 1
