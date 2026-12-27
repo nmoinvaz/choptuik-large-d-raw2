@@ -1,0 +1,9 @@
+regrid 1: s 4.932e-01 t 0.264896919 cells 638 end 0.7826
+regrid 2: s 2.486e-01 t 0.418845186 cells 623 end 0.3775
+regrid 3: s 1.234e-01 t 0.550714253 cells 575 end 0.1682
+regrid 4: s 6.159e-02 t 0.610056778 cells 484 end 0.0667
+regrid 5: s 2.858e-02 t 0.633513862 cells 456 end 0.0309
+regrid 6: s 1.530e-02 t 0.636443549 cells 694 end 0.0277
+{"state": "s2_D12.npz", "p": 0.0, "K": 512, "pair": "a", "E": 0.001, "size": 1.2588124459289503, "regrid": true, "mutate": "", "bh": 0.5, "poke": 1.0, "x0": 1.15, "halt_depth": 0, "outcome": "no deep collapse", "t_end": 0.6379831716455565, "steps": 4624, "regrids": 6, "cells_end": 663, "smin": 0.009412021093090708, "M0": 1.2588145002802353, "max_mu": 0.3416125660007149, "max_mu_at": 0.9992233844571669, "deep_mu": 0.0771516884057855, "deep_mu_at": 0.8259720297210894, "end_mu": NaN, "end_mu_at": 0.8768348588039905, "peak_depth": 0, "why": "halted", "shallow": null, "crossed": null, "crossed_depth": null, "back": null, "halt": [0.6379831716455565, 0.9987589653121297], "zeros": 4, "end": 0.025878381669642837, "wall": 25.1}
+zeros 0.1206360549 0.4873140426 0.5984449886 0.6332654618
+Delta 2.38755 2.32101

@@ -1,0 +1,9 @@
+regrid 1: s 4.784e-01 t 0.206238969 cells 660 end 0.8220
+regrid 2: s 2.497e-01 t 0.290613147 cells 906 end 0.7004
+regrid 3: s 1.154e-01 t 0.581233500 cells 765 end 0.2596
+regrid 4: s 6.159e-02 t 0.607014446 cells 1014 end 0.2182
+regrid 5: s 3.089e-02 t 0.646698895 cells 1106 end 0.1314
+regrid 6: s 1.545e-02 t 0.663089023 cells 1280 end 0.0930
+regrid 7: s 7.771e-03 t 0.667922497 cells 1459 end 0.0662
+{"state": "s1_D12_M25_J130_a0.07.npz", "p": -0.4, "K": 512, "pair": "a", "E": 0.001, "size": 0.6123283652625682, "regrid": true, "mutate": "", "bh": 0.5, "poke": 1.0, "x0": 1.05, "halt_depth": null, "outcome": "undecided", "t_end": 0.6680349578237119, "steps": 5824, "regrids": 7, "cells_end": 1423, "smin": 0.00750330996905458, "smin_deep": 0.00750330996905458, "M0": 0.37888815172029044, "max_mu": 0.5164035477460356, "max_mu_at": 0.9988191019093591, "deep_mu": 0.47167633452556856, "deep_mu_at": 0.9378029647288002, "end_mu": 0.5239055202157616, "end_mu_at": 1.0146733244311092, "peak_depth": 553, "why": "shallow", "shallow": 12, "crossed": 0.6680349578237119, "crossed_depth": 0, "back": null, "halt": null, "zeros": 2, "end": 0.06165029959533621, "wall": 29.1}
+zeros 0.0942821306 0.5546251459

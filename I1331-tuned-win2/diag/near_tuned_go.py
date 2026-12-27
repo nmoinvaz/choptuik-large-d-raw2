@@ -1,0 +1,950 @@
+"""near_tuned.py: which echoing solution a collapse reaches when one parameter is tuned (#1331; notes/NEAR_SECOND.md 10).
+
+    near_tuned.py data --state=SERIES.npz [--like=S.npz] [--K=512] --out=base.npz     (needs multidouble)
+    near_tuned.py run --data=base.npz --p=P --out=run.npz [--pair=a|b] [--E=1e-3] [--zeros=16] [--no-regrid]
+                      [--mutate=two|stretch] [--bh=0.5] [--chunk=16] [--poke=1] [--at=T1,T2]     (needs numba)
+    near_tuned.py bisect --data=base.npz --lo=P --hi=P --dir=OUT [--pair=a|b] [--E=1e-3] [--procs=11] [--tol=1e-14]
+                         [--x0=1.15]
+    near_tuned.py analyze DIR [OFF.npz ...]          (writes DIR/analysis.json; OFF: runs with p off p*)
+    near_tuned.py table RAW [--out=data/near_tuned.csv]    (RAW: the raw folder with regrid/ and bis/)
+    near_tuned.py check [--part=control] [--mutate=two|stretch|off|label|target|race]
+                      (exit 1 on a missed bar; --part=control leaves out solution 2's tuned runs)
+    near_tuned.py dist --s1=SERIES.npz --s2=SERIES.npz [--like=S.npz] run.npz ...        (needs multidouble, scipy)
+
+The data are near_start.py's slice of a series state (j0 = 53, D = 12) with S (E g + p h) added to Pt, S the largest of
+|X|, |Pt| on r <= 1 and g, h the two even bumps of a pair (BUMPS). The evolution is ell_collapse_dd.py's, double-double,
+on the grid r = L sinh(x / L), x = i h, with L = 1 and h = 1/K at the start. The arrays end at r = 1.15 at first, and
+that end moves inward at 1.02 times the run's own light speed, so that nothing enters through it. The scale is s = M0 / M,
+M the largest of sqrt(X^2 + Pt^2) on r <= 4 s: each time it has fallen by 2 since the last change, L and h are halved
+and the fields go onto the new grid by 8-point Lagrange interpolation in double-double (parity at r = 0).
+
+The test. Only cells up to the end can end a run: 8 cells of margin lie beyond it, which the exact equations cannot
+feel inside, and nothing they hold counts. A run is a black hole when 2m/r^(D-3) reaches 0.5 at a cell at least
+32 cells inside the end (the last 16 follow the margin). It has dispersed when M, taken up to the end, is under 1/10 of
+its largest, or when the end reaches the centre with no horizon. It has "no deep collapse" when it disperses, or when
+the arrays halt (a non-finite value or a trapped surface) with the halt starting within 32 cells of the end or beyond and
+under 0.5 everywhere 32 or more inside; where a halt starts is found by taking its last 16 steps again one at a time.
+It is "undecided" when the first cells to reach 0.5 are all closer to the end than 32 while the arrays go on, or when a
+halt starts farther in; the bisection stops at such a run. Looks are taken every 16 steps. It also stops after --zeros
+zeros of Pt(0), or when the scale has fallen to 1e-9 ("long"): the bisection stops at that too.
+
+Threshold or race. A threshold takes the smallest scale on both sides to zero as p closes on p*; a race between two
+finite times keeps it finite. The check calls a threshold when, on each side, the median scale of the ten runs closest
+to p* is under a tenth of that of the ten runs nearest 1e4 times farther from it. The scale used for this is the one
+seen 32 or more cells inside the end (smin_deep).
+A full echo is one period, read from three zeros: 2 ln((z2 - z1) / (z3 - z2)) (half_period in the table); full_period is
+the value from five zeros, which spans two.
+Saved: Pt(0) at every step, its zeros, the fields just after each, and how it ended.
+--mutate=two interpolates with 2 points; --mutate=stretch puts the fields on radii 1% off the ones it evolves on.
+"""
+import json
+import math
+import os
+import re
+import sys
+import time
+from decimal import Decimal
+
+os.environ.setdefault("NUMBA_NUM_THREADS", "1")
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+
+import numpy as np                      # noqa: E402
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+try:
+    from numba import njit              # noqa: E402
+    import ell_collapse_dd as ec        # noqa: E402
+except ImportError:                     # data needs neither
+    ec = None
+
+    def njit(f):
+        return f
+
+D, J0, CUT, R_MAX = 12, 53, (1.2, 1.4), 1.5
+FACTOR = 2.0            # the scale's fall that halves L and h
+BH_MU, FALL = 0.5, 10.0
+BH_DEPTH = 32           # the cells next to the end that may not decide a black hole (they follow the margin)
+X0, SPEED, MARGIN, GHOSTS = 1.15, 1.02, 8, 2   # the end: from r = X0 at SPEED times the ingoing light, margin, ghosts
+NPTS = 8
+CHUNK = 16              # steps between looks at the run
+S_FLOOR, T_MAX = 1e-9, 4.0
+_PROFILE = {}
+
+
+def even(x, c, w):
+    return np.exp(-((x - c) / w) ** 2) + np.exp(-((x + c) / w) ** 2)
+
+
+# the pairs (g, h) added to Pt, fixed before any run
+BUMPS = {"a": (lambda x: even(x, 0.4, 0.15), lambda x: np.exp(-(x / 0.3) ** 2)),
+         "b": (lambda x: (x / 0.35) ** 2 * np.exp(-(x / 0.35) ** 2), lambda x: even(x, 0.6, 0.2))}
+
+
+def grid(L, h):
+    n = int(math.floor(L / h * math.asinh(R_MAX / L)))
+    return np.array([L * math.sinh(i * h / L) for i in range(n + 1)])
+
+
+def slice_data(state, like, r):
+    """(6, N): chi = 0, X and Pt of the state's slice on the radii r, as near_start.py data, and the field's size"""
+    from multidouble import dd_add
+    import near_start as ns
+    truth = ns.SeriesProfile(state, like, 128)
+    s = np.zeros((6, r.size))
+    inside = r < CUT[1]
+    rin = r[inside]
+    fh, fl = truth(rin, [J0])
+    ph, pl, mh, ml = fh[:, 0, 0], fl[:, 0, 0], fh[:, 1, 0], fl[:, 1, 0]
+    nz = np.arange(1, rin.size)
+    for sign, row in ((1.0, 2), (-1.0, 4)):
+        h, l = dd_add(ph[nz], pl[nz], sign * mh[nz], sign * ml[nz])
+        s[row, nz], s[row + 1, nz] = ns.dd_over(h, l, 2 * rin[nz])
+    s[4, 0], s[5, 0] = truth.zh[J0], truth.zl[J0]
+    for i in np.nonzero((r > CUT[0]) & inside)[0]:
+        wh, wl = ns.window(float(r[i]), *CUT)
+        for row in (2, 4):
+            s[row, i], s[row + 1, i] = ns.dd_mul(s[row, i], s[row + 1, i], wh, wl)
+    size = float(np.abs(s[[2, 4]][:, r <= 1.0]).max())
+    return s, size
+
+
+@njit
+def interpolate(ro, so, rn, npts):
+    """the fields so (6, len ro) at the radii rn, by npts-point Lagrange in r, reflected at 0 with X odd"""
+    sn = np.zeros((6, rn.size))
+    xs = np.zeros(npts)
+    ks = np.zeros(npts, np.int64)
+    for i in range(rn.size):
+        x = rn[i]
+        lo = np.searchsorted(ro, x) - npts // 2
+        if lo + npts > ro.size:
+            lo = ro.size - npts
+        for a in range(npts):
+            k = lo + a
+            ks[a] = abs(k)
+            xs[a] = ro[k] if k >= 0 else -ro[-k]
+        h0 = h1 = h2 = l0 = l1 = l2 = 0.0
+        for a in range(npts):
+            wh, wl = 1.0, 0.0
+            for b in range(npts):
+                if b != a:
+                    nh, nl = ec.two_sum(x, -xs[b])
+                    dh, dl = ec.two_sum(xs[a], -xs[b])
+                    qh, ql = ec.div(nh, nl, dh, dl)
+                    wh, wl = ec.mul(wh, wl, qh, ql)
+            k = ks[a]
+            par = -1.0 if lo + a < 0 else 1.0
+            h, l = ec.mul(wh, wl, so[0, k], so[1, k])
+            h0, l0 = ec.add(h0, l0, h, l)
+            h, l = ec.mul(wh, wl, par * so[2, k], par * so[3, k])
+            h1, l1 = ec.add(h1, l1, h, l)
+            h, l = ec.mul(wh, wl, so[4, k], so[5, k])
+            h2, l2 = ec.add(h2, l2, h, l)
+        sn[0, i], sn[1, i] = h0, l0
+        sn[2, i], sn[3, i] = h1, l1
+        sn[4, i], sn[5, i] = h2, l2
+    sn[2, 0] = 0.0
+    sn[3, 0] = 0.0
+    return sn
+
+
+class Engine:
+    """ell_collapse_dd's stepper on the radii r; the arrays end MARGIN cells beyond the end at the radius edge, which
+    moves inward at SPEED times the run's own light speed"""
+
+    def __init__(self, r, s, nd, edge):
+        arr, self.consts = ec.coeffs_from([Decimal(float(v)) for v in r], nd, 0.5)
+        self.ar = np.ascontiguousarray(np.concatenate([arr["cX"], arr["cPp"], arr["cPm"], arr["sc"]]))
+        self.grid = arr["r"], arr["h"], arr["p0"], arr["rp0"], arr["qc"]
+        self.n_hl = ec.dd(nd)
+        self.r, self.s, self.edge = r, np.ascontiguousarray(s), edge
+        N = r.size
+        self.n = min(N, int(np.searchsorted(r, edge, side="right")) + MARGIN)
+        a, b, alpha, lnal = (np.zeros((2, N)) for _ in range(4))
+        a[0] = b[0] = alpha[0] = 1.0
+        self.mu = np.zeros(N)
+        self.metric = (a, b, alpha, self.mu, lnal, np.zeros((10, N)))
+        self.work = (np.zeros((2, N)), np.zeros((2, N))) + tuple(np.zeros_like(self.s) for _ in range(5))
+        ec._solve_inside(self.s[:, :self.n], *self.metric, *self.grid, self.n - 1)
+
+    def keep(self):
+        a, b, alpha, mu, lnal = self.metric[:5]
+        return self.n, self.edge, [v[..., :self.n].copy() for v in (self.s, a, b, alpha, mu, lnal)]
+
+    def first_bad(self, kept, th, tl, steps):
+        """the chunk that started at the kept state, taken again one step at a time, to its first non-finite value or
+        trapped surface: (the number of cells by which that cell lies inside the end, its radius over the end's);
+        negative: in the margin. None, None if neither appears"""
+        self.n, self.edge = kept[0], kept[1]
+        for v, w in zip((self.s,) + self.metric[:5], kept[2]):
+            v[..., :self.n] = w
+        for _ in range(steps + 1):
+            th, tl, _rows, status = self.advance(th, tl, 1)
+            bad = np.nonzero(~np.isfinite(self.s[:, :self.n]).all(axis=0))[0]
+            if status == 1:
+                bad = np.nonzero(self.mu[:self.n] >= 0.999999)[0]
+            if bad.size:
+                return self.inside() - 1 - int(bad[0]), float(self.r[bad[0]]) / self.edge
+        return None, None
+
+    def inside(self):
+        """the number of cells up to the end; the rest are the margin"""
+        return int(np.searchsorted(self.r[:self.n], self.edge, side="right"))
+
+    def advance(self, th, tl, chunk, stop=1e30):
+        """up to chunk steps from t = th + tl towards t = stop: t, the rows (t hi, lo, Pt(0) hi, lo, ...), the status
+        (0 stop reached, 1 trapped inside the end, 3 not finite, 4 the end is at the centre)"""
+        rec = np.zeros((chunk, 8))
+        th, tl, m, status, self.edge, self.n = ec._advance(
+            self.s, th, tl, stop, 0.0, 0.3, rec, 0, self.edge, self.n, MARGIN, *self.n_hl, *self.metric, *self.work,
+            *self.grid, self.consts.copy(), self.ar, GHOSTS, SPEED, 2, np.zeros((0, 3)))
+        return th, tl, rec[:m], status
+
+
+def norm(s, r, reach):
+    j = max(int(np.searchsorted(r, reach)), 16)
+    return float(np.sqrt((s[2, :j] ** 2 + s[4, :j] ** 2).max()))
+
+
+def add_dd(h, l, v):
+    """(h, l) + v, by two-sum"""
+    s = h + v
+    b = s - h
+    e = (h - (s - b)) + (v - b) + l
+    hi = s + e
+    return hi, e - (hi - s)
+
+
+def data(state, like, K, out):
+    r = grid(1.0, 1.0 / K)
+    s, size = slice_data(state, like, r)
+    np.savez(out, s=s, meta=json.dumps(dict(state=os.path.basename(state), K=K, D=D, j0=J0, cut=CUT, size=size,
+                                             cells=r.size)))
+    print(json.dumps(dict(out=os.path.basename(out), cells=r.size, size=size)))
+
+
+def evolve(base, p, pair="a", E=1e-3, zeros=16, regrid=True, mutate="", log=None, bh=BH_MU, chunk=CHUNK, poke=1.0,
+           at=(), x0=X0):
+    """one run. Only the cells up to the end can end it. bh: the 2m/r^(D-3) that ends it as a black hole. poke: the
+    margin's fields are multiplied by this after every chunk (a test). at: times at which the fields up to the end are
+    kept, the run stepping onto each"""
+    t0 = time.time()
+    d = np.load(base)
+    info = json.loads(str(d["meta"]))
+    K, size = info["K"], info["size"]
+    L, h = 1.0, 1.0 / K
+    r = grid(L, h)
+    s = d["s"].copy()
+    g, hb = BUMPS[pair]
+    s[4], s[5] = add_dd(s[4], s[5], size * E * g(r) + size * p * hb(r))
+    nd = Decimal(D - 2)
+    en = Engine(r, s, nd, x0)
+    M0 = norm(en.s, r, x0)
+    peak, smin, stage = M0, 1.0, 1.0
+    sdeep = 1.0             # the smallest scale seen BH_DEPTH or more inside the end; smin, which steps the grid, sees all
+    th = tl = 0.0
+    t_last, pt_last = 0.0, float(en.s[4, 0])
+    zs, snaps = [], [(0.0, 1.0, en.r[:en.inside()].copy(), en.s[2, :en.inside()].copy(), en.s[4, :en.inside()].copy())]
+    outcome, steps, mumax, mumax_at, endmu, endmu_at, regrids = "", 0, 0.0, 0.0, 0.0, 0.0, 0
+    crossed, back, halt, why, shallow = None, None, None, "", None
+    deep, deep_at, peak_depth, crossed_depth, halt_depth = 0.0, 0.0, None, None, None
+    at, fixed = sorted(at), []
+    hist, centre = [], [(0.0, pt_last)]
+    while not outcome:
+        stop = at[len(fixed)] if len(fixed) < len(at) else 1e30
+        kept, was = en.keep(), (th, tl)
+        th, tl, rows, status = en.advance(th, tl, chunk, stop)
+        steps += len(rows)
+        found = False
+        for row in rows:
+            t, pt = row[0] + row[1], row[2] + row[3]
+            if pt * pt_last < 0:
+                zs.append(t_last + (t - t_last) * pt_last / (pt_last - pt))
+                found = True
+            t_last, pt_last = t, pt
+            centre.append((t, pt))
+        inside = en.inside()
+        j = int(en.mu[:inside].argmax())
+        muin, rmu = float(en.mu[j]), float(en.r[j])
+        far = max(inside - BH_DEPTH, 1)                 # the cells at least BH_DEPTH inside the end are the first far
+        jd = int(en.mu[:far].argmax())
+        mudeep = float(en.mu[jd])
+        if mudeep > deep:
+            deep, deep_at = mudeep, float(en.r[jd]) / en.edge
+        # for a reader to check the label: the largest 2m/r and its radius as a fraction of the end's
+        if muin > mumax:
+            mumax, mumax_at = muin, rmu / en.edge
+        if crossed is None and muin >= 0.5:
+            crossed, crossed_depth = th, inside - 1 - j
+        elif crossed is not None:
+            back = muin if back is None else min(back, muin)
+        k = int(en.mu[:en.n].argmax())
+        endmu, endmu_at = float(en.mu[k]), float(en.r[k]) / en.edge
+        bad = np.nonzero(~np.isfinite(en.s[:, :en.n]).all(axis=0))[0]
+        M = norm(en.s[:, :inside], en.r[:inside], min(4 * smin, en.edge))
+        if np.isfinite(M):
+            if M > peak:
+                reach = max(int(np.searchsorted(en.r[:inside], min(4 * smin, en.edge))), 16)
+                peak_depth = inside - 1 - int((en.s[2, :inside][:reach] ** 2 + en.s[4, :inside][:reach] ** 2).argmax())
+            peak = max(peak, M)
+            smin = min(smin, M0 / M)
+        Md = norm(en.s[:, :far], en.r[:far], min(4 * sdeep, en.edge))
+        if np.isfinite(Md):
+            sdeep = min(sdeep, M0 / Md)
+        hist.append((th, M, muin, rmu, en.edge, smin, peak))
+        halted = bool(bad.size) or status in (1, 3) or not np.isfinite(th)
+        if mudeep >= bh:
+            outcome = "bh"
+        else:
+            if halted:                                  # where it starts decides what it means
+                halt_depth, at_end = en.first_bad(kept, *was, len(rows))
+                halt = (th, at_end)
+            if halted and halt_depth is not None and halt_depth < BH_DEPTH:
+                outcome, why = "no deep collapse", "halted"
+            elif muin >= bh and shallow is None:
+                shallow = inside - 1 - int(np.nonzero(en.mu[:inside] >= bh)[0][0])
+            elif halted:
+                outcome, why = "undecided", "halt inside"
+            elif status == 4:
+                outcome, why = "no deep collapse", "dispersed"
+        if outcome:
+            break
+        if len(fixed) < len(at) and status == 0:
+            fixed.append((th, en.r[:inside].copy(), en.s[:, :inside].copy()))
+        if found:
+            n = min(int(np.searchsorted(en.r, 8 * smin)) + 1, far)
+            snaps.append((t_last, smin, en.r[:n].copy(), en.s[2, :n].copy(), en.s[4, :n].copy()))
+        if M < peak / FALL:
+            outcome, why = "no deep collapse", "dispersed"
+        elif len(zs) >= zeros or smin < S_FLOOR or (at and len(fixed) == len(at)):
+            outcome = "long"
+        elif th > T_MAX:
+            outcome = "time"
+        elif regrid and smin < stage / FACTOR:
+            L, h, stage, regrids = L / FACTOR, h / FACTOR, stage / FACTOR, regrids + 1
+            old, m = en.r[:en.n], en.n
+            new = grid(L, h)
+            new = new[new <= old[-1]]
+            on = new / 1.01 if mutate == "stretch" else new
+            fields_ = interpolate(old, np.ascontiguousarray(en.s[:, :m]), on, 2 if mutate == "two" else NPTS)
+            en = Engine(new, fields_, nd, en.edge)
+            if log:
+                log(f"regrid {regrids}: s {smin:.3e} t {th:.9f} cells {en.n} end {en.edge:.4f}")
+        if poke != 1.0:
+            en.s[:, en.inside():en.n] *= poke
+    meta = dict(state=info["state"], p=p, K=K, pair=pair, E=E, size=size, regrid=regrid, mutate=mutate, bh=bh,
+                poke=poke, x0=x0, halt_depth=halt_depth, outcome=outcome, t_end=th, steps=steps, regrids=regrids, cells_end=int(en.n), smin=smin,
+                smin_deep=sdeep,
+                M0=M0, max_mu=mumax, max_mu_at=mumax_at, deep_mu=deep, deep_mu_at=deep_at, end_mu=endmu,
+                end_mu_at=endmu_at, peak_depth=peak_depth, why=why, shallow=shallow, crossed=crossed, crossed_depth=crossed_depth,
+                back=back,
+                halt=halt, zeros=len(zs), end=en.edge, wall=round(time.time() - t0, 1))
+    return meta, np.array(zs), snaps, np.array(hist), np.array(centre), fixed
+
+
+def save(path, meta, zs, snaps, hist, centre, fixed=()):
+    keys = {}
+    for i, (t, r, f) in enumerate(fixed):
+        keys[f"at{i}_t"], keys[f"at{i}_r"], keys[f"at{i}_s"] = t, r, f
+    for i, (t, smin, r, X, Pt) in enumerate(snaps):
+        keys[f"snap{i}"] = np.stack([r, X, Pt])
+    np.savez_compressed(path, meta=json.dumps(meta), zeros=zs, hist=hist, centre=centre, snap_t=np.array([v[0] for v in snaps]),
+                        snap_s=np.array([v[1] for v in snaps]), **keys)
+
+
+def half_periods(zs):
+    """Delta from each three zeros in a row, half a period apart"""
+    d = np.diff(zs)
+    return 2 * np.log(d[:-1] / d[1:])
+
+
+# ------------------------------------------------------------------ one parameter
+
+RUN = ("p", "outcome", "zeros", "t_end", "max_mu", "max_mu_at", "deep_mu", "deep_mu_at", "end_mu", "end_mu_at",
+       "peak_depth", "why", "smin", "halt_depth", "smin_deep")
+
+
+def one(job):
+    """one run of the bisection, in a worker: saved as DIR/<name>.npz; returns RUN's values"""
+    base, p, path, kw = job
+    meta, zs, snaps, hist, centre, fixed = evolve(base, p, **kw)
+    save(path, meta, zs, snaps, hist, centre, fixed)
+    return tuple(meta[k] for k in RUN)
+
+
+def bisect(base, lo, hi, folder, procs, tol, kw, rounds=40):
+    """multisection: procs points between lo and hi at a time, keeping the first neighbours whose outcomes differ,
+    until hi - lo < tol, or until a run is undecided: then the interval is the last lo side before the first such p and
+    the first hi side after it. Writes folder/bisect.json after every round"""
+    from concurrent.futures import ProcessPoolExecutor
+    os.makedirs(folder, exist_ok=True)
+    t0, log, name = time.time(), [], lambda p: os.path.join(folder, f"run_{p!r}.npz")
+
+    def write(side, undecided=()):
+        with open(os.path.join(folder, "bisect.json"), "w", newline="\n") as f:
+            json.dump(dict(base=os.path.basename(base), lo=lo, hi=hi, lo_outcome=side[0], hi_outcome=side[1],
+                           undecided=list(undecided), settings=kw, runs=log, seconds=round(time.time() - t0)), f,
+                      indent=1)
+
+    with ProcessPoolExecutor(max_workers=procs) as pool:
+        ends = list(pool.map(one, [(base, p, name(p), kw) for p in (lo, hi)]))
+        log += ends
+        side = [ends[0][1], ends[1][1]]
+        if side[0] == side[1] or set(side) - {"bh", "no deep collapse"}:
+            print(f"no bracket: {lo} is {side[0]}, {hi} is {side[1]}", flush=True)
+            return 1
+        write(side)
+        for r in range(rounds):
+            if abs(hi - lo) < tol:
+                break
+            ps = [lo + (hi - lo) * k / (procs + 1) for k in range(1, procs + 1)]
+            ps = sorted(set(ps) - {lo, hi}, reverse=hi < lo)
+            if not ps:
+                break
+            got = list(pool.map(one, [(base, p, name(p), kw) for p in ps]))
+            log += got
+            odd = [v[0] for v in got if v[1] == "undecided"]
+            seen = False
+            for p, outcome, *_ in got:
+                if outcome == side[1]:
+                    hi = p
+                    break
+                if outcome == "undecided":
+                    seen = True
+                elif outcome != side[0]:
+                    odd.append(p)
+                    seen = True
+                elif not seen:
+                    lo = p
+            write(side, odd)
+            print(f"round {r}: lo {lo!r} ({side[0]}) hi {hi!r} ({side[1]}) zeros {[g[2] for g in got]} "
+                  f"{time.time() - t0:.0f} s", flush=True)
+            if odd:
+                print(f"neither a black hole nor dispersed at p = {', '.join(repr(p) for p in odd)}; stopped", flush=True)
+                return 2
+    return 0
+
+
+# ------------------------------------------------------------------ distances (needs multidouble and scipy)
+
+class Solution:
+    """a series state's p, m on x = j / 256 <= 1 at any phase u (u -> u + pi is half a period and turns their sign),
+    and the phase where Pt(0) vanishes"""
+
+    def __init__(self, state, like):
+        import near_start as ns
+        truth = ns.SeriesProfile(state, like, 128)
+        self.x = np.arange(257) / 256.0
+        F = sum(truth(self.x, range(128)))
+        self.u0, self.delta = float(truth.tp[0]), truth.delta
+        self.f = np.moveaxis(F[:, :2, :], 2, 0)                     # (phase, x, p or m)
+        k = np.fft.fftfreq(256, 1.0 / 256)
+        full = np.concatenate([self.f, -self.f])
+        G = np.fft.fft(full, axis=0) / 256
+        odd = np.abs(k) % 2 == 1
+        self.k, self.G = k[odd], G[odd].reshape(int(odd.sum()), -1)
+        us = self.u0 + np.pi * np.arange(257) / 256
+        p1 = truth.center(us)[0]
+        i = int(np.nonzero(np.sign(p1[1:]) != np.sign(p1[:-1]))[0][0])
+        self.uz = float(us[i] - p1[i] * (us[i + 1] - us[i]) / (p1[i + 1] - p1[i]))
+
+    def at(self, u):
+        v = (np.exp(1j * self.k * (u - self.u0)) @ self.G).real
+        return v.reshape(257, 2)
+
+
+def distance(S, r, X, Pt, scale, u_start=None):
+    """the smallest rms of (p, m)(lambda x) -+ the solution's (p, m)(u, x) over its own rms, x <= 1, over lambda, the
+    phase u near a zero of Pt(0) (or u_start) and the sign; and that lambda and u"""
+    from scipy.interpolate import CubicSpline
+    from scipy.optimize import least_squares
+    p, m = r * (X + Pt), r * (X - Pt)
+    # X is odd and Pt even in r, so p(-r) = m(r)
+    both = CubicSpline(np.r_[-r[3:0:-1], r], np.r_[np.stack([m, p], axis=1)[3:0:-1], np.stack([p, m], axis=1)])
+    u_guess = S.uz if u_start is None else u_start
+
+    def res(v):
+        lam, u = math.exp(v[0]), v[1]
+        want = S.at(u)
+        have = both(lam * S.x)
+        # the sign is the better of the two
+        d = [(have - sg * want).ravel() / np.linalg.norm(want) for sg in (1.0, -1.0)]
+        return min(d, key=np.linalg.norm)
+    starts = [(math.log(c), u_guess + du) for c in scale * 2.0 ** np.arange(-3, 4.1, 0.5) for du in (-0.15, 0.0, 0.15)
+              if c <= r[-1]]
+    best = min(starts, key=lambda v: np.linalg.norm(res(v)))
+    fit = least_squares(res, best, bounds=([math.log(scale / 16), u_guess - 0.4], [math.log(min(r[-1], 32 * scale)),
+                                                                                   u_guess + 0.4]))
+    return float(np.linalg.norm(fit.fun)), math.exp(fit.x[0]), float(fit.x[1])
+
+
+def dist(run, s1, s2, like, out):
+    d = np.load(run)
+    solutions = [Solution(s1, like), Solution(s2, like)]
+    rows = []
+    for i, (t, scale) in enumerate(zip(d["snap_t"], d["snap_s"])):
+        r, X, Pt = d[f"snap{i}"]
+        row = dict(t=float(t), s=float(scale))
+        for j, S in enumerate(solutions, 1):
+            start = S.u0 + math.pi * J0 / 128 if t == 0 else None
+            row[f"d{j}"], row[f"lam{j}"], row[f"u{j}"] = distance(S, r, X, Pt, scale if t else 1.0, start)
+        rows.append(row)
+    with open(out, "w", newline="\n") as f:
+        json.dump(dict(run=os.path.basename(run), meta=json.loads(str(d["meta"])), rows=rows,
+                       zeros=d["zeros"].tolist()), f, indent=1)
+    return rows
+
+
+# ------------------------------------------------------------------ what a bisection shows
+
+DELTA = {1: 2.389189, 2: 2.902559}      # the two solutions' periods at D = 12
+GAMMA1 = 0.4614056                      # solution 1's critical exponent at D = 12
+DEPART = 0.05                           # |Pt0 - reference| (T* - t) at which a run has left
+CLEAN = 1e-3                            # a zero counts while the two sides agree to this much of its spacing
+
+
+def load(path):
+    d = np.load(path)
+    return dict(meta=json.loads(str(d["meta"])), zeros=d["zeros"], centre=d["centre"])
+
+
+def common(a, b):
+    """the zeros the two runs share"""
+    n = 0
+    while n < min(len(a), len(b)) and abs(a[n] - b[n]) < CLEAN * (a[n] - (a[n - 1] if n else 0.0)):
+        n += 1
+    return n
+
+
+def full_periods(z):
+    """Delta from each two full echoes in a row: ln((z[k+2] - z[k]) / (z[k+4] - z[k+2])), k even"""
+    return [float(math.log((z[k + 2] - z[k]) / (z[k + 4] - z[k + 2]))) for k in range(0, len(z) - 4, 2)]
+
+
+def accumulation(z, delta):
+    """T* from the last two zeros, the next spacing being smaller by e^(-delta/2)"""
+    return float(z[-1] + (z[-1] - z[-2]) / (math.exp(delta / 2) - 1))
+
+
+def departure(run, ref, tstar):
+    """the time at which the run has left the reference, as -ln(T* - t)"""
+    t, v = run["centre"].T
+    keep = (t < tstar) & (t <= ref["centre"][-1, 0])
+    off = np.abs(v[keep] - np.interp(t[keep], *ref["centre"].T)) * (tstar - t[keep])
+    i = np.nonzero(off > DEPART)[0]
+    return float(-math.log(tstar - t[keep][i[0]])) if i.size else None
+
+
+RACE_FAR, RACE_FALL = 1e4, 10.0
+
+
+def side_of(outcome):
+    """"disperse" is the earlier name of a no deep collapse that dispersed"""
+    return "no deep collapse" if outcome == "disperse" else outcome
+
+
+def verdict(runs, pstar):
+    """threshold or race, from runs (p, outcome, smin): for each side, the median smallest scale of the ten runs
+    closest to p* against that of the ten runs nearest RACE_FAR times farther from it. A threshold takes the scale to
+    zero, so it falls; a race between two finite times keeps it. Returns (verdict, {side: fall})"""
+    fall = {}
+    for side in ("bh", "no deep collapse"):
+        v = sorted((abs(p - pstar), smin) for p, outcome, smin in runs if side_of(outcome) == side)
+        if len(v) < 20:
+            return "too few runs", fall
+        near = v[:10]
+        at = math.log(RACE_FAR * float(np.median([d for d, _ in near])))
+        far = sorted(v[10:], key=lambda w: abs(math.log(w[0]) - at))[:10]
+        fall[side] = float(np.median([w for _, w in far]) / np.median([w for _, w in near]))
+    return ("threshold" if min(fall.values()) >= RACE_FALL else "race"), fall
+
+
+def analyze(folder, controls=()):
+    with open(os.path.join(folder, "bisect.json")) as f:
+        B = json.load(f)
+    path = lambda p: os.path.join(folder, f"run_{p!r}.npz")
+    lo, hi = load(path(B["lo"])), load(path(B["hi"]))
+    pstar, width = 0.5 * (B["lo"] + B["hi"]), abs(B["hi"] - B["lo"])
+    n = common(lo["zeros"], hi["zeros"])
+    z = lo["zeros"][:n]
+    half = [float(v) for v in half_periods(z)]
+    tstar = accumulation(z, float(np.mean(half[-4:]))) if half else float("nan")
+    points = []
+    for p, outcome, *_ in B["runs"]:
+        d = abs(p - pstar)
+        if d < 30 * width or p in (B["lo"], B["hi"]):
+            continue
+        td = departure(load(path(p)), lo, tstar)
+        if td is not None:
+            points.append((p, d, outcome, td))
+    fit = [(math.log(1 / d), td) for _, d, _, td in points if d < 3e-5]
+    slope, const = np.polyfit(*np.array(fit).T, 1) if len(fit) > 3 else (float("nan"), float("nan"))
+    spread = float(np.std([td - slope * a - const for a, td in fit])) if len(fit) > 3 else float("nan")
+    metas = [load(path(v[0]))["meta"] for v in B["runs"]]
+    call, fall = verdict([(m["p"], m["outcome"], m.get("smin_deep", m["smin"])) for m in metas], pstar)
+    last = {side: [[m["p"], m["t_end"], m.get("smin_deep", m["smin"]), m["deep_mu"], m.get("why", "")] for m in
+                   sorted((m for m in metas if side_of(m["outcome"]) == side), key=lambda m: abs(m["p"] - pstar))[:10]]
+            for side in ("bh", "no deep collapse")}
+    off = []
+    for c in controls:
+        run = load(c)
+        periods = full_periods(run["zeros"])
+        off.append(dict(p=run["meta"]["p"], outcome=run["meta"]["outcome"], zeros=len(run["zeros"]),
+                        shared_zeros=common(run["zeros"], z), full_periods=periods))
+    odd = []
+    for p in B.get("undecided", []):
+        m = load(path(p))["meta"]
+        odd.append({k: m[k] for k in ("p", "outcome", "why", "t_end", "halt", "shallow", "max_mu", "deep_mu", "zeros")})
+    out = dict(verdict=call, scale_fall=fall, last=last, undecided=odd, lo=B["lo"], hi=B["hi"], folder=os.path.basename(folder), K=lo["meta"]["K"], pair=lo["meta"]["pair"], state=lo["meta"]["state"],
+               E=lo["meta"]["E"], size=lo["meta"]["size"], pstar=pstar, width=width, zeros=z.tolist(), tstar=tstar,
+               half_periods=half, full_periods=full_periods(z), departure=points, gamma_fit=float(slope),
+               gamma_points=len(fit), gamma_spread=spread, controls=off)
+    with open(os.path.join(folder, "analysis.json"), "w", newline="\n") as f:
+        json.dump(out, f, indent=1)
+    return out
+
+
+# ------------------------------------------------------------------ the table and the bars
+
+COLUMNS = ("row", "sol", "K", "pair", "E", "planted", "mode", "p", "outcome", "index", "zero", "half_period", "full_period", "d1",
+           "d2", "zeros", "t_end", "max_mu", "max_mu_at", "deep_mu", "deep_mu_at", "end_mu", "end_mu_at", "peak_depth",
+           "why", "halt_depth", "smin", "smin_deep", "x0", "label_before", "label_prev", "depth", "least_after", "change", "width", "tstar", "factor_per_echo")
+BINS = ((1, 8), (9, 16), (17, 32), (33, 0))         # cells counted from the last one up to the end; 0: all the rest
+
+
+def meta_of(path):
+    with np.load(path) as d:
+        return json.loads(str(d["meta"]))
+
+
+def run_row(m, **head):
+    """a run's ending, as its record states it"""
+    row = dict(head, p=repr(m["p"]), outcome=m["outcome"], zeros=m["zeros"], t_end=f"{m['t_end']:.6f}",
+               max_mu=f"{m['max_mu']:.4f}")
+    for k in ("max_mu_at", "deep_mu", "deep_mu_at", "end_mu", "end_mu_at"):
+        if k in m:
+            row[k] = f"{m[k]:.4f}"
+    for k in ("peak_depth", "why", "halt_depth", "x0"):
+        if k in m:
+            row[k] = m[k]
+    row["smin"] = f"{m['smin']:.4e}"
+    if "smin_deep" in m or (m.get("peak_depth") or 0) >= BH_DEPTH:      # else s may be set next to the end
+        row["smin_deep"] = f"{m.get('smin_deep', m['smin']):.4e}"
+    return row
+
+
+def margin_change(off, on):
+    """at each kept time, the largest change of X and Pt in each of BINS cells from the end, over the field's size"""
+    a, b = np.load(off), np.load(on)
+    i = 0
+    while f"at{i}_t" in a.files and f"at{i}_t" in b.files:
+        sa, sb = a[f"at{i}_s"], b[f"at{i}_s"]
+        n = min(sa.shape[1], sb.shape[1])
+        size = max(np.abs(sa[2, :n]).max(), np.abs(sa[4, :n]).max())
+        d = np.maximum(*(np.abs((sb[j, :n] - sa[j, :n]) + (sb[j + 1, :n] - sa[j + 1, :n])) for j in (2, 4))) / size
+        yield float(a[f"at{i}_t"]), [float(d[max(n - hi, 0) if hi else 0:n - lo + 1].max()) for lo, hi in BINS]
+        i += 1
+
+
+def measure_rows(raw):
+    """the measurements behind the test: 2m/r of the free solutions, black holes continued to 0.8, the margin changed
+    on purpose, and the runs with the outer region kept"""
+    import glob
+    rows = []
+    path = lambda *v: os.path.join(raw, *v)
+    for sol in (1, 2):
+        for K in (512, 1024):
+            f = path("measure", f"free_s{sol}_K{K}.npz")
+            run = load(f)
+            rows.append(run_row(run["meta"], row="free", sol=sol, K=K, pair="-"))
+            rows += zero_rows(run, run["zeros"], f[:-4] + ".dist.json", sol=sol, K=K, pair="-", mode="free")
+    for f in sorted(glob.glob(path("measure", "bh_s[12]_?.npz"))):
+        m = meta_of(f)
+        rows.append(dict(run_row(m, row="continued", sol=int(os.path.basename(f)[4]), K=m["K"], pair=m["pair"]),
+                         depth=m["crossed_depth"], least_after=f"{m['back']:.4f}"))
+    for t, worst in margin_change(path("measure", "poke_off_K512.npz"), path("measure", "poke_on_K512.npz")):
+        for (lo, hi), v in zip(BINS, worst):
+            rows.append(dict(row="margin", sol=2, K=512, pair="-", mode="times 1.01", t_end=f"{t:.3f}",
+                             depth=f"{lo}-{hi}" if hi else f"{lo}-", change=f"{v:.1e}"))
+    for t, v in margin_grid(path("measure", "poke_off_K512.npz"), path("measure", "poke_off_K1024.npz")):
+        rows.append(dict(row="margin", sol=2, K=512, pair="-", mode="h halved", t_end=f"{t:.3f}", change=f"{v:.1e}"))
+    for f in sorted(glob.glob(path("outer_kept", "e0_*.npz"))):
+        m = meta_of(f)
+        rows.append(run_row(m, row="outer kept", sol=1, K=m["K"], pair="-"))
+    return rows
+
+
+def margin_grid(coarse, fine):
+    """at each kept time, the largest change of X and Pt up to the end when h is halved, over the field's size"""
+    a, b = np.load(coarse), np.load(fine)
+    i = 0
+    while f"at{i}_t" in a.files and f"at{i}_t" in b.files:
+        sa, sb = a[f"at{i}_s"], b[f"at{i}_s"][:, ::2]
+        n = min(sa.shape[1], sb.shape[1])
+        size = max(np.abs(sa[2, :n]).max(), np.abs(sa[4, :n]).max())
+        d = max(np.abs((sb[j, :n] - sa[j, :n]) + (sb[j + 1, :n] - sa[j + 1, :n])).max() for j in (2, 4))
+        yield float(a[f"at{i}_t"]), float(d / size)
+        i += 1
+
+
+def zero_rows(run, zeros, dist_file=None, **head):
+    """one row per zero (and one for t = 0): the periods that start there, and the distances just after it"""
+    near = []
+    if dist_file and os.path.exists(dist_file):
+        with open(dist_file) as f:
+            near = json.load(f)["rows"]
+    half = half_periods(zeros) if len(zeros) > 2 else []
+    full = full_periods(zeros)
+    out = []
+    for k in range(len(zeros) + 1):
+        row = dict(head, row="zero", index=k, p=run["meta"]["p"], outcome=run["meta"]["outcome"])
+        if k:
+            row["zero"] = repr(float(zeros[k - 1]))
+            if k <= len(half):
+                row["half_period"] = f"{half[k - 1]:.6f}"
+            if k % 2 and (k - 1) // 2 < len(full):
+                row["full_period"] = f"{full[(k - 1) // 2]:.6f}"
+        after = [v for v in near if v["t"] >= (zeros[k - 1] if k else 0.0)]
+        if after:
+            row["d1"], row["d2"] = f"{after[0]['d1']:.4f}", f"{after[0]['d2']:.4f}"
+        out.append(row)
+    return out
+
+
+def table(raw, out):
+    import csv
+    import glob
+    rows = []
+    for name in ("on_K512", "on_K1024", "off_K512", "off_K1024", "two", "stretch"):
+        path = os.path.join(raw, "regrid", name + ".npz")
+        run = load(path)
+        mode = {"off": "fixed", "on": "regrid"}.get(name.split("_")[0], name)
+        rows += zero_rows(run, run["zeros"], path[:-4] + ".dist.json", sol=1, K=run["meta"]["K"], pair="-", mode=mode)
+    for folder in sorted(glob.glob(os.path.join(raw, "bis", "s[12]_K*"))):
+        name = re.fullmatch(r"s([12])_K(\d+)_([ab])(?:_E(0|1e-5))?(_race)?", os.path.basename(folder))
+        if not name or not os.path.isdir(folder):     # logs, and runs set aside (_oldtest, _stopped)
+            continue
+        head = dict(sol=int(name[1]), K=int(name[2]), pair=name[3], E=name[4] or "1e-3", planted="race" if name[5] else "")
+        if not os.path.exists(os.path.join(folder, "bisect.json")):     # its two ends did not bracket
+            for f in sorted(glob.glob(os.path.join(folder, "run_*.npz"))):
+                run = load(f)
+                rows.append(run_row(run["meta"], row="end", mode="no bracket", **head))
+                rows += zero_rows(run, run["zeros"], f[:-4] + ".dist.json", mode=f"end p={run['meta']['p']!r}", **head)
+            continue
+        with open(os.path.join(folder, "bisect.json")) as f:
+            B = json.load(f)
+        with open(os.path.join(folder, "analysis.json")) as f:
+            A = json.load(f)
+        before = []                                 # the labels under the first test and under the one before this
+        for other in ("_oldtest", "_prevlabel"):
+            f = os.path.join(folder + other, "bisect.json")
+            if os.path.exists(f):
+                with open(f) as g:
+                    before.append({v[0]: v[1] for v in json.load(g)["runs"]})
+            else:
+                before.append({})
+        factor = math.exp(DELTA[1] / A["gamma_fit"]) if A["gamma_fit"] > 0 else float("nan")
+        rows.append(dict(head, row="bisection", mode="tuned", p=repr(A["pstar"]), width=f"{A['width']:.2e}",
+                         tstar=repr(A["tstar"]), zeros=len(A["zeros"]), factor_per_echo=f"{factor:.2f}"))
+        lo = os.path.join(folder, f"run_{B['lo']!r}")
+        rows += zero_rows(load(lo + ".npz"), np.array(A["zeros"]), lo + ".dist.json", mode="tuned", **head)
+        for mode, file in (("off+", "off_plus"), ("off-", "off_minus")):
+            if os.path.exists(os.path.join(folder, file + ".npz")):     # the planted race has none
+                run = load(os.path.join(folder, file + ".npz"))
+                rows += zero_rows(run, run["zeros"], mode=mode, **head)
+        for p, *_ in B["runs"]:
+            m = meta_of(os.path.join(folder, f"run_{p!r}.npz"))
+            rows.append(dict(run_row(m, row="run", mode="bisection", **head),
+                             **{k: old.get(p, "-") if old else "" for k, old in zip(("label_before", "label_prev"), before)}))
+    rows += measure_rows(raw)
+    with open(out, "w", newline="") as f:
+        w = csv.DictWriter(f, COLUMNS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print(len(rows), "rows ->", out)
+
+
+MUTATIONS = ("two", "stretch", "off", "label", "target", "race")
+
+
+def check(path, mutate="", part=""):
+    """the bars, from the table alone; returns the number missed. part "control": without solution 2's tuned runs"""
+    import csv
+    assert mutate in ("",) + MUTATIONS, mutate
+    with open(path, newline="") as f:
+        rows = list(csv.DictReader(f))
+    delta = {1: DELTA[2], 2: DELTA[1]} if mutate == "target" else DELTA
+    missed = []
+
+    def bar(ok, text):
+        print("PASS" if ok else "FAIL", text)
+        if not ok:
+            missed.append(text)
+
+    def pick(**want):
+        return [v for v in rows if all(v[k] == str(w) for k, w in want.items())]
+
+    def values(sel, key):
+        return [float(v[key]) for v in sel if v[key]]
+
+    # the grid that follows the echo, on solution 1 with nothing added
+    for K in (512, 1024):
+        mode = mutate if mutate in ("two", "stretch") else "regrid"
+        sel = pick(row="zero", mode=mode, sol=1, **({} if mode != "regrid" else {"K": K}))
+        half, d1 = values(sel, "half_period"), values(sel, "d1")
+        bar(len(half) >= 2 and all(abs(v / delta[1] - 1) < 1e-3 for v in half) and max(d1) <= 0.01,
+            f"regrid test, K = {K}: {len(half)} half periods within 0.1 % of solution 1's {half}, d1 <= {max(d1)}")
+    for sol in (1, 2):
+        for K in (512, 1024):
+            half = values(pick(row="zero", mode="free", sol=sol, K=K), "half_period")
+            bar(bool(half) and abs(half[0] / delta[sol] - 1) < 0.01,
+                f"free solution {sol}, K = {K}: first full echo {half[:1]} within 1 % of {delta[sol]}")
+            mu = values(pick(row="free", sol=sol, K=K), "max_mu")
+            bar(bool(mu) and mu[0] < 0.4, f"free solution {sol}, K = {K}: largest 2m/r {mu} under 0.4")
+    sets = sorted({(int(v["sol"]), int(v["K"]), v["pair"], v["E"]) for v in pick(row="bisection", planted="")
+                   if not (part == "control" and v["sol"] == "2")})
+
+    def judged(**head):
+        """threshold or race for one bisection's runs"""
+        runs = [(float(v["p"]), v["outcome"], float(v["smin_deep"])) for v in pick(row="run", **head) if v["smin_deep"]]
+        call, fall = verdict(runs, float(pick(row="bisection", **head)[0]["p"]))
+        return call, ", ".join(f"{v:.3g} ({k})" for k, v in fall.items())
+
+    planted = pick(row="bisection", planted="race")
+    for v in planted:
+        call, fall = judged(sol=v["sol"], K=v["K"], pair=v["pair"], E=v["E"], planted="race")
+        bar(call == "race", f"planted race (end from r = {pick(row='run', planted='race')[0]['x0']}): called a {call}, "
+            f"scale falls by {fall}")
+    bar(bool(planted), "a planted race was run")
+    for sol, K, pair, E in sets:
+        head = dict(sol=sol, K=K, pair=pair, E=E, planted="")
+        name = f"solution {sol}, K = {K}, pair {pair}, E = {E}"
+        tuned = pick(row="zero", mode="off+" if mutate == "off" else "tuned", **head)
+        full = values(tuned, "full_period")
+        if sol == 1:
+            good = sum(abs(v / delta[1] - 1) < 0.01 for v in full)
+            bar(good >= 3 and good == len(full), f"{name}: {good} of {len(full)} full echoes within 1 % of {delta[1]}")
+            factor = float(pick(row="bisection", **head)[0]["factor_per_echo"])
+            want = math.exp(DELTA[1] / GAMMA1)
+            bar(abs(factor / want - 1) < 0.2, f"{name}: one echo per factor {factor} in |p - p*| ({want:.1f} +- 20 %)")
+        elif E != "1e-3":                               # the second test of solution 2
+            z = [v for v in tuned if v["index"] != "0"]
+            half = [float(v["half_period"]) if v["half_period"] else float("nan") for v in z]
+            d1, d2 = ([float(v[k]) if v[k] else float("nan") for v in z] for k in ("d1", "d2"))
+            bar(bool(half) and abs(half[0] / delta[2] - 1) < 0.02,
+                f"{name}: first full echo {half[:1]} within 2 % of {delta[2]}")
+            left = next((k for k, v in enumerate(d2) if v > 0.1), len(z))
+            two = [(half[k], half[k + 2]) for k in range(left, len(z) - 4)
+                   if all(abs(half[j] / delta[1] - 1) < 0.01 for j in (k, k + 2)) and max(d1[k:k + 5]) < 0.02]
+            bar(bool(two), f"{name}: after leaving solution 2 (zero {left + 1}), two full echoes within 1 % of {delta[1]} "
+                f"with the distance to solution 1 under 0.02: {two[:1]}")
+        else:
+            bar(len(full) >= 3 and abs(full[0] / delta[2] - 1) < 0.05,
+                f"{name}: first full echo {full[:1]} within 5 % of {delta[2]}")
+            bar(len(full) >= 3 and all(abs(v / delta[1] - 1) < 0.01 for v in full[-2:]),
+                f"{name}: last two full echoes {full[-2:]} within 1 % of {delta[1]}")
+        for mode in ("off+", "off-"):
+            h = [float(v["half_period"]) if v["half_period"] else 0.0
+                 for v in pick(row="zero", mode=mode, **head) if v["index"] != "0"]
+            two = [(h[k], h[k + 2]) for k in range(len(h) - 2)
+                   if all(abs(h[j] / DELTA[1] - 1) < 0.01 for j in (k, k + 2))]
+            bar(len(h) >= 3 and not two, f"{name}: p off by 1e-3 ({mode}), periods {[v for v in h if v]}: no two echoes "
+                f"within 1 % of {DELTA[1]}")
+        runs = pick(row="run", **head)
+        if mutate == "label":
+            pstar = float(pick(row="bisection", **head)[0]["p"])
+            near = min(runs, key=lambda v: abs(float(v["p"]) - pstar))
+            near["outcome"] = "bh" if side_of(near["outcome"]) != "bh" else "no deep collapse"
+        quiet = [v for v in runs if side_of(v["outcome"]) == "no deep collapse"]
+        halted = [v for v in quiet if v["why"] == "halted"]
+        wrong = ([v["p"] for v in runs if (v["outcome"] == "bh") != (float(v["deep_mu"]) >= BH_MU)]
+                 + [v["p"] for v in quiet if v not in halted and float(v["max_mu"]) >= BH_MU]
+                 + [v["p"] for v in halted if not int(v["halt_depth"]) < BH_DEPTH])
+        odd = sum(v["outcome"] == "undecided" for v in runs)
+        shallow = sum(v["peak_depth"] != "" and int(v["peak_depth"]) < BH_DEPTH for v in quiet if v not in halted)
+        bar(not odd, f"{name}: {odd} undecided runs")
+        bar(not shallow, f"{name}: {shallow} dispersals judged against a peak of M next to the end")
+        changed = "".join(
+            f"; {sum(side_of(v[k]) != side_of(v['outcome']) for v in runs if v[k] not in ('', '-'))} labels changed from {what}"
+            for k, what in (("label_before", "the first test"), ("label_prev", "the test before this"))
+            if any(v[k] for v in runs))
+        bar(not wrong, f"{name}: {len(runs)} labels ({len(halted)} halted) agree with the stored 2m/r ({len(wrong)} do not)"
+            + changed)
+        call, fall = judged(**(dict(head, planted="race") if mutate == "race" and sol == 1 else head))
+        bar(call == "threshold", f"{name}: a {call}, the smallest scale falls towards p* by {fall}")
+    if part != "control":
+        for v in pick(row="end", sol=2):
+            if v["outcome"] == "undecided":
+                bar(False, f"solution 2, K = {v['K']}, pair {v['pair']}: no bisection, the end p = {v['p']} is undecided "
+                    f"({v['why']}, t = {v['t_end']})")
+        grids = sorted({K for s_, K, pair, E in sets if s_ == 2 and pair == "a" and E == "1e-3"})
+        bar(len(grids) >= 2, f"solution 2, pair a, E = 1e-3 on two grids: {grids}")
+        for E in ("1e-5", "0"):
+            bar(any(s_ == 2 and e == E for s_, _, _, e in sets), f"solution 2, E = {E}: a bisection was made")
+    print(f"{len(missed)} bars missed" + (f" (mutated: {mutate})" if mutate else ""))
+    return len(missed)
+
+
+def main():
+    pos = [a for a in sys.argv[1:] if not a.startswith("--")]
+    kw = dict((a[2:].split("=", 1) + [""])[:2] for a in sys.argv[1:] if a.startswith("--"))
+    if pos[:1] == ["data"]:
+        data(kw["state"], kw.get("like"), int(kw.get("K", 512)), kw["out"])
+        return 0
+    if pos[:1] == ["run"]:
+        meta, zs, snaps, hist, centre, fixed = evolve(
+            kw["data"], float(kw["p"]), kw.get("pair", "a"), float(kw.get("E", 1e-3)), int(kw.get("zeros", 16)),
+            "no-regrid" not in kw, kw.get("mutate", ""), log=lambda m: print(m, flush=True),
+            bh=float(kw.get("bh", BH_MU)), chunk=int(kw.get("chunk", CHUNK)), poke=float(kw.get("poke", 1.0)),
+            x0=float(kw.get("x0", X0)),
+            at=[float(v) for v in kw["at"].split(",")] if "at" in kw else ())
+        save(kw["out"], meta, zs, snaps, hist, centre, fixed)
+        print(json.dumps(meta))
+        print("zeros", " ".join(f"{z:.10f}" for z in zs))
+        if len(zs) > 2:
+            print("Delta", " ".join(f"{v:.5f}" for v in half_periods(zs)))
+        return 0
+    if pos[:1] == ["bisect"]:
+        more = dict(pair=kw.get("pair", "a"), E=float(kw.get("E", 1e-3)), zeros=int(kw.get("zeros", 40)),
+                    x0=float(kw.get("x0", X0)))
+        return bisect(kw["data"], float(kw["lo"]), float(kw["hi"]), kw["dir"], int(kw.get("procs", 11)),
+                      float(kw.get("tol", 1e-14)), more)
+    if pos[:1] == ["analyze"]:
+        o = analyze(pos[1], pos[2:])
+        print(f"{o['folder']}: p* {o['pstar']!r} +- {o['width'] / 2:.1e}, {len(o['zeros'])} shared zeros, T* {o['tstar']:.10f}")
+        print("  half-echo periods", " ".join(f"{v:.5f}" for v in o["half_periods"]))
+        print("  full-echo periods", " ".join(f"{v:.5f}" for v in o["full_periods"]))
+        print(f"  departure: -ln(T* - t) = c + {o['gamma_fit']:.4f} ln(1/|p - p*|), {o['gamma_points']} runs, "
+              f"rms {o['gamma_spread']:.3f}")
+        for u in o["undecided"]:
+            print(f"  stopped at p = {u['p']!r} ({u['outcome']} {u['why']}), t = {u['t_end']:.8f}, {u['zeros']} zeros, "
+                  f"2m/r {u['max_mu']:.4f}; "
+                  f"reached lo {o['lo']!r} hi {o['hi']!r}")
+        print(f"  {o['verdict']}: the smallest scale of the ten closest runs is under that {RACE_FAR:.0e} times farther by "
+              + ", ".join(f"{v:.3g} ({k})" for k, v in o["scale_fall"].items()))
+        for side, rows in o["last"].items():
+            print(f"  {side}: p, time, smallest scale, deep 2m/r")
+            for p, t, smin, mu, why in rows:
+                print(f"    {p!r:24s} {t:.10f} {smin:.3e} {mu:.4f} {why}")
+        for c in o["controls"]:
+            print(f"  off by {c['p'] - o['pstar']:+.1e}: {c['outcome']}, {c['zeros']} zeros, {c['shared_zeros']} shared, periods "
+                  + " ".join(f"{v:.4f}" for v in c["full_periods"]))
+        return 0
+    if pos[:1] == ["table"]:
+        table(pos[1], kw.get("out", os.path.join(HERE, "data", "near_tuned.csv")))
+        return 0
+    if pos[:1] == ["check"]:
+        return 1 if check(kw.get("csv") or os.path.join(HERE, "data", "near_tuned.csv"), kw.get("mutate", ""),
+                          kw.get("part", "")) else 0
+    if pos[:1] == ["dist"]:
+        for p in pos[1:]:
+            rows = dist(p, kw["s1"], kw["s2"], kw.get("like"), p[:-4] + ".dist.json")
+            print(os.path.basename(p), " ".join(f"{r['d1']:.3f}/{r['d2']:.3f}" for r in rows))
+        return 0
+    sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

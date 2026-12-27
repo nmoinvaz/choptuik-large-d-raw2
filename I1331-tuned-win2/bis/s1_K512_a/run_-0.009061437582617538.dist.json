@@ -11,12 +11,15 @@
   "mutate": "",
   "bh": 0.5,
   "poke": 1.0,
+  "x0": 1.15,
+  "halt_depth": null,
   "outcome": "bh",
   "t_end": 0.7467416511284535,
   "steps": 26368,
   "regrids": 28,
   "cells_end": 8708,
   "smin": 2.2524131362344617e-09,
+  "smin_deep": 2.2524131362344617e-09,
   "M0": 0.6067807893056695,
   "max_mu": 0.5058710038246153,
   "max_mu_at": 3.156846573714354e-07,
@@ -28,11 +31,12 @@
   "why": "",
   "shallow": null,
   "crossed": 0.7467416511284535,
+  "crossed_depth": 7651,
   "back": null,
   "halt": null,
   "zeros": 15,
   "end": 0.04565958423079179,
-  "wall": 148.2
+  "wall": 149.3
  },
  "rows": [
   {

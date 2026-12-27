@@ -330,3 +330,8 @@ nearest 1e4 times farther from p*; else a race.
 | planted race, solution 1, h = 1/512, end from r < 1.15 | called a race; its boundary has few echoes |
 | solution 2, h = 1/1024, E = 1e-5 | bisection runs; first full echo within 2 % of 2.902559, then 2 full echoes within 1 % of 2.389189 with distance to solution 1 under 0.02 |
 | solution 2, E = 0 | the same two periods |
+
+Planted race, chosen 02:50 UTC after single probe runs and before its bisection: end from r = 1.075, ends p = -0.01
+(black hole, t = 0.7421) and -0.0096 (halted, 0.469 deep). Forecast: the bisection converges near p = -0.0097 at t about
+0.743, and the smallest scale stops falling: called a race. A wider bracket from 0 would stop in a band of shallow runs
+near p = -0.012.
