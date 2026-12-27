@@ -1,0 +1,10 @@
+  cut      --mutate=        exit 0 (expected 0)
+  cut      --mutate=jump    exit 1 (expected 1)
+  cut      --mutate=dim     exit 1 (expected 1)
+  cut      --mutate=harm    exit 1 (expected 1)
+  cut      --mutate=period  exit 1 (expected 1)
+  tables   --mutate=        exit 0 (expected 0)
+  tables   --mutate=dd      exit 1 (expected 1)
+  resid64  --mutate=        exit 0 (expected 0)
+  resid64  --mutate=entry   exit 1 (expected 1)
+ok   0 of 9 commands gave the wrong exit code

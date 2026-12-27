@@ -1,0 +1,1615 @@
+d3_D5.4_M65_N4x28+64_1.3_0.0045_n1: 5 pieces [28, 28, 28, 28, 64], Gp 287, Gauss points 335, 2 s
+  cut 0 eps 0      U 0.0094: imposed slow_outer 9.6e-08 fast_inner 2.0e-06; not imposed slow_inner 2.4e-07 fast_outer 2.0e-06
+  cut 0 eps 1e-05  U 0.0094: imposed slow_outer 9.6e-08 fast_inner 2.0e-06; not imposed slow_inner 2.4e-07 fast_outer 2.0e-06
+  cut 0 eps 0.0001 U 0.0094: imposed slow_outer 9.6e-08 fast_inner 2.0e-06; not imposed slow_inner 2.3e-07 fast_outer 2.0e-06
+  cut 0 eps 0.001  U 0.0093: imposed slow_outer 9.4e-08 fast_inner 2.0e-06; not imposed slow_inner 1.6e-07 fast_outer 2.0e-06
+  cut 0 eps 0.01   U 0.0092: imposed slow_outer 8.4e-08 fast_inner 2.0e-06; not imposed slow_inner 1.0e-07 fast_outer 2.0e-06
+  cut 1 eps 0      U 0.0382: imposed slow_outer 3.3e-08 fast_inner 3.6e-07; not imposed slow_inner 1.5e-07 fast_outer 3.6e-07
+  cut 1 eps 1e-05  U 0.0382: imposed slow_outer 3.3e-08 fast_inner 3.6e-07; not imposed slow_inner 1.5e-07 fast_outer 3.6e-07
+  cut 1 eps 0.0001 U 0.0382: imposed slow_outer 3.3e-08 fast_inner 3.6e-07; not imposed slow_inner 1.4e-07 fast_outer 3.6e-07
+  cut 1 eps 0.001  U 0.0381: imposed slow_outer 3.3e-08 fast_inner 3.6e-07; not imposed slow_inner 8.8e-08 fast_outer 3.6e-07
+  cut 1 eps 0.01   U 0.0377: imposed slow_outer 3.3e-08 fast_inner 3.6e-07; not imposed slow_inner 3.9e-08 fast_outer 3.6e-07
+  cut 2 eps 0      U 0.1269: imposed slow_outer 2.2e-08 fast_inner 1.1e-07; not imposed slow_inner 2.2e-08 fast_outer 1.1e-07
+  cut 2 eps 1e-05  U 0.1269: imposed slow_outer 2.2e-08 fast_inner 1.1e-07; not imposed slow_inner 2.2e-08 fast_outer 1.1e-07
+  cut 2 eps 0.0001 U 0.1269: imposed slow_outer 2.2e-08 fast_inner 1.1e-07; not imposed slow_inner 2.2e-08 fast_outer 1.1e-07
+  cut 2 eps 0.001  U 0.1267: imposed slow_outer 2.2e-08 fast_inner 1.1e-07; not imposed slow_inner 2.1e-08 fast_outer 1.1e-07
+  cut 2 eps 0.01   U 0.1254: imposed slow_outer 2.2e-08 fast_inner 1.1e-07; not imposed slow_inner 2.1e-08 fast_outer 1.0e-07
+  cut 3 eps 0      U 0.4000: imposed slow_outer 7.4e-08 fast_inner 2.6e-07; not imposed slow_inner 7.4e-08 fast_outer 2.6e-07
+  cut 3 eps 1e-05  U 0.4000: imposed slow_outer 7.4e-08 fast_inner 2.6e-07; not imposed slow_inner 7.4e-08 fast_outer 2.6e-07
+  cut 3 eps 0.0001 U 0.4000: imposed slow_outer 7.4e-08 fast_inner 2.6e-07; not imposed slow_inner 7.4e-08 fast_outer 2.6e-07
+  cut 3 eps 0.001  U 0.3995: imposed slow_outer 7.4e-08 fast_inner 2.6e-07; not imposed slow_inner 7.4e-08 fast_outer 2.6e-07
+  cut 3 eps 0.01   U 0.3955: imposed slow_outer 7.5e-08 fast_inner 2.5e-07; not imposed slow_inner 7.3e-08 fast_outer 2.6e-07
+FAIL d3_D5.4_M65_N4x28+64_1.3_0.0045_n1: the two rows that are not imposed, largest at a cut 2.01e-06 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 9.2e-06 (tolerance 1e-11)
+  piece 0: U 0.000..0.009  r1 3.1e-05 r2 2.1e-03 r3 9.3e-16 r4 5.6e-17
+  piece 1: U 0.009..0.038  r1 9.8e-07 r2 4.0e-06 r3 2.6e-15 r4 3.6e-17
+  piece 2: U 0.038..0.127  r1 1.9e-07 r2 3.1e-07 r3 1.5e-15 r4 2.1e-17
+  piece 3: U 0.127..0.400  r1 1.5e-07 r2 4.3e-08 r3 3.8e-16 r4 1.0e-17
+  piece 4: U 0.400..1.300  r1 1.9e-07 r2 4.6e-08 r3 8.6e-16 r4 1.1e-16
+  cone row r5 1.5e-08
+FAIL d3_D5.4_M65_N4x28+64_1.3_0.0045_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 9.40e-08 (tolerance 1e-9)
+  piece 0 momentum constraint 1.4e-07
+  piece 1 momentum constraint 7.5e-08
+  piece 2 momentum constraint 2.9e-08
+  piece 3 momentum constraint 9.3e-08
+  piece 4 momentum constraint 1.9e-07
+d3_D5.4_M73_N4x28+56_1.3_0.0045_n1: 5 pieces [28, 28, 28, 28, 56], Gp 323, Gauss points 320, 2 s
+  cut 0 eps 0      U 0.0094: imposed slow_outer 1.5e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.1e-07
+  cut 0 eps 1e-05  U 0.0094: imposed slow_outer 1.5e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.1e-07
+  cut 0 eps 0.0001 U 0.0094: imposed slow_outer 1.5e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.1e-07
+  cut 0 eps 0.001  U 0.0093: imposed slow_outer 1.5e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.1e-07
+  cut 0 eps 0.01   U 0.0092: imposed slow_outer 1.3e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.0e-07
+  cut 1 eps 0      U 0.0382: imposed slow_outer 3.3e-09 fast_inner 5.0e-08; not imposed slow_inner 3.2e-09 fast_outer 5.0e-08
+  cut 1 eps 1e-05  U 0.0382: imposed slow_outer 3.3e-09 fast_inner 5.0e-08; not imposed slow_inner 3.2e-09 fast_outer 5.0e-08
+  cut 1 eps 0.0001 U 0.0382: imposed slow_outer 3.3e-09 fast_inner 5.0e-08; not imposed slow_inner 3.2e-09 fast_outer 5.0e-08
+  cut 1 eps 0.001  U 0.0381: imposed slow_outer 3.3e-09 fast_inner 5.0e-08; not imposed slow_inner 3.3e-09 fast_outer 5.0e-08
+  cut 1 eps 0.01   U 0.0377: imposed slow_outer 3.3e-09 fast_inner 5.2e-08; not imposed slow_inner 3.3e-09 fast_outer 4.9e-08
+  cut 2 eps 0      U 0.1269: imposed slow_outer 2.7e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 2 eps 1e-05  U 0.1269: imposed slow_outer 2.7e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 2 eps 0.0001 U 0.1269: imposed slow_outer 2.7e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 2 eps 0.001  U 0.1267: imposed slow_outer 2.7e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 2 eps 0.01   U 0.1254: imposed slow_outer 2.8e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.3e-08
+  cut 3 eps 0      U 0.4000: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.2e-08
+  cut 3 eps 1e-05  U 0.4000: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.2e-08
+  cut 3 eps 0.0001 U 0.4000: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.2e-08
+  cut 3 eps 0.001  U 0.3995: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.2e-08
+  cut 3 eps 0.01   U 0.3955: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.3e-08
+FAIL d3_D5.4_M73_N4x28+56_1.3_0.0045_n1: the two rows that are not imposed, largest at a cut 3.09e-07 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 9.1e-08 (tolerance 1e-11)
+  piece 0: U 0.000..0.009  r1 5.9e-06 r2 4.6e-04 r3 9.5e-16 r4 5.6e-17
+  piece 1: U 0.009..0.038  r1 1.5e-07 r2 6.2e-07 r3 3.0e-15 r4 3.7e-17
+  piece 2: U 0.038..0.127  r1 2.5e-08 r2 4.5e-08 r3 1.3e-15 r4 2.0e-17
+  piece 3: U 0.127..0.400  r1 2.5e-08 r2 7.1e-09 r3 4.0e-16 r4 1.0e-17
+  piece 4: U 0.400..1.300  r1 3.3e-08 r2 7.7e-09 r3 4.7e-16 r4 6.3e-17
+  cone row r5 2.2e-09
+FAIL d3_D5.4_M73_N4x28+56_1.3_0.0045_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.12e-09 (tolerance 1e-9)
+  piece 0 momentum constraint 2.0e-08
+  piece 1 momentum constraint 1.1e-08
+  piece 2 momentum constraint 4.0e-09
+  piece 3 momentum constraint 1.4e-08
+  piece 4 momentum constraint 2.9e-08
+d3_D5.4_M73_N4x28+64_1.3_0.0045_n1: 5 pieces [28, 28, 28, 28, 64], Gp 323, Gauss points 335, 2 s
+  cut 0 eps 0      U 0.0094: imposed slow_outer 1.5e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.1e-07
+  cut 0 eps 1e-05  U 0.0094: imposed slow_outer 1.5e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.1e-07
+  cut 0 eps 0.0001 U 0.0094: imposed slow_outer 1.5e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.1e-07
+  cut 0 eps 0.001  U 0.0093: imposed slow_outer 1.5e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.1e-07
+  cut 0 eps 0.01   U 0.0092: imposed slow_outer 1.3e-08 fast_inner 3.1e-07; not imposed slow_inner 1.5e-08 fast_outer 3.0e-07
+  cut 1 eps 0      U 0.0382: imposed slow_outer 3.3e-09 fast_inner 5.0e-08; not imposed slow_inner 3.3e-09 fast_outer 5.0e-08
+  cut 1 eps 1e-05  U 0.0382: imposed slow_outer 3.3e-09 fast_inner 5.0e-08; not imposed slow_inner 3.3e-09 fast_outer 5.0e-08
+  cut 1 eps 0.0001 U 0.0382: imposed slow_outer 3.3e-09 fast_inner 5.0e-08; not imposed slow_inner 3.3e-09 fast_outer 5.0e-08
+  cut 1 eps 0.001  U 0.0381: imposed slow_outer 3.3e-09 fast_inner 5.0e-08; not imposed slow_inner 3.3e-09 fast_outer 5.0e-08
+  cut 1 eps 0.01   U 0.0377: imposed slow_outer 3.3e-09 fast_inner 5.2e-08; not imposed slow_inner 3.3e-09 fast_outer 4.9e-08
+  cut 2 eps 0      U 0.1269: imposed slow_outer 2.7e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 2 eps 1e-05  U 0.1269: imposed slow_outer 2.7e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 2 eps 0.0001 U 0.1269: imposed slow_outer 2.7e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 2 eps 0.001  U 0.1267: imposed slow_outer 2.7e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 2 eps 0.01   U 0.1254: imposed slow_outer 2.8e-09 fast_inner 1.4e-08; not imposed slow_inner 2.7e-09 fast_outer 1.4e-08
+  cut 3 eps 0      U 0.4000: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.2e-08
+  cut 3 eps 1e-05  U 0.4000: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.2e-08
+  cut 3 eps 0.0001 U 0.4000: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.2e-08
+  cut 3 eps 0.001  U 0.3995: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.2e-08
+  cut 3 eps 0.01   U 0.3955: imposed slow_outer 1.2e-08 fast_inner 4.2e-08; not imposed slow_inner 1.2e-08 fast_outer 4.3e-08
+FAIL d3_D5.4_M73_N4x28+64_1.3_0.0045_n1: the two rows that are not imposed, largest at a cut 3.09e-07 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 1.3e-07 (tolerance 1e-11)
+  piece 0: U 0.000..0.009  r1 5.9e-06 r2 4.6e-04 r3 1.2e-15 r4 5.3e-17
+  piece 1: U 0.009..0.038  r1 1.5e-07 r2 6.2e-07 r3 2.2e-15 r4 3.8e-17
+  piece 2: U 0.038..0.127  r1 2.5e-08 r2 4.5e-08 r3 9.2e-16 r4 2.0e-17
+  piece 3: U 0.127..0.400  r1 2.5e-08 r2 7.1e-09 r3 4.1e-16 r4 1.0e-17
+  piece 4: U 0.400..1.300  r1 3.3e-08 r2 7.7e-09 r3 7.2e-16 r4 1.1e-16
+  cone row r5 2.2e-09
+ok   d3_D5.4_M73_N4x28+64_1.3_0.0045_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 8.97e-10 (tolerance 1e-9)
+  piece 0 momentum constraint 2.0e-08
+  piece 1 momentum constraint 1.1e-08
+  piece 2 momentum constraint 4.0e-09
+  piece 3 momentum constraint 1.4e-08
+  piece 4 momentum constraint 2.9e-08
+p4_D6.6_M57_N25+25+24+24+24+34_1.2_0.00482_n1: 6 pieces [25, 25, 24, 24, 24, 34], Gp 251, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0082: imposed slow_outer 1.1e-06 fast_inner 1.2e-05; not imposed slow_inner 1.1e-06 fast_outer 1.2e-05
+  cut 0 eps 1e-05  U 0.0082: imposed slow_outer 1.1e-06 fast_inner 1.2e-05; not imposed slow_inner 1.1e-06 fast_outer 1.2e-05
+  cut 0 eps 0.0001 U 0.0082: imposed slow_outer 1.1e-06 fast_inner 1.2e-05; not imposed slow_inner 1.1e-06 fast_outer 1.2e-05
+  cut 0 eps 0.001  U 0.0082: imposed slow_outer 1.1e-06 fast_inner 1.2e-05; not imposed slow_inner 1.1e-06 fast_outer 1.1e-05
+  cut 0 eps 0.01   U 0.0081: imposed slow_outer 9.6e-07 fast_inner 1.2e-05; not imposed slow_inner 1.1e-06 fast_outer 1.1e-05
+  cut 1 eps 0      U 0.0306: imposed slow_outer 1.7e-07 fast_inner 3.3e-06; not imposed slow_inner 1.7e-07 fast_outer 3.3e-06
+  cut 1 eps 1e-05  U 0.0306: imposed slow_outer 1.7e-07 fast_inner 3.3e-06; not imposed slow_inner 1.7e-07 fast_outer 3.3e-06
+  cut 1 eps 0.0001 U 0.0306: imposed slow_outer 1.7e-07 fast_inner 3.3e-06; not imposed slow_inner 1.7e-07 fast_outer 3.3e-06
+  cut 1 eps 0.001  U 0.0305: imposed slow_outer 1.7e-07 fast_inner 3.3e-06; not imposed slow_inner 1.7e-07 fast_outer 3.3e-06
+  cut 1 eps 0.01   U 0.0302: imposed slow_outer 1.7e-07 fast_inner 3.4e-06; not imposed slow_inner 1.8e-07 fast_outer 3.2e-06
+  cut 2 eps 0      U 0.0911: imposed slow_outer 1.2e-07 fast_inner 9.0e-07; not imposed slow_inner 1.2e-07 fast_outer 9.0e-07
+  cut 2 eps 1e-05  U 0.0911: imposed slow_outer 1.2e-07 fast_inner 9.0e-07; not imposed slow_inner 1.2e-07 fast_outer 9.0e-07
+  cut 2 eps 0.0001 U 0.0911: imposed slow_outer 1.2e-07 fast_inner 9.0e-07; not imposed slow_inner 1.2e-07 fast_outer 9.0e-07
+  cut 2 eps 0.001  U 0.0910: imposed slow_outer 1.2e-07 fast_inner 9.0e-07; not imposed slow_inner 1.2e-07 fast_outer 9.0e-07
+  cut 2 eps 0.01   U 0.0902: imposed slow_outer 1.3e-07 fast_inner 9.0e-07; not imposed slow_inner 1.2e-07 fast_outer 8.9e-07
+  cut 3 eps 0      U 0.2552: imposed slow_outer 1.6e-07 fast_inner 6.6e-07; not imposed slow_inner 1.6e-07 fast_outer 6.6e-07
+  cut 3 eps 1e-05  U 0.2552: imposed slow_outer 1.6e-07 fast_inner 6.6e-07; not imposed slow_inner 1.6e-07 fast_outer 6.6e-07
+  cut 3 eps 0.0001 U 0.2552: imposed slow_outer 1.6e-07 fast_inner 6.6e-07; not imposed slow_inner 1.6e-07 fast_outer 6.6e-07
+  cut 3 eps 0.001  U 0.2550: imposed slow_outer 1.6e-07 fast_inner 6.6e-07; not imposed slow_inner 1.6e-07 fast_outer 6.6e-07
+  cut 3 eps 0.01   U 0.2527: imposed slow_outer 1.6e-07 fast_inner 6.5e-07; not imposed slow_inner 1.6e-07 fast_outer 6.6e-07
+  cut 4 eps 0      U 0.7000: imposed slow_outer 4.4e-07 fast_inner 1.7e-06; not imposed slow_inner 4.4e-07 fast_outer 1.7e-06
+  cut 4 eps 1e-05  U 0.7000: imposed slow_outer 4.4e-07 fast_inner 1.7e-06; not imposed slow_inner 4.4e-07 fast_outer 1.7e-06
+  cut 4 eps 0.0001 U 0.6999: imposed slow_outer 4.4e-07 fast_inner 1.7e-06; not imposed slow_inner 4.4e-07 fast_outer 1.7e-06
+  cut 4 eps 0.001  U 0.6993: imposed slow_outer 4.4e-07 fast_inner 1.7e-06; not imposed slow_inner 4.4e-07 fast_outer 1.7e-06
+  cut 4 eps 0.01   U 0.6930: imposed slow_outer 4.4e-07 fast_inner 1.7e-06; not imposed slow_inner 4.4e-07 fast_outer 1.7e-06
+FAIL p4_D6.6_M57_N25+25+24+24+24+34_1.2_0.00482_n1: the two rows that are not imposed, largest at a cut 1.15e-05 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 3.1e-07 (tolerance 1e-11)
+  piece 0: U 0.000..0.008  r1 5.4e-05 r2 3.9e-03 r3 8.6e-16 r4 1.6e-16
+  piece 1: U 0.008..0.031  r1 5.3e-06 r2 4.3e-05 r3 2.2e-15 r4 1.2e-16
+  piece 2: U 0.031..0.091  r1 1.6e-06 r2 5.9e-06 r3 1.4e-15 r4 3.4e-17
+  piece 3: U 0.091..0.255  r1 4.9e-07 r2 7.3e-07 r3 3.7e-16 r4 2.0e-17
+  piece 4: U 0.255..0.700  r1 1.0e-06 r2 4.3e-07 r3 1.7e-16 r4 1.2e-17
+  piece 5: U 0.700..1.200  r1 1.0e-06 r2 3.7e-07 r3 2.6e-16 r4 3.3e-17
+  cone row r5 7.5e-08
+FAIL p4_D6.6_M57_N25+25+24+24+24+34_1.2_0.00482_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.65e-09 (tolerance 1e-9)
+  piece 0 momentum constraint 2.6e-07
+  piece 1 momentum constraint 2.3e-07
+  piece 2 momentum constraint 1.5e-07
+  piece 3 momentum constraint 9.3e-08
+  piece 4 momentum constraint 6.3e-07
+  piece 5 momentum constraint 6.6e-07
+p4_D6.6_M73_N28+27+27+27+27+36_1.2_0.00482_n1: 6 pieces [28, 27, 27, 27, 27, 36], Gp 323, Gauss points 330, 1 s
+  cut 0 eps 0      U 0.0082: imposed slow_outer 1.3e-08 fast_inner 2.3e-07; not imposed slow_inner 1.3e-08 fast_outer 2.3e-07
+  cut 0 eps 1e-05  U 0.0082: imposed slow_outer 1.3e-08 fast_inner 2.3e-07; not imposed slow_inner 1.3e-08 fast_outer 2.3e-07
+  cut 0 eps 0.0001 U 0.0082: imposed slow_outer 1.3e-08 fast_inner 2.3e-07; not imposed slow_inner 1.3e-08 fast_outer 2.3e-07
+  cut 0 eps 0.001  U 0.0082: imposed slow_outer 1.3e-08 fast_inner 2.3e-07; not imposed slow_inner 1.3e-08 fast_outer 2.2e-07
+  cut 0 eps 0.01   U 0.0081: imposed slow_outer 1.1e-08 fast_inner 2.3e-07; not imposed slow_inner 1.3e-08 fast_outer 2.2e-07
+  cut 1 eps 0      U 0.0306: imposed slow_outer 2.7e-09 fast_inner 5.6e-08; not imposed slow_inner 2.6e-09 fast_outer 5.6e-08
+  cut 1 eps 1e-05  U 0.0306: imposed slow_outer 2.7e-09 fast_inner 5.6e-08; not imposed slow_inner 2.6e-09 fast_outer 5.6e-08
+  cut 1 eps 0.0001 U 0.0306: imposed slow_outer 2.7e-09 fast_inner 5.6e-08; not imposed slow_inner 2.6e-09 fast_outer 5.6e-08
+  cut 1 eps 0.001  U 0.0305: imposed slow_outer 2.6e-09 fast_inner 5.6e-08; not imposed slow_inner 2.6e-09 fast_outer 5.6e-08
+  cut 1 eps 0.01   U 0.0302: imposed slow_outer 2.6e-09 fast_inner 5.7e-08; not imposed slow_inner 2.7e-09 fast_outer 5.4e-08
+  cut 2 eps 0      U 0.0911: imposed slow_outer 1.8e-09 fast_inner 1.3e-08; not imposed slow_inner 1.9e-09 fast_outer 1.3e-08
+  cut 2 eps 1e-05  U 0.0911: imposed slow_outer 1.8e-09 fast_inner 1.3e-08; not imposed slow_inner 1.9e-09 fast_outer 1.3e-08
+  cut 2 eps 0.0001 U 0.0911: imposed slow_outer 1.8e-09 fast_inner 1.3e-08; not imposed slow_inner 1.9e-09 fast_outer 1.3e-08
+  cut 2 eps 0.001  U 0.0910: imposed slow_outer 1.8e-09 fast_inner 1.3e-08; not imposed slow_inner 1.9e-09 fast_outer 1.3e-08
+  cut 2 eps 0.01   U 0.0902: imposed slow_outer 1.9e-09 fast_inner 1.4e-08; not imposed slow_inner 1.9e-09 fast_outer 1.3e-08
+  cut 3 eps 0      U 0.2552: imposed slow_outer 3.2e-09 fast_inner 1.1e-08; not imposed slow_inner 3.2e-09 fast_outer 1.1e-08
+  cut 3 eps 1e-05  U 0.2552: imposed slow_outer 3.2e-09 fast_inner 1.1e-08; not imposed slow_inner 3.2e-09 fast_outer 1.1e-08
+  cut 3 eps 0.0001 U 0.2552: imposed slow_outer 3.2e-09 fast_inner 1.1e-08; not imposed slow_inner 3.2e-09 fast_outer 1.1e-08
+  cut 3 eps 0.001  U 0.2550: imposed slow_outer 3.2e-09 fast_inner 1.1e-08; not imposed slow_inner 3.2e-09 fast_outer 1.1e-08
+  cut 3 eps 0.01   U 0.2527: imposed slow_outer 3.3e-09 fast_inner 1.1e-08; not imposed slow_inner 3.1e-09 fast_outer 1.1e-08
+  cut 4 eps 0      U 0.7000: imposed slow_outer 1.1e-08 fast_inner 4.5e-08; not imposed slow_inner 1.1e-08 fast_outer 4.5e-08
+  cut 4 eps 1e-05  U 0.7000: imposed slow_outer 1.1e-08 fast_inner 4.5e-08; not imposed slow_inner 1.1e-08 fast_outer 4.5e-08
+  cut 4 eps 0.0001 U 0.6999: imposed slow_outer 1.1e-08 fast_inner 4.5e-08; not imposed slow_inner 1.1e-08 fast_outer 4.5e-08
+  cut 4 eps 0.001  U 0.6993: imposed slow_outer 1.1e-08 fast_inner 4.5e-08; not imposed slow_inner 1.1e-08 fast_outer 4.5e-08
+  cut 4 eps 0.01   U 0.6930: imposed slow_outer 1.1e-08 fast_inner 4.5e-08; not imposed slow_inner 1.1e-08 fast_outer 4.5e-08
+FAIL p4_D6.6_M73_N28+27+27+27+27+36_1.2_0.00482_n1: the two rows that are not imposed, largest at a cut 2.26e-07 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 1.1e-08 (tolerance 1e-11)
+  piece 0: U 0.000..0.008  r1 1.5e-06 r2 1.3e-04 r3 1.3e-15 r4 6.3e-17
+  piece 1: U 0.008..0.031  r1 1.1e-07 r2 8.2e-07 r3 2.5e-15 r4 5.5e-17
+  piece 2: U 0.031..0.091  r1 2.8e-08 r2 9.7e-08 r3 1.3e-15 r4 3.5e-17
+  piece 3: U 0.091..0.255  r1 7.3e-09 r2 1.1e-08 r3 6.7e-16 r4 2.0e-17
+  piece 4: U 0.255..0.700  r1 2.6e-08 r2 1.0e-08 r3 2.8e-16 r4 1.3e-17
+  piece 5: U 0.700..1.200  r1 2.6e-08 r2 9.9e-09 r3 3.4e-16 r4 2.4e-17
+  cone row r5 1.3e-09
+ok   p4_D6.6_M73_N28+27+27+27+27+36_1.2_0.00482_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 7.29e-11 (tolerance 1e-9)
+  piece 0 momentum constraint 4.6e-09
+  piece 1 momentum constraint 3.5e-09
+  piece 2 momentum constraint 2.1e-09
+  piece 3 momentum constraint 1.2e-09
+  piece 4 momentum constraint 1.3e-08
+  piece 5 momentum constraint 1.4e-08
+p4_D6.6_M81_N25+25+25+25+24+24+38_1.2_0.00482_n1: 7 pieces [25, 25, 25, 25, 24, 24, 38], Gp 357, Gauss points 358, 2 s
+  cut 0 eps 0      U 0.0062: imposed slow_outer 3.5e-09 fast_inner 4.0e-08; not imposed slow_inner 3.4e-09 fast_outer 4.0e-08
+  cut 0 eps 1e-05  U 0.0062: imposed slow_outer 3.5e-09 fast_inner 4.0e-08; not imposed slow_inner 3.4e-09 fast_outer 4.0e-08
+  cut 0 eps 0.0001 U 0.0062: imposed slow_outer 3.4e-09 fast_inner 4.0e-08; not imposed slow_inner 3.4e-09 fast_outer 4.0e-08
+  cut 0 eps 0.001  U 0.0062: imposed slow_outer 3.4e-09 fast_inner 4.0e-08; not imposed slow_inner 3.5e-09 fast_outer 4.0e-08
+  cut 0 eps 0.01   U 0.0062: imposed slow_outer 3.2e-09 fast_inner 4.1e-08; not imposed slow_inner 3.5e-09 fast_outer 4.0e-08
+  cut 1 eps 0      U 0.0206: imposed slow_outer 5.2e-10 fast_inner 1.1e-08; not imposed slow_inner 5.2e-10 fast_outer 1.1e-08
+  cut 1 eps 1e-05  U 0.0206: imposed slow_outer 5.2e-10 fast_inner 1.1e-08; not imposed slow_inner 5.2e-10 fast_outer 1.1e-08
+  cut 1 eps 0.0001 U 0.0206: imposed slow_outer 5.2e-10 fast_inner 1.1e-08; not imposed slow_inner 5.2e-10 fast_outer 1.1e-08
+  cut 1 eps 0.001  U 0.0206: imposed slow_outer 5.1e-10 fast_inner 1.1e-08; not imposed slow_inner 5.2e-10 fast_outer 1.1e-08
+  cut 1 eps 0.01   U 0.0204: imposed slow_outer 4.8e-10 fast_inner 1.2e-08; not imposed slow_inner 5.2e-10 fast_outer 1.1e-08
+  cut 2 eps 0      U 0.0535: imposed slow_outer 1.9e-10 fast_inner 3.5e-09; not imposed slow_inner 2.3e-10 fast_outer 3.5e-09
+  cut 2 eps 1e-05  U 0.0535: imposed slow_outer 1.9e-10 fast_inner 3.5e-09; not imposed slow_inner 2.3e-10 fast_outer 3.5e-09
+  cut 2 eps 0.0001 U 0.0535: imposed slow_outer 1.9e-10 fast_inner 3.5e-09; not imposed slow_inner 2.3e-10 fast_outer 3.5e-09
+  cut 2 eps 0.001  U 0.0534: imposed slow_outer 1.9e-10 fast_inner 3.5e-09; not imposed slow_inner 2.0e-10 fast_outer 3.5e-09
+  cut 2 eps 0.01   U 0.0530: imposed slow_outer 1.9e-10 fast_inner 3.5e-09; not imposed slow_inner 2.0e-10 fast_outer 3.4e-09
+  cut 3 eps 0      U 0.1290: imposed slow_outer 2.0e-10 fast_inner 1.4e-09; not imposed slow_inner 2.0e-10 fast_outer 1.4e-09
+  cut 3 eps 1e-05  U 0.1290: imposed slow_outer 2.0e-10 fast_inner 1.4e-09; not imposed slow_inner 2.0e-10 fast_outer 1.4e-09
+  cut 3 eps 0.0001 U 0.1290: imposed slow_outer 2.0e-10 fast_inner 1.4e-09; not imposed slow_inner 2.0e-10 fast_outer 1.4e-09
+  cut 3 eps 0.001  U 0.1289: imposed slow_outer 2.0e-10 fast_inner 1.4e-09; not imposed slow_inner 2.0e-10 fast_outer 1.4e-09
+  cut 3 eps 0.01   U 0.1279: imposed slow_outer 2.0e-10 fast_inner 1.4e-09; not imposed slow_inner 2.0e-10 fast_outer 1.4e-09
+  cut 4 eps 0      U 0.3023: imposed slow_outer 6.1e-10 fast_inner 2.2e-09; not imposed slow_inner 6.1e-10 fast_outer 2.2e-09
+  cut 4 eps 1e-05  U 0.3022: imposed slow_outer 6.1e-10 fast_inner 2.2e-09; not imposed slow_inner 6.1e-10 fast_outer 2.2e-09
+  cut 4 eps 0.0001 U 0.3022: imposed slow_outer 6.1e-10 fast_inner 2.2e-09; not imposed slow_inner 6.1e-10 fast_outer 2.2e-09
+  cut 4 eps 0.001  U 0.3020: imposed slow_outer 6.2e-10 fast_inner 2.2e-09; not imposed slow_inner 6.1e-10 fast_outer 2.2e-09
+  cut 4 eps 0.01   U 0.2997: imposed slow_outer 6.3e-10 fast_inner 2.1e-09; not imposed slow_inner 6.0e-10 fast_outer 2.3e-09
+  cut 5 eps 0      U 0.7000: imposed slow_outer 1.6e-09 fast_inner 7.0e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+  cut 5 eps 1e-05  U 0.7000: imposed slow_outer 1.6e-09 fast_inner 7.0e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+  cut 5 eps 0.0001 U 0.6999: imposed slow_outer 1.6e-09 fast_inner 7.0e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+  cut 5 eps 0.001  U 0.6994: imposed slow_outer 1.6e-09 fast_inner 7.0e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+  cut 5 eps 0.01   U 0.6942: imposed slow_outer 1.7e-09 fast_inner 6.9e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+FAIL p4_D6.6_M81_N25+25+25+25+24+24+38_1.2_0.00482_n1: the two rows that are not imposed, largest at a cut 4.04e-08 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 1.0e-08 (tolerance 1e-11)
+  piece 0: U 0.000..0.006  r1 2.3e-07 r2 2.2e-05 r3 1.1e-15 r4 1.6e-16
+  piece 1: U 0.006..0.021  r1 1.9e-08 r2 1.7e-07 r3 2.7e-15 r4 1.3e-16
+  piece 2: U 0.021..0.053  r1 5.6e-09 r2 2.5e-08 r3 1.9e-15 r4 9.4e-17
+  piece 3: U 0.053..0.129  r1 1.8e-09 r2 4.3e-09 r3 9.1e-16 r4 5.9e-17
+  piece 4: U 0.129..0.302  r1 1.4e-09 r2 8.7e-10 r3 6.4e-16 r4 1.7e-17
+  piece 5: U 0.302..0.700  r1 4.1e-09 r2 1.6e-09 r3 2.7e-16 r4 1.1e-17
+  piece 6: U 0.700..1.200  r1 4.1e-09 r2 1.6e-09 r3 4.1e-16 r4 2.2e-17
+  cone row r5 1.8e-10
+ok   p4_D6.6_M81_N25+25+25+25+24+24+38_1.2_0.00482_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.25e-11 (tolerance 1e-9)
+  piece 0 momentum constraint 6.2e-10
+  piece 1 momentum constraint 4.9e-10
+  piece 2 momentum constraint 3.2e-10
+  piece 3 momentum constraint 1.8e-10
+  piece 4 momentum constraint 2.7e-10
+  piece 5 momentum constraint 1.9e-09
+  piece 6 momentum constraint 2.1e-09
+p4_D6.6_M81_N28+27+27+27+27+36_1.2_0.00482_n1: 6 pieces [28, 27, 27, 27, 27, 36], Gp 357, Gauss points 330, 2 s
+  cut 0 eps 0      U 0.0082: imposed slow_outer 6.6e-10 fast_inner 3.1e-08; not imposed slow_inner 6.6e-10 fast_outer 3.1e-08
+  cut 0 eps 1e-05  U 0.0082: imposed slow_outer 6.6e-10 fast_inner 3.1e-08; not imposed slow_inner 6.6e-10 fast_outer 3.1e-08
+  cut 0 eps 0.0001 U 0.0082: imposed slow_outer 6.6e-10 fast_inner 3.1e-08; not imposed slow_inner 6.6e-10 fast_outer 3.1e-08
+  cut 0 eps 0.001  U 0.0082: imposed slow_outer 6.5e-10 fast_inner 3.1e-08; not imposed slow_inner 6.7e-10 fast_outer 3.1e-08
+  cut 0 eps 0.01   U 0.0081: imposed slow_outer 5.8e-10 fast_inner 3.1e-08; not imposed slow_inner 8.1e-10 fast_outer 3.1e-08
+  cut 1 eps 0      U 0.0306: imposed slow_outer 4.3e-10 fast_inner 7.2e-09; not imposed slow_inner 4.2e-10 fast_outer 7.2e-09
+  cut 1 eps 1e-05  U 0.0306: imposed slow_outer 4.3e-10 fast_inner 7.2e-09; not imposed slow_inner 4.2e-10 fast_outer 7.2e-09
+  cut 1 eps 0.0001 U 0.0306: imposed slow_outer 4.3e-10 fast_inner 7.2e-09; not imposed slow_inner 4.2e-10 fast_outer 7.2e-09
+  cut 1 eps 0.001  U 0.0305: imposed slow_outer 4.2e-10 fast_inner 7.2e-09; not imposed slow_inner 4.2e-10 fast_outer 7.2e-09
+  cut 1 eps 0.01   U 0.0302: imposed slow_outer 4.1e-10 fast_inner 7.3e-09; not imposed slow_inner 4.3e-10 fast_outer 7.1e-09
+  cut 2 eps 0      U 0.0911: imposed slow_outer 2.7e-10 fast_inner 1.6e-09; not imposed slow_inner 2.7e-10 fast_outer 1.6e-09
+  cut 2 eps 1e-05  U 0.0911: imposed slow_outer 2.7e-10 fast_inner 1.6e-09; not imposed slow_inner 2.7e-10 fast_outer 1.6e-09
+  cut 2 eps 0.0001 U 0.0911: imposed slow_outer 2.7e-10 fast_inner 1.6e-09; not imposed slow_inner 2.7e-10 fast_outer 1.6e-09
+  cut 2 eps 0.001  U 0.0910: imposed slow_outer 2.7e-10 fast_inner 1.6e-09; not imposed slow_inner 2.7e-10 fast_outer 1.6e-09
+  cut 2 eps 0.01   U 0.0902: imposed slow_outer 2.7e-10 fast_inner 1.6e-09; not imposed slow_inner 2.7e-10 fast_outer 1.6e-09
+  cut 3 eps 0      U 0.2552: imposed slow_outer 4.5e-10 fast_inner 1.4e-09; not imposed slow_inner 4.5e-10 fast_outer 1.4e-09
+  cut 3 eps 1e-05  U 0.2552: imposed slow_outer 4.5e-10 fast_inner 1.4e-09; not imposed slow_inner 4.5e-10 fast_outer 1.4e-09
+  cut 3 eps 0.0001 U 0.2552: imposed slow_outer 4.5e-10 fast_inner 1.4e-09; not imposed slow_inner 4.5e-10 fast_outer 1.4e-09
+  cut 3 eps 0.001  U 0.2550: imposed slow_outer 4.5e-10 fast_inner 1.4e-09; not imposed slow_inner 4.4e-10 fast_outer 1.4e-09
+  cut 3 eps 0.01   U 0.2527: imposed slow_outer 4.6e-10 fast_inner 1.4e-09; not imposed slow_inner 4.4e-10 fast_outer 1.4e-09
+  cut 4 eps 0      U 0.7000: imposed slow_outer 1.6e-09 fast_inner 7.0e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+  cut 4 eps 1e-05  U 0.7000: imposed slow_outer 1.6e-09 fast_inner 7.0e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+  cut 4 eps 0.0001 U 0.6999: imposed slow_outer 1.6e-09 fast_inner 7.0e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+  cut 4 eps 0.001  U 0.6993: imposed slow_outer 1.6e-09 fast_inner 7.0e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+  cut 4 eps 0.01   U 0.6930: imposed slow_outer 1.7e-09 fast_inner 6.9e-09; not imposed slow_inner 1.6e-09 fast_outer 7.0e-09
+FAIL p4_D6.6_M81_N28+27+27+27+27+36_1.2_0.00482_n1: the two rows that are not imposed, largest at a cut 3.13e-08 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 4.9e-10 (tolerance 1e-11)
+  piece 0: U 0.000..0.008  r1 2.3e-07 r2 2.3e-05 r3 9.9e-16 r4 6.3e-17
+  piece 1: U 0.008..0.031  r1 1.5e-08 r2 1.1e-07 r3 2.6e-15 r4 5.7e-17
+  piece 2: U 0.031..0.091  r1 3.6e-09 r2 1.3e-08 r3 1.3e-15 r4 3.6e-17
+  piece 3: U 0.091..0.255  r1 9.2e-10 r2 1.3e-09 r3 6.7e-16 r4 2.1e-17
+  piece 4: U 0.255..0.700  r1 4.1e-09 r2 1.6e-09 r3 2.4e-16 r4 1.3e-17
+  piece 5: U 0.700..1.200  r1 4.1e-09 r2 1.6e-09 r3 3.2e-16 r4 2.4e-17
+  cone row r5 1.8e-10
+ok   p4_D6.6_M81_N28+27+27+27+27+36_1.2_0.00482_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.09e-11 (tolerance 1e-9)
+  piece 0 momentum constraint 6.2e-10
+  piece 1 momentum constraint 4.6e-10
+  piece 2 momentum constraint 2.4e-10
+  piece 3 momentum constraint 1.5e-10
+  piece 4 momentum constraint 1.9e-09
+  piece 5 momentum constraint 2.1e-09
+p4_D6_M101_N26+26+26+26+26+25+25+39_1.2_0.00224_n1: 8 pieces [26, 26, 26, 26, 26, 25, 25, 39], Gp 445, Gauss points 420, 3 s
+  cut 0 eps 0      U 0.0029: imposed slow_outer 8.6e-10 fast_inner 1.4e-08; not imposed slow_inner 8.6e-10 fast_outer 1.4e-08
+  cut 0 eps 1e-05  U 0.0029: imposed slow_outer 8.6e-10 fast_inner 1.4e-08; not imposed slow_inner 8.6e-10 fast_outer 1.4e-08
+  cut 0 eps 0.0001 U 0.0029: imposed slow_outer 8.6e-10 fast_inner 1.4e-08; not imposed slow_inner 8.6e-10 fast_outer 1.4e-08
+  cut 0 eps 0.001  U 0.0028: imposed slow_outer 8.5e-10 fast_inner 1.4e-08; not imposed slow_inner 8.7e-10 fast_outer 1.4e-08
+  cut 0 eps 0.01   U 0.0028: imposed slow_outer 7.9e-10 fast_inner 1.5e-08; not imposed slow_inner 9.8e-10 fast_outer 1.4e-08
+  cut 1 eps 0      U 0.0093: imposed slow_outer 1.4e-10 fast_inner 4.1e-09; not imposed slow_inner 8.9e-10 fast_outer 4.6e-09
+  cut 1 eps 1e-05  U 0.0093: imposed slow_outer 1.4e-10 fast_inner 4.1e-09; not imposed slow_inner 8.9e-10 fast_outer 4.6e-09
+  cut 1 eps 0.0001 U 0.0093: imposed slow_outer 1.4e-10 fast_inner 4.1e-09; not imposed slow_inner 8.5e-10 fast_outer 4.6e-09
+  cut 1 eps 0.001  U 0.0093: imposed slow_outer 1.4e-10 fast_inner 4.1e-09; not imposed slow_inner 5.2e-10 fast_outer 4.4e-09
+  cut 1 eps 0.01   U 0.0092: imposed slow_outer 1.2e-10 fast_inner 4.2e-09; not imposed slow_inner 2.1e-10 fast_outer 4.0e-09
+  cut 2 eps 0      U 0.0241: imposed slow_outer 7.1e-11 fast_inner 1.3e-09; not imposed slow_inner 1.6e-09 fast_outer 1.3e-09
+  cut 2 eps 1e-05  U 0.0241: imposed slow_outer 7.1e-11 fast_inner 1.3e-09; not imposed slow_inner 1.6e-09 fast_outer 1.3e-09
+  cut 2 eps 0.0001 U 0.0241: imposed slow_outer 7.1e-11 fast_inner 1.3e-09; not imposed slow_inner 1.5e-09 fast_outer 1.3e-09
+  cut 2 eps 0.001  U 0.0240: imposed slow_outer 7.1e-11 fast_inner 1.3e-09; not imposed slow_inner 9.6e-10 fast_outer 1.3e-09
+  cut 2 eps 0.01   U 0.0239: imposed slow_outer 7.0e-11 fast_inner 1.3e-09; not imposed slow_inner 2.5e-10 fast_outer 1.3e-09
+  cut 3 eps 0      U 0.0576: imposed slow_outer 4.1e-11 fast_inner 3.6e-10; not imposed slow_inner 4.5e-10 fast_outer 3.6e-10
+  cut 3 eps 1e-05  U 0.0576: imposed slow_outer 4.1e-11 fast_inner 3.6e-10; not imposed slow_inner 4.5e-10 fast_outer 3.6e-10
+  cut 3 eps 0.0001 U 0.0576: imposed slow_outer 4.1e-11 fast_inner 3.6e-10; not imposed slow_inner 4.3e-10 fast_outer 3.6e-10
+  cut 3 eps 0.001  U 0.0575: imposed slow_outer 4.1e-11 fast_inner 3.6e-10; not imposed slow_inner 2.7e-10 fast_outer 3.6e-10
+  cut 3 eps 0.01   U 0.0571: imposed slow_outer 4.1e-11 fast_inner 3.6e-10; not imposed slow_inner 1.0e-10 fast_outer 3.5e-10
+  cut 4 eps 0      U 0.1337: imposed slow_outer 3.0e-11 fast_inner 1.8e-10; not imposed slow_inner 3.0e-11 fast_outer 1.8e-10
+  cut 4 eps 1e-05  U 0.1337: imposed slow_outer 3.0e-11 fast_inner 1.8e-10; not imposed slow_inner 3.0e-11 fast_outer 1.8e-10
+  cut 4 eps 0.0001 U 0.1337: imposed slow_outer 3.0e-11 fast_inner 1.8e-10; not imposed slow_inner 3.0e-11 fast_outer 1.8e-10
+  cut 4 eps 0.001  U 0.1336: imposed slow_outer 3.0e-11 fast_inner 1.8e-10; not imposed slow_inner 3.0e-11 fast_outer 1.8e-10
+  cut 4 eps 0.01   U 0.1326: imposed slow_outer 3.0e-11 fast_inner 1.8e-10; not imposed slow_inner 3.0e-11 fast_outer 1.8e-10
+  cut 5 eps 0      U 0.3067: imposed slow_outer 1.1e-10 fast_inner 3.8e-10; not imposed slow_inner 1.1e-10 fast_outer 3.8e-10
+  cut 5 eps 1e-05  U 0.3067: imposed slow_outer 1.1e-10 fast_inner 3.8e-10; not imposed slow_inner 1.1e-10 fast_outer 3.8e-10
+  cut 5 eps 0.0001 U 0.3067: imposed slow_outer 1.1e-10 fast_inner 3.8e-10; not imposed slow_inner 1.1e-10 fast_outer 3.8e-10
+  cut 5 eps 0.001  U 0.3065: imposed slow_outer 1.1e-10 fast_inner 3.8e-10; not imposed slow_inner 1.1e-10 fast_outer 3.8e-10
+  cut 5 eps 0.01   U 0.3042: imposed slow_outer 1.1e-10 fast_inner 3.8e-10; not imposed slow_inner 1.1e-10 fast_outer 3.8e-10
+  cut 6 eps 0      U 0.7000: imposed slow_outer 2.4e-10 fast_inner 9.7e-10; not imposed slow_inner 2.4e-10 fast_outer 9.7e-10
+  cut 6 eps 1e-05  U 0.7000: imposed slow_outer 2.4e-10 fast_inner 9.7e-10; not imposed slow_inner 2.4e-10 fast_outer 9.7e-10
+  cut 6 eps 0.0001 U 0.6999: imposed slow_outer 2.4e-10 fast_inner 9.7e-10; not imposed slow_inner 2.4e-10 fast_outer 9.7e-10
+  cut 6 eps 0.001  U 0.6994: imposed slow_outer 2.4e-10 fast_inner 9.7e-10; not imposed slow_inner 2.4e-10 fast_outer 9.7e-10
+  cut 6 eps 0.01   U 0.6943: imposed slow_outer 2.4e-10 fast_inner 9.7e-10; not imposed slow_inner 2.4e-10 fast_outer 9.7e-10
+FAIL p4_D6_M101_N26+26+26+26+26+25+25+39_1.2_0.00224_n1: the two rows that are not imposed, largest at a cut 1.45e-08 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 1.2e-07 (tolerance 1e-11)
+  piece 0: U 0.000..0.003  r1 9.0e-08 r2 9.3e-06 r3 1.2e-15 r4 7.7e-17
+  piece 1: U 0.003..0.009  r1 7.3e-09 r2 5.4e-08 r3 3.5e-15 r4 6.4e-17
+  piece 2: U 0.009..0.024  r1 2.2e-09 r2 9.3e-09 r3 2.6e-15 r4 4.9e-17
+  piece 3: U 0.024..0.058  r1 6.4e-10 r2 1.6e-09 r3 1.4e-15 r4 3.1e-17
+  piece 4: U 0.058..0.134  r1 1.9e-10 r2 2.5e-10 r3 7.0e-16 r4 1.9e-17
+  piece 5: U 0.134..0.307  r1 2.3e-10 r2 7.3e-11 r3 3.6e-16 r4 2.4e-17
+  piece 6: U 0.307..0.700  r1 5.7e-10 r2 1.3e-10 r3 1.9e-16 r4 1.7e-17
+  piece 7: U 0.700..1.200  r1 5.7e-10 r2 1.2e-10 r3 2.9e-16 r4 1.7e-17
+  cone row r5 3.5e-11
+ok   p4_D6_M101_N26+26+26+26+26+25+25+39_1.2_0.00224_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.53e-10 (tolerance 1e-9)
+  piece 0 momentum constraint 2.3e-10
+  piece 1 momentum constraint 1.7e-10
+  piece 2 momentum constraint 1.1e-10
+  piece 3 momentum constraint 5.6e-11
+  piece 4 momentum constraint 2.3e-11
+  piece 5 momentum constraint 8.4e-11
+  piece 6 momentum constraint 3.9e-10
+  piece 7 momentum constraint 4.5e-10
+p4_D6_M109_N25+25+25+25+24+24+24+24+41_1.2_0.00224_n1: 9 pieces [25, 25, 25, 25, 24, 24, 24, 24, 41], Gp 481, Gauss points 457, 3 s
+  cut 0 eps 0      U 0.0024: imposed slow_outer 3.0e-10 fast_inner 3.3e-09; not imposed slow_inner 3.0e-10 fast_outer 3.3e-09
+  cut 0 eps 1e-05  U 0.0024: imposed slow_outer 3.0e-10 fast_inner 3.3e-09; not imposed slow_inner 3.0e-10 fast_outer 3.3e-09
+  cut 0 eps 0.0001 U 0.0024: imposed slow_outer 3.0e-10 fast_inner 3.3e-09; not imposed slow_inner 3.0e-10 fast_outer 3.3e-09
+  cut 0 eps 0.001  U 0.0024: imposed slow_outer 3.0e-10 fast_inner 3.3e-09; not imposed slow_inner 3.0e-10 fast_outer 3.3e-09
+  cut 0 eps 0.01   U 0.0023: imposed slow_outer 2.9e-10 fast_inner 3.3e-09; not imposed slow_inner 3.4e-10 fast_outer 3.2e-09
+  cut 1 eps 0      U 0.0072: imposed slow_outer 3.2e-11 fast_inner 1.0e-09; not imposed slow_inner 3.2e-11 fast_outer 1.0e-09
+  cut 1 eps 1e-05  U 0.0072: imposed slow_outer 3.2e-11 fast_inner 1.0e-09; not imposed slow_inner 3.2e-11 fast_outer 1.0e-09
+  cut 1 eps 0.0001 U 0.0072: imposed slow_outer 3.2e-11 fast_inner 1.0e-09; not imposed slow_inner 3.2e-11 fast_outer 1.0e-09
+  cut 1 eps 0.001  U 0.0072: imposed slow_outer 3.2e-11 fast_inner 1.0e-09; not imposed slow_inner 3.2e-11 fast_outer 1.0e-09
+  cut 1 eps 0.01   U 0.0071: imposed slow_outer 2.9e-11 fast_inner 1.0e-09; not imposed slow_inner 3.2e-11 fast_outer 1.0e-09
+  cut 2 eps 0      U 0.0171: imposed slow_outer 1.4e-11 fast_inner 3.5e-10; not imposed slow_inner 1.7e-11 fast_outer 3.5e-10
+  cut 2 eps 1e-05  U 0.0171: imposed slow_outer 1.4e-11 fast_inner 3.5e-10; not imposed slow_inner 1.7e-11 fast_outer 3.5e-10
+  cut 2 eps 0.0001 U 0.0171: imposed slow_outer 1.4e-11 fast_inner 3.5e-10; not imposed slow_inner 1.6e-11 fast_outer 3.5e-10
+  cut 2 eps 0.001  U 0.0171: imposed slow_outer 1.4e-11 fast_inner 3.5e-10; not imposed slow_inner 1.5e-11 fast_outer 3.5e-10
+  cut 2 eps 0.01   U 0.0170: imposed slow_outer 1.4e-11 fast_inner 3.6e-10; not imposed slow_inner 1.4e-11 fast_outer 3.4e-10
+  cut 3 eps 0      U 0.0374: imposed slow_outer 8.8e-12 fast_inner 1.2e-10; not imposed slow_inner 6.0e-11 fast_outer 1.2e-10
+  cut 3 eps 1e-05  U 0.0374: imposed slow_outer 8.8e-12 fast_inner 1.2e-10; not imposed slow_inner 6.0e-11 fast_outer 1.2e-10
+  cut 3 eps 0.0001 U 0.0374: imposed slow_outer 8.8e-12 fast_inner 1.2e-10; not imposed slow_inner 5.8e-11 fast_outer 1.2e-10
+  cut 3 eps 0.001  U 0.0374: imposed slow_outer 8.8e-12 fast_inner 1.2e-10; not imposed slow_inner 4.0e-11 fast_outer 1.2e-10
+  cut 3 eps 0.01   U 0.0371: imposed slow_outer 8.7e-12 fast_inner 1.2e-10; not imposed slow_inner 1.2e-11 fast_outer 1.1e-10
+  cut 4 eps 0      U 0.0791: imposed slow_outer 5.7e-12 fast_inner 3.7e-11; not imposed slow_inner 7.3e-12 fast_outer 3.7e-11
+  cut 4 eps 1e-05  U 0.0791: imposed slow_outer 5.7e-12 fast_inner 3.7e-11; not imposed slow_inner 7.2e-12 fast_outer 3.7e-11
+  cut 4 eps 0.0001 U 0.0791: imposed slow_outer 5.7e-12 fast_inner 3.7e-11; not imposed slow_inner 7.1e-12 fast_outer 3.7e-11
+  cut 4 eps 0.001  U 0.0791: imposed slow_outer 5.7e-12 fast_inner 3.7e-11; not imposed slow_inner 6.3e-12 fast_outer 3.7e-11
+  cut 4 eps 0.01   U 0.0785: imposed slow_outer 5.6e-12 fast_inner 3.7e-11; not imposed slow_inner 5.7e-12 fast_outer 3.7e-11
+  cut 5 eps 0      U 0.1646: imposed slow_outer 5.5e-12 fast_inner 2.2e-11; not imposed slow_inner 5.5e-12 fast_outer 2.2e-11
+  cut 5 eps 1e-05  U 0.1646: imposed slow_outer 5.5e-12 fast_inner 2.2e-11; not imposed slow_inner 5.5e-12 fast_outer 2.2e-11
+  cut 5 eps 0.0001 U 0.1646: imposed slow_outer 5.5e-12 fast_inner 2.2e-11; not imposed slow_inner 5.5e-12 fast_outer 2.2e-11
+  cut 5 eps 0.001  U 0.1645: imposed slow_outer 5.5e-12 fast_inner 2.2e-11; not imposed slow_inner 5.5e-12 fast_outer 2.2e-11
+  cut 5 eps 0.01   U 0.1635: imposed slow_outer 5.6e-12 fast_inner 2.2e-11; not imposed slow_inner 5.5e-12 fast_outer 2.1e-11
+  cut 6 eps 0      U 0.3401: imposed slow_outer 2.3e-11 fast_inner 8.5e-11; not imposed slow_inner 2.3e-11 fast_outer 8.5e-11
+  cut 6 eps 1e-05  U 0.3401: imposed slow_outer 2.3e-11 fast_inner 8.5e-11; not imposed slow_inner 2.3e-11 fast_outer 8.5e-11
+  cut 6 eps 0.0001 U 0.3401: imposed slow_outer 2.3e-11 fast_inner 8.5e-11; not imposed slow_inner 2.3e-11 fast_outer 8.5e-11
+  cut 6 eps 0.001  U 0.3399: imposed slow_outer 2.3e-11 fast_inner 8.5e-11; not imposed slow_inner 2.3e-11 fast_outer 8.6e-11
+  cut 6 eps 0.01   U 0.3376: imposed slow_outer 2.4e-11 fast_inner 8.4e-11; not imposed slow_inner 2.3e-11 fast_outer 8.6e-11
+  cut 7 eps 0      U 0.7000: imposed slow_outer 4.7e-11 fast_inner 2.0e-10; not imposed slow_inner 4.7e-11 fast_outer 2.0e-10
+  cut 7 eps 1e-05  U 0.7000: imposed slow_outer 4.7e-11 fast_inner 2.0e-10; not imposed slow_inner 4.7e-11 fast_outer 2.0e-10
+  cut 7 eps 0.0001 U 0.6999: imposed slow_outer 4.7e-11 fast_inner 2.0e-10; not imposed slow_inner 4.7e-11 fast_outer 2.0e-10
+  cut 7 eps 0.001  U 0.6995: imposed slow_outer 4.7e-11 fast_inner 2.0e-10; not imposed slow_inner 4.7e-11 fast_outer 2.0e-10
+  cut 7 eps 0.01   U 0.6950: imposed slow_outer 4.8e-11 fast_inner 1.9e-10; not imposed slow_inner 4.7e-11 fast_outer 2.0e-10
+FAIL p4_D6_M109_N25+25+25+25+24+24+24+24+41_1.2_0.00224_n1: the two rows that are not imposed, largest at a cut 3.30e-09 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 4.6e-09 (tolerance 1e-11)
+  piece 0: U 0.000..0.002  r1 1.9e-08 r2 2.1e-06 r3 9.9e-16 r4 1.5e-16
+  piece 1: U 0.002..0.007  r1 1.7e-09 r2 1.3e-08 r3 4.1e-15 r4 1.3e-16
+  piece 2: U 0.007..0.017  r1 5.1e-10 r2 2.5e-09 r3 2.4e-15 r4 1.0e-16
+  piece 3: U 0.017..0.037  r1 1.7e-10 r2 5.3e-10 r3 1.8e-15 r4 7.5e-17
+  piece 4: U 0.037..0.079  r1 6.0e-11 r2 1.1e-10 r3 7.9e-16 r4 2.1e-17
+  piece 5: U 0.079..0.165  r1 2.1e-11 r2 1.9e-11 r3 5.4e-16 r4 1.4e-17
+  piece 6: U 0.165..0.340  r1 5.2e-11 r2 1.6e-11 r3 3.1e-16 r4 9.8e-18
+  piece 7: U 0.340..0.700  r1 1.1e-10 r2 2.5e-11 r3 1.8e-16 r4 6.9e-18
+  piece 8: U 0.700..1.200  r1 1.2e-10 r2 2.5e-11 r3 3.0e-16 r4 2.0e-17
+  cone row r5 6.3e-12
+ok   p4_D6_M109_N25+25+25+25+24+24+24+24+41_1.2_0.00224_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.35e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 4.2e-11
+  piece 1 momentum constraint 3.1e-11
+  piece 2 momentum constraint 2.1e-11
+  piece 3 momentum constraint 1.2e-11
+  piece 4 momentum constraint 6.2e-12
+  piece 5 momentum constraint 4.3e-12
+  piece 6 momentum constraint 2.0e-11
+  piece 7 momentum constraint 7.3e-11
+  piece 8 momentum constraint 8.7e-11
+p4_D6_M109_N26+26+26+26+26+25+25+39_1.2_0.00224_n1: 8 pieces [26, 26, 26, 26, 26, 25, 25, 39], Gp 481, Gauss points 420, 3 s
+  cut 0 eps 0      U 0.0029: imposed slow_outer 1.3e-10 fast_inner 2.7e-09; not imposed slow_inner 1.3e-10 fast_outer 2.7e-09
+  cut 0 eps 1e-05  U 0.0029: imposed slow_outer 1.3e-10 fast_inner 2.7e-09; not imposed slow_inner 1.3e-10 fast_outer 2.7e-09
+  cut 0 eps 0.0001 U 0.0029: imposed slow_outer 1.3e-10 fast_inner 2.7e-09; not imposed slow_inner 1.3e-10 fast_outer 2.7e-09
+  cut 0 eps 0.001  U 0.0028: imposed slow_outer 1.3e-10 fast_inner 2.7e-09; not imposed slow_inner 1.3e-10 fast_outer 2.7e-09
+  cut 0 eps 0.01   U 0.0028: imposed slow_outer 1.2e-10 fast_inner 2.8e-09; not imposed slow_inner 1.4e-10 fast_outer 2.7e-09
+  cut 1 eps 0      U 0.0093: imposed slow_outer 2.6e-11 fast_inner 7.4e-10; not imposed slow_inner 2.0e-10 fast_outer 8.3e-10
+  cut 1 eps 1e-05  U 0.0093: imposed slow_outer 2.6e-11 fast_inner 7.4e-10; not imposed slow_inner 2.0e-10 fast_outer 8.3e-10
+  cut 1 eps 0.0001 U 0.0093: imposed slow_outer 2.6e-11 fast_inner 7.4e-10; not imposed slow_inner 1.9e-10 fast_outer 8.2e-10
+  cut 1 eps 0.001  U 0.0093: imposed slow_outer 2.6e-11 fast_inner 7.4e-10; not imposed slow_inner 1.2e-10 fast_outer 7.9e-10
+  cut 1 eps 0.01   U 0.0092: imposed slow_outer 2.5e-11 fast_inner 7.5e-10; not imposed slow_inner 3.1e-11 fast_outer 7.2e-10
+  cut 2 eps 0      U 0.0241: imposed slow_outer 1.1e-11 fast_inner 2.1e-10; not imposed slow_inner 5.7e-10 fast_outer 2.3e-10
+  cut 2 eps 1e-05  U 0.0241: imposed slow_outer 1.1e-11 fast_inner 2.1e-10; not imposed slow_inner 5.7e-10 fast_outer 2.3e-10
+  cut 2 eps 0.0001 U 0.0241: imposed slow_outer 1.1e-11 fast_inner 2.1e-10; not imposed slow_inner 5.4e-10 fast_outer 2.3e-10
+  cut 2 eps 0.001  U 0.0240: imposed slow_outer 1.1e-11 fast_inner 2.1e-10; not imposed slow_inner 3.4e-10 fast_outer 2.2e-10
+  cut 2 eps 0.01   U 0.0239: imposed slow_outer 1.0e-11 fast_inner 2.2e-10; not imposed slow_inner 1.0e-10 fast_outer 2.1e-10
+  cut 3 eps 0      U 0.0576: imposed slow_outer 6.1e-12 fast_inner 5.3e-11; not imposed slow_inner 1.1e-10 fast_outer 5.3e-11
+  cut 3 eps 1e-05  U 0.0576: imposed slow_outer 6.1e-12 fast_inner 5.3e-11; not imposed slow_inner 1.1e-10 fast_outer 5.3e-11
+  cut 3 eps 0.0001 U 0.0576: imposed slow_outer 6.1e-12 fast_inner 5.3e-11; not imposed slow_inner 1.1e-10 fast_outer 5.3e-11
+  cut 3 eps 0.001  U 0.0575: imposed slow_outer 6.1e-12 fast_inner 5.3e-11; not imposed slow_inner 6.9e-11 fast_outer 5.3e-11
+  cut 3 eps 0.01   U 0.0571: imposed slow_outer 6.1e-12 fast_inner 5.4e-11; not imposed slow_inner 2.1e-11 fast_outer 5.1e-11
+  cut 4 eps 0      U 0.1337: imposed slow_outer 5.5e-12 fast_inner 2.7e-11; not imposed slow_inner 5.6e-12 fast_outer 2.7e-11
+  cut 4 eps 1e-05  U 0.1337: imposed slow_outer 5.5e-12 fast_inner 2.7e-11; not imposed slow_inner 5.6e-12 fast_outer 2.7e-11
+  cut 4 eps 0.0001 U 0.1337: imposed slow_outer 5.5e-12 fast_inner 2.7e-11; not imposed slow_inner 5.6e-12 fast_outer 2.7e-11
+  cut 4 eps 0.001  U 0.1336: imposed slow_outer 5.6e-12 fast_inner 2.7e-11; not imposed slow_inner 5.5e-12 fast_outer 2.7e-11
+  cut 4 eps 0.01   U 0.1326: imposed slow_outer 5.6e-12 fast_inner 2.8e-11; not imposed slow_inner 5.5e-12 fast_outer 2.7e-11
+  cut 5 eps 0      U 0.3067: imposed slow_outer 2.0e-11 fast_inner 6.9e-11; not imposed slow_inner 2.0e-11 fast_outer 6.9e-11
+  cut 5 eps 1e-05  U 0.3067: imposed slow_outer 2.0e-11 fast_inner 6.9e-11; not imposed slow_inner 2.0e-11 fast_outer 6.9e-11
+  cut 5 eps 0.0001 U 0.3067: imposed slow_outer 2.0e-11 fast_inner 6.9e-11; not imposed slow_inner 2.0e-11 fast_outer 6.9e-11
+  cut 5 eps 0.001  U 0.3065: imposed slow_outer 2.0e-11 fast_inner 6.9e-11; not imposed slow_inner 2.0e-11 fast_outer 6.9e-11
+  cut 5 eps 0.01   U 0.3042: imposed slow_outer 2.0e-11 fast_inner 6.8e-11; not imposed slow_inner 2.0e-11 fast_outer 6.9e-11
+  cut 6 eps 0      U 0.7000: imposed slow_outer 4.8e-11 fast_inner 2.0e-10; not imposed slow_inner 4.8e-11 fast_outer 2.0e-10
+  cut 6 eps 1e-05  U 0.7000: imposed slow_outer 4.8e-11 fast_inner 2.0e-10; not imposed slow_inner 4.8e-11 fast_outer 2.0e-10
+  cut 6 eps 0.0001 U 0.6999: imposed slow_outer 4.8e-11 fast_inner 2.0e-10; not imposed slow_inner 4.8e-11 fast_outer 2.0e-10
+  cut 6 eps 0.001  U 0.6994: imposed slow_outer 4.8e-11 fast_inner 2.0e-10; not imposed slow_inner 4.8e-11 fast_outer 2.0e-10
+  cut 6 eps 0.01   U 0.6943: imposed slow_outer 4.8e-11 fast_inner 1.9e-10; not imposed slow_inner 4.7e-11 fast_outer 1.9e-10
+FAIL p4_D6_M109_N26+26+26+26+26+25+25+39_1.2_0.00224_n1: the two rows that are not imposed, largest at a cut 2.71e-09 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 6.7e-08 (tolerance 1e-11)
+  piece 0: U 0.000..0.003  r1 1.9e-08 r2 2.1e-06 r3 1.3e-15 r4 7.5e-17
+  piece 1: U 0.003..0.009  r1 1.3e-09 r2 1.1e-08 r3 4.8e-15 r4 6.5e-17
+  piece 2: U 0.009..0.024  r1 3.9e-10 r2 1.7e-09 r3 2.8e-15 r4 4.7e-17
+  piece 3: U 0.024..0.058  r1 1.1e-10 r2 2.8e-10 r3 1.5e-15 r4 3.1e-17
+  piece 4: U 0.058..0.134  r1 2.7e-11 r2 3.8e-11 r3 7.6e-16 r4 1.9e-17
+  piece 5: U 0.134..0.307  r1 4.2e-11 r2 1.3e-11 r3 3.5e-16 r4 2.4e-17
+  piece 6: U 0.307..0.700  r1 1.1e-10 r2 2.5e-11 r3 1.4e-16 r4 1.7e-17
+  piece 7: U 0.700..1.200  r1 1.2e-10 r2 2.5e-11 r3 3.1e-16 r4 1.7e-17
+  cone row r5 6.3e-12
+ok   p4_D6_M109_N26+26+26+26+26+25+25+39_1.2_0.00224_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 3.44e-11 (tolerance 1e-9)
+  piece 0 momentum constraint 4.2e-11
+  piece 1 momentum constraint 3.1e-11
+  piece 2 momentum constraint 1.9e-11
+  piece 3 momentum constraint 9.7e-12
+  piece 4 momentum constraint 4.2e-12
+  piece 5 momentum constraint 1.5e-11
+  piece 6 momentum constraint 7.3e-11
+  piece 7 momentum constraint 8.7e-11
+r6_D11_M73_N3x32+64_1.3_0.0291_n1: 4 pieces [32, 32, 32, 64], Gp 323, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0423: imposed slow_outer 3.2e-11 fast_inner 3.4e-10; not imposed slow_inner 3.2e-11 fast_outer 3.4e-10
+  cut 0 eps 1e-05  U 0.0423: imposed slow_outer 3.2e-11 fast_inner 3.4e-10; not imposed slow_inner 3.2e-11 fast_outer 3.4e-10
+  cut 0 eps 0.0001 U 0.0423: imposed slow_outer 3.2e-11 fast_inner 3.4e-10; not imposed slow_inner 3.2e-11 fast_outer 3.4e-10
+  cut 0 eps 0.001  U 0.0422: imposed slow_outer 3.2e-11 fast_inner 3.4e-10; not imposed slow_inner 3.2e-11 fast_outer 3.4e-10
+  cut 0 eps 0.01   U 0.0416: imposed slow_outer 3.3e-11 fast_inner 3.4e-10; not imposed slow_inner 3.1e-11 fast_outer 3.3e-10
+  cut 1 eps 0      U 0.1459: imposed slow_outer 6.6e-12 fast_inner 8.0e-11; not imposed slow_inner 6.6e-12 fast_outer 8.0e-11
+  cut 1 eps 1e-05  U 0.1459: imposed slow_outer 6.6e-12 fast_inner 8.0e-11; not imposed slow_inner 6.6e-12 fast_outer 8.0e-11
+  cut 1 eps 0.0001 U 0.1459: imposed slow_outer 6.6e-12 fast_inner 8.0e-11; not imposed slow_inner 6.6e-12 fast_outer 8.0e-11
+  cut 1 eps 0.001  U 0.1457: imposed slow_outer 6.7e-12 fast_inner 8.0e-11; not imposed slow_inner 6.5e-12 fast_outer 8.0e-11
+  cut 1 eps 0.01   U 0.1443: imposed slow_outer 7.5e-12 fast_inner 8.0e-11; not imposed slow_inner 5.9e-12 fast_outer 8.0e-11
+  cut 2 eps 0      U 0.4000: imposed slow_outer 3.8e-11 fast_inner 1.9e-10; not imposed slow_inner 3.8e-11 fast_outer 1.9e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 3.8e-11 fast_inner 1.9e-10; not imposed slow_inner 3.8e-11 fast_outer 1.9e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 3.8e-11 fast_inner 1.9e-10; not imposed slow_inner 3.8e-11 fast_outer 1.9e-10
+  cut 2 eps 0.001  U 0.3996: imposed slow_outer 3.8e-11 fast_inner 1.9e-10; not imposed slow_inner 3.8e-11 fast_outer 1.9e-10
+  cut 2 eps 0.01   U 0.3962: imposed slow_outer 3.9e-11 fast_inner 1.9e-10; not imposed slow_inner 3.8e-11 fast_outer 1.9e-10
+ok   r6_D11_M73_N3x32+64_1.3_0.0291_n1: the two rows that are not imposed, largest at a cut 3.38e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 4.5e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.042  r1 2.9e-09 r2 3.9e-07 r3 7.7e-16 r4 1.2e-16
+  piece 1: U 0.042..0.146  r1 1.7e-10 r2 1.7e-09 r3 2.1e-15 r4 8.5e-17
+  piece 2: U 0.146..0.400  r1 1.1e-10 r2 2.3e-10 r3 1.3e-15 r4 5.4e-17
+  piece 3: U 0.400..1.300  r1 3.3e-10 r2 5.0e-10 r3 2.2e-15 r4 5.2e-16
+  cone row r5 4.3e-12
+ok   r6_D11_M73_N3x32+64_1.3_0.0291_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.67e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 4.6e-12
+  piece 1 momentum constraint 3.2e-12
+  piece 2 momentum constraint 6.9e-12
+  piece 3 momentum constraint 4.2e-11
+r6_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   r6_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 1.0e-15 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.5e-15 r4 9.1e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.2e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.1e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   r6_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.05e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+r6_D13_M65_N3x32+56_1.3_0.0557_n1: 4 pieces [32, 32, 32, 56], Gp 287, Gauss points 287, 1 s
+  cut 0 eps 0      U 0.0565: imposed slow_outer 4.5e-11 fast_inner 1.6e-10; not imposed slow_inner 4.5e-11 fast_outer 1.6e-10
+  cut 0 eps 1e-05  U 0.0565: imposed slow_outer 4.5e-11 fast_inner 1.6e-10; not imposed slow_inner 4.5e-11 fast_outer 1.6e-10
+  cut 0 eps 0.0001 U 0.0565: imposed slow_outer 4.5e-11 fast_inner 1.6e-10; not imposed slow_inner 4.5e-11 fast_outer 1.6e-10
+  cut 0 eps 0.001  U 0.0565: imposed slow_outer 4.5e-11 fast_inner 1.6e-10; not imposed slow_inner 4.6e-11 fast_outer 1.5e-10
+  cut 0 eps 0.01   U 0.0558: imposed slow_outer 4.3e-11 fast_inner 1.6e-10; not imposed slow_inner 4.8e-11 fast_outer 1.5e-10
+  cut 1 eps 0      U 0.1705: imposed slow_outer 8.2e-12 fast_inner 5.7e-11; not imposed slow_inner 8.2e-12 fast_outer 5.6e-11
+  cut 1 eps 1e-05  U 0.1705: imposed slow_outer 8.2e-12 fast_inner 5.7e-11; not imposed slow_inner 8.2e-12 fast_outer 5.6e-11
+  cut 1 eps 0.0001 U 0.1704: imposed slow_outer 8.2e-12 fast_inner 5.7e-11; not imposed slow_inner 8.2e-12 fast_outer 5.6e-11
+  cut 1 eps 0.001  U 0.1703: imposed slow_outer 8.2e-12 fast_inner 5.6e-11; not imposed slow_inner 8.2e-12 fast_outer 5.6e-11
+  cut 1 eps 0.01   U 0.1689: imposed slow_outer 8.1e-12 fast_inner 5.6e-11; not imposed slow_inner 8.3e-12 fast_outer 5.6e-11
+  cut 2 eps 0      U 0.4000: imposed slow_outer 1.6e-11 fast_inner 1.0e-10; not imposed slow_inner 1.6e-11 fast_outer 1.0e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 1.6e-11 fast_inner 1.0e-10; not imposed slow_inner 1.6e-11 fast_outer 1.0e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 1.6e-11 fast_inner 1.0e-10; not imposed slow_inner 1.6e-11 fast_outer 1.0e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 1.6e-11 fast_inner 1.0e-10; not imposed slow_inner 1.6e-11 fast_outer 1.0e-10
+  cut 2 eps 0.01   U 0.3968: imposed slow_outer 1.6e-11 fast_inner 9.9e-11; not imposed slow_inner 1.6e-11 fast_outer 1.0e-10
+ok   r6_D13_M65_N3x32+56_1.3_0.0557_n1: the two rows that are not imposed, largest at a cut 1.55e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 6.2e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.057  r1 1.2e-09 r2 1.7e-07 r3 1.1e-15 r4 1.4e-16
+  piece 1: U 0.057..0.170  r1 8.3e-11 r2 1.1e-09 r3 2.7e-15 r4 1.0e-16
+  piece 2: U 0.170..0.400  r1 5.7e-11 r2 2.0e-10 r3 1.6e-15 r4 7.3e-17
+  piece 3: U 0.400..1.300  r1 2.1e-10 r2 4.6e-10 r3 2.0e-15 r4 4.3e-16
+  cone row r5 1.7e-12
+ok   r6_D13_M65_N3x32+56_1.3_0.0557_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.23e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.7e-12
+  piece 1 momentum constraint 1.2e-12
+  piece 2 momentum constraint 2.2e-12
+  piece 3 momentum constraint 1.6e-11
+r6_D14_M65_N3x32+56_1.3_0.0721_n1: 4 pieces [32, 32, 32, 56], Gp 287, Gauss points 287, 1 s
+  cut 0 eps 0      U 0.0628: imposed slow_outer 1.3e-11 fast_inner 3.5e-11; not imposed slow_inner 1.3e-11 fast_outer 3.5e-11
+  cut 0 eps 1e-05  U 0.0628: imposed slow_outer 1.3e-11 fast_inner 3.5e-11; not imposed slow_inner 1.3e-11 fast_outer 3.5e-11
+  cut 0 eps 0.0001 U 0.0628: imposed slow_outer 1.3e-11 fast_inner 3.5e-11; not imposed slow_inner 1.3e-11 fast_outer 3.5e-11
+  cut 0 eps 0.001  U 0.0627: imposed slow_outer 1.3e-11 fast_inner 3.5e-11; not imposed slow_inner 1.3e-11 fast_outer 3.5e-11
+  cut 0 eps 0.01   U 0.0619: imposed slow_outer 1.2e-11 fast_inner 3.5e-11; not imposed slow_inner 1.4e-11 fast_outer 3.5e-11
+  cut 1 eps 0      U 0.1802: imposed slow_outer 5.9e-12 fast_inner 1.5e-11; not imposed slow_inner 5.9e-12 fast_outer 1.5e-11
+  cut 1 eps 1e-05  U 0.1802: imposed slow_outer 5.9e-12 fast_inner 1.5e-11; not imposed slow_inner 5.9e-12 fast_outer 1.5e-11
+  cut 1 eps 0.0001 U 0.1802: imposed slow_outer 5.9e-12 fast_inner 1.5e-11; not imposed slow_inner 5.9e-12 fast_outer 1.5e-11
+  cut 1 eps 0.001  U 0.1801: imposed slow_outer 5.9e-12 fast_inner 1.5e-11; not imposed slow_inner 6.0e-12 fast_outer 1.5e-11
+  cut 1 eps 0.01   U 0.1787: imposed slow_outer 5.9e-12 fast_inner 1.5e-11; not imposed slow_inner 6.0e-12 fast_outer 1.5e-11
+  cut 2 eps 0      U 0.4000: imposed slow_outer 6.2e-12 fast_inner 1.7e-11; not imposed slow_inner 6.2e-12 fast_outer 1.7e-11
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 6.2e-12 fast_inner 1.7e-11; not imposed slow_inner 6.2e-12 fast_outer 1.7e-11
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 6.2e-12 fast_inner 1.7e-11; not imposed slow_inner 6.2e-12 fast_outer 1.7e-11
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 6.1e-12 fast_inner 1.7e-11; not imposed slow_inner 6.2e-12 fast_outer 1.7e-11
+  cut 2 eps 0.01   U 0.3971: imposed slow_outer 5.9e-12 fast_inner 1.7e-11; not imposed slow_inner 6.3e-12 fast_outer 1.7e-11
+ok   r6_D14_M65_N3x32+56_1.3_0.0721_n1: the two rows that are not imposed, largest at a cut 3.52e-11 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 7.1e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.063  r1 2.6e-10 r2 4.1e-08 r3 9.4e-16 r4 1.5e-16
+  piece 1: U 0.063..0.180  r1 1.9e-11 r2 3.0e-10 r3 2.9e-15 r4 1.1e-16
+  piece 2: U 0.180..0.400  r1 1.6e-11 r2 6.3e-11 r3 1.7e-15 r4 8.2e-17
+  piece 3: U 0.400..1.300  r1 5.4e-11 r2 1.5e-10 r3 2.3e-15 r4 5.0e-16
+  cone row r5 3.7e-13
+ok   r6_D14_M65_N3x32+56_1.3_0.0721_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.64e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 3.4e-13
+  piece 1 momentum constraint 3.2e-13
+  piece 2 momentum constraint 6.9e-13
+  piece 3 momentum constraint 3.6e-12
+r6_D9.4_M89_N26+26+26+25+25+40_1.2_0.0141_n1: 6 pieces [26, 26, 26, 25, 25, 40], Gp 393, Gauss points 321, 2 s
+  cut 0 eps 0      U 0.0168: imposed slow_outer 1.5e-11 fast_inner 2.4e-10; not imposed slow_inner 1.5e-11 fast_outer 2.4e-10
+  cut 0 eps 1e-05  U 0.0168: imposed slow_outer 1.5e-11 fast_inner 2.4e-10; not imposed slow_inner 1.5e-11 fast_outer 2.4e-10
+  cut 0 eps 0.0001 U 0.0168: imposed slow_outer 1.5e-11 fast_inner 2.4e-10; not imposed slow_inner 1.5e-11 fast_outer 2.4e-10
+  cut 0 eps 0.001  U 0.0168: imposed slow_outer 1.5e-11 fast_inner 2.4e-10; not imposed slow_inner 1.6e-11 fast_outer 2.4e-10
+  cut 0 eps 0.01   U 0.0166: imposed slow_outer 1.3e-11 fast_inner 2.4e-10; not imposed slow_inner 1.6e-11 fast_outer 2.4e-10
+  cut 1 eps 0      U 0.0537: imposed slow_outer 3.8e-12 fast_inner 6.9e-11; not imposed slow_inner 3.8e-12 fast_outer 6.9e-11
+  cut 1 eps 1e-05  U 0.0537: imposed slow_outer 3.8e-12 fast_inner 6.9e-11; not imposed slow_inner 3.8e-12 fast_outer 6.9e-11
+  cut 1 eps 0.0001 U 0.0537: imposed slow_outer 3.8e-12 fast_inner 6.9e-11; not imposed slow_inner 3.8e-12 fast_outer 6.9e-11
+  cut 1 eps 0.001  U 0.0536: imposed slow_outer 3.8e-12 fast_inner 6.9e-11; not imposed slow_inner 3.8e-12 fast_outer 6.9e-11
+  cut 1 eps 0.01   U 0.0531: imposed slow_outer 3.7e-12 fast_inner 7.0e-11; not imposed slow_inner 3.8e-12 fast_outer 6.7e-11
+  cut 2 eps 0      U 0.1345: imposed slow_outer 3.1e-12 fast_inner 2.5e-11; not imposed slow_inner 3.1e-12 fast_outer 2.5e-11
+  cut 2 eps 1e-05  U 0.1345: imposed slow_outer 3.1e-12 fast_inner 2.5e-11; not imposed slow_inner 3.1e-12 fast_outer 2.5e-11
+  cut 2 eps 0.0001 U 0.1345: imposed slow_outer 3.1e-12 fast_inner 2.5e-11; not imposed slow_inner 3.1e-12 fast_outer 2.5e-11
+  cut 2 eps 0.001  U 0.1344: imposed slow_outer 3.1e-12 fast_inner 2.5e-11; not imposed slow_inner 3.1e-12 fast_outer 2.5e-11
+  cut 2 eps 0.01   U 0.1333: imposed slow_outer 3.1e-12 fast_inner 2.5e-11; not imposed slow_inner 3.2e-12 fast_outer 2.4e-11
+  cut 3 eps 0      U 0.3116: imposed slow_outer 5.5e-12 fast_inner 3.1e-11; not imposed slow_inner 5.5e-12 fast_outer 3.1e-11
+  cut 3 eps 1e-05  U 0.3116: imposed slow_outer 5.5e-12 fast_inner 3.1e-11; not imposed slow_inner 5.5e-12 fast_outer 3.1e-11
+  cut 3 eps 0.0001 U 0.3116: imposed slow_outer 5.5e-12 fast_inner 3.1e-11; not imposed slow_inner 5.5e-12 fast_outer 3.1e-11
+  cut 3 eps 0.001  U 0.3114: imposed slow_outer 5.5e-12 fast_inner 3.1e-11; not imposed slow_inner 5.5e-12 fast_outer 3.1e-11
+  cut 3 eps 0.01   U 0.3091: imposed slow_outer 5.7e-12 fast_inner 3.1e-11; not imposed slow_inner 5.3e-12 fast_outer 3.1e-11
+  cut 4 eps 0      U 0.7000: imposed slow_outer 3.9e-11 fast_inner 1.9e-10; not imposed slow_inner 3.9e-11 fast_outer 1.9e-10
+  cut 4 eps 1e-05  U 0.7000: imposed slow_outer 3.9e-11 fast_inner 1.9e-10; not imposed slow_inner 3.9e-11 fast_outer 1.9e-10
+  cut 4 eps 0.0001 U 0.6999: imposed slow_outer 3.9e-11 fast_inner 1.9e-10; not imposed slow_inner 3.9e-11 fast_outer 1.9e-10
+  cut 4 eps 0.001  U 0.6994: imposed slow_outer 3.9e-11 fast_inner 1.9e-10; not imposed slow_inner 3.9e-11 fast_outer 1.9e-10
+  cut 4 eps 0.01   U 0.6944: imposed slow_outer 3.9e-11 fast_inner 1.9e-10; not imposed slow_inner 3.9e-11 fast_outer 1.9e-10
+ok   r6_D9.4_M89_N26+26+26+25+25+40_1.2_0.0141_n1: the two rows that are not imposed, largest at a cut 2.40e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 9.0e-14 (tolerance 1e-11)
+  piece 0: U 0.000..0.017  r1 1.6e-09 r2 2.0e-07 r3 7.2e-16 r4 1.0e-16
+  piece 1: U 0.017..0.054  r1 1.1e-10 r2 1.3e-09 r3 2.0e-15 r4 8.2e-17
+  piece 2: U 0.054..0.134  r1 3.5e-11 r2 1.9e-10 r3 1.3e-15 r4 5.5e-17
+  piece 3: U 0.134..0.312  r1 1.8e-11 r2 3.8e-11 r3 5.7e-16 r4 7.3e-17
+  piece 4: U 0.312..0.700  r1 1.1e-10 r2 1.0e-10 r3 2.7e-16 r4 5.0e-17
+  piece 5: U 0.700..1.200  r1 1.1e-10 r2 1.0e-10 r3 5.5e-16 r4 2.4e-17
+  cone row r5 2.2e-12
+ok   r6_D9.4_M89_N26+26+26+25+25+40_1.2_0.0141_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 3.76e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 2.6e-12
+  piece 1 momentum constraint 2.2e-12
+  piece 2 momentum constraint 1.3e-12
+  piece 3 momentum constraint 2.0e-12
+  piece 4 momentum constraint 1.9e-11
+  piece 5 momentum constraint 2.2e-11
+r6_D9.4_M97_N26+26+26+25+25+40_1.2_0.0141_n1: 6 pieces [26, 26, 26, 25, 25, 40], Gp 427, Gauss points 321, 2 s
+  cut 0 eps 0      U 0.0168: imposed slow_outer 1.4e-12 fast_inner 2.5e-11; not imposed slow_inner 1.4e-12 fast_outer 2.5e-11
+  cut 0 eps 1e-05  U 0.0168: imposed slow_outer 1.4e-12 fast_inner 2.5e-11; not imposed slow_inner 1.4e-12 fast_outer 2.5e-11
+  cut 0 eps 0.0001 U 0.0168: imposed slow_outer 1.4e-12 fast_inner 2.5e-11; not imposed slow_inner 1.4e-12 fast_outer 2.5e-11
+  cut 0 eps 0.001  U 0.0168: imposed slow_outer 1.4e-12 fast_inner 2.5e-11; not imposed slow_inner 1.4e-12 fast_outer 2.5e-11
+  cut 0 eps 0.01   U 0.0166: imposed slow_outer 1.4e-12 fast_inner 2.6e-11; not imposed slow_inner 1.5e-12 fast_outer 2.5e-11
+  cut 1 eps 0      U 0.0537: imposed slow_outer 2.5e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.7e-12
+  cut 1 eps 1e-05  U 0.0537: imposed slow_outer 2.5e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.7e-12
+  cut 1 eps 0.0001 U 0.0537: imposed slow_outer 2.5e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.7e-12
+  cut 1 eps 0.001  U 0.0536: imposed slow_outer 2.5e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.7e-12
+  cut 1 eps 0.01   U 0.0531: imposed slow_outer 2.4e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.6e-12
+  cut 2 eps 0      U 0.1345: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.1e-13 fast_outer 2.2e-12
+  cut 2 eps 1e-05  U 0.1345: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.1e-13 fast_outer 2.2e-12
+  cut 2 eps 0.0001 U 0.1345: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.1e-13 fast_outer 2.2e-12
+  cut 2 eps 0.001  U 0.1344: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.1e-13 fast_outer 2.2e-12
+  cut 2 eps 0.01   U 0.1333: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.0e-13 fast_outer 2.2e-12
+  cut 3 eps 0      U 0.3116: imposed slow_outer 6.2e-13 fast_inner 3.2e-12; not imposed slow_inner 6.2e-13 fast_outer 3.2e-12
+  cut 3 eps 1e-05  U 0.3116: imposed slow_outer 6.2e-13 fast_inner 3.2e-12; not imposed slow_inner 6.2e-13 fast_outer 3.2e-12
+  cut 3 eps 0.0001 U 0.3116: imposed slow_outer 6.2e-13 fast_inner 3.2e-12; not imposed slow_inner 6.1e-13 fast_outer 3.2e-12
+  cut 3 eps 0.001  U 0.3114: imposed slow_outer 6.2e-13 fast_inner 3.2e-12; not imposed slow_inner 6.1e-13 fast_outer 3.2e-12
+  cut 3 eps 0.01   U 0.3091: imposed slow_outer 6.4e-13 fast_inner 3.2e-12; not imposed slow_inner 6.0e-13 fast_outer 3.2e-12
+  cut 4 eps 0      U 0.7000: imposed slow_outer 4.7e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+  cut 4 eps 1e-05  U 0.7000: imposed slow_outer 4.7e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+  cut 4 eps 0.0001 U 0.6999: imposed slow_outer 4.7e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+  cut 4 eps 0.001  U 0.6994: imposed slow_outer 4.7e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+  cut 4 eps 0.01   U 0.6944: imposed slow_outer 4.8e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+ok   r6_D9.4_M97_N26+26+26+25+25+40_1.2_0.0141_n1: the two rows that are not imposed, largest at a cut 2.55e-11 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 9.2e-14 (tolerance 1e-11)
+  piece 0: U 0.000..0.017  r1 1.7e-10 r2 2.5e-08 r3 9.6e-16 r4 1.1e-16
+  piece 1: U 0.017..0.054  r1 1.3e-11 r2 1.3e-10 r3 2.3e-15 r4 8.2e-17
+  piece 2: U 0.054..0.134  r1 3.3e-12 r2 1.9e-11 r3 1.1e-15 r4 5.4e-17
+  piece 3: U 0.134..0.312  r1 1.9e-12 r2 3.4e-12 r3 5.7e-16 r4 7.2e-17
+  piece 4: U 0.312..0.700  r1 1.3e-11 r2 1.3e-11 r3 2.8e-16 r4 5.0e-17
+  piece 5: U 0.700..1.200  r1 1.4e-11 r2 1.3e-11 r3 5.4e-16 r4 2.4e-17
+  cone row r5 2.4e-13
+ok   r6_D9.4_M97_N26+26+26+25+25+40_1.2_0.0141_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 3.57e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 2.8e-13
+  piece 1 momentum constraint 4.0e-13
+  piece 2 momentum constraint 5.5e-13
+  piece 3 momentum constraint 7.8e-13
+  piece 4 momentum constraint 2.7e-12
+  piece 5 momentum constraint 3.2e-12
+r6_D9.4_M97_N28+28+28+28+28+42_1.2_0.0141_n1: 6 pieces [28, 28, 28, 28, 28, 42], Gp 427, Gauss points 349, 2 s
+  cut 0 eps 0      U 0.0168: imposed slow_outer 1.4e-12 fast_inner 2.5e-11; not imposed slow_inner 1.4e-12 fast_outer 2.5e-11
+  cut 0 eps 1e-05  U 0.0168: imposed slow_outer 1.4e-12 fast_inner 2.5e-11; not imposed slow_inner 1.4e-12 fast_outer 2.5e-11
+  cut 0 eps 0.0001 U 0.0168: imposed slow_outer 1.4e-12 fast_inner 2.5e-11; not imposed slow_inner 1.4e-12 fast_outer 2.5e-11
+  cut 0 eps 0.001  U 0.0168: imposed slow_outer 1.4e-12 fast_inner 2.5e-11; not imposed slow_inner 1.4e-12 fast_outer 2.5e-11
+  cut 0 eps 0.01   U 0.0166: imposed slow_outer 1.4e-12 fast_inner 2.6e-11; not imposed slow_inner 1.5e-12 fast_outer 2.5e-11
+  cut 1 eps 0      U 0.0537: imposed slow_outer 2.5e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.7e-12
+  cut 1 eps 1e-05  U 0.0537: imposed slow_outer 2.5e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.7e-12
+  cut 1 eps 0.0001 U 0.0537: imposed slow_outer 2.5e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.7e-12
+  cut 1 eps 0.001  U 0.0536: imposed slow_outer 2.5e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.7e-12
+  cut 1 eps 0.01   U 0.0531: imposed slow_outer 2.4e-13 fast_inner 6.7e-12; not imposed slow_inner 2.5e-13 fast_outer 6.6e-12
+  cut 2 eps 0      U 0.1345: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.1e-13 fast_outer 2.2e-12
+  cut 2 eps 1e-05  U 0.1345: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.1e-13 fast_outer 2.2e-12
+  cut 2 eps 0.0001 U 0.1345: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.1e-13 fast_outer 2.2e-12
+  cut 2 eps 0.001  U 0.1344: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.1e-13 fast_outer 2.2e-12
+  cut 2 eps 0.01   U 0.1333: imposed slow_outer 3.1e-13 fast_inner 2.2e-12; not imposed slow_inner 3.0e-13 fast_outer 2.2e-12
+  cut 3 eps 0      U 0.3116: imposed slow_outer 6.2e-13 fast_inner 3.2e-12; not imposed slow_inner 6.2e-13 fast_outer 3.2e-12
+  cut 3 eps 1e-05  U 0.3116: imposed slow_outer 6.2e-13 fast_inner 3.2e-12; not imposed slow_inner 6.2e-13 fast_outer 3.2e-12
+  cut 3 eps 0.0001 U 0.3116: imposed slow_outer 6.2e-13 fast_inner 3.2e-12; not imposed slow_inner 6.2e-13 fast_outer 3.2e-12
+  cut 3 eps 0.001  U 0.3114: imposed slow_outer 6.2e-13 fast_inner 3.2e-12; not imposed slow_inner 6.1e-13 fast_outer 3.2e-12
+  cut 3 eps 0.01   U 0.3091: imposed slow_outer 6.4e-13 fast_inner 3.2e-12; not imposed slow_inner 6.0e-13 fast_outer 3.2e-12
+  cut 4 eps 0      U 0.7000: imposed slow_outer 4.7e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+  cut 4 eps 1e-05  U 0.7000: imposed slow_outer 4.7e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+  cut 4 eps 0.0001 U 0.6999: imposed slow_outer 4.7e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+  cut 4 eps 0.001  U 0.6994: imposed slow_outer 4.7e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+  cut 4 eps 0.01   U 0.6944: imposed slow_outer 4.8e-12 fast_inner 2.3e-11; not imposed slow_inner 4.7e-12 fast_outer 2.3e-11
+ok   r6_D9.4_M97_N28+28+28+28+28+42_1.2_0.0141_n1: the two rows that are not imposed, largest at a cut 2.54e-11 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 1.2e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.017  r1 1.8e-10 r2 2.5e-08 r3 8.4e-16 r4 8.8e-17
+  piece 1: U 0.017..0.054  r1 1.3e-11 r2 1.3e-10 r3 2.1e-15 r4 6.9e-17
+  piece 2: U 0.054..0.134  r1 3.3e-12 r2 1.9e-11 r3 1.6e-15 r4 4.6e-17
+  piece 3: U 0.134..0.312  r1 1.9e-12 r2 3.4e-12 r3 1.1e-15 r4 3.0e-17
+  piece 4: U 0.312..0.700  r1 1.3e-11 r2 1.3e-11 r3 3.8e-16 r4 2.2e-17
+  piece 5: U 0.700..1.200  r1 1.4e-11 r2 1.3e-11 r3 6.4e-16 r4 4.3e-17
+  cone row r5 2.4e-13
+ok   r6_D9.4_M97_N28+28+28+28+28+42_1.2_0.0141_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.08e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 3.0e-13
+  piece 1 momentum constraint 4.1e-13
+  piece 2 momentum constraint 5.4e-13
+  piece 3 momentum constraint 7.8e-13
+  piece 4 momentum constraint 2.7e-12
+  piece 5 momentum constraint 3.2e-12
+s4_D7_M89_N172_1.3_0.00717_n1: 1 pieces [172], Gp 393, Gauss points 313, 4 s
+ok   s4_D7_M89_N172_1.3_0.00717_n1: the two rows that are not imposed, largest at a cut 0.00e+00 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 0.0e+00 (tolerance 1e-11)
+  piece 0: U 0.000..1.300  r1 4.6e-09 r2 5.5e-07 r3 1.2e-15 r4 3.4e-15
+  cone row r5 3.9e-12
+ok   s4_D7_M89_N172_1.3_0.00717_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 8.09e-11 (tolerance 1e-9)
+  piece 0 momentum constraint 5.0e-11
+x6_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   x6_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 1.0e-15 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.0e-15 r4 9.2e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.3e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 3.1e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   x6_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.97e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+x7_D14.75_M73_N3x28+56_1.3_0.0674_n1: 4 pieces [28, 28, 28, 56], Gp 323, Gauss points 266, 1 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.7e-12
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.7e-12
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.7e-12
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 2.4e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.7e-12
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 2.6e-12 fast_inner 8.9e-12; not imposed slow_inner 2.0e-12 fast_outer 8.5e-12
+  cut 1 eps 0      U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 1.1e-11 fast_inner 9.1e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 1.1e-11 fast_inner 8.9e-12; not imposed slow_inner 1.1e-11 fast_outer 9.4e-12
+  cut 2 eps 0      U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 1.9e-11 fast_inner 2.1e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+ok   x7_D14.75_M73_N3x28+56_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 2.16e-11 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.0e-14 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 5.9e-11 r2 9.8e-09 r3 6.8e-16 r4 1.3e-16
+  piece 1: U 0.061..0.178  r1 9.7e-12 r2 5.9e-11 r3 2.3e-15 r4 9.3e-17
+  piece 2: U 0.178..0.400  r1 1.8e-11 r2 4.1e-11 r3 1.4e-15 r4 6.7e-17
+  piece 3: U 0.400..1.300  r1 2.2e-11 r2 4.2e-11 r3 2.0e-15 r4 5.0e-16
+  cone row r5 6.2e-14
+ok   x7_D14.75_M73_N3x28+56_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.44e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 1.2e-13
+  piece 1 momentum constraint 3.6e-13
+  piece 2 momentum constraint 8.9e-13
+  piece 3 momentum constraint 1.2e-12
+x7_D14.75_M73_N3x32+64_1.3_0.0674_n1: 4 pieces [32, 32, 32, 64], Gp 323, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.8e-12
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.8e-12
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.8e-12
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 2.4e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.7e-12
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 2.6e-12 fast_inner 8.9e-12; not imposed slow_inner 2.0e-12 fast_outer 8.5e-12
+  cut 1 eps 0      U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 1.1e-11 fast_inner 9.1e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 1.1e-11 fast_inner 8.9e-12; not imposed slow_inner 1.1e-11 fast_outer 9.4e-12
+  cut 2 eps 0      U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 1.9e-11 fast_inner 2.1e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+ok   x7_D14.75_M73_N3x32+64_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 2.16e-11 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 6.9e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 5.8e-11 r2 9.9e-09 r3 9.9e-16 r4 1.6e-16
+  piece 1: U 0.061..0.178  r1 9.7e-12 r2 5.8e-11 r3 2.6e-15 r4 1.2e-16
+  piece 2: U 0.178..0.400  r1 1.8e-11 r2 4.1e-11 r3 1.6e-15 r4 8.2e-17
+  piece 3: U 0.400..1.300  r1 2.2e-11 r2 4.2e-11 r3 2.9e-15 r4 8.8e-16
+  cone row r5 6.2e-14
+ok   x7_D14.75_M73_N3x32+64_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.67e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.3e-13
+  piece 1 momentum constraint 3.6e-13
+  piece 2 momentum constraint 9.0e-13
+  piece 3 momentum constraint 1.1e-12
+x7_D14.75_M81_N3x28+56_1.3_0.0674_n1: 4 pieces [28, 28, 28, 56], Gp 357, Gauss points 266, 1 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 1.3e-13 fast_inner 2.7e-13; not imposed slow_inner 1.3e-13 fast_outer 2.7e-13
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 1.3e-13 fast_inner 2.7e-13; not imposed slow_inner 1.3e-13 fast_outer 2.7e-13
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 1.3e-13 fast_inner 2.7e-13; not imposed slow_inner 1.3e-13 fast_outer 2.7e-13
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 1.3e-13 fast_inner 2.7e-13; not imposed slow_inner 1.3e-13 fast_outer 2.7e-13
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 1.3e-13 fast_inner 2.8e-13; not imposed slow_inner 1.3e-13 fast_outer 2.5e-13
+  cut 1 eps 0      U 0.1777: imposed slow_outer 2.2e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.5e-13
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 2.2e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.5e-13
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 2.2e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.5e-13
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 2.2e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.5e-13
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 2.3e-13 fast_inner 2.4e-13; not imposed slow_inner 2.2e-13 fast_outer 2.6e-13
+  cut 2 eps 0      U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.7e-13
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.7e-13
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.7e-13
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.7e-13
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.6e-13
+ok   x7_D14.75_M81_N3x28+56_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 6.69e-13 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 4.9e-14 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 2.7e-12 r2 5.1e-10 r3 6.7e-16 r4 1.3e-16
+  piece 1: U 0.061..0.178  r1 1.8e-13 r2 2.9e-12 r3 2.0e-15 r4 9.0e-17
+  piece 2: U 0.178..0.400  r1 4.9e-13 r2 1.8e-12 r3 1.6e-15 r4 6.5e-17
+  piece 3: U 0.400..1.300  r1 8.4e-13 r2 2.3e-12 r3 1.6e-15 r4 5.1e-16
+  cone row r5 4.1e-15
+ok   x7_D14.75_M81_N3x28+56_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.36e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 1.3e-13
+  piece 1 momentum constraint 2.2e-13
+  piece 2 momentum constraint 2.7e-13
+  piece 3 momentum constraint 3.4e-13
+x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: 4 pieces [32, 32, 32, 64], Gp 357, Gauss points 302, 2 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.3e-13 fast_outer 3.4e-13
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.3e-13 fast_outer 3.4e-13
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.3e-13 fast_outer 3.4e-13
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 1.4e-13 fast_inner 2.9e-13; not imposed slow_inner 1.3e-13 fast_outer 3.1e-13
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 1.3e-13 fast_inner 2.8e-13; not imposed slow_inner 1.3e-13 fast_outer 2.6e-13
+  cut 1 eps 0      U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.2e-13 fast_outer 3.1e-13
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.2e-13 fast_outer 3.1e-13
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.2e-13 fast_outer 3.1e-13
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 2.2e-13 fast_inner 2.6e-13; not imposed slow_inner 2.2e-13 fast_outer 2.9e-13
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 2.3e-13 fast_inner 2.4e-13; not imposed slow_inner 2.2e-13 fast_outer 2.7e-13
+  cut 2 eps 0      U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 7.3e-13
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 7.3e-13
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 7.2e-13
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.9e-13
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.6e-13
+ok   x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 7.32e-13 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 7.0e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 2.8e-12 r2 5.1e-10 r3 1.0e-15 r4 1.6e-16
+  piece 1: U 0.061..0.178  r1 1.8e-13 r2 3.5e-12 r3 2.5e-15 r4 1.1e-16
+  piece 2: U 0.178..0.400  r1 4.9e-13 r2 1.8e-12 r3 1.8e-15 r4 8.2e-17
+  piece 3: U 0.400..1.300  r1 8.4e-13 r2 2.3e-12 r3 3.0e-15 r4 8.7e-16
+  cone row r5 4.1e-15
+ok   x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.67e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.6e-13
+  piece 1 momentum constraint 2.1e-13
+  piece 2 momentum constraint 2.6e-13
+  piece 3 momentum constraint 3.3e-13
+y6_D12_M65_N3x32+52_1.3_0.0414_n1: 4 pieces [32, 32, 32, 52], Gp 287, Gauss points 280, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.7e-11 fast_inner 4.8e-10; not imposed slow_inner 9.1e-11 fast_outer 4.9e-10
+ok   y6_D12_M65_N3x32+52_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 8.3e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.5e-15 r4 9.5e-17
+  piece 2: U 0.159..0.400  r1 2.8e-10 r2 7.5e-10 r3 1.6e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 1.2e-15 r4 1.4e-16
+  cone row r5 9.3e-12
+ok   y6_D12_M65_N3x32+52_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.99e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+y6_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.7e-11 fast_inner 4.8e-10; not imposed slow_inner 9.1e-11 fast_outer 4.9e-10
+ok   y6_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 7.7e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.1e-15 r4 9.2e-17
+  piece 2: U 0.159..0.400  r1 2.8e-10 r2 7.5e-10 r3 1.3e-15 r4 6.5e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.3e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   y6_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.98e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+g_x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: 4 pieces [32, 32, 32, 64], Gp 357, Gauss points 302, 2 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.4e-13 fast_outer 3.4e-13
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.4e-13 fast_outer 3.4e-13
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.4e-13 fast_outer 3.4e-13
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 1.4e-13 fast_inner 2.8e-13; not imposed slow_inner 1.3e-13 fast_outer 3.1e-13
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 1.3e-13 fast_inner 2.8e-13; not imposed slow_inner 1.3e-13 fast_outer 2.6e-13
+  cut 1 eps 0      U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.3e-13 fast_outer 3.2e-13
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.3e-13 fast_outer 3.2e-13
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.3e-13 fast_outer 3.1e-13
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.3e-13 fast_outer 2.9e-13
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 2.3e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.7e-13
+  cut 2 eps 0      U 0.4000: imposed slow_outer 5.1e-13 fast_inner 6.8e-13; not imposed slow_inner 5.1e-13 fast_outer 7.4e-13
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 5.1e-13 fast_inner 6.8e-13; not imposed slow_inner 5.1e-13 fast_outer 7.4e-13
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 5.1e-13 fast_inner 6.8e-13; not imposed slow_inner 5.1e-13 fast_outer 7.3e-13
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 5.1e-13 fast_inner 6.8e-13; not imposed slow_inner 5.1e-13 fast_outer 7.0e-13
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 5.1e-13 fast_inner 6.8e-13; not imposed slow_inner 5.1e-13 fast_outer 6.7e-13
+ok   g_x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 7.42e-13 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 7.0e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 2.8e-12 r2 5.1e-10 r3 8.8e-16 r4 1.6e-16
+  piece 1: U 0.061..0.178  r1 1.8e-13 r2 3.5e-12 r3 2.4e-15 r4 1.2e-16
+  piece 2: U 0.178..0.400  r1 5.0e-13 r2 1.8e-12 r3 2.0e-15 r4 8.3e-17
+  piece 3: U 0.400..1.300  r1 8.5e-13 r2 2.4e-12 r3 3.2e-15 r4 8.7e-16
+  cone row r5 4.1e-15
+ok   g_x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.66e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.2e-13
+  piece 1 momentum constraint 2.0e-13
+  piece 2 momentum constraint 2.5e-13
+  piece 3 momentum constraint 3.2e-13
+m6a_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.6e-10 fast_inner 8.1e-10; not imposed slow_inner 1.6e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.6e-10 fast_inner 8.1e-10; not imposed slow_inner 1.6e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.6e-10 fast_inner 8.1e-10; not imposed slow_inner 1.6e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.6e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 7.9e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 5.7e-11 fast_inner 2.8e-10; not imposed slow_inner 5.7e-11 fast_outer 2.8e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 5.7e-11 fast_inner 2.8e-10; not imposed slow_inner 5.7e-11 fast_outer 2.8e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 5.7e-11 fast_inner 2.8e-10; not imposed slow_inner 5.7e-11 fast_outer 2.8e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 5.7e-11 fast_inner 2.8e-10; not imposed slow_inner 5.7e-11 fast_outer 2.8e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 5.8e-11 fast_inner 2.8e-10; not imposed slow_inner 5.7e-11 fast_outer 2.8e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.7e-11 fast_inner 4.6e-10; not imposed slow_inner 9.7e-11 fast_outer 4.6e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.7e-11 fast_inner 4.6e-10; not imposed slow_inner 9.7e-11 fast_outer 4.6e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.7e-11 fast_inner 4.6e-10; not imposed slow_inner 9.7e-11 fast_outer 4.6e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.7e-11 fast_inner 4.6e-10; not imposed slow_inner 9.7e-11 fast_outer 4.6e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 1.0e-10 fast_inner 4.6e-10; not imposed slow_inner 9.7e-11 fast_outer 4.7e-10
+ok   m6a_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.11e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 7.8e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.6e-15 r4 9.4e-17
+  piece 2: U 0.159..0.400  r1 2.7e-10 r2 7.6e-10 r3 1.5e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.8e-10 r2 1.6e-09 r3 3.0e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   m6a_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.98e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.2e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.4e-11
+n_cut5_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0561: imposed slow_outer 9.0e-11 fast_inner 7.2e-10; not imposed slow_inner 9.0e-11 fast_outer 7.2e-10
+  cut 0 eps 1e-05  U 0.0561: imposed slow_outer 9.0e-11 fast_inner 7.2e-10; not imposed slow_inner 9.0e-11 fast_outer 7.2e-10
+  cut 0 eps 0.0001 U 0.0561: imposed slow_outer 9.0e-11 fast_inner 7.2e-10; not imposed slow_inner 9.0e-11 fast_outer 7.2e-10
+  cut 0 eps 0.001  U 0.0561: imposed slow_outer 8.9e-11 fast_inner 7.2e-10; not imposed slow_inner 9.1e-11 fast_outer 7.2e-10
+  cut 0 eps 0.01   U 0.0553: imposed slow_outer 7.9e-11 fast_inner 7.4e-10; not imposed slow_inner 9.9e-11 fast_outer 7.0e-10
+  cut 1 eps 0      U 0.1884: imposed slow_outer 4.6e-11 fast_inner 2.6e-10; not imposed slow_inner 4.6e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1884: imposed slow_outer 4.6e-11 fast_inner 2.6e-10; not imposed slow_inner 4.6e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1884: imposed slow_outer 4.6e-11 fast_inner 2.6e-10; not imposed slow_inner 4.6e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1882: imposed slow_outer 4.6e-11 fast_inner 2.6e-10; not imposed slow_inner 4.6e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1864: imposed slow_outer 4.7e-11 fast_inner 2.7e-10; not imposed slow_inner 4.6e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.5000: imposed slow_outer 1.7e-10 fast_inner 8.0e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 2 eps 1e-05  U 0.5000: imposed slow_outer 1.7e-10 fast_inner 8.0e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 2 eps 0.0001 U 0.5000: imposed slow_outer 1.7e-10 fast_inner 8.0e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 2 eps 0.001  U 0.4995: imposed slow_outer 1.7e-10 fast_inner 8.0e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 2 eps 0.01   U 0.4954: imposed slow_outer 1.8e-10 fast_inner 7.9e-10; not imposed slow_inner 1.7e-10 fast_outer 8.2e-10
+ok   n_cut5_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.04e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 4.5e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.056  r1 6.2e-09 r2 8.2e-07 r3 6.7e-16 r4 1.3e-16
+  piece 1: U 0.056..0.188  r1 3.3e-10 r2 4.5e-09 r3 2.0e-15 r4 8.9e-17
+  piece 2: U 0.188..0.500  r1 4.8e-10 r2 1.1e-09 r3 9.7e-16 r4 5.9e-17
+  piece 3: U 0.500..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.8e-15 r4 5.7e-16
+  cone row r5 9.3e-12
+ok   n_cut5_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.83e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.0e-12
+  piece 2 momentum constraint 2.8e-11
+  piece 3 momentum constraint 8.1e-11
+n_d3m81_D5.4_M81_N4x28+64_1.3_0.0045_n1: 5 pieces [28, 28, 28, 28, 64], Gp 357, Gauss points 335, 2 s
+  cut 0 eps 0      U 0.0094: imposed slow_outer 2.6e-09 fast_inner 4.7e-08; not imposed slow_inner 2.5e-08 fast_outer 4.9e-08
+  cut 0 eps 1e-05  U 0.0094: imposed slow_outer 2.6e-09 fast_inner 4.7e-08; not imposed slow_inner 2.5e-08 fast_outer 4.9e-08
+  cut 0 eps 0.0001 U 0.0094: imposed slow_outer 2.6e-09 fast_inner 4.7e-08; not imposed slow_inner 2.4e-08 fast_outer 4.9e-08
+  cut 0 eps 0.001  U 0.0093: imposed slow_outer 2.5e-09 fast_inner 4.7e-08; not imposed slow_inner 1.4e-08 fast_outer 4.8e-08
+  cut 0 eps 0.01   U 0.0092: imposed slow_outer 2.3e-09 fast_inner 4.7e-08; not imposed slow_inner 3.3e-09 fast_outer 4.5e-08
+  cut 1 eps 0      U 0.0382: imposed slow_outer 5.9e-10 fast_inner 6.8e-09; not imposed slow_inner 1.1e-08 fast_outer 6.8e-09
+  cut 1 eps 1e-05  U 0.0382: imposed slow_outer 5.9e-10 fast_inner 6.8e-09; not imposed slow_inner 1.1e-08 fast_outer 6.8e-09
+  cut 1 eps 0.0001 U 0.0382: imposed slow_outer 5.9e-10 fast_inner 6.8e-09; not imposed slow_inner 1.0e-08 fast_outer 6.8e-09
+  cut 1 eps 0.001  U 0.0381: imposed slow_outer 5.9e-10 fast_inner 6.8e-09; not imposed slow_inner 5.8e-09 fast_outer 6.8e-09
+  cut 1 eps 0.01   U 0.0377: imposed slow_outer 5.8e-10 fast_inner 7.1e-09; not imposed slow_inner 1.7e-09 fast_outer 6.6e-09
+  cut 2 eps 0      U 0.1269: imposed slow_outer 2.6e-10 fast_inner 1.8e-09; not imposed slow_inner 5.2e-10 fast_outer 1.8e-09
+  cut 2 eps 1e-05  U 0.1269: imposed slow_outer 2.6e-10 fast_inner 1.8e-09; not imposed slow_inner 5.2e-10 fast_outer 1.8e-09
+  cut 2 eps 0.0001 U 0.1269: imposed slow_outer 2.6e-10 fast_inner 1.8e-09; not imposed slow_inner 5.0e-10 fast_outer 1.8e-09
+  cut 2 eps 0.001  U 0.1267: imposed slow_outer 2.6e-10 fast_inner 1.8e-09; not imposed slow_inner 3.7e-10 fast_outer 1.8e-09
+  cut 2 eps 0.01   U 0.1254: imposed slow_outer 2.7e-10 fast_inner 1.8e-09; not imposed slow_inner 2.6e-10 fast_outer 1.8e-09
+  cut 3 eps 0      U 0.4000: imposed slow_outer 1.9e-09 fast_inner 6.7e-09; not imposed slow_inner 1.9e-09 fast_outer 6.7e-09
+  cut 3 eps 1e-05  U 0.4000: imposed slow_outer 1.9e-09 fast_inner 6.7e-09; not imposed slow_inner 1.9e-09 fast_outer 6.7e-09
+  cut 3 eps 0.0001 U 0.4000: imposed slow_outer 1.9e-09 fast_inner 6.7e-09; not imposed slow_inner 1.9e-09 fast_outer 6.7e-09
+  cut 3 eps 0.001  U 0.3995: imposed slow_outer 1.9e-09 fast_inner 6.7e-09; not imposed slow_inner 1.9e-09 fast_outer 6.7e-09
+  cut 3 eps 0.01   U 0.3955: imposed slow_outer 1.9e-09 fast_inner 6.5e-09; not imposed slow_inner 1.8e-09 fast_outer 6.8e-09
+FAIL n_d3m81_D5.4_M81_N4x28+64_1.3_0.0045_n1: the two rows that are not imposed, largest at a cut 4.90e-08 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.5e-07 (tolerance 1e-11)
+  piece 0: U 0.000..0.009  r1 1.0e-06 r2 8.9e-05 r3 8.9e-16 r4 5.4e-17
+  piece 1: U 0.009..0.038  r1 2.4e-08 r2 9.6e-08 r3 2.8e-15 r4 3.8e-17
+  piece 2: U 0.038..0.127  r1 3.5e-09 r2 6.0e-09 r3 9.4e-16 r4 2.0e-17
+  piece 3: U 0.127..0.400  r1 3.9e-09 r2 1.1e-09 r3 3.6e-16 r4 1.0e-17
+  piece 4: U 0.400..1.300  r1 5.6e-09 r2 1.3e-09 r3 9.5e-16 r4 1.1e-16
+  cone row r5 3.4e-10
+FAIL n_d3m81_D5.4_M81_N4x28+64_1.3_0.0045_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 9.20e-09 (tolerance 1e-9)
+  piece 0 momentum constraint 3.2e-09
+  piece 1 momentum constraint 1.3e-09
+  piece 2 momentum constraint 4.5e-10
+  piece 3 momentum constraint 2.0e-09
+  piece 4 momentum constraint 4.6e-09
+n_l28_D12_M65_N3x28+60_1.3_0.0414_n1: 4 pieces [28, 28, 28, 60], Gp 287, Gauss points 273, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   n_l28_D12_M65_N3x28+60_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 3.1e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.1e-09 r2 8.1e-07 r3 5.6e-16 r4 1.0e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.1e-15 r4 7.5e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 8.4e-16 r4 5.0e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 1.8e-15 r4 2.1e-16
+  cone row r5 9.3e-12
+ok   n_l28_D12_M65_N3x28+60_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 6.12e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+n_l36_D12_M65_N3x36+72_1.3_0.0414_n1: 4 pieces [36, 36, 36, 72], Gp 287, Gauss points 337, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   n_l36_D12_M65_N3x36+72_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 1.1e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 1.3e-15 r4 3.6e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 3.0e-15 r4 2.6e-16
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 2.0e-15 r4 1.7e-16
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.9e-15 r4 2.3e-16
+  cone row r5 9.3e-12
+ok   n_l36_D12_M65_N3x36+72_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.69e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+n_m73_D12_M73_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 323, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 7.1e-12 fast_inner 4.4e-11; not imposed slow_inner 7.1e-12 fast_outer 4.4e-11
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 7.1e-12 fast_inner 4.4e-11; not imposed slow_inner 7.1e-12 fast_outer 4.4e-11
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 7.1e-12 fast_inner 4.4e-11; not imposed slow_inner 7.1e-12 fast_outer 4.4e-11
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 7.1e-12 fast_inner 4.4e-11; not imposed slow_inner 7.1e-12 fast_outer 4.3e-11
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 7.2e-12 fast_inner 4.4e-11; not imposed slow_inner 7.2e-12 fast_outer 4.3e-11
+  cut 1 eps 0      U 0.1591: imposed slow_outer 1.2e-12 fast_inner 1.4e-11; not imposed slow_inner 1.2e-12 fast_outer 1.3e-11
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 1.2e-12 fast_inner 1.4e-11; not imposed slow_inner 1.2e-12 fast_outer 1.3e-11
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 1.2e-12 fast_inner 1.4e-11; not imposed slow_inner 1.2e-12 fast_outer 1.3e-11
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 1.2e-12 fast_inner 1.4e-11; not imposed slow_inner 1.2e-12 fast_outer 1.3e-11
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 1.2e-12 fast_inner 1.4e-11; not imposed slow_inner 1.3e-12 fast_outer 1.3e-11
+  cut 2 eps 0      U 0.4000: imposed slow_outer 3.8e-12 fast_inner 2.5e-11; not imposed slow_inner 3.8e-12 fast_outer 2.5e-11
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 3.8e-12 fast_inner 2.5e-11; not imposed slow_inner 3.8e-12 fast_outer 2.5e-11
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 3.8e-12 fast_inner 2.5e-11; not imposed slow_inner 3.8e-12 fast_outer 2.5e-11
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 3.8e-12 fast_inner 2.5e-11; not imposed slow_inner 3.7e-12 fast_outer 2.5e-11
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 4.0e-12 fast_inner 2.5e-11; not imposed slow_inner 3.6e-12 fast_outer 2.5e-11
+ok   n_m73_D12_M73_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 4.36e-11 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 3.7e-10 r2 5.4e-08 r3 8.7e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 2.4e-11 r2 2.4e-10 r3 2.6e-15 r4 9.3e-17
+  piece 2: U 0.159..0.400  r1 1.4e-11 r2 4.0e-11 r3 1.2e-15 r4 6.4e-17
+  piece 3: U 0.400..1.300  r1 5.9e-11 r2 1.1e-10 r3 2.7e-15 r4 6.3e-16
+  cone row r5 5.8e-13
+ok   n_m73_D12_M73_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.99e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 5.2e-13
+  piece 1 momentum constraint 4.0e-13
+  piece 2 momentum constraint 7.4e-13
+  piece 3 momentum constraint 5.4e-12
+n_m81_D12_M81_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 357, Gauss points 302, 2 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 2.1e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.3e-12
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 2.1e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.3e-12
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 2.1e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.3e-12
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 2.1e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.3e-12
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 2.0e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.2e-12
+  cut 1 eps 0      U 0.1591: imposed slow_outer 1.0e-13 fast_inner 7.5e-13; not imposed slow_inner 1.0e-13 fast_outer 7.8e-13
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 1.0e-13 fast_inner 7.5e-13; not imposed slow_inner 1.0e-13 fast_outer 7.8e-13
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 1.0e-13 fast_inner 7.5e-13; not imposed slow_inner 1.0e-13 fast_outer 7.7e-13
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 1.0e-13 fast_inner 7.5e-13; not imposed slow_inner 1.0e-13 fast_outer 7.6e-13
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 9.9e-14 fast_inner 7.5e-13; not imposed slow_inner 1.0e-13 fast_outer 7.3e-13
+  cut 2 eps 0      U 0.4000: imposed slow_outer 2.2e-13 fast_inner 1.3e-12; not imposed slow_inner 2.1e-13 fast_outer 1.4e-12
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 2.2e-13 fast_inner 1.3e-12; not imposed slow_inner 2.1e-13 fast_outer 1.4e-12
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 2.2e-13 fast_inner 1.3e-12; not imposed slow_inner 2.1e-13 fast_outer 1.4e-12
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 2.2e-13 fast_inner 1.3e-12; not imposed slow_inner 2.1e-13 fast_outer 1.4e-12
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 2.3e-13 fast_inner 1.3e-12; not imposed slow_inner 2.0e-13 fast_outer 1.4e-12
+ok   n_m81_D12_M81_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 2.32e-12 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 2.2e-11 r2 3.5e-09 r3 8.4e-16 r4 1.4e-16
+  piece 1: U 0.050..0.159  r1 1.1e-12 r2 1.5e-11 r3 2.8e-15 r4 9.4e-17
+  piece 2: U 0.159..0.400  r1 7.7e-13 r2 2.3e-12 r3 1.2e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 4.2e-12 r2 7.7e-12 r3 2.6e-15 r4 6.3e-16
+  cone row r5 3.4e-14
+ok   n_m81_D12_M81_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.98e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.7e-13
+  piece 1 momentum constraint 2.3e-13
+  piece 2 momentum constraint 3.0e-13
+  piece 3 momentum constraint 6.8e-13
+n_m81_D12_M81_N3x36+72_1.3_0.0414_n1: 4 pieces [36, 36, 36, 72], Gp 357, Gauss points 337, 2 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 2.0e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.3e-12
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 2.0e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.3e-12
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 2.0e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.3e-12
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 2.0e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.3e-12
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 2.0e-13 fast_inner 2.3e-12; not imposed slow_inner 2.0e-13 fast_outer 2.2e-12
+  cut 1 eps 0      U 0.1591: imposed slow_outer 1.0e-13 fast_inner 7.4e-13; not imposed slow_inner 1.0e-13 fast_outer 7.4e-13
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 1.0e-13 fast_inner 7.4e-13; not imposed slow_inner 1.0e-13 fast_outer 7.4e-13
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 1.0e-13 fast_inner 7.4e-13; not imposed slow_inner 1.0e-13 fast_outer 7.4e-13
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 1.0e-13 fast_inner 7.4e-13; not imposed slow_inner 1.0e-13 fast_outer 7.4e-13
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 9.9e-14 fast_inner 7.5e-13; not imposed slow_inner 1.0e-13 fast_outer 7.3e-13
+  cut 2 eps 0      U 0.4000: imposed slow_outer 2.2e-13 fast_inner 1.3e-12; not imposed slow_inner 2.1e-13 fast_outer 1.4e-12
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 2.2e-13 fast_inner 1.3e-12; not imposed slow_inner 2.1e-13 fast_outer 1.4e-12
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 2.2e-13 fast_inner 1.3e-12; not imposed slow_inner 2.1e-13 fast_outer 1.4e-12
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 2.2e-13 fast_inner 1.3e-12; not imposed slow_inner 2.1e-13 fast_outer 1.4e-12
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 2.3e-13 fast_inner 1.3e-12; not imposed slow_inner 2.0e-13 fast_outer 1.4e-12
+ok   n_m81_D12_M81_N3x36+72_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 2.29e-12 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 1.1e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 2.2e-11 r2 3.5e-09 r3 1.8e-15 r4 3.6e-16
+  piece 1: U 0.050..0.159  r1 1.1e-12 r2 1.4e-11 r3 3.7e-15 r4 2.6e-16
+  piece 2: U 0.159..0.400  r1 7.8e-13 r2 2.2e-12 r3 1.4e-15 r4 1.7e-16
+  piece 3: U 0.400..1.300  r1 4.2e-12 r2 7.7e-12 r3 2.8e-15 r4 2.3e-16
+  cone row r5 3.4e-14
+ok   n_m81_D12_M81_N3x36+72_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.80e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 1.7e-13
+  piece 1 momentum constraint 2.5e-13
+  piece 2 momentum constraint 3.2e-13
+  piece 3 momentum constraint 6.8e-13
+n_p4m89_D6.6_M89_N25+25+25+25+24+24+38_1.2_0.00482_n1: 7 pieces [25, 25, 25, 25, 24, 24, 38], Gp 393, Gauss points 358, 2 s
+  cut 0 eps 0      U 0.0062: imposed slow_outer 3.2e-10 fast_inner 5.7e-09; not imposed slow_inner 3.2e-10 fast_outer 5.7e-09
+  cut 0 eps 1e-05  U 0.0062: imposed slow_outer 3.2e-10 fast_inner 5.7e-09; not imposed slow_inner 3.2e-10 fast_outer 5.7e-09
+  cut 0 eps 0.0001 U 0.0062: imposed slow_outer 3.2e-10 fast_inner 5.7e-09; not imposed slow_inner 3.2e-10 fast_outer 5.7e-09
+  cut 0 eps 0.001  U 0.0062: imposed slow_outer 3.2e-10 fast_inner 5.7e-09; not imposed slow_inner 3.3e-10 fast_outer 5.7e-09
+  cut 0 eps 0.01   U 0.0062: imposed slow_outer 3.0e-10 fast_inner 5.8e-09; not imposed slow_inner 3.6e-10 fast_outer 5.6e-09
+  cut 1 eps 0      U 0.0206: imposed slow_outer 6.9e-11 fast_inner 1.6e-09; not imposed slow_inner 6.8e-11 fast_outer 1.6e-09
+  cut 1 eps 1e-05  U 0.0206: imposed slow_outer 6.9e-11 fast_inner 1.6e-09; not imposed slow_inner 6.8e-11 fast_outer 1.6e-09
+  cut 1 eps 0.0001 U 0.0206: imposed slow_outer 6.9e-11 fast_inner 1.6e-09; not imposed slow_inner 6.8e-11 fast_outer 1.6e-09
+  cut 1 eps 0.001  U 0.0206: imposed slow_outer 6.8e-11 fast_inner 1.6e-09; not imposed slow_inner 6.8e-11 fast_outer 1.6e-09
+  cut 1 eps 0.01   U 0.0204: imposed slow_outer 6.5e-11 fast_inner 1.6e-09; not imposed slow_inner 7.0e-11 fast_outer 1.6e-09
+  cut 2 eps 0      U 0.0535: imposed slow_outer 3.6e-11 fast_inner 4.5e-10; not imposed slow_inner 3.7e-11 fast_outer 4.5e-10
+  cut 2 eps 1e-05  U 0.0535: imposed slow_outer 3.6e-11 fast_inner 4.5e-10; not imposed slow_inner 3.7e-11 fast_outer 4.5e-10
+  cut 2 eps 0.0001 U 0.0535: imposed slow_outer 3.6e-11 fast_inner 4.5e-10; not imposed slow_inner 3.7e-11 fast_outer 4.5e-10
+  cut 2 eps 0.001  U 0.0534: imposed slow_outer 3.6e-11 fast_inner 4.5e-10; not imposed slow_inner 3.7e-11 fast_outer 4.5e-10
+  cut 2 eps 0.01   U 0.0530: imposed slow_outer 3.6e-11 fast_inner 4.5e-10; not imposed slow_inner 3.6e-11 fast_outer 4.4e-10
+  cut 3 eps 0      U 0.1290: imposed slow_outer 2.9e-11 fast_inner 1.8e-10; not imposed slow_inner 2.9e-11 fast_outer 1.8e-10
+  cut 3 eps 1e-05  U 0.1290: imposed slow_outer 2.9e-11 fast_inner 1.8e-10; not imposed slow_inner 2.9e-11 fast_outer 1.8e-10
+  cut 3 eps 0.0001 U 0.1290: imposed slow_outer 2.9e-11 fast_inner 1.8e-10; not imposed slow_inner 2.9e-11 fast_outer 1.8e-10
+  cut 3 eps 0.001  U 0.1289: imposed slow_outer 2.9e-11 fast_inner 1.8e-10; not imposed slow_inner 2.9e-11 fast_outer 1.8e-10
+  cut 3 eps 0.01   U 0.1279: imposed slow_outer 3.0e-11 fast_inner 1.8e-10; not imposed slow_inner 3.0e-11 fast_outer 1.8e-10
+  cut 4 eps 0      U 0.3023: imposed slow_outer 8.7e-11 fast_inner 3.1e-10; not imposed slow_inner 8.7e-11 fast_outer 3.1e-10
+  cut 4 eps 1e-05  U 0.3022: imposed slow_outer 8.7e-11 fast_inner 3.1e-10; not imposed slow_inner 8.7e-11 fast_outer 3.1e-10
+  cut 4 eps 0.0001 U 0.3022: imposed slow_outer 8.7e-11 fast_inner 3.1e-10; not imposed slow_inner 8.7e-11 fast_outer 3.1e-10
+  cut 4 eps 0.001  U 0.3020: imposed slow_outer 8.7e-11 fast_inner 3.1e-10; not imposed slow_inner 8.7e-11 fast_outer 3.1e-10
+  cut 4 eps 0.01   U 0.2997: imposed slow_outer 8.9e-11 fast_inner 3.0e-10; not imposed slow_inner 8.5e-11 fast_outer 3.1e-10
+  cut 5 eps 0      U 0.7000: imposed slow_outer 2.6e-10 fast_inner 1.1e-09; not imposed slow_inner 2.6e-10 fast_outer 1.1e-09
+  cut 5 eps 1e-05  U 0.7000: imposed slow_outer 2.6e-10 fast_inner 1.1e-09; not imposed slow_inner 2.6e-10 fast_outer 1.1e-09
+  cut 5 eps 0.0001 U 0.6999: imposed slow_outer 2.6e-10 fast_inner 1.1e-09; not imposed slow_inner 2.6e-10 fast_outer 1.1e-09
+  cut 5 eps 0.001  U 0.6994: imposed slow_outer 2.6e-10 fast_inner 1.1e-09; not imposed slow_inner 2.6e-10 fast_outer 1.1e-09
+  cut 5 eps 0.01   U 0.6942: imposed slow_outer 2.6e-10 fast_inner 1.1e-09; not imposed slow_inner 2.5e-10 fast_outer 1.1e-09
+FAIL n_p4m89_D6.6_M89_N25+25+25+25+24+24+38_1.2_0.00482_n1: the two rows that are not imposed, largest at a cut 5.73e-09 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 8.3e-10 (tolerance 1e-11)
+  piece 0: U 0.000..0.006  r1 3.6e-08 r2 3.8e-06 r3 1.1e-15 r4 1.5e-16
+  piece 1: U 0.006..0.021  r1 2.9e-09 r2 2.3e-08 r3 2.5e-15 r4 1.3e-16
+  piece 2: U 0.021..0.053  r1 7.8e-10 r2 3.4e-09 r3 2.0e-15 r4 9.3e-17
+  piece 3: U 0.053..0.129  r1 2.3e-10 r2 5.4e-10 r3 1.0e-15 r4 6.0e-17
+  piece 4: U 0.129..0.302  r1 1.9e-10 r2 1.1e-10 r3 4.3e-16 r4 1.6e-17
+  piece 5: U 0.302..0.700  r1 6.5e-10 r2 2.6e-10 r3 2.4e-16 r4 1.2e-17
+  piece 6: U 0.700..1.200  r1 6.5e-10 r2 2.5e-10 r3 3.7e-16 r4 2.2e-17
+  cone row r5 2.4e-11
+ok   n_p4m89_D6.6_M89_N25+25+25+25+24+24+38_1.2_0.00482_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.26e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 8.2e-11
+  piece 1 momentum constraint 6.3e-11
+  piece 2 momentum constraint 3.9e-11
+  piece 3 momentum constraint 1.9e-11
+  piece 4 momentum constraint 3.6e-11
+  piece 5 momentum constraint 2.8e-10
+  piece 6 momentum constraint 3.1e-10
+n_r6m105_D9.4_M105_N26+26+26+25+25+40_1.2_0.0141_n1: 6 pieces [26, 26, 26, 25, 25, 40], Gp 463, Gauss points 321, 2 s
+  cut 0 eps 0      U 0.0168: imposed slow_outer 1.1e-13 fast_inner 2.6e-12; not imposed slow_inner 1.1e-13 fast_outer 2.7e-12
+  cut 0 eps 1e-05  U 0.0168: imposed slow_outer 1.1e-13 fast_inner 2.6e-12; not imposed slow_inner 1.1e-13 fast_outer 2.7e-12
+  cut 0 eps 0.0001 U 0.0168: imposed slow_outer 1.1e-13 fast_inner 2.6e-12; not imposed slow_inner 1.1e-13 fast_outer 2.7e-12
+  cut 0 eps 0.001  U 0.0168: imposed slow_outer 1.1e-13 fast_inner 2.6e-12; not imposed slow_inner 1.1e-13 fast_outer 2.6e-12
+  cut 0 eps 0.01   U 0.0166: imposed slow_outer 1.1e-13 fast_inner 2.7e-12; not imposed slow_inner 1.2e-13 fast_outer 2.6e-12
+  cut 1 eps 0      U 0.0537: imposed slow_outer 3.6e-14 fast_inner 6.9e-13; not imposed slow_inner 3.6e-14 fast_outer 6.9e-13
+  cut 1 eps 1e-05  U 0.0537: imposed slow_outer 3.6e-14 fast_inner 6.9e-13; not imposed slow_inner 3.6e-14 fast_outer 6.9e-13
+  cut 1 eps 0.0001 U 0.0537: imposed slow_outer 3.6e-14 fast_inner 6.9e-13; not imposed slow_inner 3.6e-14 fast_outer 6.9e-13
+  cut 1 eps 0.001  U 0.0536: imposed slow_outer 3.6e-14 fast_inner 6.9e-13; not imposed slow_inner 3.6e-14 fast_outer 6.9e-13
+  cut 1 eps 0.01   U 0.0531: imposed slow_outer 3.7e-14 fast_inner 7.0e-13; not imposed slow_inner 3.7e-14 fast_outer 6.7e-13
+  cut 2 eps 0      U 0.1345: imposed slow_outer 2.1e-14 fast_inner 1.9e-13; not imposed slow_inner 2.0e-14 fast_outer 1.9e-13
+  cut 2 eps 1e-05  U 0.1345: imposed slow_outer 2.1e-14 fast_inner 1.9e-13; not imposed slow_inner 2.0e-14 fast_outer 1.9e-13
+  cut 2 eps 0.0001 U 0.1345: imposed slow_outer 2.1e-14 fast_inner 1.9e-13; not imposed slow_inner 2.0e-14 fast_outer 1.9e-13
+  cut 2 eps 0.001  U 0.1344: imposed slow_outer 2.0e-14 fast_inner 1.9e-13; not imposed slow_inner 2.0e-14 fast_outer 1.9e-13
+  cut 2 eps 0.01   U 0.1333: imposed slow_outer 2.2e-14 fast_inner 2.0e-13; not imposed slow_inner 1.9e-14 fast_outer 1.9e-13
+  cut 3 eps 0      U 0.3116: imposed slow_outer 6.6e-14 fast_inner 3.3e-13; not imposed slow_inner 6.7e-14 fast_outer 3.3e-13
+  cut 3 eps 1e-05  U 0.3116: imposed slow_outer 6.6e-14 fast_inner 3.3e-13; not imposed slow_inner 6.7e-14 fast_outer 3.3e-13
+  cut 3 eps 0.0001 U 0.3116: imposed slow_outer 6.6e-14 fast_inner 3.3e-13; not imposed slow_inner 6.7e-14 fast_outer 3.3e-13
+  cut 3 eps 0.001  U 0.3114: imposed slow_outer 6.6e-14 fast_inner 3.3e-13; not imposed slow_inner 6.6e-14 fast_outer 3.3e-13
+  cut 3 eps 0.01   U 0.3091: imposed slow_outer 6.9e-14 fast_inner 3.3e-13; not imposed slow_inner 6.4e-14 fast_outer 3.4e-13
+  cut 4 eps 0      U 0.7000: imposed slow_outer 5.7e-13 fast_inner 2.9e-12; not imposed slow_inner 5.7e-13 fast_outer 2.9e-12
+  cut 4 eps 1e-05  U 0.7000: imposed slow_outer 5.7e-13 fast_inner 2.9e-12; not imposed slow_inner 5.7e-13 fast_outer 2.9e-12
+  cut 4 eps 0.0001 U 0.6999: imposed slow_outer 5.7e-13 fast_inner 2.9e-12; not imposed slow_inner 5.7e-13 fast_outer 2.9e-12
+  cut 4 eps 0.001  U 0.6994: imposed slow_outer 5.7e-13 fast_inner 2.9e-12; not imposed slow_inner 5.7e-13 fast_outer 2.9e-12
+  cut 4 eps 0.01   U 0.6944: imposed slow_outer 5.7e-13 fast_inner 2.9e-12; not imposed slow_inner 5.7e-13 fast_outer 2.9e-12
+ok   n_r6m105_D9.4_M105_N26+26+26+25+25+40_1.2_0.0141_n1: the two rows that are not imposed, largest at a cut 2.91e-12 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 9.0e-14 (tolerance 1e-11)
+  piece 0: U 0.000..0.017  r1 1.9e-11 r2 2.9e-09 r3 8.3e-16 r4 1.1e-16
+  piece 1: U 0.017..0.054  r1 1.3e-12 r2 1.4e-11 r3 2.3e-15 r4 8.4e-17
+  piece 2: U 0.054..0.134  r1 3.5e-13 r2 1.9e-12 r3 1.4e-15 r4 5.5e-17
+  piece 3: U 0.134..0.312  r1 2.0e-13 r2 3.1e-13 r3 5.7e-16 r4 7.3e-17
+  piece 4: U 0.312..0.700  r1 1.7e-12 r2 1.6e-12 r3 3.0e-16 r4 5.0e-17
+  piece 5: U 0.700..1.200  r1 1.7e-12 r2 1.6e-12 r3 5.0e-16 r4 2.4e-17
+  cone row r5 2.7e-14
+ok   n_r6m105_D9.4_M105_N26+26+26+25+25+40_1.2_0.0141_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 3.67e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 1.3e-13
+  piece 1 momentum constraint 3.4e-13
+  piece 2 momentum constraint 4.2e-13
+  piece 3 momentum constraint 6.2e-13
+  piece 4 momentum constraint 8.6e-13
+  piece 5 momentum constraint 9.9e-13
+n_u05_D12_M65_N3x32+64_1.3_0.05_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0540: imposed slow_outer 1.1e-10 fast_inner 7.5e-10; not imposed slow_inner 1.1e-10 fast_outer 7.5e-10
+  cut 0 eps 1e-05  U 0.0540: imposed slow_outer 1.1e-10 fast_inner 7.5e-10; not imposed slow_inner 1.1e-10 fast_outer 7.5e-10
+  cut 0 eps 0.0001 U 0.0540: imposed slow_outer 1.1e-10 fast_inner 7.5e-10; not imposed slow_inner 1.1e-10 fast_outer 7.5e-10
+  cut 0 eps 0.001  U 0.0539: imposed slow_outer 1.1e-10 fast_inner 7.5e-10; not imposed slow_inner 1.1e-10 fast_outer 7.5e-10
+  cut 0 eps 0.01   U 0.0532: imposed slow_outer 1.0e-10 fast_inner 7.5e-10; not imposed slow_inner 1.2e-10 fast_outer 7.4e-10
+  cut 1 eps 0      U 0.1663: imposed slow_outer 4.3e-11 fast_inner 2.7e-10; not imposed slow_inner 4.3e-11 fast_outer 2.7e-10
+  cut 1 eps 1e-05  U 0.1663: imposed slow_outer 4.3e-11 fast_inner 2.7e-10; not imposed slow_inner 4.3e-11 fast_outer 2.7e-10
+  cut 1 eps 0.0001 U 0.1663: imposed slow_outer 4.3e-11 fast_inner 2.7e-10; not imposed slow_inner 4.3e-11 fast_outer 2.7e-10
+  cut 1 eps 0.001  U 0.1662: imposed slow_outer 4.3e-11 fast_inner 2.7e-10; not imposed slow_inner 4.3e-11 fast_outer 2.7e-10
+  cut 1 eps 0.01   U 0.1648: imposed slow_outer 4.4e-11 fast_inner 2.7e-10; not imposed slow_inner 4.3e-11 fast_outer 2.7e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3967: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   n_u05_D12_M65_N3x32+64_1.3_0.05_n1: the two rows that are not imposed, largest at a cut 7.48e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.1e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.054  r1 6.2e-09 r2 8.2e-07 r3 8.4e-16 r4 1.4e-16
+  piece 1: U 0.054..0.166  r1 3.5e-10 r2 4.6e-09 r3 2.4e-15 r4 9.2e-17
+  piece 2: U 0.166..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.1e-15 r4 6.2e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.4e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   n_u05_D12_M65_N3x32+64_1.3_0.05_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.76e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.1e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+n_x7l36_D14.75_M81_N3x36+72_1.3_0.0674_n1: 4 pieces [36, 36, 36, 72], Gp 357, Gauss points 337, 2 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 1.3e-13 fast_inner 2.7e-13; not imposed slow_inner 1.3e-13 fast_outer 2.8e-13
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 1.3e-13 fast_inner 2.7e-13; not imposed slow_inner 1.3e-13 fast_outer 2.8e-13
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 1.3e-13 fast_inner 2.7e-13; not imposed slow_inner 1.3e-13 fast_outer 2.8e-13
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 1.3e-13 fast_inner 2.7e-13; not imposed slow_inner 1.3e-13 fast_outer 2.7e-13
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 1.3e-13 fast_inner 2.8e-13; not imposed slow_inner 1.3e-13 fast_outer 2.6e-13
+  cut 1 eps 0      U 0.1777: imposed slow_outer 2.2e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.6e-13
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 2.2e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.6e-13
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 2.2e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.6e-13
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 2.2e-13 fast_inner 2.5e-13; not imposed slow_inner 2.2e-13 fast_outer 2.6e-13
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 2.3e-13 fast_inner 2.4e-13; not imposed slow_inner 2.2e-13 fast_outer 2.6e-13
+  cut 2 eps 0      U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.9e-13
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.8e-13
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.8e-13
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.8e-13
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.6e-13
+ok   n_x7l36_D14.75_M81_N3x36+72_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 6.85e-13 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 1.5e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 2.7e-12 r2 5.2e-10 r3 1.2e-15 r4 4.3e-16
+  piece 1: U 0.061..0.178  r1 1.8e-13 r2 3.0e-12 r3 4.0e-15 r4 3.1e-16
+  piece 2: U 0.178..0.400  r1 4.9e-13 r2 1.8e-12 r3 1.9e-15 r4 2.3e-16
+  piece 3: U 0.400..1.300  r1 8.4e-13 r2 2.3e-12 r3 3.3e-15 r4 3.2e-16
+  cone row r5 4.1e-15
+ok   n_x7l36_D14.75_M81_N3x36+72_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 3.72e-13 (tolerance 1e-9)
+  piece 0 momentum constraint 1.2e-13
+  piece 1 momentum constraint 2.0e-13
+  piece 2 momentum constraint 2.5e-13
+  piece 3 momentum constraint 3.3e-13
+n_x7m89_D14.75_M89_N3x32+64_1.3_0.0674_n1: 4 pieces [32, 32, 32, 64], Gp 393, Gauss points 302, 2 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 4.4e-14 fast_inner 4.9e-14; not imposed slow_inner 1.7e-14 fast_outer 1.4e-13
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 4.3e-14 fast_inner 4.8e-14; not imposed slow_inner 1.7e-14 fast_outer 1.4e-13
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 4.2e-14 fast_inner 4.7e-14; not imposed slow_inner 1.6e-14 fast_outer 1.4e-13
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 3.0e-14 fast_inner 3.6e-14; not imposed slow_inner 1.3e-14 fast_outer 9.3e-14
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 1.1e-14 fast_inner 1.5e-14; not imposed slow_inner 6.7e-15 fast_outer 2.9e-14
+  cut 1 eps 0      U 0.1777: imposed slow_outer 2.7e-14 fast_inner 5.0e-14; not imposed slow_inner 1.2e-14 fast_outer 1.5e-13
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 2.7e-14 fast_inner 5.0e-14; not imposed slow_inner 1.2e-14 fast_outer 1.5e-13
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 2.6e-14 fast_inner 4.9e-14; not imposed slow_inner 1.2e-14 fast_outer 1.4e-13
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 1.9e-14 fast_inner 3.8e-14; not imposed slow_inner 1.0e-14 fast_outer 9.8e-14
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 9.1e-15 fast_inner 1.9e-14; not imposed slow_inner 7.1e-15 fast_outer 3.2e-14
+  cut 2 eps 0      U 0.4000: imposed slow_outer 3.0e-14 fast_inner 5.3e-14; not imposed slow_inner 1.7e-14 fast_outer 2.6e-13
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 3.0e-14 fast_inner 5.3e-14; not imposed slow_inner 1.7e-14 fast_outer 2.6e-13
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 2.9e-14 fast_inner 5.2e-14; not imposed slow_inner 1.7e-14 fast_outer 2.5e-13
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 2.1e-14 fast_inner 4.6e-14; not imposed slow_inner 1.6e-14 fast_outer 1.3e-13
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 1.4e-14 fast_inner 3.5e-14; not imposed slow_inner 1.5e-14 fast_outer 3.5e-14
+ok   n_x7m89_D14.75_M89_N3x32+64_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 2.65e-13 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 7.0e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 1.3e-13 r2 2.6e-11 r3 8.9e-16 r4 1.6e-16
+  piece 1: U 0.061..0.178  r1 4.4e-14 r2 1.3e-12 r3 2.5e-15 r4 1.2e-16
+  piece 2: U 0.178..0.400  r1 5.3e-14 r2 7.6e-13 r3 1.5e-15 r4 8.3e-17
+  piece 3: U 0.400..1.300  r1 1.1e-13 r2 8.9e-13 r3 2.9e-15 r4 8.7e-16
+  cone row r5 2.2e-16
+ok   n_x7m89_D14.75_M89_N3x32+64_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.64e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.3e-13
+  piece 1 momentum constraint 2.0e-13
+  piece 2 momentum constraint 2.9e-13
+  piece 3 momentum constraint 3.9e-13
+q_ue1.2_D12_M65_N3x32+64_1.2_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.7e-11 fast_inner 4.8e-10; not imposed slow_inner 9.1e-11 fast_outer 4.9e-10
+ok   q_ue1.2_D12_M65_N3x32+64_1.2_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.2e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 7.7e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.9e-15 r4 9.2e-17
+  piece 2: U 0.159..0.400  r1 2.8e-10 r2 7.5e-10 r3 1.1e-15 r4 6.2e-17
+  piece 3: U 0.400..1.200  r1 8.1e-10 r2 1.6e-09 r3 2.4e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   q_ue1.2_D12_M65_N3x32+64_1.2_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.99e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+q_ue1.3_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.7e-11 fast_inner 4.8e-10; not imposed slow_inner 9.1e-11 fast_outer 4.9e-10
+ok   q_ue1.3_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 8.1e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.3e-15 r4 9.5e-17
+  piece 2: U 0.159..0.400  r1 2.8e-10 r2 7.5e-10 r3 1.5e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 1.9e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   q_ue1.3_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.98e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+q_ue1.4_D12_M65_N3x32+64_1.4_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.3e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 4.8e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.7e-11 fast_inner 4.8e-10; not imposed slow_inner 9.1e-11 fast_outer 4.9e-10
+ok   q_ue1.4_D12_M65_N3x32+64_1.4_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.4e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 8.1e-16 r4 1.4e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 1.8e-15 r4 9.4e-17
+  piece 2: U 0.159..0.400  r1 2.8e-10 r2 7.5e-10 r3 1.2e-15 r4 6.2e-17
+  piece 3: U 0.400..1.400  r1 8.6e-10 r2 1.6e-09 r3 2.3e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   q_ue1.4_D12_M65_N3x32+64_1.4_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.98e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 9.2e-11
+s_gam3_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.9e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.9e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.9e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   s_gam3_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 9.2e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.5e-15 r4 9.4e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.1e-15 r4 6.6e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 3.6e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   s_gam3_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.99e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+s_k3_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   s_k3_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 7.9e-16 r4 1.4e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.5e-15 r4 9.2e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.1e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.8e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   s_k3_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.00e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+t_control_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   t_control_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 9.5e-16 r4 1.4e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.6e-15 r4 9.5e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.3e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.7e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   t_control_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.99e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+t_exacttab_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   t_exacttab_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 9.5e-16 r4 1.4e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.6e-15 r4 9.5e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.3e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.4e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   t_exacttab_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.99e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+t_pert40_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   t_pert40_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 9.6e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.1e-15 r4 9.4e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.3e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 1.9e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   t_pert40_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.97e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+t_pert50_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   t_pert50_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 9.1e-16 r4 1.3e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.6e-15 r4 9.4e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.5e-15 r4 6.2e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.3e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   t_pert50_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.99e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11
+w_x7_D14.75_M73_N3x32+64_1.3_0.0674_n1: 4 pieces [32, 32, 32, 64], Gp 323, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.8e-12
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.8e-12
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 2.3e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.8e-12
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 2.4e-12 fast_inner 8.7e-12; not imposed slow_inner 2.3e-12 fast_outer 8.7e-12
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 2.6e-12 fast_inner 8.9e-12; not imposed slow_inner 2.0e-12 fast_outer 8.5e-12
+  cut 1 eps 0      U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 1.1e-11 fast_inner 9.2e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 1.1e-11 fast_inner 9.1e-12; not imposed slow_inner 1.1e-11 fast_outer 9.2e-12
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 1.1e-11 fast_inner 8.9e-12; not imposed slow_inner 1.1e-11 fast_outer 9.4e-12
+  cut 2 eps 0      U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 1.9e-11 fast_inner 2.2e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 1.9e-11 fast_inner 2.1e-11; not imposed slow_inner 1.9e-11 fast_outer 2.2e-11
+ok   w_x7_D14.75_M73_N3x32+64_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 2.16e-11 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 7.0e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 5.8e-11 r2 9.9e-09 r3 1.0e-15 r4 1.6e-16
+  piece 1: U 0.061..0.178  r1 9.7e-12 r2 5.8e-11 r3 2.3e-15 r4 1.2e-16
+  piece 2: U 0.178..0.400  r1 1.8e-11 r2 4.1e-11 r3 1.4e-15 r4 8.1e-17
+  piece 3: U 0.400..1.300  r1 2.2e-11 r2 4.2e-11 r3 2.4e-15 r4 8.7e-16
+  cone row r5 6.2e-14
+ok   w_x7_D14.75_M73_N3x32+64_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.68e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.4e-13
+  piece 1 momentum constraint 3.7e-13
+  piece 2 momentum constraint 8.9e-13
+  piece 3 momentum constraint 1.2e-12
+w_x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: 4 pieces [32, 32, 32, 64], Gp 357, Gauss points 302, 2 s
+  cut 0 eps 0      U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.3e-13 fast_outer 3.4e-13
+  cut 0 eps 1e-05  U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.3e-13 fast_outer 3.4e-13
+  cut 0 eps 0.0001 U 0.0611: imposed slow_outer 1.5e-13 fast_inner 2.9e-13; not imposed slow_inner 1.3e-13 fast_outer 3.4e-13
+  cut 0 eps 0.001  U 0.0610: imposed slow_outer 1.4e-13 fast_inner 2.8e-13; not imposed slow_inner 1.3e-13 fast_outer 3.1e-13
+  cut 0 eps 0.01   U 0.0603: imposed slow_outer 1.3e-13 fast_inner 2.8e-13; not imposed slow_inner 1.3e-13 fast_outer 2.6e-13
+  cut 1 eps 0      U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.2e-13 fast_outer 3.1e-13
+  cut 1 eps 1e-05  U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.2e-13 fast_outer 3.1e-13
+  cut 1 eps 0.0001 U 0.1777: imposed slow_outer 2.3e-13 fast_inner 2.7e-13; not imposed slow_inner 2.2e-13 fast_outer 3.1e-13
+  cut 1 eps 0.001  U 0.1775: imposed slow_outer 2.2e-13 fast_inner 2.6e-13; not imposed slow_inner 2.2e-13 fast_outer 2.9e-13
+  cut 1 eps 0.01   U 0.1761: imposed slow_outer 2.3e-13 fast_inner 2.4e-13; not imposed slow_inner 2.2e-13 fast_outer 2.7e-13
+  cut 2 eps 0      U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 7.3e-13
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 7.3e-13
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 7.2e-13
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.9e-13
+  cut 2 eps 0.01   U 0.3970: imposed slow_outer 5.0e-13 fast_inner 6.7e-13; not imposed slow_inner 5.0e-13 fast_outer 6.6e-13
+ok   w_x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: the two rows that are not imposed, largest at a cut 7.30e-13 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 7.0e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.061  r1 2.8e-12 r2 5.1e-10 r3 8.3e-16 r4 1.6e-16
+  piece 1: U 0.061..0.178  r1 1.8e-13 r2 3.5e-12 r3 2.7e-15 r4 1.1e-16
+  piece 2: U 0.178..0.400  r1 4.9e-13 r2 1.8e-12 r3 1.7e-15 r4 8.2e-17
+  piece 3: U 0.400..1.300  r1 8.4e-13 r2 2.3e-12 r3 2.3e-15 r4 8.7e-16
+  cone row r5 4.1e-15
+ok   w_x7_D14.75_M81_N3x32+64_1.3_0.0674_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 2.65e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.6e-13
+  piece 1 momentum constraint 2.0e-13
+  piece 2 momentum constraint 2.6e-13
+  piece 3 momentum constraint 3.4e-13
+z_seed_D12_M65_N3x32+64_1.3_0.0414_n1: 4 pieces [32, 32, 32, 64], Gp 287, Gauss points 302, 1 s
+  cut 0 eps 0      U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 1e-05  U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.0001 U 0.0497: imposed slow_outer 1.7e-10 fast_inner 8.1e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.001  U 0.0496: imposed slow_outer 1.7e-10 fast_inner 8.2e-10; not imposed slow_inner 1.7e-10 fast_outer 8.1e-10
+  cut 0 eps 0.01   U 0.0490: imposed slow_outer 1.6e-10 fast_inner 8.3e-10; not imposed slow_inner 1.7e-10 fast_outer 8.0e-10
+  cut 1 eps 0      U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 1e-05  U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.0001 U 0.1591: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.001  U 0.1590: imposed slow_outer 4.1e-11 fast_inner 2.6e-10; not imposed slow_inner 4.1e-11 fast_outer 2.6e-10
+  cut 1 eps 0.01   U 0.1576: imposed slow_outer 4.2e-11 fast_inner 2.6e-10; not imposed slow_inner 4.0e-11 fast_outer 2.6e-10
+  cut 2 eps 0      U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 1e-05  U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.0001 U 0.4000: imposed slow_outer 9.4e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.8e-10
+  cut 2 eps 0.001  U 0.3997: imposed slow_outer 9.5e-11 fast_inner 4.8e-10; not imposed slow_inner 9.4e-11 fast_outer 4.9e-10
+  cut 2 eps 0.01   U 0.3965: imposed slow_outer 9.8e-11 fast_inner 4.8e-10; not imposed slow_inner 9.3e-11 fast_outer 5.0e-10
+ok   z_seed_D12_M65_N3x32+64_1.3_0.0414_n1: the two rows that are not imposed, largest at a cut 8.14e-10 (tolerance 1e-08); largest jump of dY/dx, dZ/dx 5.3e-13 (tolerance 1e-11)
+  piece 0: U 0.000..0.050  r1 6.2e-09 r2 8.2e-07 r3 9.5e-16 r4 1.4e-16
+  piece 1: U 0.050..0.159  r1 4.3e-10 r2 4.7e-09 r3 2.6e-15 r4 9.5e-17
+  piece 2: U 0.159..0.400  r1 2.9e-10 r2 7.5e-10 r3 1.3e-15 r4 6.3e-17
+  piece 3: U 0.400..1.300  r1 8.3e-10 r2 1.6e-09 r3 2.7e-15 r4 6.3e-16
+  cone row r5 9.3e-12
+ok   z_seed_D12_M65_N3x32+64_1.3_0.0414_n1: largest residual of r1, r2 in the band of harmonics up to M and of r3, r4 over every piece 1.99e-12 (tolerance 1e-9)
+  piece 0 momentum constraint 1.0e-11
+  piece 1 momentum constraint 7.3e-12
+  piece 2 momentum constraint 1.4e-11
+  piece 3 momentum constraint 8.1e-11

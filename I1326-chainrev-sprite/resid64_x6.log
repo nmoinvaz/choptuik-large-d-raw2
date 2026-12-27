@@ -1,0 +1,17 @@
+my residual in mpmath: 54 s, 21320 rows
+  first rows   author 7.69e-30  mine 7.69e-30  difference 2.46e-48
+  second rows  author 6.97e-27  mine 6.97e-27  difference 1.56e-46
+  cone rows    author 1.42e-32  mine 1.42e-32  difference 4.00e-51
+  phase        author 1.07e-88  mine 1.07e-88  difference 0.00e+00
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 1e-07, 2: 5e-08, 3: 5e-10 with a shift of 96
+factors 58 s: factors 9.4 s (LU 5.4), 1.03 GB and 0.06 of columns, 5 passes to 2e-29 in 13.7 s, small system 164 with condition 2e+16 (bound 5e+26)
+  step from the author's residual: largest 4.68e-14, period +4.15e-16
+  step from my residual:           largest 4.68e-14, period +4.15e-16
+  the two differ in the period by +8.71e-23  (state by 3.12e-22)
+  1e-40 in first rows, harmonic 10, point 140 (U 1.006, at the cone): period -4.59e-14, gain 4.6e+26
+  1e-40 in second rows, harmonic 10, point 140 (U 1.006, at the cone): period -2.49e-14, gain 2.5e+26
+  1e-40 in first rows, harmonic 10, point 96 (U 0.400, at the last cut): period -1.08e-14, gain 1.1e+26
+  1e-40 in first rows, harmonic 10, point 33 (U 0.050, at the first cut): period +3.27e-32, gain 3.3e+08
+  1e-40 in first rows, harmonic 10, point 1 (U 0.000, next to the center): period +4.55e-35, gain 4.6e+05
+  1e-40 in cone rows, harmonic 10, point 0 (U 1.000, cone equation, harmonic 10): period -4.68e-41, gain 4.7e-01
+ok   my residual differs from the author's by 1.6e-46 at most (tolerance 1e-40)
