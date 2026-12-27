@@ -1,0 +1,12 @@
+Waiting for a line matching '^D 11 from' in ../logs/b50.log
+r6_D10_M65_N4x28+60_1.3_0.0191_n1.npz
+r6_D11_M73_N3x32+64_1.3_0.0291_n1.npz
+r6_D12_M65_N3x32+64_1.3_0.0414_n1.npz
+r6_D13_M65_N3x32+56_1.3_0.0557_n1.npz
+r6_D14_M65_N3x32+56_1.3_0.0721_n1.npz
+01:57:14
+  blocks, 1/condition (bound 1e-12): 0: 1e-10, 1: 3e-11, 2: 2e-13 -> 1e-10 with a shift of 8, 3: 2e-11, 4: 9e-09 with a shift of 112
+  it 1: step 2.14e-02  dw -1.57e-03  damping 1  Delta 6.3368644270238  71.0 s  factors 7.2 s (LU 4.2), 1.01 GB and 0.08 of columns, 4 passes to 4e-29 in 42.0 s, small system 204 with condition 1e+18 (bound 2e+26), residual of the whole system 8e-25, the last of 1 sweeps changed the step by 1e-05
+  blocks, 1/condition (bound 1e-12): 0: 1e-10, 1: 3e-11, 2: 5e-13 -> 7e-11 with a shift of 8, 3: 7e-10, 4: 6e-08 with a shift of 112
+  it 2: step 8.28e-01  dw -8.78e-02  damping 1  Delta 6.9522301206910  79.0 s  factors 6.9 s (LU 4.2), 1.01 GB and 0.08 of columns, 5 passes to 1e-32 in 53.6 s, small system 204 with condition 2e+18 (bound 5e+27), residual of the whole system 1e-24, the last of 5 sweeps changed the step by 2e-03
+  blocks, 1/condition (bound 1e-12): 0: 1e-10, 1: 2e-08, 2: 7e-10, 3: 2e-10, 4: 9e-09 with a shift of 112

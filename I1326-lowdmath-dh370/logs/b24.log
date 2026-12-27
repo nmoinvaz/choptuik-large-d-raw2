@@ -1,0 +1,9 @@
+23:58:07
+  blocks, 1/condition (bound 1e-12): 0: 4e-09, 1: 5e-10, 2: 5e-13 -> 6e-11 with a shift of 8, 3: 4e-11, 4: 3e-09 with a shift of 104
+D 5.4 M 73 N 4x28+56 uend 1.3 u0 0.0045 bend n1: Delta 7.7007413985077  start off by +1.4e-05    4 steps (1 LU), last 2e-11  tails N 2e-12 M 3e-06  cone 10.771 to 64.495  80 s, 2.0 GB  factors 9.0 s (LU 5.6), 1.14 GB and 0.08 of columns, 4 passes to 3e-34 in 43.7 s, small system 188 with condition 5e+17 (bound 5e+23), residual of the whole system 2e-28
+  blocks, 1/condition (bound 1e-12): 0: 4e-09, 1: 5e-10, 2: 5e-13 -> 6e-11 with a shift of 8, 3: 6e-11, 4: 7e-09 with a shift of 104
+D 5.4 M 73 N 4x28+64 uend 1.3 u0 0.0045 bend n1: Delta 7.7007413988848  start off by -3.8e-10  change +3.8e-10  2 steps (1 LU), last 2e-14  tails N 2e-12 M 3e-06  cone 10.771 to 64.495  80 s, 2.3 GB  factors 10.4 s (LU 6.9), 1.31 GB and 0.08 of columns, 4 passes to 1e-33 in 51.8 s, small system 188 with condition 6e+17 (bound 5e+23), residual of the whole system 3e-21
+  blocks, 1/condition (bound 1e-12): 0: 5e-09, 1: 7e-09, 2: 3e-12, 3: 2e-12, 4: 5e-10 with a shift of 96
+D 5.4 M 65 N 4x28+64 uend 1.3 u0 0.0045 bend n1: Delta 7.7007410890080  start off by +3.1e-07  change -3.1e-07  3 steps (1 LU), last 2e-11  tails N 2e-10 M 2e-05  cone 10.773 to 64.493  63 s, 2.3 GB  factors 8.2 s (LU 5.3), 1.04 GB and 0.06 of columns, 4 passes to 6e-31 in 36.9 s, small system 164 with condition 6e+17 (bound 6e+23), residual of the whole system 2e-25
+00:01:56
+exit 0

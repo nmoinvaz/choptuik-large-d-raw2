@@ -1,0 +1,30 @@
+03:55:01
+41:3x44+68:1.3:0.121 last coefficients of the pieces: 4e-37 3e-43 6e-49 3e-62
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 3e-07, 3: 1e-08 with a shift of 72
+  factors 2.0 s (LU 1.4), 0.61 GB and 0.03 of columns, 3 passes to 2e-31 in 3.1 s, small system 116 with condition 1e+16 (bound 9e+27)  14 s
+  the weakest direction: tangent times it is 2.1e-41, from a random right side 2e-41
+  Newton's step here 2.61e+00, dw +2.42e-01, of the right side 3.1e-06 it leaves 1.3e-41  residual of the whole system 2e-29, the last of 3 sweeps changed the step by 3e-01, 1 Krylov steps to 1e-08
+ok   the weakest direction: comes back within 6.1e-09 (residual of the whole system 3e+01, the last of 2 sweeps changed the step by 4e-06)
+ok   a smooth change: comes back within 4.8e-05 (residual of the whole system 2e-32, the last of 3 sweeps changed the step by 5e+02, 2 Krylov steps to 3e-05)
+ok   a random z: comes back within 1.4e-05 (residual of the whole system 5e-33, the last of 3 sweeps changed the step by 4e+02, 2 Krylov steps to 4e-06)
+41:3x44+68:1.3:0.121: exit 0
+03:55:38
+41:2x44+84:1.6:0.121:n1:0.2 last coefficients of the pieces: 5e-37 4e-43 8e-58
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 2e-08 with a shift of 72
+  factors 2.4 s (LU 1.8), 0.63 GB and 0.03 of columns, 3 passes to 4e-31 in 3.0 s, small system 116 with condition 3e+16 (bound 9e+27)  14 s
+  the weakest direction: tangent times it is 1.9e-37, from a random right side 2e-37
+  Newton's step here 2.61e+00, dw +2.42e-01, of the right side 3.1e-06 it leaves 1.8e-41  residual of the whole system 5e-30, the last of 2 sweeps changed the step by 5e-06
+ok   the weakest direction: comes back within 1.3e-12 (residual of the whole system 2e+00, the last of 1 sweeps changed the step by 7e-07)
+ok   a smooth change: comes back within 2.9e-19 (residual of the whole system 5e-39, the last of 3 sweeps changed the step by 2e-04, 1 Krylov steps to 2e-19)
+ok   a random z: comes back within 1.1e-18 (residual of the whole system 8e-39, the last of 3 sweeps changed the step by 6e-04, 1 Krylov steps to 4e-19)
+41:2x44+84:1.6:0.121:n1:0.2: exit 0
+03:56:12
+41:2x44+76:1.3:0.121:n1:0.2 last coefficients of the pieces: 5e-37 4e-43 5e-56
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 1e-08 with a shift of 72
+  factors 2.1 s (LU 1.5), 0.56 GB and 0.03 of columns, 3 passes to 6e-31 in 2.7 s, small system 116 with condition 2e+16 (bound 9e+27)  13 s
+  the weakest direction: tangent times it is 1.9e-39, from a random right side 2e-39
+  Newton's step here 2.61e+00, dw +2.42e-01, of the right side 3.1e-06 it leaves 6.8e-42  residual of the whole system 4e-32, the last of 3 sweeps changed the step by 2e-06
+ok   the weakest direction: comes back within 2.7e-09 (residual of the whole system 6e+02, the last of 1 sweeps changed the step by 5e-05)
+ok   a smooth change: comes back within 3.7e-12 (residual of the whole system 3e-36, the last of 3 sweeps changed the step by 4e+00, 1 Krylov steps to 2e-12)
+ok   a random z: comes back within 2.0e-11 (residual of the whole system 8e-36, the last of 3 sweeps changed the step by 2e+01, 1 Krylov steps to 6e-12)
+41:2x44+76:1.3:0.121:n1:0.2: exit 0

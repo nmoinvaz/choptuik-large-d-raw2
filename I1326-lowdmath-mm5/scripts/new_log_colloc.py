@@ -1,0 +1,325 @@
+#!/usr/bin/env python3
+"""log_colloc.py: an echoing solution at low D by collocation in a logarithmic radius, from the center to past the light cone (#1326).
+
+The equations are conv_v.py's, with u = x^2/n, n = D - 2, e = 1/n, e1 = e/(1 - e), delta = u d/du, y = xi Y, sigma = u Z:
+    (1 + 2 delta + w d_theta) Y = c (Z + e [(1 + 2 delta) Z + u E Z]),    (2 + 2 delta + w d_theta) Z = c [2 Y_u + E Y],
+    E + 2 e1 (1 + delta) E = Q/2 + e1 u E (Q/2 - E),   Q = Y^2 + e u Z^2,    2 c_u = c E,    c(0) = 1.
+With E = F/(1 - e1 u F) the third is linear: (1 + 2 e1 (1 + delta) + e1 u Q/2) F = Q/2.  It and the fourth hold on each line of theta alone, so F
+and c are eliminated there and the unknowns are Y, Z, the light cone h(theta) and w.
+Radius: U, equal to u/h(theta) at and past the light cone, s = ln(1 + U/u0), Chebyshev points of 0 <= s <= S with U(S) = uend past the light cone U = 1.  Both equations are taken at every
+point: at the center they are regular, and at uend all characteristics leave.  Angle: Galerkin on the odd harmonics to M, products on G points.
+All arithmetic is in double-double (multidouble's Python package): the linear system has singular values far below 1e-16.
+
+    log_colloc.py solve STATE[,STATE...] D M:N:UEND:U0[:BEND] ... [--out=PREFIX] [--it=8] [--tol=1e-9] [--show] [--rank=N] [--full] [--mutate=kinetic]
+    log_colloc.py check STATE_AT_D12 [--mutate=jac]
+STATE is a file of ladder_newton_n or an npz of this program; several npz are extrapolated in 1/(D - 2).  Each M:N:UEND:U0:BEND (harmonics, degree in the
+radius, outer end, scale of the logarithm, see Log) starts from the one before.  A solve stops with a message when the rank of the shift is too small
+(--rank=20 must stop) or double-double too short."""
+import concurrent.futures
+import json
+import os
+import resource
+import sys
+import time
+
+import mpmath as mp
+import multidouble as md
+import numpy as np
+import scipy.linalg
+
+
+class DD:
+    """an array of double-doubles h + l"""
+    __array_priority__ = 100
+
+    def __init__(s, h, l=None):
+        s.h = np.ascontiguousarray(h, float); s.l = np.zeros_like(s.h) if l is None else np.ascontiguousarray(l, float)
+    shape = property(lambda s: s.h.shape)
+    T = property(lambda s: DD(s.h.T, s.l.T))
+
+    def _op(k, flip=False):
+        def f(a, b):
+            b = b if isinstance(b, DD) else DD(b); a, b = (b, a) if flip else (a, b); sh = np.broadcast_shapes(a.shape, b.shape)
+            q = [np.ascontiguousarray(np.broadcast_to(x, sh)).ravel() for x in (a.h, a.l, b.h, b.l)]; r = md.dd_op(k, *q); return DD(r[0].reshape(sh), r[1].reshape(sh))
+        return f
+    __add__ = __radd__ = _op(0); __mul__ = __rmul__ = _op(1); __truediv__ = _op(2); __rtruediv__ = _op(2, True); __sub__ = _op(3); __rsub__ = _op(3, True)
+    def __neg__(s): return DD(-s.h, -s.l)
+    def __getitem__(s, i): return DD(s.h[i], s.l[i])
+    def __setitem__(s, i, v): v = v if isinstance(v, DD) else DD(v); s.h[i], s.l[i] = v.h, v.l
+    def __matmul__(a, b): return DD(*md.dd_matmul(a.h, a.l, b.h, b.l))
+    def reshape(s, *n): return DD(s.h.reshape(*n), s.l.reshape(*n))
+    def transpose(s, *n): return DD(s.h.transpose(*n), s.l.transpose(*n))
+    def copy(s): return DD(s.h.copy(), s.l.copy())
+    def max(s): return float(np.abs(s.h).max())
+
+
+def dd(v):
+    """nested mpmath numbers"""
+    a = np.array(v, dtype=object); h, l = md.dd_from_mp(list(a.ravel())); return DD(np.reshape(h, a.shape), np.reshape(l, a.shape))
+
+
+def ln(a):
+    r = md.dd_from_mp([mp.log(mp.mpf(h) + mp.mpf(l)) for h, l in zip(a.h.ravel(), a.l.ravel())]); return DD(np.reshape(r[0], a.shape), np.reshape(r[1], a.shape))
+
+
+def exp(a):
+    r = md.dd_from_mp([mp.exp(mp.mpf(h) + mp.mpf(l)) for h, l in zip(a.h.ravel(), a.l.ravel())]); return DD(np.reshape(r[0], a.shape), np.reshape(r[1], a.shape))
+
+
+POOL = concurrent.futures.ThreadPoolExecutor(int(os.environ.get("RAYON_NUM_THREADS", 4)))
+
+
+def bmm(a, b):
+    """a[i] @ b[i], on threads"""
+    r = list(POOL.map(lambda i: md.dd_matmul(a.h[i], a.l[i], b.h[i], b.l[i]), range(a.shape[0]))); return DD(np.stack([q[0] for q in r]), np.stack([q[1] for q in r]))
+
+
+def wide(a, b, cut=2048):
+    """a @ b with b cut into blocks of columns, on threads"""
+    n = b.shape[1]; r = list(POOL.map(lambda i: md.dd_matmul(a.h, a.l, np.ascontiguousarray(b.h[:, i:i + cut]), np.ascontiguousarray(b.l[:, i:i + cut])), range(0, n, cut))); return DD(np.hstack([q[0] for q in r]), np.hstack([q[1] for q in r]))
+
+
+class Weak(ArithmeticError): pass
+
+
+def linear(J, f, m):
+    """J^-1 f in double-double.  J has about one direction for each harmonic part with a singular value far below the rest, some below 1e-16.  So the
+    float64 factors are those of J + U V^T, U and V random with m columns, which has none; refinement solves it to double-double for f and U, and
+    J^-1 f comes from the small system 1 - V^T (J + U V^T)^-1 U in double-double (Woodbury).  m = 0: the double-double LU of J instead"""
+    A = J.dense(); r = 2.0 ** -np.round(np.log2(np.abs(A).max(1))); n = len(r); b = DD(f.h * r, f.l * r); t = time.time()
+    if not m: A = J @ DD(np.eye(n)); linear.info = "double-double LU"; return DD(*md.dd_solve(A.h * r[:, None], A.l * r[:, None], b.h, b.l)[:2])
+    g = np.random.default_rng(0); U, V = g.normal(size=(n, m)) / n ** 0.5, g.normal(size=(n, m)) / n ** 0.5; A *= r[:, None]; A += U @ V.T; lu = scipy.linalg.lu_factor(A, overwrite_a=True, check_finite=False); t1 = time.time()
+    B = DD(np.hstack([U, b.h[:, None]]), np.hstack([0 * U, b.l[:, None]])); X = DD(scipy.linalg.lu_solve(lu, B.h, check_finite=False)); Vd, Ud = DD(V.T), DD(U); last = np.inf; sz = np.abs(X.h).max(0)
+    for k in range(12):
+        R = J @ X; R = B - DD(R.h * r[:, None], R.l * r[:, None]) - Ud @ (Vd @ X); d = scipy.linalg.lu_solve(lu, R.h, check_finite=False); now = (np.abs(d).max(0) / sz).max(); X = X + d
+        if now < 1e-29 or now > 0.1 * last: break
+        last = now
+    if not now < 1e-22: raise Weak(f"refinement stalls at {now:.0e} after {k + 1} passes: a rank of {m} does not cover the weak directions")
+    C = DD(np.eye(m)) - Vd @ X[:, :m]; q = (Vd @ X[:, m:])[:, 0]; tt = DD(*md.dd_solve(C.h, C.l, q.h, q.l)[:2]); sv = np.linalg.svd(C.h, compute_uv=False)
+    if sv[-1] < 1e6 * now * sv[0]: raise Weak(f"the small system reaches {sv[-1] / sv[0]:.0e} with an error of {now:.0e}: too little precision")
+    linear.info = f"LU {t1 - t:.1f} s, {k + 1} passes to {now:.0e} in {time.time() - t1:.1f} s, small system {sv[0]:.0e} to {sv[-1]:.0e}"; return (X[:, m:] + X[:, :m] @ tt[:, None])[:, 0]
+
+
+class Tangent:
+    """the Jacobian: matrices on the lines of theta, w d_theta, and the dense rows and columns of the light cone and w"""
+
+    def __init__(s, sys, T, w): s.s, s.T, s.w = sys, T, w; k = sys.nf; s.cols = DD(np.zeros((k, sys.L + 1))); s.rows = DD(np.zeros((sys.L + 1, k))); s.end = DD(np.zeros((sys.L + 1, sys.L + 1)))
+
+    def __matmul__(s, X):
+        q = s.s; k, m, nf = 2 * q.K, q.N + 1, q.nf; c = X.shape[1]; P = X[:nf]; y = P.reshape(2, k, m, c); both = DD(y.h.transpose(1, 0, 2, 3), y.l.transpose(1, 0, 2, 3)).reshape(k, 2 * m * c)
+        r = wide(q.P, bmm(s.T, wide(q.B, both).reshape(q.G, 2 * m, c)).reshape(q.G, 2 * m * c)) + wide(q.Dt, both) * s.w; r = r.reshape(k, 2, m, c); r = DD(r.h.transpose(1, 0, 2, 3), r.l.transpose(1, 0, 2, 3)).reshape(nf, c)
+        r = r + wide(s.cols, X[nf:]); e = wide(s.rows, P) + s.end @ X[nf:]; return DD(np.vstack([r.h, e.h]), np.vstack([r.l, e.l]))
+
+    def dense(s):
+        """in float64"""
+        q = s.s; k, m, nf = 2 * q.K, q.N + 1, q.nf; J = np.empty((nf + q.L + 1, nf + q.L + 1)); C = q.project(s.T.h); h = nf // 2; I = np.eye(m); D = s.w.h * q.Dt.h
+        for a in (0, 1):
+            for b in (0, 1): v = C[:, a * m:(a + 1) * m, :, b * m:(b + 1) * m]; J[a * h:(a + 1) * h, b * h:(b + 1) * h] = (v + D[:, None, :, None] * I[None, :, None, :] if a == b else v).reshape(h, h)
+        J[:nf, nf:], J[nf:, :nf], J[nf:, nf:] = s.cols.h, s.rows.h, s.end.h; return J
+
+
+def binv(a):
+    """inverses of the matrices a[i]: Newton's iteration from the float64 ones"""
+    x = DD(np.linalg.inv(a.h)); I = np.eye(a.shape[1])
+    for _ in range(3): x = x + bmm(x, I - bmm(a, x))
+    return x
+
+
+def cheb(N):
+    """points 0..1 (increasing), the derivative and the integral from 0 there, as lists of mpmath numbers"""
+    pi = mp.pi; x = [mp.cos(pi * (N - k) / N) for k in range(N + 1)]; c = [(2 if k in (0, N) else 1) * (-1) ** k for k in range(N + 1)]
+    dx = lambda i, j: 2 * mp.sin(pi * (2 * N - i - j) / (2 * N)) * mp.sin(pi * (i - j) / (2 * N)); D = [[mp.mpf(0)] * (N + 1) for _ in x]
+    for i in range(N + 1):
+        for j in range(N + 1):
+            if i != j: D[i][j] = mp.mpf(c[i]) / c[j] / dx(i, j)
+        D[i][i] = -mp.fsum(D[i])
+    co = [mp.cos(pi * k / N) for k in range(2 * N)]; T = lambda m, j: co[m * (N - j) % (2 * N)]
+    def Pm(m, j):                                                             # the integral of T_m from -1 to x_j
+        if m == 0: return x[j] + 1
+        if m == 1: return (x[j] ** 2 - 1) / 2
+        return (T(m + 1, j) / (m + 1) - T(m - 1, j) / (m - 1)) / 2 - (-1) ** (m + 1) * (mp.mpf(1) / (m + 1) - mp.mpf(1) / (m - 1)) / 2
+    h = lambda k: mp.mpf(1) / 2 if k in (0, N) else mp.mpf(1); A = [[2 * h(m) * h(j) * T(m, j) / N for j in range(N + 1)] for m in range(N + 1)]      # coefficients from values
+    P = [[Pm(m, j) for m in range(N + 1)] for j in range(N + 1)]; I = [[mp.fsum(P[i][m] * A[m][j] for m in range(N + 1)) / 2 for j in range(N + 1)] for i in range(N + 1)]
+    return [(q + 1) / 2 for q in x], [[2 * q for q in r] for r in D], I, A
+
+
+class Log:
+    """the radius U has u = U H, H = h0 + beta (h - h0), beta = (1 + bend) U/(U + bend), h(theta) the light cone's u and h0 the exponential of the mean of
+    ln h: the cone is U = 1 at every theta, and near the center U is a constant times u, where a line that bends with the cone would cost harmonics.
+    With rho = d ln U/d ln u and tau = d_theta ln u, both at fixed U: delta = rho U d_U, and d_theta at fixed u is d_theta - tau delta.
+    ln h (even harmonics) is an unknown, with the cone's own equation w x_h' = x_h - c, x_h^2 = n h."""
+
+    def __init__(s, D, M, N, uend, u0="0.05", bend="0", G=None, mutate=None):
+        mp.mp.dps = 50; s.D, s.M, s.N, s.uend, s.u0, s.bend, s.mutate = str(D), M, N, str(uend), str(u0), str(bend), mutate; n = mp.mpf(s.D) - 2; u0 = mp.mpf(s.u0); s.K = (M + 1) // 2; s.G = G = G or 2 * M; s.n = float(n)
+        s.e = dd([1 / n]); s.e1 = dd([1 / (n - 1)]); s.nd = dd([n]); x, Dx, I, A = cheb(N); S = mp.log1p(mp.mpf(s.uend) / u0); u = [u0 * mp.expm1(S * q) for q in x]; s.S = float(S)
+        s.u = dd(u); s.Du = dd([[q / S / (u[i] + u0) for q in Dx[i]] for i in range(N + 1)]); s.del_ = dd([[u[i] * q / S / (u[i] + u0) for q in Dx[i]] for i in range(N + 1)])
+        s.Int = dd([[I[i][j] * S * (u[j] + u0) / 2 for j in range(N + 1)] for i in range(N + 1)]); s.A = dd(A); bd = mp.mpf(s.bend); q = [(1 + bd) * v / (v + bd) if v else mp.mpf(not bd) for v in u]; s.beta, s.dbeta = dd(q), dd([a * bd / (v + bd) if bd else mp.mpf(0) for a, v in zip(q, u)])      # d/dU, U d/dU, half the integral over U
+        X = 2 * mp.log1p(1 / u0) / S - 1; s.at1 = dd([[mp.fsum(mp.chebyt(m, X) * A[m][j] for m in range(N + 1)) for j in range(N + 1)]])       # the value at U = 1
+        co = [mp.cos(mp.pi * k / G) for k in range(2 * G)]; si = [mp.sin(mp.pi * k / G) for k in range(2 * G)]
+        def basis(mu): return dd([[f(m * g) for m in mu for f in (lambda q: co[q % (2 * G)], lambda q: -si[q % (2 * G)])] for g in range(G)]), \
+            dd([[f(m * g) for m in mu for f in (lambda q, m=m: -m * si[q % (2 * G)], lambda q, m=m: -m * co[q % (2 * G)])] for g in range(G)])
+        s.B, s.Bt = basis([2 * k + 1 for k in range(s.K)]); s.P = s.B.T * dd([mp.mpf(2) / G])                                          # f = sum re cos - im sin
+        C, Ct = basis([2 * k for k in range(s.K + 1)]); i = np.r_[0, 2:2 * s.K + 2]; s.C, s.Ct = C[:, i], Ct[:, i]; s.PC = s.C.T * dd([mp.mpf(2) / G]); s.PC[0] = s.PC[0] * 0.5
+        s.L = len(i); s.nf = 4 * s.K * (N + 1); s.size = s.nf + s.L; s.Dt = s.P @ s.Bt
+        s.FC, s.FS = (dd([[f[2 * k * g % (2 * G)] / G for g in range(G)] for k in range(2 * s.K)]) for f in (co, si))                 # half the cos and sin parts at the even harmonics to 2M
+
+    def fields(s, y, z, l):
+        """y, z: [harmonic part, point], l the harmonics of ln h -> values on the lines, and what the tangent needs"""
+        Y, Z, lam = s.B @ y, s.B @ z, s.C @ l[:, None]; h = exp(lam); h0 = exp(l[:1]); H = h0 + s.beta * (h - h0); rho = 1 / (1 + s.dbeta * (h - h0) / H); u = H * s.u; Q = Y * Y + s.e * u * Z * Z; I = np.eye(s.N + 1); e1 = s.e1
+        L = (I * (1 + 2 * e1))[None] + (rho * e1 * 2)[:, :, None] * s.del_ + (u * Q * e1 * 0.5)[:, :, None] * I
+        Li = binv(L); F = bmm(Li, (Q * 0.5)[:, :, None])[:, :, 0]; A = 1 - e1 * u * F; E = F / A; g = (E * H / rho) @ s.Int.T; return Y, Z, Q, Li, A, F, E, exp(g), h, u, g, h0, H, rho
+
+    def res(s, x, tangent=False):
+        y, z, l, w = s.unpack(x); Y, Z, Q, Li, A, F, E, c, h, u, g, h0, H, rho = s.fields(y, z, l); e, e1, N = s.e, s.e1, s.N; I = np.eye(N + 1); q = -1 if s.mutate == "kinetic" else 1; k, m, nf = 2 * s.K, N + 1, s.nf
+        YU, dY0, dZ0 = Y @ s.Du.T * 2, Y @ s.del_.T, Z @ s.del_.T; dY, dZ, hu, l1t = rho * dY0, rho * dZ0, YU * rho / H, s.Ct @ l[:, None]; lt = s.beta * h * l1t / H; W = Z + e * (Z + dZ * (2 * q) + u * E * Z); V = hu + E * Y; yt, zt = s.Bt @ y - lt * dY, s.Bt @ z - lt * dZ
+        xh = exp((s.C @ l[:, None] + ln(s.nd)) * 0.5); c1 = exp(g @ s.at1.T)
+        R = s.P @ (Y + dY * 2 + w * yt - c * W), s.P @ (Z * 2 + dZ * 2 + w * zt - c * V), s.PC @ (c1 / xh - 1 + w * l1t * 0.5); f = DD(np.zeros(s.size + 1))
+        f[:nf // 2], f[nf // 2:nf], f[nf:-1], f[-1:] = R[0].reshape(-1), R[1].reshape(-1), R[2].reshape(-1), y[1, :1]
+        if not tangent: return f
+        J = Tangent(s, DD(np.zeros((s.G, 2 * m, 2 * m))), w); iA = 1 / (A * A); cEY, cEZ, cW, cV = c * Y, c * e * u * Z, c * W, c * V; at1 = DD(*(np.broadcast_to(v, (s.G, 1, m)).copy() for v in (s.at1.h, s.at1.l)))
+        ch = c1 / xh; hI = s.Int[None] * (H / rho)[:, None, :]; pc = DD(np.zeros((s.L, s.G * m)))
+        for b, src in enumerate((Li * (A * Y)[:, None, :], Li * (A * e * u * Z)[:, None, :])):
+            dE = src * iA[:, :, None]; dg = bmm(hI, dE); T = [-(cW[:, :, None] * dg) - cEZ[:, :, None] * dE, -(cV[:, :, None] * dg) - cEY[:, :, None] * dE]      # d (R1, R2) / d (Y or Z) on a line, without w d_theta
+            T[b] = T[b] + I * (b + 1) + ((2 - w * lt) * rho)[:, :, None] * s.del_
+            if b == 0: T[1] = T[1] - (c * rho / H * 2)[:, :, None] * s.Du - (c * E)[:, :, None] * I
+            else: T[0] = T[0] - c[:, :, None] * (I * (1 + e) + rho[:, :, None] * s.del_ * e * (2 * q)) - (c * e * u * E)[:, :, None] * I
+            for a in (0, 1): J.T[:, a * m:(a + 1) * m, b * m:(b + 1) * m] = T[a]
+            t = ch * bmm(at1, dg)[:, 0]; t = (s.PC[:, :, None] * t[None]); t = DD(t.h.transpose(1, 0, 2), t.l.transpose(1, 0, 2)).reshape(s.G, s.L * m); t = (s.B.T @ t).reshape(k, s.L, m)
+            J.rows[:s.L, b * k * m:(b + 1) * k * m] = DD(t.h.transpose(1, 0, 2), t.l.transpose(1, 0, 2)).reshape(s.L, k * m)
+        o, dF0 = nf // 2, F @ s.del_.T; eta = 1 / rho                                                                                # the columns of ln h
+        for r in range(s.L):
+            v, vt = s.C[:, r:r + 1], s.Ct[:, r:r + 1]; dh = h * v; d0 = h0 * (1.0 if r == 0 else 0.0); dH = d0 + s.beta * (dh - d0); du = s.u * dH; deta = s.dbeta * ((dh - d0) - (h - h0) * dH / H) / H; drho = -(rho * rho * deta)
+            dt = s.beta * h * (vt + v * l1t - l1t * dH / H) / H; dE = bmm(Li, ((e * du * Z * Z * A - e1 * du * Q * F) * 0.5 - 2 * e1 * drho * dF0)[:, :, None])[:, :, 0] * iA + e1 * du * E * E
+            dg = (dE * H * eta + E * (dH * eta + H * deta)) @ s.Int.T; J.cols[:o, r] = (s.P @ (((2 - w * lt) * drho - w * rho * dt) * dY0 - cW * dg - c * e * (drho * dZ0 * (2 * q) + du * E * Z + u * Z * dE))).reshape(-1)
+            J.cols[o:, r] = (s.P @ (((2 - w * lt) * drho - w * rho * dt) * dZ0 - cV * dg - c * (YU * (drho - rho * dH / H) / H + Y * dE))).reshape(-1)
+            J.end[:s.L, r] = (s.PC @ (ch * ((dg @ s.at1.T) - v * 0.5) + w * vt * 0.5)).reshape(-1)
+        J.cols[:o, s.L] = (s.P @ yt).reshape(-1); J.cols[o:, s.L] = (s.P @ zt).reshape(-1); J.end[:s.L, s.L] = (s.PC @ (l1t * 0.5)).reshape(-1); J.rows.h[s.L, m] = 1
+        return f, J
+
+    def project(s, T):
+        """float64: [harmonic part, i, harmonic part, j] of the matrices T on the lines, [line, i, j]: products of two harmonics are sums of the even ones"""
+        m = T.shape[1]; K = s.K; c, S = ((F.h @ T.reshape(s.G, m * m)).reshape(2 * K, m, m) for F in (s.FC, s.FS)); i = np.arange(K); p, d = i[:, None] + i + 1, i[:, None] - i; ad = np.abs(d); sg = np.sign(d)[:, :, None, None] * 1.0
+        r = np.zeros((K, 2, K, 2, m, m)); cp, cd, sp, sd = c[p], c[ad], S[p], S[ad] * sg
+        r[:, 0, :, 0], r[:, 1, :, 1], r[:, 0, :, 1], r[:, 1, :, 0] = cd + cp, cd - cp, sd - sp, -(sp + sd); return r.reshape(2 * K, 2 * K, m, m).transpose(0, 2, 1, 3)
+
+    def unpack(s, x): k = s.nf // 2; return x[:k].reshape(2 * s.K, s.N + 1), x[k:2 * k].reshape(2 * s.K, s.N + 1), x[2 * k:-1], x[-1:]
+
+    def pack(s, y, z, l, w):
+        x = DD(np.zeros(s.size + 1)); k = s.nf // 2; x[:k], x[k:2 * k], x[2 * k:-1], x[-1:] = y.reshape(-1), z.reshape(-1), l, w; return x
+
+    def newton(s, x, it=8, tol=1e-12, show=True, near=5.0, rank=None):
+        rank = 2 * s.K + 10 if rank is None else rank
+        for k in range(it):
+            s.count = k + 1; t = time.time(); f, J = s.res(x, True); t1 = time.time(); d = linear(J, -f, rank); st = d.max(); lam = min(1.0, 0.1 / abs(d.h[-1]), near / st)
+            x = x + (d if lam == 1 else d * lam)
+            if show: print(f"  it {k}: |F| {f.max():.2e}  step {st:.2e}  dw {d.h[-1]:+.2e}  damping {lam:.2g}  Delta {s.period(x):.13f}  {t1 - t:.1f} + {time.time() - t1:.1f} s  {linear.info}", flush=True)
+            if st < tol or not np.isfinite(st): break
+        s.step = st; return x
+
+    def period(s, x): return 2 * np.pi / x.h[-1]
+
+    def save(s, path, x): np.savez(path, D=s.D, M=s.M, N=s.N, uend=s.uend, u0=s.u0, bend=s.bend, h=x.h, l=x.l)
+
+
+def parts(q):
+    """a decimal string as a double-double"""
+    v = mp.mpf(q); h = float(v); return h, float(v - h)
+
+
+def series(path):
+    """a state of ladder_newton_n: a, w, Y, Z as [power, harmonic part], for f = sum re cos - im sin (the file has half of it)"""
+    mp.mp.dps = 40
+    with open(path) as f: h = f.readline().split(); v = np.array([parts(q) for q in f.read().split()])
+    M, J, a = int(h[0]), int(h[1]), h[2]; K = (M + 1) // 2; b = v[1:].reshape(J + 1, 2, 2 * K, 2)
+    return a, DD(v[:1, 0], v[:1, 1]), DD(2 * b[:, 0, :, 0], 2 * b[:, 0, :, 1]), DD(2 * b[:, 1, :, 0], 2 * b[:, 1, :, 1])
+
+
+def cone(G, w, n, lnc, u):
+    """ln h on G lines: w x' = x - c(x, theta) taken backward until periodic (float64, Newton's own equation makes it exact); lnc: [line, u]"""
+    from scipy.interpolate import RectBivariateSpline
+    t = np.arange(3 * G + 1) * np.pi / G - np.pi; f = RectBivariateSpline(t, np.log(u), np.vstack([lnc, lnc, lnc, lnc[:1]])); k = 8; dt = -np.pi / (k * G); l = 0.5 * np.log(n * u[-1] * 0.5)
+    g = lambda t, l: (1 - np.exp(min(f(t, 2 * l - np.log(n))[0, 0], 50) - l)) / w
+    for p in range(30):
+        l0 = l; tr = [l]
+        for i in range(k * G): t = np.pi + i * dt; a = g(t, l); b = g(t + dt / 2, l + dt / 2 * a); d = g(t + dt / 2, l + dt / 2 * b); l += dt / 6 * (a + 2 * b + 2 * d + g(t + dt, l + dt * d)); tr.append(l)
+        if abs(l - l0) < 1e-13: break
+    return 2 * np.array(tr[::-1][:-1:k]) - np.log(n)
+
+
+def start(s, path):
+    """a state file on this grid"""
+    if path.endswith(".npz"):
+        q = np.load(path); t = Log(str(q["D"]), int(q["M"]), int(q["N"]), str(q["uend"]), str(q["u0"]), str(q["bend"]) if "bend" in q else "0"); yy, zz, ll, w = t.unpack(DD(q["h"], q["l"])); k = min(2 * s.K, 2 * t.K); mp.mp.dps = 50; y, z = (DD(np.zeros((2 * s.K, s.N + 1))) for _ in "yz"); l = DD(np.zeros(s.L)); i = min(s.L, t.L); l[:i] = ll[:i]
+        S = mp.log1p(mp.mpf(t.uend) / mp.mpf(t.u0)); X = [2 * mp.log1p((mp.mpf(a) + mp.mpf(b)) / mp.mpf(t.u0)) / S - 1 for a, b in zip(s.u.h, s.u.l)]
+        A = cheb(t.N)[3]; E = [[mp.chebyt(m, v) for m in range(t.N + 1)] for v in X]; I = dd([[mp.fsum(E[i][m] * A[m][j] for m in range(t.N + 1)) for j in range(t.N + 1)] for i in range(s.N + 1)]).T
+        if t.bend == s.bend: y[:k], z[:k] = yy[:k] @ I, zz[:k] @ I; return s.pack(y, z, l, w)
+        h = np.exp(s.C.h[:, :i] @ l.h[:i]); h0 = np.exp(l.h[0]); goal = lambda r: r.u.h * (h0 + r.beta.h * (h[:, None] - h0)); u = goal(s); b = float(t.bend); U = u / h0                 # float64: U of the old state for each point, by Newton's iteration
+        for _ in range(60): be = (1 + b) * U / (U + b) if b else 1 + 0 * U; H = h0 + be * (h[:, None] - h0); eta = 1 + (be * b / (U + b) if b else 0 * U) * (h[:, None] - h0) / H; U = U * np.exp(-np.clip(np.log(np.maximum(U * H, 1e-300) / np.maximum(u, 1e-300)) / eta, -1, 1))
+        X = np.clip(2 * np.log1p(np.minimum(U, float(t.uend)) / float(t.u0)) / t.S - 1, -1, 1); nb = np.polynomial.chebyshev; B = s.B.h[:, :k]; out = []
+        for f in (yy, zz): C = (B @ f.h[:k]) @ t.A.h.T; out.append(s.P @ DD(np.array([nb.chebval(X[g], C[g]) for g in range(s.G)])))
+        return s.pack(out[0], out[1], l, w)
+    a, w, Y, Z = series(path); k = min(2 * s.K, Y.shape[1]); B = s.B[:, :k]; aa = float(a)
+    uu = np.geomspace(1e-3, 200, 600); lnc = np.log(center_c(s, Y.h[:, :k], Z.h[:, :k], aa, uu)); lam = cone(s.G, w.h[0], s.n, lnc, uu)
+    l = s.PC @ DD(lam)[:, None]; h = exp(s.C @ l); h0 = exp(l[0]); u = (h0 + s.beta * (h - h0)) * s.u; v = u / (u + dd([mp.mpf(a)])); out = []
+    for F in (Y, Z):
+        q = DD(np.zeros(v.shape)); C = F[:, :k] @ B.T                                                                              # [power, line]
+        for j in range(F.shape[0] - 1, -1, -1): q = q * v + C[j][:, None]
+        out.append(s.P @ q)
+    return s.pack(out[0], out[1], l[:, 0], w)
+
+
+def center_c(s, Y, Z, a, u):
+    """c on the lines at the points u, float64: the two radial equations by the trapezoid rule on a fine grid of ln u"""
+    t = np.linspace(np.log(u[0] * 1e-3), np.log(u[-1]), 6000); x = np.exp(t); v = x / (x + a); B = s.B.h[:, :Y.shape[1]]; pv = np.polynomial.polynomial.polyval
+    Q = (B @ pv(v, Y)) ** 2 + s.e.h[0] * x * (B @ pv(v, Z)) ** 2; e1 = s.e1.h[0]; H = np.zeros_like(Q); H[:, 0] = x[0] * Q[:, 0] / 2 / (1 + 2 * e1); dt = t[1] - t[0]        # b = 1 + e1 H, 1/b = 1 - e1 K, 2 e1 dK/dt + (1 + e1 u Q/2) K = u Q/2
+    K = H[:, 0]; g = np.zeros_like(Q); f = x * Q / 2
+    for i in range(1, len(x)):
+        p, q = (1 + e1 * f[:, i - 1]) / (2 * e1), (1 + e1 * f[:, i]) / (2 * e1); K = (K * (1 - dt / 2 * p) + dt / 2 * (f[:, i - 1] + f[:, i]) / (2 * e1)) / (1 + dt / 2 * q); H[:, i] = K / (1 - e1 * K); g[:, i] = g[:, i - 1] + dt / 4 * (H[:, i - 1] + H[:, i])
+    return np.exp(np.array([np.interp(np.log(u), t, r) for r in g]))
+
+
+def tails(s, x):
+    """the last coefficients in the radius and the last harmonics, over the largest"""
+    y, z, l, w = s.unpack(x); r = []
+    for f in (y, z): C = np.abs((f @ s.A.T).h).max(0); h = np.abs(f.h).max(1); r.append((C[-3:].max() / C.max(), h[-2:].max() / h.max()))
+    return max(q[0] for q in r), max(q[1] for q in r)
+
+
+def check(path, mutate):
+    """the Jacobian against central differences at M 9, N 10; --mutate=jac spoils one entry"""
+    s = Log("12", 9, 10, "1.3", "0.08", "0.15"); x = start(s, path); J = s.res(x, True)[1]; v = np.random.default_rng(0).normal(size=s.size + 1); eps = 1e-9
+    if mutate == "jac": J.T.h[1, 7, 5] += 1e-6
+    d = (s.res(x + DD(v) * eps) - s.res(x - DD(v) * eps)) * (0.5 / eps) - (J @ DD(v[:, None]))[:, 0]; ok = d.max() < 1e-9 and np.abs(J.dense() - (J @ DD(np.eye(s.size + 1))).h).max() < 1e-11
+    print(f"{'ok  ' if ok else 'FAIL'} Jacobian against central differences: largest difference {d.max():.1e}"); return ok
+
+
+def predict(s, paths):
+    """the polynomial in 1/(D - 2) through the states of the paths, taken to this D on this grid"""
+    mp.mp.dps = 50; X = [1 / (mp.mpf(str(np.load(p)["D"])) - 2) for p in paths]; x = 1 / (mp.mpf(s.D) - 2); r = DD(np.zeros(s.size + 1))
+    for i, p in enumerate(paths): r = r + start(s, p) * dd([mp.fprod((x - b) / (X[i] - b) for j, b in enumerate(X) if j != i)])
+    return r
+
+
+def solve(D, specs, first, out, kw):
+    """one solve for each M:N:UEND:U0, each from the last one's state; a json line for each"""
+    path = first; last = None
+    for spec in specs:
+        M, N, ue, u0, bend = (spec.split(":") + ["0"])[:5]; t = time.time(); s = Log(D, int(M), int(N), ue, u0, bend, mutate=kw.get("mutate")); x = predict(s, path) if isinstance(path, list) else start(s, path); d0 = s.period(x)
+        try: x = s.newton(x, int(kw.get("it", 8)), float(kw.get("tol", 1e-9)), show="show" in kw, rank=0 if "full" in kw else int(kw["rank"]) if "rank" in kw else None)
+        except Weak as e: print(f"D {D} {spec}: STOPPED, {e}", flush=True); return 1
+        tl = tails(s, x); q = exp(s.C @ s.unpack(x)[2][:, None]).h; ok = s.step < 1e-6; d = s.period(x); sec = time.time() - t; big = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / (1 if sys.platform == "darwin" else 1 / 1024) / 1e9
+        rec = dict(D=D, M=s.M, N=s.N, uend=ue, u0=u0, bend=bend, Delta=f"{d:.13f}", moved=d - d0, change=None if last is None else d - last, newton_step=s.step, steps=s.count, cone=[round(float(q.min()), 5), round(float(q.max()), 5), round(float(q.mean()), 5)],
+                   tail_N=float(tl[0]), tail_M=float(tl[1]), seconds=round(sec, 1), GB=round(big, 2), unknowns=s.size + 1, ok=ok, info=linear.info, utc=time.strftime("%Y-%m-%d %H:%M", time.gmtime()))
+        print(f"D {D} M {M} N {N} uend {ue} u0 {u0} bend {bend}: Delta {d:.13f}{'' if ok else ' NOT SOLVED'}  start off by {d0 - d:+.1e}  {'' if last is None else f'change {d - last:+.1e}'}  {s.count} steps, last {s.step:.0e}  tails N {tl[0]:.0e} M {tl[1]:.0e}  cone {q.min():.3f} to {q.max():.3f}  {sec:.0f} s, {big:.1f} GB  {linear.info}", flush=True)
+        if out:
+            with open(f"{out}.jsonl", "a") as f: f.write(json.dumps(rec) + "\n")
+        if not ok: return 1
+        last = d
+        if out: path = f"{out}_D{D}_M{M}_N{N}_{ue}_{u0}_{bend}.npz"; s.save(path, x)
+    return 0
+
+
+if __name__ == "__main__":
+    kw = dict((v[2:].split("=", 1) + [""])[:2] for v in sys.argv[2:] if v.startswith("--")); a = [v for v in sys.argv[2:] if not v.startswith("--")]
+    if sys.argv[1] == "check": sys.exit(0 if check(a[0], kw.get("mutate")) else 1)
+    first = a[0].split(","); sys.exit(solve(a[1], a[2:], first if len(first) > 1 else first[0], kw.get("out"), kw))

@@ -1,0 +1,71 @@
+04:40:19
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 5e-08, 2: 2e-09, 3: 3e-09 with a shift of 120
+  it 1: step 2.51e-04  dw -6.23e-06  damping 1  Delta 3.8255202176846  86.8 s  factors 12.2 s (LU 9.7), 2.59 GB and 0.12 of columns, 4 passes to 1e-28 in 15.6 s, small system 212 with condition 3e+16 (bound 1e+26), 212 weak columns in quad-double 6 passes to 7e-66 in 34 s, smallest singular value about 5e-42, residual of the whole system 1e-55, the last of 1 sweeps changed the step by 5e-21
+  it 2: step 3.25e-06  dw +7.89e-08  damping 1  Delta 3.8255200338132  10.0 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 5e-08, 2: 2e-09, 3: 3e-09 with a shift of 120
+  it 3: step 2.69e-04  dw -1.02e-05  damping 1  Delta 3.8255438919968  99.9 s  factors 11.7 s (LU 9.1), 2.59 GB and 0.12 of columns, 5 passes to 9e-36 in 16.8 s, small system 212 with condition 2e+16 (bound 5e+27), 212 weak columns in quad-double 6 passes to 4e-66 in 35 s, smallest singular value about 2e-45, residual of the whole system 1e-51, the last of 1 sweeps changed the step by 3e-20
+  it 4: step 3.20e-06  dw -1.15e-07  damping 1  Delta 3.8255441589003  9.9 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 5e-08, 2: 2e-09, 3: 3e-09 with a shift of 120
+  it 5: step 3.12e-06  dw +8.30e-08  damping 1  Delta 3.8255439655442  102.0 s  factors 10.1 s (LU 7.8), 2.59 GB and 0.12 of columns, 5 passes to 2e-33 in 16.1 s, small system 212 with condition 3e+16 (bound 5e+27), 212 weak columns in quad-double 6 passes to 3e-62 in 40 s, smallest singular value about 1e-45, residual of the whole system 6e-54, the last of 1 sweeps changed the step by 2e-19
+  it 6: step 1.12e-09  dw +1.63e-11  damping 1  Delta 3.8255439655061  12.1 s  old factors
+  it 7: step 9.31e-12  dw -1.63e-13  damping 1  Delta 3.8255439655065  12.5 s  old factors
+  it 8: step 8.70e-15  dw +7.01e-17  damping 1  Delta 3.8255439655065  12.1 s  old factors
+  it 9: step 5.04e-17  dw -7.52e-19  damping 1  Delta 3.8255439655065  12.4 s  old factors
+  it 10: step 3.06e-19  dw -8.24e-21  damping 1  Delta 3.8255439655065  12.4 s  old factors
+ok   D 19 M 89 3x40+70: from -3.8e-05 off back to 3.8255439655065, -1.3e-15 from the stored 3.8255439655065, last step 3e-19, residual 3.9e-23, floor 1.6e-58
+TypeError: float() argument must be a string or a real number, not 'QD'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/nathan/Source/out-1326math/tool18/log_inputs.py", line 198, in <module>
+    if a[:1] == ["back"]: sys.exit(not back(a[1], float(kw.get("off", 1e-5)), float(kw.get("keep", 1e-29)), "save" in kw, kw.get("points")))
+                                       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-1326math/tool18/log_inputs.py", line 186, in back
+    worst = planted(s, s.used, q.res(r)); ok &= worst < 1e-3
+                               ~~~~~^^^
+  File "/Users/nathan/Source/out-1326math/tool18/log_colloc.py", line 327, in res
+    y, z, l, w = s.unpack(x); Y, Z, Q, Li, A, F, E, c, h, u, g, h0, H, rho = s.fields(y, z, l); e, e1, N = s.e, s.e1, s.N; I = np.eye(N + 1); q = -1 if s.mutate == "kinetic" else 1; k, m, nf = 2 * s.K, N + 1, s.nf
+                                                                             ~~~~~~~~^^^^^^^^^
+  File "/Users/nathan/Source/out-1326math/tool18/log_chain.py", line 121, in fields
+    Y, Z, lam = s.B @ y, s.B @ z, s.C @ l[:, None]; h = lc.exp(lam); h0 = lc.exp(l[:1]); H = h0 * s.a0 + h * s.a1; rho = 1 / (1 + (h0 * s.b0 + h * s.b1) / H); u = H * s.u; Q = Y * Y + s.e * u * Z * Z; e1 = s.e1
+                                                                                             ~~~^~~~~~
+  File "/Users/nathan/Source/out-1326math/tool18/log_colloc.py", line 52, in f
+    b = b if isinstance(b, DD) else DD(b); a, b = (b, a) if flip else (a, b); sh = np.broadcast_shapes(a.shape, b.shape)
+                                    ~~^^^
+  File "/Users/nathan/Source/out-1326math/tool18/log_colloc.py", line 45, in __init__
+    s.h = np.ascontiguousarray(h, float); s.l = np.zeros_like(s.h) if l is None else np.ascontiguousarray(l, float)
+          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+ValueError: setting an array element with a sequence.
+back 9: exit 1
+04:46:47
+  blocks, 1/condition (bound 1e-12): 0: 6e-11, 1: 1e-07, 2: 9e-08, 3: 5e-08, 4: 8e-09 with a shift of 120
+  it 1: step 3.58e-05  dw +1.61e-06  damping 1  Delta 4.6115264902475  98.5 s  factors 10.5 s (LU 8.3), 2.59 GB and 0.13 of columns, 5 passes to 7e-34 in 17.5 s, small system 212 with condition 3e+16 (bound 5e+27), 212 weak columns in quad-double 6 passes to 4e-63 in 43 s, smallest singular value about 2e-32, residual of the whole system 1e-54, the last of 1 sweeps changed the step by 6e-31
+  blocks, 1/condition (bound 1e-12): 0: 6e-11, 1: 1e-07, 2: 9e-08, 3: 5e-08, 4: 7e-09 with a shift of 120
+  it 2: step 3.58e-05  dw -1.58e-06  damping 1  Delta 4.6115318473559  90.4 s  factors 8.6 s (LU 6.5), 2.59 GB and 0.13 of columns, 5 passes to 1e-34 in 14.8 s, small system 212 with condition 4e+16 (bound 5e+27), 212 weak columns in quad-double 6 passes to 5e-64 in 33 s, smallest singular value about 1e-35, residual of the whole system 3e-53, the last of 1 sweeps changed the step by 4e-30
+  it 3: step 1.02e-07  dw +8.10e-09  damping 1  Delta 4.6115318199498  9.5 s  old factors
+  it 4: step 3.10e-10  dw -2.61e-11  damping 1  Delta 4.6115318200380  9.7 s  old factors
+  it 5: step 1.15e-12  dw +9.60e-14  damping 1  Delta 4.6115318200376  9.7 s  old factors
+  it 6: step 4.19e-15  dw -3.47e-16  damping 1  Delta 4.6115318200376  9.9 s  old factors
+  it 7: step 1.49e-17  dw +1.24e-18  damping 1  Delta 4.6115318200376  9.7 s  old factors
+  it 8: step 5.35e-20  dw -4.44e-21  damping 1  Delta 4.6115318200376  9.7 s  old factors
+  it 9: step 1.92e-22  dw +1.59e-23  damping 1  Delta 4.6115318200376  9.7 s  old factors
+  it 10: step 6.88e-25  dw -5.71e-26  damping 1  Delta 4.6115318200376  10.0 s  old factors
+  it 11: step 2.45e-27  dw +2.05e-28  damping 1  Delta 4.6115318200376  9.7 s  old factors
+  it 12: step 9.95e-29  dw +7.06e-30  damping 1  Delta 4.6115318200376  9.9 s  old factors
+D 13.7 M 89 N 4x36+67 uend 1.3 u0 0.0519 bend n1: Delta 4.6115318200376  start off by +1.1e-07    12 steps (2 LU), last 1e-28, residual 1e-32 (floor 1e-58)  tails N 2e-30 M 4e-13  cone 0.723 to 1.567  322 s, 6.6 GB  factors 8.6 s (LU 6.5), 2.59 GB and 0.13 of columns, 5 passes to 1e-34 in 14.8 s, small system 212 with condition 4e+16 (bound 5e+27), 212 weak columns in quad-double 6 passes to 5e-64 in 33 s, smallest singular value about 1e-35, residual of the whole system 3e-53, the last of 1 sweeps changed the step by 4e-30
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 1e-07, 2: 6e-08, 3: 2e-08, 4: 2e-09 with a shift of 128
+  it 1: step 1.70e-11  dw -1.22e-12  damping 1  Delta 4.6115318200418  117.9 s  factors 11.7 s (LU 9.3), 3.07 GB and 0.15 of columns, 5 passes to 1e-29 in 21.8 s, small system 228 with condition 4e+16 (bound 8e+26), 228 weak columns in quad-double 7 passes to 8e-62 in 52 s, smallest singular value about 5e-36, residual of the whole system 2e-56, the last of 1 sweeps changed the step by 5e-29
+  it 2: step 4.11e-15  dw +3.57e-16  damping 1  Delta 4.6115318200418  12.7 s  old factors
+  it 3: step 4.82e-25  dw +3.75e-26  damping 1  Delta 4.6115318200418  12.8 s  old factors
+  it 4: step 1.32e-28  dw +8.84e-30  damping 1  Delta 4.6115318200418  12.7 s  old factors
+D 13.7 M 97 N 4x36+67 uend 1.3 u0 0.0519 bend n1: Delta 4.6115318200418  start off by -4.1e-12  change +4.2e-12  4 steps (1 LU), last 1e-28, residual 4e-38 (floor 1e-58)  tails N 2e-30 M 2e-14  cone 0.723 to 1.567  177 s, 7.1 GB  factors 11.7 s (LU 9.3), 3.07 GB and 0.15 of columns, 5 passes to 1e-29 in 21.8 s, small system 228 with condition 4e+16 (bound 8e+26), 228 weak columns in quad-double 7 passes to 8e-62 in 52 s, smallest singular value about 5e-36, residual of the whole system 2e-56, the last of 1 sweeps changed the step by 5e-29
+  blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 8e-08, 2: 8e-08, 3: 3e-08, 4: 8e-09 with a shift of 128
+  it 1: step 1.80e-13  dw -5.34e-15  damping 1  Delta 4.6115318200418  128.7 s  factors 14.0 s (LU 11.2), 3.71 GB and 0.17 of columns, 5 passes to 4e-33 in 25.6 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 6 passes to 2e-62 in 55 s, smallest singular value about 2e-36, residual of the whole system 8e-41, the last of 1 sweeps changed the step by 2e-28
+  it 2: step 1.99e-25  dw -7.28e-27  damping 1  Delta 4.6115318200418  14.3 s  old factors
+  it 3: step 1.59e-28  dw -9.55e-30  damping 1  Delta 4.6115318200418  14.5 s  old factors
+D 13.7 M 97 N 4x39+75 uend 1.3 u0 0.0519 bend n1: Delta 4.6115318200418  start off by -1.8e-14  change -2.8e-14  3 steps (1 LU), last 2e-28, residual 6e-40 (floor 1e-58)  tails N 4e-33 M 2e-14  cone 0.723 to 1.567  180 s, 8.3 GB  factors 14.0 s (LU 11.2), 3.71 GB and 0.17 of columns, 5 passes to 4e-33 in 25.6 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 6 passes to 2e-62 in 55 s, smallest singular value about 2e-36, residual of the whole system 8e-41, the last of 1 sweeps changed the step by 2e-28
+POINT {"D": "13.7", "Delta": "4.6115318200418", "M": 97, "N": 231, "degrees": "4x39+75", "M_step": 4.200195746761892e-12, "N_step": 0.0, "start_off": 1.0533621441766172e-07, "residual": 5.652907080335864e-40, "floor": 1.2223968012933671e-58, "seconds_last": 179.7, "seconds_all": 680.8, "GB": 8.33, "cone": [0.72268, 1.56731, 1.07632], "tail_M": 1.9814186083712673e-14, "tail_N": 4.376231238170523e-33, "u0": "0.0519", "bend": "n1", "uend": "1.3", "state": "x7_D13.7_M97_N4x39+75_1.3_0.0519_n1.npz", "utc": "2026-12-27 04:58"}
+7 at D 13.7: exit 0
+04:58:08
+  blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 8e-08, 2: 8e-08, 3: 3e-08, 4: 9e-09 with a shift of 128

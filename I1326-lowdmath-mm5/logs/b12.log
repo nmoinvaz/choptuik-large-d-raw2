@@ -1,0 +1,27 @@
+st/r5_D10_M57_N96_1.3_0.0276_n1.npz rate of parting 0.2855 to 0.2856 growth q 0.910 to 5.596 mean 3.714 p mean 13.01 local 3.19 to 19.60
+   K 14 real parts of the exponents: 12.56 to 13.41, median 13.01 [13.  13.  13.1 13.1 13.4 13.4]
+   K 29 real parts of the exponents: 12.56 to 13.40, median 13.01 [13.  13.  13.1 13.1 13.4 13.4]
+st/b12_D12_M57_N64_1.3_0.08_1.npz rate of parting 0.1037 to 0.6762 growth q 1.706 to 6.691 mean 4.625 p mean 12.33 local 4.43 to 64.44
+   K 14 real parts of the exponents: 9.49 to 53.39, median 12.34 [34.9 34.9 43.7 43.7 53.4 53.4]
+   K 29 real parts of the exponents: 9.02 to 57.93, median 12.34 [47.7 47.7 52.5 52.5 57.9 57.9]
+  it 1: step 1.28e+00  dw -1.49e-01  damping 0.67  Delta 5.8082951144746  16.9 s  LU 5.6 s, 3 passes to 5e-31 in 8.0 s, small system 2e+01 to 1e-17
+  it 2: step 3.26e+00  dw +2.10e-01  damping 0.48  Delta 5.3168000779943  17.0 s  LU 5.3 s, 3 passes to 4e-31 in 8.3 s, small system 3e+01 to 6e-18
+  it 3: step 8.84e-01  dw -7.54e-03  damping 1  Delta 5.3509283472394  17.6 s  LU 5.6 s, 3 passes to 7e-31 in 8.6 s, small system 4e+01 to 2e-17
+  it 4: step 3.17e+00  dw +7.83e-04  damping 1  Delta 5.3473611820460  16.9 s  LU 5.5 s, 3 passes to 2e-30 in 8.1 s, small system 1e+02 to 5e-20
+  it 5: step 1.55e+00  dw +1.85e-02  damping 1  Delta 5.2642898467888  17.4 s  LU 5.5 s, 3 passes to 2e-30 in 8.4 s, small system 8e+01 to 6e-19
+  it 6: step 2.35e+00  dw -1.10e-02  damping 1  Delta 5.3131424718986  17.0 s  LU 5.4 s, 3 passes to 4e-31 in 8.1 s, small system 2e+01 to 6e-18
+  it 7: step 1.53e+00  dw -2.87e-03  damping 1  Delta 5.3260808396322  17.1 s  LU 5.5 s, 3 passes to 2e-30 in 8.2 s, small system 1e+02 to 2e-18
+  it 8: step 1.65e+00  dw +1.80e-01  damping 0.55  Delta 4.9098837003944  17.2 s  LU 5.4 s, 3 passes to 4e-30 in 8.5 s, small system 2e+02 to 4e-17
+D 11 M 65 N 88 uend 1.3 u0 0.0291 bend n1: Delta 4.9098837003944 NOT SOLVED  start off by +4.1e-01    8 steps (8 LU), last 2e+00  tails N 6e-21 M 1e-08  cone 1.000 to 2.370  145 s, 2.0 GB  LU 5.4 s, 3 passes to 4e-30 in 8.5 s, small system 2e+02 to 4e-17
+  it 1: step 1.07e-04  dw -1.04e-05  damping 1  Delta 5.2630223193842  18.0 s  LU 6.1 s, 3 passes to 3e-31 in 7.8 s, small system 1e+01 to 4e-18
+  it 2: step 1.64e-08  dw -1.82e-09  damping 1  Delta 5.2630223274033  2.6 s  old factors
+  it 3: step 2.65e-09  dw -1.04e-10  damping 1  Delta 5.2630223278630  21.1 s  LU 6.5 s, 3 passes to 3e-31 in 7.9 s, small system 1e+01 to 1e-17
+  it 4: step 2.27e-09  dw +8.35e-11  damping 1  Delta 5.2630223274948  22.9 s  LU 7.7 s, 3 passes to 3e-31 in 8.2 s, small system 1e+01 to 9e-19
+  it 5: step 2.42e-10  dw -2.90e-11  damping 1  Delta 5.2630223276226  22.2 s  LU 7.1 s, 3 passes to 3e-31 in 8.2 s, small system 1e+01 to 1e-17
+D 10 M 57 N 104 uend 1.3 u0 0.0276 bend n1: Delta 5.2630223276226  start off by -4.6e-05    5 steps (4 LU), last 2e-10  tails N 7e-28 M 1e-07  cone 1.266 to 3.260  91 s, 2.0 GB  LU 7.1 s, 3 passes to 3e-31 in 8.2 s, small system 1e+01 to 1e-17
+  it 1: step 5.55e-06  dw -1.10e-07  damping 1  Delta 5.2630228110862  27.6 s  LU 9.7 s, 3 passes to 3e-31 in 12.7 s, small system 2e+01 to 1e-17
+  it 2: step 2.78e-08  dw -1.61e-09  damping 1  Delta 5.2630228181965  3.2 s  old factors
+  it 3: step 1.10e-09  dw +1.24e-10  damping 1  Delta 5.2630228176506  3.1 s  old factors
+  it 4: step 1.20e-09  dw -7.48e-11  damping 1  Delta 5.2630228179802  31.7 s  LU 10.1 s, 3 passes to 4e-31 in 13.0 s, small system 2e+01 to 7e-18
+  it 5: step 6.82e-10  dw +8.87e-11  damping 1  Delta 5.2630228175890  34.9 s  LU 11.1 s, 3 passes to 4e-31 in 15.3 s, small system 2e+01 to 1e-17
+D 10 M 65 N 104 uend 1.3 u0 0.0276 bend n1: Delta 5.2630228175890  start off by -4.9e-07  change +4.9e-07  5 steps (3 LU), last 7e-10  tails N 3e-27 M 7e-09  cone 1.266 to 3.260  106 s, 2.5 GB  LU 11.1 s, 3 passes to 4e-31 in 15.3 s, small system 2e+01 to 1e-17

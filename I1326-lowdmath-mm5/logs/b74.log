@@ -1,0 +1,15 @@
+2026-12-27 03:03:04
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 8e-08, 2: 6e-08, 3: 4e-08 with a shift of 112
+  it 1: step 1.12e-04  dw +1.14e-05  damping 1  Delta 3.8255173748123  48.0 s  factors 5.1 s (LU 3.8), 1.23 GB and 0.08 of columns, 4 passes to 4e-31 in 15.4 s, small system 196 with condition 2e+16 (bound 5e+27), 58 weak columns in quad-double 5 passes to 4e-63 in 11 s, smallest singular value about 6e-35, residual of the whole system 5e-33, the last of 2 sweeps changed the step by 4e-11
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 8e-08, 2: 6e-08, 3: 4e-08 with a shift of 112
+  it 2: step 1.59e-01  dw -1.06e-02  damping 1  Delta 3.8503073272317  52.8 s  factors 5.3 s (LU 4.0), 1.23 GB and 0.08 of columns, 4 passes to 1e-29 in 14.8 s, small system 196 with condition 2e+16 (bound 9e+26), 58 weak columns in quad-double 6 passes to 8e-68 in 11 s, smallest singular value about 9e-38, residual of the whole system 9e-32, the last of 2 sweeps changed the step by 4e-11
+D 19 M 81 N 3x36+40 uend 1.3 u0 0.104 bend n1: Delta 3.8503073272317 NOT SOLVED  start off by -2.5e-02    2 steps (2 LU), last 2e-01  tails N 2e-28 M 4e-13  cone 0.383 to 0.692  112 s, 3.2 GB  factors 5.3 s (LU 4.0), 1.23 GB and 0.08 of columns, 4 passes to 1e-29 in 14.8 s, small system 196 with condition 2e+16 (bound 9e+26), 58 weak columns in quad-double 6 passes to 8e-68 in 11 s, smallest singular value about 9e-38, residual of the whole system 9e-32, the last of 2 sweeps changed the step by 4e-11
+st/s9_D19.txt 19 81:3x36+40:1.3:auto --out=st/x9: exit 1
+2026-12-27 03:04:58
+  blocks, 1/condition (bound 1e-12): 0: 4e-11, 1: 7e-08, 2: 5e-08, 3: 2e-08 with a shift of 120
+  it 1: step 1.73e-02  dw -1.43e-03  damping 1  Delta 3.6719066564172  54.0 s  factors 5.7 s (LU 4.2), 1.41 GB and 0.09 of columns, 4 passes to 4e-32 in 17.2 s, small system 212 with condition 3e+16 (bound 5e+27), 58 weak columns in quad-double 5 passes to 3e-62 in 12 s, smallest singular value about 3e-34, residual of the whole system 2e-33, the last of 2 sweeps changed the step by 1e-14
+  blocks, 1/condition (bound 1e-12): 0: 4e-11, 1: 7e-08, 2: 5e-08, 3: 5e-08 with a shift of 120
+  it 2: step 1.14e+01  dw +4.78e-01  damping 0.21  Delta 3.4691677654350  53.1 s  factors 5.7 s (LU 4.3), 1.41 GB and 0.09 of columns, 4 passes to 6e-32 in 17.2 s, small system 212 with condition 1e+16 (bound 5e+27), 57 weak columns in quad-double 5 passes to 8e-64 in 11 s, smallest singular value about 5e-37, residual of the whole system 3e-32, the last of 2 sweeps changed the step by 9e-10
+D 21 M 89 N 3x36+36 uend 1.3 u0 0.121 bend n1: Delta 3.4691677654350 NOT SOLVED  start off by +2.0e-01    2 steps (2 LU), last 1e+01  tails N 5e-23 M 3e-13  cone 0.221 to 0.344  120 s, 3.2 GB  factors 5.7 s (LU 4.3), 1.41 GB and 0.09 of columns, 4 passes to 6e-32 in 17.2 s, small system 212 with condition 1e+16 (bound 5e+27), 57 weak columns in quad-double 5 passes to 8e-64 in 11 s, smallest singular value about 5e-37, residual of the whole system 3e-32, the last of 2 sweeps changed the step by 9e-10
+st/s10_D21_M89_J1520_a0.048.txt 21 89:3x36+36:1.3:auto --out=st/x10: exit 1
+2026-12-27 03:06:58

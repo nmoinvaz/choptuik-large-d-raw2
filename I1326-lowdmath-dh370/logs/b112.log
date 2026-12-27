@@ -1,0 +1,46 @@
+04:39:48
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 9e-08, 2: 3e-08, 3: 3e-08 with a shift of 112
+  it 1: step 1.84e-03  dw -1.32e-04  damping 1  Delta 3.6186234096250  175.5 s  factors 22.1 s (LU 16.3), 2.09 GB and 0.10 of columns, 4 passes to 1e-32 in 35.9 s, small system 196 with condition 3e+16 (bound 5e+27), 196 weak columns in quad-double 5 passes to 8e-65 in 67 s, smallest singular value about 1e-40, residual of the whole system 3e-55, the last of 1 sweeps changed the step by 6e-24
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 9e-08, 2: 3e-08, 3: 3e-08 with a shift of 112
+  it 2: step 1.69e-03  dw +1.14e-04  damping 1  Delta 3.6183849916095  188.1 s  factors 22.0 s (LU 16.4), 2.09 GB and 0.10 of columns, 4 passes to 4e-32 in 34.9 s, small system 196 with condition 3e+16 (bound 5e+27), 196 weak columns in quad-double 5 passes to 6e-64 in 67 s, smallest singular value about 3e-41, residual of the whole system 3e-54, the last of 1 sweeps changed the step by 2e-23
+  it 3: step 1.15e-06  dw +3.90e-08  damping 1  Delta 3.6183849104446  12.4 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 9e-08, 2: 3e-08, 3: 3e-08 with a shift of 112
+  it 4: step 2.25e-06  dw +1.35e-07  damping 1  Delta 3.6183846284083  190.0 s  factors 21.6 s (LU 16.6), 2.09 GB and 0.10 of columns, 4 passes to 6e-33 in 33.4 s, small system 196 with condition 3e+16 (bound 5e+27), 196 weak columns in quad-double 5 passes to 3e-65 in 67 s, smallest singular value about 3e-41, residual of the whole system 2e-54, the last of 1 sweeps changed the step by 2e-23
+  it 5: step 3.07e-11  dw -3.61e-13  damping 1  Delta 3.6183846284091  15.0 s  old factors
+  it 6: step 9.75e-14  dw +5.34e-15  damping 1  Delta 3.6183846284091  13.2 s  old factors
+  it 7: step 3.44e-18  dw -1.16e-19  damping 1  Delta 3.6183846284091  13.1 s  old factors
+  it 8: step 5.03e-21  dw -2.16e-22  damping 1  Delta 3.6183846284091  14.5 s  old factors
+  it 9: step 2.91e-22  dw -2.95e-23  damping 1  Delta 3.6183846284091  12.0 s  old factors
+  it 10: step 2.78e-23  dw +2.06e-24  damping 1  Delta 3.6183846284091  8.3 s  old factors
+ok   D 19 M 81 3x40+68: from -3.6e-05 off back to 3.6183846284091, +0.0e+00 from the stored 3.6183846284091, last step 3e-23, residual 7.2e-28, floor 1.6e-58
+TypeError: float() argument must be a string or a real number, not 'QD'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/nathan/Source/out-1326math/recipe/../tool18/log_inputs.py", line 198, in <module>
+    if a[:1] == ["back"]: sys.exit(not back(a[1], float(kw.get("off", 1e-5)), float(kw.get("keep", 1e-29)), "save" in kw, kw.get("points")))
+                                       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/out-1326math/recipe/../tool18/log_inputs.py", line 186, in back
+    worst = planted(s, s.used, q.res(s.whole)); ok &= worst < 1e-3
+                               ^^^^^^^^
+  File "/home/nathan/Source/out-1326math/tool18/log_colloc.py", line 327, in res
+    y, z, l, w = s.unpack(x); Y, Z, Q, Li, A, F, E, c, h, u, g, h0, H, rho = s.fields(y, z, l); e, e1, N = s.e, s.e1, s.N; I = np.eye(N + 1); q = -1 if s.mutate == "kinetic" else 1; k, m, nf = 2 * s.K, N + 1, s.nf
+                                                                             ~~~~~~~~^^^^^^^^^
+  File "/home/nathan/Source/out-1326math/tool18/log_chain.py", line 121, in fields
+    Y, Z, lam = s.B @ y, s.B @ z, s.C @ l[:, None]; h = lc.exp(lam); h0 = lc.exp(l[:1]); H = h0 * s.a0 + h * s.a1; rho = 1 / (1 + (h0 * s.b0 + h * s.b1) / H); u = H * s.u; Q = Y * Y + s.e * u * Z * Z; e1 = s.e1
+                                                                                             ~~~^~~~~~
+  File "/home/nathan/Source/out-1326math/tool18/log_colloc.py", line 52, in f
+    b = b if isinstance(b, DD) else DD(b); a, b = (b, a) if flip else (a, b); sh = np.broadcast_shapes(a.shape, b.shape)
+                                    ~~^^^
+  File "/home/nathan/Source/out-1326math/tool18/log_colloc.py", line 45, in __init__
+    s.h = np.ascontiguousarray(h, float); s.l = np.zeros_like(s.h) if l is None else np.ascontiguousarray(l, float)
+          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+ValueError: setting an array element with a sequence.
+back 8 D 19: exit 1
+04:51:14
+  blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 9e-09, 2: 3e-08 with a shift of 128
+  it 1: step 9.04e-03  dw -8.68e-04  damping 1  Delta 3.7434583528206  240.7 s  factors 34.2 s (LU 27.9), 2.94 GB and 0.12 of columns, 4 passes to 5e-33 in 56.7 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 5 passes to 3e-65 in 100 s, smallest singular value about 1e-41, residual of the whole system 8e-56, the last of 1 sweeps changed the step by 1e-23
+  blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 9e-09, 2: 3e-08 with a shift of 128
+  it 2: step 8.39e-03  dw +8.13e-04  damping 1  Delta 3.7416468118421  269.5 s  factors 37.9 s (LU 30.9), 2.94 GB and 0.12 of columns, 4 passes to 6e-33 in 53.4 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 5 passes to 5e-65 in 103 s, smallest singular value about 5e-42, residual of the whole system 1e-54, the last of 1 sweeps changed the step by 1e-22
+  it 3: step 5.87e-05  dw -4.10e-06  damping 1  Delta 3.7416559556581  16.3 s  old factors

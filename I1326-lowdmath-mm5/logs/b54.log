@@ -1,0 +1,22 @@
+Waiting for a line matching 'solution 10 at D 21' in logs/b52.log
+01:59:20
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 5e-08, 2: 2e-09, 3: 4e-09 with a shift of 104
+  it 1: step 1.07e-01  dw +7.63e-03  damping 1  Delta 5.2843348407519  32.0 s  factors 6.0 s (LU 4.3), 1.30 GB and 0.07 of columns, 4 passes to 1e-30 in 19.4 s, small system 180 with condition 6e+18 (bound 6e+27), residual of the whole system 3e-24, the last of 1 sweeps changed the step by 8e-05
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 8e-09, 2: 8e-10, 3: 3e-09 with a shift of 104
+  it 2: step 6.11e-02  dw +9.65e-05  damping 1  Delta 5.2839059358526  38.7 s  factors 5.4 s (LU 3.8), 1.30 GB and 0.07 of columns, 5 passes to 8e-32 in 25.3 s, small system 180 with condition 7e+18 (bound 6e+27), residual of the whole system 5e-26, the last of 2 sweeps changed the step by 2e-05
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 1e-08, 2: 1e-09, 3: 4e-09 with a shift of 104
+  it 3: step 1.90e-01  dw -1.80e-02  damping 1  Delta 5.3649452179158  36.7 s  factors 5.8 s (LU 4.3), 1.30 GB and 0.07 of columns, 4 passes to 4e-30 in 19.5 s, small system 180 with condition 3e+18 (bound 2e+27), residual of the whole system 2e-25, the last of 6 sweeps changed the step by 6e-04
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 4e-08, 2: 5e-09, 3: 2e-09 with a shift of 104
+  it 4: step 1.83e-02  dw -2.12e-03  damping 1  Delta 5.3746865788745  39.2 s  factors 5.3 s (LU 3.8), 1.30 GB and 0.07 of columns, 5 passes to 2e-30 in 25.7 s, small system 180 with condition 5e+18 (bound 6e+27), residual of the whole system 2e-26, the last of 2 sweeps changed the step by 2e-05
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 7e-08, 2: 8e-09, 3: 5e-09 with a shift of 104
+  it 5: step 1.59e-01  dw +1.66e-02  damping 1  Delta 5.2992123917757  39.0 s  factors 5.0 s (LU 3.6), 1.30 GB and 0.07 of columns, 5 passes to 2e-31 in 25.3 s, small system 180 with condition 3e+18 (bound 6e+27), residual of the whole system 5e-24, the last of 3 sweeps changed the step by 2e-04
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 5e-08, 2: 2e-09, 3: 2e-08 with a shift of 104
+  it 6: step 8.92e-03  dw +8.60e-04  damping 1  Delta 5.2953700463235  32.6 s  factors 5.5 s (LU 4.0), 1.30 GB and 0.07 of columns, 4 passes to 2e-29 in 19.6 s, small system 180 with condition 3e+18 (bound 5e+26), residual of the whole system 1e-27, the last of 2 sweeps changed the step by 5e-05
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 5e-08, 2: 2e-09, 3: 2e-09 with a shift of 104
+  it 7: step 3.69e-02  dw -4.40e-03  damping 1  Delta 5.3150949248283  48.5 s  factors 5.3 s (LU 3.9), 1.30 GB and 0.07 of columns, 5 passes to 3e-32 in 28.3 s, small system 180 with condition 2e+18 (bound 6e+27), residual of the whole system 1e-23, the last of 3 sweeps changed the step by 2e-05
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 5e-08, 2: 1e-09, 3: 3e-09 with a shift of 104
+  it 8: step 3.78e-03  dw -2.57e-04  damping 1  Delta 5.3162502827743  45.6 s  factors 7.0 s (LU 5.2), 1.30 GB and 0.07 of columns, 5 passes to 3e-32 in 27.7 s, small system 180 with condition 3e+18 (bound 6e+27), residual of the whole system 8e-25, the last of 4 sweeps changed the step by 1e-03
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 4e-08, 2: 1e-09, 3: 3e-10 with a shift of 104
+D 11 73:3x32+64:1.3:auto: STOPPED, the last sweep over the whole system still changes the step by 1e+00
+D 11 from 12, 13, 14: exit 1
+02:05:23

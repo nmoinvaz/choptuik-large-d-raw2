@@ -1,0 +1,49 @@
+04:49:21
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 5e-08, 2: 2e-09, 3: 3e-09 with a shift of 120
+  factors 10.0 s (LU 7.9), 2.59 GB and 0.12 of columns, 5 passes to 4e-34 in 22.3 s, small system 212 with condition 4e+16 (bound 5e+27)  91 s
+  the equations not solved for at the cuts leave 1.3e-20
+  the weakest direction: tangent times it is 1.7e-35, from a random right side 2e-35
+  Newton's step here 3.07e-20, dw -3.97e-23, of the right side 1.3e-20 it leaves 8.7e-81  residual of the whole system 5e-56, the last of 1 sweeps changed the step by 6e-28
+ok   the weakest direction: comes back within 3.4e-29 (residual of the whole system 3e-23, the last of 1 sweeps changed the step by 1e-29)
+ok   a smooth change: comes back within 3.1e-27 (residual of the whole system 6e-57, the last of 1 sweeps changed the step by 2e-25)
+ok   a random z: comes back within 3.3e-27 (residual of the whole system 2e-56, the last of 1 sweeps changed the step by 2e-24)
+solver st/x9_D19_M89_N3x40+70_1.3_0.104_n1.npz --points=st/returns.jsonl: exit 0
+04:51:45
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 3e-07, 3: 1e-08 with a shift of 72
+  factors 1.4 s (LU 1.0), 0.61 GB and 0.03 of columns, 3 passes to 2e-31 in 2.8 s, small system 116 with condition 1e+16 (bound 9e+27)  16 s
+  the equations not solved for at the cuts leave 3.1e-06
+  the weakest direction: tangent times it is 2.1e-41, from a random right side 2e-41
+  Newton's step here 2.61e+00, dw +2.42e-01, of the right side 3.1e-06 it leaves 2.0e-60  residual of the whole system 2e-50, the last of 1 sweeps changed the step by 2e-22
+ok   the weakest direction: comes back within 6.0e-22 (residual of the whole system 1e-15, the last of 1 sweeps changed the step by 2e-22)
+ok   a smooth change: comes back within 7.8e-21 (residual of the whole system 2e-58, the last of 1 sweeps changed the step by 5e-20)
+ok   a random z: comes back within 1.7e-20 (residual of the whole system 2e-58, the last of 1 sweeps changed the step by 2e-19)
+solver st/w41.npz: exit 0
+04:52:14
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 3e-07, 3: 1e-08 with a shift of 72
+  factors 1.5 s (LU 1.0), 0.61 GB and 0.03 of columns, 3 passes to 2e-31 in 2.8 s, small system 116 with condition 1e+16 (bound 9e+27)  13 s
+  the equations not solved for at the cuts leave 3.1e-06
+  the weakest direction: tangent times it is 2.1e-41, from a random right side 2e-41
+  control: 1e-05 of the largest singular value and below in quad-double
+  Newton's step here 2.61e+00, dw +2.42e-01, of the right side 3.1e-06 it leaves 5.0e-42  residual of the whole system 2e-29, the last of 3 sweeps changed the step by 3e-01, 1 Krylov steps to 1e-08
+ok   the weakest direction: comes back within 6.1e-09 (residual of the whole system 3e+01, the last of 2 sweeps changed the step by 4e-06)
+ok   a smooth change: comes back within 4.7e-05 (residual of the whole system 2e-32, the last of 3 sweeps changed the step by 5e+02, 2 Krylov steps to 2e-05)
+ok   a random z: comes back within 1.5e-05 (residual of the whole system 5e-33, the last of 3 sweeps changed the step by 4e+02, 2 Krylov steps to 4e-06)
+solver st/w41.npz --mutate=double: exit 0
+04:52:40
+  blocks, 1/condition (bound 1e-12): 0: 4e-11, 1: 7e-08, 2: 5e-09, 3: 2e-08 with a shift of 120
+  factors 10.9 s (LU 8.6), 2.79 GB and 0.12 of columns, 4 passes to 5e-30 in 26.7 s, small system 212 with condition 3e+16 (bound 2e+27)  78 s
+  the equations not solved for at the cuts leave 1.8e-07
+  the weakest direction: tangent times it is 1.9e-36, from a random right side 8e-47
+  control: 1e-05 of the largest singular value and below in quad-double
+  Newton's step here 2.68e+02, dw -2.31e+01, of the right side 1.8e-07 it leaves 5.7e-34  residual of the whole system 3e-26, the last of 3 sweeps changed the step by 2e-04, 3 Krylov steps to 7e-04, 3 Krylov steps to 5e-05
+ok   the weakest direction: comes back within 3.0e-07 (residual of the whole system 2e-03, the last of 2 sweeps changed the step by 5e-01, 3 Krylov steps to 1e-10)
+FAIL a smooth change: comes back within 2.6e+12 (residual of the whole system 1e-30, the last of 3 sweeps changed the step by 3e-04, 1 Krylov steps to 6e-05)
+FAIL a random z: comes back within 4.0e+13 (residual of the whole system 2e-30, the last of 3 sweeps changed the step by 3e-04, 1 Krylov steps to 5e-05)
+solver st/w10_qd.npz --mutate=double: exit 1
+04:55:16
+  blocks, 1/condition (bound 1e-12): 0: 8e-12, 1: 4e-08, 2: 3e-09 with a shift of 136
+  factors 29.2 s (LU 25.3), 5.03 GB and 0.16 of columns, 5 passes to 2e-31 in 41.8 s, small system 244 with condition 3e+16 (bound 4e+27)  183 s
+D 21 M 105 2x56+86: 3.6688371159943, one step 4.5e-14 -> 3.6688371159943 (-7.1e-15), 2 steps 1e-19 -> 3.6688371159943 (-7.1e-15), residual 2e-31 -> 2.2e-32, floor 2e-58, 227 s
+step st/q10_D21_M105_N2x56+86_1.6_0.121_n1.npz --out=st/step.jsonl: exit 0
+04:59:04
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 8e-09 with a shift of 136

@@ -1,0 +1,28 @@
+00:19:37
+  blocks, 1/condition (bound 1e-12): 0: 1e-09, 1: 5e-08, 2: 1e-08, 3: 3e-08 with a shift of 88
+  it 1: step 2.79e-05  dw +2.93e-06  damping 1  Delta 5.2630102523496  21.5 s  factors 2.5 s (LU 1.1), 0.34 GB and 0.03 of columns, 4 passes to 4e-32 in 16.3 s, small system 148 with condition 6e+17 (bound 7e+23), residual of the whole system 7e-22
+  it 2: step 8.25e-08  dw -6.93e-09  damping 1  Delta 5.2630102829001  1.1 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 1e-09, 1: 5e-08, 2: 1e-08, 3: 2e-08 with a shift of 88
+  it 3: step 1.85e-08  dw -7.98e-10  damping 1  Delta 5.2630102864174  21.9 s  factors 2.0 s (LU 1.1), 0.34 GB and 0.03 of columns, 4 passes to 2e-31 in 16.2 s, small system 148 with condition 5e+19 (bound 7e+23), residual of the whole system 4e-21
+  blocks, 1/condition (bound 1e-12): 0: 1e-09, 1: 5e-08, 2: 1e-08, 3: 2e-08 with a shift of 88
+  it 4: step 9.31e-08  dw -5.76e-09  damping 1  Delta 5.2630103117998  21.7 s  factors 2.0 s (LU 1.1), 0.34 GB and 0.03 of columns, 4 passes to 3e-31 in 16.0 s, small system 148 with condition 9e+17 (bound 7e+23), residual of the whole system 1e-16
+  blocks, 1/condition (bound 1e-12): 0: 1e-09, 1: 5e-08, 2: 1e-08, 3: 2e-08 with a shift of 88
+  it 5: step 4.87e-08  dw -1.04e-09  damping 1  Delta 5.2630103163949  21.8 s  factors 2.1 s (LU 1.2), 0.34 GB and 0.03 of columns, 4 passes to 8e-34 in 16.0 s, small system 148 with condition 7e+17 (bound 7e+23), residual of the whole system 2e-18
+  blocks, 1/condition (bound 1e-12): 0: 1e-09, 1: 5e-08, 2: 1e-08, 3: 2e-08 with a shift of 88
+  it 6: step 7.51e-08  dw +6.42e-09  damping 1  Delta 5.2630102880714  21.6 s  factors 2.1 s (LU 1.2), 0.34 GB and 0.03 of columns, 4 passes to 4e-33 in 15.7 s, small system 148 with condition 1e+18 (bound 7e+23), residual of the whole system 4e-18
+  blocks, 1/condition (bound 1e-12): 0: 1e-09, 1: 5e-08, 2: 1e-08, 3: 2e-08 with a shift of 88
+  it 7: step 5.63e-08  dw -7.05e-09  damping 1  Delta 5.2630103191531  21.6 s  factors 2.0 s (LU 1.1), 0.34 GB and 0.03 of columns, 4 passes to 3e-33 in 15.7 s, small system 148 with condition 2e+18 (bound 7e+23), residual of the whole system 3e-18
+  blocks, 1/condition (bound 1e-12): 0: 1e-09, 1: 5e-08, 2: 1e-08, 3: 2e-08 with a shift of 88
+  it 8: step 4.14e-08  dw -3.56e-09  damping 1  Delta 5.2630103348362  21.8 s  factors 2.0 s (LU 1.1), 0.34 GB and 0.03 of columns, 4 passes to 8e-32 in 16.1 s, small system 148 with condition 7e+17 (bound 7e+23), residual of the whole system 2e-17
+D 10 M 57 N 3x24+36 uend 1.2 u0 0.0276 bend n1: Delta 5.2630103348362  start off by +1.3e-05    8 steps (7 LU), last 4e-08  tails N 3e-15 M 1e-07  cone 1.266 to 3.260  159 s, 0.8 GB  factors 2.0 s (LU 1.1), 0.34 GB and 0.03 of columns, 4 passes to 8e-32 in 16.1 s, small system 148 with condition 7e+17 (bound 7e+23), residual of the whole system 2e-17
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 2e-08, 2: 5e-09, 3: 2e-07 with a shift of 88
+  it 1: step 1.21e-06  dw +7.50e-10  damping 1  Delta 5.2630103315287  21.1 s  factors 2.6 s (LU 1.4), 0.41 GB and 0.03 of columns, 4 passes to 1e-33 in 15.8 s, small system 148 with condition 2e+18 (bound 7e+23), residual of the whole system 8e-19
+  it 2: step 7.48e-08  dw +6.10e-09  damping 1  Delta 5.2630103046443  1.1 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 2e-08, 2: 5e-09, 3: 2e-07 with a shift of 88
+  it 3: step 1.08e-07  dw -3.05e-09  damping 1  Delta 5.2630103180718  24.7 s  factors 2.6 s (LU 1.4), 0.41 GB and 0.03 of columns, 4 passes to 4e-33 in 17.2 s, small system 148 with condition 2e+18 (bound 7e+23), residual of the whole system 6e-19
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 2e-08, 2: 5e-09, 3: 2e-07 with a shift of 88
+  it 4: step 6.49e-08  dw +5.88e-09  damping 1  Delta 5.2630102921701  25.5 s  factors 3.0 s (LU 1.6), 0.41 GB and 0.03 of columns, 4 passes to 8e-33 in 15.7 s, small system 148 with condition 9e+17 (bound 7e+23), residual of the whole system 4e-19
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 2e-08, 2: 5e-09, 3: 2e-07 with a shift of 88
+  it 5: step 8.40e-08  dw -4.28e-09  damping 1  Delta 5.2630103110459  30.1 s  factors 2.5 s (LU 1.4), 0.41 GB and 0.03 of columns, 4 passes to 7e-33 in 20.6 s, small system 148 with condition 1e+18 (bound 7e+23), residual of the whole system 4e-18
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 2e-08, 2: 5e-09, 3: 2e-07 with a shift of 88
+  it 6: step 6.15e-08  dw -3.56e-09  damping 1  Delta 5.2630103267419  25.4 s  factors 2.8 s (LU 1.5), 0.41 GB and 0.03 of columns, 4 passes to 3e-34 in 16.7 s, small system 148 with condition 3e+18 (bound 7e+23), residual of the whole system 1e-18

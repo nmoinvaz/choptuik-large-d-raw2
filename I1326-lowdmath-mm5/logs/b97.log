@@ -1,0 +1,45 @@
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 3e-07, 3: 1e-08 with a shift of 72
+  factors 2.1 s (LU 1.5), 0.61 GB and 0.03 of columns, 3 passes to 2e-31 in 3.1 s, small system 116 with condition 1e+16 (bound 9e+27)  14 s
+WEAK 1e-05 smooth: |J z| 3e+04; error after 0, 1, 2.. sweeps 6e+11 (told 6e+11, residual 8e-23)  7e+08 (told 7e+08, residual 5e-26)  2e+06 (told 2e+06, residual 2e-28)  6e+03 (told 6e+03, residual 7e-31)  1e+01 (told 1e+01, residual 2e-33)  3e-02 (told 3e-02, residual 4e-36)  
+WEAK 1e-05 random: |J z| 4e+05; error after 0, 1, 2.. sweeps 7e+12 (told 7e+12, residual 7e-22)  6e+10 (told 6e+10, residual 1e-24)  2e+08 (told 2e+08, residual 2e-26)  3e+05 (told 3e+05, residual 4e-29)  8e+02 (told 8e+02, residual 1e-31)  2e+00 (told 2e+00, residual 2e-34)  
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 3e-07, 3: 1e-08 with a shift of 72
+  factors 1.7 s (LU 1.2), 0.61 GB and 0.03 of columns, 3 passes to 2e-31 in 3.0 s, small system 116 with condition 1e+16 (bound 9e+27)  13 s
+WEAK 1e-12 smooth: |J z| 3e+04; error after 0, 1, 2.. sweeps 7e+11 (told 9e+11, residual 5e-23)  3e+11 (told 1e+11, residual 5e-23)  2e+11 (told 2e+10, residual 3e-23)  1e+11 (told 2e+10, residual 3e-23)  1e+11 (told 1e+10, residual 2e-23)  1e+11 (told 1e+10, residual 2e-23)  
+WEAK 1e-12 random: |J z| 4e+05; error after 0, 1, 2.. sweeps 2e+13 (told 3e+12, residual 4e-21)  2e+13 (told 3e+12, residual 3e-21)  1e+13 (told 2e+12, residual 3e-21)  1e+13 (told 1e+12, residual 2e-21)  1e+13 (told 9e+11, residual 2e-21)  9e+12 (told 5e+11, residual 2e-21)  
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 3e-07, 3: 1e-08 with a shift of 72
+  factors 2.9 s (LU 2.3), 0.61 GB and 0.03 of columns, 3 passes to 2e-31 in 3.1 s, small system 116 with condition 1e+16 (bound 9e+27)  20 s
+Traceback (most recent call last):
+  File "/Users/nathan/Source/out-1326math/why.py", line 7, in <module>
+    b=(Jq@v[:,None])[:,0]; y=F.once(b); print(f"WEAK {weak:.0e} {name}: |J z| {b.max():.0e}; error after 0, 1, 2.. sweeps", end=" ")
+                             ~~~~~~^^^
+  File "/Users/nathan/Source/out-1326math/tool16/log_chain.py", line 395, in once
+    if s.exact: return s.once_exact(f)
+                       ~~~~~~~~~~~~^^^
+  File "/Users/nathan/Source/out-1326math/tool16/log_chain.py", line 403, in once_exact
+    y = lc.QD(*s.small.solve(*((b * s.scale[:, None]).p))); m = s.Z[0].shape[1]; w = low(lc.quad(s.Z[0]) @ y[:m]); e = lc.quad(s.Z[0][s.r:]) @ y[:m] + lc.quad(s.Z[1][s.r:]) @ y[m:]; w = w * s.sign; r = lc.QD(np.zeros((2, 2 * q.K, q.N + 1, 1)))
+                                                                                         ~~~~~~~~~~~~~~~~^~~~~~~
+  File "/Users/nathan/Source/out-1326math/tool16/log_colloc.py", line 104, in __matmul__
+    b = quad(b); k = b.shape[1]; step = 512 if hasattr(md, "qd_matmul") else max(1, min(512, -(-k // POOL._max_workers))); r = list(POOL.map(lambda i: qmm(a, b[:, i:i + step]), range(0, k, step))); return QD(*(np.hstack([q.p[i] for q in r]) for i in range(4)))
+                                                                                                                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/Users/nathan/Source/out-1326math/tool16/log_colloc.py", line 104, in <lambda>
+    b = quad(b); k = b.shape[1]; step = 512 if hasattr(md, "qd_matmul") else max(1, min(512, -(-k // POOL._max_workers))); r = list(POOL.map(lambda i: qmm(a, b[:, i:i + step]), range(0, k, step))); return QD(*(np.hstack([q.p[i] for q in r]) for i in range(4)))
+                                                                                                                                                       ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-1326math/tool16/log_colloc.py", line 73, in qmm
+    r = [QD(*md.qd_matmul(*a[:, i:i + 512].p, *b[i:i + 512].p)) for i in range(0, a.shape[1], 512)]; return sum(r[1:], r[0])
+                                                                                                                       ~^^^
+IndexError: list index out of range

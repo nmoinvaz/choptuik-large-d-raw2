@@ -1,0 +1,18 @@
+Waiting for a line matching '^exit' in logs/b30.log
+logs/b30.log has a line matching '^exit', after 0ms at 00:49 UTC
+  exit 0
+00:49:35
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 5e-08, 2: 1e-09, 3: 2e-09 with a shift of 104
+  it 1: step 1.26e-03  dw -1.33e-04  damping 1  Delta 5.3173997802942  85.0 s  factors 9.4 s (LU 6.4), 1.30 GB and 0.07 of columns, 5 passes to 2e-32 in 57.0 s, small system 180 with condition 1e+19 (bound 6e+27), residual of the whole system 1e-22 after 1 more
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 5e-08, 2: 1e-09, 3: 6e-10 with a shift of 104
+  it 2: step 1.22e-03  dw +1.29e-04  damping 1  Delta 5.3168203069999  93.4 s  factors 9.9 s (LU 6.3), 1.30 GB and 0.07 of columns, 5 passes to 5e-32 in 53.2 s, small system 180 with condition 4e+19 (bound 6e+27), residual of the whole system 3e-21 after 1 more
+  it 3: step 3.88e-05  dw +4.50e-06  damping 1  Delta 5.3168000408264  13.4 s  old factors
+  it 4: step 2.57e-07  dw -2.34e-08  damping 1  Delta 5.3168001460817  12.8 s  old factors
+  it 5: step 2.35e-08  dw +1.30e-09  damping 1  Delta 5.3168001402363  14.5 s  old factors
+  it 6: step 2.32e-09  dw +2.89e-10  damping 1  Delta 5.3168001389375  12.0 s  old factors
+  it 7: step 6.34e-11  dw -6.81e-12  damping 1  Delta 5.3168001389681  11.3 s  old factors
+  it 8: step 2.94e-12  dw -2.42e-13  damping 1  Delta 5.3168001389692  17.0 s  old factors
+  it 9: step 2.57e-13  dw +3.19e-14  damping 1  Delta 5.3168001389690  11.1 s  old factors
+D 11 M 73 N 3x32+64 uend 1.3 u0 0.0291 bend n1: Delta 5.3168001389690  start off by -6.1e-08    9 steps (2 LU), last 3e-13  tails N 4e-22 M 1e-09  cone 1.197 to 3.087  288 s, 2.4 GB  factors 9.9 s (LU 6.3), 1.30 GB and 0.07 of columns, 5 passes to 5e-32 in 53.2 s, small system 180 with condition 4e+19 (bound 6e+27), residual of the whole system 3e-21 after 1 more
+00:54:26
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 5e-08, 2: 1e-09, 3: 1e-09 with a shift of 104

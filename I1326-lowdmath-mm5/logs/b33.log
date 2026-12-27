@@ -1,0 +1,23 @@
+00:50:16
+2026-12-27 00:50 D 6 expected peak 4.5 GB from 6,6.1464,6.3,6.6,7
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 1e-07, 2: 3e-12, 3: 2e-15 -> 1e-12 with a shift of 16, 4: 2e-11, 5: 4e-11, 6: 3e-11 with a shift of 96
+  it 1: step 1.22e-04  dw +5.07e-06  damping 1  Delta 8.5693115998970  90.5 s  factors 6.5 s (LU 4.8), 0.88 GB and 0.08 of columns, 10 passes to 4e-26 in 70.4 s, small system 180 with condition 3e+19 (bound 3e+23), residual of the whole system 2e-21 after 2 more
+  it 2: step 4.56e-07  dw +2.70e-09  damping 1  Delta 8.5693115683391  11.2 s  old factors
+  it 3: step 2.59e-09  dw -2.05e-10  damping 1  Delta 8.5693115707328  10.3 s  old factors
+  it 4: step 4.74e-11  dw +2.28e-12  damping 1  Delta 8.5693115707061  9.2 s  old factors
+D 6 M 65 N 28+28+28+28+27+27+37 uend 1.2 u0 0.00224 bend n1: Delta 8.5693115707061  start off by +5.9e-05    4 steps (1 LU), last 5e-11  tails N 1e-12 M 5e-05  cone 10.604 to 72.715  127 s, 1.8 GB  factors 6.5 s (LU 4.8), 0.88 GB and 0.08 of columns, 10 passes to 4e-26 in 70.4 s, small system 180 with condition 3e+19 (bound 3e+23), residual of the whole system 2e-21 after 2 more
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 3e-14 -> 2e-10 with a shift of 8, 4: 2e-11, 5: 7e-11, 6: 1e-10, 7: 2e-08 with a shift of 112
+  it 1: step 7.02e-04  dw -5.73e-05  damping 1  Delta 8.5699816203770  79.5 s  factors 10.9 s (LU 8.5), 1.40 GB and 0.12 of columns, 5 passes to 7e-30 in 54.0 s, small system 204 with condition 4e+18 (bound 1e+27), residual of the whole system 4e-30 after 2 more
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 2e-13 -> 2e-10 with a shift of 8, 4: 1e-11, 5: 5e-11, 6: 4e-11, 7: 5e-09 with a shift of 112
+  it 2: step 1.13e-04  dw -1.51e-05  damping 1  Delta 8.5701585902447  78.4 s  factors 7.8 s (LU 5.8), 1.40 GB and 0.12 of columns, 5 passes to 3e-32 in 49.6 s, small system 204 with condition 7e+18 (bound 5e+27), residual of the whole system 2e-27 after 2 more
+  it 3: step 1.10e-05  dw -8.32e-07  damping 1  Delta 8.5701683177495  7.3 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 2e-13 -> 1e-10 with a shift of 8, 4: 7e-12, 5: 3e-11, 6: 3e-11, 7: 4e-09 with a shift of 112
+  it 4: step 8.28e-06  dw -5.93e-07  damping 1  Delta 8.5701752527114  75.3 s  factors 7.1 s (LU 5.1), 1.40 GB and 0.12 of columns, 5 passes to 8e-32 in 48.8 s, small system 204 with condition 8e+18 (bound 5e+27), residual of the whole system 1e-26 after 2 more
+  it 5: step 3.51e-07  dw -2.49e-08  damping 1  Delta 8.5701755433337  7.8 s  old factors
+  it 6: step 3.05e-08  dw -2.16e-09  damping 1  Delta 8.5701755685450  8.3 s  old factors
+  it 7: step 2.70e-09  dw -1.91e-10  damping 1  Delta 8.5701755707817  8.5 s  old factors
+  it 8: step 2.40e-10  dw -1.70e-11  damping 1  Delta 8.5701755709806  8.0 s  old factors
+D 6 M 81 N 26+26+26+26+26+25+25+39 uend 1.2 u0 0.00224 bend n1: Delta 8.5701755709806  start off by -8.6e-04  change +8.6e-04  8 steps (3 LU), last 2e-10  tails N 2e-13 M 2e-06  cone 10.608 to 72.748  275 s, 2.9 GB  factors 7.1 s (LU 5.1), 1.40 GB and 0.12 of columns, 5 passes to 8e-32 in 48.8 s, small system 204 with condition 8e+18 (bound 5e+27), residual of the whole system 1e-26 after 2 more
+POINT {"D": "6", "Delta": "8.5701755709806", "M": 81, "N": 219, "degrees": "26+26+26+26+26+25+25+39", "M_step": 0.0, "N_step": 0.0, "start_off": 5.924071965424105e-05, "seconds_last": 275.1, "seconds_all": 404.2, "GB": 2.89, "cone": [10.60817, 72.74795, 29.71349], "tail_M": 1.8217025461697587e-06, "tail_N": 2.0556540127879941e-13, "u0": "0.00224", "bend": "n1", "uend": "1.2", "state": "p4_D6_M81_N26+26+26+26+26+25+25+39_1.2_0.00224_n1.npz", "utc": "2026-12-27 00:57"}
+2026-12-27 00:57 D 5.5 expected peak 7.2 GB from 6,6.1464,6.3,6.6,7
+  blocks, 1/condition (bound 1e-12): 0: 7e-08, 1: 1e-06, 2: 1e-08, 3: 1e-13 -> 1e-09 with a shift of 8, 4: 6e-12, 5: 6e-13 -> 6e-11 with a shift of 8, 6: 3e-12, 7: 5e-12, 8: 1e-09 with a shift of 108

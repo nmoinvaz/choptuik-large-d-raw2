@@ -1,0 +1,34 @@
+Waiting for a line matching '^exit' in logs/b25.log
+logs/b25.log has a line matching '^exit', after 8m20s at 00:29 UTC
+  exit 0
+2026-12-27 00:29 D 6 expected peak 4.5 GB from 6.3,6.6,7
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 9e-08, 2: 1e-12, 3: 9e-16 -> 1e-12 with a shift of 8, 4: 1e-11, 5: 3e-12, 6: 8e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 4e-08, 2: 8e-11, 3: 1e-13 -> 5e-10 with a shift of 8, 4: 3e-10, 5: 1e-10, 6: 1e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 1e-08, 1: 2e-07, 2: 2e-10, 3: 6e-14 -> 1e-10 with a shift of 8, 4: 7e-11, 5: 2e-11, 6: 6e-10 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 1e-08, 1: 8e-08, 2: 5e-11, 3: 7e-14 -> 2e-10 with a shift of 8, 4: 2e-10, 5: 2e-10, 6: 4e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 1e-08, 1: 5e-08, 2: 3e-11, 3: 6e-14 -> 1e-10 with a shift of 8, 4: 2e-10, 5: 6e-11, 6: 5e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 1e-08, 1: 9e-08, 2: 3e-10, 3: 8e-13 -> 7e-12 with a shift of 8, 4: 4e-12, 5: 8e-11, 6: 3e-08 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 1e-08, 1: 5e-08, 2: 4e-11, 3: 1e-13 -> 1e-10 with a shift of 8, 4: 2e-10, 5: 2e-10, 6: 8e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 1e-08, 1: 4e-08, 2: 3e-10, 3: 1e-12 -> 4e-10 with a shift of 8, 4: 7e-12, 5: 4e-11, 6: 1e-08 with a shift of 96
+D 6 M 65 N 28+28+28+28+27+27+37 uend 1.2 u0 0.00224 bend n1: Delta 7.9786442066483 NOT SOLVED  start off by +5.9e-01    8 steps (8 LU), last 2e+00  tails N 2e-07 M 2e-01  cone 11.625 to 62.404  289 s, 1.8 GB  factors 5.1 s (LU 3.9), 0.88 GB and 0.07 of columns, 4 passes to 3e-32 in 25.0 s, small system 172 with condition 4e+18 (bound 6e+23), residual of the whole system 7e-25
+to D 6.1464 first
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 3e-11, 3: 9e-15 -> 1e-10 with a shift of 8, 4: 1e-10, 5: 1e-10, 6: 5e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 7e-08, 2: 7e-11, 3: 2e-14 -> 1e-10 with a shift of 8, 4: 2e-12, 5: 7e-13 -> 1e-12 with a shift of 16, 6: 4e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 4e-11, 3: 1e-14 -> 7e-11 with a shift of 8, 4: 5e-11, 5: 9e-11, 6: 2e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-11, 3: 4e-15 -> 5e-11 with a shift of 8, 4: 2e-10, 5: 9e-11, 6: 1e-09 with a shift of 96
+D 6.1464 M 65 N 26+26+26+25+25+25+37 uend 1.2 u0 0.00277 bend n1: Delta 8.2747257592904  start off by +3.4e-04    7 steps (4 LU), last 3e-11  tails N 6e-13 M 3e-05  cone 8.921 to 55.573  165 s, 1.8 GB  factors 5.2 s (LU 3.9), 0.78 GB and 0.07 of columns, 5 passes to 8e-29 in 31.5 s, small system 172 with condition 1e+19 (bound 1e+22), residual of the whole system 1e-21
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 1e-07, 2: 4e-12, 3: 2e-15 -> 1e-11 with a shift of 8, 4: 2e-11, 5: 5e-12, 6: 1e-08 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 1e-07, 2: 3e-11, 3: 8e-16 -> 6e-11 with a shift of 8, 4: 4e-11, 5: 1e-11, 6: 8e-09 with a shift of 96
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 1e-07, 2: 4e-11, 3: 3e-15 -> 2e-11 with a shift of 8, 4: 2e-11, 5: 2e-11, 6: 2e-09 with a shift of 96
+D 6 M 65 N 28+28+28+28+27+27+37 uend 1.2 u0 0.00224 bend n1: Delta 8.5693708114257  start off by -5.7e-05    7 steps (3 LU), last 1e-10  tails N 1e-12 M 5e-05  cone 10.603 to 72.710  137 s, 1.8 GB  factors 5.6 s (LU 4.3), 0.88 GB and 0.07 of columns, 5 passes to 6e-34 in 33.4 s, small system 172 with condition 3e+18 (bound 6e+23), residual of the whole system 9e-23
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 3e-14 -> 2e-10 with a shift of 8, 4: 2e-11, 5: 5e-11, 6: 2e-10, 7: 2e-10 with a shift of 112
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 2e-13 -> 1e-10 with a shift of 8, 4: 6e-12, 5: 3e-11, 6: 3e-11, 7: 7e-09 with a shift of 112
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 3e-13 -> 2e-10 with a shift of 8, 4: 1e-11, 5: 4e-11, 6: 5e-11, 7: 2e-09 with a shift of 112
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 3e-13 -> 3e-10 with a shift of 8, 4: 2e-11, 5: 5e-11, 6: 1e-11, 7: 2e-10 with a shift of 112
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 3e-13 -> 2e-10 with a shift of 8, 4: 1e-11, 5: 4e-11, 6: 5e-11, 7: 9e-10 with a shift of 112
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 3e-13 -> 4e-10 with a shift of 8, 4: 2e-11, 5: 6e-11, 6: 3e-11, 7: 1e-08 with a shift of 112
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 3e-13 -> 3e-10 with a shift of 8, 4: 2e-11, 5: 5e-11, 6: 6e-12, 7: 2e-10 with a shift of 112
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 8e-08, 2: 1e-09, 3: 3e-13 -> 6e-10 with a shift of 8, 4: 1e-11, 5: 2e-11, 6: 5e-11, 7: 3e-09 with a shift of 112
+D 6 M 81 N 26+26+26+26+26+25+25+39 uend 1.2 u0 0.00224 bend n1: Delta 8.5703026292185 NOT SOLVED  start off by -9.3e-04  change +9.3e-04  8 steps (8 LU), last 1e-04  tails N 7e-13 M 2e-06  cone 10.609 to 72.757  607 s, 3.3 GB  factors 7.7 s (LU 5.7), 1.40 GB and 0.12 of columns, 5 passes to 2e-29 in 49.9 s, small system 204 with condition 1e+19 (bound 4e+22), residual of the whole system 2e-21
+to D 6.0723 first
+  blocks, 1/condition (bound 1e-12): 0: 2e-08, 1: 1e-07, 2: 2e-11, 3: 2e-16 -> 2e-11 with a shift of 8, 4: 5e-11, 5: 2e-10, 6: 1e-09 with a shift of 96

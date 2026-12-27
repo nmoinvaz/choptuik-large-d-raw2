@@ -1,0 +1,8 @@
+  blocks, 1/condition (bound 1e-12): 0: 4e-11, 1: 7e-08, 2: 5e-09, 3: 2e-08 with a shift of 120
+  factors 18.6 s (LU 14.7), 2.79 GB and 0.12 of columns, 4 passes to 5e-30 in 33.6 s, small system 212 with condition 3e+16 (bound 2e+27)  98 s
+  the weakest direction: tangent times it is 9.9e-40, from a random right side 2e-42
+  Newton's step here 4.69e-06, dw +2.78e-07, of the right side 1.8e-07 it leaves 9.4e-38  residual of the whole system 1e-23, the last of 3 sweeps changed the step by 6e+00, 2 Krylov steps to 1e-01, 3 Krylov steps to 5e-10
+ok   the weakest direction: comes back within 1.2e-06 (residual of the whole system 4e+02, the last of 3 sweeps changed the step by 1e-02, 1 Krylov steps to 7e-07)
+ok   a smooth change: comes back within 6.6e-09 (residual of the whole system 8e-28, the last of 3 sweeps changed the step by 6e+00, 2 Krylov steps to 1e+00, 3 Krylov steps to 3e-09)
+ok   a random z: comes back within 2.9e-05 (residual of the whole system 2e-27, the last of 2 sweeps changed the step by 1e+00, 2 Krylov steps to 1e+00, 3 Krylov steps to 4e-01, 3 Krylov steps to 5e-06)
+exit 0

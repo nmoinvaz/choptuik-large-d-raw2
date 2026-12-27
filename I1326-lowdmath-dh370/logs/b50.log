@@ -1,0 +1,37 @@
+01:49:10
+  blocks, 1/condition (bound 1e-12): 0: 2e-10, 1: 1e-07, 2: 1e-10, 3: 8e-11, 4: 2e-08 with a shift of 96
+  it 1: step 9.27e-03  dw -7.06e-04  damping 1  Delta 5.9392706012341  52.2 s  factors 6.5 s (LU 4.1), 0.98 GB and 0.06 of columns, 4 passes to 5e-30 in 30.3 s, small system 164 with condition 2e+18 (bound 2e+27), residual of the whole system 8e-24, the last of 3 sweeps changed the step by 3e-06
+  blocks, 1/condition (bound 1e-12): 0: 2e-10, 1: 1e-07, 2: 2e-10, 3: 7e-11, 4: 9e-10 with a shift of 96
+  it 2: step 1.29e-02  dw +8.13e-04  damping 1  Delta 5.9347107513072  78.1 s  factors 6.5 s (LU 4.1), 0.98 GB and 0.06 of columns, 5 passes to 5e-31 in 36.9 s, small system 164 with condition 7e+18 (bound 6e+27), residual of the whole system 2e-24, the last of 6 sweeps changed the step by 2e-04
+  blocks, 1/condition (bound 1e-12): 0: 2e-10, 1: 1e-07, 2: 5e-10, 3: 1e-10, 4: 1e-08 with a shift of 96
+  it 3: step 9.94e-03  dw -9.48e-04  damping 1  Delta 5.9400282678324  52.1 s  factors 6.6 s (LU 4.3), 0.98 GB and 0.06 of columns, 4 passes to 3e-30 in 29.0 s, small system 164 with condition 4e+19 (bound 3e+27), residual of the whole system 4e-26, the last of 2 sweeps changed the step by 5e-05
+  blocks, 1/condition (bound 1e-12): 0: 2e-10, 1: 1e-07, 2: 5e-10, 3: 1e-10, 4: 5e-09 with a shift of 96
+  it 4: step 5.79e-03  dw +4.96e-04  damping 1  Delta 5.9372468666189  63.5 s  factors 6.6 s (LU 4.2), 0.98 GB and 0.06 of columns, 4 passes to 2e-29 in 29.5 s, small system 164 with condition 4e+18 (bound 5e+26), residual of the whole system 2e-26, the last of 4 sweeps changed the step by 4e-05
+  blocks, 1/condition (bound 1e-12): 0: 2e-10, 1: 1e-07, 2: 4e-10, 3: 1e-10, 4: 5e-09 with a shift of 96
+  it 5: step 1.25e-03  dw -1.58e-04  damping 1  Delta 5.9381321289603  80.3 s  factors 6.7 s (LU 4.3), 0.98 GB and 0.06 of columns, 5 passes to 1e-32 in 42.8 s, small system 164 with condition 1e+19 (bound 6e+27), residual of the whole system 8e-26, the last of 3 sweeps changed the step by 4e-05
+  blocks, 1/condition (bound 1e-12): 0: 2e-10, 1: 1e-07, 2: 4e-10, 3: 1e-10, 4: 3e-09 with a shift of 96
+  it 6: step 2.25e-04  dw -5.83e-06  damping 1  Delta 5.9381648248427  71.3 s  factors 6.7 s (LU 4.3), 0.98 GB and 0.06 of columns, 4 passes to 4e-30 in 31.7 s, small system 164 with condition 3e+18 (bound 2e+27), residual of the whole system 8e-23, the last of 3 sweeps changed the step by 1e-04
+  it 7: step 1.10e-06  dw -1.05e-07  damping 1  Delta 5.9381654150412  13.8 s  old factors
+  it 8: step 3.50e-08  dw +2.29e-09  damping 1  Delta 5.9381654021878  15.8 s  old factors
+  it 9: step 5.86e-10  dw -3.77e-12  damping 1  Delta 5.9381654022089  13.3 s  old factors
+D 10 M 65 N 4x28+60 uend 1.3 u0 0.0191 bend n1: Delta 5.9381654022089  start off by -2.9e-03    9 steps (6 LU), last 6e-10  tails N 1e-20 M 9e-08  cone 1.715 to 5.134  471 s, 1.9 GB  factors 6.7 s (LU 4.3), 0.98 GB and 0.06 of columns, 4 passes to 4e-30 in 31.7 s, small system 164 with condition 3e+18 (bound 2e+27), residual of the whole system 8e-23, the last of 3 sweeps changed the step by 1e-04
+seed at D 10: exit 0
+01:57:04
+Traceback (most recent call last):
+  File "/home/nathan/Source/out-1326math/clean/solver/inner_conv/log_chain.py", line 418, in <module>
+    if a[:1] == ["solve"]: first = a[1].split(","); sys.exit(lc.solve(a[2], a[3:], first if len(first) > 1 else first[0], kw.get("out"), kw))
+                                                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/out-1326math/clean/solver/inner_conv/log_colloc.py", line 523, in solve
+    r = one(D, spec, first, out, kw, last)
+  File "/home/nathan/Source/out-1326math/clean/solver/inner_conv/log_colloc.py", line 503, in one
+    M, N, ue, u0, bend, cut = (spec.split(":") + ["n1", None][spec.count(":") - 3:])[:6]; t = time.time(); u0 = f"{CENTER / near_scale(D, M, ue, path):.3g}" if u0 == "auto" else u0; s = kw.get("make", Log)(D, int(M), N, ue, u0, bend, mutate=kw.get("mutate"), cut=cut); x = predict(s, path) if isinstance(path, list) else start(s, path); d0 = s.period(x); fine = kw.get("make", Log)(D, int(M), N, ue, u0, bend, mutate=kw.get("mutate"), cut=cut, num=qd) if "fine" in kw else None
+                                                                                                                            ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/out-1326math/clean/solver/inner_conv/log_colloc.py", line 489, in near_scale
+    if isinstance(path, list): return float(np.exp(sum(float(a) * np.log(scale(np.load(p))) for a, p in zip(weights([var(np.load(p)["D"]) for p in path], var(D)), path))))
+                                                                                                                         ~~~~~~~^^^
+  File "/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'st/f6_D12_M65_N3x32+64_1.3_0.0427_n1.npz'
+D 11 from 12, 13, 14: exit 1
+01:57:05

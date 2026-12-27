@@ -1,0 +1,9 @@
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 4e-07, 2: 3e-07, 3: 1e-08 with a shift of 72
+  factors 3.1 s (LU 2.3), 0.61 GB and 0.03 of columns, 3 passes to 2e-31 in 3.2 s, small system 116 with condition 1e+16 (bound 9e+27)  16 s
+size of X 172084.19071078594
+piece 0 A X - B: ['1.5e-56', '2.2e-56', '1.7e-56'] B 2e+01
+piece 1 A X - B: ['2.9e-60', '3.2e-60', '2.7e-60'] B 2e+01
+piece 2 A X - B: ['1.3e-60', '1.1e-60', '1.0e-60'] B 2e+01
+piece 3 A X - B: ['3.7e-60', '1.7e-60', '2.6e-60'] B 9e+02
+low rows against the whole tangent: 1.3557890321992663e-63 size 13.031335140130457
+small system: a known y comes back within 1.941278752173026e-21 singular values [1.05574017e+01 1.05430389e-15 1.05430389e-15 1.05430389e-15]

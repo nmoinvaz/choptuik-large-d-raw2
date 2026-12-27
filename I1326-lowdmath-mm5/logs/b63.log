@@ -1,0 +1,44 @@
+2026-12-27 02:33:39
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 1e-07, 2: 7e-08, 3: 1e-09 with a shift of 104
+  it 1: step 1.81e-06  dw -1.80e-07  damping 1  Delta 4.2830621873112  37.9 s  factors 4.7 s (LU 3.2), 1.00 GB and 0.06 of columns, 4 passes to 5e-30 in 11.5 s, small system 180 with condition 1e+16 (bound 2e+27), 56 weak columns in quad-double 6 passes to 3e-66 in 9 s, residual of the whole system 2e-34, the last of 2 sweeps changed the step by 4e-13
+  it 2: step 1.78e-08  dw -1.65e-09  damping 1  Delta 4.2830621921152  3.6 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 1e-07, 2: 7e-08, 3: 1e-09 with a shift of 104
+  it 3: step 1.83e-06  dw +1.82e-07  damping 1  Delta 4.2830616594787  39.2 s  factors 4.2 s (LU 3.0), 1.00 GB and 0.06 of columns, 4 passes to 7e-29 in 11.4 s, small system 180 with condition 1e+16 (bound 1e+26), 56 weak columns in quad-double 6 passes to 2e-63 in 10 s, residual of the whole system 2e-24, the last of 1 sweeps changed the step by 1e-06
+D 14.75 M 73 N 3x28+56 uend 1.3 u0 0.0674 bend n1: Delta 4.2830616594787 NOT SOLVED  start off by +2.3e-09    3 steps (2 LU), last 2e-06  tails N 9e-22 M 2e-11  cone 0.575 to 1.155  91 s, 2.8 GB  factors 4.2 s (LU 3.0), 1.00 GB and 0.06 of columns, 4 passes to 7e-29 in 11.4 s, small system 180 with condition 1e+16 (bound 1e+26), 56 weak columns in quad-double 6 passes to 2e-63 in 10 s, residual of the whole system 2e-24, the last of 1 sweeps changed the step by 1e-06
+exact: exit 1
+2026-12-27 02:35:10
+  blocks, 1/condition (bound 1e-12): 0: 4e-10, 1: 1e-07, 2: 7e-08, 3: 1e-09 with a shift of 104
+TypeError: float() argument must be a string or a real number, not 'QD'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/nathan/Source/out-1326math/tool9/log_chain.py", line 478, in <module>
+    if a[:1] == ["solve"]: first = a[1].split(","); sys.exit(lc.solve(a[2], a[3:], first if len(first) > 1 else first[0], kw.get("out"), kw))
+                                                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-1326math/tool9/log_colloc.py", line 561, in solve
+    r = one(D, spec, first, out, kw, last)
+  File "/Users/nathan/Source/out-1326math/tool9/log_colloc.py", line 542, in one
+    try: x = s.newton(x, int(kw.get("it", 8)), float(kw.get("tol", 1e-9)), show="show" in kw, fine=fine, exact="exact" in kw, rank=0 if "full" in kw else int(kw["rank"]) if "rank" in kw else None)
+             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-1326math/tool9/log_colloc.py", line 377, in newton
+    if not old: F = None; f, J = s.res(low(x), True); f, Jq = fine.res(x, True) if exact else (res(x) if fine else f, None); F = s.factors(J, rank, Jq); d = F.solve(-f); s.made += 1; s.info = F.info
+                                                                                                                                 ~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-1326math/tool9/log_chain.py", line 148, in factors
+    def factors(s, J, rank, exact=None): return Elim(J, max(8, rank - s.own[0] + s.own[-1]), s.folder, s.mutate2 != "noshift", s.plant or {}, exact)
+                                                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-1326math/tool9/log_chain.py", line 299, in __init__
+    s.X = Cols(s.st, "X"); passes, now = s.refine(rhs, s.X, m); C = DD(np.zeros((m, m))); v = s.dot(s.X, m); lo = J.low(s.X, m); C[:nr, :nr], C[:nr, nr:], C[nr:, :nr], C[nr:, nr:] = np.eye(nr) - v[:, :nr], v[:, nr:], lo[:, :nr], J.end - lo[:, nr:]; s.C = C
+                                         ~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-1326math/tool9/log_chain.py", line 370, in refine
+    P = As(D, kind) if p else X; r, z = J.piece(n, P, z); R = R - J.flat(n, r)
+                                                              ~~^~~~~~~~~~~~~~
+  File "/Users/nathan/Source/out-1326math/tool9/log_colloc.py", line 50, in f
+    b = b if isinstance(b, DD) else DD(b); a, b = (b, a) if flip else (a, b); sh = np.broadcast_shapes(a.shape, b.shape)
+                                    ~~^^^
+  File "/Users/nathan/Source/out-1326math/tool9/log_colloc.py", line 43, in __init__
+    s.h = np.ascontiguousarray(h, float); s.l = np.zeros_like(s.h) if l is None else np.ascontiguousarray(l, float)
+          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+ValueError: setting an array element with a sequence.
+round: exit 1
+2026-12-27 02:35:36

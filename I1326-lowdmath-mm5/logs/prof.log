@@ -1,0 +1,31 @@
+  it 0: |F| 2.59e-05  step 2.45e-03  dw +2.20e-04  damping 1  Delta 5.8421003270023  1.1 + 3.3 s  LU 0.8 s, 3 passes to 2e-31 in 2.4 s, small system 3e+01 to 1e-17
+         1068075 function calls (1063644 primitive calls) in 4.474 seconds
+
+   Ordered by: internal time
+   List reduced from 218 to 22 due to restriction <22>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     4973    2.993    0.001    2.993    0.001 {built-in method multidouble._multidouble.dd_matmul}
+        1    0.746    0.746    0.746    0.746 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/linalg/_decomp_lu.py:19(lu_factor)
+        4    0.099    0.025    0.099    0.025 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/linalg/_decomp_lu.py:193(_lu_solve)
+        1    0.085    0.085    0.089    0.089 /Users/nathan/Source/out-1326math/log_colloc.py:200(project)
+        1    0.058    0.058    3.334    3.334 /Users/nathan/Source/out-1326math/log_colloc.py:86(linear)
+        1    0.055    0.055    0.161    0.161 /Users/nathan/Source/out-1326math/log_colloc.py:114(dense)
+     4130    0.047    0.000    0.047    0.000 {built-in method multidouble._multidouble.dd_op}
+    16522    0.037    0.000    0.052    0.000 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/lib/_stride_tricks_impl.py:447(_broadcast_to)
+     8603    0.019    0.000    0.019    0.000 {method 'reshape' of 'numpy.ndarray' objects}
+     4130    0.019    0.000    0.151    0.000 /Users/nathan/Source/out-1326math/log_colloc.py:42(f)
+27030/26950    0.018    0.000    0.028    0.000 {built-in method numpy.ascontiguousarray}
+        6    0.015    0.002    0.060    0.010 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/multidouble/__init__.py:699(parts_from_mp)
+     5495    0.012    0.000    0.012    0.000 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/mpmath/libmp/libelefun.py:1086(exp_basecase)
+    11074    0.010    0.000    0.028    0.000 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/mpmath/ctx_mp.py:912(fsub)
+       10    0.010    0.001    0.010    0.001 {method 'reduce' of 'numpy.ufunc' objects}
+    22230    0.009    0.000    0.015    0.000 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/mpmath/libmp/libmpf.py:410(from_float)
+      114    0.009    0.000    0.010    0.000 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/_core/shape_base.py:378(stack)
+     4725    0.008    0.000    0.043    0.000 /Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/concurrent/futures/thread.py:199(submit)
+     4445    0.008    0.000    3.150    0.001 /Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/threading.py:337(wait)
+    16652    0.007    0.000    0.010    0.000 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/mpmath/libmp/libmpf.py:702(mpf_add)
+    11156    0.006    0.000    0.023    0.000 /Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/mpmath/ctx_mp_python.py:47(__new__)
+      142    0.006    0.000    0.006    0.000 /Users/nathan/Source/out-1326math/log_colloc.py:49(__setitem__)
+
+

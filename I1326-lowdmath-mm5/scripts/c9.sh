@@ -1,0 +1,1 @@
+cd ~/Source/out-1326math; export PYTHONPATH=~/Source/md-107a-site RAYON_NUM_THREADS=1; for a in "st/s9_D19.txt 19 81:3x36+72:1.3:auto" "$(ls st/s10_D21*.txt) 21 89:3x36+72:1.3:auto" "$(ls st/s11_D25*.txt) 25 89:3x36+64:1.3:auto"; do echo "== $a"; ~/Source/venv-1326k/bin/python coef.py ${=a} | cut -c1-250; done

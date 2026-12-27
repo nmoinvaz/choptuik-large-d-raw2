@@ -1,0 +1,12 @@
+2026-12-27 02:52:40
+  blocks, 1/condition (bound 1e-12): 0: 5e-10, 1: 2e-07, 2: 3e-08, 3: 2e-09 with a shift of 112
+  it 1: step 5.15e-05  dw +4.81e-08  damping 1  Delta 3.8255438702131  47.7 s  factors 5.8 s (LU 4.5), 1.23 GB and 0.07 of columns, 4 passes to 5e-33 in 15.2 s, small system 196 with condition 8e+16 (bound 5e+27), 57 weak columns in quad-double 5 passes to 4e-64 in 11 s, residual of the whole system 1e-33, the last of 2 sweeps changed the step by 2e-11
+  blocks, 1/condition (bound 1e-12): 0: 5e-10, 1: 2e-07, 2: 3e-08, 3: 2e-09 with a shift of 112
+  it 2: step 2.52e-03  dw +1.21e-04  damping 1  Delta 3.8252610394144  49.0 s  factors 5.2 s (LU 4.0), 1.23 GB and 0.07 of columns, 4 passes to 8e-34 in 14.2 s, small system 196 with condition 4e+16 (bound 5e+27), 57 weak columns in quad-double 5 passes to 3e-64 in 9 s, residual of the whole system 2e-29, the last of 2 sweeps changed the step by 2e-06
+  blocks, 1/condition (bound 1e-12): 0: 5e-10, 1: 2e-07, 2: 4e-08, 3: 3e-10 with a shift of 112
+  it 3: step 1.16e-01  dw +9.11e-03  damping 1  Delta 3.8041613248852  57.3 s  factors 4.4 s (LU 3.2), 1.23 GB and 0.07 of columns, 4 passes to 3e-30 in 12.9 s, small system 196 with condition 3e+16 (bound 3e+27), 85 weak columns in quad-double 6 passes to 1e-65 in 12 s, residual of the whole system 1e-33, the last of 8 sweeps changed the step by 2e-05
+D 19 M 81 N 3x28+56 uend 1.3 u0 0.104 bend n1: Delta 3.8041613248852 NOT SOLVED  start off by +2.1e-02    3 steps (3 LU), last 1e-01  tails N 1e-22 M 3e-13  cone 0.382 to 0.689  167 s, 3.2 GB  factors 4.4 s (LU 3.2), 1.23 GB and 0.07 of columns, 4 passes to 3e-30 in 12.9 s, small system 196 with condition 3e+16 (bound 3e+27), 85 weak columns in quad-double 6 passes to 1e-65 in 12 s, residual of the whole system 1e-33, the last of 8 sweeps changed the step by 2e-05
+st/s9_D19.txt 19 81:3x28+56:1.3:auto --out=st/x9: exit 1
+2026-12-27 02:55:27
+  blocks, 1/condition (bound 1e-12): 0: 5e-10, 1: 2e-07, 2: 1e-07, 3: 2e-08 with a shift of 120
+  it 1: step 1.75e-01  dw -4.49e-04  damping 1  Delta 3.6698002496508  54.0 s  factors 7.5 s (LU 5.8), 1.60 GB and 0.09 of columns, 4 passes to 4e-33 in 17.7 s, small system 212 with condition 3e+16 (bound 5e+27), 50 weak columns in quad-double 5 passes to 5e-65 in 10 s, residual of the whole system 3e-32, the last of 2 sweeps changed the step by 2e-10

@@ -1,0 +1,83 @@
+4x20+32:1.3:0.0108:n1:0.6 D 7.5 M 41 N 4x20+32 uend 1.3 u0 0.0108 bend n1: Delta 6.3168838874569  start off by -4.4e-07    2 steps (1 LU), last 4e-11  tails N 5e-13 M 1e-04  cone 2.842 to 9.925  11 s, 0.8 GB  factors 0.7 s (LU 0.6), 0.16 GB, 5 passes to 2e-28 in 6.3 s, small system 148 with condition 7e+18 (bound 6e+21), residual of the whole system 1e-20
+4x20+44:1.3:0.0108:n1:0.4 D 7.5 M 41 N 4x20+44 uend 1.3 u0 0.0108 bend n1: Delta 6.3168833506447  start off by +9.3e-08    2 steps (1 LU), last 2e-12  tails N 9e-14 M 1e-04  cone 2.842 to 9.925  12 s, 1.1 GB  factors 1.1 s (LU 0.9), 0.21 GB, 5 passes to 2e-29 in 7.2 s, small system 148 with condition 6e+17 (bound 5e+22), residual of the whole system 4e-20
+4x16+48:1.3:0.0108:n1:0.3 D 7.5 M 41 N 4x16+48 uend 1.3 u0 0.0108 bend n1: Delta 6.3168782426061  start off by +5.2e-06    3 steps (1 LU), last 9e-12  tails N 2e-11 M 1e-04  cone 2.842 to 9.925  11 s, 1.1 GB  factors 0.9 s (LU 0.8), 0.20 GB, 5 passes to 1e-28 in 5.6 s, small system 124 with condition 7e+18 (bound 1e+22), residual of the whole system 4e-21
+4x16+56:1.3:0.0108:n1:0.2 D 7.5 M 41 N 4x16+56 uend 1.3 u0 0.0108 bend n1: Delta 6.3168790427130  start off by +4.4e-06    3 steps (1 LU), last 4e-14  tails N 5e-12 M 1e-04  cone 2.842 to 9.925  13 s, 1.3 GB  factors 1.4 s (LU 1.3), 0.24 GB, 5 passes to 2e-29 in 7.0 s, small system 140 with condition 8e+17 (bound 5e+22), residual of the whole system 5e-20
+3x16+56:1.3:0.0108:n1:0.2 D 7.5 M 41 N 3x16+56 uend 1.3 u0 0.0108 bend n1: Delta 6.3170908008608  start off by -2.1e-04    5 steps (1 LU), last 5e-12  tails N 2e-10 M 1e-04  cone 2.843 to 9.927  13 s, 1.3 GB  factors 1.3 s (LU 1.2), 0.23 GB, 5 passes to 4e-28 in 5.6 s, small system 124 with condition 7e+19 (bound 2e+21), residual of the whole system 4e-20
+6x12+48:1.3:0.0108:n1:0.3 D 7.5 M 41 N 6x12+48 uend 1.3 u0 0.0108 bend n1: Delta 6.3168799373385  start off by +3.5e-06    3 steps (1 LU), last 3e-12  tails N 5e-10 M 1e-04  cone 2.842 to 9.925  12 s, 1.1 GB  factors 1.1 s (LU 0.9), 0.19 GB, 5 passes to 2e-28 in 5.7 s, small system 124 with condition 7e+18 (bound 5e+21), residual of the whole system 2e-21
+6x16+48:1.3:0.0108:n1:0.3 D 7.5 M 41 N 6x16+48 uend 1.3 u0 0.0108 bend n1: Delta 6.3168849144666  start off by -1.5e-06    2 steps (1 LU), last 8e-11  tails N 1e-13 M 1e-04  cone 2.842 to 9.925  13 s, 1.2 GB  factors 1.1 s (LU 1.0), 0.23 GB, 5 passes to 9e-30 in 7.4 s, small system 132 with condition 1e+18 (bound 1e+23), residual of the whole system 6e-19
+5x20+44:1.3:0.0108:n1:0.4 D 7.5 M 41 N 5x20+44 uend 1.3 u0 0.0108 bend n1: Delta 6.3168834785909  start off by -3.5e-08    2 steps (1 LU), last 1e-13  tails N 2e-15 M 1e-04  cone 2.842 to 9.925  12 s, 1.1 GB  factors 1.0 s (LU 0.9), 0.23 GB, 4 passes to 2e-30 in 6.1 s, small system 140 with condition 3e+17 (bound 4e+23), residual of the whole system 7e-19
+3x24+44:1.3:0.0108:n1:0.4 D 7.5 M 41 N 3x24+44 uend 1.3 u0 0.0108 bend n1: Delta 6.3168834441583  start off by -9.5e-10    2 steps (1 LU), last 2e-14  tails N 3e-14 M 1e-04  cone 2.842 to 9.925  16 s, 1.4 GB  factors 1.7 s (LU 1.5), 0.22 GB, 5 passes to 9e-29 in 9.9 s, small system 204 with condition 1e+18 (bound 1e+22), residual of the whole system 3e-21
+  blocks, 1/condition (bound 1e-10): 0: 2e-08, 1: 7e-09, 2: 8e-11 -> 6e-10 with a shift of 16, 3: 7e-12 -> 1e-10 with a shift of 8, 4: 7e-11 -> 6e-10 with a shift of 8, 5: 1e-09, 6: 1e-21 -> 3e-09 with a shift of 72
+layout 6x16+40 predicted change of the period 2.25e-04, sizes summed 4.79e+03
+   0.0000 | residual Y 3e-16 Z 2e-11  gain 6e+01  change of the period +1e-09
+   0.0017   residual Y 9e-14 Z 8e-12  gain 3e+02  change of the period -2e-09
+   0.0064   residual Y 3e-13 Z 6e-12  gain 1e+03  change of the period -6e-10
+   0.0102   residual Y 4e-13 Z 4e-12  gain 5e+02  change of the period -1e-08
+   0.0104 | residual Y 1e-13 Z 1e-12  gain 5e+03  change of the period -1e-08
+   0.0125   residual Y 5e-14 Z 6e-13  gain 1e+04  change of the period -1e-08
+   0.0208   residual Y 6e-14 Z 5e-13  gain 1e+04  change of the period +2e-09
+   0.0296   residual Y 7e-14 Z 4e-13  gain 5e+02  change of the period -3e-08
+   0.0307 | residual Y 4e-15 Z 2e-13  gain 8e+05  change of the period -8e-09
+   0.0331   residual Y 2e-15 Z 1e-14  gain 2e+06  change of the period -4e-09
+   0.0472   residual Y 2e-15 Z 9e-15  gain 6e+06  change of the period +4e-09
+   0.0659   residual Y 2e-15 Z 8e-15  gain 1e+07  change of the period -7e-09
+   0.0704 | residual Y 1e-15 Z 8e-15  gain 1e+08  change of the period -2e-07
+   0.0725   residual Y 7e-16 Z 4e-15  gain 2e+08  change of the period -5e-07
+   0.0957   residual Y 7e-16 Z 3e-15  gain 4e+08  change of the period +5e-07
+   0.1334   residual Y 6e-16 Z 3e-15  gain 2e+08  change of the period +2e-06
+   0.1483 | residual Y 7e-16 Z 1e-15  gain 9e+08  change of the period +1e-06
+   0.1494   residual Y 1e-15 Z 4e-15  gain 1e+09  change of the period +2e-07
+   0.1850   residual Y 2e-15 Z 4e-15  gain 1e+08  change of the period -2e-06
+   0.2577   residual Y 2e-15 Z 3e-15  gain 2e+09  change of the period -1e-06
+   0.3010 | residual Y 3e-15 Z 7e-15  gain 4e+09  change of the period -1e-05
+   0.3512   residual Y 4e-14 Z 7e-14  gain 7e+09  change of the period +6e-06
+   0.4855   residual Y 4e-14 Z 6e-14  gain 2e+09  change of the period +1e-05
+   0.5961   residual Y 5e-14 Z 6e-14  gain 3e+09  change of the period +1e-05
+   0.6000 | residual Y 4e-16 Z 2e-13  gain 6e+15  change of the period +2e-01
+   0.6115   residual Y 4e-16 Z 4e-16  gain 2e+16  change of the period -6e-01
+   0.6585   residual Y 4e-16 Z 4e-16  gain 2e+16  change of the period +7e+00
+   0.7416   residual Y 4e-16 Z 3e-16  gain 2e+16  change of the period -3e+01
+   0.8576   residual Y 4e-16 Z 3e-16  gain 3e+16  change of the period +2e+02
+   0.9960   residual Y 3e-16 Z 2e-16  gain 2e+17  change of the period -5e+02
+   1.1358   residual Y 3e-16 Z 2e-16  gain 1e+17  change of the period +2e+02
+   1.2466   residual Y 3e-16 Z 2e-16  gain 7e+16  change of the period -7e+01
+   1.2985   residual Y 3e-16 Z 2e-16  gain 6e+16  change of the period +5e+01
+   1.3000   residual Y 3e-16 Z 2e-16  gain 3e+16  change of the period -2e+01
+  blocks, 1/condition (bound 1e-10): 0: 3e-08, 1: 2e-08, 2: 4e-09, 3: 2e-11 -> 7e-10 with a shift of 8, 4: 6e-12 -> 3e-10 with a shift of 8, 5: 6e-10, 6: 1e-21 -> 1e-09 with a shift of 72
+layout 6x16+48 predicted change of the period 1.47e-06, sizes summed 7.15e+02
+   0.0000 | residual Y 3e-16 Z 1e-12  gain 3e+01  change of the period +5e-12
+   0.0014   residual Y 5e-15 Z 5e-13  gain 2e+02  change of the period +7e-12
+   0.0051   residual Y 2e-14 Z 4e-13  gain 7e+02  change of the period -9e-10
+   0.0080   residual Y 2e-14 Z 3e-13  gain 3e+02  change of the period +3e-10
+   0.0081 | residual Y 2e-14 Z 8e-14  gain 1e+03  change of the period +3e-10
+   0.0097   residual Y 5e-15 Z 8e-14  gain 3e+03  change of the period +4e-10
+   0.0156   residual Y 6e-15 Z 6e-14  gain 2e+04  change of the period +8e-10
+   0.0216   residual Y 7e-15 Z 5e-14  gain 1e+04  change of the period +1e-09
+   0.0223 | residual Y 1e-15 Z 2e-14  gain 6e+04  change of the period +3e-10
+   0.0239   residual Y 5e-16 Z 6e-15  gain 1e+05  change of the period +2e-10
+   0.0330   residual Y 6e-16 Z 5e-15  gain 3e+05  change of the period +3e-10
+   0.0445   residual Y 7e-16 Z 5e-15  gain 4e+05  change of the period +1e-09
+   0.0471 | residual Y 1e-15 Z 2e-15  gain 1e+06  change of the period +1e-08
+   0.0484   residual Y 7e-16 Z 5e-15  gain 2e+06  change of the period +3e-08
+   0.0618   residual Y 7e-16 Z 5e-15  gain 1e+07  change of the period -6e-08
+   0.0826   residual Y 7e-16 Z 4e-15  gain 6e+07  change of the period -1e-07
+   0.0906 | residual Y 1e-15 Z 9e-16  gain 1e+07  change of the period -2e-07
+   0.0912   residual Y 7e-16 Z 4e-15  gain 7e+07  change of the period +2e-07
+   0.1098   residual Y 6e-16 Z 3e-15  gain 4e+07  change of the period +5e-07
+   0.1460   residual Y 6e-16 Z 2e-15  gain 3e+07  change of the period +3e-07
+   0.1667 | residual Y 7e-16 Z 8e-16  gain 1e+08  change of the period +2e-07
+   0.1903   residual Y 6e-16 Z 2e-15  gain 8e+08  change of the period +8e-07
+   0.2507   residual Y 5e-16 Z 1e-15  gain 9e+07  change of the period -5e-07
+   0.2983   residual Y 5e-16 Z 1e-15  gain 2e+09  change of the period +6e-07
+   0.3000 | residual Y 5e-16 Z 6e-16  gain 3e+15  change of the period -7e+00
+   0.3077   residual Y 5e-16 Z 9e-16  gain 6e+15  change of the period -1e+01
+   0.3401   residual Y 5e-16 Z 8e-16  gain 5e+15  change of the period +1e+01
+   0.4011   residual Y 4e-16 Z 7e-16  gain 2e+15  change of the period -1e+01
+   0.4957   residual Y 4e-16 Z 5e-16  gain 1e+15  change of the period +1e+01
+   0.6275   residual Y 4e-16 Z 4e-16  gain 5e+15  change of the period -1e+01
+   0.7936   residual Y 4e-16 Z 3e-16  gain 1e+16  change of the period +2e+01
+   0.9784   residual Y 3e-16 Z 2e-16  gain 7e+14  change of the period +2e+01
+   1.1503   residual Y 3e-16 Z 2e-16  gain 1e+16  change of the period -2e+01
+   1.2682   residual Y 3e-16 Z 2e-16  gain 1e+16  change of the period +2e+01
+   1.3000   residual Y 3e-16 Z 2e-16  gain 5e+15  change of the period +8e+00
+exit 0
