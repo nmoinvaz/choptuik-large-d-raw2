@@ -1,0 +1,11 @@
+numpy 2.5.4 BLAS ('scipy-openblas', '0.3.34.106.0')
+FAIL complex128: the product's rounding is below the bound: (7.174632388867674e-07, 3.1941033002818793e-14)
+ok   complex128: the bound is within 1e5 of the rounding made: (3.1941033002818793e-14, 7.174632388867674e-07)
+FAIL complex64 (u 2^-24, bound x 2^29 of the 64-bit one): the product's rounding is below the bound: (286.54361899223295, 5.876973168269334e-13)
+ok   complex64 (u 2^-24, bound x 2^29 of the 64-bit one): the bound is within 1e5 of the rounding made: (5.876973168269334e-13, 286.54361899223295)
+ok   balls of relative radius 1e-9 around X and V: the product of members is within the bound of the midpoints' float product: (12.441188034331258, 200.8401893729157)
+FAIL planted complex64 sum of 1 and 299 half-ulp-and-more terms: the rounding is below the bound and the bound is within 20x of it: (5.7792656775745854e-05, 5.329222984131257e-15)
+{"J": 8, "M": 5, "M2": 11, "Lm": 40, "N1": 20, "J0": 45, "n": 54, "ncols": 66, "a_dag": 2261.3810651954377, "t_section": 7.0171589851379395, "bN_exact": 3292.584471416441, "bN_float_product": 3292.5844714164405, "err_actual": 2.478267144414136e-13, "bound_schur": 0.0, "bound_frob": 0.0, "bound_used": 2.222681589461977e-12, "t_exact": 0.036217689514160156, "t_float": 0.0013508796691894531, "abs_prod_norm": 0.0, "added": 2.222681589461977e-12, "added_over_bN": 6.750568159321358e-16}
+ok   small case: the float product's error against the exact product is below the bound: (2.478267144414136e-13, 2.222681589461977e-12)
+ok   small case: the certified b_N with the float product (norm of the float matrix + bound) is above the exact product's and within 1e-6 of it: (3292.5844714164427, 3292.584471416441)
+exit 1

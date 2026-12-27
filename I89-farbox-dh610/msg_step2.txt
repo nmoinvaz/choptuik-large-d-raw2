@@ -1,0 +1,8 @@
+step 2 table (dh610, 1 thread, tip e87523fa2 on wip/i89-far-box). Target 0.05 added to a and b_N, all rounding together.
+variant | time vs dense product | rounding added at D 100
+dense section product (step 1 bound) | 1.00 | 0.035 (matmul model, extrapolated)
+regrouped, one real gemm per power | +10 to +20% slower (2.1/2.4/2.65e1 vs 2.4/2.6/2.9e1 GFlop/s, 1 thread; same at 2 and 4) | no gain, dropped
+FFT, kernel transform in float64 | same speed as below | 2.7 (8.6 all-row weights): NO-GO
+FFT, kernel transform in balls rounded once (Lemma F) | 0.074 at 96 columns, D 100 fields, 288x600 grid: 1.33 s vs 17.98 s (-92.6%), measured; whole section at small case J24: +1.95% (grid and kernel transform dominate there) | 0.0118 a priori (extrapolated); 0.0081 from logged norms of a D 100 run of the sweep, 393 s (measured, J 11 powers, others by the largest per-column bound)
+Lemma F is conditional on Assumption T (Higham's FFT error bound for numpy's mixed-radix FFT; not verified in print, tested against an exact DFT: 2.4e-16 and 3.2e-16 measured against 9e-15 model). Mutations nobound, nopad, nokernel exit 1.
+Open: full-size whole-section time needs step 5 (dh610 free). Going on with steps 3 and 4.

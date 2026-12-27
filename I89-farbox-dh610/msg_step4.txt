@@ -1,0 +1,6 @@
+#89 step 4 done: the box closes (float64, D 147.5-152.5, 13 nodes). Branch wip/i89-far-box tip 409a133a3. far_box_close.py, section 4 of proof/A_far_box.md.
+Test: Lemma 2 in |x|_*=max(|x_B|, lambda|x_F|_w), arb 200 bits, inputs rounded up; reproduces D 100 join (margin 32.785 vs 32.798, Z .76351, lambda .8008). Planted worst-case majorant: margin <= its fixed-point factor on 7 constant sets.
+Defect R(e): node bound R0+(1+Z+C tau)tau, box lemma with 1/cos(pi d/2N) (EZ 1964, unverified) + ellipse tail; hypothesis H_g named (not proved), tail coefficients above float64 noise are extrapolated.
+Acceptance: K4 margin 0.012 (no); K5 21.3 (Z .8045, lambda 1.98, R 3.2e-15); K6 58.9; K7 40.0. Forecast 25 min, got 24 min on one process; K5 10-25, K6 40-90 met.
+Controls: --mutate=inverse0 rc 1 and center rc 1 (both by closes for K = [], failed test); nofactor rc 1 (planted lemma checks fail first). Planted mutations norm, nob, nod, noc, nofactor, nofz each rc 1.
+NOT done: light cone numbers (box sup of e|c|^2); R_NODE/R_REST at D 150 are the D 100 values (assumption); corner b_Q, D2, dH are node maxima in float64, not balls; held-out points. Step 5 waits for your word that dh610 is free.

@@ -1,0 +1,7 @@
+FAIL degree 11 at 13 nodes, the extremal polynomial T_11(s/x0): sup 2.0270 <= node maximum 1.0000 x 1.0000
+ok   1/(1.6 - s), N 13, d 8, ellipse 2.2: sup 1.66667 <= 1.66893
+FAIL random complex matrix polynomials of degree 8 at 13 nodes: worst sup / (node maximum x factor) 1.0535
+ok   planted defect: sup_s |X' F(x0(s); s)|_* = 2.8394e-14 <= the box's R 2.9060e-14 (d 12, rho 2.73, tau 1.579e-14, eps 2.90e-16)
+ok   planted defect: the node bound R0 + (1 + Z + C tau) tau = 2.8480e-14 >= the largest |X' F(x0(s_i); s_i)|_* at the nodes 2.3111e-14
+ok   planted defect: and the bound is not loose by more than 40: ratio 1.02
+the planted checks of the lemmas failed: exit 1

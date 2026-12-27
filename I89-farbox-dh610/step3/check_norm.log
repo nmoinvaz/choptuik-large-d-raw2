@@ -1,0 +1,6 @@
+FAIL Lemma C: Op at (e_max, omega_min, norm maxima) = 2.8732712367480056 bounds Op at 528 points (the box's corners and random ones) (483 exceed it, worst ratio 4.062)
+ok   D2 column: output at (e_max, omega_min, larger fields) >= output at 10 other (fields, e, omega) combinations of the box, entrywise (0 exceed it, worst excess 0.000e+00)
+ok   D2 column: with the same fields, output (e_max, omega_min) >= (mid) >= (e_min, omega_max) (min differences 5.308e-07, 5.081e-07)
+ok   D2 column: larger entries of the fields give larger output (min difference 1.450e-05)
+ok   stored float64 Op_sigma and D2 are nonincreasing in D over D [100.0, 115.0, 130.0, 150.0, 175.0] for 14 quantities (largest ratio of the D 100 value to the D 175 value 1.418, least 1.073)
+exit 1

@@ -1,0 +1,16 @@
+ok   G^2 of the code against the maximum over y of (sqrt(y^2 + 1/lambda^2) + sqrt(1 - y^2))^2 at 7 values of lambda: worst relative difference 1.09e-11
+ok   b 0.000 c 0.0 d 0.000: Z 0.0000 at lambda 21.400, margin 400.41; the worst map keeps its fixed point to 401.00 times the defects
+ok   b 2.000 c 0.4 d 0.100: Z 0.9566 at lambda 2.141, margin 6.21; the worst map keeps its fixed point to 22.68 times the defects
+ok   b 0.800 c 0.1 d 0.900: Z 0.9833 at lambda 0.833, margin 0.46; the worst map keeps its fixed point to 34.39 times the defects
+ok   b 0.596 c 0.1176 d 0.748: Z 0.8340 at lambda 0.732, margin 15.86; the worst map keeps its fixed point to 111.85 times the defects
+ok   b 0.581 c 0.0831 d 0.730: Z 0.7928 at lambda 0.754, margin 24.83; the worst map keeps its fixed point to 173.95 times the defects
+ok   b 0.581 c 0.08 d 0.726: Z 0.7868 at lambda 0.758, margin 4.47; the worst map keeps its fixed point to 35.08 times the defects
+ok   b 0.316 c 0.4 d 0.374: Z 0.6188 at lambda 0.612, margin 16.80; the worst map keeps its fixed point to 137.33 times the defects
+ok   the D 100 constants: margin 32.785 (the certificate's 32.798), Z 0.76351 (0.76345), lambda 0.8008 (0.8000)
+ok   degree 11 at 13 nodes, the extremal polynomial T_11(s/x0): sup 2.0270 <= node maximum 1.0000 x 4.1786
+ok   1/(1.6 - s), N 13, d 8, ellipse 2.2: sup 1.66667 <= 2.92945
+ok   random complex matrix polynomials of degree 8 at 13 nodes: worst sup / (node maximum x factor) 0.5984
+ok   planted defect: sup_s |X' F(x0(s); s)|_* = 2.8394e-14 <= the box's R 4.1754e-14 (d 9, rho 2.36, tau 1.579e-14, eps 2.43e-15)
+FAIL planted defect: the node bound R0 + (1 + Z + C tau) tau = 1.5851e-14 >= the largest |X' F(x0(s_i); s_i)|_* at the nodes 2.3111e-14
+ok   planted defect: and the bound is not loose by more than 40: ratio 1.47
+exit 1

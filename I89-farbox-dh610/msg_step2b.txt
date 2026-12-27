@@ -1,0 +1,6 @@
+#89 step 2b done: own FFT, no Assumption T. Branch wip/i89-far-box tip 58c02a7b2.
+Transform: mixed-radix, each stage one real matmul with twiddles from arb rounded once (not Stockham radix 2/4; P 288, Q 594, no padding to 2^a), 1/N folded into the kernel's transform. Lemma F2 in proof/A_far_box.md: stage error eta_r from Higham Lemma 3.1 and Thm 24.2 re-derived for my radix; underflow term 1e-300 and overflow assert; total eps 4.55e-14 at D 100. Higham 24.2 page gave HTTP 403: UNVERIFIED, stated so.
+Adds to a and b_N at D 100 (bar 0.05): own a priori 0.0312 (extrapolated); own from logged norms 0.0206 (11-column piece, 862 s, forecast 1050); numpy transform kept: 0.0118 extrapolated, 0.0081 from logged norms.
+Time, 96 columns one thread: own 4.40 s (8.17 s first call) against dense 14.35 s (-69.3%); own vs numpy transform differ 2.9e-14.
+Checks: own transform vs exact DFT at 4 sizes up to 288x600, rel 2-norm err 2.2e-16..3.4e-16 vs own_eps 4.55e-14. Mutations: base 0; twist (one twiddle off by 1e-12) 1, caught by the exact-DFT comparison; nobound 1, nopad 1, nokernel 1.
+Go: yes, if you accept Higham as cited. Section 3 and 4 follow.

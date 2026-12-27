@@ -1,0 +1,22 @@
+numpy 2.5.4 BLAS ('scipy-openblas', '0.3.34.106.0')
+FAIL complex128: the product's rounding is below the bound: (7.174632388867674e-07, 2.343590332442861e-12)
+ok   complex128: the bound is within 1e5 of the rounding made: (2.343590332442861e-12, 7.174632388867674e-07)
+FAIL complex64 (u 2^-24, bound x 2^29 of the 64-bit one): the product's rounding is below the bound: (286.54361899223295, 0.013493950617782892)
+ok   complex64 (u 2^-24, bound x 2^29 of the 64-bit one): the bound is within 1e5 of the rounding made: (0.013493950617782892, 286.54361899223295)
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/wip-i89-far-box/solver/inner_conv/far_box_bn.py", line 158, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/wip-i89-far-box/solver/inner_conv/far_box_bn.py", line 153, in main
+    if cmd == "check": return check()
+                              ~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/wip-i89-far-box/solver/inner_conv/far_box_bn.py", line 120, in check
+    midp, _, _ = fb.exact_matmul(Xp, Vp); G, bd, _ = product_float(X, V, one, onec, fb.U, complex, mut if mut in ("nobound", "modulus", "single", "noradius") else None, rX, rV)
+                                                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/wip-i89-far-box/solver/inner_conv/far_box_bn.py", line 72, in product_float
+    Bw = product_bound(X, V, u, mutate, rX, rV) * wB[:, None] / wc[None, :]; Gw = G * wB[:, None] / wc[None, :]
+         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/wip-i89-far-box/solver/inner_conv/far_box_bn.py", line 58, in product_bound
+    if mutate != "noradius": out = out + rX @ (B + rV) + A @ rV
+                                               ~~^~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'

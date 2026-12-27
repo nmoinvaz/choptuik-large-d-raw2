@@ -1,0 +1,4 @@
+#89 step 3 done (section 3 of proof/A_far_box.md, far_box_once.py, tip 58c02a7b2).
+Op of Lemma C and D2 are monotone (nondecreasing in e, e1 and the norms/entries; nonincreasing in omega): one computation at the corner (e=1/98, omega=3.60, box-sup fields) bounds the whole box. Hypotheses H1 (corner fields) and H2 named; D2 needs F_sup (entrywise sup of the fields over the box) from section 4's nodes first. Not one computation: the x1.2 enclosure and the centre constants (per node, 13 nodes in the acceptance).
+Checks: Op at corner >= Op at 2x2x32 corners and 400 random points; D2 column monotone in fields, e, omega; stored Op/D2 fall with D (D100/D175 ratio 1.073 to 1.418, numerical evidence). Mutations e, omega, norm, fields, tables, d2flip each exit 1; base 0.
+D2 costs 2937 s once instead of per node.

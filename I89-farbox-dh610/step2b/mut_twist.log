@@ -1,0 +1,16 @@
+numpy 2.5.4 mutate twist
+ok   small case: the FFT section's difference to the matmul section (weighted Frobenius, both signs) is below the bound: (5.873609982304861e-12, 4.052362508935137e-11, 'P 44 Q 240 pieces 2 m_it 8 2.9 s')
+ok   small case: the bound is within 1e5 of the observed difference: 6.899270671943647
+FAIL own transform 36 x 40, radices (6, 6) (4, 10): relative 2-norm error against an exact DFT (forward, inverse) is below own_eps: (np.float64(2.217330020065298e-13), np.float64(2.2116131309391034e-13), np.float64(2.442490654175359e-14))
+FAIL own transform 32 x 36, radices (4, 8) (6, 6): relative 2-norm error against an exact DFT (forward, inverse) is below own_eps: (np.float64(2.379428889703605e-13), np.float64(2.615599962686013e-13), np.float64(2.1538326677728154e-14))
+FAIL own transform 30 x 30, radices (30,) (5, 6): relative 2-norm error against an exact DFT (forward, inverse) is below own_eps: (np.float64(2.0501202763361929e-13), np.float64(1.8710232860924908e-13), np.float64(6.195044477408424e-14))
+FAIL own transform 288 x 600, radices (8, 6, 6) (10, 10, 6): relative 2-norm error against an exact DFT (forward, inverse) is below own_eps: (np.float64(2.28062847996872e-13), np.float64(2.29450141059312e-13), np.float64(4.5519144009631917e-14))
+FAIL own and numpy's transforms of 288 x 600 agree within the sum of the two bounds: (np.float64(2.280842245665932e-13), np.float64(4.5519144009631917e-14), np.float64(1.6151550179572492e-14))
+ok   numpy's 2-D transform of 32 x 36 against an exact DFT: relative 2-norm error is below eps: (np.float64(2.308828883554393e-16), np.float64(9.350897472384026e-15))
+ok   numpy's 2-D transform of 288 x 600 against an exact DFT: relative 2-norm error is below eps: (np.float64(3.1551404733486093e-16), np.float64(1.6151550179572492e-14))
+ok   small case in complex64: the difference to the complex128 matmul section is below the bound: (1.6904762076555992e-06, 0.00908755910778335)
+ok   small case in complex64: the bound is within 1e5 of the observed difference: 5375.739135888956
+ok   complex64 kernel transforms: the stored ones are within d of numpy's double transforms (1e-12 of the largest entry allowed for numpy's own error): (1.9135572092354907e-06, 1.915470764996485e-06)
+ok   complex64 kernel transforms: d is within 4 of the observed distance: 1.0009999992431682
+{"err": 5.873609982304861e-12, "bound": 4.052362508935137e-11, "err32": 1.6904762076555992e-06, "bound32": 0.00908755910778335, "kernel_dev": 1.9135572092354907e-06, "kernel_d": 1.915470764996485e-06}
+FAILED: ['own transform 36 x 40, radices (6, 6) (4, 10): relative 2-norm error against an exact DFT (forward, inverse) is below own_eps', 'own transform 32 x 36, radices (4, 8) (6, 6): relative 2-norm error against an exact DFT (forward, inverse) is below own_eps', 'own transform 30 x 30, radices (30,) (5, 6): relative 2-norm error against an exact DFT (forward, inverse) is below own_eps', 'own transform 288 x 600, radices (8, 6, 6) (10, 10, 6): relative 2-norm error against an exact DFT (forward, inverse) is below own_eps', "own and numpy's transforms of 288 x 600 agree within the sum of the two bounds"]

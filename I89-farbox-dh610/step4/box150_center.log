@@ -1,0 +1,21 @@
+ok   degree 11 at 13 nodes, the extremal polynomial T_11(s/x0): sup 2.0270 <= node maximum 1.0000 x 4.1786
+ok   1/(1.6 - s), N 13, d 8, ellipse 2.2: sup 1.66667 <= 2.92945
+ok   random complex matrix polynomials of degree 8 at 13 nodes: worst sup / (node maximum x factor) 0.5984
+ok   planted defect: sup_s |X' F(x0(s); s)|_* = 2.8394e-14 <= the box's R 7.5045e-14 (d 9, rho 2.36, tau 1.579e-14, eps 4.37e-15)
+ok   planted defect: the node bound R0 + (1 + Z + C tau) tau = 2.8480e-14 >= the largest |X' F(x0(s_i); s_i)|_* at the nodes 2.3111e-14
+ok   planted defect: and the bound is not loose by more than 40: ratio 2.64
+node 0 e 0.006645351 D 152.4811 |R| 8.1e-16 32 s
+node 1 e 0.006651937 D 152.3321 |R| 4.7e-16 32 s
+node 2 e 0.006664728 D 152.0436 |R| 7.0e-16 22 s
+node 3 e 0.006682979 D 151.6339 |R| 6.6e-16 22 s
+node 4 e 0.006705629 D 151.1284 |R| 6.6e-16 22 s
+node 5 e 0.006731363 D 150.5583 |R| 1.5e-15 21 s
+node 6 e 0.006758685 D 149.9578 |R| 1.5e-15 21 s
+node 7 e 0.006786007 D 149.3621 |R| 7.1e-16 21 s
+node 8 e 0.006811741 D 148.8053 |R| 9.6e-16 21 s
+node 9 e 0.006834392 D 148.3188 |R| 1.3e-15 21 s
+node 10 e 0.006852643 D 147.9291 |R| 7.2e-16 21 s
+node 11 e 0.006865433 D 147.6572 |R| 8.0e-16 21 s
+node 12 e 0.006872020 D 147.5176 |R| 5.8e-16 21 s
+{"variant": "base", "K": 5, "Kc": 1, "a": 0.011147119915199238, "adag": 20050786.26258561, "bN": 0.46052674838216295, "bQ": 1.4982388557306041, "c": 0.06906728235422178, "dN": 0.40016104417228027, "d2": 0.094, "dH": 0.5265091498727672, "kz2": 5522.542560931412, "closes": false, "test": {"lam": 1.9768874298803196, "Z": 0.8045028717344784, "C": 278130472660.2826, "R": 3244512.6027408056, "radius": 33192432.354649764, "margin": 2.117642915024707e-20, "ok": false}, "defect": {"d": 2, "rho": 33.13832287298497, "tau": 0.003362298602346458, "R0": 7.383317820908903e-16, "M": 3043975.494482639, "eps": 2924.254148939942, "cs": 0.9709417932116651, "B": 51602337.951805726}}
+closes for K = [] exit 1
