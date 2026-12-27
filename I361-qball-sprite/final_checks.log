@@ -1,0 +1,22 @@
+$ q_ball.py check --n=60
+  exit 0: PASS: 60 instances, 0 with a bound violated (0 by the sampled rise, the others by nk_point's own bound exceeding the lemma's); largest sampled rise 3.556e+02; the sampled rise reaches 0.365 of the lemma's at most
+$ q_ball.py check --n=60 --mutate=noadd
+  exit 1: FAIL: 60 instances, 56 with a bound violated (20 by the sampled rise, the others by nk_point's own bound exceeding the lemma's); largest sampled rise 3.556e+02; the sampled rise reaches 11.655 of the lemma's at most
+$ q_ball.py check --n=60 --mutate=zw
+  exit 1: FAIL: 60 instances, 56 with a bound violated (12 by the sampled rise, the others by nk_point's own bound exceeding the lemma's); largest sampled rise 3.556e+02; the sampled rise reaches 8.879 of the lemma's at most
+$ q_ball.py check --n=60 --mutate=eps10
+  exit 1: FAIL: 60 instances, 57 with a bound violated (49 by the sampled rise, the others by nk_point's own bound exceeding the lemma's); largest sampled rise 6.473e+10; the sampled rise reaches 4073108.240 of the lemma's at most
+$ q_ball.py stored ~/outqball/keep data/q_ball_stored.csv
+  exit 0: PASS: 111 nodes, the lemma's bound at eps 1e-2 is at most 1.000953437, 1.02 allowed; theta at most 0.1500, the bound holds up to eps 0.2084
+$ q_ball.py stored ~/outqball/keep /tmp/q_ball_stored_mut.csv --mutate=eps100
+  exit 1: FAIL: 111 nodes, the lemma's bound at eps 1e-2 is at most 1.098599088, 1.02 allowed; theta at most 0.1500, the bound holds up to eps 0.2084
+$ q_ball.py centers ~/outqball/centers data/q_ball_centers.csv
+  exit 0: PASS the bound on the distance of the two runs' centers over the whole box is below 7e-17 (the review's figure)
+$ q_ball.py centers ~/outqball/centers /tmp/q_ball_centers_mut.csv --mutate=scale
+  exit 1: FAIL the bound on the distance of the two runs' centers over the whole box is below 7e-17 (the review's figure)
+$ q_ball.py model ~/outqball/centers/box1.poly.json 0 1/2000 25 0 ~/outqball/keep/box1_0.json
+  exit 0: defect of E 3.0690392301016278e-18 e 0.0004995066821575165 w 3.8101523726367272
+$ q_ball.py rows ~/outqball/centers data/q_ball_rows.csv 1,1p,2p,3 --procs=3 --sigma_max=0.25
+  exit 0: PASS: 276 points; the lemma's bound is at most 1.000000000 at the nodes' own frame (eps 1e-9) and 1.000952199 at the weights (eps 1e-2), 1.02 allowed
+$ q_ball.py rows ~/outqball/centers /tmp/q_ball_rows_mut.csv 2p --procs=3 --sigma_max=0.25 --mutate=eps100
+  exit 1: FAIL: 51 points; the lemma's bound is at most 1.000000009 at the nodes' own frame (eps 1e-9) and 1.097166798 at the weights (eps 1e-2), 1.02 allowed
