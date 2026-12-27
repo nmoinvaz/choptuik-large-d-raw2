@@ -1,0 +1,18 @@
+## mode_vector.py eqs -> exit 0 (6 s): PASS
+## mode_vector.py eqs --mutate=angular -> exit 1 (6 s): 9 FAILED
+## mode_vector.py eqs --only=2,4 --mutate=coord -> exit 1 (2 s): 3 FAILED
+## mode_vector.py flat -> exit 0 (1 s): PASS
+## mode_vector.py flat --mutate=angular -> exit 1 (1 s): 4 FAILED
+## mode_vector.py flat --mutate=parity -> exit 1 (0 s): 4 FAILED
+## mode_vector.py shift outnonsph/states/first_inf.npz -> exit 0 (33 s):   [ok] l = 0: (chi', Q') = (Q, 2 chi_u) of a tensor eigenvector with Re lam > -0.5 is a vector eigenvector with lam + 1 (the eigenvectors of the field mode, harmonics +-1): largest residual 2.2e-05
+## mode_vector.py shift outnonsph/states/first_inf.npz --mutate=angular -> exit 1 (32 s):   [FAIL] l = 0: (chi', Q') = (Q, 2 chi_u) of a tensor eigenvector with Re lam > -0.5 is a vector eigenvector with lam + 1 (the eigenvectors of the field mode, harmonics +-1): largest residual 1.0e+00
+## mode_vector.py shift outnonsph/states/second_inf.npz --tol=1e-4 --tolt=1e-3 --tolm=2e-2 -> exit 0 (54 s):   [ok] l = 0: (chi', Q') = (Q, 2 chi_u) of a tensor eigenvector with Re lam > -0.5 is a vector eigenvector with lam + 1 (the eigenvectors of the field mode, harmonics +-1): largest residual 1.1e-02
+## mode_vector.py resid 2 200 --lam=-1 --parity=odd --states=outnonsph/states -> exit 0 (5 s): [    5 s] first D 200 l 2 odd: eigenvalue -1.010005985-0.000000000j; |R_T1| / (size of its terms) at 4 points of the disc, at most 8.5e-11
+## mode_vector.py resid 10 200 --lam=-9 --parity=odd --states=outnonsph/states -> exit 0 (5 s): [    5 s] first D 200 l 10 odd: eigenvalue -10.554686063+0.000000001j; |R_T1| / (size of its terms) at 4 points of the disc, at most 1.8e-11
+## mode_vector.py resid 3 1114 --lam=-2 --parity=odd --states=outnonsph/states -> exit 0 (5 s): [    5 s] first D 1114 l 3 odd: eigenvalue -2.002699665-0.000000000j; |R_T1| / (size of its terms) at 4 points of the disc, at most 1.8e-12
+## mode_vector.py resid 2 200 --lam=-1 --parity=odd --states=outnonsph/states --mutate=angular -> exit 1 (6 s): [    5 s] first D 200 l 2 odd: eigenvalue -1.010005985-0.000000000j; |R_T1| / (size of its terms) at 4 points of the disc, at most 2.5e-03
+## mode_vector.py count 2 inf --a=-1.5 --parity=even --states=outnonsph/states -> exit 0 (14 s): [   14 s] first D inf l 2 even: winding of det(1 - K) on Re lam -1.5 .. 8.0, Im -3.299 .. 4.346: +1.0000; eigenvalues of the block in it: 1, poles of K in it: 0
+## mode_vector.py count 2 inf --a=-0.5 --parity=even --states=outnonsph/states -> exit 0 (13 s): [   13 s] first D inf l 2 even: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -3.299 .. 4.346: +0.0000; eigenvalues of the block in it: 0, poles of K in it: 0
+## mode_vector.py count 2 200 --a=-1.5 --parity=both --states=outnonsph/states -> exit 0 (31 s): [   31 s] first D 200 l 2 odd: winding of det(1 - K) on Re lam -1.5 .. 8.0, Im -3.199 .. 4.215: +1.0000; eigenvalues of the block in it: 1, poles of K in it: 0
+## mode_vector.py count 2 200 --a=-0.5 --parity=both --states=outnonsph/states -> exit 0 (30 s): [   30 s] first D 200 l 2 odd: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -3.199 .. 4.215: -0.0000; eigenvalues of the block in it: 0, poles of K in it: 0
+## mode_vector.py count 2 inf --a=-0.5 --want=1 --parity=even --states=outnonsph/states -> exit 1 (14 s): [   13 s] first D inf l 2 even: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -3.299 .. 4.346: +0.0000; eigenvalues of the block in it: 0, poles of K in it: 0  FAIL

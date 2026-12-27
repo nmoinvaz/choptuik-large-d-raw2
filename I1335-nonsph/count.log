@@ -1,0 +1,10 @@
+count 2 200 --a=-1.5 --parity=both exit 0
+[   14 s] first D 200 l 2 even: winding of det(1 - K) on Re lam -1.5 .. 8.0, Im -3.199 .. 4.215: +1.0000; eigenvalues of the block in it: 1, poles of K in it: 0
+[   31 s] first D 200 l 2 odd: winding of det(1 - K) on Re lam -1.5 .. 8.0, Im -3.199 .. 4.215: +1.0000; eigenvalues of the block in it: 1, poles of K in it: 0
+count 2 200 --a=-0.5 --parity=both exit 0
+[   13 s] first D 200 l 2 even: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -3.199 .. 4.215: -0.0000; eigenvalues of the block in it: 0, poles of K in it: 0
+[   29 s] first D 200 l 2 odd: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -3.199 .. 4.215: -0.0000; eigenvalues of the block in it: 0, poles of K in it: 0
+count 2 inf --a=-0.5 --want=1 --parity=even exit 1
+[   13 s] first D inf l 2 even: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -3.299 .. 4.346: +0.0000; eigenvalues of the block in it: 0, poles of K in it: 0  FAIL
+count 0 inf --a=-0.1 --parity=even exit 0
+[   13 s] first D inf l 0 even: winding of det(1 - K) on Re lam -0.1 .. 8.0, Im -3.299 .. 4.346: +2.0000; eigenvalues of the block in it: 3, poles of K in it: 1

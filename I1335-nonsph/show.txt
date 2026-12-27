@@ -1,0 +1,54 @@
+q = n - 1, L = l (l + n - 1), n = D - 2; traceless: H0 = H2 + (q - 1) K  [q*K(t, r) - H0(t, r) + H2(t, r) - K(t, r) = 0]
+
+E_t,th = 0  (coefficient of Y')
+    + [(r*a*Derivative(al, r) - r*al*Derivative(a, r) + (q - 1)*a*al)/(2*r*a**3*al)] * H1
+    + [-Derivative(a, t)/a] * H2
+    + [(1 - q)*Derivative(a, t)/(2*a)] * K
+    + [-kappa*Derivative(ph0, t)] * chi
+    + [1/(2*a**2)] * Derivative(H1, r)
+    + [-1/2] * Derivative(H2, t)
+    + [-q/2] * Derivative(K, t)
+
+E_r,th = 0  (coefficient of Y')
+    + [(a*Derivative(al, t) - al*Derivative(a, t))/(2*a*al**3)] * H1
+    + [q/(2*r) + Derivative(al, r)/al - 1/(2*r)] * H2
+    + [(r*(q - 1)*Derivative(al, r) + (1 - q)*al)/(2*r*al)] * K
+    + [-kappa*Derivative(ph0, r)] * chi
+    + [-1/(2*al**2)] * Derivative(H1, t)
+    + [1/2] * Derivative(H2, r)
+    + [-1/2] * Derivative(K, r)
+
+E_t,r = 0  (coefficient of Y)
+    + [L/(2*r**2) - q*Derivative(al, r)/(r*a**2*al) + Derivative(a, (t, 2))/(a*al**2) - Derivative(a, t)*Derivative(al, t)/(a*al**3) - Derivative(al, (r, 2))/(a**2*al) + Derivative(a, r)*Derivative(al, r)/(a**3*al) - Derivative(al, r)/(r*a**2*al)] * H1
+    + [(q + 1)/(2*r)] * Derivative(H2, t)
+    + [(q + 1)*Derivative(a, t)/(2*a)] * Derivative(K, r)
+    + [(q + 1)*(r*Derivative(al, r) - al)/(2*r*al)] * Derivative(K, t)
+    + [-kappa*Derivative(ph0, t)] * Derivative(chi, r)
+    + [-kappa*Derivative(ph0, r)] * Derivative(chi, t)
+    + [-q/2 - 1/2] * Derivative(K, r, t)
+
+G_tt - kappa T_tt = 0  (Hamiltonian constraint, coefficient of Y)
+    + [(L*a**3*al**3/2 + q*(q + 1)*a*al**3/2 + r**2*a**2*al*Derivative(a, (t, 2)) - r**2*a**2*Derivative(a, t)*Derivative(al, t) - r**2*a*al**2*Derivative(al, (r, 2)) + r**2*al**2*Derivative(a, r)*Derivative(al, r) - r*(q + 1)*a*al**2*Derivative(al, r)/2 - r*(q + 1)*al**3*Derivative(a, r)/2)/(r**2*a**3*al)] * H2
+    + [(L*q*a**3*al**3 - q*r*(q + 1)*a*al**2*Derivative(al, r) - q*(q + 1)*a*al**3 + r**2*(1 - q)*a**2*Derivative(a, t)*Derivative(al, t) + r**2*(1 - q)*a*al**2*Derivative(al, (r, 2)) + r**2*(q - 1)*a**2*al*Derivative(a, (t, 2)) + r**2*(q - 1)*al**2*Derivative(a, r)*Derivative(al, r) + r*(q + 1)*al**3*Derivative(a, r))/(2*r**2*a**3*al)] * K
+    + [(q + 1)*al**2/(2*r*a**2)] * Derivative(H2, r)
+    + [(r*(q + 1)*Derivative(a, r) - (q**2 + 3*q + 2)*a)*al**2/(2*r*a**3)] * Derivative(K, r)
+    + [(q + 1)*Derivative(a, t)/(2*a)] * Derivative(K, t)
+    + [-kappa*al**2*Derivative(ph0, r)/a**2] * Derivative(chi, r)
+    + [-kappa*Derivative(ph0, t)] * Derivative(chi, t)
+    + [(-q - 1)*al**2/(2*a**2)] * Derivative(K, (r, 2))
+
+box phi = 0  (coefficient of Y; delta of the wave operator)
+    + [(-r*(Derivative(a, r)*Derivative(ph0, t) + Derivative(a, t)*Derivative(ph0, r))*al - r*(Derivative(al, r)*Derivative(ph0, t) + Derivative(al, t)*Derivative(ph0, r))*a + 2*r*a*al*Derivative(ph0, r, t) + (q + 1)*a*al*Derivative(ph0, t))/(r*a**3*al**3)] * H1
+    + [-q*Derivative(ph0, r)/(r*a**2) - Derivative(ph0, (t, 2))/al**2 + Derivative(al, t)*Derivative(ph0, t)/al**3 - Derivative(a, t)*Derivative(ph0, t)/(a*al**2) - Derivative(ph0, (r, 2))/a**2 - Derivative(al, r)*Derivative(ph0, r)/(a**2*al) + Derivative(a, r)*Derivative(ph0, r)/a**3 - Derivative(ph0, r)/(r*a**2)] * H2
+    + [((1 - q)*a*al*Derivative(ph0, (t, 2)) + (1 - q)*al*Derivative(a, t)*Derivative(ph0, t) + (q - 1)*a*Derivative(al, t)*Derivative(ph0, t))/(a*al**3)] * K
+    + [-L/r**2] * chi
+    + [Derivative(ph0, t)/(a**2*al**2)] * Derivative(H1, r)
+    + [Derivative(ph0, r)/(a**2*al**2)] * Derivative(H1, t)
+    + [-Derivative(ph0, r)/a**2] * Derivative(H2, r)
+    + [-Derivative(ph0, t)/al**2] * Derivative(H2, t)
+    + [Derivative(ph0, r)/a**2] * Derivative(K, r)
+    + [-q*Derivative(ph0, t)/al**2] * Derivative(K, t)
+    + [(r*a*Derivative(al, r) - r*al*Derivative(a, r) + (q + 1)*a*al)/(r*a**3*al)] * Derivative(chi, r)
+    + [Derivative(al, t)/al**3 - Derivative(a, t)/(a*al**2)] * Derivative(chi, t)
+    + [a**(-2)] * Derivative(chi, (r, 2))
+    + [-1/al**2] * Derivative(chi, (t, 2))

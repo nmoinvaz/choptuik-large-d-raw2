@@ -1,0 +1,7 @@
+## scalar_modes_eqs.py constraints -> exit 0 (5 s): PASS
+## scalar_modes_eqs.py selfsim -> exit 0 (7 s): 
+## scalar_modes_eqs.py selfsim --mutate=coord -> exit 1 (7 s): 
+## scalar_modes_eqs.py translation -> exit 0 (19 s): PASS
+## scalar_modes_eqs.py translation --mutate=coupling -> exit 1 (19 s): 1 FAILED
+## scalar_modes_eqs.py translation --mutate=gauge -> exit 1 (16 s): 5 FAILED
+## scalar_modes_eqs.py show -> exit 0 (6 s): 
