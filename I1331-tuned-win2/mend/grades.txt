@@ -1,0 +1,36 @@
+old.npz
+        t    floor X, Pt 32 in from end  2m/r end    end r
+    0.550  1.5e-06    4.20e-05       32  5.41e-03  0.08745 FAIL
+    0.590  1.5e-06    7.64e-02       32  2.33e-01  0.02250 FAIL
+    0.597  3.0e-06   not reached
+    0.602  8.5e-06   not reached
+    0.606  3.6e-05   not reached
+A110.npz
+        t    floor X, Pt 32 in from end  2m/r end    end r
+    0.550  1.5e-06    1.59e-05      453  1.63e-05  0.05712 FAIL
+    0.590  1.5e-06    3.39e-04       81  6.75e-04  0.00247 FAIL
+    0.597  3.0e-06   not reached
+    0.602  8.5e-06   not reached
+    0.606  3.6e-05   not reached
+A125.npz
+        t    floor X, Pt 32 in from end  2m/r end    end r
+    0.550  1.5e-06    2.71e-05       64  2.40e-04  0.00782 FAIL
+    0.590  1.5e-06   not reached
+    0.597  3.0e-06   not reached
+    0.602  8.5e-06   not reached
+    0.606  3.6e-05   not reached
+B.npz
+        t    floor X, Pt 32 in from end  2m/r end    end r
+    0.550  1.5e-06    7.92e-06      668  1.50e-04  0.08745 PASS
+    0.590  1.5e-06    1.63e-04      684  4.45e-04  0.02246 FAIL
+    0.597  3.0e-06    8.63e-04      628  7.62e-03  0.01019 FAIL
+    0.602  8.5e-06    9.34e-03       32  2.32e-01  0.00439 FAIL
+    0.606  3.6e-05   not reached
+C.npz
+        t    floor X, Pt 32 in from end  2m/r end    end r
+    0.550  1.5e-06    1.02e-05      668  1.66e-06  0.08745 PASS
+    0.590  1.5e-06    2.13e-04      684  1.97e-04  0.02246 FAIL
+    0.597  3.0e-06    1.14e-03      628  2.69e-04  0.01019 FAIL
+    0.602  8.5e-06    4.70e-03      284  7.76e-03  0.00439 FAIL
+    0.606  3.6e-05   not reached
+23 times missed

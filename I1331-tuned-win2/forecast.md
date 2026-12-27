@@ -22,7 +22,7 @@
 - F3: the same run at 4096 cells traps at the same t to 0.01 (physics, not truncation), about 8 min. The second
   cut (1.15-1.35) also traps, at t = 0.45 +- 0.05, r = 0.79, about 3 min at 2048.
 
-## F4. t5's plan: drop the cells outside the ingoing ray from x = 1.02 (written 2026-12-26 10:49 UTC, before the code)
+## F4. the coordinator's plan: drop the cells outside the ingoing ray from x = 1.02 (written 2026-12-26 10:49 UTC, before the code)
 Margin: 8 cells kept beyond the last cell inside the ray (4 stages of a step, each reaching 2 cells).
 - Cells: the ray reaches x about 1.07 at one echo, so about 0.13 N cells are left: 265 at N = 2048, 530 at 4096.
   One echo needs NO regridding at 1%: I forecast a relative distance of about 1e-3 (2048) and 3e-4 (4096) after
@@ -45,7 +45,7 @@ Compiled code: 1.7 us per point-step on one thread; numba compiles 30 s per proc
   of the cells buys about 1.1 sample times (a factor 4 against 3.6 per Delta/16). One full echo (k = 16) is NOT
   reached at 1.02. Risk 1 in 3 that the extrapolation itself is unstable and ends the run earlier.
 
-## F6b. t5 (11:13): only 2048 and 4096 at ray 1.02 with extrapolated end, then stop
+## F6b. the coordinator (11:13): only 2048 and 4096 at ray 1.02 with extrapolated end, then stop
 F6 stands: trap near k = 11 (2048) and 12 (4096). Is the junk smooth? I forecast it is at the cell scale near the
 ray (second difference of the error comparable to the error), and smooth below x = 1.
 
@@ -56,7 +56,7 @@ ray (second difference of the error comparable to the error), and smooth below x
 - F6 (extrapolated end): 2048 traps at k = 10-11 (t = 0.644 against 0.608 before): right. "Junk at the cell scale"
   (F6b): WRONG, it is smooth (cell-scale part below 1e-4 of the error, no sign changes), growing into x = 1..ray.
 
-## F7. t5 step 1, ray from x = 0.847 ending at tau0 + 9/8 Delta (written 2026-12-26 11:17 UTC, before the runs)
+## F7. the coordinator step 1, ray from x = 0.847 ending at tau0 + 9/8 Delta (written 2026-12-26 11:17 UTC, before the runs)
 - No trap. Time: 2048 1 min, 4096 2 min, 8192 5 min, one thread each.
 - Relative distance inside the ray at k = 4, 8, 12, 16 at 4096: 4e-6, 3e-4, 5e-4, 1e-3 (within a factor 5);
   4 times that at 2048, a quarter at 8192. Order 2.0 +- 0.2 at all four.
@@ -65,7 +65,7 @@ ray (second difference of the error comparable to the error), and smooth below x
 
 ## My number for step 3 (written before seeing the second agent's)
 The state is solution 1 (Delta = 2.111140), whose one growing mode has lambda = 1/gamma = 2.1108: factor 86.16 per
-echo. t5's 2.33-2.72 and 218-538 are solution 2's (Delta 2.3133). I expect 2.11 +- 0.02 here.
+echo. the coordinator's 2.33-2.72 and 218-538 are solution 2's (Delta 2.3133). I expect 2.11 +- 0.02 here.
 
 ## F8. Two diagnostics on the end error, 2048, to k = 8 (written 2026-12-26 11:30 UTC; not part of the control)
 - margin 64 instead of 8: the layer moves out with the end; x <= ray at k = 4 falls from 4e-3 (max near the ray) to
@@ -141,7 +141,7 @@ before) exists on 4096 too; I_3 only on 8192. Lobe 1 to 2 is not a rate: the sta
 End from x = 1.15 to the centre at tau0 + 30 Delta/16 (speed 1.161, x = 1.073 at k = 8), data window 1.2 to 1.4. Shape
 fitted on x <= 1.05 and faded out over 1.02 to 1.05. One pass: control and control + E shape to k = 8, replayed.
 growth = -sign(<next, previous>) |next| / |previous| (rms of (p, m), x <= 1, symmetry directions out), mode -9.2822.
-Bars, t5's: B1 last pass within 1 % of -9.2822 from both starts (shape guess, bump); B2 their last shapes within 1 %
+Bars, the coordinator's: B1 last pass within 1 % of -9.2822 from both starts (shape guess, bump); B2 their last shapes within 1 %
 rms; B3 4096 and 8192 cells within 1 % (growth and shape); B4 E = 1e-6 and 1e-7 within 1 %. "Settles" = the pass from
 which growth stays within 1 %.
 Mine: from the shape guess it settles at pass 3 to 5 (70 %); from the bump at pass 6 to 9 (50 %), since the bump holds
@@ -342,3 +342,11 @@ Labels and bar as in the note (one change of label over bracket and scan). h = 1
 scan 17 values of p from -0.008 to 0.008, then bisect from the first pair of neighbours, counted from -0.008, whose labels
 differ. Forecast unchanged: first full echo within 2 % of 2.902559, then two full echoes within 1 % of 2.389189 with the
 distance to solution 1 under 0.02; a threshold.
+- 04:20 UTC. C_512 rerun (margin filled, x0 = 1.00, K = 512). Time: 15 min. Result: t_end near 0.589, so bar 3 fails against 0.6056 at K = 1024.
+- 04:32 UTC. Solution 1 control at step .15 (K = 512). Time: 35 min. Result: threshold, p* within 1e-5 of -0.0090614.
+- 05:00 UTC. Scored: control at step .15 took 27 min (said 35): threshold, p* = -0.00906893440878, 7.5e-6 from step .3. As forecast. C_512: unfinished at 04:32, stopped.
+- 05:00 UTC. Solution 2 at step .15 (103 p and the bisection to 1e-8). Time: 35 min. Result: not a threshold, s near 4.1e-4 on both sides, the change within 1e-5 of the old p*.
+- 05:18 UTC. 13 more runs on the dispersing side (step .15). Time: 10 min. Result: all disperse, s falls towards p* to about 2e-4 and does not reach the 1.9e-5 of the other side; 2m/r there stays under 0.2.
+- 05:21 UTC. Scored: 13 more runs took 2 min (said 10): all disperse, 2m/r .077 to .18, s falls to 1.9e-4; the rule then reads threshold (13.5 on this side). Mostly as forecast, but the 13.5-fold fall was not expected.
+- 05:21 UTC. Deeper bisection at step .15 to 1e-12. Time: 40 min. Result: two or more echoes within 1 % of 2.389189 with distance to solution 1 under 0.02 in the bh run next to p*.
+- 05:46 UTC. Scored: deeper bisection took 25 min (said 40): p* = 0.000187492966, periods 2.379, 2.391, 2.389 with distance to solution 1 at most 0.001. As forecast.

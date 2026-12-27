@@ -1,0 +1,41 @@
+  p 0.00018749797183641994: no deep collapse dispersed, t 0.609961, 9 zeros, deep 2m/r 0.0771
+  p 0.00018750397183641993: no deep collapse dispersed, t 0.610001, 9 zeros, deep 2m/r 0.0771
+  p 0.00018750797183641994: no deep collapse dispersed, t 0.610017, 8 zeros, deep 2m/r 0.0771
+  p 0.00018751197183641995: no deep collapse dispersed, t 0.610030, 8 zeros, deep 2m/r 0.0771
+  p 0.00018751597183641993: no deep collapse dispersed, t 0.610041, 8 zeros, deep 2m/r 0.0771
+  p 0.00018751997183641994: no deep collapse dispersed, t 0.610051, 8 zeros, deep 2m/r 0.0771
+  p 0.00018752397183641995: no deep collapse dispersed, t 0.610058, 8 zeros, deep 2m/r 0.0771
+  p 0.00018753197183641994: no deep collapse dispersed, t 0.610071, 8 zeros, deep 2m/r 0.0771
+  p 0.00018755397183641993: no deep collapse dispersed, t 0.610115, 8 zeros, deep 2m/r 0.0771
+  p 0.00018759397183641994: no deep collapse dispersed, t 0.610212, 8 zeros, deep 2m/r 0.0771
+  p 0.00018779397183641994: no deep collapse dispersed, t 0.610412, 7 zeros, deep 2m/r 0.0771
+  p 0.00018849397183641993: no deep collapse halted, t 0.613670, 7 zeros, deep 2m/r 0.1802
+  p 0.00019049397183641993: no deep collapse halted, t 0.614397, 7 zeros, deep 2m/r 0.1810
+0 changes of label among 13 values, between 
+s2_K1024_a_E1e-5_cfl0.15: p* 0.00018749397183641993 +- 2.0e-09, 6 shared zeros, T* 0.6097913501
+  half-echo periods 2.89544 2.84198 2.20726 2.30192
+  full-echo periods 2.79344
+  departure: -ln(T* - t) = c + 0.6186 ln(1/|p - p*|), 10 runs, rms 0.059
+  threshold: 1 change of label among the runs farther than 1e-13 from p*, none closer, 138 runs; the smallest scale of the ten closest runs is under that 1e+04 times farther by 79.7 (bh), 13.5 (no deep collapse)
+  bh: p, time, smallest scale, deep 2m/r
+    0.00018749196244855984   0.6098309653 1.930e-05 0.5004 
+    0.00018748794367283968   0.6097699205 3.799e-05 0.5002 
+    0.0001874839248971195    0.6097308190 4.318e-05 0.5013 
+    0.00018747990612139935   0.6097055076 6.209e-05 0.5032 
+    0.00018747588734567918   0.6096854007 7.764e-05 0.5005 
+    0.00018747186856995902   0.6096681932 8.972e-05 0.5040 
+    0.00018746784979423886   0.6096528204 1.013e-04 0.5015 
+    0.0001874638310185187    0.6096387364 1.109e-04 0.5023 
+    0.00018745981224279853   0.6096255448 1.196e-04 0.5026 
+    0.00018745579346707836   0.6096129456 1.280e-04 0.5009 
+  no deep collapse: p, time, smallest scale, deep 2m/r
+    0.00018749598122428      0.6099423163 1.928e-04 0.0771 dispersed
+    0.00018749797183641994   0.6099610321 2.712e-04 0.0771 dispersed
+    0.00018750000000000017   0.6099797476 3.103e-04 0.0771 dispersed
+    0.00018750397183641993   0.6100010221 3.555e-04 0.0771 dispersed
+    0.00018750797183641994   0.6100172381 3.971e-04 0.0771 dispersed
+    0.00018751197183641995   0.6100304122 4.365e-04 0.0771 dispersed
+    0.00018751597183641993   0.6100413167 4.749e-04 0.0771 dispersed
+    0.00018751997183641994   0.6100512816 5.127e-04 0.0771 dispersed
+    0.00018752397183641995   0.6100582309 5.503e-04 0.0771 dispersed
+    0.00018753197183641994   0.6100712565 6.255e-04 0.0771 dispersed

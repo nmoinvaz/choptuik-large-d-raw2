@@ -1,12 +1,7 @@
-import sys, json, glob, numpy as np
-# a run of the old rule can differ only if it was called dispersed without M having fallen under a tenth of its peak
-other = []
-n = 0
-for f in glob.glob(sys.argv[1] + "/run_*.npz"):
-    d = np.load(f)
-    m = json.loads(str(d["meta"]))
-    n += 1
-    t, M, mu, rmu, end, s, peak = d["hist"][-1]
-    if m["outcome"] == "disperse" and M / peak >= 0.1:
-        other.append((m["p"], mu, M / peak, end))
-print(sys.argv[1], "runs", n, "dispersed without the fall:", len(other), other[:8])
+import json, sys
+import numpy as np
+a, b = np.load(sys.argv[1]), np.load(sys.argv[2])
+ma, mb = json.loads(str(a["meta"])), json.loads(str(b["meta"]))
+keys = ("outcome", "why", "t_end", "deep_mu", "max_mu", "end", "zeros", "steps")
+print(sys.argv[2], "same:", all(ma[k] == mb[k] for k in keys) and np.array_equal(a["hist"], b["hist"], equal_nan=True)
+      and np.array_equal(a["centre"], b["centre"], equal_nan=True))

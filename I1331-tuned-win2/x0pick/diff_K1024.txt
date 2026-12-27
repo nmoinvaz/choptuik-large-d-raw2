@@ -1,0 +1,45 @@
+t 0.550000: the test's end at r = 0.08745, 669 cells up to it, 8 in its margin; the reference's end at r = 0.14131; the same radii
+   cells from end  2m/r test  2m/r ref worst diff X, Pt diff
+           margin   0.072949  0.072557   3.92e-04   9.45e-03
+              0-7   0.072683  0.072536   1.48e-04   4.19e-03
+             8-15   0.072547  0.072498   4.91e-05   1.51e-03
+            16-31   0.072458  0.072443   1.51e-05   4.93e-04
+            32-63   0.072282  0.072280   1.30e-06   4.20e-05
+           64-127   0.071724  0.071724   3.76e-07   9.57e-07
+             128+   0.069530  0.069529   6.84e-07   1.02e-05
+t 0.590000: the test's end at r = 0.02250, 686 cells up to it, 8 in its margin; the reference's end at r = 0.05862; the same radii
+   cells from end  2m/r test  2m/r ref worst diff X, Pt diff
+           margin   0.056931  0.073134   1.70e-02   5.81e-01
+              0-7   0.058764  0.072864   1.65e-02   4.14e-01
+             8-15   0.062159  0.072578   1.34e-02   2.82e-01
+            16-31   0.067181  0.072274   9.71e-03   1.86e-01
+            32-63   0.069556  0.071614   4.23e-03   7.64e-02
+           64-127   0.069520  0.070075   5.56e-04   1.06e-02
+             128+   0.066035  0.066025   1.61e-05   2.13e-04
+t 0.593000: the test's end at r = 0.01680, 957 cells up to it, 8 in its margin; the reference's end at r = 0.04740; the reference interpolated, 8 points
+   cells from end  2m/r test  2m/r ref worst diff X, Pt diff
+           margin   0.155969  0.067935   8.80e-02   1.78e+00
+              0-7   0.097805  0.067729   3.01e-02   1.34e+00
+             8-15   0.068882  0.067511   1.02e-02   1.02e+00
+            16-31   0.056084  0.067282   1.54e-02   7.74e-01
+            32-63   0.059747  0.066788   1.49e-02   4.37e-01
+           64-127   0.063016  0.065660   5.72e-03   1.22e-01
+             128+   0.062528  0.062813   2.85e-04   6.59e-03
+t 0.594200: the test's end at r = 0.01466, 1421 cells up to it, 8 in its margin; the reference's end at r = 0.04347; the reference interpolated, 8 points
+   cells from end  2m/r test  2m/r ref worst diff X, Pt diff
+           margin   0.423936  0.060971   3.63e-01   3.98e+00
+              0-7   0.241164  0.060863   1.80e-01   2.55e+00
+             8-15   0.150381  0.060748   8.96e-02   1.88e+00
+            16-31   0.100272  0.060624   3.96e-02   1.47e+00
+            32-63   0.056962  0.060353   1.37e-02   9.33e-01
+           64-127   0.056016  0.059717   1.24e-02   3.72e-01
+             128+   0.056467  0.058066   2.01e-03   4.63e-02
+t 0.594350: the test's end at r = 0.01440, 1405 cells up to it, 8 in its margin; the reference's end at r = 0.04306; the reference interpolated, 8 points
+   cells from end  2m/r test  2m/r ref worst diff X, Pt diff
+           margin   0.528175  0.059855   4.68e-01   5.08e+00
+              0-7   0.283215  0.059757   2.23e-01   2.89e+00
+             8-15   0.172074  0.059652   1.12e-01   2.06e+00
+            16-31   0.112177  0.059538   5.26e-02   1.59e+00
+            32-63   0.059967  0.059288   1.34e-02   1.00e+00
+           64-127   0.054886  0.058690   1.27e-02   4.03e-01
+             128+   0.055459  0.057111   2.18e-03   5.10e-02
