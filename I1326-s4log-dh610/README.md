@@ -9,6 +9,7 @@ Code: choptuik-large-d branch wip/i1326-s4-log (from f1d087a73), solver/inner_co
 - st/: states, solve records (X.jsonl) and point records (X_points.jsonl) of this run.
 - forecast.md: written before the runs.
 - logs/: one log per command.
+- REPORT.md, check_values.txt, RESUME.md: results, the numbers they quote, how to go on.
 
 Run note: the first walk (D 7.5, logs/w1_D7.5.log) was started twice by mistake, from 23:00 and 23:01 UTC, and both
 wrote the same files until the second was stopped at 23:26 UTC. The seconds of its solves (6 threads on this machine
