@@ -1,0 +1,81 @@
+solution 1 D 3.0030000000 M  32 box 0.05..2.5 + (-0.02..0.52)i: winding 5, 5 zeros, 0 poles, ratio within 0.0e0 of 1
+solution 1 D 3.0030000000 M  48 box 0.05..2.5 + (-0.02..0.52)i: winding 5, 5 zeros, 0 poles, ratio within 3.3e-5 of 1
+solution 1 D 4            M  16 box 0.05..1.1 + (-0.05..0.55)i: winding 2, 3 zeros, 1 poles, ratio within 0.0e0 of 1
+solution 1 D 4            M  16 box 0.085..0.125 + (0.48..0.52)i: winding -1, 0 zeros, 1 poles, ratio within 0.0e0 of 1
+solution 1 D 4            M  16 box 0.2..0.7 + (-0.05..0.55)i: winding 0, 0 zeros, 0 poles, ratio within 0.0e0 of 1
+solution 1 D 4            M  16 box 1.1..2.5 + (-0.05..0.55)i: winding 0, 0 zeros, 0 poles, ratio within 0.0e0 of 1
+solution 1 D 4            M  24 box 0.05..1.1 + (-0.05..0.55)i: winding 2, 3 zeros, 1 poles, ratio within 0.0e0 of 1
+solution 1 D 4            M  24 box 1.1..2.5 + (-0.05..0.55)i: winding 0, 0 zeros, 0 poles, ratio within 0.0e0 of 1
+solution 2 D 4.1312500000 M  32 box 0.04..2.5 + (-0.05..0.55)i: winding 4, 6 zeros, 2 poles, ratio within 0.0e0 of 1
+solution 2 D 8            M  16 box 0.32..2.5 + (-0.05..0.55)i: winding 1, 5 zeros, 4 poles, ratio within 4.5e-13 of 1
+solution 2 D 8            M  24 box 0.04..2.5 + (-0.05..0.55)i: winding -4, 6 zeros, 10 poles, ratio within 9.1e-13 of 1
+solution 2 D 8            M  24 box 0.1535..0.1595 + (-0.003..0.003)i: winding -2, 0 zeros, 2 poles, ratio within 0.0e0 of 1
+solution 2 D 8            M  24 box 0.2031..0.2091 + (0.497..0.503)i: winding -1, 0 zeros, 1 poles, ratio within 0.0e0 of 1
+solution 2 D 8            M  24 box 0.292..0.298 + (-0.003..0.003)i: winding -2, 0 zeros, 2 poles, ratio within 0.0e0 of 1
+solution 1 D 3.0000327442 M  64 det M at -0.045, -0.015, +0.015, +0.045: < < > >
+solution 1 D 3.0000787169 M  64 det M at -0.045, -0.015, +0.015, +0.045: < < > >
+solution 1 D 3.0000327442 M  96 det M at -0.015, +0.015: < >
+solution 1 D 3.0000787169 M  96 det M at -0.015, +0.015: < >
+solution 1 D 3.0030000000 M  48 det M at -0.045, -0.015, +0.015, +0.045: < < > >
+solution 1 D 3.0000787169 M  64 ellipse about 0.18, 0.24 by 0.12: winding 3, 2 zeros, 0 poles, ratio within 0.0e0 of 1 FAIL
+solution 1 D 3.0030000000 M  48 ellipse about 1.275, 1.225 by 0.25: winding 6, 6 zeros, 0 poles, ratio within 1.8e-5 of 1
+solution 1 D 4            M  16 ellipse about 0.18, 0.24 by 0.12: winding 2, 2 zeros, 0 poles, ratio within 0.0e0 of 1
+solution 1 D 4            M  16 ellipse about 0.55, 0.5 by 0.2: winding 2, 2 zeros, 0 poles, ratio within 0.0e0 of 1
+solution 2 D 12           M  32 ellipse about 0.796469, 0.008 by 0.008: winding 1, 1 zeros, 0 poles, ratio within 6.8e-3 of 1
+solution 2 D 12           M  32 ellipse about 0.796469, 0.05 by 0.05: winding 2, 2 zeros, 0 poles, ratio within 7.2e-3 of 1
+solution 1 D 3.0030000000 M  48 rate 0.0000 constraint over M 32's +1.2e-02 (bar 5.0e-01)
+solution 1 D 3.0030000000 M  48 rate 0.1134 constraint over M 32's +1.3e-02 (bar 5.0e-01)
+solution 1 D 3.0030000000 M  48 gauge rate minus mu                -2.8e-09 (bar 1.0e-06)
+solution 1 D 3.0030000000 M  48 rate 1.6529 constraint over M 32's +9.1e-02 (bar 5.0e-01)
+solution 1 D 3.0030000000 M  64 rate 1.6529 constraint over M 48's +1.5e-02 (bar 5.0e-01)
+solution 1 D 3.0030000000 M  96 rate 1.6529 constraint over M 64's +3.3e-05 (bar 5.0e-01)
+solution 1 D 3.0030000000 M  96 rate 1.6529 minus that of M 64     +5.1e-14 (bar 1.0e-06)
+solution 1 D 3.00621875   M  96 gamma minus gamma_all.csv          -1.2e-11 (bar 1.0e-09)
+solution 1 D 3.02         M  96 rate 1.3563 minus that of M 64     +0.0e+00 (bar 1.0e-06)
+solution 1 D 3.05         M  96 rate 1.2112 minus that of M 64     +0.0e+00 (bar 1.0e-06)
+solution 1 D 4            M  16 gauge rate minus mu                -1.5e-11 (bar 1.0e-06)
+solution 1 D 4            M  24 rate -0.0000 constraint over M 16's +8.0e-03 (bar 5.0e-01)
+solution 1 D 4            M  24 rate 0.1683 constraint over M 16's +8.3e-03 (bar 5.0e-01)
+solution 1 D 4            M  24 gauge rate minus mu                +7.4e-15 (bar 1.0e-06)
+solution 1 D 4            M  24 rate 0.7332 constraint over M 16's +1.1e-02 (bar 5.0e-01)
+solution 1 D 4            M  24 rate -0.1683 constraint over M 16's +1.1e-02 (bar 5.0e-01)
+solution 1 D 4            M  24 rate -0.2453 constraint over M 16's +1.1e-02 (bar 5.0e-01)
+solution 1 D 4            M  32 gauge rate minus mu                +0.0e+00 (bar 1.0e-06)
+solution 1 D 4            M  48 gauge rate minus mu                +0.0e+00 (bar 1.0e-09)
+solution 1 D 4            M  48 rate 0.1683 minus that of M 32     +0.0e+00 (bar 1.0e-06)
+solution 1 D 4            M  48 gamma minus gamma_all.csv          +3.2e-11 (bar 4.0e-09)
+solution 1 D 4            M  48 rate 0.7332 minus that of M 32     +0.0e+00 (bar 1.0e-06)
+solution 2 D 4.1312500000 M  32 gauge rate minus mu                -4.2e-10 (bar 1.0e-06)
+solution 2 D 4.1312500000 M  48 rate 0.2018 constraint over M 32's +9.2e-03 (bar 5.0e-01)
+solution 2 D 4.1312500000 M  48 gauge rate minus mu                +7.2e-15 (bar 1.0e-09)
+solution 2 D 4.1312500000 M  48 rate 0.2018 minus that of M 32     +4.2e-10 (bar 1.0e-06)
+solution 2 D 4.1312500000 M  48 rate 0.6553 constraint over M 32's +5.2e-03 (bar 5.0e-01)
+solution 2 D 4.1312500000 M  48 rate 0.6553 minus that of M 32     +5.4e-11 (bar 1.0e-06)
+solution 2 D 4.1312500000 M  48 rate 1.0359 constraint over M 32's +7.0e-03 (bar 5.0e-01)
+solution 2 D 4.1312500000 M  48 rate 1.0359 minus that of M 32     +1.6e-10 (bar 1.0e-06)
+solution 2 D 4.1312500000 M  48 rate 1.6845 constraint over M 32's +3.9e-03 (bar 5.0e-01)
+solution 2 D 4.1312500000 M  48 rate 1.6845 minus that of M 32     +1.2e-09 (bar 1.0e-06)
+solution 2 D 8            M  24 gauge rate minus mu                -1.1e-08 (bar 1.0e-06)
+solution 2 D 8            M  24 rate 0.5751 constraint over M 16's +7.7e-04 (bar 5.0e-01)
+solution 2 D 8            M  24 rate 0.8637 constraint over M 16's +7.9e-03 (bar 5.0e-01)
+solution 2 D 8            M  32 rate 0.1385 constraint over M 24's +2.0e-04 (bar 5.0e-01)
+solution 2 D 8            M  32 gauge rate minus mu                +1.8e-12 (bar 1.0e-09)
+solution 2 D 8            M  32 rate 0.1385 minus that of M 24     +1.1e-08 (bar 1.0e-06)
+solution 2 D 8            M  32 rate 0.3634 constraint over M 24's +3.4e-04 (bar 5.0e-01)
+solution 2 D 8            M  32 rate 0.3634 minus that of M 24     +1.9e-10 (bar 1.0e-06)
+solution 2 D 8            M  32 rate 0.5751 constraint over M 24's +1.8e-02 (bar 5.0e-01)
+solution 2 D 8            M  32 rate 0.5751 minus that of M 24     +5.5e-12 (bar 1.0e-06)
+solution 2 D 8            M  32 rate 0.8637 constraint over M 24's +9.5e-03 (bar 5.0e-01)
+solution 2 D 8            M  32 rate 0.8637 minus that of M 24     +2.2e-13 (bar 1.0e-06)
+solution 2 D 12           M  48 rate 0.3151 constraint over M 32's +2.6e-05 (bar 5.0e-01)
+solution 2 D 12           M  48 rate 0.3151 minus that of M 32     +0.0e+00 (bar 1.0e-06)
+solution 2 D 12           M  48 rate 0.4733 constraint over M 32's +2.3e-05 (bar 5.0e-01)
+solution 2 D 12           M  48 rate 0.4733 minus that of M 32     +5.6e-17 (bar 1.0e-06)
+solution 2 D 12           M  48 rate 0.6493 constraint over M 32's +2.4e-06 (bar 5.0e-01)
+solution 2 D 12           M  48 rate 0.6493 minus that of M 32     +0.0e+00 (bar 1.0e-06)
+solution 3 D 4            M  64 gauge rate minus mu                -6.7e-12 (bar 1.0e-06)
+solution 3 D 4            M  96 rate 1.0161 constraint over M 64's +1.4e-03 (bar 5.0e-01)
+solution 3 D 4            M  96 rate 1.0161 minus that of M 64     +2.4e-12 (bar 1.0e-06)
+solution 3 D 4            M  96 rate 1.5134 constraint over M 64's +7.1e-04 (bar 5.0e-01)
+solution 3 D 4            M  96 rate 1.5134 minus that of M 64     +1.1e-12 (bar 1.0e-06)
+FAIL

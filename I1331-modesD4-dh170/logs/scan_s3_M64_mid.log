@@ -1,0 +1,24 @@
+== scan 0.70,0.95,6 06:29:01
+modes: D 4 M 64 mu 0.2093677554649902 Delta 11.32497234543956235731244729
+  plans: order 60 at 1e-38, 26 steps; the coarser, order 50 at 1e-34, 28 steps
+  scan 0.7 ln|det| 141.755762348 sign +
+  scan 0.75 ln|det| 248.829224967 sign +
+  scan 0.7999999999999999 ln|det| 355.608939172 sign +
+  scan 0.85 ln|det| 462.215879374 sign +
+  scan 0.8999999999999999 ln|det| 568.659837986 sign +
+  scan 0.95 ln|det| 674.855316069 sign +
+  6 values, 321.2 s, ratio to a coarser plan within 3.5e-3 of 1
+rc 0
+== scan 1.05,1.40,8 06:34:22
+modes: D 4 M 64 mu 0.2093677554649902 Delta 11.32497234543956235731244729
+  plans: order 60 at 1e-38, 26 steps; the coarser, order 50 at 1e-34, 28 steps
+  scan 1.05 ln|det| 887.623318852 sign -
+  scan 1.1 ln|det| 995.223363137 sign -
+  scan 1.15 ln|det| 1102.370764293 sign -
+  scan 1.2 ln|det| 1209.353938060 sign -
+  scan 1.25 ln|det| 1316.242281087 sign -
+  scan 1.3 ln|det| 1423.056670880 sign -
+  scan 1.3499999999999999 ln|det| 1529.793646639 sign -
+  scan 1.4 ln|det| 1636.420604851 sign -
+  8 values, 398.6 s, ratio to a coarser plan within 3.9e-3 of 1
+rc 0
