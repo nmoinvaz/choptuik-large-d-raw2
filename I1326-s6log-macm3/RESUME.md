@@ -52,3 +52,14 @@ the prediction from the 6 nearest rows, with the sum of the weights.
 - The float64 SVD failed its own check (noise level); `probe.py --svd` now uses double-double inverse iteration.
   Control `--mutate=left` exits 1.
 - Not tested: what the smallest vector is (time shift, family direction or other). Nothing built.
+
+## Overlap test (00:32 to 00:43 UTC, done; the task ends here)
+
+- `overlap_table.md`. Solution 6's smallest vector (D 12, N 64) is 77 degrees from the time shift and 28 degrees from
+  dx/dD (random smooth fields: at least 55). Solution 4's: 76 and 49 degrees (49 is at the random maximum).
+- |U - 1|^p does not single it out: the state itself projects 0.977 on that span.
+- The solver has row scaling only, so overlaps are Euclidean in its unknowns.
+- With the bend `gam` the time shift is d/dtheta minus (beta2 h gam' / H) U d/dU. A first run left `gam` out of the
+  Jacobian; the check R J t against the shifted residual failed on it.
+- Controls, all exit 1: `overlap.py vec --mutate=harmonic`, `--mutate=control`, `--mutate=gam`.
+- t5: do not start anything until they write.

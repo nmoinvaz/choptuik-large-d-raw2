@@ -1,0 +1,6 @@
+solution 6: |R J v1| = 4.4e-04
+Traceback (most recent call last):
+  File "/Users/nathan/Source/choptuik-large-d-raw2/I1326-s6log-macm3/overlap.py", line 127, in <module>
+    assert image < 1e-12, "not the Jacobian of the vectors"
+           ^^^^^^^^^^^^^
+AssertionError: not the Jacobian of the vectors

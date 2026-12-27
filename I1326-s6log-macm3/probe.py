@@ -42,7 +42,7 @@ def shares(s, d, x=None):
                 lnh=float(d[s.nf:-1] @ d[s.nf:-1] / total), w=float(d[-1] ** 2 / total))
 
 
-def smallest(s, f, J, d, shift, k=8, passes=6):
+def smallest(s, f, J, d, shift, k=8, passes=6, keep=None):
     """the k smallest singular triplets of R J, R the row scaling of the solver's factors, by inverse iteration with
     double-double solves; checked against the solver's own step d"""
     DD, F = lc.DD, lc.Factors(J, 2 * s.K + 30)
@@ -97,6 +97,8 @@ def smallest(s, f, J, d, shift, k=8, passes=6):
     r = DD(f.h * F.r, f.l * F.r)
     along = np.array([float((DD(left[None, :, i + shift]) @ DD(r.h[:, None], r.l[:, None])).h[0, 0]) for i in range(5)])
     predicted = -along / sigma[:5]
+    if keep is not None:
+        keep.update(right=right, sigma=sigma, row_scaling=F.r)
     true = right[:, :5].T @ d.h
     miss = float(np.abs(predicted - true).max() / np.abs(true).max())
     part = (right.T @ d.h) ** 2 / (d.h @ d.h)
@@ -159,4 +161,5 @@ def main():
     sys.exit(0 if ok else 1)
 
 
-main()
+if __name__ == "__main__":
+    main()

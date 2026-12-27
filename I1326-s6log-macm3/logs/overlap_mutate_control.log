@@ -1,0 +1,55 @@
+solution 6: |R J v1| = 1.0e-16
+solution 4: |R J v1| = 5.3e-17
+Overlap with v1, the smallest right singular vector of R J (D 12, M 41, N 64, at the series seed).
+
+| case | direction | overlap | angle, deg | control median | control max | least control angle |
+|---|---|---|---|---|---|---|
+| solution 6 | (a) d/dtheta | 1.0000 | 0.0 | 0.9953 | 0.9971 | 4.4 |
+| solution 6 | (b) d/dD, D 11.5, 12.5 | 1.0000 | 0.0 | 0.9953 | 0.9971 | 4.4 |
+| solution 6 | (b) d/dD, D 11, 13 | 1.0000 | 0.0 | 0.9953 | 0.9971 | 4.4 |
+| solution 6 | (a) and (b) together | 1.0000 | 0.0 | 0.9953 | 0.9971 | 4.4 |
+| solution 6 | (c) irregular, within 0.05 | 0.0239 | 88.6 | 0.0260 | 0.0439 | 87.5 |
+| solution 6 | (c) irregular, outside 0.05 | 0.9660 | 15.0 | 0.9623 | 0.9750 | 12.8 |
+| solution 4 | (a) d/dtheta | 1.0000 | 0.0 | 0.9953 | 0.9971 | 4.4 |
+| solution 4 | (b) d/dD, D 11, 12, 12.5 | 1.0000 | 0.0 | 0.9953 | 0.9971 | 4.4 |
+| solution 4 | (b) d/dD, D 11, 13 | 1.0000 | 0.0 | 0.9953 | 0.9971 | 4.4 |
+| solution 4 | (a) and (b) together | 1.0000 | 0.0 | 0.9953 | 0.9971 | 4.4 |
+| solution 4 | (c) irregular, within 0.05 | 0.0301 | 88.3 | 0.0342 | 0.0542 | 86.9 |
+| solution 4 | (c) irregular, outside 0.05 | 0.9735 | 13.2 | 0.9705 | 0.9789 | 11.8 |
+
+The time shift t, phase row left out: its image, and its mismatch with the shift of the residual.
+
+| case | max gam | R J t over t | same, random field | mismatch over R J t | check | y cos(theta) at the center over max of y |
+|---|---|---|---|---|---|---|
+| solution 6 | 7.3e-02 | 4.4e-08 | 2.5e-01 | 4.4e-03 | ok | 1.00 |
+| solution 4 | 5.0e-02 | 2.4e-08 | 2.0e-01 | 1.9e-04 | ok | 1.00 |
+
+The other way round: the share of the direction's length inside the span of the five smallest vectors.
+
+| case | direction | length inside |
+|---|---|---|
+| solution 6 | random field, median and max | 0.9956, 0.9973 |
+| solution 6 | the state x | 0.8686 |
+| solution 6 | d/dtheta | 1.0000 |
+| solution 6 | d/dD, D 11.5, 12.5 | 1.0000 |
+| solution 6 | largest change of the state between the D states, over its norm | 0.13 |
+| solution 4 | random field, median and max | 0.9957, 0.9982 |
+| solution 4 | the state x | 0.8758 |
+| solution 4 | d/dtheta | 1.0000 |
+| solution 4 | d/dD, D 11, 12, 12.5 | 1.0000 |
+| solution 4 | largest change of the state between the D states, over its norm | 0.12 |
+
+The span of (c), outside 0.05, on other fields: whether that overlap singles v1 out.
+
+| case | field | overlap |
+|---|---|---|
+| solution 6 | v1 | 0.9660 |
+| solution 6 | the state x | 0.9767 |
+| solution 6 | d/dtheta | 0.9660 |
+| solution 6 | d/dD, D 11.5, 12.5 | 0.9660 |
+| solution 4 | v1 | 0.9735 |
+| solution 4 | the state x | 0.9627 |
+| solution 4 | d/dtheta | 0.9735 |
+| solution 4 | d/dD, D 11, 12, 12.5 | 0.9735 |
+
+checks: FAIL
