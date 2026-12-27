@@ -1,0 +1,11 @@
+m_4096     F   -9.2814 of   -9.2822 (-0.01 %), angle  0.02 deg PASS
+m_8192     F   -9.2824 of   -9.2822 (+0.00 %), angle  0.02 deg PASS
+m1_4096    F   -7.2037 of   -7.2428 (-0.54 %), angle  0.35 deg PASS
+m1_8192    F   -7.2262 of   -7.2428 (-0.23 %), angle  0.38 deg PASS
+m2_4096    F  -19.5158 of  -21.5175 (-9.30 %), angle  0.07 deg FAIL
+m2_8192    F  -19.5453 of  -19.5614 (-0.08 %), angle  0.06 deg PASS
+m3_4096    F  -59.0818 of  -59.1097 (-0.05 %), angle  0.02 deg PASS
+m3_8192    F  -59.0999 of  -59.1097 (-0.02 %), angle  0.01 deg PASS
+rate_4096  control: angle   68.63 deg, fails the angle test, as it must
+sign_4096  control: angle   61.16 deg, fails the angle test, as it must
+FAIL: 1 rows
