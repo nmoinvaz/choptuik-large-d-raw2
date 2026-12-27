@@ -1,0 +1,5 @@
+total 220.6 s under cProfile
+step_series cum 147.8 s (67%), cone_series cum 69.5 s (31%), solve 35.6 s
+mults per step: convs 1532608, matvec 315392; x 72 steps = 133.1 M
+cone: convs 27.5 M, solves 30.6 M
+conv() total (both) 132.2 s tottime+sum

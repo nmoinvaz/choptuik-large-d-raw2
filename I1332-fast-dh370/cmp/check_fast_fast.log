@@ -1,0 +1,5 @@
+start 2026-12-27 17:40
+outer_patch.py check --fast --mutate=fast
+--mutate=fast needs --bits of at least 192
+exit 1
+end 2026-12-27 17:40

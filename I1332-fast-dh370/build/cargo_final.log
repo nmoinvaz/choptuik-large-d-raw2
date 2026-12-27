@@ -1,0 +1,24 @@
+start 2026-12-27 20:21
+
+     Running tests/basic.rs (target/release/build/outerfast/a6bda83f8efd07c0/out/basic-a6bda83f8efd07c0)
+
+running 2 tests
+test numbers_round_trip_through_text ... ok
+test solve_matches_the_planted_solution ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests outerfast
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit 0
+fmt exit 0
+    Checking outerfast v0.1.0 (/home/nathan/Worktrees/choptuik-large-d/wip-i1332-fast/solver/cauchy/outer_fast)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.20s
+clippy exit 0
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.20s
+check exit 0
+end 2026-12-27 20:21

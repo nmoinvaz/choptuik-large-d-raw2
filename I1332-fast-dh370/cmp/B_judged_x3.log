@@ -1,0 +1,40 @@
+start 2026-12-27 18:16
+outer_patch.py compare 12:64:4 --s0=0.12 --J=77 --Jc=350 --tol=1e-88 --bits=576 --send=12 --fast --noise
+py    D 12.000000 M 64 Delta 3.8811168059720358 cone series at s0 0.12: last term 8e-175, max|p| on the cone 0.684624
+py      s   0.24 steps   23 K 1.24e+00 2<p^2> 5.070855817368e-01 mean g 5.461636825503e-01 max|m| 6.7945e-01 max|p| 6.7258e-01 constraint 2e-14 66 s
+py      s   0.48 steps   61 K 1.47e+00 2<p^2> 4.196862365072e-01 mean g 4.582368542671e-01 max|m| 6.5277e-01 max|p| 6.2704e-01 constraint 2e-14 109 s
+py      s   0.96 steps   89 K 1.97e+00 2<p^2> 1.142285872600e-01 mean g 1.841604765974e-01 max|m| 4.6707e-01 max|p| 3.1005e-01 constraint 2e-14 141 s
+py      s   1.92 steps  109 K 4.83e+00 2<p^2> 2.732623713718e-04 mean g 1.038067631039e-03 max|m| 5.7313e-02 max|p| 1.5750e-02 constraint 2e-14 169 s
+py      s   3.84 steps  136 K 3.29e+01 2<p^2> 6.849502631849e-06 mean g 6.904535780722e-06 max|m| 2.9845e-03 max|p| 2.6198e-03 constraint 2e-14 200 s
+py      s   7.68 steps  185 K 1.53e+03 2<p^2> 6.250650658914e-06 mean g 6.251954304826e-06 max|m| 2.8965e-03 max|p| 2.5000e-03 constraint 2e-14 253 s
+py      s  12.00 steps  240 K 1.15e+05 2<p^2> 6.237875316425e-06 mean g 6.237897154956e-06 max|m| 2.8932e-03 max|p| 2.4973e-03 constraint 2e-14 311 s
+fast  D 12.000000 M 64 Delta 3.8811168059720358 cone series at s0 0.12: last term 8e-175, max|p| on the cone 0.684624
+fast    s   0.24 steps   23 K 1.24e+00 2<p^2> 5.070855817368e-01 mean g 5.461636825503e-01 max|m| 6.7945e-01 max|p| 6.7258e-01 constraint 2e-14 14 s
+fast    s   0.48 steps   61 K 1.47e+00 2<p^2> 4.196862365072e-01 mean g 4.582368542671e-01 max|m| 6.5277e-01 max|p| 6.2704e-01 constraint 2e-14 22 s
+fast    s   0.96 steps   89 K 1.97e+00 2<p^2> 1.142285872600e-01 mean g 1.841604765974e-01 max|m| 4.6707e-01 max|p| 3.1005e-01 constraint 2e-14 28 s
+fast    s   1.92 steps  109 K 4.83e+00 2<p^2> 2.732623713718e-04 mean g 1.038067631039e-03 max|m| 5.7313e-02 max|p| 1.5750e-02 constraint 2e-14 32 s
+fast    s   3.84 steps  136 K 3.29e+01 2<p^2> 6.849502631849e-06 mean g 6.904535780722e-06 max|m| 2.9845e-03 max|p| 2.6198e-03 constraint 2e-14 37 s
+fast    s   7.68 steps  185 K 1.53e+03 2<p^2> 6.250650658914e-06 mean g 6.251954304826e-06 max|m| 2.8965e-03 max|p| 2.5000e-03 constraint 2e-14 48 s
+fast    s  12.00 steps  240 K 1.15e+05 2<p^2> 6.237875316425e-06 mean g 6.237897154956e-06 max|m| 2.8932e-03 max|p| 2.4973e-03 constraint 2e-14 59 s
+py+64 D 12.000000 M 64 Delta 3.8811168059720358 cone series at s0 0.12: last term 8e-175, max|p| on the cone 0.684624
+py+64   s   0.24 steps   23 K 1.24e+00 2<p^2> 5.070855817368e-01 mean g 5.461636825503e-01 max|m| 6.7945e-01 max|p| 6.7258e-01 constraint 2e-14 66 s
+py+64   s   0.48 steps   61 K 1.47e+00 2<p^2> 4.196862365072e-01 mean g 4.582368542671e-01 max|m| 6.5277e-01 max|p| 6.2704e-01 constraint 2e-14 108 s
+py+64   s   0.96 steps   89 K 1.97e+00 2<p^2> 1.142285872600e-01 mean g 1.841604765974e-01 max|m| 4.6707e-01 max|p| 3.1005e-01 constraint 2e-14 139 s
+py+64   s   1.92 steps  109 K 4.83e+00 2<p^2> 2.732623713718e-04 mean g 1.038067631039e-03 max|m| 5.7313e-02 max|p| 1.5750e-02 constraint 2e-14 162 s
+py+64   s   3.84 steps  136 K 3.29e+01 2<p^2> 6.849502631849e-06 mean g 6.904535780722e-06 max|m| 2.9845e-03 max|p| 2.6198e-03 constraint 2e-14 192 s
+py+64   s   7.68 steps  185 K 1.53e+03 2<p^2> 6.250650658914e-06 mean g 6.251954304826e-06 max|m| 2.8965e-03 max|p| 2.5000e-03 constraint 2e-14 246 s
+py+64   s  12.00 steps  240 K 1.15e+05 2<p^2> 6.237875316425e-06 mean g 6.237897154956e-06 max|m| 2.8932e-03 max|p| 2.4973e-03 constraint 2e-14 307 s
+FAIL 240 steps and 240 steps, 106 step sizes differ, by at most 2.0e-10 of the step (first at step 1); against python at 640 bits: python 107 differ by at most 6.5e-11 (x 6.6e-84), fast 99 differ by at most 1.3e-10 (x 2.7e-82)
+ok   2<p^2> 6.237875316425379e-06: relative difference 2.8e-82, bar 1e-78
+ok   mean g 6.237897154956425e-06: relative difference 3.9e-83, bar 1e-78
+ok   eps 4.000031189571139e+00: relative difference 2.2e-87, bar 1e-78
+info b over the points: largest difference over the largest entry 7.8e-70
+info m over the points: largest difference over the largest entry 1.5e-64
+info K over the points: largest difference over the largest entry 4.6e-71
+info p over the points: largest difference over the largest entry 3.4e-63
+ok   harmonics (doubles): largest difference over the largest 0.0e+00, bar 1e-13
+ok   left-out equation 2.108e-14 and 2.108e-14: relative difference 0.0e+00, bar 1e-3
+seconds: python 311, fast 59
+1 FAILED
+exit 1
+end 2026-12-27 18:27

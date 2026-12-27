@@ -1,0 +1,357 @@
+   Compiling crossbeam-utils v0.8.23
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crossbeam-deque v0.8.8
+   Compiling rayon-core v1.13.0
+   Compiling either v1.19.0
+   Compiling rayon v1.12.0
+   Compiling multidouble v10.7.0 (https://github.com/nmoinvaz/multidouble?rev=3beca1ccd2ebc7bfe41b0f87f1e4d5333a2795c6#3beca1cc)
+   Compiling outerfast v0.1.0 (/home/nathan/Worktrees/choptuik-large-d/wip-i1332-fast/solver/cauchy/outer_fast)
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<32>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:315:18
+    |
+315 |         let () = Self::OK;
+    |                  ^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:345:20
+    |
+345 |             return Self::ZERO;
+    |                    ^^^^^^^^^^
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<32>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<24>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<24>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<23>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<23>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<22>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<22>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<21>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<21>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<20>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<20>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<19>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<19>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<18>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<18>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<17>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<17>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0080]: evaluation panicked: Big<N> needs 2 <= N <= 15
+   --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panic.rs:61:8
+    |
+    = note: evaluation of `multidouble::big::Big::<16>::OK` failed here
+    |
+   ::: /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:312:20
+    |
+312 |     const OK: () = assert!(N >= 2 && N <= MAX_N, "Big<N> needs 2 <= N <= 15");
+    |                    ---------------------------------------------------------- in this macro invocation
+
+note: the above error was encountered while instantiating `fn multidouble::big::Big::<16>::from_mag`
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:338:9
+    |
+338 |         Self::from_mag(neg, &BigU(v), e, false)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:324:18
+    |
+324 |         let () = Self::OK;
+    |                  ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:306:18
+    |
+306 |     let mut sj = Big::<N>::ONE;
+    |                  ^^^^^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:407:20
+    |
+407 |             return Self::ZERO;
+    |                    ^^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:405:18
+    |
+405 |         let () = Self::OK;
+    |                  ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:178:22
+    |
+178 |             s.k[0] = Big::ONE;
+    |                      ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:141:25
+    |
+141 |         let z = || vec![Big::<N>::ZERO; len];
+    |                         ^^^^^^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:890:18
+    |
+890 |         let () = Big::<N>::OK;
+    |                  ^^^^^^^^^^^^
+
+note: erroneous constant encountered
+    --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:1018:20
+     |
+1018 |             return Big::ZERO;
+     |                    ^^^^^^^^^
+
+note: erroneous constant encountered
+    --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:1038:16
+     |
+1038 |         return Big::ZERO;
+     |                ^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:841:20
+    |
+841 |             return Self::ZERO;
+    |                    ^^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:838:18
+    |
+838 |         let () = Self::OK;
+    |                  ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:146:31
+    |
+146 |         let one = if k == 0 { Big::ONE } else { Big::ZERO };
+    |                               ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:146:49
+    |
+146 |         let one = if k == 0 { Big::ONE } else { Big::ZERO };
+    |                                                 ^^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:147:28
+    |
+147 |         self.g[k] = (c.n - Big::ONE) * (self.b[k] - one);
+    |                            ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:205:50
+    |
+205 |         let d: Vec<Big<N>> = pts.iter().map(|s| (Big::ONE - s.g[0]) * kk - nh).collect();
+    |                                                  ^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:617:9
+    |
+617 |         Self::ONE / self
+    |         ^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:817:20
+    |
+817 |             return Self::ZERO;
+    |                    ^^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:815:18
+    |
+815 |         let () = Self::OK;
+    |                  ^^^^^^^^
+
+note: erroneous constant encountered
+  --> src/lib.rs:43:13
+   |
+43 |     it.fold(Big::ZERO, |m, x| if x.abs() > m { x.abs() } else { m })
+   |             ^^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:223:14
+    |
+223 |     let cp = Big::ONE - nh;
+    |              ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:238:23
+    |
+238 |     let mut pk = vec![Big::<N>::ZERO; m];
+    |                       ^^^^^^^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:256:38
+    |
+256 |             s.q[k] = acc.finish() / (Big::ONE - s.k[0]);
+    |                                      ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:333:63
+    |
+333 |             let x0 = if f == 0 { max_abs(at(x, 0).map(|v| v - Big::ONE)) } else { max_abs(at(x, 0)) };
+    |                                                               ^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:631:20
+    |
+631 |             return Self::ONE;
+    |                    ^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:651:10
+    |
+651 |         (Self::ONE + sum).ldexp(k)
+    |          ^^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:276:20
+    |
+276 |     let n1 = c.n - Big::ONE;
+    |                    ^^^^^^^^
+
+note: erroneous constant encountered
+   --> src/lib.rs:281:31
+    |
+281 |             let g = n1 * (b - Big::ONE);
+    |                               ^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:795:20
+    |
+795 |             return Self::ZERO;
+    |                    ^^^^^^^^^^
+
+note: erroneous constant encountered
+   --> /home/nathan/.cargo/git/checkouts/multidouble-2ee9e3c95fe1538e/3beca1c/src/big.rs:759:18
+    |
+759 |         let () = Self::OK;
+    |                  ^^^^^^^^
+
+For more information about this error, try `rustc --explain E0080`.
+error: could not compile `outerfast` (bin "outerfast") due to 10 previous errors
+exit 101

@@ -1,0 +1,9 @@
+start 2026-12-27 17:39
+outer_patch.py check --fast --mutate=sign
+FAIL D 4, M 64: exponent 1.4695626e-06, -1.5e-09 from the published 1.4710439(8)e-6
+FAIL D 4: the equation left out holds to 3.0e-08
+FAIL D 10, M 48: 2<p^2> 1.638988315e-06 at s 12, started at s 0.1 and at 0.15: +3e+01 apart
+FAIL D 10: the equation left out holds to 5.7e-08
+4 FAILED
+exit 1
+end 2026-12-27 17:40
