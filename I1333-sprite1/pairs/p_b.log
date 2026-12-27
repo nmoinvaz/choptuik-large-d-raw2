@@ -1,0 +1,13 @@
+D 6  r_1 = 1.263551761689  limit -7.60  real 6  pairs 4  winding 14.000 against 14  moving 3  nearest pair -1.948119440 0.264719606i  OK
+D 6  r_2 = 1.454220551566  limit 0.10  real 1  pairs 0  winding 3.000 against 1  moving 0  nearest pair None  FAIL: no rate [1.0]
+D 6  r_3 = 1.529996482997  limit 1.50  real 1  pairs 0  winding 1.000 against 1  moving 1  nearest pair None  FAIL: no rate [1.0]
+D 6  r_4 = 1.642442500586  SKIP: the series of c ends before the cone (u_2 below u_c), the test does not apply
+D 7  r_1 = 1.315898038896  limit -24.30  real 10  pairs 17  winding 44.000 against 44  moving 16  nearest pair -2.106902544 0.293241533i  OK
+D 7  r_2 = 1.536296325913  limit -2.27  real 5  pairs 0  winding 5.000 against 5  moving 0  nearest pair None  OK
+D 7  r_3 = 1.675760323041  limit 1.51  real 1  pairs 0  winding 1.000 against 1  moving 1  nearest pair None  FAIL: no rate [1.0]
+D 7  r_4 = 1.719259198275  limit 2.09  real 1  pairs 0  winding 1.000 against 1  moving 1  nearest pair None  FAIL: no rate [1.0]
+D 8  r_1 = 1.354777227470  limit -25.46  real 13  pairs 14  winding 41.000 against 41  moving 13  nearest pair -2.228303605 0.313588487i  OK
+D 8  r_2 = 1.599538424739  limit -7.16  real 8  pairs 3  winding 14.000 against 14  moving 4  nearest pair -2.503953081 0.347257285i  OK
+D 8  r_3 = 1.756339416050  limit -0.44  real 2  pairs 0  winding 4.000 against 2  moving 0  nearest pair None  FAIL: no rate [1.0]
+D 8  r_4 = 1.900529118770  limit 2.60  real 0  pairs 0  winding -0.000 against 0  moving 0  nearest pair None  FAIL: no rate [1.0]
+FAIL

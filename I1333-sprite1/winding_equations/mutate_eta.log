@@ -1,0 +1,20 @@
+ok   S0 p and m invert phi_tau and phi_x
+ok   S1 wave equation holds on the system
+ok   S1 d_x phi_tau = d_tau phi_x holds on the system
+ok   S2 xi L y = c sigma + (c/n)(xi sigma_xi + (eta-1) sigma)
+ok   S2 xi L sigma = c(xi y_xi + (eta-1) y)
+ok   S3 static, eta = q: the equations of no_echo.rhs
+FAIL S3 static: x q_x = (n-1+q)(p^2+m^2-q), the radial equation of eta
+ok   S4 static: d_x phi_tau = 0 (phi_tau is the constant kappa)
+FAIL N1 omega = 0, D_00 = sqrt2 r_1 at D 10: c, E, O agree with no_echo.center: r_1 = 1.408784308680, largest relative difference 1.0e+00
+ok   N1 the mean of phi_hat_tau is r_1/sqrt(2n) at every order: order 0 0.352196077170 against 0.352196077170, higher orders over the size of their terms 2.0e-16
+ok   N2 kappa = 0: y and sigma keep odd harmonics, c and eta even ones: wrong-parity part 0.0e+00, right-parity 3.4e+10
+ok   N2 kappa = 0: the mean of phi_hat_tau is 0 at every order
+ok   N2 D_00 = d: the mean of phi_hat_tau is d/(2 sqrt n) at every order: order 0 0.008838834765 against 0.008838834765, higher orders over the size of their terms 1.7e-18
+     with d = 0.05: the wrong-parity parts are y_even 2.5e+09, c_odd 1.0e+07, eta_odd 2.1e+08; at order 1 in u: y_even (mu != 0) 2.0e-01, c_odd 5.5e-02, eta_odd 1.1e-01
+ok   N2 d != 0 needs the even harmonics of y and the odd ones of c, from the first order in u on
+FAIL N3 stored echoing state at D 1000 (M 9, J 34): equation A at every order: largest residual over the size of the term 3.9e-04; its own |R| 7e-16
+FAIL N3 equation B (the one the center's Newton step closes): largest residual over the size of the term 6.3e-04
+ok   N3 kappa = 0: the mean of phi_hat_tau vanishes at every order: largest over the size of its terms 0.0e+00
+FAIL
+exit 1

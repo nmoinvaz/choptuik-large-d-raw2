@@ -1,0 +1,17 @@
+D 5.5  r_1 = 1.229874505943  limit -5.68  real 5  pairs 3  winding 11.000 against 11  moving 3  nearest pair -1.848692253 0.245892350i  OK
+D 5.5  r_2  SKIP: the series of c ends before the cone (u_2 below u_c), so its late coefficient does not test the cone
+D 5.5  r_3  SKIP: no K up to 320 puts the limit below -4, or the series of c ends before the cone
+D 5.5  r_4  SKIP: no K up to 320 puts the limit below -4, or the series of c ends before the cone
+D 6  r_1 = 1.263551761689  limit -7.60  real 6  pairs 4  winding 14.000 against 14  moving 3  nearest pair -1.948119440 0.264719606i  OK
+D 6  r_2 = 1.454220623688  limit -4.08  real 7  pairs 2  winding 11.000 against 11  moving 2  nearest pair -2.107293556 0.265997112i  OK
+D 6  r_3  SKIP: no K up to 320 puts the limit below -4, or the series of c ends before the cone
+D 6  r_4  SKIP: no K up to 320 puts the limit below -4, or the series of c ends before the cone
+D 7  r_1 = 1.315898038896  limit -24.30  real 10  pairs 17  winding 44.000 against 44  moving 16  nearest pair -2.106902544 0.293241533i  OK
+D 7  r_2 = 1.536296325912  limit -4.52  real 7  pairs 2  winding 11.000 against 11  moving 2  nearest pair -2.327177767 0.313588909i  OK
+D 7  r_3  SKIP: the series of c ends before the cone (u_2 below u_c), so its late coefficient does not test the cone
+D 7  r_4  SKIP: no K up to 320 puts the limit below -4, or the series of c ends before the cone
+D 8  r_1 = 1.354777227470  limit -25.46  real 13  pairs 14  winding 41.000 against 41  moving 13  nearest pair -2.228303605 0.313588487i  OK
+D 8  r_2 = 1.599538424739  limit -7.16  real 8  pairs 3  winding 14.000 against 14  moving 4  nearest pair -2.503953081 0.347257285i  OK
+D 8  r_3 = 1.756339001277  limit -3.71  real 8  pairs 1  winding 10.000 against 10  moving 2  nearest pair None  OK
+D 8  r_4  SKIP: no K up to 320 puts the limit below -4, or the series of c ends before the cone
+PASS
