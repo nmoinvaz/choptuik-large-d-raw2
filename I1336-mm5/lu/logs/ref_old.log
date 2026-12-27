@@ -1,0 +1,9 @@
+fields in 192-bit fixed point to power 32 in 1 s
+block entries in 2 s
+block assembled in 0 s: N = 496, complex order 992
+  +0.000000+0.000000i -> -1.699537371496235+0.137229563004921i  moved 1.7e+00  step 2.0e-26  residual 3.6e-30  condition 7.2e+03  12 LU, 3 s
+  +1.000000+0.000000i -> +4.794385690150385+1.128908891806056i  moved 4.0e+00  step 4.3e-19  residual 5.7e-31  condition 8.6e+04  22 LU, 5 s
+  +2.000000+0.000000i -> +4.794385690150385+1.128908891806056i  moved 3.0e+00  step 1.7e-18  residual 5.2e-31  condition 1.6e+05  18 LU, 4 s
+errors of the modes 0, 1, 2: 1.71e+00, 2.70e+00, 3.01e+00
+no walk: 2 distinct converged eigenvalues with Re >= -0.1 were reached, a list and not a count; total 16 s
+FAIL spectrum_J30_M15_dd

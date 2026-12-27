@@ -1,0 +1,10 @@
+s3_stored: 469 points against 469: 469 matched (469 at the same z, else within 0.0e+00), 0 without a partner; ln det differs by at most 9.09e-13 (bar 1e-09) PASS
+  exit=0
+s4_1.2_stored: 277 points against 277: 277 matched (277 at the same z, else within 0.0e+00), 0 without a partner; ln det differs by at most 1.09e-11 (bar 1e-09) PASS
+  exit=0
+s4_whole_stored: 365 points against 365: 365 matched (365 at the same z, else within 0.0e+00), 0 without a partner; ln det differs by at most 7.28e-12 (bar 1e-09) PASS
+  exit=0
+s2_new_cpp: 271 points against 271: 271 matched (271 at the same z, else within 0.0e+00), 0 without a partner; ln det differs by at most 7.28e-12 (bar 1e-09) PASS
+  exit=0
+s2_shift: 271 points against 271: 271 matched (271 at the same z, else within 0.0e+00), 0 without a partner; ln det differs by at most 2.00e-09 (bar 1e-09) FAIL
+  exit=1

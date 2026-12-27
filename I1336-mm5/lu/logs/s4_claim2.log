@@ -1,0 +1,17 @@
+fields in 192-bit fixed point to power 98 in 8 s
+block entries in 40 s
+block assembled in 2 s: N = 3104, complex order 6208
+winding count along Re -0.1 and 1.2, |Im| <= 4.838377, complex double-double, scalings 0.7 and 0.85, 4 processes
+    point 1: z = 1.2+0i, 14.3 s a point, 65 s in all
+    point 41: z = 1.2+3.93118i, 14.1 s a point, 206 s in all
+    point 81: z = 0.780208+4.83838i, 14.2 s a point, 348 s in all
+    point 121: z = 0.238542+4.83838i, 14.1 s a point, 488 s in all
+    point 161: z = -0.1+4.08238i, 14.1 s a point, 629 s in all
+    point 201: z = -0.1+2.06639i, 14.1 s a point, 769 s in all
+    point 241: z = -0.1+0.0503998i, 11.9 s a point, 907 s in all
+segment right: 38 steps, argument -16.883639, largest step 0.698, scalings differ by at most 2.0e-10
+segment top  : 48 steps, argument +0.012337, largest step 0.000, scalings differ by at most 1.8e-10
+segment left : 52 steps, argument +23.154487, largest step 0.654, scalings differ by at most 2.3e-10
+winding 2.000000: 2 eigenvalues of the block with -0.1 <= Re <= 1.2
+total 1045 s
+PASS walk_J96_M31_re-0.1to1.2

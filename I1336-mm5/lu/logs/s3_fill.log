@@ -1,0 +1,27 @@
+fields in 192-bit fixed point to power 32 in 1 s
+block entries in 2 s
+block assembled in 0 s: N = 496, complex order 992
+winding count along Re -0.1 and 1.2, |Im| <= 4.535618, complex double-double, scalings 0.7 and 0.85, 4 processes
+    point 1: z = 1.2+0.188984i, 0.2 s a point, 3 s in all
+    point 41: z = 1.2+3.68519i, 0.2 s a point, 5 s in all
+    point 81: z = 0.780208+4.53562i, 0.2 s a point, 7 s in all
+    point 121: z = 0.238542+4.53562i, 0.2 s a point, 9 s in all
+    point 161: z = -0.1+3.82693i, 0.2 s a point, 10 s in all
+    point 201: z = -0.1+1.93709i, 0.2 s a point, 12 s in all
+    point 241: z = -0.1+0.047246i, 0.2 s a point, 14 s in all
+    point 281: z = 1.2+4.1104i, 0.2 s a point, 16 s in all
+    point 321: z = -0.1+2.6694i, 0.2 s a point, 17 s in all
+    point 361: z = -0.1+0.307099i, 0.2 s a point, 19 s in all
+    point 401: z = 1.2+1.96071i, 0.2 s a point, 21 s in all
+    point 441: z = -0.1+2.4686i, 0.2 s a point, 23 s in all
+    point 481: z = -0.1+0.809088i, 0.2 s a point, 25 s in all
+    point 521: z = 1.2+4.17241i, 0.2 s a point, 26 s in all
+    point 561: z = -0.1+0.771439i, 0.2 s a point, 28 s in all
+    point 601: z = -0.1+2.49832i, 0.2 s a point, 30 s in all
+    point 641: z = 1.2+0.451513i, 0.2 s a point, 32 s in all
+segment right: 130 steps, argument -31.749446, largest step 0.681, scalings differ by at most 7.5e+00, UNSETTLED near (1.2+4.170660923124929j)
+segment top  : 48 steps, argument +0.862649, largest step 0.682, scalings differ by at most 6.7e+00
+segment left : 147 steps, argument +37.126892, largest step 0.695, scalings differ by at most 6.9e+00, UNSETTLED near (-0.1+0.7714389299582805j)
+winding 1.986284: not a count
+total 34 s
+FAIL walk_J30_M15_re-0.1to1.2_fill (mutation fill)

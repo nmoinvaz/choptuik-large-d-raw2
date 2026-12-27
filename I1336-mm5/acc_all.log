@@ -1,0 +1,29 @@
+exit=0 s3_D16 cpp run 1 17:15:12 wall 0.51 cpu 1.30 rss 47.5 MB load 19.01 steps 1 last: solved to |R| 2.80e-22
+exit=0 s3_D16 rust run 1 17:15:12 wall 0.36 cpu 0.71 rss 52.9 MB load 19.01 steps 1 last: solved to |R| 7.74e-22
+exit=0 s3_D16 cpp run 2 17:15:13 wall 0.70 cpu 1.35 rss 47.5 MB load 19.73 steps 1 last: solved to |R| 2.80e-22
+exit=0 s3_D16 rust run 2 17:15:13 wall 0.46 cpu 0.74 rss 51.6 MB load 19.73 steps 1 last: solved to |R| 7.74e-22
+exit=0 s3_D16 cpp run 3 17:15:14 wall 0.59 cpu 1.31 rss 47.4 MB load 19.73 steps 1 last: solved to |R| 2.80e-22
+exit=0 s3_D16 rust run 3 17:15:14 wall 0.46 cpu 0.74 rss 51.7 MB load 19.73 steps 1 last: solved to |R| 7.74e-22
+diff s3_D16: omega differs by 2.310e-25, largest difference 6.802e-20 at word 4487 of 11629
+exit=0 s7_D24 cpp run 1 17:15:23 wall 8.42 cpu 25.60 rss 325.5 MB load 22.00 steps 1 last: solved to |R| 6.41e-21
+exit=0 s7_D24 rust run 1 17:15:28 wall 5.01 cpu 13.62 rss 322.2 MB load 23.04 steps 1 last: solved to |R| 4.49e-20
+exit=0 s7_D24 cpp run 2 17:15:37 wall 8.63 cpu 25.66 rss 325.5 MB load 24.07 steps 1 last: solved to |R| 6.41e-21
+exit=0 s7_D24 rust run 2 17:15:42 wall 5.04 cpu 13.58 rss 325.3 MB load 24.71 steps 1 last: solved to |R| 4.49e-20
+exit=0 s7_D24 cpp run 3 17:15:50 wall 8.56 cpu 25.60 rss 325.5 MB load 26.22 steps 1 last: solved to |R| 6.41e-21
+exit=0 s7_D24 rust run 3 17:15:55 wall 4.95 cpu 13.59 rss 323.6 MB load 27.89 steps 1 last: solved to |R| 4.49e-20
+diff s7_D24: omega differs by 3.497e-19, largest difference 1.497e-13 at word 7539 of 54637
+exit=0 s4_D12 cpp run 1 17:17:11 wall 75.84 cpu 236.40 rss 553.5 MB load 34.70 steps 4 last: solved to |R| 7.88e-25
+exit=0 s4_D12 rust run 1 17:17:54 wall 42.83 cpu 126.21 rss 564.2 MB load 34.89 steps 4 last: solved to |R| 2.46e-24
+exit=0 s4_D12 cpp run 2 17:19:10 wall 76.03 cpu 236.00 rss 555.6 MB load 47.98 steps 4 last: solved to |R| 7.88e-25
+exit=0 s4_D12 rust run 2 17:19:53 wall 43.14 cpu 125.97 rss 545.9 MB load 43.07 steps 4 last: solved to |R| 2.46e-24
+exit=0 s4_D12 cpp run 3 17:21:09 wall 75.36 cpu 235.35 rss 553.5 MB load 39.06 steps 4 last: solved to |R| 7.88e-25
+exit=0 s4_D12 rust run 3 17:21:51 wall 42.02 cpu 125.60 rss 564.4 MB load 38.48 steps 4 last: solved to |R| 2.46e-24
+diff s4_D12: omega differs by 1.650e-22, largest difference 6.109e-18 at word 6611 of 92917
+exit=0 s6_inf cpp run 1 17:21:59 wall 8.34 cpu 25.64 rss 210.4 MB load 38.77 steps 1 last: solved to |R| 4.64e-69
+exit=0 s6_inf rust run 1 17:22:38 wall 38.50 cpu 117.63 rss 290.5 MB load 38.91 steps 1 last: solved to |R| 2.74e-108
+exit=0 s6_inf cpp run 2 17:22:46 wall 8.42 cpu 25.78 rss 210.4 MB load 38.32 steps 1 last: solved to |R| 4.64e-69
+exit=0 s6_inf rust run 2 17:23:25 wall 38.49 cpu 117.66 rss 289.8 MB load 38.67 steps 1 last: solved to |R| 2.74e-108
+exit=0 s6_inf cpp run 3 17:23:33 wall 8.36 cpu 25.69 rss 208.9 MB load 37.89 steps 1 last: solved to |R| 4.64e-69
+exit=0 s6_inf rust run 3 17:24:12 wall 38.49 cpu 117.19 rss 290.5 MB load 34.25 steps 1 last: solved to |R| 2.74e-108
+diff s6_inf: omega differs by 7.573e-74, largest difference 4.039e-69 at word 21100 of 21101
+done=1

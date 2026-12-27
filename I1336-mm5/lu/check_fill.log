@@ -1,0 +1,23 @@
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+blocks  1 of  6, border 0: determinant 6.8e-16, solve 4.7e-16 (dense 4.7e-16), transposed 4.9e-13 (dense 8.1e-13)
+blocks  2 of  6, border 1: determinant 4.8e-02, solve 8.7e-02 (dense 1.5e-15), transposed 5.8e-03 (dense 7.6e-13)
+blocks  7 of  6, border 0: determinant 1.2e+00, solve 2.0e+01 (dense 2.6e-14), transposed 8.2e+00 (dense 1.1e-10)
+blocks  7 of  6, border 1: determinant 9.5e-01, solve 2.8e+01 (dense 2.0e-14), transposed 2.2e+01 (dense 2.9e-11)
+blocks 12 of 10, border 1: determinant 1.2e+00, solve 4.5e+02 (dense 5.5e-13), transposed 9.0e+00 (dense 2.1e-09)
+blocks 30 of  8, border 0: determinant 9.8e-01, solve 1.8e+03 (dense 1.8e-10), transposed 2.8e+02 (dense 1.4e-06)
+double-double,  1 powers of 4, scaling 1.0, at z0: singular or non-finite pivot at column 8 (0)
+double-double,  1 powers of 4, scaling 1.0, near an eigenvalue: determinant 3.6e-15, solve 6.3e-18, conjugate solve 2.7e-18, bordered 1.7e+00 (float64's solve 1.2e-01)
+double-double,  2 powers of 4, scaling 1.0, at z0: singular or non-finite pivot at column 16 (0)
+double-double,  2 powers of 4, scaling 1.0, near an eigenvalue: singular or non-finite pivot at column 16 (0)
+double-double,  5 powers of 4, scaling 0.8, at z0: determinant 1.4e+00, solve 1.6e+00, conjugate solve 8.3e-01, bordered 1.4e+00 (float64's solve 3.6e-15)
+double-double,  5 powers of 4, scaling 0.8, near an eigenvalue: determinant 1.8e+13, solve 1.0e+00, conjugate solve 1.0e+00, bordered 3.8e+00 (float64's solve 4.5e-01)
+double-double,  8 powers of 5, scaling 1.0, at z0: determinant 9.7e-01, solve 2.8e+01, conjugate solve 1.3e+01, bordered 7.5e+00 (float64's solve 4.7e-14)
+double-double,  8 powers of 5, scaling 1.0, near an eigenvalue: determinant 7.8e+12, solve 1.0e+00, conjugate solve 1.0e+00, bordered 8.4e-01 (float64's solve 1.2e+00)
+double-double, 12 powers of 3, scaling 1.25, at z0: determinant 1.0e+00, solve 2.7e+00, conjugate solve 4.1e+00, bordered 4.3e+00 (float64's solve 7.8e-14)
+double-double, 12 powers of 3, scaling 1.25, near an eigenvalue: determinant 2.3e+12, solve 1.0e+00, conjugate solve 1.0e+00, bordered 5.6e+00 (float64's solve 1.2e+00)
+FAIL: largest difference over its limit inf (mutation fill)
