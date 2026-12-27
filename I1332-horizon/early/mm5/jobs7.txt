@@ -1,0 +1,28 @@
+s4_D30_64 sol/s4_D30.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s4_D32_64 sol/s4_D32.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s4_D34.25_64 sol/s4_D34.25.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s4_D37_64 sol/s4_D37.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s4_D40.75_64 sol/s4_D40.75.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s2_D14_64 sol/s2_D14.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s2_D16_64 sol/s2_D16.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s2_D20_64 sol/s2_D20.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s2_D26_64 sol/s2_D26.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s2_D36_64 sol/s2_D36.npz --points=64 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s2_D12_72 sol/s2_D12.npz --points=72 --s0=0.1
+s2_D7_96 sol/s2_D7.npz --points=96 --s0=0.1
+s2_D8_96 sol/s2_D8.npz --points=96 --s0=0.1
+s2_D8.5_96 sol/s2_D8.5.npz --points=96 --s0=0.1
+s2_D9_96 sol/s2_D9.npz --points=96 --s0=0.1
+s2_D10_96 sol/s2_D10.npz --points=96 --s0=0.1
+s1_D16.76_48 st/s_D16.7600.npz --points=48 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s1_D25.07972_48 st/up4_D25.0797_full.npz --points=48 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s1_D36.073229_48 st/up7_D36.0732_full.npz --points=48 --s0=0.14 --J=60 --Jc=180 --tol=1e-60 --bits=320 --send=36
+s1_D47.008218_48 st/up8_D47.0082_full.npz --points=48 --s0=0.14 --J=60 --Jc=200 --tol=1e-60 --bits=400 --send=36
+s1_D60.306291_48 st/up14_D60.3063_full.npz --points=48 --s0=0.14 --J=60 --Jc=200 --tol=1e-60 --bits=400 --send=36
+s1_D73_48 st/pin5_D73.0000.npz --points=48 --s0=0.14 --J=60 --Jc=200 --tol=1e-60 --bits=400 --send=36
+s1_D10_72 st/up_D10.0000_full.npz --points=72 --s0=0.1
+s1_D8_128 st/lift1231_D8.0000_M96.npz --points=128 --s0=0.1
+s1_D6_128 st/lift1231_D6.0000_M96.npz --points=128 --s0=0.1
+s1_D7_128 st/lift_D7.0000_M96.npz --points=128 --s0=0.1
+s1_D4.25_128 st/lift1231_D4.2500_M96.npz --points=128 --s0=0.1
+s1_D3.3_224 st/lowDhm_x0.00125-0.9_D3.3000_M160.npz --points=224 --s0=0.1

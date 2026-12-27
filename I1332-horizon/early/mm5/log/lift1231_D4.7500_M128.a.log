@@ -1,0 +1,11 @@
+D 4.750000 M 128 Delta 3.2811674413953355 cone series at s0 0.1: last term 2e-69, max|p| on the cone 0.400688, b solved minus stored 1e-18
+  s   0.21 steps   20 K 1.18e+00 2<p^2> 9.753089273114e-02 mean g 2.931854701575e-01 max|m| 5.4273e-01 max|p| 3.1747e-01 constraint 1e-21 17 s
+  s   0.40 steps   39 K 1.39e+00 2<p^2> 6.156526229484e-02 mean g 2.220756277326e-01 max|m| 5.0516e-01 max|p| 2.5283e-01 constraint 1e-21 21 s
+  s   0.80 steps   58 K 1.98e+00 2<p^2> 2.417921192169e-02 mean g 1.230017395646e-01 max|m| 4.4414e-01 max|p| 1.5825e-01 constraint 1e-21 25 s
+  s   1.63 steps   79 K 4.34e+00 2<p^2> 3.208025253335e-03 mean g 3.369044885905e-02 max|m| 3.4925e-01 max|p| 5.7562e-02 constraint 1e-21 30 s
+  s   3.23 steps  107 K 2.11e+01 2<p^2> 3.458608065153e-05 mean g 2.284931370970e-03 max|m| 2.0728e-01 max|p| 5.9061e-03 constraint 1e-21 36 s
+  s   6.43 steps  157 K 5.18e+02 2<p^2> 1.156754975538e-06 mean g 9.823595255903e-06 max|m| 6.3791e-02 max|p| 1.0760e-03 constraint 1e-21 47 s
+  s  12.81 steps  255 K 3.07e+05 2<p^2> 1.265949655985e-06 mean g 1.266076242691e-06 max|m| 5.9939e-03 max|p| 1.1251e-03 constraint 1e-21 69 s
+  s  25.65 steps  452 K 1.15e+11 2<p^2> 1.265975003323e-06 mean g 1.265975003318e-06 max|m| 8.2418e-04 max|p| 1.1251e-03 constraint 1e-21 112 s
+  s  40.00 steps  674 K 1.97e+17 2<p^2> 1.265975003329e-06 mean g 1.265975003329e-06 max|m| 7.9260e-04 max|p| 1.1251e-03 constraint 1e-21 160 s
+ROW {"D": "4.75", "M": 128, "Delta": "3.281167441395335535", "two_p2": "1.265975003328700e-06", "mean_g": "1.265975003328700e-06", "eps": "0.375001740717833282", "max_p": "1.125135e-03", "max_m": "7.926024e-04", "K": "1.969e+17", "constraint": "1.1e-21", "series_last": "2e-69", "steps": 674, "bits": 160, "J": 40, "Jc": 80, "s0": 0.1, "send": 40.0, "tol": 1e-30, "seconds": "160", "state": "lift1231_D4.7500_M128.npz"}

@@ -1,0 +1,9 @@
+s1_D3.7200_192 st/lift1231_D3.7200_M128.npz --points=192 --s0=0.1
+s1_D3.7800_192 st/lift1231_D3.7800_M128.npz --points=192 --s0=0.1
+s1_D4.7500_192 st/lift1231_D4.7500_M128.npz --points=192 --s0=0.1
+s1_D3.6_224 st/lift1231_D3.6000_M160.npz --points=224 --s0=0.1
+s1_D3.45_224 st/lowDmac15_D3.4500_M160.npz --points=224 --s0=0.1
+s1_D3.2_256 st/low_D3.2000_M192.npz --points=256 --s0=0.1
+s1_D74_72 st/release_ls_h25_D74.0000.npz --points=72 --s0=0.14 --J=60 --Jc=200 --tol=1e-60 --bits=400 --send=36
+s1_D85_80 st/rel_D85.0000.npz --points=80 --s0=0.14 --J=60 --Jc=200 --tol=1e-60 --bits=400 --send=36
+s1_D100_80 st/release_ls_h25_D100.0000.npz --points=80 --s0=0.12 --J=70 --Jc=240 --tol=1e-80 --bits=520 --send=36

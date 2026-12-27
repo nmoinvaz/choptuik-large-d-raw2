@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Source/out-1332fill/outer_patch.py", line 284, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "~/Source/out-1332fill/outer_patch.py", line 269, in main
+    o = Outer(path, int(kw.get("bits", 160)), kw.get("mutate"), int(kw.get("points", 0)))
+  File "~/Source/out-1332fill/outer_patch.py", line 127, in __init__
+    self.D, M, self.Delta, m, a = from_cone(path) if ":" in path else from_state(path)
+                                  ~~~~~~~~~^^^^^^
+  File "~/Source/out-1332fill/outer_patch.py", line 101, in from_cone
+    r = [r for r in csv.DictReader(open(CONE)) if (r["solution"], r["D"], r["M"]) == (sol, D, M)]
+                                   ~~~~^^^^^^
+IsADirectoryError: [Errno 21] Is a directory: '~/Source/out-1332fill/data/cone_data.csv'
