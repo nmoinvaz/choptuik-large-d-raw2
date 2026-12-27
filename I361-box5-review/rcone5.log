@@ -1,0 +1,6 @@
+box 5: float64 selection defect |Y - A(cZ)| of the polynomial at e = 0.00506191: 2.28e-15 (must be < 1e-9)
+box 5 [0.00505051, 0.00507331] i=0/32: m 1.5178262275 e m^2 1.1687880e-02 rho/(e m^2) 3.4257 |Y(0,1)| >= 2.73144770 a 3.39e-11 eps 3.5e-02 q 0.205 q_ball 0.205 reach 3.59e-04; ok
+box 5 [0.00575754, 0.00578035] i=31/32: m 1.5153267939 e m^2 1.3272921e-02 rho/(e m^2) 3.0166 |Y(0,1)| >= 2.73310197 a 3.88e-11 eps 3.5e-02 q 0.231 q_ball 0.231 reach 3.11e-04; ok
+box 5: 2 intervals, largest m 1.5178262275, largest e m^2 1.3272921e-02, least |Y(0,1)| 2.73144770; r = 6.090e-13
+PASS
+exit 0

@@ -1,0 +1,6 @@
+direction ('re', 0, 1): |G(x+th) + G(x-th) - 2G(x)|/t^2 = 7.856e+00 (t = 1e-3), times the largest |X'A| 6.307e+05: 4.955e+06 against the program's C 9.010e+09
+direction ('im', 0, 1): |G(x+th) + G(x-th) - 2G(x)|/t^2 = 1.091e+01 (t = 1e-3), times the largest |X'A| 6.307e+05: 6.882e+06 against the program's C 9.010e+09
+direction ('re', 3, 1): |G(x+th) + G(x-th) - 2G(x)|/t^2 = 3.747e+00 (t = 1e-3), times the largest |X'A| 6.307e+05: 2.363e+06 against the program's C 9.010e+09
+direction ('re', 0, 3): |G(x+th) + G(x-th) - 2G(x)|/t^2 = 8.339e+00 (t = 1e-3), times the largest |X'A| 6.307e+05: 5.259e+06 against the program's C 9.010e+09
+direction ('w', 0, 0): |G(x+th) + G(x-th) - 2G(x)|/t^2 = 8.031e+00 (t = 1e-3), times the largest |X'A| 6.307e+05: 5.065e+06 against the program's C 9.010e+09
+exit 0

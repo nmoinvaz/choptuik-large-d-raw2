@@ -1,0 +1,48 @@
+== join /home/sprite/inbox5/box5 /home/sprite/inbox5/logs --mutate=nofactor
+room: with B (both bounds) 1000000 times larger the box still closes (best ellipse and degree taken again); program's B at ellipse 10 is 2.626e+10
+exit 1
+== join /home/sprite/inbox5/box5 /home/sprite/inbox5/logs --mutate=dropnode
+sample 0 is missing
+exit 1
+== join /home/sprite/inbox5/box5 /home/sprite/inbox5/logs --mutate=endpoint
+sample 0 is not node 0 of the box [1/198, 1/173], K 10, J 76, M 31, rho 41/1024
+exit 1
+== join /home/sprite/inbox5/box5 /home/sprite/inbox5/logs --mutate=cosround
+room: with B (both bounds) 419 times larger the box still closes (best ellipse and degree taken again); program's B at ellipse 10 is 2.626e+10
+exit 0
+== cover /home/sprite/inbox5/box5 --mutate=gap
+GAP
+exit 1
+== cover /home/sprite/inbox5/box5 --mutate=dropnode
+sample 0 is missing
+exit 1
+== cover /home/sprite/inbox5/box5 --mutate=endpoint
+sample 0 is not node 0 of the box [1/198, 1/173], K 10, J 76, M 31, rho 41/1024
+exit 1
+== tau /home/sprite/inbox5/box5 /home/sprite/inbox5/logs --mutate=tauF
+KeyError: 'B'
+exit 1
+== tau /home/sprite/inbox5/box5 /home/sprite/inbox5/logs --mutate=tauV
+KeyError: 'B'
+exit 1
+== tau /home/sprite/inbox5/box5 /home/sprite/inbox5/logs
+KeyError: 'B'
+exit 1
+== centres /home/sprite/inbox5/box5 /home/sprite/inbox5/box5 --mutate=centre
+10 centers: the polynomial differs from each by at most 7.77e-02 in the norm of section 2 (python-flint, 200 bits): NOT THE CENTERS
+exit 1
+== end /home/sprite/inbox5/box5 /home/sprite/inbox5/logs --mutate=end
+Lemma 2 FAILS
+exit 1
+== delta /home/sprite/inbox5/box5 hp/data/delta_all.csv --mutate=csvshift
+31 rows with D in [175, 200] ({'direct': 31}); 31 outside |Delta_row - 2 pi/omega(e)| <= 2 pi r/(omega(omega - r)) + err_row (r 6.03e-13); largest diff/allowed 3.63e+03
+exit 1
+== delta /home/sprite/inbox5/box5 hp/data/delta_all.csv --mutate=endpoint
+31 rows with D in [175, 200] ({'direct': 31}); 30 outside |Delta_row - 2 pi/omega(e)| <= 2 pi r/(omega(omega - r)) + err_row (r 6.03e-13); largest diff/allowed 3.54e+04
+exit 1
+== join45 /home/sprite/inbox5/box5 /home/sprite/dl4/inputs/box4 7.11e-13 --mutate=shift
+centers [1.00e-6 +/- 1e-13] apart (norm of section 2), radii 7.11e-13 (box 4) and 6.03e-13 (box 5): NOT JOINED
+exit 1
+== record /home/sprite/inbox5/box5 /home/sprite/inbox5/logs /home/sprite/outbox5rev/code127 --mutate=row
+record of range 5: 61 rows, Z 0.9626, C 9.01e+09, radius 6.03e-13, w, controls and code hashes: 1 differences
+exit 1

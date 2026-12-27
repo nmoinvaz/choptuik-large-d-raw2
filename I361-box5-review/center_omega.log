@@ -1,0 +1,7 @@
+window: powers j < 135, harmonics |mu| <= 90, python-flint at 200 bits
+D = 175 (e = 1/173): e = 0.005780347, D = 175.0000: |F| = 5.567e-09 (powers 0-39 5.6e-09, 40-79 8.9e-16, 80-119 4.4e-19, 120+ 1.1e-26; edge harmonics 2.3e-18; phase 0e+00); program's |X'F| at its nodes <= 8.80e-15
+D = 200 (e = 1/198): e = 0.005050505, D = 200.0000: |F| = 5.559e-09 (powers 0-39 5.6e-09, 40-79 8.0e-16, 80-119 4.4e-19, 120+ 1.3e-26; edge harmonics 2.0e-18; phase 0e+00); program's |X'F| at its nodes <= 8.80e-15
+s = 0.37: e = 0.005550447, D = 182.1657: |F| = 5.565e-09 (powers 0-39 5.6e-09, 40-79 8.6e-16, 80-119 4.4e-19, 120+ 1.2e-26; edge harmonics 2.2e-18; phase 4e-59); program's |X'F| at its nodes <= 8.80e-15
+s = -0.61: e = 0.005192824, D = 194.5734: |F| = 5.560e-09 (powers 0-39 5.6e-09, 40-79 8.2e-16, 80-119 4.4e-19, 120+ 1.3e-26; edge harmonics 2.1e-18; phase 4e-59); program's |X'F| at its nodes <= 8.80e-15
+residual below the program's R at the nodes: NO
+exit 1

@@ -1,0 +1,4 @@
+box 5: e in [1/198, 1/173], 32 intervals (covering the box: True), r = 6.090e-13 (1.01 times the join log's), N 100, L 64
+  largest m = 1.51782640113; largest e m^2 = 0.013273049 on [0.00575754, 0.00578035]; least rho/(e m^2) = 3.01657; least |Y(0,1)| = 2.7314477; largest a = 1.315e-12
+  largest eps (E within eps of E0) 3.50e-02, largest contraction constants: center 0.2306, ball 0.2306; the test passes for every radius up to 4.76e-02; defect of the selection equation at 3 points: 6.58e-12 (must be < 1e-5)
+PASS (rho = 41/1024, every interval needs e m^2 < rho, |Y(0,1)| > 0, E's contraction on the ball, the selection defect small, and the intervals to cover the box)
