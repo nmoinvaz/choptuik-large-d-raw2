@@ -1,0 +1,7 @@
+s1_K1024_a: p* -0.00902492100684436 +- 2.2e-15, 13 shared zeros, T* 0.7467666916
+  half-echo periods 2.38901 2.39248 2.38939 2.38936 2.38910 2.38915 2.38916 2.38917 2.38912 2.38918 2.38923
+  full-echo periods 2.39079 2.38934 2.38913 2.38916 2.38916
+  departure: -ln(T* - t) = c + 0.4635 ln(1/|p - p*|), 82 runs, rms 0.089
+  undecided at p = -0.00902492100684436 (), t = 0.74676669, 16 zeros, 2m/r 0.3049; reached lo -0.009024921006846603 hi -0.009024921006842117
+  off by +1.0e-03: disperse, 6 zeros, 3 shared, periods 2.3845
+  off by -1.0e-03: bh, 5 zeros, 3 shared, periods 2.3969

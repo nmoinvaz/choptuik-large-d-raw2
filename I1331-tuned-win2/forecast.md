@@ -309,3 +309,10 @@ How the words are read (fixed now):
 - the run has left solution 2 at the first zero where its distance to solution 2 exceeds 0.1;
 - "two full echoes" are the values at k and k + 2, from five clean zeros after the leaving, both within 1 %, with the
   distance to solution 1 under 0.02 at all five.
+
+### Control at h = 1/1024, scored 02:18 UTC
+p* = -0.0090249210068 (forecast: between -0.012 and -0.006, met), half echoes within 0.14 % of 2.389189 (forecast 0.3 %,
+met), five full echoes (met), departure slope 0.4635 against 0.4614 (+0.5 %, met). Time 55 min (forecast 15 min, missed).
+
+### Second test, scored 02:20 UTC
+Not testable: p = +0.008 and +0.016 are undecided (the arrays halt at the end), so no bisection. E = 0 not run.

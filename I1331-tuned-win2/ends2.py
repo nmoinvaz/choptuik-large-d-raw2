@@ -5,7 +5,7 @@ for f in sys.argv[1:]:
     d = np.load(f)
     m = json.loads(str(d["meta"]))
     z = d["zeros"]
-    print(f.split("/")[-1], {k: m[k] for k in ("p", "outcome", "t_end", "max_mu",
+    print(f.split("/")[-1], {k: m[k] for k in ("p", "outcome", "why", "halt", "t_end", "max_mu", "deep_mu",
                                                "end", "zeros", "regrids")})
     print("  zeros", " ".join(f"{v:.8f}" for v in z))
     if len(z) > 2:
