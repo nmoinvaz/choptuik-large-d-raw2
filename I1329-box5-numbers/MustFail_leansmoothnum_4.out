@@ -1,0 +1,222 @@
+review/MustFail_leansmoothnum_4.lean:18:9: error: Invalid `⟨...⟩` notation: The expected type
+  0 < b5_N ∧
+      b5_Z_d < b5_N ∧
+        thetaOf b5_N b5_Z_d 6 ≤ 1 ∧
+          2 ^ 6 * thetaOf b5_N b5_Z_d 6 ≤ 3 ∧
+            (∀ j ≤ 6, 0 ≤ cosLow (thetaOf b5_N b5_Z_d 6) j) ∧
+              b5_Z_c0 + ↑b5_Z_d * ↑b5_N * 2 ^ (-30) ≤ cosLow (thetaOf b5_N b5_Z_d 6) 6 →
+    False
+is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+review/MustFail_leansmoothnum_4.lean:19:2: error: No goals to be solved
+review/MustFail_leansmoothnum_4.lean:21:56: error: Tactic `decide` failed for proposition
+  ¬b5_Z_val ≤ box5.Z
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match box5.Z.blt b5_Z_val, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:33:10: error: Type mismatch
+  h
+has type
+  ‖f ↑x‖ ≤ (↑(b5_Z_m + b5_Z_tau) + ↑b5_Z_eps) / ↑b5_Z_c0 + ↑b5_Z_eps
+but is expected to have type
+  ¬‖f ↑x‖ ≤ (↑(b5_Z_m + b5_Z_tau) + ↑b5_Z_eps) / ↑b5_Z_c0 + ↑b5_Z_eps
+review/MustFail_leansmoothnum_4.lean:36:9: error: Invalid `⟨...⟩` notation: The expected type
+  0 < b5_N ∧
+      b5_R_d < b5_N ∧
+        thetaOf b5_N b5_R_d 6 ≤ 1 ∧
+          2 ^ 6 * thetaOf b5_N b5_R_d 6 ≤ 3 ∧
+            (∀ j ≤ 6, 0 ≤ cosLow (thetaOf b5_N b5_R_d 6) j) ∧
+              b5_R_c0 + ↑b5_R_d * ↑b5_N * 2 ^ (-30) ≤ cosLow (thetaOf b5_N b5_R_d 6) 6 →
+    False
+is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+review/MustFail_leansmoothnum_4.lean:37:2: error: No goals to be solved
+review/MustFail_leansmoothnum_4.lean:39:56: error: Tactic `decide` failed for proposition
+  ¬b5_R_val ≤ box5.R
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match box5.R.blt b5_R_val, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:51:10: error: Type mismatch
+  h
+has type
+  ‖f ↑x‖ ≤ (↑(b5_R_m + b5_R_tau) + ↑b5_R_eps) / ↑b5_R_c0 + ↑b5_R_eps
+but is expected to have type
+  ¬‖f ↑x‖ ≤ (↑(b5_R_m + b5_R_tau) + ↑b5_R_eps) / ↑b5_R_c0 + ↑b5_R_eps
+review/MustFail_leansmoothnum_4.lean:52:52: error: Tactic `decide` failed for proposition
+  ¬b5_Z_m < box5.Z
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match b5_Z_m.blt box5.Z, true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:53:67: error: Tactic `decide` failed for proposition
+  ¬9 / 5 * box5.R < b5_Rmax
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match (9 / 5 * box5.R).blt b5_Rmax, true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:54:54: error: Tactic `decide` failed for proposition
+  ¬b5_high ≤ box5.Z
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match box5.Z.blt b5_high, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:55:54: error: Tactic `decide` failed for proposition
+  ¬b5_wide ≤ box5.Z
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match box5.Z.blt b5_wide, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:56:43: error: Tactic `decide` failed for proposition
+  ¬b5_q < 1
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match b5_q.blt 1, true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:57:59: error: Tactic `decide` failed for proposition
+  ¬b5_rhoQ * b5_eps1 < 1
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match (b5_rhoQ * b5_eps1).blt 1, true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:58:101: error: Tactic `decide` failed for proposition
+  ¬qbRat b5_rhoQ b5_eMax b5_K b5_Wb b5_Zb b5_Pb b5_Eb b5_eps1 ≤ b5_q
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match b5_q.blt (qbRat b5_rhoQ b5_eMax b5_K b5_Wb b5_Zb b5_Pb b5_Eb b5_eps1), false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:59:66: error: Tactic `decide` failed for proposition
+  ¬b5_res < (1 - b5_q) * b5_eps1
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match b5_res.blt ((1 - b5_q) * b5_eps1), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:61:2: error: Type mismatch
+  qb_le_box hρ ?m.25 ?m.26 ?m.27 ?m.28 ?m.29 ?m.30 ?m.31 ?m.32 b5_rho_eps b5_qb_le h0 h1
+has type
+  qb ρ e' ↑b5_K ↑b5_Wb ↑b5_Zb ↑b5_Pb ↑b5_Eb ↑b5_eps1 ≤ ↑b5_q
+but is expected to have type
+  ¬qb ρ e' ↑b5_K ↑b5_Wb ↑b5_Zb ↑b5_Pb ↑b5_Eb ↑b5_eps1 ≤ ↑b5_q
+review/MustFail_leansmoothnum_4.lean:63:57: error: Tactic `decide` failed for proposition
+  ¬yDist12 ≤ yBudget12
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match yBudget12.blt yDist12, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:64:57: error: Tactic `decide` failed for proposition
+  ¬yDist23 ≤ yBudget23
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match yBudget23.blt yDist23, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:65:57: error: Tactic `decide` failed for proposition
+  ¬yDist34 ≤ yBudget34
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match yBudget34.blt yDist34, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:66:57: error: Tactic `decide` failed for proposition
+  ¬yDist45 ≤ yBudget45
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match yBudget45.blt yDist45, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+review/MustFail_leansmoothnum_4.lean:67:62: error: Tactic `decide` failed for proposition
+  ¬recDist ≤ box1.r - inf.r
+because its `Decidable` instance
+  instDecidableNot
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match (box1.r - inf.r).blt recDist, false with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯

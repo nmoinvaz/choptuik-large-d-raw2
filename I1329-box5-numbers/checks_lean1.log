@@ -1,0 +1,8 @@
+tools/gen_nk_numbers.py --check: exit 0
+tools/gen_nk_centers.py --check: exit 0
+review/make_mustfail_leanbox5.py --check: exit 0
+review/check_leanbox5.py: exit 0
+review/check_leannk.py: exit 0
+review/make_mustfail_leansmooth.py --check: exit 0
+review/make_mustfail_leanbind.py --check: exit 0
+review/check_leansmooth.py: exit 0

@@ -1,0 +1,13 @@
+box 5: 1 of 61 nodes, X.npy not stored, node code 85d02920a105e5db
+node 30/61: e 5.4154e-03 (up to 9.4e-06 away) near columns 0.0000, w 0.0e+00, high 0.0000, wide 0.0000; R nan; |X'A| 2.66e-01 (box 2.66e-01); tau 2.5e-20, 3.7e-27
+ellipses: 3: nan, nan; 4: nan, nan; 5: nan, nan; 6: nan, nan; 8: nan, nan; 10: nan, nan; 12: nan, nan; 14: nan, nan; 17: nan, nan; 20: nan, nan;
+node 30: 157.9 s (157.3 s of CPU); q 0.1289, k 1.000055, TE 6.74e-28, tE 7.82e-28; bad so far 2
+control: 0 nodes bit equal here, 1 differ here, of which not run on Windows-AMD64: [30]
+largest difference from the stored norms 9.7e-04 (relative)
+rounding term: share of the stored tF -6.71e-04 to -6.71e-04, |X'| -6.6314495581e-09; tF of every node within 0.00e+00, tV within 1.00e+00, tolerance 0.00e+00
+1 nodes: 157.9 s a node (157.3 s of CPU); this run 158 s
+FAIL: node 30: n differs from the stored one by 9.7e-04 of it
+FAIL: node 30: q is not the q of the stored norms
+FAIL: tF and tV of the nodes do not come from one |X'|
+FAIL: box 5, 3 controls; no file written
+exit 1

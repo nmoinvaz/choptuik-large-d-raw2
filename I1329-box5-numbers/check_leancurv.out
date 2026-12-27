@@ -1,0 +1,17 @@
+ok   eta: |hc(e')/hc(e) - 1| <= eta_m worst ratio 0.994319 over 3636 points
+ok   dE_bound: |(H' - H) Q| <= sum eta_j row_j + eta_max eps + (1 + gH)(out + qe) worst actual/bound 0.9979
+ok   prog: nk_box.change has the formulas of etaP and dEprog
+ok   prog: the program's dE >= the proved bound (dE_arith) worst lhs/rhs 0.997682
+ok   odd: |a_p| <= 1/sqrt(1 + wlow^2) + e for odd mu (the program's Amax) worst 0.9997
+ok   even: the (0,0) harmonic is above Amax (so hXA for every f needs XA >= 1 + e) worst 4.9757
+ok   odd: the column norm of X A P (odd harmonics) is below the one over every harmonic 1.7808 <= 1.7808
+ok   ball: residual < (1 - q) eps puts the fixed point in the ball (hEball_of_data2) 0 violations
+ok   qbT: qb(e) <= qbT(gH, b) for gH >= 1, e <= b (qb_le_qbT) worst 0.9718
+ok   cauchy: |Df(x)k - Df(x0)k| <= M/rho1^2 |x - x0| |k| (second_diff_cauchy) worst 0.2609
+FAIL prog_curv: nk_point.curvature is 4 sup(x)/(x - r)^2 with sup = XA k G, k = 1/(1 - r2/w0)
+ok   prog_curv: harith equals 4 XA k Gn/(r2 - r)^2
+ok   data: qmov/eps <= 2 on the stored norms of nk_box_numbers1.json worst 0.0426
+ok   data: qmov/eps <= 2 on the stored norms of nk_box_numbers2.json worst 0.0711
+ok   data: qmov/eps <= 2 on the stored norms of nk_box_numbers3.json worst 0.1563
+ok   data: qmov/eps <= 2 on the stored norms of nk_box_numbers4.json worst 0.2132
+ok   data: qmov/eps <= 2 on the stored norms of nk_box_numbers5.json worst 0.2558
