@@ -316,3 +316,17 @@ met), five full echoes (met), departure slope 0.4635 against 0.4614 (+0.5 %, met
 
 ### Second test, scored 02:20 UTC
 Not testable: p = +0.008 and +0.016 are undecided (the arrays halt at the end), so no bisection. E = 0 not run.
+
+## Step 4, third round. Written 02:26 UTC, before its runs
+
+Label: "no deep collapse" = dispersed, or halted with the halt starting within 32 cells of the end (or beyond) and under
+0.5 at every cell 32 or more inside. "Undecided" (everything else that is not a black hole) still stops a bisection.
+Threshold only if on each side the deep smallest scale of the ten closest runs is under 1/10 of that of the ten runs
+nearest 1e4 times farther from p*; else a race.
+
+| Run | forecast |
+| :-- | :-- |
+| control, solution 1, h = 1/512, rerun | p* = -0.0090614375826 to all digits; 0 labels changed; a threshold |
+| planted race, solution 1, h = 1/512, end from r < 1.15 | called a race; its boundary has few echoes |
+| solution 2, h = 1/1024, E = 1e-5 | bisection runs; first full echo within 2 % of 2.902559, then 2 full echoes within 1 % of 2.389189 with distance to solution 1 under 0.02 |
+| solution 2, E = 0 | the same two periods |
