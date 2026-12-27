@@ -10,7 +10,15 @@
 | 6 | 20 | 29 | 36 | 21.53 | 4e-13 | - | 33.5 | fails: converged to 3.830, table 3.082 |
 | 6 | 20 | 29 | 40 | 21.53 | 3e-14 | - | 34.5 | fails: converged to 3.390, table 3.082 |
 | 6 | 20 | 29 | 44 | 21.53 | 2e-15 | - | 35.4 | fails: converged to 3.022, table 3.082 |
+| 6 | 12 | 41 | 48 | 16.44 | 8e-13 | - | 27.6 | fails: converged to 4.364, table 4.839 |
+| 6 | 12 | 41 | 56 | 16.44 | 4e-14 | - | 28.7 | fails: converged to 4.288, table 4.839 |
+| 6 | 12 | 41 | 64 | 16.44 | 3e-15 | - | 29.7 | fails: not converged |
+| 6 | 12 | 41 | 88 | 16.44 | 1e-17 | - | 32.0 | fails: not converged |
+| 6 | 11 | 41 | 48 | 15.75 | 3e-12 | - | 26.5 | fails: not converged |
+| 6 | 11 | 41 | 56 | 15.75 | 2e-13 | - | 27.5 | fails: not converged |
+| 6 | 11 | 41 | 64 | 15.75 | 1e-14 | - | 28.4 | fails: converged to 4.192, table 5.317 |
+| 6 | 11 | 41 | 88 | 15.75 | 5e-17 | - | 30.6 | fails: converged to 4.192, table 5.317 |
 
-E_N below a threshold fails: largest working 15.7, smallest failing 12.4 in log10: does NOT separate
+E_N below a threshold fails: largest working 15.7, smallest failing 11.6 in log10: does NOT separate
 
-N^p above a threshold fails: largest working 26.7, smallest failing 30.6 in log10: separates
+N^p above a threshold fails: largest working 26.7, smallest failing 26.5 in log10: does NOT separate

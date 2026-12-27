@@ -16,3 +16,7 @@ log10 N^p at N 48, 56, 64, 88: D 12 27.6, 28.7, 29.7, 32.0; D 11 26.5, 27.5, 28.
 Forecast: N 88 does not converge at either D. At D 11, N 48 and 56 converge within 1e-3 of the table. At D 12,
 N 48 converges within 1e-2. No two N agree below 1e-6 at either D, so neither point is solved with one radius piece.
 Under 30 min for the eight runs, peak under 2 GB.
+
+Score (00:16, sweep_table.md): mostly wrong. N 88 did not converge at D 12 but did at D 11, on solution 4. D 11 at N 48
+and 56 did not converge. D 12 at N 48 converged, near solution 5. Held: neither point is solved on solution 6, no two N
+agree below 1e-6 (D 11 N 64 and 88 differ by 3.0e-06), and the eight runs took under 30 min. Peak memory was not recorded.

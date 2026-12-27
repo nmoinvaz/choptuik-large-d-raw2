@@ -7,10 +7,10 @@
 | 6 | 11 | 65 | 88 | 15.75 | 5e-17 | 3e-01 | 30.6 | fails |
 | 6 | 20 | 57 | 112 | 21.53 | 3e-25 | 3e-02 | 44.1 | fails |
 | 6 | 31 | 49 | 112 | 27.93 | 2e-31 | 6e-03 | 57.2 | fails |
-| 6 | 20 | 29 | 36 | 21.53 | 4e-13 | - | 33.5 | works |
+| 6 | 20 | 29 | 36 | 21.53 | 4e-13 | - | 33.5 | fails: converged to 3.830, table 3.082 |
 | 6 | 20 | 29 | 40 | 21.53 | 3e-14 | - | 34.5 | fails: converged to 3.390, table 3.082 |
 | 6 | 20 | 29 | 44 | 21.53 | 2e-15 | - | 35.4 | fails: converged to 3.022, table 3.082 |
 
-E_N below a threshold fails: largest working 15.7, smallest failing 13.6 in log10: does NOT separate
+E_N below a threshold fails: largest working 15.7, smallest failing 12.4 in log10: does NOT separate
 
-N^p above a threshold fails: largest working 33.5, smallest failing 30.6 in log10: does NOT separate
+N^p above a threshold fails: largest working 26.7, smallest failing 30.6 in log10: separates

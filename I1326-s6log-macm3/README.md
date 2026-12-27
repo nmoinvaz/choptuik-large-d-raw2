@@ -6,6 +6,8 @@ Code: branch `wip/i1326-s6-log` of choptuik-large-d, `solver/inner_conv/log_coll
 Python: `venv-1328s4`.
 
 - `st/s6.jsonl`: one record per solve. `st/s6_*.npz`: the solved states.
-- `logs/`: the output of each command; its first line is the command.
+- `logs/`: the output of each command.
+- `cone.jsonl`, `cone_table.md`: the exponent p at the cone and two loss measures (`cone_exponent.py`, `cone_table.py`).
+- `sweep_table.md`: the sweep in N at D 12 and 11 (`sweep.sh`, `diag4.py`, `sweep_table.py`).
 - `forecast.md`: forecasts and scores. `RESUME.md`: where the work stands.
 - The first start is the series state `s6_D20_M57_J450_a0.062.txt` of the #1326 series walk (copied to `seeds/`).

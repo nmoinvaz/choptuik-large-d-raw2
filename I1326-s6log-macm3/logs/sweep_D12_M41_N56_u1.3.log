@@ -1,14 +1,31 @@
-Traceback (most recent call last):
-  File "/Users/nathan/Source/choptuik-large-d-raw2/I1326-s6log-macm3/diag4.py", line 14, in <module>
-    u0 = f"{lc.CENTER / lc.near_scale(D, M, uend, path):.3g}" if u0 == "auto" else u0
-                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wip-i1326-s6-log/solver/inner_conv/log_colloc.py", line 407, in near_scale
-    s = Log(D, int(M), 16, ue, "0.05", "0"); return float(np.exp(s.unpack(start(s, path))[2].h[0]))
-                                                                          ~~~~~^^^^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wip-i1326-s6-log/solver/inner_conv/log_colloc.py", line 342, in start
-    a, w, Y, Z = series(path); k = min(2 * s.K, Y.shape[1]); B = s.B[:, :k]; aa = float(a)
-                 ~~~~~~^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wip-i1326-s6-log/solver/inner_conv/log_colloc.py", line 294, in series
-    with open(path) as f: h = f.readline().split(); v = np.array([parts(q) for q in f.read().split()])
-         ~~~~^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: 'seeds/s6_D12_M65_J2090_a0.075.txt'
+u0 0.0414
+it 1: before the step eq Y 4.7e-07 eq Z 8.7e-06 cone 7.4e-06; step 1.68e+00 damping 0.5 Delta after 4.4931274929592
+it 2: before the step eq Y 4.1e-02 eq Z 1.2e-01 cone 3.6e-03; step 6.39e-01 damping 1 Delta after 4.2577384834391
+it 3: before the step eq Y 2.5e-02 eq Z 4.3e-01 cone 1.8e-03; step 3.39e-01 damping 1 Delta after 4.2866417780687
+it 4: before the step eq Y 4.5e-03 eq Z 7.6e-01 cone 3.1e-04; step 9.70e-02 damping 1 Delta after 4.2877228077405
+it 5: before the step eq Y 3.3e-05 eq Z 5.0e-03 cone 3.3e-06; step 2.55e-02 damping 1 Delta after 4.2879156669679
+it 6: before the step eq Y 6.6e-05 eq Z 9.4e-03 cone 3.2e-06; step 1.75e-03 damping 1 Delta after 4.2883735573665
+it 7: before the step eq Y 8.7e-08 eq Z 5.9e-06 cone 6.8e-09; step 1.09e-05 damping 1 Delta after 4.2883756892715
+it 8: before the step eq Y 7.9e-12 eq Z 1.1e-09 cone 5.6e-13; step 2.27e-10 damping 1 Delta after 4.2883756893320
+it 9: before the step eq Y 1.5e-21 eq Z 1.0e-19 cone 1.2e-22; step 2.02e-12 damping 1 Delta after 4.2883756893313
+it 10: before the step eq Y 1.6e-25 eq Z 4.4e-25 cone 1.4e-26; step 1.78e-12 damping 1 Delta after 4.2883756893317
+it 11: before the step eq Y 1.6e-25 eq Z 2.0e-23 cone 1.1e-26; step 8.55e-13 damping 1 Delta after 4.2883756893317
+it 12: before the step eq Y 7.2e-26 eq Z 1.0e-23 cone 3.4e-27; step 1.23e-12 damping 1 Delta after 4.2883756893321
+it 13: before the step eq Y 8.3e-26 eq Z 3.4e-25 cone 6.9e-27; step 2.58e-12 damping 1 Delta after 4.2883756893314
+it 14: before the step eq Y 1.9e-25 eq Z 2.7e-24 cone 1.7e-26; step 1.63e-12 damping 1 Delta after 4.2883756893318
+it 15: before the step eq Y 7.5e-26 eq Z 7.0e-24 cone 5.3e-27; step 1.58e-12 damping 1 Delta after 4.2883756893321
+it 16: before the step eq Y 1.7e-25 eq Z 1.7e-23 cone 7.2e-27; step 7.97e-13 damping 1 Delta after 4.2883756893320
+it 17: before the step eq Y 5.6e-26 eq Z 7.8e-24 cone 2.7e-27; step 1.63e-12 damping 1 Delta after 4.2883756893315
+it 18: before the step eq Y 1.3e-25 eq Z 3.5e-25 cone 1.1e-26; step 1.15e-12 damping 1 Delta after 4.2883756893319
+it 19: before the step eq Y 6.9e-26 eq Z 2.0e-25 cone 5.7e-27; step 9.62e-13 damping 1 Delta after 4.2883756893321
+it 20: before the step eq Y 4.9e-26 eq Z 6.1e-24 cone 3.3e-27; step 9.26e-13 damping 1 Delta after 4.2883756893320
+it 21: before the step eq Y 1.0e-25 eq Z 1.4e-23 cone 5.5e-27; step 1.39e-12 damping 1 Delta after 4.2883756893316
+it 22: before the step eq Y 1.3e-25 eq Z 4.3e-24 cone 7.8e-27; step 2.54e-12 damping 1 Delta after 4.2883756893324
+it 23: before the step eq Y 2.5e-25 eq Z 6.8e-25 cone 2.3e-26; step 2.08e-12 damping 1 Delta after 4.2883756893316
+it 24: before the step eq Y 2.8e-25 eq Z 2.3e-24 cone 2.2e-26; step 4.39e-13 damping 1 Delta after 4.2883756893316
+it 25: before the step eq Y 2.0e-26 eq Z 2.8e-24 cone 9.3e-28; step 1.06e-12 damping 1 Delta after 4.2883756893319
+it 26: before the step eq Y 3.1e-26 eq Z 7.3e-25 cone 2.6e-27; step 6.08e-13 damping 1 Delta after 4.2883756893320
+it 27: before the step eq Y 2.3e-26 eq Z 3.2e-24 cone 1.2e-27; step 1.21e-12 damping 1 Delta after 4.2883756893316
+it 28: before the step eq Y 8.1e-26 eq Z 3.5e-25 cone 6.6e-27; step 9.63e-13 damping 1 Delta after 4.2883756893319
+it 29: before the step eq Y 6.0e-26 eq Z 7.2e-25 cone 4.6e-27; step 1.04e-12 damping 1 Delta after 4.2883756893316
+it 30: before the step eq Y 7.0e-26 eq Z 1.2e-24 cone 5.2e-27; step 1.78e-13 damping 1 Delta after 4.2883756893316

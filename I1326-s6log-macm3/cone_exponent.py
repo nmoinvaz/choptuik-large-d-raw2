@@ -32,7 +32,7 @@ spec.loader.exec_module(lc)
 
 OUT = "/Users/nathan/Source"
 UEND, GRID_N, L = "1.3", 96, 2048
-AT = (36, 40, 44, 48, 64, 80, 88, 96, 112)
+AT = (36, 40, 44, 48, 56, 64, 80, 88, 96, 112)
 # solution, D, state, the M and N of the solves at this D, result, p of the note
 CASES = [
     (3, "7.3", "{S}/s3_D7.3_M33_J1900.txt", None, None, "works (not at this D: D 6 has no stored state)", None),

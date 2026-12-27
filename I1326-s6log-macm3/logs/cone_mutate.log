@@ -3,14 +3,24 @@ background 4 D 12: 5 s
 background 4 D 8: 11 s
 background 4 D 7.5: 12 s
 background 5 D 10: 9 s
-background 6 D 11: 9 s
-background 6 D 20: 5 s
-background 6 D 31: 5 s
+background 6 D 11: 28 s
+background 6 D 12: 22 s
+background 6 D 20: 12 s
+background 6 D 31: 10 s
 3 D  7.3 M 33 N  66 u0 0.0177  g 0.6666  Re p  -6.95 (note None)  kappa -0.3333 grid 0.3334  v(cone) 2e-05  Im p -3.6..-118  E_1 2e+31  E_M 2e+31  N16 None None  works (not at this D: D 6 has no stored state)  CHECK FAILS
 4 D   12 M 57 N  84 u0 0.0789  g 0.6250  Re p -18.50 (note 12.3)  kappa -0.2500 grid 0.3750  v(cone) 2e-05  Im p -6.5..-369  E_1 3e+91  E_M 3e+91  N16 None None  works  CHECK FAILS
 4 D    8 M 65 N 124 u0 0.0153  g 0.7145  Re p  -6.33 (note None)  kappa -0.4290 grid 0.2855  v(cone) 2e-05  Im p -2.5..-163  E_1 3e+26  E_M 3e+26  N16 None None  works  CHECK FAILS
 4 D  7.5 M 73 N 148 u0 0.0108  g 0.7283  Re p  -5.43 (note 9.1)  kappa -0.4566 grid 0.2717  v(cone) 2e-05  Im p -2.2..-159  E_1 1e+18  E_M 1e+18  N16 None None  works  CHECK FAILS
 5 D   10 M 57 N 112 u0 0.0276  g 0.7145  Re p  -8.66 (note 13.0)  kappa -0.4289 grid 0.2855  v(cone) 2e-05  Im p -2.8..-159  E_1 8e+27  E_M 8e+27  N16 None None  works  CHECK FAILS
 6 D   11 M 65 N  88 u0 0.0291  g 0.7314  Re p  -9.14 (note None)  kappa -0.4627 grid 0.2687  v(cone) 2e-05  Im p -2.6..-166  E_1 7e+30  E_M 7e+30  N16 None None  fails  CHECK FAILS
+     E_1 at N: 36:7e+30  40:7e+30  44:7e+30  48:7e+30  56:7e+30  64:7e+30  80:7e+30  88:7e+30  96:7e+30  112:7e+30
+     smooth tail at N: 36:4e-12  40:2e-13  44:9e-15  48:4e-16  64:2e-21  88:1e-29
+6 D   12 M 65 N  88 u0 0.0414  g 0.7132  Re p -11.05 (note None)  kappa -0.4265 grid 0.2868  v(cone) 2e-05  Im p -3.0..-198  E_1 3e+36  E_M 3e+36  N16 None None  not run  CHECK FAILS
+     E_1 at N: 36:4e+36  40:4e+36  44:4e+36  48:4e+36  56:4e+36  64:4e+36  80:4e+36  88:3e+36  96:3e+36  112:3e+36
+     smooth tail at N: 36:1e-12  40:4e-14  44:2e-15  48:7e-17  64:1e-22  88:2e-31
 6 D   20 M 57 N 112 u0 0.207  g 0.6006  Re p -42.75 (note None)  kappa -0.2012 grid 0.3994  v(cone) 3e-05  Im p -10.1..-578  E_1 2e+181  E_M 2e+181  N16 None None  fails  CHECK FAILS
+     E_1 at N: 36:2e+181  40:2e+181  44:2e+181  48:2e+181  56:2e+181  64:2e+181  80:2e+181  88:2e+181  96:2e+181  112:2e+181
+     smooth tail at N: 36:2e-16  40:3e-18  44:6e-20  48:1e-21  64:8e-29  88:3e-33
 6 D   31 M 49 N 112 u0 0.567  g 0.4989  Re p 6217.98 (note None)  kappa 0.0023 grid 0.5011  v(cone) 4e-05  Im p 1197.1..58659  E_1 2e-02  E_M 2e+00  N16 387 None  fails  CHECK FAILS
+     E_1 at N: 36:4e-01  40:4e-01  44:3e-01  48:3e-01  56:2e-01  64:2e-01  80:9e-02  88:6e-02  96:4e-02  112:2e-02
+     smooth tail at N: 36:2e-19  40:2e-21  44:2e-23  48:1e-25  64:1e-33  88:7e-34
