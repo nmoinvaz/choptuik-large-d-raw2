@@ -65,3 +65,27 @@ FORECAST 11 at D 25: M 105 2x50+82 3.27953 within 1e-5, M step below 5e-6, then 
 2026-12-27 04:53 UTC RESULT 9 at D 19: vectors back within 3.3e-27. Control at M 41 (old small system): 4.7e-5, GMRES mends it there, so M 41 is no control. 7 at D 13.7 first solve 4.6115318200, start 1.1e-7 off
 2026-12-27 04:55 UTC RESULT control solver --mutate=double at 10's start, M 89 3x44+68: 2.6e12 and 4.0e13, exit 1 (forecast above 1e3). 7 at D 13.7: M step +4.2e-12
 2026-12-27 04:58 UTC RESULT 7 at D 13.7: 4.6115318200418, M step +4.2e-12, step in points below 1e-13, start 1.1e-7 off, 681 s, 8.3 GB (forecast: 5e-7, 1e-8, 12 min, 7 GB)
+2026-12-27 05:06 UTC RESULT 7 at D 13.7 from 1e-5 off: back in 13 digits, vectors within 1.8e-26
+2026-12-27 05:10 UTC RESULT 8 at D 18.3 from 1e-5 off: back in 13 digits. 6 at D 10 M step 89 to 97 +1.2e-7 (forecast below 1e-7: missed by 20%). 11 at D 25 M 105 2x50+82 ends near 3.28006, 5.3e-4 above the series (forecast 1e-5: MISSED)
+2026-12-27 05:13 UTC RESULT 11 at D 25 M 105 2x50+82: 3.2800606253, +5.3e-4 from the series, weakest value 1e-46. Solution 10's errors at M 89, 97, 105 were 1.7e-4, 1e-6, 1e-8: a hundredth for 8 harmonics. FORECAST 11: M 121 within 1e-6 of 3.279531683, step 121 to 129 below 1e-7. So M 113 left out
+RESULT 6 at D 10: M 97 5.9353124571, M step +1.2e-7, step in points -1.8e-8
+2026-12-27 05:15 UTC RESULT one step for 10 on 2x50+78: 5.3e-17, period unchanged in 13 digits, residual 4.3e-32 after it
+FORECAST 7 at D 13.2, 12.7, 12.2, 11.75 with M 89, then 97: starts below 1e-6 off, M steps below 1e-9, 1e-8, 1e-7, 1e-7; steps in points below 1e-10; 10 to 13 min and 8 to 9 GB each
+2026-12-27 05:21 UTC RESULT 11 at D 25 M 121 2x50+82: first step 3.46e-3 to 3.2800514, as at M 105. So the 5.3e-4 is not M (my forecast was WRONG); stopped. It is points at the cone: solution 10's error fell 13 times from 68 to 78 there. FORECAST 118 points at the cone, M 97: within 1e-6 of 3.279531683; 118 to 130 below 1e-6; M step below 1e-6
+RESULT 7 at D 13.2 M 89: 4.7930091611
+2026-12-27 05:25 UTC RESULT 11 at D 25 with 118 points at the cone, M 97: weakest value 4e-51, first step 8.4: worse, stopped (forecast WRONG again)
+FORECAST seven layouts at M 57 (cheap, 11 at D 25, each from the series start): those that hold agree with each other to 1e-6 whatever their value; I expect the longer cone piece (cut 0.1 or uend 2.0) to hold and uend 1.3 with cut 0.2 to be off
+RESULT 7 at D 13.2 M step +8e-11 (first two steps)
+2026-12-27 05:30 UTC RESULT layouts at M 57: stopped, 17 harmonics a period are too few (steps of 2)
+RESULT chtails.py: last Chebyshev coefficients of the cone's piece over the weakest singular value: 11 (82 points, M 105) 1e-48 / 1e-46, error 5e-4; 10 (78, M 105) 1e-43 / 9e-42, error 2e-7; 9 (70) 1e-41 / 2e-35, 1e-7 or less; 7 at D 13.7 (75) 1e-42 / 3e-36, 1e-12. The coefficients fall by 0.38 decades a point, the value by 0.12. So more points help, but only from a state already solved on nearly as many: with 118 at once the start's own roughness is amplified
+FORECAST 11 at D 25, from the 82-point state: 94 points within 1e-6 of 3.279531683 (first step 5e-4), 104: step in points below 1e-6, M step to 113 below 1e-6
+2026-12-27 05:31 UTC RESULT 7 at D 13.2: 4.7930091611471, M step +8.1e-11, in points -4.0e-13, start 1.2e-7 off, 832 s, 8.7 GB
+2026-12-27 05:39 UTC RESULT 11 at D 25 with 94 points at the cone from the 82-point state: first step 0.59, second 0.025, period 3.2092, 0.07 from the series: stopped, forecast WRONG (third time). Solution 11 stays out of the table
+RESULT the two weakest values in my table of 05:31 were of two kinds: the small system's (11: 1e-46) and the whole tangent's (10: 9e-42, 7: 3e-36). With the small system's for all: 11 2.9e-2, 10 2.8, 7 at D 13.7 4.3e-7. So 11's ratio is SMALLER than 10's, and "points at the cone" is not shown to be the cause of its 5.3e-4
+FORECAST known vectors on 11's 82-point state: if they fail the state is no solution of its own equations (solver fault); if they come back within 1e-3 it is truncation. I expect they come back. gam x 1.01: 7 at D 12.7 below 1e-10, 6 at D 9.4 below 1e-9
+2026-12-27 05:50 UTC RESULT 7 at D 12.7: 4.9941913166301, M step +1.1e-9, in points -1.3e-12, start 4.5e-8 off. 8 at D 17.6: 3.8772956017725, +1.9e-10, -2.3e-10, start 4.9e-8 off, 1765 s, 6.6 GB
+2026-12-27 05:51 UTC RESULT known vectors on 11's 82-point state: back within 6.2e-17, 4.7e-17, 4.3e-16 (weakest 3e-46): the solver is right (as forecast). A new tangent moves the state by 3.6e-7, dw -2.9e-8: Newton had stopped early, at a residual of 3.2e-20
+2026-12-27 05:53 UTC RESULT gam x 1.01, 7 at D 12.7 M 97: -1.05e-12 (gam checked: 1.01 times in the file; the state moves by 1.5e-4)
+FORECAST 9 at D 20 from its series (M 81, then 89): closes in 4 to 8 min a solve on 2 threads; within the series' error at M 81
+2026-12-27 06:00 UTC RESULT one step on 11's 82-point state: +5.0e-8, then nothing: 3.2800606752764, 5.3e-4 above the series
+2026-12-27 06:00 UTC RESULT 8 at D 17.6: back from -3.9e-5 to all 13 digits, vectors within 1.6e-21: complete

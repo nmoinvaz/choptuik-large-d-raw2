@@ -7,6 +7,8 @@ Code and what the runs showed: branch `wip/i1326-lowd-math` of choptuik-large-d,
 - `st/*.jsonl`: one line for each solve (`log_chain.py solve` or `walk` with `--out=st/PREFIX`), `*_points.jsonl` one line
   for each point of a walk, `step.jsonl` one Newton step from stored states (`log_inputs.py step`), `returns.jsonl` and
   `tests.jsonl` the return tests (`log_inputs.py back`, `solver`).
+  `ratio.jsonl` and `step19.jsonl` have the last coefficients at the cone and the weakest singular value (`log_inputs.py tails`,
+  `step`), `map7.jsonl` and dh370's `map6.jsonl` the solves with the map's gam times 1.01.
 - `st/*.npz`: states, PREFIX_D_M_N(points)_uend_u0_shape. Prefix x7, x9, x10, q10, f11, r6, f6, p4: the digits are the
   solution, except p4 (solution 4) and q10 (solution 10 with a longer piece at the light cone).
 - `st/w10_qd.npz`: solution 10's start at D 21, M 89, 3x44+68, made from the series state (`scripts/mkstart.py`). A solver

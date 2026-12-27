@@ -44,3 +44,20 @@ back 8 D 19: exit 1
   blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 9e-09, 2: 3e-08 with a shift of 128
   it 2: step 8.39e-03  dw +8.13e-04  damping 1  Delta 3.7416468118421  269.5 s  factors 37.9 s (LU 30.9), 2.94 GB and 0.12 of columns, 4 passes to 6e-33 in 53.4 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 5 passes to 5e-65 in 103 s, smallest singular value about 5e-42, residual of the whole system 1e-54, the last of 1 sweeps changed the step by 1e-22
   it 3: step 5.87e-05  dw -4.10e-06  damping 1  Delta 3.7416559556581  16.3 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 9e-09, 2: 3e-08 with a shift of 128
+  it 4: step 5.55e-04  dw +4.24e-05  damping 1  Delta 3.7415615160622  271.3 s  factors 37.8 s (LU 30.6), 2.94 GB and 0.12 of columns, 4 passes to 7e-33 in 55.1 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 5 passes to 1e-65 in 104 s, smallest singular value about 5e-42, residual of the whole system 2e-54, the last of 1 sweeps changed the step by 6e-23
+  it 5: step 1.91e-07  dw +1.32e-08  damping 1  Delta 3.7415614867247  17.8 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 5e-12, 1: 9e-09, 2: 3e-08 with a shift of 128
+  it 6: step 3.13e-08  dw +3.27e-09  damping 1  Delta 3.7415614794451  272.5 s  factors 38.0 s (LU 30.8), 2.94 GB and 0.12 of columns, 4 passes to 4e-32 in 56.7 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 5 passes to 3e-64 in 101 s, smallest singular value about 5e-42, residual of the whole system 2e-55, the last of 1 sweeps changed the step by 3e-23
+  it 7: step 4.06e-15  dw -6.08e-17  damping 1  Delta 3.7415614794451  16.8 s  old factors
+  it 8: step 1.44e-19  dw +8.97e-21  damping 1  Delta 3.7415614794451  17.0 s  old factors
+  it 9: step 2.31e-21  dw +9.12e-23  damping 1  Delta 3.7415614794451  16.6 s  old factors
+ok   D 18.3 M 97 2x42+76: from -3.7e-05 off back to 3.7415614794451, +0.0e+00 from the stored 3.7415614794451, last step 2e-21, residual 6.0e-28, floor 1.8e-58
+  the equations not solved for at the cuts leave 6.0e-28
+  the weakest direction: tangent times it is 5.1e-41, from a random right side 5e-41
+  Newton's step here 1.36e-21, dw +5.38e-24, of the right side 6.0e-28 it leaves 1.1e-81  residual of the whole system 2e-50, the last of 1 sweeps changed the step by 4e-22
+ok   the weakest direction: comes back within 4.7e-22 (residual of the whole system 7e-17, the last of 1 sweeps changed the step by 3e-22)
+ok   a smooth change: comes back within 5.4e-22 (residual of the whole system 2e-57, the last of 1 sweeps changed the step by 6e-21)
+ok   a random z: comes back within 1.2e-20 (residual of the whole system 1e-57, the last of 1 sweeps changed the step by 3e-20)
+back 8 D 18.3: exit 0
+05:12:03
