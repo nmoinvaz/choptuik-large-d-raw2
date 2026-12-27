@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/sprite/outtaurev/author_copy/nk_box_tau_fault.py", line 92, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/sprite/outtaurev/author_copy/nk_box_tau_fault.py", line 80, in main
+    old, had = bound(p.N), (float(v["tV"]), float(v["tF"]), *(v["B"].ravel() if "B" in v else ())); same = all(y == z or abs(y / z - 1) < 1e-9 for y, z in zip(old, had))
+               ~~~~~^^^^^
+  File "/home/sprite/outtaurev/author_copy/nk_box_tau_fault.py", line 79, in <lambda>
+    bound = lambda n: (*tau(s, p, mt, far, k, de, XA, norms, n), *(np.array([s.ellipse(Frozen(p.exact, (0 if FAULT == 'poleall' else p.N if FAULT == 'polenew' else n) + (mutate == "freeze")), mt, v) for v in ELL]).ravel() if "B" in v else ()))
+                        ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sprite/outtaurev/author_copy/nk_box_tau_fault.py", line 52, in tau
+    u, rx = v.n, rf * q; TE = min(TE, q ** -float(N + 1 + (FAULT == 'TEhigh' and N != p.N)) * (u["P"] + t * rx * u["E"] * (u["P"] + u["E"]))); arg = lambda src, d: u["Z1"] * (u["W"] * d / 2 + src) + u["R1"] * d
+            ^^^
+AttributeError: 'Norms' object has no attribute 'n'
+exit code 1

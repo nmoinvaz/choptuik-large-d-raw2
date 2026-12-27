@@ -1,0 +1,12 @@
+7 samples of 27 (0,1,2,6,13,23,26); frozen above [300.0]
+the factor of the step from the nodes to the box against the supremum of the ratio (linear programs):
+degree 8: the largest ratio of the maximum on [-1, 1] to the maximum at the 27 nodes (LP over 100 points) 1.1115; 1/cos used 1.1190: ok
+degree 14: the largest ratio of the maximum on [-1, 1] to the maximum at the 27 nodes (LP over 100 points) 1.4224; 1/cos used 1.4572: ok
+degree 20: the largest ratio of the maximum on [-1, 1] to the maximum at the 27 nodes (LP over 100 points) 1.8110; 1/cos used 2.5247: ok
+degree 24: the largest ratio of the maximum on [-1, 1] to the maximum at the 27 nodes (LP over 100 points) 2.3619; 1/cos used 5.7588: ok
+author   : near columns at the nodes 0.6731 + tau 0.0113: box 0.9093 (ellipse 30, degree 12, eps 2.0e-03, factor 1.305); X'F at the nodes 4.03e-17 + 1.0e-21: box 1.46e-16 (ellipse 30, degree 22, eps 1.4e-18, factor 3.487); Z 0.9093, R 1.464e-16
+markov   : near columns at the nodes 0.6731 + tau 0.0113: box 0.9093 (ellipse 30, degree 12, eps 2.0e-03, factor 1.305); X'F at the nodes 4.03e-17 + 1.0e-21: box 1.46e-16 (ellipse 30, degree 22, eps 1.4e-18, factor 3.487); Z 0.9093, R 1.464e-16
+lebesgue : near columns at the nodes 0.6731 + tau 0.0113: box 2.1316 (ellipse 16, degree 26, eps 7.7e-19, factor 3.098); X'F at the nodes 4.03e-17 + 1.0e-21: box 1.25e-16 (ellipse 30, degree 26, eps 1.7e-24, factor 3.098); Z 2.1316, R 1.247e-16
+author   : C 2.097e+12, r 3.228e-15; (1 - Z)^2 8.232e-03 against 2 C R 6.142e-04; R + (Z - 1) r + C r^2/2 = -1.355e-16, Z + C r = 0.9160: CLOSES
+markov   : C 2.097e+12, r 3.228e-15; (1 - Z)^2 8.232e-03 against 2 C R 6.142e-04; R + (Z - 1) r + C r^2/2 = -1.355e-16, Z + C r = 0.9160: CLOSES
+lebesgue : C 2.097e+12, r 2.494e-13; (1 - Z)^2 1.281e+00 against 2 C R 5.230e-04; R + (Z - 1) r + C r^2/2 = 3.476e-13, Z + C r = 2.6547: DOES NOT CLOSE

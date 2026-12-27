@@ -1,0 +1,5 @@
+sample 13, my weights, N0 210: my tV 1.158025e-02, tF 9.022108e-15 (weights [1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35]); stored tV 3.480007e-02, tF 1.751562e-11; mine/stored 0.3328, 5.151e-04; TE, Td, Tw = 2.02e-25, 1.27e-14, 1.77e-28
+sample 13, my weights, N0 300: my tV 1.124736e-02, tF 1.679845e-26 (weights [1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35]); stored tV 1.124736e-02, tF 9.739210e-22; mine/stored 1.0000, 1.725e-05; TE, Td, Tw = 3.75e-37, 2.37e-26, 3.30e-40
+sample 13, the author's weights, N0 210: my tV 3.433599e-02, tF 1.668666e-11 (weights [1.1, 1.2, 1.3]); stored tV 3.480007e-02, tF 1.751562e-11; mine/stored 0.9867, 9.527e-01; TE, Td, Tw = 3.73e-22, 8.84e-13, 1.83e-25
+sample 13, the author's weights, N0 300: my tV 1.124736e-02, tF 9.278287e-22 (weights [1.1, 1.2, 1.3]); stored tV 1.124736e-02, tF 9.739210e-22; mine/stored 1.0000, 9.527e-01; TE, Td, Tw = 2.07e-32, 4.91e-23, 1.02e-35
+tF without the X' rounding term (my weights): 9.022e-15 at 210, 1.680e-26 at 300: falls by 1.862e-12; the largest weight 1.35 gives 1.862e-12 (a weight x gives x^-90)

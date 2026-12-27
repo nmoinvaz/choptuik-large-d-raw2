@@ -1,0 +1,15 @@
+ok  exit 0 (must be 0): exponent
+ok  exit 1 (must be 1): exponent --mutate=highN0
+ok  exit 0 (must be 0): ez
+ok  exit 1 (must be 1): ez --mutate=cosine
+ok  exit 0 (must be 0): tau
+ok  exit 1 (must be 1): tau --mutate=dropdelta
+ok  exit 1 (must be 1): tau --mutate=nocontract
+ok  exit 1 (must be 1): tau --mutate=x0
+ok  exit 0 (must be 0): ellipse
+ok  exit 1 (must be 1): ellipse --mutate=pole
+ok  exit 0 (must be 0): join
+ok  exit 1 (must be 1): join
+ok  exit 1 (must be 1): join --mutate=mixed
+ok  exit 0 (must be 0): direct
+selftest exit 0
