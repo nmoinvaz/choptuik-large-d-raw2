@@ -1,0 +1,27 @@
+  it 1: step 2.45e-01  dw +4.12e-03  damping 1  Delta 6.8786038701358  12.4 s  LU 4.2 s, 4 passes to 1e-27 in 4.7 s, small system 3e+02 to 5e-18
+  it 2: step 2.48e-01  dw -2.27e-02  damping 1  Delta 7.0539551431209  11.7 s  LU 3.9 s, 4 passes to 2e-27 in 4.7 s, small system 4e+02 to 4e-17
+  it 3: step 1.83e-01  dw +1.57e-02  damping 1  Delta 6.9321328718938  11.0 s  LU 3.7 s, 4 passes to 8e-28 in 4.6 s, small system 2e+02 to 1e-16
+  it 4: step 9.13e-02  dw +1.19e-02  damping 1  Delta 6.8420174598070  12.5 s  LU 5.0 s, 4 passes to 1e-28 in 4.7 s, small system 2e+01 to 2e-17
+  it 5: step 2.44e-02  dw -3.17e-03  damping 1  Delta 6.8657327324836  11.2 s  LU 3.8 s, 4 passes to 2e-28 in 4.6 s, small system 3e+01 to 2e-19
+  it 6: step 5.07e-03  dw -5.73e-04  damping 1  Delta 6.8700358271929  10.9 s  LU 3.5 s, 4 passes to 1e-28 in 4.6 s, small system 3e+01 to 6e-17
+  it 7: step 1.82e-04  dw -3.32e-06  damping 1  Delta 6.8700607357272  1.6 s  old factors
+  it 8: step 2.42e-05  dw -2.62e-06  damping 1  Delta 6.8700803796757  13.0 s  LU 3.9 s, 4 passes to 1e-28 in 4.5 s, small system 3e+01 to 2e-18
+D 7 M 41 N 108 uend 1.3 u0 0.0072 bend n1: Delta 6.8700803796757 NOT SOLVED  start off by +4.0e-02    8 steps (7 LU), last 2e-05  tails N 7e-24 M 4e-04  cone 3.887 to 15.728  119 s, 1.2 GB  LU 3.9 s, 4 passes to 1e-28 in 4.5 s, small system 3e+01 to 2e-18
+to D 7.2426 first
+  it 1: step 5.41e-02  dw -5.98e-03  damping 1  Delta 6.6500680729052  12.3 s  LU 4.5 s, 4 passes to 4e-28 in 4.7 s, small system 8e+01 to 1e-17
+  it 2: step 1.13e-01  dw +1.39e-02  damping 1  Delta 6.5539738849918  10.8 s  LU 3.5 s, 4 passes to 2e-28 in 4.4 s, small system 6e+01 to 2e-17
+  it 3: step 2.58e-02  dw -1.20e-03  damping 1  Delta 6.5622200650739  11.3 s  LU 3.6 s, 4 passes to 8e-29 in 4.9 s, small system 3e+01 to 1e-17
+  it 4: step 2.99e-02  dw -4.14e-03  damping 1  Delta 6.5906996233540  11.4 s  LU 3.9 s, 4 passes to 1e-28 in 4.6 s, small system 3e+01 to 3e-17
+  it 5: step 3.44e-03  dw -4.54e-04  damping 1  Delta 6.5938431624726  11.0 s  LU 3.4 s, 4 passes to 2e-28 in 4.8 s, small system 4e+01 to 8e-18
+  it 6: step 2.80e-04  dw -2.06e-05  damping 1  Delta 6.5939859699794  1.6 s  old factors
+  it 7: step 2.75e-05  dw -2.31e-06  damping 1  Delta 6.5940019648801  1.6 s  old factors
+  it 8: step 3.32e-06  dw -3.34e-07  damping 1  Delta 6.5940042755341  12.7 s  LU 3.7 s, 4 passes to 1e-28 in 4.6 s, small system 4e+01 to 2e-17
+D 7.2426 M 41 N 108 uend 1.3 u0 0.00886 bend n1: Delta 6.5940042755341 NOT SOLVED  start off by +1.4e-02    8 steps (6 LU), last 3e-06  tails N 7e-25 M 2e-04  cone 3.337 to 12.554  93 s, 1.2 GB  LU 3.7 s, 4 passes to 1e-28 in 4.6 s, small system 4e+01 to 2e-17
+to D 7.3694 first
+  it 1: step 1.23e-02  dw +1.50e-03  damping 1  Delta 6.4529725590594  31.6 s  LU 5.9 s, 4 passes to 2e-28 in 4.6 s, small system 5e+01 to 1e-17
+  it 2: step 1.91e-02  dw -3.23e-04  damping 1  Delta 6.4551169556085  11.0 s  LU 3.6 s, 4 passes to 2e-28 in 4.5 s, small system 5e+01 to 2e-17
+  it 3: step 4.14e-04  dw +3.08e-05  damping 1  Delta 6.4549127340967  11.0 s  LU 3.7 s, 4 passes to 3e-28 in 4.6 s, small system 6e+01 to 3e-17
+  it 4: step 3.06e-06  dw -2.10e-07  damping 1  Delta 6.4549141265209  1.6 s  old factors
+  it 5: step 1.31e-07  dw -1.50e-08  damping 1  Delta 6.4549142257687  1.6 s  old factors
+  it 6: step 1.18e-09  dw +1.42e-10  damping 1  Delta 6.4549142248256  2.4 s  old factors
+  it 7: step 6.08e-12  dw -2.60e-13  damping 1  Delta 6.4549142248273  1.6 s  old factors

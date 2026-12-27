@@ -1,0 +1,59 @@
+[0] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py eqs
+  [ok] shape 1: largest difference 5.3e-20
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py eqs --mutate=e
+  [ok] shape 1: largest difference 5.3e-20
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py eqs --mutate=hprime
+  [ok] shape 1: largest difference 5.3e-20
+[0] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/b12_D12_M57_N76_1.3_0.08_1.npz /home/sprite/inlog/n3_D6_M57_N124_1.3_0.00552_n1.npz /home/sprite/inlog/n4_D7.5_M73_N132_1.3_0.0108_n1.npz /home/sprite/inlog/n4_D7.5_M73_N148_1.3_0.0108_n1.npz /home/sprite/inlog/r5_D10_M57_N112_1.3_0.0276_n1.npz /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz /home/sprite/inlog/t4_D8_M65_N124_1.3_0.0153_n1.npz --out=/tmp/resid_check.csv
+ok   b12_D12_M57_N76_1.3_0.08_1: Np 140 Gp 251  largest in-band residual 4.41e-12  (total r1 1.7e-10 r2 2.5e-08 r3 3.4e-13 r4 9.9e-16 r5 2.4e-13)  1 s
+ok   n3_D6_M57_N124_1.3_0.00552_n1: Np 227 Gp 251  largest in-band residual 2.75e-11  (total r1 1.1e-05 r2 8.2e-04 r3 7.6e-13 r4 2.7e-15 r5 9.9e-09)  2 s
+ok   n4_D7.5_M73_N132_1.3_0.0108_n1: Np 241 Gp 323  largest in-band residual 4.71e-11  (total r1 4.0e-08 r2 4.3e-06 r3 1.4e-13 r4 2.5e-15 r5 4.7e-11)  3 s
+ok   n4_D7.5_M73_N148_1.3_0.0108_n1: Np 270 Gp 323  largest in-band residual 3.91e-11  (total r1 3.9e-08 r2 4.3e-06 r3 1.6e-13 r4 2.1e-15 r5 4.7e-11)  4 s
+ok   r5_D10_M57_N112_1.3_0.0276_n1: Np 205 Gp 251  largest in-band residual 1.60e-11  (total r1 2.2e-07 r2 2.4e-05 r3 1.0e-12 r4 3.0e-15 r5 3.6e-10)  1 s
+ok   t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 9.68e-12  (total r1 1.6e-08 r2 1.9e-06 r3 1.0e-12 r4 3.1e-15 r5 2.3e-11)  2 s
+ok   t4_D8_M65_N124_1.3_0.0153_n1: Np 227 Gp 287  largest in-band residual 3.83e-11  (total r1 7.4e-08 r2 7.8e-06 r3 9.6e-13 r4 3.4e-15 r5 1.0e-10)  2 s
+resid csv identical to the tracked one
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=tau --tol=1e-9
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 7.06e-01  (total r1 4.5e-01 r2 2.0e+00 r3 1.0e-12 r4 3.1e-15 r5 2.3e-11)  2 s
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=hprime --tol=1e-9
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 7.06e-01  (total r1 4.5e-01 r2 2.0e+00 r3 1.0e-12 r4 3.1e-15 r5 7.1e-01)  2 s
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=rho --tol=1e-9
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 1.50e+00  (total r1 5.4e-01 r2 2.4e+00 r3 8.7e-13 r4 3.1e-15 r5 1.6e-01)  2 s
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=dim --tol=1e-9
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 3.12e-06  (total r1 7.0e-07 r2 4.6e-06 r3 1.0e-12 r4 3.1e-15 r5 7.4e-08)  2 s
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=harm --tol=1e-9
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 2.78e-05  (total r1 1.3e-05 r2 3.8e-05 r3 1.0e-12 r4 3.1e-15 r5 2.9e-06)  2 s
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=period --tol=1e-9
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 6.12e-07  (total r1 6.2e-07 r2 4.3e-06 r3 1.0e-12 r4 3.1e-15 r5 1.3e-08)  2 s
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=e1 --tol=1e-9
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 2.76e+00  (total r1 7.4e-02 r2 3.1e+00 r3 8.5e-13 r4 3.2e-15 r5 3.4e-02)  2 s
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py resid /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=y2u --tol=1e-9
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1: Np 212 Gp 287  largest in-band residual 3.16e+01  (total r1 1.6e-08 r2 9.8e+01 r3 1.0e-12 r4 3.1e-15 r5 2.3e-11)  2 s
+[0] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py faults /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz
+  --mutate=y2u: exit 1
+all planted faults caught (each run above printed FAIL)
+[0] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py constraint /home/sprite/inlog/b12_D12_M57_N76_1.3_0.08_1.npz /home/sprite/inlog/n3_D6_M57_N124_1.3_0.00552_n1.npz /home/sprite/inlog/n4_D7.5_M73_N132_1.3_0.0108_n1.npz /home/sprite/inlog/n4_D7.5_M73_N148_1.3_0.0108_n1.npz /home/sprite/inlog/r5_D10_M57_N112_1.3_0.0276_n1.npz /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz /home/sprite/inlog/t4_D8_M65_N124_1.3_0.0153_n1.npz
+ok   t4_D8_M65_N124_1.3_0.0153_n1.npz: max |K| 9.84e-10, terms ['3.9e-01', '1.2e-01', '3.7e-01']
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py constraint /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=k
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1.npz: max |K| 3.35e-04, terms ['3.7e-01', '1.1e-01', '3.4e-01']
+[0] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py center /home/sprite/inlog/n4_D7.5_M73_N148_1.3_0.0108_n1.npz /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz
+ok   t4_D8.5_M65_N116_1.3_0.0206_n1.npz {'projected_row_at_center': 7.341465846813587e-21, 'unprojected_max': 1.778842961873183e-06}
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py center /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=dim
+FAIL t4_D8.5_M65_N116_1.3_0.0206_n1.npz {'projected_row_at_center': 3.1232218534592418e-06, 'unprojected_max': 4.380064931415344e-06}
+[0] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py ends /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz
+    nu_range (-5.123561702439475, 0.015255618470423702)
+    rho_q_range (0.29862008521289984, 0.2986216850342049)
+    ok: every characteristic leaves at the outer end
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py ends /home/sprite/inlog/t4_D8.5_M65_N116_1.3_0.0206_n1.npz --mutate=flip
+    nu_range (-5.123561702439475, 0.015255618470423702)
+    rho_q_range (-0.23829901627742583, 0.936236671676455)
+    FAIL: a characteristic enters at the outer end, or the cone is not stationary, or the count differs
+[1] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py ends /home/sprite/inlog/b12_D12_M57_N76_1.3_0.08_1.npz
+    nu_range (-7.049809003295887, -1.1230546379554918)
+    rho_q_range (-0.2020455420198678, 0.7974435038480749)
+    FAIL: a characteristic enters at the outer end, or the cone is not stationary, or the count differs
+[0] nice -n 10 /home/sprite/venv/bin/python -I solver/inner_conv/review_log_colloc.py tails /home/sprite/inlog/n4_D7.5_M73_N148_1.3_0.0108_n1.npz --p=9.12
+   mp p 9.12
+   mp alpha_fit_max_over_parts 5.370941445705944e-09
+   mp alpha_max 2.1759792486366028e-08
+   mp field_at_uend_max 3.706812274211375e-13

@@ -1,0 +1,29 @@
+D 7.25 73:132:1.3:auto:n1: STOPPED, the small system reaches 8e-20 with an error of 8e-26: too little precision
+ls: cannot access '/home/sprite/outlogrev/runs/d725_D7.25_M73_N132_*.npz': No such file or directory
+Traceback (most recent call last):
+  File "/home/sprite/wlogrev/solver/inner_conv/log_colloc.py", line 528, in <module>
+    first = a[0].split(","); sys.exit(solve(a[1], a[2:], first if len(first) > 1 else first[0], kw.get("out"), kw))
+                                      ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sprite/wlogrev/solver/inner_conv/log_colloc.py", line 466, in solve
+    r = one(D, spec, first, out, kw, last)
+  File "/home/sprite/wlogrev/solver/inner_conv/log_colloc.py", line 446, in one
+    M, N, ue, u0, bend, cut = (spec.split(":") + ["n1", None][spec.count(":") - 3:])[:6]; t = time.time(); u0 = f"{CENTER / near_scale(D, M, ue, path):.3g}" if u0 == "auto" else u0; s = kw.get("make", Log)(D, int(M), N, ue, u0, bend, mutate=kw.get("mutate"), cut=cut); x = predict(s, path) if isinstance(path, list) else start(s, path); d0 = s.period(x)
+                                                                                                                            ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/sprite/wlogrev/solver/inner_conv/log_colloc.py", line 434, in near_scale
+    s = Log(D, int(M), 16, ue, "0.05", "0"); return float(np.exp(s.unpack(start(s, path))[2].h[0]))
+  File "/home/sprite/wlogrev/solver/inner_conv/log_colloc.py", line 214, in __init__
+    s.degrees = str(N); d = s.deg = split(N); N = sum(d); mp.mp.dps = 50; s.D, s.M, s.N, s.uend, s.u0, s.bend, s.mutate = str(D), M, N, str(uend), str(u0), str(bend), mutate; n = mp.mpf(s.D) - 2; u0 = mp.mpf(s.u0); s.K = (M + 1) // 2; s.G = G = G or 2 * M; s.n = float(n)
+                                                                                                                                                                                   ~~~~~~^^^^^
+  File "/home/sprite/venv/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
+    v._mpf_ = mpf_pos(cls.mpf_convert_arg(val, prec, rounding), prec, rounding)
+                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sprite/venv/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 86, in mpf_convert_arg
+    if isinstance(x, basestring): return from_str(x, prec, rounding)
+                                         ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/sprite/venv/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1331, in from_str
+    man, exp = str_to_man_exp(x, base=10)
+               ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/sprite/venv/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1294, in str_to_man_exp
+    float(x)
+    ~~~~~^^^
+ValueError: could not convert string to float: '73:132:1.3:auto:n1'
