@@ -1,0 +1,45 @@
+start 2026-12-27 18:11:06
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 1e-08, 2: 2e-08, 3: 6e-09 with a shift of 128
+  it 1: step 1.17e-03  dw -9.92e-05  damping 1  Delta 4.0277975007223  220.3 s  factors 33.5 s (LU 24.9), 3.04 GB and 0.14 of columns, 4 passes to 7e-30 in 48.0 s, small system 228 with condition 4e+16 (bound 1e+27), 228 weak columns in quad-double 6 passes to 2e-67 in 94 s, smallest singular value about 2e-40, residual of the whole system 2e-55, the last of 1 sweeps changed the step by 7e-25
+  it 2: step 5.01e-05  dw -2.99e-06  damping 1  Delta 4.0278052098146  12.7 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 1e-08, 2: 2e-08, 3: 7e-09 with a shift of 128
+  it 3: step 1.09e-03  dw +8.66e-05  damping 1  Delta 4.0275814992121  227.1 s  factors 33.8 s (LU 25.1), 3.04 GB and 0.14 of columns, 4 passes to 5e-30 in 47.3 s, small system 228 with condition 4e+16 (bound 2e+27), 228 weak columns in quad-double 5 passes to 2e-61 in 89 s, smallest singular value about 4e-41, residual of the whole system 8e-54, the last of 1 sweeps changed the step by 1e-24
+  it 4: step 1.62e-06  dw -1.44e-07  damping 1  Delta 4.0275818720775  12.6 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 1e-08, 2: 2e-08, 3: 5e-09 with a shift of 128
+  it 5: step 8.78e-07  dw +7.82e-08  damping 1  Delta 4.0275816700717  230.5 s  factors 33.6 s (LU 25.0), 3.04 GB and 0.14 of columns, 4 passes to 5e-30 in 46.0 s, small system 228 with condition 2e+16 (bound 2e+27), 228 weak columns in quad-double 6 passes to 1e-67 in 95 s, smallest singular value about 3e-41, residual of the whole system 1e-54, the last of 1 sweeps changed the step by 3e-24
+  it 6: step 1.43e-12  dw -1.29e-13  damping 1  Delta 4.0275816700721  12.8 s  old factors
+  it 7: step 7.07e-17  dw +6.46e-18  damping 1  Delta 4.0275816700721  13.0 s  old factors
+  it 8: step 4.07e-22  dw -3.44e-23  damping 1  Delta 4.0275816700721  12.7 s  old factors
+  it 9: step 2.07e-23  dw +1.66e-24  damping 1  Delta 4.0275816700721  13.0 s  old factors
+ok   D 16.9 M 97 3x39+71: from -4.0e-05 off back to 4.0275816700721, +0.0e+00 from the stored 4.0275816700721, last step 2e-23, residual 3.7e-29, floor 1.4e-58
+  the equations not solved for at the cuts leave 3.7e-29
+  the weakest direction: tangent times it is 1.1e-39, from a random right side 1e-39
+  Newton's step here 4.70e-23, dw -3.20e-24, of the right side 3.7e-29 it leaves 3.1e-83  residual of the whole system 2e-50, the last of 1 sweeps changed the step by 8e-24
+ok   the weakest direction: comes back within 1.3e-23 (residual of the whole system 5e-18, the last of 1 sweeps changed the step by 7e-24)
+ok   a smooth change: comes back within 5.8e-23 (residual of the whole system 1e-57, the last of 1 sweeps changed the step by 3e-21)
+ok   a random z: comes back within 5.9e-22 (residual of the whole system 5e-57, the last of 1 sweeps changed the step by 3e-21)
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_inputs.py back st/x8_D16.9_M97_N3x39+71_1.3_0.086_n1.npz --off=1e-5 --points=st/x8_points.jsonl"
+	User time (seconds): 3264.98
+	System time (seconds): 15.70
+	Percent of CPU this job got: 389%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:01.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6522532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2426171
+	Voluntary context switches: 2329687
+	Involuntary context switches: 142389
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+end 2026-12-27 18:25:08

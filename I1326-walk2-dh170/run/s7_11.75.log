@@ -1,0 +1,36 @@
+start 2026-12-27 17:10:01
+states st/x7_D12.2_M89_N5x36+78_1.3_0.0332_n1.npz,st/x7_D12.7_M89_N5x36+74_1.3_0.0389_n1.npz,st/x7_D13.2_M89_N4x36+71_1.3_0.0452_n1.npz,st/x7_D13.7_M89_N4x36+67_1.3_0.0519_n1.npz,st/x7_D14.25_M81_N4x36+64_1.3_0.0598_n1.npz,st/x7_D15_M73_N3x32+64_1.3_0.0714_n1.npz,st/x7_D16_M73_N3x32+64_1.3_0.0885_n1.npz,st/x7_D17_M65_N3x32+64_1.3_0.107_n1.npz
+  blocks, 1/condition (bound 1e-12): 0: 6e-11, 1: 2e-07, 2: 6e-08, 3: 2e-09, 4: 2e-10, 5: 5e-11, 6: 9e-12 with a shift of 120
+  blocks, 1/condition (bound 1e-12): 0: 6e-11, 1: 2e-07, 2: 6e-08, 3: 2e-09, 4: 2e-10, 5: 4e-11, 6: 9e-11 with a shift of 120
+  blocks, 1/condition (bound 1e-12): 0: 6e-11, 1: 2e-07, 2: 6e-08, 3: 2e-09, 4: 2e-10, 5: 5e-11, 6: 2e-10 with a shift of 120
+D 11.75 M 89 N 6x36+82 uend 1.3 u0 0.0284 bend n1: Delta 5.4432033648608  start off by -1.8e-07    11 steps (3 LU), last 1e-27, residual 9e-32 (floor 1e-58)  tails N 4e-33 M 2e-11  cone 1.215 to 3.202  1290 s, 8.1 GB  factors 41.8 s (LU 30.3), 3.87 GB and 0.18 of columns, 5 passes to 7e-30 in 58.5 s, small system 212 with condition 5e+16 (bound 1e+27), 212 weak columns in quad-double 7 passes to 8e-64 in 133 s, smallest singular value about 1e-36, residual of the whole system 4e-52, the last of 1 sweeps changed the step by 2e-28, at the cone the last coefficients are 3e-40, 2.0e-04 of that value
+  blocks, 1/condition (bound 1e-12): 0: 3e-11, 1: 2e-07, 2: 4e-08, 3: 2e-09, 4: 7e-11, 5: 4e-12, 6: 7e-11 with a shift of 128
+D 11.75 M 97 N 6x36+82 uend 1.3 u0 0.0284 bend n1: Delta 5.4432030751323  start off by +2.9e-07  change -2.9e-07  8 steps (1 LU), last 1e-27, residual 3e-32 (floor 1e-58)  tails N 4e-33 M 1e-12  cone 1.215 to 3.202  608 s, 9.4 GB  factors 52.1 s (LU 37.7), 4.59 GB and 0.21 of columns, 5 passes to 1e-29 in 90.9 s, small system 228 with condition 3e+16 (bound 9e+26), 228 weak columns in quad-double 7 passes to 2e-62 in 176 s, smallest singular value about 9e-37, residual of the whole system 1e-53, the last of 1 sweeps changed the step by 2e-28, at the cone the last coefficients are 5e-40, 5.8e-04 of that value
+  blocks, 1/condition (bound 1e-12): 0: 3e-11, 1: 9e-08, 2: 6e-08, 3: 1e-09, 4: 7e-11, 5: 3e-11, 6: 2e-10 with a shift of 128
+D 11.75 M 97 N 6x39+92 uend 1.3 u0 0.0284 bend n1: Delta 5.4432030751329  start off by -6.3e-13  change +5.8e-13  3 steps (1 LU), last 2e-27, residual 3e-38 (floor 2e-58)  tails N 1e-33 M 1e-12  cone 1.215 to 3.202  590 s, 10.9 GB  factors 69.5 s (LU 51.5), 5.56 GB and 0.23 of columns, 6 passes to 1e-31 in 110.0 s, small system 228 with condition 6e+16 (bound 4e+27), 228 weak columns in quad-double 8 passes to 2e-63 in 220 s, smallest singular value about 2e-37, residual of the whole system 1e-35, the last of 1 sweeps changed the step by 4e-27, at the cone the last coefficients are 2e-44, 1.4e-07 of that value
+POINT {"D": "11.75", "Delta": "5.4432030751329", "M": 97, "N": 326, "degrees": "6x39+92", "M_step": -2.897284998581995e-07, "N_step": 6.004086117172847e-13, "start_off": -1.76806209672975e-07, "residual": 2.758152329408431e-38, "floor": 1.5008980875617348e-58, "seconds_last": 590.5, "seconds_all": 2496.6, "GB": 10.89, "cone": [1.21526, 3.20157, 2.00421], "tail_M": 1.4964421915726206e-12, "tail_N": 1.009649601030425e-33, "u0": "0.0284", "bend": "n1", "uend": "1.3", "state": "x7_D11.75_M97_N6x39+92_1.3_0.0284_n1.npz", "utc": "2026-12-27 17:51", "cone_tail": 2.1916173010324366e-44, "weakest": 1.532272630820774e-37, "tail_ratio": 1.4303050625256417e-07}
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_chain.py walk st/x7 11.75 st/x7_D12.2_M89_N5x36+78_1.3_0.0332_n1.npz,st/x7_D12.7_M89_N5x36+74_1.3_0.0389_n1.npz,st/x7_D13.2_M89_N4x36+71_1.3_0.0452_n1.npz,st/x7_D13.7_M89_N4x36+67_1.3_0.0519_n1.npz,st/x7_D14.25_M81_N4x36+64_1.3_0.0598_n1.npz,st/x7_D15_M73_N3x32+64_1.3_0.0714_n1.npz,st/x7_D16_M73_N3x32+64_1.3_0.0885_n1.npz,st/x7_D17_M65_N3x32+64_1.3_0.107_n1.npz --exact --harm=15 --cone=64"
+	User time (seconds): 9813.13
+	System time (seconds): 90.72
+	Percent of CPU this job got: 396%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 41:37.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10636160
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 22425486
+	Voluntary context switches: 7050671
+	Involuntary context switches: 484672
+	Swaps: 0
+	File system inputs: 240
+	File system outputs: 11768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+end 2026-12-27 17:51:38

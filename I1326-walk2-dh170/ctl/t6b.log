@@ -1,0 +1,30 @@
+start 2026-12-27 16:50:06
+  blocks, 1/condition (bound 1e-12): 0: 4e-11, 1: 1e-07, 2: 6e-08, 3: 4e-10, 4: 3e-11, 5: 1e-09 with a shift of 120
+  blocks, 1/condition (bound 1e-12): 0: 4e-11, 1: 1e-07, 2: 6e-08, 3: 3e-10, 4: 3e-11, 5: 2e-09 with a shift of 120
+  blocks, 1/condition (bound 1e-12): 0: 4e-11, 1: 1e-07, 2: 6e-08, 3: 4e-10, 4: 3e-11, 5: 1e-09 with a shift of 120
+D 12.2 M 89 N 5x36+78 uend 1.3 u0 0.0332 bend n1: Delta 5.2183909356845  start off by +1.9e-07    12 steps (3 LU), last 3e-28, residual 3e-32 (floor 1e-58)  tails N 2e-31 M 7e-12  cone 1.063 to 2.658  1150 s, 7.2 GB  factors 36.6 s (LU 26.5), 3.36 GB and 0.16 of columns, 6 passes to 2e-33 in 67.1 s, small system 212 with condition 4e+16 (bound 5e+27), 212 weak columns in quad-double 8 passes to 6e-67 in 127 s, smallest singular value about 9e-35, residual of the whole system 4e-54, the last of 1 sweeps changed the step by 9e-29, at the cone the last coefficients are 6e-40, 6.5e-06 of that value
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python /home/nathan/Worktrees/choptuik-large-d/wip-i1326-walk2/solver/inner_conv/log_chain.py solve /home/nathan/Source/out-1326walk2/st/x7_D12.7_M89_N5x36+74_1.3_0.0389_n1.npz,/home/nathan/Source/out-1326walk2/st/x7_D13.2_M89_N4x36+71_1.3_0.0452_n1.npz,/home/nathan/Source/out-1326walk2/st/x7_D13.7_M89_N4x36+67_1.3_0.0519_n1.npz,/home/nathan/Source/out-1326walk2/st/x7_D14.25_M81_N4x36+64_1.3_0.0598_n1.npz,/home/nathan/Source/out-1326walk2/st/x7_D15_M73_N3x32+64_1.3_0.0714_n1.npz,/home/nathan/Source/out-1326walk2/st/x7_D16_M73_N3x32+64_1.3_0.0885_n1.npz 12.2 89:5x36+78:1.3:auto --exact --it=20 --out=c7_t6b"
+	User time (seconds): 4569.53
+	System time (seconds): 34.77
+	Percent of CPU this job got: 399%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 19:12.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7018032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 38
+	Minor (reclaiming a frame) page faults: 11969874
+	Voluntary context switches: 3320571
+	Involuntary context switches: 238869
+	Swaps: 0
+	File system inputs: 16944
+	File system outputs: 3096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+end 2026-12-27 17:09:18
