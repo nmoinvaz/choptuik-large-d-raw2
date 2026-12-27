@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/d100-review/solver/inner_conv/review_d100_run.py", line 526, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/Worktrees/choptuik-large-d/d100-review/solver/inner_conv/review_d100_run.py", line 498, in main
+    t, theirs = run_join(raw); show(t, theirs); same = agrees(t, theirs); return 0 if t["ok"] and same else 1
+                ~~~~~~~~^^^^^
+  File "~/Worktrees/choptuik-large-d/d100-review/solver/inner_conv/review_d100_run.py", line 115, in run_join
+    blk, xf, d2, theirs = load(raw)
+                          ~~~~^^^^^
+  File "~/Worktrees/choptuik-large-d/d100-review/solver/inner_conv/review_d100_run.py", line 61, in load
+    assert got == SHA, f"{name} records another center: {got}"
+           ^^^^^^^^^^
+AssertionError: xf records another center: 7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008780

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/d100-review/solver/inner_conv/review_d100_run.py", line 526, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/Worktrees/choptuik-large-d/d100-review/solver/inner_conv/review_d100_run.py", line 498, in main
+    t, theirs = run_join(raw); show(t, theirs); same = agrees(t, theirs); return 0 if t["ok"] and same else 1
+                ~~~~~~~~^^^^^
+  File "~/Worktrees/choptuik-large-d/d100-review/solver/inner_conv/review_d100_run.py", line 116, in run_join
+    k = constants(blk, xf, d2, theirs, theirs["iter_factor"] if iterf is None else iterf)
+  File "~/Worktrees/choptuik-large-d/d100-review/solver/inner_conv/review_d100_run.py", line 72, in constants
+    assert f2 <= 2, "the defect's section takes 2 times the block program's iteration term (which holds the factor 1.5 already), so f2 = iterf/1.5 must be at most 2"
+           ^^^^^^^
+AssertionError: the defect's section takes 2 times the block program's iteration term (which holds the factor 1.5 already), so f2 = iterf/1.5 must be at most 2
