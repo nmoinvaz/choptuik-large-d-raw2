@@ -1,0 +1,47 @@
+round 0: lo -0.01 (bh) hi -0.009966666666666667 (no deep collapse) zeros [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5] 67 s
+round 1: lo -0.009980555555555555 (bh) hi -0.009977777777777778 (no deep collapse) zeros [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5] 77 s
+round 2: lo -0.009978703703703703 (bh) hi -0.009978472222222222 (no deep collapse) zeros [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5] 88 s
+round 3: lo -0.009978703703703703 (bh) hi -0.009978684413580246 (no deep collapse) zeros [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5] 99 s
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\process.py", line 255, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\process.py", line 204, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ~~^^^^^^^
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 380, in one
+    meta, zs, snaps, hist, centre, fixed = evolve(base, p, **kw)
+                                           ~~~~~~^^^^^^^^^^^^^^^
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 271, in evolve
+    j = int(en.mu[:inside].argmax())
+            ~~~~~~~~~~~~~~~~~~~~~^^
+ValueError: attempt to get argmax of an empty sequence
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 978, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 940, in main
+    return bisect(kw["data"], float(kw["lo"]), float(kw["hi"]), kw["dir"], int(kw.get("procs", 11)),
+                  float(kw.get("tol", 1e-14)), more)
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 414, in bisect
+    got = list(pool.map(one, [(base, p, name(p), kw) for p in ps]))
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\process.py", line 713, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+ValueError: attempt to get argmax of an empty sequence
