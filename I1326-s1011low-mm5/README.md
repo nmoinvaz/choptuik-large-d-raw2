@@ -26,3 +26,7 @@ From 2026-12-26 22:08 UTC: the top M of the script copy is 97 (`series_low_a_top
 more than 10 GB, and records each solve's time and peak memory.
 
 The checks that fired, and what each was, are in `checks.md`.
+
+Solution 11 at D 24 is not a counted point: the 3600 s limit stopped the walk before the step in a. Its solves are in
+`walk11/d24_solves.csv`: at M 97, J 1600 Delta is 3.398575376291, the M step from 89 is -3.4e-8 (from 81 to 89 it was
+-2.0e-6) and the J step -3.1e-10.

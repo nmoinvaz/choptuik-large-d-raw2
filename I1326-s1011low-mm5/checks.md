@@ -79,3 +79,9 @@ solution 11 D 25: J step -1.2e-05 at J 1200, again
 solution 11 D 24: J step -3.2e-06 at J 1380, again
 solution 11 D 24: M step -2.0e-06 at M 89, again
 ```
+
+## limits of ladder_tol.sh
+
+```
+2026-12-27 01:46 s11_D24_M97_J1600_a0.0374.txt: walk stopped, point over 3600 s
+```
