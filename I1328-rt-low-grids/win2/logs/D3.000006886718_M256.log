@@ -1,0 +1,18 @@
+Sun, Dec 27, 2026  6:13:25 AM
+  M 256, nodes [0.016126838291512863, 0.15207247902372165, 0.2880181197559304, 0.42396376048813916, 0.5599094012203479, 0.6958550419525568, 0.8318006826847655, 0.9677463234169743]
+    |F| 3.1e-5 eps 0.0026242558 at 2 s
+    f64 Jacobian 1 at 222 s
+    |F| 7.0e-14 eps 0.0026242558 at 225 s
+    |F| 2.3e-19 eps 0.0026242558 at 227 s
+    |F| 2.1e-25 eps 0.0026242558 at 230 s
+    |F| 2.1e-25 eps 0.0026242558 at 232 s
+    |F| 2.1e-26 eps 0.0026242558 at 234 s
+    |F| 3.9e-26 eps 0.0026242558 at 236 s
+    |F| 1.7e-25 eps 0.0026242558 at 238 s
+  deps/dDelta -2.484916117506e-3, last refinement 9.5e-21
+  Newton |F| 3.1e-5 7.0e-14 2.3e-19 2.1e-25 2.1e-25; Tol; 1 f64 Jacobians, 2 updates; 16129 unknowns, 260.4 s
+  the constraint is 4.7e3 times the top quarter of harmonics (bars: 1000 times, and 1.0e-3)
+  the state is under-resolved or a false root; solve it at a higher M: the constraint falls for the first and stays for the second
+NOT SOLVED D 3.000006886718244 Delta 2.28681539162783196327065711 M 256; constraint 3.1e-7, top quarter of harmonics 6.7e-11, series ends: centre 6.3e-83, light cone 3.3e-43; constraint at x 0.42396376048813916
+D3.000006886718_M256 rc 1
+Sun, Dec 27, 2026  6:17:50 AM
