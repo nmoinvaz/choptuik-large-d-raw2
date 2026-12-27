@@ -1,0 +1,18 @@
+D 1000: e 1.002e-03, h and k 720 unknowns each (j <= 23), d 696, omega 3.79822883
+  [ok] Schur K of L_e vs mode_pilot.K at lam = (0.37+0.2j): 4.4e-16
+  [ok] Schur K of L_e vs mode_pilot.K at lam = (1.9-0.9j): 4.7e-16
+  [ok] (lam - L_e)(h, k) vs derivative of the nonlinear residual: 2.5e-15
+  zeros of 1 - K on the box:
+    circle round 0.000000000: winding det(1 - K) +1.0000 (pilot's K), +1.0000 (Schur K of L_e); eigenvalues of L_e inside 1
+  [ok] order = root space = 1 at 0.000000
+    circle round 1.000000000: winding det(1 - K) +1.0000 (pilot's K), +1.0000 (Schur K of L_e); eigenvalues of L_e inside 1
+  [ok] order = root space = 1 at 1.000000
+    circle round 2.003022300: winding det(1 - K) +1.0000 (pilot's K), +1.0000 (Schur K of L_e); eigenvalues of L_e inside 1
+  [ok] order = root space = 1 at 2.003022
+    eigenvalues of L_e with Re > -0.1 in the strip: -0.0003-0.0000j, 0.9996+0.0000j, 2.0030+0.0000j
+  [ok] three in the strip
+  planted, one Jordan block: winding +2.0000, eigenvalues inside 2, nullity of 1 - K 1, nullity of lam - L 1
+  [ok] one Jordan block: order 2 = root space 2; nullity 1
+  planted, two independent vectors: winding +2.0000, eigenvalues inside 2, nullity of 1 - K 2, nullity of lam - L 2
+  [ok] two independent vectors: order 2 = root space 2; nullity 2
+all ok

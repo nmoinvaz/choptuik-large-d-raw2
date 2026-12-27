@@ -1,0 +1,24 @@
+D 1000: e 1.002e-03, h and k 720 unknowns each (j <= 23), d 696, omega 3.79822883
+  [ok] Schur K of L_e vs mode_pilot.K at lam = (0.37+0.2j): 9.1e-16
+  [ok] Schur K of L_e vs mode_pilot.K at lam = (1.9-0.9j): 5.6e-16
+  [ok] (lam - L_e)(h, k) vs derivative of the nonlinear residual: 1.3e-15
+  zeros of 1 - K on the box:
+/Users/nathan/Source/venv-i1239o/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-i1239o/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-i1239o/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+    circle round 0.000000000: winding det(1 - K) +1.0000 (pilot's K), +1.0000 (Schur K of L_e); eigenvalues of L_e inside 1
+  [ok] order = root space = 1 at 0.000000
+    circle round 1.000000000: winding det(1 - K) +1.0000 (pilot's K), +1.0000 (Schur K of L_e); eigenvalues of L_e inside 1
+  [ok] order = root space = 1 at 1.000000
+    circle round 2.003022300: winding det(1 - K) +1.0000 (pilot's K), +1.0000 (Schur K of L_e); eigenvalues of L_e inside 1
+  [ok] order = root space = 1 at 2.003022
+    eigenvalues of L_e with Re > -0.1 in the strip: -0.0003-0.0000j, 0.9996+0.0000j, 2.0030-0.0000j
+  [ok] three in the strip
+  planted, one Jordan block: winding +2.0000, eigenvalues inside 2, nullity of 1 - K 2, nullity of lam - L 1
+  [FAIL] one Jordan block: order 2 = root space 2; nullity 1
+  planted, two independent vectors: winding +2.0000, eigenvalues inside 2, nullity of 1 - K 3, nullity of lam - L 2
+  [FAIL] two independent vectors: order 2 = root space 2; nullity 2
+2 checks failed

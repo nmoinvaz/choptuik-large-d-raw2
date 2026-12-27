@@ -1,0 +1,9 @@
+D 1000: e 1.002e-03, h and k 720 unknowns each (j <= 23), d 696, omega 3.79822883
+  [FAIL] Schur K of L_e vs mode_pilot.K at lam = (0.37+0.2j): 1.8e+00
+  [FAIL] Schur K of L_e vs mode_pilot.K at lam = (1.9-0.9j): 1.2e+00
+  [ok] (lam - L_e)(h, k) vs derivative of the nonlinear residual: 1.3e-15
+  planted, one Jordan block: winding +2.0000, eigenvalues inside 2, nullity of 1 - K 1, nullity of lam - L 1
+  [ok] one Jordan block: order 2 = root space 2; nullity 1
+  planted, two independent vectors: winding +2.0000, eigenvalues inside 2, nullity of 1 - K 2, nullity of lam - L 2
+  [ok] two independent vectors: order 2 = root space 2; nullity 2
+2 checks failed
