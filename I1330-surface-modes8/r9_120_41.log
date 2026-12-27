@@ -1,0 +1,41 @@
+mode_shift_review2.py rates 
+  [ok] state, re-expanded in w = u/(u + b a), solves kappa_s = D^2 kappa - sigma kappa^3 (max 6.4e+00 against 5.8e+07, powers < 40, |mu| <= 25; b/a = 1.0)
+   matrix 10164 built in 13 s; omega 6.056522945
+   dense eigenvalues in 448 s
+   lam +3.8561359 -3.6385587i   L +5.8561359
+   lam +3.8561359 +3.6385587i   L +5.8561359
+   lam +3.3216702 +4.7175641i   L +5.3216702
+   lam +3.3216702 -4.7175641i   L +5.3216702
+   lam +2.7845816 -6.3264714i   L +4.7845816
+   lam +2.7845816 -5.7865745i   L +4.7845816
+   lam +2.7845816 +5.7865745i   L +4.7845816
+   lam +2.7845816 +6.3264714i   L +4.7845816
+   lam +2.2448286 -5.2663523i   L +4.2448286
+   lam +2.2448286 +5.2663523i   L +4.2448286
+   lam +1.7032106 +4.2134692i   L +3.7032106
+   lam +1.7032105 -4.2134693i   L +3.7032105
+   lam +1.1618820 -3.1658475i   L +3.1618820
+   lam +1.1618817 +3.1658474i   L +3.1618817
+   lam +0.6255574 -2.1227852i   L +2.6255574
+   lam +0.6255572 +2.1227857i   L +2.6255572
+   CSV mode_field.csv (sha256 8668e30aed3ab31e), solution 9
+  [ok] solution 9: spherical rate +5.8561359+3.6385587i of the CSV is a test-field eigenvalue plus 2 (distance 1.6e-10)
+  [ok] solution 9: spherical rate +5.8561359-3.6385587i of the CSV is a test-field eigenvalue plus 2 (distance 1.8e-10)
+  [ok] solution 9: spherical rate +5.3216702+4.7175641i of the CSV is a test-field eigenvalue plus 2 (distance 4.8e-10)
+  [ok] solution 9: spherical rate +5.3216702-4.7175641i of the CSV is a test-field eigenvalue plus 2 (distance 5.2e-10)
+  [ok] solution 9: spherical rate +4.7845816-5.7865745i of the CSV is a test-field eigenvalue plus 2 (distance 1.4e-09)
+  [ok] solution 9: spherical rate +4.7845816+5.7865745i of the CSV is a test-field eigenvalue plus 2 (distance 1.4e-09)
+  [ok] solution 9: spherical rate +4.2448286-5.2663523i of the CSV is a test-field eigenvalue plus 2 (distance 1.5e-08)
+  [ok] solution 9: spherical rate +4.2448286+5.2663523i of the CSV is a test-field eigenvalue plus 2 (distance 2.1e-08)
+  [ok] solution 9: spherical rate +3.7032105+4.2134692i of the CSV is a test-field eigenvalue plus 2 (distance 7.8e-08)
+  [ok] solution 9: spherical rate +3.7032105-4.2134692i of the CSV is a test-field eigenvalue plus 2 (distance 5.8e-08)
+  [ok] solution 9: spherical rate +3.1618818+3.1658475i of the CSV is a test-field eigenvalue plus 2 (distance 1.9e-07)
+  [ok] solution 9: spherical rate +3.1618818-3.1658475i of the CSV is a test-field eigenvalue plus 2 (distance 1.8e-07)
+  [ok] solution 9: spherical rate +2.6255577+2.1227855i of the CSV is a test-field eigenvalue plus 2 (distance 4.6e-07)
+  [ok] solution 9: spherical rate +2.6255577-2.1227855i of the CSV is a test-field eigenvalue plus 2 (distance 4.6e-07)
+  [ok] solution 9: spherical rate +2.0666269-1.0760043i of the CSV is a test-field eigenvalue plus 2 (distance 9.8e-07)
+  [ok] solution 9: spherical rate +2.0666269+1.0760043i of the CSV is a test-field eigenvalue plus 2 (distance 1.6e-06)
+  [ok] solution 9: spherical rate +2.0000000+0.0000000i of the CSV is a test-field eigenvalue plus 2 (distance 1.3e-06)
+  [ok] solution 9: spherical rate +1.0000001+0.0000001i of the CSV is a test-field eigenvalue plus 2 (distance 1.5e-05)
+   eigenvalues with Re L > 0.1 and Im >= 0 of this list that are in no row of the CSV (even mod 2 omega), distance > 1e-2: 0
+PASS (449 s)
