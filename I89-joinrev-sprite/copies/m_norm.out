@@ -1,0 +1,10 @@
+FAIL b 0.000 c 0.0 d 0.000: Z 0.0000 at lambda 20.000, margin 800.57; the worst map keeps its fixed point to 401.00 times the defect
+ok   b 2.000 c 0.4 d 0.100: Z 0.9555 at lambda 2.139, margin 13.07; the worst map keeps its fixed point to 22.68 times the defect
+ok   b 0.800 c 0.1 d 0.900: Z 0.9831 at lambda 0.831, margin 0.94; the worst map keeps its fixed point to 34.35 times the defect
+ok   b 0.596 c 0.1176 d 0.748: Z 0.8341 at lambda 0.732, margin 30.97; the worst map keeps its fixed point to 111.85 times the defect
+ok   b 0.581 c 0.0831 d 0.730: Z 0.7926 at lambda 0.752, margin 48.77; the worst map keeps its fixed point to 173.95 times the defect
+ok   b 0.581 c 0.08 d 0.726: Z 0.7868 at lambda 0.758, margin 8.78; the worst map keeps its fixed point to 35.08 times the defect
+ok   b 0.316 c 0.4 d 0.374: Z 0.6183 at lambda 0.610, margin 31.74; the worst map keeps its fixed point to 137.33 times the defect
+ok   K Z2~ for a ball of radius 0: 6900.8 (certified limit 6900.7); of radius 1e-5: 8410.6, must be larger
+ok   b c above (1 - a)(1 - d) does not close: Z >= 1 at every lambda
+1 FAILED

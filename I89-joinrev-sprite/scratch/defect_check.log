@@ -1,0 +1,8 @@
+ok   X'(F(x0 + d) - F(x0)) = -d: relative error 5.30e-11 (|d| 2.881e-11)
+FAIL norms: the planted step's omega part 1.004503e-11 against 1.000000e-11
+ok   G at lambda 0.4: 3.50000, largest of 200000 random vectors 3.49868
+ok   G at lambda 1.0: 2.00000, largest of 200000 random vectors 1.99997
+ok   G at lambda 2.5: 1.52315, largest of 200000 random vectors 1.52291
+exit 1 71 s
+nice -n 10 ~/venv/bin/python far_weighted_defect.py check    67.60s user 1.23s system 95% cpu 1:11.75 total
+exit 1

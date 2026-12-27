@@ -1,0 +1,11 @@
+[0] closing :: 300 sets, 199 close; largest margin / worst-map factor 0.7948 (0 sets with the margin above the worst map), 5 s
+[0] check --center :: exit 0
+[1] check --mutate=nogdag :: FAIL maps of the family with the defects scaled to 0.999 of the margin keep a fixed point inside the radius 2R/(1 - Z) (R scaled too): (262, 264)
+[1] check --mutate=norest :: FAIL maps of the family with the defects scaled to 0.999 of the margin keep a fixed point inside the radius 2R/(1 - Z) (R scaled too): (116, 240)
+[1] check --mutate=lamafter :: FAIL a = b = c = d = 0, no outside defect: the margin is within a factor 2.5 of the worst map: (0.0007128592828607098, 357.14285714285717)
+[1] check --mutate=g1 :: FAIL maps of the family with the defects scaled to 0.999 of the margin keep a fixed point inside the radius 2R/(1 - Z) (R scaled too): (6, 240)
+[1] check --mutate=goneside :: FAIL maps of the family with the defects scaled to 0.999 of the margin keep a fixed point inside the radius 2R/(1 - Z) (R scaled too): (5, 240)
+[1] check --mutate=cwrong :: FAIL |X'v| <= (1 + a)/(1 - a'') |X''v| on 600 random pairs: 3.00236647866542
+[1] check --mutate=noinner :: FAIL marching: ||F||_w over 30 powers is below 2e-15 (a solution of the equations): 0.00033010314832462753
+[0] search :: largest ratio margin / worst-map factor found: 0.7890 (20 s)
+[1] kap :: kappa as computed (X, SG) = (1.02, 0.2): 0.8459; with the remainder's own (1.0, 0.02): 3.9645; ratio 4.687
