@@ -1,0 +1,282 @@
+file,line (at 7f10e5653),statement,current value,verdict,change
+proof/A_all_box_numbers.md,6,`nk_box_extra.json` without running a box again (each node is `Box.sample` less 1 − X′F′'s columns; see its docstring).,matches facts.md,right,
+proof/A_all_box5_review.md,11,"**The claim stands for every real D in [175, 200]: one solution within 6.03×10⁻¹³ of the center polynomial.** I found no","nk_box5.json: D 175 to 200, radius 6.03e-13",right,
+proof/A_all_box5_review.md,38,"| 4 | wording | Section 7 says range 4 needs no `margin` run for the 2% on q; range 5 was made by the same version (127a62bd8). ""The run of this range has no independent review yet"" is out of date. |",a finding of the review about A_all.md section 7,history,"A_all.md no longer says ""no independent review yet"""
+proof/A_all_box_code_review.md,5,[A_all_second_box.md](A_all_second_box.md). Not reviewed: the method ([A_all.md](A_all.md)). My code is,scope statement of the review,right,
+proof/A_all_box_code_review.md,7,"of raw folder `I361-box-code-review-t5` (`selftest.log`, `diffs.log`).",raw folder is I361-box-code-review-sprite,stale,fixed: name the existing folder
+proof/A_all_box_code_review.md,22,"Findings 1 and 3 cost one command each, no new samples; no finding changes a number of a run. Diffs are in REPORT.md.",REPORT.md is in raw folder I361-box-code-review-sprite,stale,fixed
+proof/A_all_box4_review.md,11,"**The claim stands for every real D in [200, 299.6]: one solution within 7.1×10⁻¹³ of the center polynomial.** I found","nk_box4.json: D 200 to 299.6, radius 7.11e-13",right,
+proof/A_all_box4_review.md,24,"| 2 | wording | A_all.md section 7 says the 2% margin on q ""is measured by `nk_box.py margin` (running; no result yet)"". There is no margin log for range 4. The code asserts that E's ball has radius below 10⁻⁹ (`nk_point.py` line ","finding 2 of the review; A_all.md section 7 has no ""running; no result yet""",history,
+proof/A_all_box4_review.md,25,| 3 | wording | Section 7 has no paragraph for range 4 (text proposed in REPORT.md). |,REPORT.md is in raw folder I361-box4-review-sprite,stale,fixed
+proof/A_all_box_49_review.md,8,"`forecast.md`, `REPORT.md` (with the diffs to the note): raw folder I361-box49rev-sprite.",matches facts.md,right,
+proof/A_all_box_49_review.md,12,"**The claim stands for every real D ≥ 240.1**: every real e in [0, 21/5000], so every D ≥ 2 + 5000/21 = 240.095.",e 21/5000 = D 240.095: nk_box_second.csv row 49,right,
+proof/A_all_box_49_review.md,124,"""closes, not reviewed"" and claim no more than is shown.",a finding of the review about its target; the target is already corrected,history,
+proof/A_all_box_49_review.md,137,"| 8 | wording | note l. 10, `A_finite_D.md` 44, MAP 32 | ""not reviewed"". |",a finding of the review about its target; the target is already corrected,history,
+proof/A_all_box_second_d200_review.md,8,"the earlier review. Logs, `forecast.md` and `REPORT.md` (with the diffs to the note): raw folder I361-d200rev-sprite.",matches facts.md,right,
+proof/A_all_box_second_d200_review.md,12,"**The claim stands for every real D ≥ 200**: all 52 intervals close, the ends touch from 0 to 1/198, and every join","52 intervals = 49 + 3: nk_box_second.csv, nk_box_second_wide.csv",right,
+proof/A_all_box_second_d200_review.md,81,"rows with D ≥ 200 (52 above e = 21/5000, D = 200 included) inside the enclosures, the new ones within 0.012 of radius +",matches facts.md,right,
+proof/A_all_box_second_d200_review.md,147,"interpolant at 8 nodes. (5) The status line, ""not reviewed"" in section 16's verdict: now reviewed once. (6) The CSV",a finding of the review about its target; the target is already corrected,history,
+proof/A_all_box_low_review.md,12,"**The claim stands for every real D ≥ 279.8**, indeed for every real e in [0, 9/2500], so every D ≥ 2 + 2500/9 = 279.78.",e 9/2500 = D 279.78: nk_box_second.csv,right,
+proof/A_all_box_low_review.md,176,"4. Section 10 and the status line still say `[0, 1/2000]` and ""it is not reviewed"". The title's ""D = 279.8"" is 279.78",a finding of the review about its target; the target is already corrected,history,
+proof/A_all_box_low_review.md,177,"   rounded up, the safe side; say ""D ≥ 2 + 2500/9"".",a finding of the review about its target; the target is already corrected,history,
+proof/A_all.md,8,"| one solution near the center at every real D ≥ 200 and at D = ∞ (section 7) | *certified* | `nk_box.py`, `nk_point.py`, `nk_fixed.py` | [A_all_box_review.md](A_all_box_review.md), [A_all_finite_review.md](A_all_finite_review.md)",matches facts.md,right,
+proof/A_all.md,9,"| the same for every real D from 175 to 200 (section 7, fifth box) | *certified* | `nk_box.py`, `nk_point.py`, `nk_fixed.py` | [A_all_box5_review.md](A_all_box5_review.md) |",matches facts.md,right,
+proof/A_all.md,11,"| exactly one growing physical mode at D = ∞ ([A_all_modes.md](A_all_modes.md), [A_all_spacetime_review.md](A_all_spacetime_review.md)) | the count is *certified*; at finite D Theorem M is *proved* and gives every D ≥ some N₁ with",A_all_modes_box.md: D ≥ 10026/13 certified,stale,fixed: row now points to the next row
+proof/A_all.md,12,"| the growing modes at every D ≥ 772 ([A_all_modes_box.md](A_all_modes_box.md)) | exactly one growing physical mode (three right of Re λ = −0.1, one of them right of Re λ = 1.5): *certified* | `mode_box.py`, `nk_box.py` | [A_all_m",box3_review reviews boxes 3 and 4 (D 771.23 to 1113.11),stale,fixed: review column lists A_all_modes_box3_review.md
+proof/A_all.md,14,"| the second solution at every real D ≥ 10002 and at D = ∞, one zero near its own center ([A_all_second_box.md](A_all_second_box.md)) | *certified* | `nk_box.py`, `nk_box_tau.py`, `nk_point.py`, `nk_fixed.py` | [A_all_box_code_rev","nk_box_solution2.json D 10002 to infinity, radius 3.23e-15",right,
+proof/A_all.md,298,"**Runs at one D** (`nk_point.py START D J M --rho=41/1024 …`), with nk_point.py at 1b21213ef for D ≥ 200",a commit hash not checked,unclear,
+proof/A_all.md,326,x̄(e). At a = 0 this covers every D from 2 + 1/b to ∞.,formula in the note,right,
+proof/A_all.md,425,"1.00039987 on the range D 299.6 to 771 (61 nodes), 1.00008032 on D 771 to 2002 (25 nodes) and 1.00003128 on D ≥ 2002 (25",margins of nk_box.py margin; not recomputed,unclear,
+proof/A_all.md,440,"*Run:* the box [0, 1/2000], every D from 2002 to ∞, with K = 12, 25 nodes, J 60, M 31, center 130, 71, M₂ 101",matches facts.md,right,
+proof/A_all.md,461,"**The next box, [1/2000, 13/10000], every D from 10026/13 = 771.2 to 2002.** K = 9, the other sizes as before",matches facts.md,right,
+proof/A_all.md,484,"**The third box, [13/10000, 21/6250], every D from 6292/21 = 299.6 to 771.2.** K = 10, J 66, M 31, center 130, 71, M₂",matches facts.md,right,
+proof/A_all.md,505,"**The fourth box, [21/6250, 1/198], every D from 200 to 6292/21 = 299.6.** K = 12, J 76, M 31, center 130, 71, M₂ 131,",matches facts.md,right,
+proof/A_all.md,528,"**The fifth box, [1/198, 1/173], every D from 175 to 200.** K = 10, J 76, M 31, center 130, 71, M₂ 161, N₀ = 300 and 61",matches facts.md,right,
+proof/A_all_finite_review.md,10,**Note by t5.** Rows 9 to 11 of section 2 take the float weighted norms as bounds. They are not: the errors they add,"names a session, not a place",stale,"fixed: ""Note added after the review"""
+proof/A_all_finite_review.md,36,"* **Not fine:** `sup` has no guard r2 < ω (finding 1: unsound for ω ≤ 2.5, i.e. D ≲ 10; safe at D ≥ 50), the factor 1.02",a finding of the review,history,
+proof/A_all_finite_review.md,278,  one centre of the size the author uses. A blind second certificate is being written elsewhere.,"second certificates exist (A_all_box_second.md, A_all_second.md)",stale,fixed
+proof/A_all_modes_box2_review.md,9,"**The two lines hold on the records, and I found no fault in the argument or in a bound. The claim is not yet",the review says itself that all three points are closed since,history,
+proof/A_all_modes_box2_review.md,13,"   outside it. The programs print ""1113.11"" because they round down. Write D ≥ 1113.12, or D ≥ 10018/9.",the review says itself that all three points are closed since,history,
+proof/A_all_modes_box2_review.md,16,"   estimate, not a rerun). The run's version is a bound. It has to be committed to main, and the note has to name its",the review says itself that all three points are closed since,history,
+proof/A_all_modes_box2_review.md,29,"1. The note states D ≥ 10018/9, the papers D ≥ 1114.",the review says itself that all three points are closed since,history,
+proof/A_all_modes_box2_review.md,90,`nk_box_join.py data/nk_box1.json box1/poly.json <record of box2p> box2p/poly.json`. The record has to be written:,the review says itself that all three points are closed since,history,
+proof/A_all_modes_box2_review.md,140,"**Left open in the note:** `fields` reads no certificate (R = 2e-14 is typed; I read 1.31e-14 from the log), and the",the review says itself that all three points are closed since,history,
+proof/A_all_modes_box2_review.md,150,> **The second box.** For every real D ≥ 10018/9 = 1113.11… (1/2000 ≤ e ≤ 9/10000) the solution has exactly one growing,the review says itself that all three points are closed since,history,
+proof/A_all_modes_cut_review2.md,6,3.6.0); data `solver/inner_conv/data/review_ball_close_h2x.csv`. t5's final run in balls is not reviewed. I read the,checked against its logs in A_all_modes_cut_review3.md 14.2,stale,fixed
+proof/A_all_modes_cut_review2.md,15,* **Lemma H2x is not needed.** The weight e^(0.2 (a + 1)) in `tail_terms`' `ga` (the author's open item) is,finding of the review (H2x not needed),right,
+proof/A_all_modes_cut_review2.md,23,"If t5's run closes and the items of §8 are done, the count of five multipliers outside |z| = e^(−0.1π/ω) may carry","the run closed (3.154e-3, five outside); A_all_modes_cut.md 15",stale,fixed: Since paragraph added at the top
+proof/A_all_modes_cut_review2.md,25,"identification of §7 (*proved* here as a sketch, to be written into the note) and, for finite D, Theorem M.","identification is Lemma I, A_all_modes_cut.md 13",stale,fixed: Since paragraph
+proof/A_all_modes_cut_review2.md,57,"in the raw clone here, so I did not re-check the number, and the join of the two certificates is *unreviewed* by me.",scope statement,right,
+proof/A_all_modes_cut_review2.md,224,"*A shorter proof of H1.a to H1.d (my own, not reviewed).* D = diag(2j + 1, 2j + 2) ≥ 1 is self-adjoint, e^(−tD/ω) is a",scope statement,right,
+proof/A_all_modes_cut_review2.md,242,"second note's §7 item 5"". The link is **open in the notes**.",identification is now Lemma I (A_all_modes_cut.md 13),stale,fixed: Since paragraph
+proof/A_all_modes_cut_review2.md,274,"After t5's run closes at J = 80, N = 101 (left side below 1, five outside) the count of **five multipliers outside the",the run closed; reproduces the review constants (third review 14.2),stale,covered by the Since paragraph; text kept
+proof/A_all_modes_cut_review2.md,285,4. The identification is added as a lemma (§7) if the count is to be called a count of **growing modes**; without it the,Lemma I added (A_all_modes_cut.md 13),stale,covered by the Since paragraph
+proof/A_all_modes_cut_review2.md,287,5. t5's run reproduces my table's constants where they overlap (`compare`).,the run closed; reproduces the review constants (third review 14.2),stale,covered by the Since paragraph; text kept
+proof/A_all_modes_cut_review2.md,326,"Not reviewed here: Lemmas 1 to 6, T, Q, L, the ball profile and the head's steps (the first review did), Lemma 4's",scope statement; the run is read against logs in review3,right,
+proof/A_all_modes_cut_review2.md,327,"resolvent bound, and t5's run. Not done: a ball version of the weighted sums at σ > 0 beyond the window (my sums are at",scope statement; the run is read against logs in review3,right,
+proof/A_all_finite_second.md,8,`I361-sprite/` (to be pushed by the coordinator; the commands and their exit codes are in section 7).,I361-sprite/ is in choptuik-large-d-raw,stale,fixed
+proof/A_all_modes_box_review.md,47,"physical growing mode for every D of the box"" follows once both lines are done, for spherical perturbations in 𝒜_ρ.",scope of the box review,right,
+proof/A_all_modes_box_review.md,131,So at 22:00 UTC the certificates give one mode right of Re λ = 1.5 for every D ≥ 2002. They do not yet give the count of,"the review says ""Completed since""",history,
+proof/A_all_modes_box3_review.md,15,"the sense of section 6 of the note: for every real D ≥ 10026/13 the operator K has three modes with Re λ > −0.1 (λ = 0,",matches facts.md,right,
+proof/A_all_modes_box3_review.md,19,"in main, open point 3); `mode_box.py` c69e7c2db6dc (`fields`, `run`, `sides`) with `mode_path.py`; python-flint 0.9.0,","commit a3856dd72 and ""main, open point 3"" not checked",unclear,
+proof/A_all_modes_box3_review.md,25,"`data/cone_range.csv`) are stated for D ≥ 10018/9, and its bound on max|c_x| grows with e: rerun it to e = 13/10000.",done in the later boxes (box3_review),history,
+proof/A_all_modes_box3_review.md,115,## Open points,list of open points of that review; closed in its proposed sentences,history,
+proof/A_all_modes_box3_review.md,126,> **7. The third and fourth boxes: D from 10026/13 to 10018/9.** For every real D ≥ 10026/13 = 771.23… the solution has,matches facts.md,right,
+proof/A_all_box_review.md,10,"`nk_point.py` at every D and `nk_box.py`. So a run made with those norms proves nothing until it is repeated, box 1",verdict of the first box review,right,
+proof/A_all_box_review.md,16,"6efbc32e1 takes findings 2, 4, 5, 6 and 8, and they hold (last section but one). No finding is open. The probes found no",verdict of the first box review,right,
+proof/A_all_box_review.md,86,"A column's bound at a node need not be analytic: it only has to be at least \|f(e_i)\|, so `cut` and `err` inside it do","text or diff of a review, not a range or status",right,
+proof/A_all_box_review.md,216,"   -... hashlib.sha256(open(f""{s.dir}/poly.json"", ""rb"").read()).hexdigest()[:16]]","text or diff of a review, not a range or status",right,
+proof/A_all_box_review.md,217,"   +... hashlib.sha256(open(f""{s.dir}/poly.json"", ""rb"").read() + open(f""{s.dir}/X.npy"", ""rb"").read()","text or diff of a review, not a range or status",right,
+proof/A_all_box_review.md,218,"   +        + open(__file__, ""rb"").read() + repr(sorted((k, v) for k, v in kw.items() if k != ""mutate"")).encode()).hexdigest()[:16]]","text or diff of a review, not a range or status",right,
+proof/A_all_modes_energy.md,9,"**Verdict.** (HF) holds for C^∞ modes at every real D ≥ 10026/13 = 771.23… (Theorem E, section 7). The method is that of",matches facts.md,right,
+proof/A_all_modes_energy.md,16,"  + C_nl, with the good flux sign at X (section 3); max|c_x| ≤ 0.1647 for every D ≥ 10026/13 (section 6); the",matches facts.md,right,
+proof/A_all_modes_energy.md,154,"For D ≥ 2002: m_x ≤ 0.05648 (box 1). For D ≥ 10026/13, the end of box 2: m_x ≤ 0.1647, since the bound grows with e. So",matches facts.md,right,
+proof/A_all_modes_energy.md,158,## 7. Conclusion (step 7) and what is open,section title,right,
+proof/A_all_modes_energy.md,160,"real D ≥ 10026/13 and every integer k ≥ k1(D), M_F is bounded on F_k, r_ess(M_F) ≤ e^{Tβ_k} < e^{−0.1T}, and r_ess(M_E)",matches facts.md,right,
+proof/A_all_modes_energy.md,166,them for every D ≥ 772.,matches facts.md,right,
+proof/A_all_modes_energy.md,170,"first left open. They were read once more, line by line, before this note was merged; no further review.",energy_review exists; the note says no further review,right,
+proof/A_all_modes_energy.md,175,- (O4) Theorem A of smooth and Theorem 2 of disc hold for D ≥ 10026/13. Their inputs are *certified* there: the solution,matches facts.md,right,
+proof/A_all_modes_energy.md,176,"  for D ≥ 200 (A_all.md 7), sup|c| ≤ 1.5376 and q ≤ 0.06 (boxes 1 and 2 of `data/cone_range.csv`, section 10 of the",matches facts.md,right,
+proof/A_all_modes_energy_review.md,21,"| 4 | gap | §7 | Theorem E for D in [1114, 2002) quotes Theorem A of smooth, which is stated for D ≥ 2002. Its inputs hold in box 2 (O4, section 9); smooth should say D ≥ 10018/9. |",smooth now says D ≥ 10026/13,stale,fixed in A_all_modes_smooth.md
+proof/A_all_modes_energy_review.md,77,"- *Lemma P* (**proved**; I rederived its first step, the later steps integrate the same bound): V-type",Lemma P rederived by the review,right,
+proof/A_all_modes_energy_review.md,131,"m = 1.5376 ≥ m_upper of boxes 1 (1.53757) and 2 (1.53590), and the boxes cover e ≤ 13/10000 (D ≥ 771.2). m_x is",consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_modes_energy_review.md,149,    §7:  +Theorem A of smooth holds for D ≥ 10018/9: its inputs are boxes 1 and 2 of data/cone_range.csv.,proposed diff; made in smooth,right,
+proof/A_all_modes_energy_review.md,174,"ρ₁ > ρ: A_all.md §7, D ≥ 200 (first program; the second from D = 240.095). (b) sup|c| ≤ m = 1.5376 < X and e m² < ρ:",consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_modes_energy_review.md,175,"`cone_range.csv` box 2 (D 771.2 to 2002) and box 1 (D ≥ 2002), python-flint, *certified*. (c) q(s) < 1 for s = r, ρ,",consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_modes_energy_review.md,177,"r in (em², ρ] and R = √(r/e) > X: r = 4em² gives R = 2m = 3.07 and needs 4em² ≤ ρ, true for D ≥ 239. (e) the count of",consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_modes_energy_review.md,178,box.md for 10018/9 ≤ D < 2002: box 2 (`mode_box2_*.csv`). None of (a) to (e) has D ≥ 2002 in it except the label.,consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_modes_energy_review.md,188,**Theorem E holds for every real D ≥ 10026/13.** No step uses D ≥ 1113 or D ≥ 2002. Three sentences still quote numbers,consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_modes_energy_review.md,205,"- *Theorem A of smooth* says ""D ≥ 2002"". Its proof uses e‖c‖_r² < r, r ≤ ρ, R > X and ‖R₁‖ < 1, and none needs that",consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_modes_energy_review.md,228,**3. k1(D).** It is finite for every D in the range: 1 − m_x ≥ 0.8353 and C_nl ≤ 0.653. The second number replaces the,consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_modes_energy_review.md,230,"so no k serves every D, and the theorem does not claim one. Nothing depends on k1 being below a stored number: the",consistent with cone_range.csv rows all of boxes 1 and 2 and with mode_box*_left.csv,right,
+proof/A_all_box_second.md,7,"section 12. Section 14 carries the program on to e = 9/2500 (D ≥ 2 + 2500/9 = 279.78). It was reviewed once, with a",matches facts.md,right,
+proof/A_all_box_second.md,341,Here b₁ = b/(1−b). Any ΔE with right side ≤ ΔE will do.,matches facts.md,right,
+proof/A_all_box_second.md,480,"together. None of them is near to changing the verdict, as far as I can judge without running their programs.","section 13 comparison, stated as a judgment",right,
+proof/A_all_box_second.md,502,"## 14. Larger e, to e = 9/2500 (D ≥ 279.78)",matches facts.md,right,
+proof/A_all_box_second.md,505,"cover every real e in [0, 9/2500], so every D from 2 + 2500/9 = 279.78 up. It was run without reading `nk_box.py` or",matches facts.md,right,
+proof/A_all_box_second.md,533,"one program. Its four records on [0, 1/2000] equal those of section 12 except for the program's hash, the times and",records equal to section 12,right,
+proof/A_all_box_second.md,630,"every real e in [0, 21/5000], so every D from 2 + 5000/21 = 240.095… up. e = 1/198 (D = 200) is not reached.",section 16 reaches D = 200 (nk_box_second_wide.csv),stale,"fixed: ""not reached here; section 16 reaches it"""
+proof/A_all_box_second.md,730,"12, 14 and 15 they cover every real e in [0, 1/198], so every D from 200 up.",matches facts.md,right,
+proof/A_all_box_second.md,862,"**So for every real e in [0, 1/198], that is every real D ≥ 200, the system of section 1 has a real solution within",matches facts.md,right,
+proof/A_all_modes_ball_review.md,6,section 9's lemma statements (not the code) before my paper derivations. t5's full run is not reviewed. Float64 unless,checked against logs in review3,stale,fixed
+proof/A_all_modes_ball_review.md,12,"budget (F2). If t5's run closes, the count deserves **conditional**, not certified (§7): H1, H2 for the sums weighted by","the run closed, count certified; A_all_modes_cut.md 15",stale,covered by the Since paragraph
+proof/A_all_modes_ball_review.md,62,## 4. The open hypotheses (step 5),section title of the review,history,
+proof/A_all_modes_n1.md,135,"λ = −0.1 + iω and the top edge for Re λ between 0 and 2, which have not been made.",direct route made the boxes (A_all_modes_box.md),stale,fixed: Since paragraph
+proof/A_all_modes_cut_review3.md,24,"cone implies in 𝒜₁"" is open (item 6, §7 of A_all_spacetime_review.md). So a physical growing mode outside 𝒫 is not",modes outside 𝒫 / radius below ρ: still open (A_all_modes_cut.md 13.1),right,
+proof/A_all_modes_cut_review3.md,57,applies. What stays open: modes whose series has radius below ρ. I have no proof that analyticity along the segment from,modes outside 𝒫 / radius below ρ: still open (A_all_modes_cut.md 13.1),right,
+proof/A_all_modes_cut_review3.md,61,analytic along the real axis through the cone with a complex singularity nearer to 0 is still open (its 4.4 (a)).,modes outside 𝒫 / radius below ρ: still open (A_all_modes_cut.md 13.1),right,
+proof/A_all_modes_smooth.md,3,Written by Claude (Anthropic) under Nathan Moinvaziri's direction. Not reviewed. Works through a five-step argument (a,sections 1 and 2 reviewed in energy_review,stale,fixed
+proof/A_all_modes_smooth.md,9,**Since closed.** [A_all_modes_energy.md](A_all_modes_energy.md) proves the hypothesis (HF) below for every real D ≥,D ≥ 10026/13,right,
+proof/A_all_modes_smooth.md,28,"- **Result** (section 5): under (HF), for every D ≥ 2002 and every k ≥ k_S(D) (1004 at D = 2002) the count of","D ≥ 10026/13 (energy review item 4; cone_range.csv boxes 1, 2)",stale,fixed
+proof/A_all_modes_smooth.md,51,"certified bound is sup|c| ≤ m = 1.5376 (A_finite_D.md 6, data/cone_range.csv box 1, D ≥ 2002), so **X = 1.6** serves: e","D ≥ 10026/13 (energy review item 4; cone_range.csv boxes 1, 2)",stale,fixed
+proof/A_all_modes_smooth.md,69,"**Theorem A** (*proved*, from the certified numbers of A_all_modes_disc.md 4.3, which hold for D ≥ 200). For D ≥ 2002","D ≥ 10026/13 (energy review item 4; cone_range.csv boxes 1, 2)",stale,fixed
+proof/A_all_modes_smooth.md,73,"− ‖c‖_r) > 0 on |x| = R. So the backward flow x′ = −(x + c) maps the closed disc into the open disc, and for every time",proof step,right,
+proof/A_all_modes_smooth.md,123,every D ≥ 2002. The solver's horizon series agrees: its resonances sit at λ = n/2 − λ_g(kk + 1) ∓ i(2j + 1)ω,k0 formula is a numerical-evidence fit over D 200 to 10000,right,
+proof/A_all_modes_smooth.md,125,"2002 the same count gives k0 = 1003 of them right of Re λ = −0.1. No k0 holds for every D ≥ 2002, but every fixed D has",true for any range,right,
+proof/A_all_modes_smooth.md,152,"**Theorem S** (*conditional* on (HF)). Let D ≥ 2002 and k ≥ k_S(D) = ⌊(n/2 + 0.1)/λ_g + ½⌋, so k > (n/2 + 0.1)/λ_g − ½:","D ≥ 10026/13 (energy review item 4; cone_range.csv boxes 1, 2)",stale,fixed
+proof/A_all_second_box_tau_review.md,26,(`logs/REPORT.md`): folder `I361-box-tau-review-sprite4` of the second raw-data repository.,matches facts.md,right,
+proof/A_all_second_box_tau_review.md,65,"in `ellipse`), `bound`, the regression and `assert at >= p.N`, the condition of 2a. A line table is in `logs/REPORT.md`.",matches facts.md,right,
+proof/A_all_second_box_tau_review.md,79,Sample 26 is alike (`logs/REPORT.md`). On the same weights mine is 0.953 of the author's tF (1/1.0496: the five 1.01,matches facts.md,right,
+proof/A_all_modes_box.md,5,"**For every real D ≥ 10026/13 = 771.23…, and at D = ∞, the solution has exactly one growing physical mode**",matches facts.md,right,
+proof/A_all_modes_box.md,28,every real D in a box. This note joins the two: if no mode crosses a line Re λ = a for any D of a box that starts at,matches facts.md,right,
+proof/A_all_modes_box.md,53,## 2. Only the line has to be checked,matches facts.md,right,
+proof/A_all_modes_box.md,154,## 5. Open points,open points: fields reads no certificate; margin not run on box1p; not rechecked,unclear,
+proof/A_all_second_box.md,3,"**Certified: the second echoing solution exists at every real D ≥ 10002 and at D = ∞, one solution within 3.23×10⁻¹⁵ of",matches facts.md,right,
+proof/A_all_second_box.md,12,"Let e = 1/(D − 2). The box is 0 ≤ e ≤ 1/10000, every real D ≥ 10002 and D = ∞. The method is that of",matches facts.md,right,
+proof/A_all_second_box.md,24,"- over the whole box Δ stays apart from the first solution's Δ on its own box, so the two solutions differ at every D.",matches facts.md,right,
+proof/A_all_second_box.md,75,"On the moduli H, S and M are of this kind, and every later operation of the chain adds and multiplies numbers that are",math,right,
+proof/A_all_second_box.md,319,## 11. Toward D ≥ 2002,a forecast labelled as one; the certified range of solution 2 is D ≥ 10002,right,
+proof/A_all_third.md,3,"**Certified by one program, `nk_second.py --dd` through `third_361_run.py`, and reviewed","one program, reviewed",right,
+proof/A_all_modes_disc.md,18,"  numbers every r in (e m², ρ] serves, e m² ≤ 0.01166 at D ≥ 200 (section 4).",matches facts.md,right,
+proof/A_all_modes_disc.md,95,"(e^{−1/(2u)} times a power), the other has this series, the positive axis is its Stokes line and its lateral Borel sums",matches facts.md,right,
+proof/A_all_modes_disc.md,150,"(e m², ρ] at every D ≥ 200. J grows like 1/e: (e + 1/(2J))C(r) < 1 needs 2J > 1/(1/C − e). `columns` tests Lemma 3 on",matches facts.md,right,
+proof/A_all_modes_disc.md,156,"solution 2, A_all_modes_cut.md 15; D ≥ 10026/13: A_all_modes_box.md) are all the modes whose series at u = 0 has radius",matches facts.md,right,
+proof/A_all_modes_disc.md,157,"≥ e m² (1.2×10⁻³ at D ≥ 2002, 0.0117 at D ≥ 200). Not gained: (a) a mode analytic at u = 0 and along the real axis",matches facts.md,right,
+proof/A_all_modes_disc.md,159,this; excluded since for D ≥ 10026/13: [A_all_modes_smooth.md](A_all_modes_smooth.md) and Theorem E of,matches facts.md,right,
+proof/A_far_weighted.md,28,"  varying-multiplier lemma is open), in either norm.",A_far_inverse.md open lemma is still open,right,
+proof/A_far_weighted.md,126,"(section 1). A far inverse inside H adds nothing while Op < 0.9 (D ≳ 59); below it needs A_far_inverse.md's open lemma,",same,right,
+proof/A_all_spacetime_review.md,13,"  real D ≥ 279.78 (A_all.md 7, [A_all_box_second.md](A_all_box_second.md)). At D = ∞ itself there is no spacetime. But","D ≥ 175 (A_all.md rows 8, 9)",stale,fixed
+proof/A_all_spacetime_review.md,21,"  D = ∞ has since been *certified* ([A_all_modes.md](A_all_modes.md)). By Theorem M it serves every D above some bound,",A_all_modes_box.md gives 10026/13,stale,fixed
+proof/A_all_spacetime_review.md,118,For each integer D ≥ N₀ + 2 it is a spacetime with every property of A_all_spacetime.md 5. In particular |Δ(D) − Δ∞| ≤,matches facts.md,right,
+proof/A_all_spacetime_review.md,133,"the value of N₀.** If its boxes cover 0 ≤ 1/n ≤ 1/N₀, the theorem reads: *for every D ≥ N₀ + 2 there is a discretely",matches facts.md,right,
+proof/A_all_spacetime_review.md,264,- *Done since this review was written.* The boxes exist: the zeros form one family for every real D ≥ 200 and at D = ∞,matches facts.md,right,
+proof/A_all_spacetime_review.md,267,  real D ≥ 200 ([A_all_box_second.md](A_all_box_second.md) 12 and 14 to 16; reviewed in,matches facts.md,right,
+proof/A_all_spacetime_review.md,288,exists: every real D ≥ 200 by `nk_box.py` (A_all.md 7) and by `nk_box_second.py`,matches facts.md,right,
+proof/A_all_spacetime_review.md,298,"| 4 | (d) an explicit N₀ | ""every large D"" becomes ""every D ≥ N₀ + 2"" | `nk_box.py`; no box had closed by A_all.md 7 at 34fc5c69d. Done: every real D ≥ 200, see (c) |",matches facts.md,right,
+proof/A_all_spacetime_review.md,302,"| 8 | non-spherical modes, nonlinear stability | ""critical"" for collapse in general | open problems; no estimate |",matches facts.md,right,
+proof/A_all_spacetime_review.md,304,"After 1, 3 and 4 one may write: *for every D ≥ N₀ + 2 there is a discretely self-similar solution with exactly one",matches facts.md,right,
+proof/A_all_modes_second.md,7,"was made, and the task text already named the contour method. A later attempt to print the rest of the note, made before",procedure note,history,
+proof/A_all_modes_second.md,130,"(I saw this in the development runs, 1e13 and more; it is not kept in a log), and a change of M would have to be smaller",development observation,history,
+proof/A_all_modes_second.md,169,   the ρ-norm. I took the error of each field to be as smooth as the field (1e-13). The first program's K has no,description of the first program,history,
+proof/A_all_modes_second.md,323,"`wip/i1326-rule`, not reviewed), which solves the problem in v = u/(u + a). `center_ladder.py` rewrites a state in u by","branch wip/i1326-rule exists; ""not reviewed"" not rechecked",unclear,
+proof/A_all_modes_cut.md,15,slack (2.2e-4). What stays open is arithmetic (§6): the head's monodromy must be known to 6.9e-14 in norm (float64 gives,verdict of the first version; the note says so,history,
+proof/A_all_modes_cut.md,25,ρ^j (§10.1); the budget needs none for the true solution. The count of five was *conditional* on t5's ball run and on,names a session,stale,fixed
+proof/A_all_modes_cut.md,29,"follow).** t5's ball run at J = 80, N = 101 has closed: left side **3.154×10⁻³**, five multipliers outside the circle of",names a session,stale,fixed
+proof/A_all_modes_cut.md,173,this section listed H1 to H4 as open or unchanged; they are now as follows.,self-describing history,right,
+proof/A_all_modes_cut.md,178,"| the head's monodromy, Schur form, X₁, T₂₂ powers, column bounds, rows, η, cells of μ | *enclosed in balls* by `mode_cut_ball.py`; the full run at J = 80, N = 101 is t5's, not made here | FLINT 3.6.0, the float64 majorants below ",t5 run is in raw folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,181,"| Lemma H2x (§10.4): a power weight for the true solution, powers ≥ 110 | *proved*; constants in float64 (`h2x`), *checked in balls* by the second review; not needed in float64 (§10.4), used by t5's ball run through its envelope |",names a session,stale,fixed
+proof/A_all_modes_cut.md,185,"| the count of five multipliers outside the circle, solution 2, J ≥ 40 | ***certified*** with the trusted code of §15: t5's ball run closed at J = 80, N = 101 (3.154×10⁻³); the table of §15 is the final one | all of the above |",names a session,stale,fixed
+proof/A_all_modes_cut.md,209,"J = 80, N = 101 with this budget closed (left side 3.154×10⁻³, t5's `go2.log`); the status is in §15.",go2.log is in I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,244,is the thing t5 makes and `compare` checks against):,names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,319,"**Reassembly of a finished run** (t5's run of J = 80, N = 101 with the first version's cache `cache_J80.npz` and its",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,457,"only, and the true solution's harmonics above 131 are in SL, plain. This removes the open item ""H2 for sums weighted by",self-describing history,history,
+proof/A_all_modes_cut.md,489,"needed for the count in float64. It is kept, with its proof, because t5's ball run was made with the envelope it gives;",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,598,"| (1) t5's ball run | envelope `--h2env=147:1:0.2231`, weight kept | balls | **yes** (the envelope is valid for the true solution by Lemma H2x) | left side 3.154×10⁻³, five outside |",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,646,"power 129, and above it later (2.55e+14 at 200 for c): the weighted sums at σ = 0.6 do not fall by 0.8 per power there,",numbers of the note,right,
+proof/A_all_modes_cut.md,674,"norm of ℓ². D = diag(d_i), d_(h,j) = 2j + 1, d_(k,j) = 2j + 2: so D ≥ 1 and d_i → ∞. For b ≥ 0 let X_b = D(D^b) with",math,right,
+proof/A_all_modes_cut.md,866,"item 6 of the table in §7 of A_all_spacetime_review.md (""smooth modes are analytic""), open there. It is not proved here","item 6 is still open at D = ∞ and below 10026/13 (A_all_spacetime_review.md row 6, updated)",right,
+proof/A_all_modes_cut.md,1047,"`mode_cut_ball.py run … --circle=0.5 --want=4` (t5's branch wip/i361-ball-close, b3f89ff5b) on the stored steps of the J",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,1077,"Lemma I it is the multiplicity of the mode at λ. Suppose (★★) closes at r₁ with count 5 (§9, t5's run) and at r₂ with",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,1119,"| Lemma H2x (a power weight for the true solution) | *proved*; constants from float64 `mode_cut.py h2x`, *checked in balls* by the review (θ_hh, θ_low, s at five points, including x = 1.25, J = 110, the one used: s 9.2×10⁻⁷ agains",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,1124,"| the ball run at r₁ = e^(−0.1π/ω), J = 80, N = 101: left side 3.154×10⁻³ < 1, 5 outside (5.2114 twice, 4.4639, 2.1128, 1.0) | run made by t5 (`go2.log`, sol2_cert) | the rows above | §9, [raw `go2.log`] |",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,1129,"| the count at r₂ = e^(0.5π/ω): exactly four outside | ***certified***: t5's run (`--circle=0.5 --want=4`), left side below 1.15×10⁻³; float64 forecast 4 outside, 8.4×10⁻⁴ | as the count | §14 |",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,1134,"**What the count rests on besides the code.** t5's ball run used the slack of Lemma H2x, an envelope",names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,1144,**What would change a status.** A failing check in `ball_ident_check.py` or a different count at r₂ in t5's run. The,names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_cut.md,1189,at the second radius is not found). The ball run at the second radius is not among them: it is t5's (§14.2).,names a session or branch of the ball run; folder I361-second-ball-dh610,stale,fixed
+proof/A_all_modes_shift.md,141,"- Whether the count 1, 3, 5, 7, 9, 11, 13 follows from the heat equation is open. It is now a question about one linear","counts now 1, 3, …, 19 (MODES_6_7.md)",stale,fixed
+proof/A_all_truncation_review2.md,7,Logs and inputs: the folder `I361-cutrev-sprite/` of the raw-data repository (placed by t5); log names below.,names a session,stale,fixed
+proof/A_all_truncation_review2.md,179,"device that no value of the system shows to be necessary: A5 checks that it is there, as the proof of Lemma D has it,",review text,right,
+proof/A_all_truncation_review.md,15,"| 1 | M-system, Lemma 0, the model of A_lemmas_M.md | right; the open step is closed: *proved* (6 lines), *checked symbolically* at M = 3 |",review table,right,
+proof/A_finite_D.md,18,"- The same holds as one family for every real D ≥ 175 (section 7 of [A_all.md](A_all.md)), for D ≥ 200 by both programs.",matches facts.md,right,
+proof/A_finite_D.md,19,"- For every real D ≥ 175 every solution in the certified balls meets the cone condition, e m² ≤ 0.0133 < ρ, and has",matches facts.md,right,
+proof/A_finite_D.md,21,"  5 applies to the whole family. For D ≥ 299.6 the balls are those of later, sharper runs than the records in `data/`.",matches facts.md,right,
+proof/A_finite_D.md,44,"**Every D ≥ 279.8.** For every real e in [0, 9/2500] the system has a real solution near an explicit center, unique in",matches facts.md,right,
+proof/A_finite_D.md,45,"an explicit ball, and it is one family in e ([A_all_box_second.md](A_all_box_second.md) 12 and 14; ρ = 5/128). For D ≥",matches facts.md,right,
+proof/A_finite_D.md,189,"4. **A certified finite-D solution:** this note, at D = 300 to 10⁵, and as one family at every real D ≥ 175",matches facts.md,right,
+proof/A_finite_D.md,197,"9. ""Critical"" means one growing mode. The count is *certified* at D = ∞ and at every real D ≥ 10026/13",matches facts.md,right,
+proof/A_finite_D.md,200,"## 6. The cone condition over the whole range D ≥ 175 (#89, P10 and P12)",matches facts.md,right,
+proof/A_finite_D.md,206,"**Verdict.** For every real e in (0, 1/173], that is every real D ≥ 175, and every solution in the ball of its box",matches facts.md,right,
+proof/A_finite_D.md,208,"the theorem of [A_all_spacetime.md](A_all_spacetime.md) 5 applies to the whole family D ≥ 175, *conditional* on (H) and",matches facts.md,right,
+proof/A_finite_D.md,220,"**Which ball.** Boxes 1 to 3 are the later runs (radii of their join logs; the program takes 1.01 r), not the older",matches facts.md,right,
+proof/A_finite_D.md,244,the cases are every real D ≥ 175 and none at D = ∞. For integer D the theorem gives a spacetime of dimension D. For real,matches facts.md,right,
+proof/A_far_d100.md,153,"have to be re-chosen, and each lower D needs a new centre.",A_far_d100.md 153,right,
+proof/A_all_modes_tensor.md,4,"`solver/inner_conv/mode_tensor.py`, table `solver/inner_conv/data/mode_tensor.csv`. Not reviewed.",tensor rule reviewed in A_all_modes_shift_review.md 6,stale,fixed
+proof/A_all_modes_tensor.md,14,zero at D = ∞ and below 5×10⁻⁴ for the first solution at D ≥ 200.,matches facts.md,right,
+proof/A_all_modes_tensor.md,106,above the light cone at D ≥ 200: X²e ≤ 0.013 with X = 1.6); the analogue of Theorem E of,matches facts.md,right,
+proof/A_all_modes_tensor.md,116,"Forecast (written after the first D = ∞ runs, `~/outtensor/forecast.md`): every rightmost λ within 0.05 of −l, largest",~/outtensor path,stale,fixed: raw folder I361-tensor-sprite
+proof/A_all_modes_tensor.md,119,is 0 at D = ∞ by Proposition 1 and below 5e-4 at D ≥ 200.,matches facts.md,right,
+proof/A_all_modes_tensor.md,170,"## 8. Commands (from `solver/inner_conv`, exit codes in `~/outtensor/REPORT.md`)",~/outtensor path,stale,fixed
+proof/A_all_modes_review.md,56,"+        assert all(v[0] <= int(kw[""Jc""]) and abs(v[1]) <= int(kw[""Mc""]) for v in json.load(open(name))[""Y""]), ""the centre is cut off: the radius does not cover it""","text or diff of a review, not a range or status",right,
+proof/A_all_modes_review.md,98,"The tolerance has not been tried at J 92, M 41.","text or diff of a review, not a range or status",right,
+proof/A_all_modes_review.md,130,"+rec = dict(code=CODE, flint=flint.__version__ + "" "" + flint.__FLINT_VERSION__, sha=hashlib.sha256(open(name, ""rb"").read()).hexdigest()[:12], center=name.split(""/"")[-1], ...","text or diff of a review, not a range or status",right,
+proof/A_all_modes_review.md,392,## 5. The two later changes,"text or diff of a review, not a range or status",right,
+proof/A_far_weighted_cert_review.md,34,"| 3 | gap | note sections 2, 5 | K/√2 holds for pure parity factors only (section 6); ""no review has read it"", ""parity unreviewed"" and ""Lm"" (= ν₁) are out of date | mixed factors need K all | no |",finding 3 of the cert review; the note is corrected (no such phrase in A_far_weighted_cert.md),history,
+proof/A_all_second.md,242,"numpy's matmul is not guaranteed to be a plain dot product. The first is ≥ 36U of operand rounding, the second ≥ 10⁶ γ_n",math,right,
+proof/A_far_weighted_lemmas.md,12,"is *proved* in a changed form (section 2), and Lemma E needs its d to be an operator norm, which is 0.552 on the",0.552 is the norm of a finite section (the note says so),right,
+proof/A_finite_D_review.md,128,D for the solution. The μ-weighted term of ΔZ has no tail bound; at D = 300 it is 8e-9 and would have to be 0.077 to,review number,right,
+proof/A_finite_D_review.md,277,"- **The cone** is checked in the script for the center only. My bound (§3) closes it; the code is mine, so it is not yet",review snapshot; A_finite_D_cone_review.md reviews the cone,history,
+proof/A_finite_D_review.md,283,  one-dimension use of the second program and the join script are not reviewed. After this review the first two,review snapshot,history,
+proof/A_all_second_review.md,4,[A_all_second.md](A_all_second.md) §12 and `REPORT_361s2.md`. This note itself is not reviewed. Status words as in,scope,right,
+proof/A_all_second_review.md,62,all three. The bound is 2500 times loose. A fault in the count would have to be 2500-fold to show.,review number,right,
+proof/A_all_spacetime.md,67,"every D ≥ 4, odd or even. *Proof.* In Cartesian-like coordinates g = −c²b dt² + dX² + (b−1)(X·dX)²/r² (pull-back",matches facts.md,right,
+proof/A_all_spacetime.md,116,"is above 0.5 for n = 2. The theorem below is for the D where (H) holds: every real D ≥ 175 ([A_all.md](A_all.md) 7),",matches facts.md,right,
+proof/A_all_spacetime.md,143,  open neighborhood of the past light cone. I read the abstract and the repository's notes on their text,matches facts.md,right,
+proof/A_all_spacetime.md,182,"| range | Theorem B(1): n ≥ e^{62.5}, M = 1; Theorem A(M): M = 1, 3, 5, 7, D = ∞ | the D where (H) is certified and e c_max² < ρ holds: every real D ≥ 175 and D = ∞ (section 3) |",matches facts.md,right,
+proof/A_all_second_nk.md,107,"465 than at n = 3844. Both would have to be formed in extended precision, with a better inverse (a refinement step in",§8 closes at 1/48 with nk_second.py --dd; nk_point.py at 1/48 not run,right,
+proof/A_all_second_nk.md,135,`nk_point.py` has not been run at ρ 1/48; whether the proof needs ρ 1/36 for the second solution is not decided here.,§8 closes at 1/48 with nk_second.py --dd; nk_point.py at 1/48 not run,right,
+proof/A_far_weighted_block.md,14,Y₀ are *certified* given the lemmas of section 2 (unreviewed): each lies above the float64 value of,Lemma R reviewed in A_far_weighted_block_review.md 1,stale,fixed
+proof/A_far_weighted_block.md,54,"Lemma R (*proved*, unreviewed). Let K be the abs-path kernel of dΦ: the sum over the paths of the series in the fields",Lemma R reviewed in A_far_weighted_block_review.md 1,stale,fixed
+proof/A_far_weighted_block.md,149,"path variation). Raw output: folder I89-farblock-sprite (JSON of the three cases, logs, the two enclosures) to be pushed",raw output is in I89-farblock-sprite of the second raw repository,stale,fixed
+proof/A_far_weighted_block.md,150,by t5.,names a session,stale,fixed
+proof/A_far_weighted_block.md,173,"([far_weighted_defect_ball.csv](../solver/inner_conv/data/far_weighted_defect_ball.csv); *certified*, no independent",section 7 and the defect balls have no independent review (A_far_weighted_block_review.md reads sections 1 to 6 only),right,
+proof/A_finite_D_close_review.md,150,"## Shared, and not reviewed",scope statement,right,
+proof/A_finite_D_close_review.md,153,"an FFT), readers of both centers, distance. Not reviewed: `nk_box_second.py` and `nk_point.py` beyond the one line,",scope statement,right,
+proof/A_all_truncation2_review.md,13,"""exactly one real zero within 1.078×10⁻¹⁴ (4.012×10⁻¹⁵ from 137) of the center"". No change needs to be undone, so there",text or scope of the review/note,right,
+proof/A_all_truncation2_review.md,23,## 1. My own derivation (written before section 2 to 4 of the note were read; `~/out361trunc2rev/own_proof.md`),~/out361trunc2rev path,stale,fixed: raw folder I361-trunc2rev-sprite
+proof/A_all_truncation2_review.md,99,"I also ran the author's programs (exit codes in `~/out361trunc2rev/author_mut.txt`, `author_mut2.txt`):",~/out361trunc2rev path,stale,fixed: raw folder I361-trunc2rev-sprite
+proof/A_all_truncation2_review.md,108,"(copies in `~/out361trunc2rev/both/`), and ran the author's `trunc_bound2.py` and then my check on the mutated CSV:",~/out361trunc2rev path,stale,fixed: raw folder I361-trunc2rev-sprite
+proof/A_all_truncation2_review.md,137,## 6. The text; what is open,text or scope of the review/note,right,
+proof/A_all_truncation2_review.md,154,  sufficient print |c_M − x₀|₀ + |ω_c − ω| of the run's center in `trunc_cut.csv`; it needs to be below r_big − r_run ≈,text or scope of the review/note,right,
+proof/A_far_inverse.md,167,"1. I. C. Gohberg, M. G. Krein, Systems of integral equations on a half line with kernels depending on the difference of",text or scope of the review/note,right,
+proof/A_all_truncation_chain_review.md,4,seen the work and assumed it wrong. Nothing here says a result is new. This note is not reviewed. Status words as in,text or scope of the review/note,right,
+proof/A_all_truncation_chain_review.md,181,"  charge check tests that `bounds` uses it""; state J_c, dN and the split of the third solution's error; ""Not reviewed"" →",text or scope of the review/note,right,
+proof/A_all_truncation.md,272,"X′ is the matrix of the logged run and is not stored, so a rerun needs its own Z_*, R and XA to be no larger than the",text or scope of the review/note,right,
+proof/A_all_truncation.md,314,"against 3.52ε_K can be balanced in K to give a rate e^(−cM), with c depending on σ, σ′ and B (not worked out). That is a",text or scope of the review/note,right,
+proof/A_all_truncation.md,419,"`pilot_cut31_b.log` (to the raw-data repository by t5). My forecast was Z 0.95, 4 to 8 minutes and 1 GB; the run took",raw folder I361-truncation-sprite,stale,fixed
+proof/A_all_truncation.md,425,Written by t5 after the runs of 2026-12-24 on dh170. Reviewed in,names a session,stale,fixed
+proof/A_all_truncation.md,477,Written by t5 after the runs of 2026-12-24 on dh170. Reviewed in,names a session,stale,fixed
+proof/A_finite_D_cone_review.md,1,"# Review of the cone condition for every D ≥ 200 (A_finite_D.md section 6, #89, P10 and P12)",matches facts.md,right,
+proof/A_finite_D_cone_review.md,110,The claim covers every solution within `reach` of the later centers (mine: at least 3.6×10⁻⁴). Main's earlier records,"""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_finite_D_cone_review.md,111,"have r = 6.14×10⁻¹³ (box 1), 3.35×10⁻¹¹ (2) and 2.45×10⁻¹² (3). *Boxes 1 and 3:* t5 measured the two runs' centers","""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_finite_D_cone_review.md,113,"polynomials are within 7×10⁻¹⁸ of the later ones at 9 e per box (`review_cone_join.py omega`, exit 0). So the earlier","""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_finite_D_cone_review.md,114,"solution is within 6.14×10⁻¹³ + 7×10⁻¹⁷ of the later center, inside `reach`: the claim holds for the records' solutions,","""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_finite_D_cone_review.md,115,*given t5's number*. *Box 2:* the Y part of the earlier polynomial is missing. A chain closes it. At e = 1/2000 main's,"""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_finite_D_cone_review.md,116,"join has the earlier boxes 1 and 2 6.3×10⁻¹⁹ apart (A_finite_D_review.md 4, not rerun); t5's 7×10⁻¹⁷ links earlier and","""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_finite_D_cone_review.md,117,"later box 1; I find the later boxes 1 and 2 9.8×10⁻²² apart (`review_cone_join.py join`, exit 0; `--mutate=shift` by","""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_finite_D_cone_review.md,118,"10⁻⁹ exits 1). Each sum is below the uniqueness radii ((1 − Z)/C: 8.9×10⁻¹⁰ earlier 1, 1.06×10⁻⁹ later 1, 5.2×10⁻¹⁰","""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_finite_D_cone_review.md,119,"later 2), so the zeros at 1/2000 coincide. Each run's zero is a continuous branch in e (Z < 1: F′ invertible), and two","""t5 measured the two runs' centers 7e-17 apart"": no file or folder is given",unclear,left; reported
+proof/A_all_modes_smooth.md,69,"Theorem A: ""For D ≥ 2002 and r as above""","D ≥ 10026/13 (first line of the note; energy review section 8; cone_range.csv boxes 1, 2)",stale,D ≥ 10026/13
+proof/A_all_modes_smooth.md,152,"Theorem S: ""Let D ≥ 2002""",D ≥ 10026/13,stale,D ≥ 10026/13
+proof/A_all_modes_smooth.md,3,"""Not reviewed.""",sections 1 and 2 are reviewed in A_all_modes_energy_review.md,stale,added the pointer
+proof/A_all_modes_shift.md,113-133,"section 3 table: solutions 1 to 7; ""Solutions 6 and 7""","solutions 1 to 10, 2n − 1 growing spherical modes (MODES_6_7.md, F1140, mode_field.csv)",stale,rows 8 to 10 added; list of counts to 19
+proof/A_all_modes_tensor.md,4,"""Not reviewed.""",equation of section 1 and the D = ∞ rule reviewed in A_all_modes_shift_review.md 6,stale,pointer added
+proof/A_all_modes_tensor.md,101,"""a table for solutions 1 to 5""",solutions 1 to 10,stale,1 to 10
+proof/A_all_modes_tensor.md,sections 4 and 8,"finite D: ""At finite D only the table speaks; a proof for all l ≥ 2 is not found""; Not proved (a) to (d)",still true: Theorem E (D ≥ 10026/13) is for spherical modes; no tensor analogue in main,right,
+proof/A_all_box_code_review.md,22,"""Diffs are in REPORT.md"" and folder I361-box-code-review-t5",I361-box-code-review-sprite/REPORT.md exists in choptuik-large-d-raw,stale,folder named
+proof/A_all_box4_review.md,25,"""(text proposed in REPORT.md)""",I361-box4-review-sprite/REPORT.md exists,stale,folder named
+proof/A_far_weighted_lemmas.md,128-135,section 3 table column K: 88.6 and 44.7,"88.5536 and 44.7185 are the sup over n ≤ 3J0 + 40 (far_weighted_quad.csv, far_weighted_quad.py K()); the sup over all n is 89.958 and 45.166 (far_weighted_cert.csv K_all, cert note, review)",stale,"column header says ""K, n ≤ 3J₀ + 40""; the prose above the table already says it"
+proof/A_far_d100.md,62,"""The contraction closes from M2 109 (J₀ 90) and 115 (J₀ 45)""","measured float64; the certified strip (σ ≤ 0.19) needs M2 160 to 168, rows to 225 (block note sections 5, 7)",stale,sentence added
+proof/A_far_weighted_block.md,8,"""No independent review has read this note or the code.""",A_far_weighted_block_review.md reads sections 1 to 6 and the code; section 7 is not reviewed,stale,corrected
+proof/A_far_weighted_block.md,"14, 54, 148","""unreviewed"" (lemmas of section 2, Lemma R); ""an independent review of Lemma R"" under not done","Lemma R proved in the review, section 1",stale,corrected
+proof/A_far_weighted_block.md,149-150,"""folder I89-farblock-sprite ... to be pushed by t5""",folder is in choptuik-large-d-raw2 (INDEX.md),stale,place named
+proof/A_far_weighted_block.md,152,"section 7: ""constants are being computed ... This section was written before that run ended""",no CSV or note of that run in main,history,left (the section says itself it precedes the run)
+proof/A_far_weighted_block.md,173,"""certified, no independent review yet"" (defect bounds in balls)",no review of far_weighted_defect.py bound in main,right,
+proof/A_far_weighted.md,11,"""the whole bound at D 100 was not run to its end""",A_far_d100.md ran it in float64,stale,pointer added
+proof/A_far_weighted_lemmas.md,166,"""Not done: the tails of D2's sums at D 100 ... the interval version""","interval version done for ν1 91, 147 (A_far_weighted_cert.md)",stale,pointer added
+proof/A_far_weighted_cert.md,24-25,"""the best σ of D1 is the largest one scanned, 0.19""","a bound at σ 0.19 is valid; ""best"" is the best on the grid up to 0.19; float64 scans to 0.5, not certified",right,listed as a wording finding
+proof/A_far_weighted.md,20,"table: ""near system: largest strip weight σ ... 0.32 / 0.20""","rows_range, steps of 0.01 on a float64 enclosure cut at 90 harmonics (far_weighted_whole.py high_terms Lop 90: inf above 0.26 at Lop 123, 0.34 at 90)",unclear,reported as finding
+notes/OLD_ISSUES.md,"15, 16","#366 and #1076: ""close""",both closed 2026-12-26 (GitHub API),history,left; closed since
+notes/SECOND_SOLUTION.md,1-12,"""From D = 10002 up its existence is certified (A_all_second_box.md)""; ""Numerical evidence, no bound"" below","nk_box_solution2.json: D ≥ 10002 and D = ∞, Z 0.9093",right,
+findings.csv,F1084,"""Not reviewed yet"" (second program D ≥ 200)",reviewed: proof/A_all_box_second_d200_review.md,stale,not edited (rule)
+findings.csv,F990,"""Not reviewed"" (second program D ≥ 240.1)",reviewed: proof/A_all_box_49_review.md,stale,not edited
+findings.csv,F1003,"""The double-double path has had no independent review""",reviewed: proof/A_all_second_nk_review.md,stale,not edited
+findings.csv,F1029,"""One program, no review; nothing between them, or up to D 200, is certified""","D 175 to 200 certified (nk_box5.json) and reviewed (A_all_box5_review.md); D 175 and 150 reviewed (F1061, A_points_review.md)",stale,not edited
+findings.csv,F980,"""The new code has no independent review yet""","reviewed: proof/A_finite_D_close_review.md, A_finite_D_cone_review.md",stale,not edited
+findings.csv,F1108,"""This longer proof is not reviewed yet""","reviewed: proof/A_all_modes_shift_review2.md (stands, seven gaps closed in A_all_modes_shift.md)",stale,not edited
+findings.csv,F1146,"""One program, not reviewed""",reviewed: proof/A_far_weighted_cert_review.md,stale,not edited
+findings.csv,F1152,"""The lemmas on the block have no review yet""",reviewed: proof/A_far_weighted_block_review.md (Lemma R proved; sections 1 to 6),stale,not edited
+findings.csv,F965,"""nk_second.py ... does not close it ... rests on one program""",F1003: nk_second.py --dd closes on the same zero; reviewed,stale,not edited
+proof/A_far_d100.md,60,"the decay ""e^−0.32 per harmonic ... at the strip width σ 0.32 where the bound stays finite""",float64 fields cut at 90 harmonics (far_weighted_whole.py high_terms); the certified strip is σ ≤ 0.19,stale,parenthesis added
+proof/A_all_modes_disc.md,161,"""Not gained: ... (d) a value of N₁""",A_all_modes_box.md: every real D ≥ 10026/13,stale,pointer added
+proof/A_all.md,"11, 12","review column of the mode rows; ""gives every D ≥ some N₁ with no value""",box3_review lists D 771.23 to 1113.11; next row gives D ≥ 772,stale,fixed (in the hits list too)
+findings.csv,F924,"""no independent review yet"" (#361, P6_route3 Lemma U)","proof/lemmaU_review.md, proof/route3_interval_review.md exist; not read",unclear,not edited

@@ -1,0 +1,102 @@
+proof/A_all_modes_smooth.md,3,Not reviewed. Works through,Sections 1 and 2 are reviewed in [A_all_modes_energy_review.md](A_all_modes_energy_review.md); the rest is not reviewed. Works through,A_all_modes_energy_review.md header (reads sections 1 and 2 of this note)
+proof/A_all_modes_smooth.md,28,for every D ≥ 2002 and every k ≥ k_S(D) (1004 at D = 2002),for every D ≥ 10026/13 and every k ≥ k_S(D) (1004 at D = 2002),"A_all_modes_energy.md Theorem E; energy_review item 4 and section 8 (Theorem A needs only e‖c‖_r² < r, r ≤ ρ, R > X); data/cone_range.csv boxes 1, 2"
+proof/A_all_modes_smooth.md,51,"data/cone_range.csv box 1, D ≥ 2002)","data/cone_range.csv boxes 1 and 2, D ≥ 10026/13: m_upper 1.53757 and 1.53590)",data/cone_range.csv rows all of boxes 1 and 2
+proof/A_all_modes_smooth.md,69,which hold for D ≥ 200). For D ≥ 2002,which hold for D ≥ 200). For D ≥ 10026/13,energy_review section 8 line 'Theorem A of smooth says D ≥ 2002 ... none needs that label'
+proof/A_all_modes_smooth.md,152,Let D ≥ 2002 and k ≥ k_S(D),Let D ≥ 10026/13 and k ≥ k_S(D),same
+proof/A_all_modes_shift.md,113,"and, for solutions 6 and 7, `mode_field.csv` beside it","and, for solutions 6 to 10, `mode_field.csv` beside it",mode_field.csv has solutions 1 to 10; notes/MODES_6_7.md; findings F1140
+proof/A_all_modes_shift.md,124,| 7 | 4.8439 | 2.8439 | 0.8439 |,"| 7 | 4.8439 | 2.8439 | 0.8439 |
+| 8 | 5.3518 | 3.3518 | 1.3518 |
+| 9 | 5.8561 | 3.8561 | 1.8561 |
+| 10 | 6.3576 | 4.3576 | 2.3576 |","notes/MODES_6_7.md table (L = 5.351770, 5.856136, 6.357586); mode_field.csv max spherical rate 5.35177016, 5.856135928, 6.357585769"
+proof/A_all_modes_shift.md,133,"- **Solutions 6 and 7** (*numerical evidence*, [MODES_6_7.md](../notes/MODES_6_7.md)): a tensor-type wave with l = 2
+  grows.","- **Solutions 6 to 10** (*numerical evidence*, [MODES_6_7.md](../notes/MODES_6_7.md); solutions 8 to 10 rest on one
+  program): a tensor-type wave with l = 2 grows. Solution n has 2n − 1 growing spherical modes for n = 1 to 10 (F1140).",notes/MODES_6_7.md verdict; findings F1140
+proof/A_all_modes_shift.md,134,"Solution n has 2n − 1 growing spherical modes for n = 1 to 10 (F1140). The forecast, written before the modes were computed, was a fastest rate near 4.33 for solution 6 and a wave
+  growing at a rate near 0.33. The values are 4.3319 and 0.3319.","Solution n has 2n − 1 growing spherical modes for n = 1 to 10 (F1140). The forecast for solution 6, written before
+  its modes were computed, was a fastest rate near 4.33 and a wave growing at a rate near 0.33. The values are 4.3319
+  and 0.3319.",wrap; forecast clause is about solution 6
+proof/A_all_modes_shift.md,145,"count 1, 3, 5, 7, 9, 11, 13 follows","count 1, 3, 5, …, 19 (n = 1 to 10) follows",notes/MODES_6_7.md; findings F1140
+proof/A_all_box_code_review.md,7,"of raw folder `I361-box-code-review-t5` (`selftest.log`, `diffs.log`).","of raw folder `I361-box-code-review-sprite` (`selftest.log`, `diffs.log`).",folder exists in choptuik-large-d-raw (INDEX.md line 221); there is no -t5 folder
+proof/A_all_box_code_review.md,22,Diffs are in REPORT.md.,Diffs are in `REPORT.md` of that raw folder.,I361-box-code-review-sprite/REPORT.md exists (git ls-tree of choptuik-large-d-raw)
+proof/A_all_box4_review.md,25,(text proposed in REPORT.md),(text proposed in `REPORT.md` of raw folder `I361-box4-review-sprite`),"folder in choptuik-large-d-raw INDEX.md line 215, REPORT.md present"
+proof/A_all_modes_tensor.md,116,`~/outtensor/forecast.md`,`forecast.md` of raw folder `I361-tensor-sprite`,choptuik-large-d-raw INDEX.md line 271; the file equals ~/outtensor/forecast.md (diff exit 0)
+proof/A_all_modes_tensor.md,170,exit codes in `~/outtensor/REPORT.md`),exit codes in `REPORT.md` of raw folder `I361-tensor-sprite`),same; REPORT.md equals ~/outtensor/REPORT.md (diff exit 0)
+proof/A_all_modes_tensor.md,101,with a table for solutions 1 to 5),with a table for solutions 1 to 10),A_all_modes_shift.md section 3 now has rows 1 to 10
+proof/A_all_modes_tensor.md,4,data/mode_tensor.csv`. Not reviewed.,"data/mode_tensor.csv`. The equation of section 1 and the D = ∞ rule are
+reviewed in [A_all_modes_shift_review.md](A_all_modes_shift_review.md) (section 6); the table and the finite-D runs are
+not.","A_all_modes_shift_review.md section 6 (mode_shift_review.py tensor, exit 0)"
+proof/A_far_weighted_lemmas.md,128,| choice | K | K Z̃₂ (S 0.01),"| choice | K, n ≤ 3J₀ + 40 | K Z̃₂ (S 0.01)","far_weighted_quad.csv K rows 88.5536 and 44.7185 (nmax = 3 max(Jp, Jm) + 40, far_weighted_quad.py K()); sup over all n 89.958 / 45.166: far_weighted_cert.csv K_all, far_weighted_cert_review.md"
+proof/A_far_weighted_block.md,8,"**No independent review has read this note or the code.** The D 100
+result is not certified.","Sections 1 to 6 and the code are reviewed in [A_far_weighted_block_review.md](A_far_weighted_block_review.md); section 7 and the code
+it adds (`far_weighted_block_join.py`, `far_weighted_defect.py bound`) are not. The D 100 result is not certified.","A_far_weighted_block_review.md header, Verdict and section 1 (Lemma R proved; reviewed at 77d5b5b0d); the review does not read section 7"
+proof/A_far_weighted_block.md,14,given the lemmas of section 2 (unreviewed),given the lemmas of section 2 (Lemma R is reviewed),"A_far_weighted_block_review.md header, Verdict and section 1 (Lemma R proved; reviewed at 77d5b5b0d); the review does not read section 7"
+proof/A_far_weighted_block.md,54,"Lemma R (*proved*, unreviewed).","Lemma R (*proved*, reviewed in the review's section 1).","A_far_weighted_block_review.md header, Verdict and section 1 (Lemma R proved; reviewed at 77d5b5b0d); the review does not read section 7"
+proof/A_far_weighted_block.md,148,"a second implementation, an independent review of Lemma R (the row sums and the
+path variation). Raw output: folder I89-farblock-sprite (JSON of the three cases, logs, the two enclosures) to be pushed
+by t5.","a second implementation of the full case. Raw output: folder I89-farblock-sprite (JSON of the three cases, logs,
+the two enclosures) of the second raw-data repository.","choptuik-large-d-raw2 INDEX.md lists I89-farblock-sprite; review sections 1 and 9 (Lemma R proved, own program far_weighted_block_review.py on the small case)"
+proof/A_far_d100.md,62,The contraction closes from M2 109 (J₀ 90) and 115 (J₀ 45); bQ stops dominating b_N at M2 ≈ 112 and 120.,"The contraction closes from M2 109 (J₀ 90) and 115 (J₀ 45) with the measured float64 numbers; bQ stops dominating b_N at M2 ≈ 112 and 120. The certified strip is narrower (σ ≤ 0.19), and its constants need M2 160 to 168 and rows to 225 (section 5 of [A_far_weighted_block.md](A_far_weighted_block.md); the forecast of its section 7 is at M2 160 and 167).","A_far_weighted_block.md sections 5 and 7 (M2 160 to 168, Lm 210 to 225; σ ≤ 0.19 against 0.32)"
+proof/A_all.md,12,[A_all_modes_box2_review.md](A_all_modes_box2_review.md) |,"[A_all_modes_box2_review.md](A_all_modes_box2_review.md) and, for D 771.23 to 1113.11, [A_all_modes_box3_review.md](A_all_modes_box3_review.md) |","A_all_modes_box.md table (boxes 3 and 4 reviewed in box3_review); box3_review header (b1, b2 = D 771.23 to 1113.11)"
+proof/A_all.md,11,gives every D ≥ some N₁ with no value |,gives every D ≥ some N₁ with no value (the next row gives D ≥ 772) |,"A_all_modes_box.md: certified for every real D ≥ 10026/13; data/mode_box*_left.csv, mode_box_joins.csv"
+proof/A_all_modes_cut.md,various,t5's `go2.log`,`go2.log` of raw folder `I361-second-ball-dh610`,"raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,"run made by t5 (`go2.log`, sol2_cert)","run in raw folder `I361-second-ball-dh610` (`go2.log`, sol2_cert)","raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,"is t5's, not made here","was made in raw folder `I361-second-ball-dh610`, not here","raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,is the thing t5 makes and `compare` checks against,is what the ball run makes and `compare` checks against,"raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,"(t5's run of J = 80, N = 101","(the ball run of J = 80, N = 101","raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,"(t5's branch wip/i361-ball-close, b3f89ff5b)","(branch wip/i361-ball-close, b3f89ff5b; raw folder `I361-second-ball-dh610`)","raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,"(§9, t5's run)","(§9, the ball run)","raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,t5's run (`--circle=0.5,the ball run (`--circle=0.5,"raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,in t5's run,in the ball run,"raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,it is t5's (§14.2),it is in raw folder `I361-second-ball-dh610` (§14.2),"raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_modes_cut.md,various,t5's ball run,the ball run,"raw folder I361-second-ball-dh610 of choptuik-large-d-raw (README, go2.log); no other session is named in a note"
+proof/A_all_finite_second.md,5,**It does not close.** Nothing here is a certificate,"**It does not close.** (The second program of [A_all_box_second.md](A_all_box_second.md) closes for every real D ≥ 200, D = 1000 included, as [A_finite_D.md](A_finite_D.md) 1 records; this note is the attempt before it.) Nothing here is a certificate","A_finite_D.md section 1 (D = 300, 1000, 10000, 100000 closed by two programs) and 'Every D ≥ 279.8'; A_all_box_second.md status (every real D ≥ 200)"
+proof/A_all_finite_second.md,8,(to be pushed by the coordinator; the commands and their exit codes are in section 7),(first raw-data repository; the commands and their exit codes are in section 7),I361-sprite/ is in choptuik-large-d-raw (git ls-tree)
+proof/A_all_modes_n1.md,8,"## 1. Verdict
+","## 1. Verdict
+
+*Since done:* the direct route below made the boxes of [A_all_modes_box.md](A_all_modes_box.md), which count the growing modes for every real D ≥ 10026/13 = 771.23… and at D = ∞. This note's N₁ is not needed.
+",A_all_modes_box.md verdict (certified for every real D ≥ 10026/13); data/mode_box*_left.csv
+proof/A_all_spacetime_review.md,13,"real D ≥ 279.78 (A_all.md 7, [A_all_box_second.md](A_all_box_second.md)).","real D ≥ 175 (A_all.md 7; the second program, [A_all_box_second.md](A_all_box_second.md), from D = 200).",A_all.md table rows 8 and 9 (D ≥ 200 and 175 to 200); data/nk_box5.json D 175 to 200
+proof/A_all_spacetime_review.md,21,"By Theorem M it serves every D above some bound,
+  which has no value yet.","By Theorem M it serves every D above some bound,
+  and [A_all_modes_box.md](A_all_modes_box.md) gives it, 10026/13 = 771.23….",A_all_modes_box.md (certified for every real D ≥ 10026/13); data/mode_box_joins.csv
+proof/A_all_spacetime_review.md,295,"(`proof/A_all_review.md` on wip/i361-nk-review, cd504f1a2) |","(`proof/A_all_review.md` on wip/i361-nk-review, cd504f1a2). Done since: `nk_second.py` and `nk_box_second.py` are second programs ([A_all.md](A_all.md) table) |","A_all.md table rows 1, 2 and 6: second programs close at D = ∞ and for every real D ≥ 200"
+proof/A_all_spacetime_review.md,297,"| 1.3 to 5 hours of computing, 15 with splitting, plus new code |","| 1.3 to 5 hours of computing, 15 with splitting, plus new code. Done: [A_all_modes.md](A_all_modes.md) |",A_all_modes.md status certified (mode_cert.py)
+proof/A_all_spacetime_review.md,299,| the same count once per box |,"| the same count once per box. Done: [A_all_modes_box.md](A_all_modes_box.md), every real D ≥ 10026/13 |",A_all_modes_box.md verdict
+proof/A_all_spacetime_review.md,300,"and at finite D a series that stops before the cone, reduced to the boundedness of the evolution over one period on a radial Sobolev space ([A_all_modes_smooth.md](A_all_modes_smooth.md), hypothesis (HF))","and, below D = 10026/13, a series that stops before the cone. From D = 10026/13 up the boundedness of the evolution over one period on a radial Sobolev space, hypothesis (HF) of [A_all_modes_smooth.md](A_all_modes_smooth.md), is *proved* ([A_all_modes_energy.md](A_all_modes_energy.md), Theorem E)",A_all_modes_energy.md verdict (Theorem E: HF for every real D ≥ 10026/13); energy_review
+proof/A_finite_D.md,194,"The certified family stops at D = 200, so that","The certified family stops at D = 175, so that","A_all.md table row 9 (every real D from 175 to 200, certified); data/nk_box5.json; this note's section 6 (D ≥ 175)"
+proof/A_finite_D.md,176,"the lowest certified D is 200 for the family (both
+   programs, [A_all.md](A_all.md) 7) and 175 and 150 as single points ([A_all.md](A_all.md) 6).","the lowest certified D is 175 for the family (the first
+   program; 200 for both programs, [A_all.md](A_all.md) 7) and 150 as a single point ([A_all.md](A_all.md) 6).","A_all.md table row 9 (fifth box, D 175 to 200, reviewed in A_all_box5_review.md); nk_box5.json; A_all.md section 6 (D 175 and 150 each alone)"
+proof/A_finite_D.md,180,3. **A review of the first program's code** (`nk_point.py`) at finite D since it changed.,"3. **A review of the first program's code** (`nk_point.py`) at finite D since it changed: done at 127a62bd8 in [A_all_box4_review.md](A_all_box4_review.md) and [A_all_box5_review.md](A_all_box5_review.md), and for the changes of 1b30b671c in [A_all_box_code_review.md](A_all_box_code_review.md).",A_all_box4_review.md header (nk_point.py equal to the run's frozen copy 127a62bd8); A_all_box_code_review.md header (nk_point.py at 1b30b671c)
+proof/A_all_modes_cut_review2.md,6,t5's final run in balls is not reviewed.,"The final run in balls is checked against its logs in [A_all_modes_cut_review3.md](A_all_modes_cut_review3.md) (14.2), not rerun.","A_all_modes_cut.md lines 29-31 and 43-45 (run closed, 3.154e-3, five outside; third review found no error in sections 9, 10.4, 10.5, 12 to 15); A_all_modes_cut_review3.md lines 123-126 (every ball entry equals go2.log)"
+proof/A_all_modes_cut_review2.md,7,"so they are not blind; where I reached a step on my own the text says
+so.","so they are not blind; where I reached a step on my own the text says
+so.
+
+**Since this review.** The ball run closed at J = 80, N = 101 (left side 3.154×10⁻³, five outside), the identification
+is Lemma I of [A_all_modes_cut.md](A_all_modes_cut.md) (13), and the counts there are *certified*. The conditions of
+section 8 are met as that note's table (15) says.","A_all_modes_cut.md lines 29-31 and 43-45 (run closed, 3.154e-3, five outside; third review found no error in sections 9, 10.4, 10.5, 12 to 15); A_all_modes_cut_review3.md lines 123-126 (every ball entry equals go2.log)"
+proof/A_all_modes_ball_review.md,6,t5's full run is not reviewed.,"The full run is checked against its logs in [A_all_modes_cut_review3.md](A_all_modes_cut_review3.md) (14.2), not rerun.","A_all_modes_cut.md lines 29-31 and 43-45 (run closed, 3.154e-3, five outside; third review found no error in sections 9, 10.4, 10.5, 12 to 15); A_all_modes_cut_review3.md lines 123-126 (every ball entry equals go2.log)"
+proof/A_all_modes_ball_review.md,9,"**Verdict.** The lemmas, the program","**Since this review.** The ball run closed at J = 80, N = 101 and the count is *certified*, with the budget items F1 and F2 in
+the run ([A_all_modes_cut.md](A_all_modes_cut.md) 9 and 15; the third review is [A_all_modes_cut_review3.md](A_all_modes_cut_review3.md)).
+
+**Verdict.** The lemmas, the program","A_all_modes_cut.md lines 29-31 and 43-45 (run closed, 3.154e-3, five outside; third review found no error in sections 9, 10.4, 10.5, 12 to 15); A_all_modes_cut_review3.md lines 123-126 (every ball entry equals go2.log); budget items: A_all_modes_cut.md 'the review's two missing items (the slack matrix, ω) are in' (line 22)"
+proof/A_far_weighted_lemmas.md,166,"*Not done:* the tails of D2's sums at D 100, which are float64 over 100
+powers and shifts (needs the ℓ¹ program's recursion), the interval version,","*Not done:* the tails of D2's sums at D 100, which are float64 over 100
+powers and shifts (needs the ℓ¹ program's recursion; the interval version is done for ν₁ 91 and 147 in
+[A_far_weighted_cert.md](A_far_weighted_cert.md), D2 0.217 and 0.097 at J₀ 90), ","A_far_weighted_cert.md lines 18-20 (D2 √(CR) 0.217 / 0.097 at ν₁ 91 / 147, certified); far_weighted_cert.csv D2 rows"
+proof/A_all_spacetime.md,159,"(A_all.md 5, *conditional on its review*)","(A_all.md 5; a second program closes on it too, A_all.md table)",A_all.md table row 1 (nk_second.py closes at D = ∞); proof/A_all_second.md
+proof/A_all_truncation.md,419,(to the raw-data repository by t5),(raw folder I361-truncation-sprite),choptuik-large-d-raw: I361-truncation-sprite/pilot_cut31_b.log (git ls-tree)
+proof/A_all_truncation.md,425,Written by t5 after the runs of 2026-12-24 on dh170.,Written after the runs of 2026-12-24 on dh170.,"names a session, not a place of data; the folder of the runs is I361-oddm-dh170 for 9.2 (INDEX.md line 255), not confirmed for 9.3"
+proof/A_all_truncation_review2.md,7,of the raw-data repository (placed by t5),of the raw-data repository,I361-cutrev-sprite is in choptuik-large-d-raw INDEX.md line 230
+proof/A_all_finite_review.md,10,**Note by t5.**,**Note added after the review.**,names a session
+proof/A_all_finite_review.md,278,A blind second certificate is being written elsewhere.,"A blind second certificate was written afterwards ([A_all_box_second.md](A_all_box_second.md), [A_all_second.md](A_all_second.md)).","A_all.md table rows 1 and 8 (second programs nk_second.py, nk_box_second.py)"
+proof/A_all_second_review.md,4,and `REPORT_361s2.md`. This note itself,and `REPORT_361s2.md` (raw folder `I361-second-dh370`). This note itself,choptuik-large-d-raw: I361-second-dh370/REPORT_361s2.md (git ls-tree)
+proof/A_all_truncation2_review.md,"23,99,108","~/out361trunc2rev/{own_proof.md,author_mut.txt,author_mut2.txt,both/}",raw folder I361-trunc2rev-sprite/ (same file names),"choptuik-large-d-raw: I361-trunc2rev-sprite lists own_proof.md, author_mut.txt, author_mut2.txt, both/ (git ls-tree)"
+proof/A_far_weighted.md,11,and the whole bound at D 100 was not run to its end.**,"and the whole bound at D 100 was not run to its end here (it has been, in float64: [A_far_d100.md](A_far_d100.md)).**",A_far_d100.md Verdict (far_weighted_whole.py at D 100: Z 0.774); data/far_weighted_whole.csv
+proof/A_all_box_second.md,630,e = 1/198 (D = 200) is not reached.,e = 1/198 (D = 200) is not reached here; section 16 reaches it.,"A_all_box_second.md section 16; data/nk_box_second_wide.csv (e up to 1/198, D 200)"
+proof/A_far_d100.md,60,"at the strip width σ 0.32 where the
+bound stays finite.","at the strip width σ 0.32 where the
+bound stays finite (float64, fields cut at 90 harmonics).",far_weighted_whole.py high_terms docstring (Op_σ is inf above σ 0.34 at Lop 90 and above 0.26 at Lop 123); A_far_weighted_cert.md: the enclosure holds σ ≤ 0.19
+proof/A_all_modes_disc.md,161,(c) non-spherical modes; (d) a value of N₁.,"(c) non-spherical modes; (d) a value of N₁ (given since: every real D ≥ 10026/13, A_all_modes_box.md).",A_all_modes_box.md verdict
