@@ -2,7 +2,7 @@ s1_K512_a: p* -0.009061437582616415 +- 1.1e-15, 13 shared zeros, T* 0.7467416690
   half-echo periods 2.38889 2.39238 2.38934 2.38930 2.38900 2.38899 2.38911 2.38911 2.38893 2.38912 2.38917
   full-echo periods 2.39068 2.38928 2.38901 2.38909 2.38905
   departure: -ln(T* - t) = c + 0.4651 ln(1/|p - p*|), 88 runs, rms 0.094
-  threshold: the smallest scale of the ten closest runs is under that 1e+04 times farther by 238 (bh), 61.9 (no deep collapse)
+  threshold: 1 change of label among the runs farther than 1e-13 from p*, 1 closer, at 0.0e+00, 134 runs; the smallest scale of the ten closest runs is under that 1e+04 times farther by 243 (bh), 53 (no deep collapse)
   bh: p, time, smallest scale, deep 2m/r
     -0.009061437582617538    0.7467416511 2.252e-09 0.5059 
     -0.00906143758261978     0.7467416450 4.370e-09 0.5068 
@@ -25,5 +25,5 @@ s1_K512_a: p* -0.009061437582616415 +- 1.1e-15, 13 shared zeros, T* 0.7467416690
     -0.009061437582574917    0.7467417242 8.056e-08 0.0545 dispersed
     -0.009061437582548       0.7467417356 1.000e-07 0.0545 dispersed
     -0.009061437582521082    0.7467417431 1.203e-07 0.0545 dispersed
-  off by +1.0e-03: no deep collapse, 6 zeros, 3 shared, periods 2.3844
   off by -1.0e-03: bh, 5 zeros, 3 shared, periods 2.3968
+  off by +1.0e-03: no deep collapse, 6 zeros, 3 shared, periods 2.3844

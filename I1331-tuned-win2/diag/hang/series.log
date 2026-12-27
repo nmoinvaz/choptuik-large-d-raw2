@@ -1,0 +1,29 @@
+    21 s, look 1: t 0.004462716181555681 end 1.144e+00 cells 1012 inside 1004 status 2 steps 16
+regrid 1: s 4.987e-01 t 0.262395299 cells 1275 end 0.7887
+regrid 2: s 2.491e-01 t 0.425863380 cells 1212 end 0.3664
+regrid 3: s 1.247e-01 t 0.521784856 cells 1389 end 0.2243
+    31 s, look 369: t 0.5551935177861361 end 1.265e-01 cells 920 inside 912 status 2 steps 16
+regrid 4: s 6.232e-02 t 0.560686993 cells 1391 end 0.1125
+regrid 5: s 3.071e-02 t 0.585601886 cells 1627 end 0.0727
+regrid 6: s 1.554e-02 t 0.595563637 cells 1714 end 0.0398
+    41 s, look 683: t 0.6012840541884021 end 3.109e-02 cells 1482 inside 1474 status 2 steps 16
+regrid 7: s 7.795e-03 t 0.603830885 cells 1887 end 0.0238
+regrid 8: s 3.806e-03 t 0.607310467 cells 2238 end 0.0170
+regrid 9: s 1.948e-03 t 0.607901674 cells 2811 end 0.0150
+    51 s, look 922: t 0.6079599654884625 end 1.475e-02 cells 2793 inside 2785 status 2 steps 16
+regrid 10: s 9.738e-04 t 0.608167707 cells 3426 end 0.0137
+look 1000: t 0.6081962595590311 deep 2m/r 0.297189524, largest in the margin 0.4080833, largest alpha up to the end 1.733e+01, in the margin 2.012e+01
+regrid 11: s 4.858e-04 t 0.608207517 cells 4089 end 0.0131
+    61 s, look 1059: t 0.608210238455927 end 1.265e-02 cells 4052 inside 4044 status 2 steps 16
+    71 s, look 1168: t 0.6082104329259685 end 1.252e-02 cells 4041 inside 4033 status 2 steps 16
+look 1200: t 0.6082104329296572 deep 2m/r 0.499929014, largest in the margin 0.9998382, largest alpha up to the end 1.144e+03, in the margin 4.752e+10
+    81 s, look 1273: t 0.6082104329351083 end 1.252e-02 cells 4041 inside 4033 status 2 steps 16
+    92 s, look 1376: t 0.6082104329397661 end 1.252e-02 cells 4041 inside 4033 status 2 steps 16
+look 1400: t 0.6082104329405881 deep 2m/r 0.499929333, largest in the margin 0.9998506, largest alpha up to the end 1.144e+03, in the margin 1.476e+11
+last looks (t, end, cells, status, steps, inside):
+  (0.608210432942397, 0.012519849786004334, 4041, 2, 16, 4033)
+  (0.6082104329424238, 0.012519849762601143, 4041, 2, 16, 4033)
+  (0.6082104329424507, 0.012519849739267458, 4041, 2, 16, 4033)
+  (0.6082104329424773, 0.012519849716002882, 4041, 2, 16, 4033)
+  (0.608210432942504, 0.012519849692807037, 4041, 2, 16, 4033)
+  (0.6082104329425305, 0.012519849669679546, 4041, 2, 16, 4033)

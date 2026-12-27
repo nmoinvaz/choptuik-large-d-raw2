@@ -1,0 +1,47 @@
+round 0: lo 0.00016666666666666682 (bh) hi 0.0002500000000000002 (no deep collapse) zeros [3, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5] 94 s
+round 1: lo 0.0001805555555555557 (bh) hi 0.00018750000000000017 (no deep collapse) zeros [4, 5, 6, 6, 6, 6, 6, 5, 5, 5, 5] 132 s
+round 2: lo 0.00018576388888888907 (bh) hi 0.00018634259259259277 (no deep collapse) zeros [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6] 174 s
+round 3: lo 0.00018610146604938288 (bh) hi 0.00018614969135802488 (no deep collapse) zeros [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5] 220 s
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\process.py", line 255, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\process.py", line 204, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ~~^^^^^^^
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 390, in one
+    meta, zs, snaps, hist, centre, fixed = evolve(base, p, **kw)
+                                           ~~~~~~^^^^^^^^^^^^^^^
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 317, in evolve
+    shallow = inside - 1 - int(np.nonzero(en.mu[:inside] >= bh)[0][0])
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 1099, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 1053, in main
+    return bisect(kw["data"], float(kw["lo"]), float(kw["hi"]), kw["dir"], int(kw.get("procs", 11)),
+                  float(kw.get("tol", 1e-14)), more)
+  File "D:\choptuik-1331control\solver\matter\near_tuned.py", line 483, in bisect
+    got = list(pool.map(one, [(base, p, name(p), kw) for p in ps]))
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\process.py", line 713, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+IndexError: index 0 is out of bounds for axis 0 with size 0

@@ -2,7 +2,7 @@ s1_K512_a_race: p* -0.009978700437217759 +- 3.2e-15, 5 shared zeros, T* 0.746264
   half-echo periods 2.38934 2.39511 2.42491
   full-echo periods 2.39633
   departure: -ln(T* - t) = c + 0.1436 ln(1/|p - p*|), 4 runs, rms 0.002
-  race: the smallest scale of the ten closest runs is under that 1e+04 times farther by 1 (bh), 1 (no deep collapse)
+  not a threshold: 15 changes of label among the runs farther than 1e-13 from p* (at distances 5.9e-13 to 1.1e-05), 2 closer, at 0.0e+00, 4.8e-14, 112 runs; the smallest scale of the ten closest runs is under that 1e+04 times farther by 1 (bh), 1 (no deep collapse)
   bh: p, time, smallest scale, deep 2m/r
     -0.009978700437220989    0.7421814676 1.276e-03 0.5059 
     -0.009978700437227449    0.7421814676 1.276e-03 0.5059 

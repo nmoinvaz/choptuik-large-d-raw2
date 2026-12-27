@@ -1,9 +1,24 @@
 {
  "verdict": "threshold",
  "scale_fall": {
-  "bh": 237.83991478701003,
-  "no deep collapse": 61.861088303622346
+  "bh": 243.21830584383073,
+  "no deep collapse": 53.025587529316525
  },
+ "changes": [
+  [
+   2.3228766132810108e-11,
+   -0.009061437629196197,
+   -0.009061437582494166
+  ]
+ ],
+ "changes_within_rounding": [
+  [
+   0.0,
+   -0.009061437582617538,
+   -0.009061437582615295
+  ]
+ ],
+ "runs": 134,
  "last": {
   "bh": [
    [
@@ -912,21 +927,21 @@
  "gamma_spread": 0.09398091510538178,
  "controls": [
   {
-   "p": -0.008061437582616415,
-   "outcome": "no deep collapse",
-   "zeros": 6,
-   "shared_zeros": 3,
-   "full_periods": [
-    2.3844106020517883
-   ]
-  },
-  {
    "p": -0.010061437582616416,
    "outcome": "bh",
    "zeros": 5,
    "shared_zeros": 3,
    "full_periods": [
     2.3968252951069657
+   ]
+  },
+  {
+   "p": -0.008061437582616415,
+   "outcome": "no deep collapse",
+   "zeros": 6,
+   "shared_zeros": 3,
+   "full_periods": [
+    2.3844106020517883
    ]
   }
  ]
