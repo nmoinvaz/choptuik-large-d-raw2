@@ -36,3 +36,16 @@ J and M of the value, seconds per point (retries in).
 | 22     | 1520 | 97 | 1800 |        |      |    |      |
 
 Solution 10 D 26 is running (M 81, J 800 or 920).
+
+## 2026-12-27 00:40 UTC: solution 10 below D 22 (the second slot)
+
+Scored so far (J of the value, seconds): 10 D 25/24/23/22 = 980/980/1140/1320 and 1155/1069/2313/2674 s (forecast
+1000/1100/1220/1340 and 900/950/1050/1150 s); 11 D 29/28/27/26/25 = 1000/1000/1160/1160/1380 and 1242/1070/1708/1552/2684 s
+(forecast 880/920/960/1040/1120 and 700/750/800/850/900 s). J was near, time was under by a factor of 1.2 to 3.
+
+| D (10) | J    | M  | s    |
+|--------|------|----|------|
+| 21     | 1520 | 89 | 3200 |
+| 20     | 1520 | 89 | 3000 |
+
+D 20 may not finish: the cap of the task is 03:41 UTC.
