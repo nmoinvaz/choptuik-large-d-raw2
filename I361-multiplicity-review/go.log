@@ -1,0 +1,6 @@
+D 1000 M 17 J 46 rho 0.05: |R| 8e-16 step 9e-13  Delta 1.6542408541456  A 2.7216967716  w/w0 0.9937451042  radius 0.0727  tail 2e-08 2e-04  17 s
+Traceback (most recent call last):
+  File "wmultirev/solver/inner_conv/conv.py", line 196, in <module>
+    M, J, rho, D = v.split(":"); t = Conv(int(M), int(J), float(rho), inv(D)); x = t.lift(s, x); s = t; t0 = time.time(); x, r, st = s.newton(x); print(line(s, x, r, st, kw.get("name"), t0), flush=True)
+    ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 1)

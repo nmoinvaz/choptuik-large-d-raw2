@@ -1,0 +1,40 @@
+state outmultirev/states/st_17_46_1000.npz: e = 0.001002, omega = 3.798228832, T = 0.827120, rho = 0.05
+1 base
+   residuals eq1, eq2, E, c: ['7.86e-10', '3.53e-08', '1.89e-10', '6.79e-11']
+  [ok] base residual: 3.529e-08 (< 1.0e-06)
+2 shifted by (b, s) = (0.07, 0.4)
+   p in [0.7818, 0.9620], shifted points: u' <= 0.00945, tau' - tau in [0.154, 0.361]; derivatives of the shifted fields by finite differences
+   residuals eq1, eq2, E, c: ['1.72e-09', '3.23e-08', '1.59e-10', '4.46e-10']
+  [ok] shifted residual: 3.233e-08 (< 1.0e-05)
+3 first order
+   Y: error 2.43e-03, 6.15e-04, ratio 3.947, first-order term 5.12e-02
+  [ok] Y: |ratio - 4|: 5.281e-02 (< 2.0e-01)
+  [ok] Y: error / first-order term (eps = 0.002): 1.202e-02 (< 1.0e-01)
+   Z: error 2.16e-02, 5.44e-03, ratio 3.962, first-order term 2.23e-01
+  [ok] Z: |ratio - 4|: 3.776e-02 (< 2.0e-01)
+  [ok] Z: error / first-order term (eps = 0.002): 2.442e-02 (< 1.0e-01)
+   E: error 9.71e-03, 2.46e-03, ratio 3.956, first-order term 1.24e-01
+  [ok] E: |ratio - 4|: 4.412e-02 (< 2.0e-01)
+  [ok] E: error / first-order term (eps = 0.002): 1.981e-02 (< 1.0e-01)
+   c: error 4.89e-05, 1.24e-05, ratio 3.945, first-order term 7.63e-04
+  [ok] c: |ratio - 4|: 5.520e-02 (< 2.0e-01)
+  [ok] c: error / first-order term (eps = 0.002): 1.626e-02 (< 1.0e-01)
+4 linearization
+   mode lambda = 0 (d/ds): relative residuals eq1, eq2, E, c: ['6.22e-10', '3.74e-08', '1.73e-10', '5.67e-11']
+  [ok] linearized residual, mode s: 3.739e-08 (< 1.0e-05)
+   mode lambda = 1 (d/db): relative residuals eq1, eq2, E, c: ['4.51e-10', '2.98e-08', '1.36e-10', '4.47e-11']
+  [ok] linearized residual, mode b: 2.982e-08 (< 1.0e-05)
+5 domain
+   X' = 1.55: e X'^2 = 2.407e-03, max c on [0, X'] = 1.01572, min over theta of X' - c(X'): 0.5343
+  [ok] max c < X' (X' = 1.55): 6.553e-01 (< 1.0e+00)
+   X' = 1.6: e X'^2 = 2.565e-03, max c on [0, X'] = 1.01674, min over theta of X' - c(X'): 0.5833
+  [ok] max c < X' (X' = 1.6): 6.355e-01 (< 1.0e+00)
+   b = -0.03 at tau = 0: p = 1.0309; the image of [0, 1.6] under x -> x/p is [0, 1.5520]; output domain (1 + b) X for data relative to blow-up b
+   b = +0.03 at tau = 0: p = 0.9709; the image of [0, 1.6] under x -> x/p is [0, 1.6480]; output domain (1 + b) X for data relative to blow-up b
+6 dilation identity (energy.md 2, 4: P_i alternating d, d*; n = 7, polynomial data, exact integrals)
+   level 0: 6.2258104031e+01 vs 6.2258104031e+01
+   level 1: 1.9870974453e+03 vs 1.9870974453e+03
+   level 2: 2.0772069999e+05 vs 2.0772069999e+05
+   level 3: 4.3127718205e+06 vs 4.3127718205e+06
+  [ok] dilation identity, relative error: 1.110e-15 (< 1.0e-10)
+shift_action: ok (0 failed)
