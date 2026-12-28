@@ -1,0 +1,16 @@
+it 0  |R| 7.20e+34  step 2.75e+34  center 1.27e-11  d omega 2.38e-11  103 eliminations over 2750 decades, 1872.5 s  A 4.777638052567179  omega 3.791318205294442  fields to 2.2e+37
+it 1  |R| 1.62e+35  step 2.94e+33  center 5.77e-15  d omega -4.37e-15  103 eliminations over 2664 decades, 2214.3 s  A 4.777638052567172  omega 3.791318205294437  fields to 2.6e+39
+it 2  |R| 3.72e+28  step 6.30e+26  center 1.16e-28  d omega 1.07e-28  66 eliminations over 1452 decades, 1596.0 s  A 4.777638052567172  omega 3.791318205294437  fields to 2.7e+39
+it 3  |R| 5.31e+09  step 6.04e+07  center 3.14e-55  d omega 3.70e-56  14 eliminations over 266 decades, 337.8 s  A 4.777638052567172  omega 3.791318205294437  fields to 2.7e+39
+it 4  |R| 5.27e-40  step 2.25e-38  center 1.14e-74  d omega 3.79e-74  13 eliminations over 248 decades, 319.7 s  A 4.777638052567172  omega 3.791318205294437  fields to 2.7e+39
+solved to |R| 3.33e-40
+solution 4 D 74 Delta 1.657256122265 points 128, the last harmonics of m are 3e-17 of the largest
+D 74.000000 M 128 Delta 1.6572561222651656 cone series at s0 0.12: last term 5e-89, max|p| on the cone 0.445971
+  s   0.24 steps   31 K 1.24e+00 2<p^2> 3.333264221706e-01 mean g 3.293389013064e-01 max|m| 5.3544e-01 max|p| 5.3967e-01 constraint 8e-46 24 s
+  s   0.48 steps   93 K 1.42e+00 2<p^2> 2.753775679251e-01 mean g 2.883834887415e-01 max|m| 5.1712e-01 max|p| 5.0453e-01 constraint 7e-44 34 s
+  s   0.96 steps  191 K 2.21e+00 2<p^2> 3.876844280993e-04 mean g 5.825150843370e-04 max|m| 2.8942e-02 max|p| 2.0245e-02 constraint 3e-33 49 s
+  s   1.92 steps  361 K 5.76e+00 2<p^2> 7.082832870813e-09 mean g 7.132219175102e-09 max|m| 8.5566e-05 max|p| 8.3867e-05 constraint 8e-29 76 s
+  s   3.84 steps  665 K 3.93e+01 2<p^2> 4.291620124763e-09 mean g 4.296519222712e-09 max|m| 6.7011e-05 max|p| 6.5500e-05 constraint 3e-26 128 s
+  s   7.68 steps 1267 K 1.83e+03 2<p^2> 3.951236928987e-09 mean g 3.951338145173e-09 max|m| 6.4266e-05 max|p| 6.2844e-05 constraint 8e-26 226 s
+  s  12.00 steps 1945 K 1.38e+05 2<p^2> 3.944318547650e-09 mean g 3.944319811085e-09 max|m| 6.4208e-05 max|p| 6.2791e-05 constraint 8e-26 340 s
+ROW {"solution": "4", "D": "74", "M": 128, "Delta": "1.657256122265165597", "two_p2": "3.944318547649546e-09", "mean_g": "3.944319811085042e-09", "eps": "35.000000141995468275", "max_p": "6.279075e-05", "max_m": "6.420845e-05", "K": "1.375e+05", "constraint": "8.0e-26", "series_last": "5e-89", "steps": 1945, "bits": 529, "J": 65, "Jc": 295, "s0": 0.12, "send": 12.0, "tol": 1e-74, "p1": "6.280e-05", "p3": "3.153e-08", "p5": "5.358e-12", "p7": "2.627e-14", "p9": "2.418e-15", "p11": "2.379e-16", "p_tail": "7e-21", "seconds": "340"}

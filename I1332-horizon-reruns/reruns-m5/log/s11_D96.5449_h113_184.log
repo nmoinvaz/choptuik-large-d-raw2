@@ -1,0 +1,15 @@
+it 0  |R| 1.25e+00  step 4.58e-03  center 9.68e-12  d omega -1.71e-11  14 eliminations over 263 decades, 263.8 s  A 6.963968900631794  omega 4.215142274329422  fields to 8.9e+03
+it 1  |R| 1.43e-07  step 5.97e-10  center 1.03e-15  d omega 6.82e-16  14 eliminations over 263 decades, 261.5 s  A 6.963968900631795  omega 4.215142274329422  fields to 8.9e+03
+it 2  |R| 5.19e-23  step 2.96e-25  center 3.67e-30  d omega 3.86e-30  14 eliminations over 263 decades, 255.3 s  A 6.963968900631795  omega 4.215142274329422  fields to 8.9e+03
+it 3  |R| 9.04e-52  step 7.71e-54  center 1.30e-59  d omega 4.27e-59  14 eliminations over 263 decades, 256.5 s  A 6.963968900631795  omega 4.215142274329422  fields to 8.9e+03
+solved to |R| 2.40e-94
+solution 11 D 96.5449 Delta 1.490622355844 points 128, the last harmonics of m are 2e-16 of the largest
+D 96.544900 M 184 Delta 1.4906223558442436 cone series at s0 0.12: last term 3e-149, max|p| on the cone 0.532347
+  s   0.24 steps   50 K 1.22e+00 2<p^2> 4.560879592953e-01 mean g 4.531136389017e-01 max|m| 6.0716e-01 max|p| 6.0964e-01 constraint 5e-58 301 s
+  s   0.48 steps  127 K 1.33e+00 2<p^2> 4.265938668872e-01 mean g 4.346603257363e-01 max|m| 6.1179e-01 max|p| 6.0803e-01 constraint 1e-56 433 s
+  s   0.96 steps  218 K 1.99e+00 2<p^2> 3.874965639947e-03 mean g 5.098361163566e-03 max|m| 8.0466e-02 max|p| 6.2470e-02 constraint 2e-56 598 s
+  s   1.92 steps  335 K 5.19e+00 2<p^2> 1.477520151193e-08 mean g 1.488823950526e-08 max|m| 1.2326e-04 max|p| 1.2143e-04 constraint 2e-56 769 s
+  s   3.84 steps  523 K 3.54e+01 2<p^2> 8.359801056138e-09 mean g 8.368845039749e-09 max|m| 9.3150e-05 max|p| 9.1514e-05 constraint 2e-55 1081 s
+  s   7.68 steps  883 K 1.65e+03 2<p^2> 7.617830905524e-09 mean g 7.617985697105e-09 max|m| 8.8850e-05 max|p| 8.7331e-05 constraint 6e-55 1682 s
+  s  12.00 steps 1287 K 1.24e+05 2<p^2> 7.602633535306e-09 mean g 7.602635776747e-09 max|m| 8.8758e-05 max|p| 8.7244e-05 constraint 6e-55 2413 s
+ROW {"solution": "11", "D": "96.5449", "M": 184, "Delta": "1.490622355844243625", "two_p2": "7.602633535306471e-09", "mean_g": "7.602635776746786e-09", "eps": "46.272450359395116398", "max_p": "8.724360e-05", "max_m": "8.875798e-05", "K": "1.238e+05", "constraint": "6.4e-55", "series_last": "3e-149", "steps": 1287, "bits": 960, "J": 172, "Jc": 770, "s0": 0.12, "send": 12.0, "tol": 1e-195, "p1": "8.719e-05", "p3": "7.753e-08", "p5": "2.146e-11", "p7": "1.114e-13", "p9": "1.476e-14", "p11": "2.082e-15", "p_tail": "1e-21", "seconds": "2413"}

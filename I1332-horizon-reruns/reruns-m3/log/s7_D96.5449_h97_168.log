@@ -1,0 +1,10 @@
+solution 7 D 96.5449 Delta 1.511634571641 points 128, the last harmonics of m are 1e-17 of the largest
+D 96.544900 M 168 Delta 1.5116345716408610 cone series at s0 0.12: last term 2e-111, max|p| on the cone 0.474876
+  s   0.24 steps   39 K 1.23e+00 2<p^2> 3.863756707758e-01 mean g 3.827054442015e-01 max|m| 5.6610e-01 max|p| 5.6948e-01 constraint 9e-54 89 s
+  s   0.48 steps  109 K 1.37e+00 2<p^2> 3.533526459018e-01 mean g 3.622640103888e-01 max|m| 5.7094e-01 max|p| 5.6526e-01 constraint 1e-52 126 s
+  s   0.96 steps  211 K 2.11e+00 2<p^2> 7.513909370371e-04 mean g 1.063651676265e-03 max|m| 3.7586e-02 max|p| 2.7105e-02 constraint 8e-48 182 s
+  s   1.92 steps  368 K 5.50e+00 2<p^2> 1.200971385920e-08 mean g 1.209304138217e-08 max|m| 1.1173e-04 max|p| 1.0992e-04 constraint 2e-40 267 s
+  s   3.84 steps  640 K 3.75e+01 2<p^2> 6.994911084125e-09 mean g 7.001793224526e-09 max|m| 8.5227e-05 max|p| 8.3723e-05 constraint 7e-37 416 s
+  s   7.68 steps 1177 K 1.75e+03 2<p^2> 6.406132948353e-09 mean g 6.406258055705e-09 max|m| 8.1500e-05 max|p| 8.0098e-05 constraint 3e-36 718 s
+  s  12.00 steps 1780 K 1.31e+05 2<p^2> 6.394049255767e-09 mean g 6.394051091286e-09 max|m| 8.1420e-05 max|p| 8.0020e-05 constraint 3e-36 1056 s
+ROW {"solution": "7", "D": "96.5449", "M": 168, "Delta": "1.511634571640860995", "two_p2": "6.394049255766735e-09", "mean_g": "6.394051091285895e-09", "eps": "46.272450302262375673", "max_p": "8.002029e-05", "max_m": "8.141975e-05", "K": "1.312e+05", "constraint": "2.8e-36", "series_last": "2e-111", "steps": 1780, "bits": 704, "J": 106, "Jc": 476, "s0": 0.12, "send": 12.0, "tol": 1e-120, "p1": "7.996e-05", "p3": "6.833e-08", "p5": "1.866e-11", "p7": "5.991e-14", "p9": "6.617e-15", "p11": "7.884e-16", "p_tail": "2e-21", "seconds": "1056"}
