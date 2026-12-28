@@ -1,14 +1,14 @@
 flat exit 0 : mode_scalar.py flat
 flat_angular exit 1 : mode_scalar.py flat --mutate=angular
-bgcheck_1114 exit 0 : mode_scalar.py bgcheck ~/outnonsph/states/first_1114.npz --J=24
-bgcheck_1114_norm exit 1 : mode_scalar.py bgcheck ~/outnonsph/states/first_1114.npz --J=24 --mutate=norm
-translation_200 exit 0 : mode_scalar.py translation 200 --states=~/outnonsph/states
-translation_1114 exit 0 : mode_scalar.py translation 1114 --states=~/outnonsph/states
-translation_10000 exit 0 : mode_scalar.py translation 10000 --states=~/outnonsph/states
-translation_1114_coupling exit 1 : mode_scalar.py translation 1114 --states=~/outnonsph/states --mutate=coupling
-translation_1114_gauge exit 1 : mode_scalar.py translation 1114 --states=~/outnonsph/states --mutate=gauge
-translation_1114_norm exit 1 : mode_scalar.py translation 1114 --states=~/outnonsph/states --mutate=norm
-resid_l1_1114 exit 0 : mode_scalar.py resid 1 1114 --states=~/outnonsph/states --J=34 --M=15 --lam=1.0 --points=2
-resid_l2_1114 exit 0 : mode_scalar.py resid 2 1114 --states=~/outnonsph/states --J=34 --M=15 --lam=-0.00287 --points=2
-resid_l3_200 exit 0 : mode_scalar.py resid 3 200 --states=~/outnonsph/states --J=34 --M=15 --lam=-1.0 --points=2
-sizes_l2 exit 0 : mode_scalar.py sizes 2 --states=~/outnonsph/states
+bgcheck_1114 exit 0 : mode_scalar.py bgcheck STATES/first_1114.npz --J=24
+bgcheck_1114_norm exit 1 : mode_scalar.py bgcheck STATES/first_1114.npz --J=24 --mutate=norm
+translation_200 exit 0 : mode_scalar.py translation 200 --states=STATES
+translation_1114 exit 0 : mode_scalar.py translation 1114 --states=STATES
+translation_10000 exit 0 : mode_scalar.py translation 10000 --states=STATES
+translation_1114_coupling exit 1 : mode_scalar.py translation 1114 --states=STATES --mutate=coupling
+translation_1114_gauge exit 1 : mode_scalar.py translation 1114 --states=STATES --mutate=gauge
+translation_1114_norm exit 1 : mode_scalar.py translation 1114 --states=STATES --mutate=norm
+resid_l1_1114 exit 0 : mode_scalar.py resid 1 1114 --states=STATES --J=34 --M=15 --lam=1.0 --points=2
+resid_l2_1114 exit 0 : mode_scalar.py resid 2 1114 --states=STATES --J=34 --M=15 --lam=-0.00287 --points=2
+resid_l3_200 exit 0 : mode_scalar.py resid 3 200 --states=STATES --J=34 --M=15 --lam=-1.0 --points=2
+sizes_l2 exit 0 : mode_scalar.py sizes 2 --states=STATES

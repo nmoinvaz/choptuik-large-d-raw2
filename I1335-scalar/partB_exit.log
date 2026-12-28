@@ -1,0 +1,7 @@
+B_translation_10000_M21 exit 1 : mode_scalar.py translation 10000 --solution=second --states=states2b --J=46 --M=21
+B_translation_10000_M25 exit 1 : mode_scalar.py translation 10000 --solution=second --states=states3 --J=46 --M=25
+B_translation_2002_M21 exit 1 : mode_scalar.py translation 2002 --solution=second --states=states2b --J=46 --M=21
+B_modes_3_10000 exit 0 : mode_scalar.py modes 3 10000 --solution=second --states=states2b --csv=./B_3_10000.csv
+B_modes_4_10000 exit 0 : mode_scalar.py modes 4 10000 --solution=second --states=states2b --csv=./B_4_10000.csv
+B_modes_2_2002 exit 0 : mode_scalar.py modes 2 2002 --solution=second --states=states2b --csv=./B_2_2002.csv
+B_translation_10000_M29 exit 1 : mode_scalar.py translation 10000 --solution=second --states=states3b --J=46 --M=29

@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "REPO/solver/inner_conv/mode_scalar.py", line 636, in <module>
+    if a[0] == "translation": sys.exit(translation(os.path.join(kw["states"], f"{kw.get('solution', 'first')}_{a[1]}.npz")))
+                                       ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "REPO/solver/inner_conv/mode_scalar.py", line 532, in translation
+    w, V = eig_shift(S, A, [0.9 + 0.3j], nev=6); k = int(np.argmin(abs(w - 1.0))); v = V[:, k]; c = constraint_residuals(S, U, w[k], v, jmax, 3)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "REPO/solver/inner_conv/mode_scalar.py", line 368, in eig_shift
+    G, Bm, cs = companion(S, A); n = G.shape[0]; out_w, out_v = [], []; A.clear()      # A is not needed again: this frees its memory
+                ~~~~~~~~~^^^^^^
+  File "REPO/solver/inner_conv/mode_scalar.py", line 349, in companion
+    G = np.zeros((N + nz, N + nz), complex); Bm = np.zeros_like(G)
+                                                  ~~~~~~~~~~~~~^^^
+  File "HOME/venv/lib/python3.14/site-packages/numpy/_core/numeric.py", line 161, in zeros_like
+    res = empty_like(
+        a, dtype=dtype, order=order, subok=subok, shape=shape, device=device
+    )
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 728. MiB for an array with shape (6909, 6909) and data type complex128

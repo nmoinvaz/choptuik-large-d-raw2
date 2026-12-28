@@ -1,8 +1,8 @@
 #!/bin/zsh
 # one job at a time, each under ulimit -v 5000000
-cd ~/wscalar/solver/inner_conv
+cd REPO/solver/inner_conv
 S=$HOME/outnonsph/states; O=$HOME/outscalar
-run() { name=$1; shift; ( ulimit -v 5000000; nice -n 10 ~/venv/bin/python mode_scalar.py "$@" > $O/$name.log 2>&1 ); echo "$name exit $? : mode_scalar.py $*" >> $O/final_exit.log }
+run() { name=$1; shift; ( ulimit -v 5000000; nice -n 10 python3 mode_scalar.py "$@" > $O/$name.log 2>&1 ); echo "$name exit $? : mode_scalar.py $*" >> $O/final_exit.log }
 rm -f $O/final_exit.log
 run flat flat
 run flat_angular flat --mutate=angular
