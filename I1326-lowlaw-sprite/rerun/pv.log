@@ -1,0 +1,15 @@
+  nu        h      y0          relative error at y0, at the light cone
+ok   1.0e-01 2.6e-01  -4.71554  2.1e-16 7.7e-16
+ok   1.0e-02 1.7e-02  -3.66225  4.2e-17 4.0e-16
+ok   3.0e-03 4.9e-03  -3.61309  9.7e-17 3.2e-16
+ok   1.0e-03 1.6e-03  -3.59947  1.9e-16 5.5e-16
+ok   3.0e-04 4.9e-04  -3.59474  1.3e-16 5.3e-17
+~/Worktrees/choptuik-large-d/rv-i1336/solver/inner_conv/limit_curve.py:55: RuntimeWarning: invalid value encountered in divide
+  def F(y): t = np.exp(y); d = t0 * np.expm1(y - y0); g = G(t); return t * g / (2 * d * (2 * d - nu * g))
+~/Worktrees/choptuik-large-d/rv-i1336/solver/inner_conv/limit_curve.py:55: RuntimeWarning: divide by zero encountered in divide
+  def F(y): t = np.exp(y); d = t0 * np.expm1(y - y0); g = G(t); return t * g / (2 * d * (2 * d - nu * g))
+~/Worktrees/choptuik-large-d/rv-i1336/solver/inner_conv/limit_curve.py:64: RuntimeWarning: invalid value encountered in scalar add
+  while c > y0 - 45: e = c - min(s, step); total += gl(F, e, c); s += c - e; c = e
+ok   1.0e-04 1.6e-04  -3.59340  1.9e-16 2.2e-16
+ok   1.1e-04 1.0e+00 -358.42121  7.7e-17 5.4e-12
+PASS

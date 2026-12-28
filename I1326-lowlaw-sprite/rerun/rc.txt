@@ -1,0 +1,8 @@
+linger_dc rc 1 8s FAIL 6 Traceback 0 | linger: planted FAIL
+linger_poly rc 1 13s FAIL 6 Traceback 0 | linger: planted FAIL
+pv rc 0 17s FAIL 0 Traceback 0 | PASS
+table rc 0 18s FAIL 0 Traceback 0 | 52 points in ~/Source/out-rvlaw/limit_curve.csv; least F 17.5964
+pv_old rc 1 10s FAIL 7 Traceback 0 | FAIL
+curve rc 0 19s FAIL 0 Traceback 0 | PASS
+linger rc 0 126s FAIL 0 Traceback 0 | 2847 rows in ~/Source/out-rvlaw/rt_linger.csv
+second rc 0 290s FAIL 0 Traceback 0 |   ok   x=5: F - 16 x within 0.3 of 4: 4.16627

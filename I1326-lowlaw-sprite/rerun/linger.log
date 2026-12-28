@@ -1,0 +1,172 @@
+planted A, solution 1, graded points: truth D_c - 3 = 2.79263e-6, a 0.5; verdict fits; 0 of 93 predictions from windows whose D_c is off by more than 5 sigma: ok
+planted B, solution 1, graded points: polynomial in s, no end; verdict excluded (24 low windows, 24 with a root, 24 with a > 0, 93 predictions; a > 0 in 24 of 24; 0 windows with solved points below D_c; 81 of 93 predictions miss by more than 5 sigma; D_c - 3 of the windows with a > 0 from -3.324e-5 to -4.931e-6, a from 0.00626 to 0.0144; D_c of the low windows differ by up to 4.68e+11 of their summed sigma): ok
+planted A, solution 2, graded points: truth D_c - 3 = 0.000200456, a 0.5; verdict fits; 0 of 25 predictions from windows whose D_c is off by more than 5 sigma: ok
+planted B, solution 2, graded points: polynomial in s, no end; verdict excluded (7 low windows, 5 with a root, 5 with a > 0, 17 predictions; a > 0 in 5 of 7; 2 windows with solved points below D_c; 17 of 17 predictions miss by more than 5 sigma; D_c - 3 of the windows with a > 0 from 1.131e-5 to 0.000854, a from 0.00302 to 0.0151; D_c of the low windows differ by up to 5.76e+10 of their summed sigma): ok
+planted A, solution 2, with single-grid points, error 2.8e-11 assumed: truth D_c - 3 = 2.49218e-5, a 0.5; verdict fits; 0 of 93 predictions from windows whose D_c is off by more than 5 sigma: ok
+planted B, solution 2, with single-grid points, error 2.8e-11 assumed: polynomial in s, no end; verdict excluded (24 low windows, 24 with a root, 24 with a > 0, 93 predictions; a > 0 in 24 of 24; 0 windows with solved points below D_c; 93 of 93 predictions miss by more than 5 sigma; D_c - 3 of the windows with a > 0 from -6.515e-5 to -4.007e-5, a from 0.0155 to 0.0182; D_c of the low windows differ by up to 8.81e+4 of their summed sigma): ok
+planted A, solution 3, graded points: truth D_c - 3 = 0.00085, a 0.5; verdict fits; 0 of 33 predictions from windows whose D_c is off by more than 5 sigma: ok
+planted B, solution 3, graded points: polynomial in s, no end; verdict excluded (9 low windows, 2 with a root, 0 with a > 0, 8 predictions; a > 0 in 0 of 9; 0 windows with solved points below D_c; 8 of 8 predictions miss by more than 5 sigma): ok
+planted A, solution 3, with single-grid points, error 6.1e-8 assumed: truth D_c - 3 = 0.00085, a 0.5; verdict fits; 0 of 37 predictions from windows whose D_c is off by more than 5 sigma: ok
+planted B, solution 3, with single-grid points, error 6.1e-8 assumed: polynomial in s, no end; verdict excluded (10 low windows, 3 with a root, 1 with a > 0, 10 predictions; a > 0 in 1 of 10; 0 windows with solved points below D_c; 10 of 10 predictions miss by more than 5 sigma; D_c - 3 of the windows with a > 0 from 0.001552 to 0.001552, a from 0.000702 to 0.000702; D_c of the low windows differ by up to 0.0 of their summed sigma): ok
+
+solution 1, graded points: 169 points, D - 3 from 5.5853e-6 (error 3.8e-15) to 0.03; lowest stored D - 3 5.5853e-6
+  verdict: excluded; 24 low windows, 22 with a root, 22 with a > 0, 88 predictions; a > 0 in 22 of 24; 16 windows with solved points below D_c; 88 of 88 predictions miss by more than 5 sigma; D_c - 3 of the windows with a > 0 from 4.686e-6 to 6.883e-6, a from 0.0508 to 0.378; D_c of the low windows differ by up to 2.24e+13 of their summed sigma
+  slope d Delta / d ln(D - 3) between neighbours: 5.59e-6: -7.41, 3.63e-5: -0.064, 0.000794: -0.0136, 0.00534: 0.0989, 0.00644: 0.115, 0.00709: 0.125, 0.00775: 0.133, 0.00841: 0.141
+    window D-3 5.67753e-6 to 5.68079e-6: D_c-3 5.6365819e-6 +- 9.83e-18, a 0.377534 +- 8.81e-11; below 5.62341e-6: miss below D_c, z -, miss/step -
+    window D-3 5.67753e-6 to 5.68079e-6: D_c-3 5.6365819e-6 +- 9.83e-18, a 0.377534 +- 8.81e-11; above 5.68263e-6: miss -0.0009687, z -2.677e+9, miss/step 0.06714
+    window D-3 5.67913e-6 to 5.68263e-6: D_c-3 5.6640757e-6 +- 2.62e-18, a 0.138137 +- 2.19e-11; below 5.67753e-6: miss 0.001051, z 2.549e+9, miss/step 0.07263
+    window D-3 5.67913e-6 to 5.68263e-6: D_c-3 5.6640757e-6 +- 2.62e-18, a 0.138137 +- 2.19e-11; above 5.82293e-6: miss -0.08895, z -2.987e+9, miss/step 0.4283
+    window D-3 5.68079e-6 to 5.82293e-6: D_c-3 5.6715531e-6 +- 1.5e-19, a 0.0794173 +- 4.03e-13; below 5.67913e-6: miss 0.001283, z 4.334e+9, miss/step 0.08883
+    window D-3 5.68079e-6 to 5.82293e-6: D_c-3 5.6715531e-6 +- 1.5e-19, a 0.0794173 +- 4.03e-13; above 5.91791e-6: miss 0.004297, z 2.586e+10, miss/step 0.1
+    window D-3 5.68263e-6 to 5.91791e-6: D_c-3 5.6669671e-6 +- 2.16e-20, a 0.0903569 +- 1.25e-14; below 5.68079e-6: miss -0.003135, z -2.079e+10, miss/step 0.2173
+    window D-3 5.68263e-6 to 5.91791e-6: D_c-3 5.6669671e-6 +- 2.16e-20, a 0.0903569 +- 1.25e-14; above 6.42752e-6: miss 0.00569, z 4.726e+11, miss/step 0.05374
+    window D-3 5.82293e-6 to 6.42752e-6: D_c-3 5.644789e-6 +- 4.12e-20, a 0.100563 +- 1.21e-14; below 5.68263e-6: miss -0.05188, z -4.68e+11, miss/step 0.2498
+    window D-3 5.82293e-6 to 6.42752e-6: D_c-3 5.644789e-6 +- 4.12e-20, a 0.100563 +- 1.21e-14; above 6.54979e-6: miss -0.0002282, z -2.176e+11, miss/step 0.01588
+    window D-3 5.91791e-6 to 6.54979e-6: D_c-3 5.6589955e-6 +- 2.43e-20, a 0.0973182 +- 2.97e-15; below 5.82293e-6: miss 0.001503, z 2.196e+11, miss/step 0.03498
+    window D-3 5.91791e-6 to 6.54979e-6: D_c-3 5.6589955e-6 +- 2.43e-20, a 0.0973182 +- 2.97e-15; above 6.62164e-6: miss -4.921e-5, z -1.025e+12, miss/step 0.006562
+    window D-3 6.42752e-6 to 6.62164e-6: D_c-3 5.7066889e-6 +- 3.46e-20, a 0.0917029 +- 3.68e-15; below 5.91791e-6: miss 0.006685, z 9.834e+11, miss/step 0.06314
+    window D-3 6.42752e-6 to 6.62164e-6: D_c-3 5.7066889e-6 +- 3.46e-20, a 0.0917029 +- 3.68e-15; above 6.74574e-6: miss -3.314e-5, z -5.79e+11, miss/step 0.002849
+    window D-3 6.54979e-6 to 6.74574e-6: D_c-3 5.7312876e-6 +- 1.41e-20, a 0.0891338 +- 1.33e-15; below 6.42752e-6: miss 5.301e-5, z 5.811e+11, miss/step 0.003689
+    window D-3 6.54979e-6 to 6.74574e-6: D_c-3 5.7312876e-6 +- 1.41e-20, a 0.0891338 +- 1.33e-15; above 6.88672e-6: miss -3.666e-5, z -1.16e+12, miss/step 0.003171
+    window D-3 6.62164e-6 to 6.88672e-6: D_c-3 5.7553081e-6 +- 1.36e-20, a 0.0868793 +- 1.26e-15; below 6.54979e-6: miss 2.202e-5, z 1.16e+12, miss/step 0.002936
+    window D-3 6.62164e-6 to 6.88672e-6: D_c-3 5.7553081e-6 +- 1.36e-20, a 0.0868793 +- 1.26e-15; above 6.98151e-6: miss -2.088e-5, z -2.416e+11, miss/step 0.002996
+    window D-3 6.74574e-6 to 6.98151e-6: D_c-3 5.7855753e-6 +- 1.17e-19, a 0.0843932 +- 9.56e-15; below 6.62164e-6: miss 4.914e-5, z 2.4e+11, miss/step 0.004225
+    window D-3 6.74574e-6 to 6.98151e-6: D_c-3 5.7855753e-6 +- 1.17e-19, a 0.0843932 +- 9.56e-15; above 7.20523e-6: miss -6.373e-5, z -1.535e+11, miss/step 0.004423
+    window D-3 6.88672e-6 to 7.20523e-6: D_c-3 5.8268826e-6 +- 1.53e-19, a 0.0813545 +- 1.04e-14; below 6.74574e-6: miss 5.06e-5, z 1.532e+11, miss/step 0.004376
+    window D-3 6.88672e-6 to 7.20523e-6: D_c-3 5.8268826e-6 +- 1.53e-19, a 0.0813545 +- 1.04e-14; above 9.74848e-6: miss -0.005324, z -1.069e+12, miss/step 0.06677
+    window D-3 6.98151e-6 to 9.74848e-6: D_c-3 5.9964695e-6 +- 1.55e-20, a 0.0703994 +- 5.63e-16; below 6.88672e-6: miss 0.000154, z 1.15e+12, miss/step 0.0221
+    window D-3 6.98151e-6 to 9.74848e-6: D_c-3 5.9964695e-6 +- 1.55e-20, a 0.0703994 +- 5.63e-16; above 2.325415e-5: miss -0.01887, z -1.807e+13, miss/step 0.213
+    window D-3 7.20523e-6 to 2.325415e-5: D_c-3 6.4396872e-6 +- 1.75e-20, a 0.0544771 +- 6.53e-16; below 6.98151e-6: miss 0.004421, z 1.441e+13, miss/step 0.3069
+    window D-3 7.20523e-6 to 2.325415e-5: D_c-3 6.4396872e-6 +- 1.75e-20, a 0.0544771 +- 6.53e-16; above 2.522305e-5: miss -0.0002613, z -2.914e+11, miss/step 0.04528
+    window D-3 9.74848e-6 to 2.522305e-5: D_c-3 6.8828575e-6 +- 1.43e-18, a 0.0508171 +- 1.15e-14; below 7.20523e-6: miss 0.03129, z 1.794e+11, miss/step 0.3923
+    window D-3 9.74848e-6 to 2.522305e-5: D_c-3 6.8828575e-6 +- 1.43e-18, a 0.0508171 +- 1.15e-14; above 2.727196e-5: miss 2.71e-5, z 3.238e+10, miss/step 0.00501
+    window D-3 2.325415e-5 to 2.727196e-5: D_c-3 6.0061317e-6 +- 2.69e-17, a 0.0533895 +- 7.14e-14; below 9.74848e-6: miss -0.006983, z -3.632e+10, miss/step 0.07885
+    window D-3 2.325415e-5 to 2.727196e-5: D_c-3 6.0061317e-6 +- 2.69e-17, a 0.0533895 +- 7.14e-14; above 2.994558e-5: miss 9.296e-6, z 8.212e+9, miss/step 0.001468
+    window D-3 2.522305e-5 to 2.994558e-5: D_c-3 5.7165445e-6 +- 1.97e-17, a 0.0541546 +- 5.13e-14; below 2.325415e-5: miss -8.991e-6, z -8.204e+9, miss/step 0.001558
+    window D-3 2.522305e-5 to 2.994558e-5: D_c-3 5.7165445e-6 +- 1.97e-17, a 0.0541546 +- 5.13e-14; above 3.274421e-5: miss 7.934e-6, z 4.919e+9, miss/step 0.001338
+    window D-3 2.727196e-5 to 3.274421e-5: D_c-3 5.4272551e-6 +- 4.2e-17, a 0.0548405 +- 9.54e-14; below 2.522305e-5: miss -7.723e-6, z -4.924e+9, miss/step 0.001428
+    window D-3 2.727196e-5 to 3.274421e-5: D_c-3 5.4272551e-6 +- 4.2e-17, a 0.0548405 +- 9.54e-14; above 3.626756e-5: miss 8.086e-6, z 3.517e+9, miss/step 0.001214
+    window D-3 2.994558e-5 to 3.626756e-5: D_c-3 5.1338841e-6 +- 4.61e-17, a 0.0554625 +- 9.14e-14; below 2.727196e-5: miss -8.392e-6, z -3.517e+9, miss/step 0.001325
+    window D-3 2.994558e-5 to 3.626756e-5: D_c-3 5.1338841e-6 +- 4.61e-17, a 0.0554625 +- 9.14e-14; above 4.189009e-5: miss 1.119e-5, z 4.11e+9, miss/step 0.001214
+    window D-3 3.274421e-5 to 4.189009e-5: D_c-3 4.8636548e-6 +- 2.29e-17, a 0.0559739 +- 3.87e-14; below 2.994558e-5: miss -6.495e-6, z -4.107e+9, miss/step 0.001096
+    window D-3 3.274421e-5 to 4.189009e-5: D_c-3 4.8636548e-6 +- 2.29e-17, a 0.0559739 +- 3.87e-14; above 4.861235e-5: miss 7.409e-6, z 6.44e+9, miss/step 0.0007928
+    window D-3 3.626756e-5 to 4.861235e-5: D_c-3 4.6859268e-6 +- 6.45e-18, a 0.056266 +- 9.01e-15; below 3.274421e-5: miss -5.244e-6, z -6.433e+9, miss/step 0.0007873
+    window D-3 3.626756e-5 to 4.861235e-5: D_c-3 4.6859268e-6 +- 6.45e-18, a 0.056266 +- 9.01e-15; above 5.216098e-5: miss -9.449e-8, z -1.121e+9, miss/step 2.162e-5
+    window D-3 4.189009e-5 to 5.216098e-5: D_c-3 4.6934791e-6 +- 1.33e-18, a 0.0562555 +- 1.76e-15; below 3.626756e-5: miss 3.093e-7, z 1.121e+9, miss/step 3.355e-5
+    window D-3 4.189009e-5 to 5.216098e-5: D_c-3 4.6934791e-6 +- 1.33e-18, a 0.0562555 +- 1.76e-15; above 5.583461e-5: miss -1.139e-6, z -3.577e+10, miss/step 0.0002717
+    window D-3 4.861235e-5 to 5.583461e-5: D_c-3 4.8619935e-6 +- 3.76e-18, a 0.0560478 +- 4.51e-15; below 4.189009e-5: miss 4.527e-6, z 3.575e+10, miss/step 0.0004845
+    window D-3 4.861235e-5 to 5.583461e-5: D_c-3 4.8619935e-6 +- 3.76e-18, a 0.0560478 +- 4.51e-15; above 6.678576e-5: miss -1.137e-5, z -7.345e+10, miss/step 0.001043
+
+solution 2, graded points: 14 points, D - 3 from 0.00040091 (error 2.8e-11) to 0.0575; lowest stored D - 3 4.9844e-5
+  verdict: excluded; 7 low windows, 7 with a root, 0 with a > 0, 25 predictions; a > 0 in 0 of 7; 0 windows with solved points below D_c; 25 of 25 predictions miss by more than 5 sigma
+  slope d Delta / d ln(D - 3) between neighbours: 0.000401: 0.173, 0.000503: 0.183, 0.000646: 0.196, 0.000842: 0.207, 0.001: 0.224, 0.0015: 0.246, 0.002: 0.27, 0.003: 0.286, 0.00312: 0.305, 0.005: 0.348, 0.01: 0.384, 0.015: 0.412, 0.05: 0.398
+    window D-3 0.00040091158 to 0.00064631757: D_c-3 -0.00017109827 +- 2.73e-12, a -0.238321 +- 8.8e-10; above 0.00084232156: miss -0.0006564, z -1.878e+7, miss/step 0.01265
+    window D-3 0.00050278091 to 0.00084232156: D_c-3 -0.0002257461 +- 1.23e-13, a -0.255892 +- 3.28e-11; below 0.00040091158: miss 0.0005159, z 1.83e+7, miss/step 0.01321
+    window D-3 0.00050278091 to 0.00084232156: D_c-3 -0.0002257461 +- 1.23e-13, a -0.255892 +- 3.28e-11; above 0.001: miss -0.0003558, z -4.834e+8, miss/step 0.009996
+    window D-3 0.00064631757 to 0.001: D_c-3 -0.00029119219 +- 2.01e-14, a -0.273271 +- 4.55e-12; below 0.00050278091: miss 0.0006076, z 4.736e+8, miss/step 0.0132
+    window D-3 0.00064631757 to 0.001: D_c-3 -0.00029119219 +- 2.01e-14, a -0.273271 +- 4.55e-12; above 0.0015: miss -0.00144, z -4.75e+9, miss/step 0.01585
+    window D-3 0.00084232156 to 0.0015: D_c-3 -0.00039418582 +- 2.17e-15, a -0.296549 +- 4.23e-13; below 0.00064631757: miss 0.0007003, z 4.602e+9, miss/step 0.0135
+    window D-3 0.00084232156 to 0.0015: D_c-3 -0.00039418582 +- 2.17e-15, a -0.296549 +- 4.23e-13; above 0.002: miss -0.001313, z -4.661e+10, miss/step 0.01855
+    window D-3 0.001 to 0.002: D_c-3 -0.00053118973 +- 6.85e-16, a -0.321633 +- 9.75e-14; below 0.00084232156: miss 0.0006385, z 4.572e+10, miss/step 0.01794
+    window D-3 0.001 to 0.002: D_c-3 -0.00053118973 +- 6.85e-16, a -0.321633 +- 9.75e-14; above 0.003: miss -0.002367, z -3.036e+11, miss/step 0.02162
+    window D-3 0.0015 to 0.003: D_c-3 -0.00075552719 +- 3.67e-17, a -0.353507 +- 4.25e-15; below 0.001: miss 0.002292, z 2.889e+11, miss/step 0.02522
+    window D-3 0.0015 to 0.003: D_c-3 -0.00075552719 +- 3.67e-17, a -0.353507 +- 4.25e-15; above 0.003125: miss -0.0001012, z -3.042e+12, miss/step 0.008669
+    window D-3 0.002 to 0.003125: D_c-3 -0.00093880067 +- 3.73e-17, a -0.373719 +- 3.95e-15; below 0.0015: miss 0.001084, z 3.036e+12, miss/step 0.01532
+    window D-3 0.002 to 0.003125: D_c-3 -0.00093880067 +- 3.73e-17, a -0.373719 +- 3.95e-15; above 0.005: miss -0.001548, z -3.564e+12, miss/step 0.0108
+
+solution 2, with single-grid points, error 2.8e-11 assumed: 51 points, D - 3 from 4.9844e-5 (error 2.8e-11) to 0.0575; lowest stored D - 3 4.9844e-5
+  verdict: excluded; 24 low windows, 24 with a root, 0 with a > 0, 93 predictions; a > 0 in 0 of 24; 0 windows with solved points below D_c; 93 of 93 predictions miss by more than 5 sigma
+  slope d Delta / d ln(D - 3) between neighbours: 4.98e-5: 0.108, 0.0001: 0.121, 0.000133: 0.13, 0.000205: 0.144, 0.000373: 0.166, 0.0015: 0.246, 0.00437: 0.317, 0.015: 0.403, 0.045: 0.407
+    window D-3 4.98436e-5 to 8.11801e-5: D_c-3 -2.1889978e-5 +- 4.48e-12, a -0.145916 +- 7.69e-9; above 8.50084e-5: miss -5.868e-6, z -7.262e+4, miss/step 0.001102
+    window D-3 7.79689e-5 to 8.50084e-5: D_c-3 -2.5341931e-5 +- 4.49e-11, a -0.150881 +- 6.34e-8; below 4.98436e-5: miss 0.0003214, z 7.321e+4, miss/step 0.006658
+    window D-3 7.79689e-5 to 8.50084e-5: D_c-3 -2.5341931e-5 +- 4.49e-11, a -0.150881 +- 6.34e-8; above 8.89249e-5: miss -1.636e-6, z -1.26e+4, miss/step 0.0003107
+    window D-3 8.11801e-5 to 8.89249e-5: D_c-3 -2.6327686e-5 +- 4.14e-11, a -0.152253 +- 5.67e-8; below 7.79689e-5: miss 1.393e-6, z 1.26e+4, miss/step 0.0003017
+    window D-3 8.11801e-5 to 8.89249e-5: D_c-3 -2.6327686e-5 +- 4.14e-11, a -0.152253 +- 5.67e-8; above 9.409e-5: miss -2.631e-6, z -1.656e+4, miss/step 0.0003939
+    window D-3 8.50084e-5 to 9.409e-5: D_c-3 -2.7501204e-5 +- 3.51e-11, a -0.15383 +- 4.62e-8; below 8.11801e-5: miss 1.933e-6, z 1.656e+4, miss/step 0.0003628
+    window D-3 8.50084e-5 to 9.409e-5: D_c-3 -2.7501204e-5 +- 3.51e-11, a -0.15383 +- 4.62e-8; above 0.0001: miss -3.714e-6, z -2.442e+4, miss/step 0.0005084
+    window D-3 8.89249e-5 to 0.0001: D_c-3 -2.8879109e-5 +- 2.69e-11, a -0.155612 +- 3.4e-8; below 8.50084e-5: miss 2.382e-6, z 2.442e+4, miss/step 0.0004526
+    window D-3 8.89249e-5 to 0.0001: D_c-3 -2.8879109e-5 +- 2.69e-11, a -0.155612 +- 3.4e-8; above 0.0001024706: miss -9.738e-7, z -1.561e+4, miss/step 0.0003294
+    window D-3 9.409e-5 to 0.0001024706: D_c-3 -3.0168171e-5 +- 6.63e-11, a -0.157206 +- 8.13e-8; below 8.89249e-5: miss 3.108e-6, z 1.562e+4, miss/step 0.0004654
+    window D-3 9.409e-5 to 0.0001024706: D_c-3 -3.0168171e-5 +- 6.63e-11, a -0.157206 +- 8.13e-8; above 0.00010655972: miss -1.011e-6, z -7038.0, miss/step 0.0002117
+    window D-3 0.0001 to 0.00010655972: D_c-3 -3.1324941e-5 +- 1.04e-10, a -0.15859 +- 1.23e-7; below 9.409e-5: miss 2.119e-6, z 7039.0, miss/step 0.0002901
+    window D-3 0.0001 to 0.00010655972: D_c-3 -3.1324941e-5 +- 1.04e-10, a -0.15859 +- 1.23e-7; above 0.00011284338: miss -2.356e-6, z -8980.0, miss/step 0.0003332
+    window D-3 0.0001024706 to 0.00011284338: D_c-3 -3.2572605e-5 +- 4.57e-11, a -0.160046 +- 5.22e-8; below 0.0001: miss 6.63e-7, z 8978.0, miss/step 0.0002243
+    window D-3 0.0001024706 to 0.00011284338: D_c-3 -3.2572605e-5 +- 4.57e-11, a -0.160046 +- 5.22e-8; above 0.00011930705: miss -3.316e-6, z -2.254e+4, miss/step 0.0004761
+    window D-3 0.00010655972 to 0.00011930705: D_c-3 -3.4169314e-5 +- 3.31e-11, a -0.161843 +- 3.65e-8; below 0.0001024706: miss 1.995e-6, z 2.254e+4, miss/step 0.0004178
+    window D-3 0.00010655972 to 0.00011930705: D_c-3 -3.4169314e-5 +- 3.31e-11, a -0.161843 +- 3.65e-8; above 0.00012595071: miss -3.591e-6, z -2.995e+4, miss/step 0.0005233
+    window D-3 0.00011284338 to 0.00012595071: D_c-3 -3.6073114e-5 +- 3.65e-11, a -0.163895 +- 3.86e-8; below 0.00010655972: miss 3.919e-6, z 2.995e+4, miss/step 0.0005543
+    window D-3 0.00011284338 to 0.00012595071: D_c-3 -3.6073114e-5 +- 3.65e-11, a -0.163895 +- 3.86e-8; above 0.00013277438: miss -3.355e-6, z -2.795e+4, miss/step 0.000496
+    window D-3 0.00011930705 to 0.00013277438: D_c-3 -3.8030083e-5 +- 4.02e-11, a -0.165916 +- 4.07e-8; below 0.00011284338: miss 3.654e-6, z 2.796e+4, miss/step 0.0005247
+    window D-3 0.00011930705 to 0.00013277438: D_c-3 -3.8030083e-5 +- 4.02e-11, a -0.165916 +- 4.07e-8; above 0.0001421526: miss -5.479e-6, z -3.335e+4, miss/step 0.0006174
+    window D-3 0.00012595071 to 0.0001421526: D_c-3 -4.0308204e-5 +- 3.35e-11, a -0.168175 +- 3.23e-8; below 0.00011930705: miss 3.861e-6, z 3.335e+4, miss/step 0.0005627
+    window D-3 0.00012595071 to 0.0001421526: D_c-3 -4.0308204e-5 +- 3.35e-11, a -0.168175 +- 3.23e-8; above 0.00015185082: miss -6.409e-6, z -4.697e+4, miss/step 0.0007353
+    window D-3 0.00013277438 to 0.00015185082: D_c-3 -4.2910888e-5 +- 2.8e-11, a -0.170638 +- 2.58e-8; below 0.00012595071: miss 4.639e-6, z 4.696e+4, miss/step 0.0006859
+    window D-3 0.00013277438 to 0.00015185082: D_c-3 -4.2910888e-5 +- 2.8e-11, a -0.170638 +- 2.58e-8; above 0.0001644236: miss -9.854e-6, z -6.54e+4, miss/step 0.0009223
+    window D-3 0.0001421526 to 0.0001644236: D_c-3 -4.6137359e-5 +- 2.54e-11, a -0.173538 +- 2.22e-8; below 0.00013277438: miss 7.838e-6, z 6.539e+4, miss/step 0.0008833
+    window D-3 0.0001421526 to 0.0001644236: D_c-3 -4.6137359e-5 +- 2.54e-11, a -0.173538 +- 2.22e-8; above 0.00017484182: miss -7.356e-6, z -7.036e+4, miss/step 0.000877
+    window D-3 0.00015185082 to 0.00017484182: D_c-3 -4.9539149e-5 +- 2.88e-11, a -0.17643 +- 2.4e-8; below 0.0001421526: miss 8.197e-6, z 7.037e+4, miss/step 0.0009405
+    window D-3 0.00015185082 to 0.00017484182: D_c-3 -4.9539149e-5 +- 2.88e-11, a -0.17643 +- 2.4e-8; above 0.00019106915: miss -1.293e-5, z -7.764e+4, miss/step 0.001049
+    window D-3 0.0001644236 to 0.00019106915: D_c-3 -5.3653475e-5 +- 2.76e-11, a -0.179743 +- 2.14e-8; below 0.00015185082: miss 1.094e-5, z 7.763e+4, miss/step 0.001024
+    window D-3 0.0001644236 to 0.00019106915: D_c-3 -5.3653475e-5 +- 2.76e-11, a -0.179743 +- 2.14e-8; above 0.00020514193: miss -1.094e-5, z -9.282e+4, miss/step 0.001088
+    window D-3 0.00017484182 to 0.00020514193: D_c-3 -5.7987469e-5 +- 2.51e-11, a -0.183038 +- 1.86e-8; below 0.0001644236: miss 8.933e-6, z 9.28e+4, miss/step 0.001065
+    window D-3 0.00017484182 to 0.00020514193: D_c-3 -5.7987469e-5 +- 2.51e-11, a -0.183038 +- 1.86e-8; above 0.00022568382: miss -1.823e-5, z -1.171e+5, miss/step 0.001323
+    window D-3 0.00019106915 to 0.00022568382: D_c-3 -6.348709e-5 +- 2.51e-11, a -0.186971 +- 1.73e-8; below 0.00017484182: miss 1.636e-5, z 1.171e+5, miss/step 0.001326
+    window D-3 0.00019106915 to 0.00022568382: D_c-3 -6.348709e-5 +- 2.51e-11, a -0.186971 +- 1.73e-8; above 0.0002472057: miss -2.034e-5, z -1.485e+5, miss/step 0.001513
+    window D-3 0.00020514193 to 0.0002472057: D_c-3 -6.962862e-5 +- 2.09e-11, a -0.191092 +- 1.35e-8; below 0.00019106915: miss 1.424e-5, z 1.484e+5, miss/step 0.001415
+    window D-3 0.00020514193 to 0.0002472057: D_c-3 -6.962862e-5 +- 2.09e-11, a -0.191092 +- 1.35e-8; above 0.00027300215: miss -2.594e-5, z -1.939e+5, miss/step 0.001731
+    window D-3 0.00022568382 to 0.00027300215: D_c-3 -7.7209007e-5 +- 2.17e-11, a -0.195828 +- 1.3e-8; below 0.00020514193: miss 2.456e-5, z 1.939e+5, miss/step 0.001783
+    window D-3 0.00022568382 to 0.00027300215: D_c-3 -7.7209007e-5 +- 2.17e-11, a -0.195828 +- 1.3e-8; above 0.00030007859: miss -2.604e-5, z -2.113e+5, miss/step 0.001782
+    window D-3 0.0002472057 to 0.00030007859: D_c-3 -8.567406e-5 +- 2.25e-11, a -0.200748 +- 1.26e-8; below 0.00022568382: miss 2.473e-5, z 2.112e+5, miss/step 0.00184
+    window D-3 0.0002472057 to 0.00030007859: D_c-3 -8.567406e-5 +- 2.25e-11, a -0.200748 +- 1.26e-8; above 0.00034680781: miss -6.07e-5, z -3.054e+5, miss/step 0.002637
+    window D-3 0.00027300215 to 0.00034680781: D_c-3 -9.7026266e-5 +- 1.71e-11, a -0.206876 +- 8.72e-9; below 0.0002472057: miss 3.388e-5, z 3.051e+5, miss/step 0.002261
+    window D-3 0.00027300215 to 0.00034680781: D_c-3 -9.7026266e-5 +- 1.71e-11, a -0.206876 +- 8.72e-9; above 0.0003733697: miss -2.717e-5, z -3.387e+5, miss/step 0.002254
+    window D-3 0.00030007859 to 0.0003733697: D_c-3 -0.0001089595 +- 2.39e-11, a -0.212759 +- 1.15e-8; below 0.00027300215: miss 3.823e-5, z 3.39e+5, miss/step 0.002617
+    window D-3 0.00030007859 to 0.0003733697: D_c-3 -0.0001089595 +- 2.39e-11, a -0.212759 +- 1.15e-8; above 0.00040091158: miss -1.666e-5, z -1.749e+5, miss/step 0.001408
+    window D-3 0.00034680781 to 0.00040091158: D_c-3 -0.00012138001 +- 5.19e-11, a -0.218396 +- 2.3e-8; below 0.00030007859: miss 5.113e-5, z 1.752e+5, miss/step 0.002222
+    window D-3 0.00034680781 to 0.00040091158: D_c-3 -0.00012138001 +- 5.19e-11, a -0.218396 +- 2.3e-8; above 0.00050278091: miss -0.0001453, z -2.58e+5, miss/step 0.00372
+
+solution 3, graded points: 16 points, D - 3 from 0.0017 (error 6.1e-8) to 0.05; lowest stored D - 3 0.0017
+  verdict: excluded; 9 low windows, 9 with a root, 0 with a > 0, 33 predictions; a > 0 in 0 of 9; 0 windows with solved points below D_c; 33 of 33 predictions miss by more than 5 sigma
+  slope d Delta / d ln(D - 3) between neighbours: 0.0017: 0.184, 0.0021: 0.202, 0.0026: 0.219, 0.0032: 0.236, 0.004: 0.251, 0.005: 0.263, 0.0065: 0.269, 0.008: 0.269, 0.01: 0.265, 0.0121: 0.26, 0.0145: 0.248, 0.02: 0.223, 0.028: 0.187, 0.037: 0.15, 0.0433: 0.117
+    window D-3 0.0017 to 0.0026: D_c-3 -0.0015239385 +- 4.63e-8, a -0.333069 +- 3.99e-6; above 0.0032: miss -0.0002246, z -3341.0, miss/step 0.004941
+    window D-3 0.0021 to 0.0032: D_c-3 -0.0016841721 +- 9.83e-10, a -0.346883 +- 7.71e-8; below 0.0017: miss 0.000202, z 3307.0, miss/step 0.005184
+    window D-3 0.0021 to 0.0032: D_c-3 -0.0016841721 +- 9.83e-10, a -0.346883 +- 7.71e-8; above 0.004: miss -6.589e-5, z -3.281e+4, miss/step 0.001251
+    window D-3 0.0026 to 0.004: D_c-3 -0.001728021 +- 5.05e-10, a -0.350211 +- 3.47e-8; below 0.0021: miss 5.555e-5, z 3.278e+4, miss/step 0.001291
+    window D-3 0.0026 to 0.004: D_c-3 -0.001728021 +- 5.05e-10, a -0.350211 +- 3.47e-8; above 0.005: miss 0.00025, z 2.467e+5, miss/step 0.004456
+    window D-3 0.0032 to 0.005: D_c-3 -0.0015687724 +- 1.8e-10, a -0.339703 +- 1.01e-8; below 0.0026: miss -0.0002121, z -2.478e+5, miss/step 0.004666
+    window D-3 0.0032 to 0.005: D_c-3 -0.0015687724 +- 1.8e-10, a -0.339703 +- 1.01e-8; above 0.0065: miss 0.0008366, z 2.353e+6, miss/step 0.01212
+    window D-3 0.004 to 0.0065: D_c-3 -0.0011638868 +- 1.52e-11, a -0.316932 +- 7.59e-10; below 0.0032: miss -0.000665, z -2.41e+6, miss/step 0.01262
+    window D-3 0.004 to 0.0065: D_c-3 -0.0011638868 +- 1.52e-11, a -0.316932 +- 7.59e-10; above 0.008: miss 0.0008627, z 1.985e+7, miss/step 0.01546
+    window D-3 0.005 to 0.008: D_c-3 -0.00062281963 +- 1.62e-11, a -0.291925 +- 7.02e-10; below 0.004: miss -0.001064, z -1.975e+7, miss/step 0.01897
+    window D-3 0.005 to 0.008: D_c-3 -0.00062281963 +- 1.62e-11, a -0.291925 +- 7.02e-10; above 0.01: miss 0.0009137, z 1.553e+7, miss/step 0.01523
+    window D-3 0.0065 to 0.01: D_c-3 -1.5237341e-5 +- 2.43e-11, a -0.269252 +- 8.19e-10; below 0.005: miss -0.001422, z -1.535e+7, miss/step 0.0206
+    window D-3 0.0065 to 0.01: D_c-3 -1.5237341e-5 +- 2.43e-11, a -0.269252 +- 8.19e-10; above 0.012146: miss 0.0006984, z 1.323e+7, miss/step 0.01354
+    window D-3 0.008 to 0.012146: D_c-3 0.00058333043 +- 2.52e-11, a -0.251222 +- 6.92e-10; below 0.0065: miss -0.0009759, z -1.319e+7, miss/step 0.01749
+    window D-3 0.008 to 0.012146: D_c-3 0.00058333043 +- 2.52e-11, a -0.251222 +- 6.92e-10; above 0.0145: miss 0.0005733, z 8.375e+6, miss/step 0.01247
+    window D-3 0.01 to 0.0145: D_c-3 0.0012659074 +- 6.5e-11, a -0.234755 +- 1.52e-9; below 0.008: miss -0.001069, z -8.213e+6, miss/step 0.01782
+    window D-3 0.01 to 0.0145: D_c-3 0.0012659074 +- 6.5e-11, a -0.234755 +- 1.52e-9; above 0.02: miss 0.00194, z 8.036e+6, miss/step 0.02435
+
+solution 3, with single-grid points, error 6.1e-8 assumed: 17 points, D - 3 from 0.0017 (error 6.1e-8) to 0.05; lowest stored D - 3 0.0017
+  verdict: excluded; 10 low windows, 10 with a root, 0 with a > 0, 37 predictions; a > 0 in 0 of 10; 0 windows with solved points below D_c; 37 of 37 predictions miss by more than 5 sigma
+  slope d Delta / d ln(D - 3) between neighbours: 0.0017: 0.18, 0.0021: 0.202, 0.0032: 0.236, 0.005: 0.263, 0.008: 0.269, 0.0121: 0.26, 0.02: 0.223, 0.037: 0.15
+    window D-3 0.0017 to 0.0021: D_c-3 -0.0014304551 +- 3.85e-7, a -0.323954 +- 3.74e-5; above 0.0026: miss -0.0001397, z -247.6, miss/step 0.003245
+    window D-3 0.0019 to 0.0026: D_c-3 -0.0015580036 +- 1.31e-7, a -0.336006 +- 1.13e-5; below 0.0017: miss 4.451e-5, z 246.8, miss/step 0.002218
+    window D-3 0.0019 to 0.0026: D_c-3 -0.0015580036 +- 1.31e-7, a -0.336006 +- 1.13e-5; above 0.0032: miss -0.0001755, z -935.0, miss/step 0.003861
+    window D-3 0.0021 to 0.0032: D_c-3 -0.0016841721 +- 9.83e-10, a -0.346883 +- 7.71e-8; below 0.0019: miss 5.669e-5, z 929.0, miss/step 0.003001
+    window D-3 0.0021 to 0.0032: D_c-3 -0.0016841721 +- 9.83e-10, a -0.346883 +- 7.71e-8; above 0.004: miss -6.589e-5, z -3.281e+4, miss/step 0.001251
+    window D-3 0.0026 to 0.004: D_c-3 -0.001728021 +- 5.05e-10, a -0.350211 +- 3.47e-8; below 0.0021: miss 5.555e-5, z 3.278e+4, miss/step 0.001291
+    window D-3 0.0026 to 0.004: D_c-3 -0.001728021 +- 5.05e-10, a -0.350211 +- 3.47e-8; above 0.005: miss 0.00025, z 2.467e+5, miss/step 0.004456
+    window D-3 0.0032 to 0.005: D_c-3 -0.0015687724 +- 1.8e-10, a -0.339703 +- 1.01e-8; below 0.0026: miss -0.0002121, z -2.478e+5, miss/step 0.004666
+    window D-3 0.0032 to 0.005: D_c-3 -0.0015687724 +- 1.8e-10, a -0.339703 +- 1.01e-8; above 0.0065: miss 0.0008366, z 2.353e+6, miss/step 0.01212
+    window D-3 0.004 to 0.0065: D_c-3 -0.0011638868 +- 1.52e-11, a -0.316932 +- 7.59e-10; below 0.0032: miss -0.000665, z -2.41e+6, miss/step 0.01262
+    window D-3 0.004 to 0.0065: D_c-3 -0.0011638868 +- 1.52e-11, a -0.316932 +- 7.59e-10; above 0.008: miss 0.0008627, z 1.985e+7, miss/step 0.01546
+    window D-3 0.005 to 0.008: D_c-3 -0.00062281963 +- 1.62e-11, a -0.291925 +- 7.02e-10; below 0.004: miss -0.001064, z -1.975e+7, miss/step 0.01897
+    window D-3 0.005 to 0.008: D_c-3 -0.00062281963 +- 1.62e-11, a -0.291925 +- 7.02e-10; above 0.01: miss 0.0009137, z 1.553e+7, miss/step 0.01523
+    window D-3 0.0065 to 0.01: D_c-3 -1.5237341e-5 +- 2.43e-11, a -0.269252 +- 8.19e-10; below 0.005: miss -0.001422, z -1.535e+7, miss/step 0.0206
+    window D-3 0.0065 to 0.01: D_c-3 -1.5237341e-5 +- 2.43e-11, a -0.269252 +- 8.19e-10; above 0.012146: miss 0.0006984, z 1.323e+7, miss/step 0.01354
+    window D-3 0.008 to 0.012146: D_c-3 0.00058333043 +- 2.52e-11, a -0.251222 +- 6.92e-10; below 0.0065: miss -0.0009759, z -1.319e+7, miss/step 0.01749
+    window D-3 0.008 to 0.012146: D_c-3 0.00058333043 +- 2.52e-11, a -0.251222 +- 6.92e-10; above 0.0145: miss 0.0005733, z 8.375e+6, miss/step 0.01247
+    window D-3 0.01 to 0.0145: D_c-3 0.0012659074 +- 6.5e-11, a -0.234755 +- 1.52e-9; below 0.008: miss -0.001069, z -8.213e+6, miss/step 0.01782
+    window D-3 0.01 to 0.0145: D_c-3 0.0012659074 +- 6.5e-11, a -0.234755 +- 1.52e-9; above 0.02: miss 0.00194, z 8.036e+6, miss/step 0.02435
+
+2847 rows in ~/Source/out-rvlaw/rt_linger.csv
