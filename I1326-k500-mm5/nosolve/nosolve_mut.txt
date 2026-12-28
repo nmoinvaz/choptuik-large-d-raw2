@@ -1,0 +1,14 @@
+solved 100: omega 15.415304206 A 21.163809032; one solution up: omega +0.06906 A +0.10150; pass: both within 0.2 of that
+solution 100 from [50, 55, 60]: M 89 J 799 a 0.002223  start omega 15.414244 A 21.163662
+  near (50, 55, 60) (reach 3.35 spans): off -0.239 -0.060 steps; omega -1.65e-02 (rel -1.07e-03)  A -6.06e-03  center harmonics: largest difference 1.29e-03 of A, at harmonic 1; 1:1.3e-03 3:1.4e-03 5:1.8e-03 11:3.3e-03 23:1.0e-02
+solution 100 from [50, 55, 60, 65, 70]: M 89 J 799 a 0.002221  start omega 15.416909 A 21.164169
+  near (50, 55, 60, 65, 70) (reach 1.26 spans): off -0.200 +0.011 steps; omega -1.38e-02 (rel -8.95e-04)  A +1.15e-03  center harmonics: largest difference 9.45e-04 of A, at harmonic 1; 1:9.4e-04 3:1.0e-03 5:1.1e-03 11:1.3e-03 23:1.7e-03
+solution 100 from [55, 60, 65, 70]: M 89 J 799 a 0.002222  start omega 15.415751 A 21.163562
+  near (55, 60, 65, 70) (reach 1.72 spans): off -0.217 -0.003 steps; omega -1.50e-02 (rel -9.70e-04)  A -3.14e-04  center harmonics: largest difference 1.01e-03 of A, at harmonic 1; 1:1.0e-03 3:1.1e-03 5:1.1e-03 11:1.3e-03 23:2.0e-03
+solution 100 from [50, 60, 70, 80]: M 89 J 799 a 0.002221  start omega 15.415804 A 21.163811
+  near (50, 60, 70, 80) (reach 0.56 spans): off -0.216 -0.001 steps; omega -1.49e-02 (rel -9.67e-04)  A -7.38e-05  center harmonics: largest difference 1.00e-03 of A, at harmonic 1; 1:1.0e-03 3:1.0e-03 5:1.1e-03 11:1.3e-03 23:1.7e-03
+solution 100 from [60, 65, 70, 75, 80]: M 89 J 798 a 0.002223  start omega 15.411462 A 21.159847
+  near (60, 65, 70, 75, 80) (reach 0.88 spans): off -0.279 -0.048 steps; omega -1.93e-02 (rel -1.25e-03)  A -4.89e-03  center harmonics: largest difference 1.23e-03 of A, at harmonic 1; 1:1.2e-03 3:1.2e-03 5:1.1e-03 11:1.1e-03 23:9.4e-04
+solution 100 from [65, 70, 75, 80]: M 89 J 799 a 0.002222  start omega 15.414094 A 21.162285
+  near (65, 70, 75, 80) (reach 1.20 spans): off -0.241 -0.018 steps; omega -1.66e-02 (rel -1.08e-03)  A -1.80e-03  center harmonics: largest difference 1.09e-03 of A, at harmonic 1; 1:1.1e-03 3:1.1e-03 5:1.1e-03 11:1.1e-03 23:1.2e-03
+worst 0.279 steps

@@ -1,0 +1,68 @@
+== dd check, fixed 8,4 plain 18:10:36
+ref (od): exit 0, 7 steps, 23.86 s each; solved to |R| 3.93e-68
+test (fixed): exit 0, 7 steps, 19.59 s each; solved to |R| 3.93e-68
+blown up: fixed point of 8 fraction and 4 integer words
+blown up: overflow
+blown up: no convergence, nothing written
+blown up: exit 1, nothing written
+D 16 M 33 J 170: omega differs by 3.8e-80, the coefficients by 4.4e-80 of their power's largest; limit 1e-12
+PASS
+== exit 0
+== dd check, fixed 8,4 product 18:18:29
+ref (od): exit 0, 7 steps, 24.63 s each; solved to |R| 3.93e-68
+test (fixed): exit 0, 7 steps, 18.83 s each; solved to |R| 3.07e-24
+blown up: fixed point of 8 fraction and 4 integer words
+blown up: overflow
+blown up: no convergence, nothing written
+blown up: exit 1, nothing written
+D 16 M 33 J 170: omega differs by 8.9e-07, the coefficients by 8.6e-05 of their power's largest; limit 1e-12
+FAIL
+== exit 1
+== dd check, fixed 8,4 elimination 18:23:35
+ref (od): exit 0, 7 steps, 23.56 s each; solved to |R| 3.93e-68
+test (fixed): exit 1, 15 steps, 18.98 s each; no convergence, nothing written
+FAIL
+== exit 1
+== dd check, fixed 12,3 plain 18:31:07
+ref (od): exit 0, 7 steps, 24.13 s each; solved to |R| 3.93e-68
+test (fixed): exit 0, 7 steps, 33.83 s each; solved to |R| 3.93e-68
+blown up: fixed point of 12 fraction and 3 integer words
+blown up: overflow
+blown up: no convergence, nothing written
+blown up: exit 1, nothing written
+D 16 M 33 J 170: omega differs by 3.8e-80, the coefficients by 4.4e-80 of their power's largest; limit 1e-12
+PASS
+== exit 0
+== f64 check (dd) plain 18:37:55
+f64=0: exit 0, 0 float64 and 7 double-double steps, 2.1 s; solved to |R| 1.15e-21
+f64=1: exit 0, 6 float64 and 1 double-double steps, 1.4 s; solved to |R| 1.21e-21
+D 16 M 33 J 170: omega differs by 1.3e-25, the coefficients by 7.8e-16 of their power's largest; limit 1e-12; time -33 %
+PASS
+== exit 0
+== f64 check (dd) accept 18:38:00
+f64=0: exit 0, 0 float64 and 6 double-double steps, 1.8 s; solved to |R| 3.77e-22
+f64=1: exit 0, 6 float64 and 0 double-double steps, 1.2 s; solved to |R| 4.14e-18
+D 16 M 33 J 170: omega differs by 7.1e-23, the coefficients by 7.8e-16 of their power's largest; limit 1e-12; time -33 %
+FAIL
+== exit 1
+== f64 check (dd) product 18:38:03
+f64=0: exit 0, 0 float64 and 7 double-double steps, 2.1 s; solved to |R| 1.15e-21
+f64=1: exit 1, 10 float64 and 10 double-double steps, 8.2 s; no convergence, nothing written
+FAIL
+== exit 1
+== D 16 at 6,4 from s3_16.txt 18:38:13
+fixed point of 6 fraction and 4 integer words
+it 0  |R| 1.50e-27  step 3.32e-28  center 2.80e-35  d omega 2.85e-35  1 eliminations over 57 decades, 12.6 s  A 3.849317108198743  omega 2.225434718913107  fields to 6.7e+06
+solved to |R| 3.97e-61
+== exit 0
+== D 16 at 8,4 from fin_6,4.txt 18:38:27
+fixed point of 8 fraction and 4 integer words
+it 0  |R| 3.97e-61  step 7.84e-62  center 3.33e-70  d omega 9.70e-70  1 eliminations over 57 decades, 19.1 s  A 3.849317108198743  omega 2.225434718913107  fields to 6.7e+06
+solved to |R| 2.62e-129
+== exit 0
+== D 16 at 12,3 from fin_6,4.txt 18:38:47
+fixed point of 12 fraction and 3 integer words
+it 0  |R| 3.97e-61  step 7.84e-62  center 3.33e-70  d omega 9.70e-70  2 eliminations over 75 decades, 32.7 s  A 3.849317108198743  omega 2.225434718913107  fields to 6.7e+06
+solved to |R| 2.62e-129
+== exit 0
+== all done

@@ -1,0 +1,4 @@
+plain: exit 0 ; 1 rows, failing: none
+--mutate=number: exit 1 ; 1 rows, failing: 100:number
+--mutate=M: exit 1 ; 1 rows, failing: 100:M
+--mutate=J: exit 1 ; 1 rows, failing: 100:J
