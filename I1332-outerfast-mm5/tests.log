@@ -1,0 +1,28 @@
+   Compiling outerfast v0.1.0 (~/Worktrees/choptuik-large-d/of109/solver/cauchy/outer_fast)
+    Finished `release` profile [optimized] target(s) in 5.69s
+     Running unittests src/lib.rs (target/release/build/outerfast/67f4ea117ce7f0b0/out/outerfast-67f4ea117ce7f0b0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/outerfast/ef683551242930d0/out/outerfast-ef683551242930d0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/basic.rs (target/release/build/outerfast/ed7db14f6c9fbeff/out/basic-ed7db14f6c9fbeff)
+
+running 2 tests
+test numbers_round_trip_through_text ... ok
+test solve_matches_the_planted_solution ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests outerfast
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
