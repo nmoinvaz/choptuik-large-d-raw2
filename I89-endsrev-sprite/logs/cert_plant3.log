@@ -1,0 +1,38 @@
+== plant 140:65:1e-4
+piece [0.0057803, 0.0060568]: ok True, nc 1.6348850, m 1.6348850, e m^2 0.0161890
+piece [0.0060568, 0.0063333]: ok True, nc 1.6360529, m 1.6360529, e m^2 0.0169522
+piece [0.0063333, 0.0066098]: ok True, nc 1.6371839, m 1.6371839, e m^2 0.0177167
+piece [0.0066098, 0.0068863]: ok True, nc 1.6382810, m 1.6382810, e m^2 0.0184825
+piece [0.0068863, 0.0071628]: ok True, nc 1.6393427, m 1.6393427, e m^2 0.0192495
+piece [0.0071628, 0.0074392]: ok True, nc 1.6403700, m 1.6403700, e m^2 0.0200176
+piece [0.0074392, 0.0077157]: ok True, nc 1.6413644, m 1.6413644, e m^2 0.0207868
+piece [0.0077157, 0.0079922]: ok True, nc 1.6423269, m 1.6423269, e m^2 0.0215569
+piece [0.0079922, 0.0082687]: ok True, nc 1.6433295, m 1.6433295, e m^2 0.0223299
+piece [0.0082687, 0.0085452]: does not close (the contraction or the rows do not close)
+piece [0.0085452, 0.0088217]: does not close (the contraction or the rows do not close)
+piece [0.0088217, 0.0090981]: does not close (the contraction or the rows do not close)
+piece [0.0090981, 0.0093746]: does not close (the contraction or the rows do not close)
+piece [0.0093746, 0.0096511]: does not close (the contraction or the rows do not close)
+piece [0.0096511, 0.0099276]: does not close (the contraction or the rows do not close)
+piece [0.0099276, 0.0102041]: does not close (the contraction or the rows do not close)
+FAIL e = 1/98: no piece closes there
+exit 1
+== plant 5:73:1e-4
+piece [0.0057803, 0.0060568]: ok True, nc 1.5266375, m 1.5266375, e m^2 0.0141162
+piece [0.0060568, 0.0063333]: ok True, nc 1.5255955, m 1.5255955, e m^2 0.0147404
+piece [0.0063333, 0.0066098]: ok True, nc 1.5245637, m 1.5245637, e m^2 0.0153631
+piece [0.0066098, 0.0068863]: ok True, nc 1.5235435, m 1.5235435, e m^2 0.0159843
+piece [0.0068863, 0.0071628]: ok True, nc 1.5225321, m 1.5225321, e m^2 0.0166040
+piece [0.0071628, 0.0074392]: ok True, nc 1.5215293, m 1.5215293, e m^2 0.0172222
+piece [0.0074392, 0.0077157]: ok True, nc 1.5205350, m 1.5205350, e m^2 0.0178390
+piece [0.0077157, 0.0079922]: ok True, nc 1.5195490, m 1.5195490, e m^2 0.0184543
+piece [0.0079922, 0.0082687]: ok True, nc 1.5186351, m 1.5186351, e m^2 0.0190697
+piece [0.0082687, 0.0085452]: ok True, nc 1.5177930, m 1.5177930, e m^2 0.0196855
+piece [0.0085452, 0.0088217]: ok True, nc 1.5169585, m 1.5169585, e m^2 0.0203001
+piece [0.0088217, 0.0090981]: ok True, nc 1.5161317, m 1.5161317, e m^2 0.0209135
+piece [0.0090981, 0.0093746]: ok True, nc 1.5153123, m 1.5153123, e m^2 0.0215258
+piece [0.0093746, 0.0096511]: ok True, nc 1.5145004, m 1.5145004, e m^2 0.0221369
+piece [0.0096511, 0.0099276]: ok True, nc 1.5136987, m 1.5136987, e m^2 0.0227469
+piece [0.0099276, 0.0102041]: ok True, nc 1.5129052, m 1.5129052, e m^2 0.0233559
+ok   e = 1/98 (D 100.00): plain e |c|_1^2 0.0229621 (|c|_1 1.5000953, max c 1.20743) <= certified e m^2 0.0233559 on [0.009928, 0.010204] (nc 1.5129052); ratio 1.0172
+exit 0

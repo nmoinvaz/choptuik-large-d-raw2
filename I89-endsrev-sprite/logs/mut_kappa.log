@@ -1,0 +1,15 @@
+ok   c90_73r against itself in the star norm: 0.0e+00
+ok   c90_73 against c90_73r, star norm of D 100: 4.6365e-13 (block 4.636e-13, rest 4.089e-18); the note says 4.636e-13
+FAIL kappa new M 29 -> old M 33 1.00000 (1.6008)
+ok   kappa new M 33 -> old M 33 1.000000 (1)
+ok   S_B^2 550.0664 (550.066), S_tot^2 1364.9130 (1364.913): an own sum by zeta functions
+ok   box 5 unique in 4.14309e-12 (the note: 4.1431e-12)
+ok   D 100 unique in 7.60741e-14 (the note: 7.6074e-14); C(r) 3.10945e+12, C(r') 3.10946e+12
+ok   box 5 polynomial at e = 1/173 (D 175): Delta 1.70229619560619, the record 1.702296195606 +- 4.68e-13
+ok   box 5 polynomial at e = 1/198 (D 200): Delta 1.6950887524622, the record 1.695088752462 +- 4.72e-13
+ok   the two ends of box 5's polynomial differ (omega), so a reversed [-1, 1] would be seen
+ok   |F(x)|_1 of c90_73r (D 100 proof's center) in my solver at rho 41/1024: 5.99e-13 (phase 3.6e-25); the limit 5e-12
+ok   |F(x)|_1 of box 5 polynomial at 1/173 in my solver at rho 41/1024: 4.84e-13 (phase 0.0e+00); the limit 5e-12
+ok   the same center with omega 1e-7 away: |F| 2.02e-06 (a wrong omega is seen)
+ok   the same center at e = 1/100 in place of 1/98: |F| 8.73e-03 (a wrong e is seen)
+exit 1
