@@ -1,0 +1,52 @@
+== 22:03 mode_field.py spectrum ~/Source/out-modes15/n15_m57b.txt --J=150 --M=55 --top=1.0716 --line=0.003 --procs=4 --out=~/Source/out-modes15/s15q/state2 --start=~/Source/out-modes15/chain_forecast_15.csv
+state ~/Source/out-modes15/n15_m57b.txt (de78402096e5bccf), block (150, 55), order 16912, omega 7.177616756825193
+  near L 8.834 +0.117i, 6 s: 8.832938 -0.115214i, 8.832938 +0.115214i
+  near L 8.319 +0.946i, 6 s: 8.318448 +0.948133i
+  near L 7.803 +2.002i, 7 s: 7.802144 +2.003851i
+  near L 7.285 +3.050i, 7 s: 7.284001 +3.052277i
+  near L 6.764 +4.089i, 7 s: 6.763996 +4.093823i
+  near L 6.243 +5.122i, 8 s: 6.242121 +5.128985i
+  near L 5.720 +6.153i, 6 s: 5.718408 +6.158350i
+  near L 5.193 +7.174i, 5 s: 5.189895 +7.177617i, 5.195839 +7.177617i
+  near L 4.665 +6.154i, 6 s: 4.665764 +6.152445i
+  near L 4.142 +5.138i, 6 s: 4.138058 +5.135021i
+  near L 3.609 +4.118i, 8 s: 3.611062 +4.118984i
+  near L 3.088 +3.103i, 8 s: 3.087530 +3.102266i
+  near L 2.573 +2.087i, 6 s: 2.571572 +2.086697i
+  near L 2.026 +1.056i, 5 s: 2.025813 +1.055631i
+30 roots near the rates of ~/Source/out-modes15/chain_forecast_15.csv
+30 with Re > 0.003 and |Im| <= 1.0716 omega; 0 near the top side
+  lam +6.832938095071 -0.115214451707i  L +8.832938095071  step 1.1e-13  scalings 9.1e-14  from start 1.1e-13
+  lam +6.832938095071 +0.115214451707i  L +8.832938095071  step 2.1e-13  scalings 1.8e-13  from start 2.1e-13
+  lam +6.318447601308 +0.948133226024i  L +8.318447601308  step 8.1e-13  scalings 3.3e-12  from start 8.1e-13
+  lam +6.318447601310 -0.948133226022i  L +8.318447601310  step 3.0e-12  scalings 2.3e-12  from start 3.0e-12
+  lam +5.802143870880 +2.003850973831i  L +7.802143870880  step 4.6e-12  scalings 1.1e-11  from start 4.6e-12
+  lam +5.802143870858 -2.003850973839i  L +7.802143870858  step 2.4e-12  scalings 1.5e-11  from start 2.2e-11
+  lam +5.284000854533 +3.052277008974i  L +7.284000854533  step 7.9e-11  scalings 1.8e-10  from start 1.1e-10
+  lam +5.284000854665 -3.052277008951i  L +7.284000854665  step 1.2e-10  scalings 6.6e-11  from start 9.2e-11
+  lam +4.763995707384 +4.093823065226i  L +6.763995707384  step 2.4e-10  scalings 2.2e-10  from start 7.4e-10
+  lam +4.763995708325 -4.093823064951i  L +6.763995708325  step 3.2e-10  scalings 5.9e-10  from start 9.3e-10
+  lam +4.242120715345 +5.128984677570i  L +6.242120715345  step 1.0e-09  scalings 2.9e-09  from start 3.3e-09
+  lam +4.242120714254 -5.128984678874i  L +6.242120714254  step 2.5e-09  scalings 2.8e-09  from start 1.7e-09
+  lam +3.718407979535 +6.158349576438i  L +5.718407979535  step 1.1e-08  scalings 2.1e-09  from start 1.1e-08
+  lam +3.718407977342 -6.158349565351i  L +5.718407977342  step 5.3e-09  scalings 6.2e-09  from start 1.1e-08
+  lam +3.195839102288 +7.177616721353i  L +5.195839102288  step 9.9e-08  scalings 3.1e-08  from start 5.8e-08
+  lam +3.195839007704 -7.177616755724i  L +5.195839007704  step 6.4e-08  scalings 7.0e-08  from start 4.3e-08
+  lam +3.189894838107 +7.177616760125i  L +5.189894838107  step 4.5e-08  scalings 4.9e-08  from start 3.2e-08
+  lam +3.189894873776 -7.177616738468i  L +5.189894873776  step 2.6e-08  scalings 4.9e-08  from start 1.8e-08
+  lam +2.665763896962 +6.152444580551i  L +4.665763896962  step 4.2e-08  scalings 9.1e-08  from start 1.9e-08
+  lam +2.665763869796 -6.152444517065i  L +4.665763869796  step 6.9e-08  scalings 1.7e-07  from start 5.5e-08
+  lam +2.138058267701 +5.135021595629i  L +4.138058267701  step 4.7e-07  scalings 3.6e-07  from start 3.6e-07
+  lam +2.138057420804 -5.135022009066i  L +4.138057420804  step 7.5e-07  scalings 4.7e-07  from start 7.4e-07
+  lam +1.611062237462 +4.118982929597i  L +3.611062237462  step 2.0e-06  scalings 1.2e-06  from start 7.9e-07
+  lam +1.611062414589 -4.118982748815i  L +3.611062414589  step 1.9e-06  scalings 6.3e-07  from start 1.0e-06
+  lam +1.087533393307 +3.102265619492i  L +3.087533393307  step 8.6e-07  scalings 1.7e-06  from start 3.4e-06
+  lam +1.087530928358 -3.102263132517i  L +3.087530928358  step 1.3e-06  scalings 1.4e-06  from start 3.2e-06
+  lam +0.571570134990 +2.086699454726i  L +2.571570134990  step 1.4e-05  scalings 8.6e-06  from start 3.4e-06
+  lam +0.571567004107 -2.086702944594i  L +2.571567004107  step 8.2e-06  scalings 2.5e-06  from start 8.0e-06
+  lam +0.025762753104 +1.055590657119i  L +2.025762753104  step 7.7e-05  scalings 6.1e-05  from start 6.5e-05
+  lam +0.025797236083 -1.055647760436i  L +2.025797236083  step 2.9e-05  scalings 2.7e-05  from start 2.3e-05
+largest way from a start 6.5e-05, largest last step 7.7e-05; 0 left the window
+rates 0, 1, 2 missed by at most 0.0e+00, the copies at Im +-omega by 0.0e+00; 0 found twice; total 387 s
+FAIL spectrum_J150_M55
+exit 1

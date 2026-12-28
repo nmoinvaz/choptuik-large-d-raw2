@@ -1,0 +1,19 @@
+== 22:23 mode_field.py walk ~/Source/out-modes15/n15_m57.txt --J=150 --M=55 --line=0.3 --out=~/Source/out-modes15/s15q --list=~/Source/out-modes15/s15q/spectrum_J150_M55.json --pieces=96 --procs=5
+walk along Re 0.3 and 5.11636e+21, |Im| <= 7.691534, scalings 0.7 and 0.85, 96 pieces a side, 5 processes; 0 points read
+    point 1: z = 5.11636e+21+1.92288i, 4.48 s a point, 6 s in all
+    point 101: z = 1.52266e+11+7.69153i, 3.79 s a point, 83 s in all
+    point 201: z = 0.55+7.69153i, 4.14 s a point, 159 s in all
+    point 301: z = 0.3+3.72559i, 4.05 s a point, 234 s in all
+    point 401: z = 1030.76+7.69153i, 4.43 s a point, 315 s in all
+    point 501: z = 0.3+4.90736i, 3.87 s a point, 396 s in all
+    point 601: z = 0.3+0.500751i, 5.36 s a point, 519 s in all
+    point 701: z = 262.781+7.69153i, 7.43 s a point, 648 s in all
+    point 801: z = 297.831+7.69153i, 4.94 s a point, 766 s in all
+    point 901: z = 358.159+7.69153i, 4.70 s a point, 863 s in all
+segment right: 4 steps, argument -0.000000, largest step 0.000, scalings differ by at most 0.0e+00
+segment top  : 292 steps, argument -4.240515, largest step 0.462, scalings differ by at most 2.0e-06
+segment left : 183 steps, argument +92.205108, largest step 0.691, scalings differ by at most 1.0e-03
+winding 27.999999: 28 eigenvalues in the rectangle, the list holds 28
+total 911 s
+PASS walk_J150_M55_p96_line0.3
+exit 0
