@@ -1,0 +1,17 @@
+    it 0: |F| 1.7e-05  step 2.0e-05  Delta 1.64389374423700
+    it 1: |F| 5.6e-10  step 8.0e-10  Delta 1.64389374421982
+    it 2: |F| 7.7e-10  step 3.4e-10  Delta 1.64389374421426
+[    2 s] inverse of the block: 497
+[    9 s] centre 0: |F| 1.6e-14
+[    9 s] rho 0.040039 J 30 M 15: |Y| 12.894, |c| 1.5367, |cY| 13.231, |cZ| 94.317, |X| 1.93e+06; left out: c 9e-18, cZ 7e-14; defect outside the block 9.52e-04; R 9.52e-04
+[   18 s] matrices (5390, 1024)
+[   18 s] columns of the block: 0.1833 at j 30, mu 1; next to it (mu <= 63): 1188.0186 at j 31, mu 1; of these rounding 7.0e-06, cuts 1.9e-04, back 1.9e-06, the fields' errors 1.3e-05
+[   18 s] what moves by more than 20, 40, 60, 80 harmonics: 2e-02, 4e-07, 4e-12, 3e-17
+[   19 s] beyond j 31: 1.0087; beyond mu 63: 0.7142; the column of w: 4.57e-04   Z = 1188.0186
+[   20 s] |X' F''| 9.68e+08; r 1.90e+00: R + (Z - 1) r + C r^2/2 = 1.76e+09, Z + C r = 1844007494.9702
+DOES NOT CLOSE: J 30 M 15 rho 41/1024: one solution within 1.9e+00 of the centre; Delta = [+/- 3.28]
+[   27 s] the run: nk_cert.py first21.npz 30 15 --its=1: exit 1, Z 1188.0186, R 9.52e-04, C 9.68e+08, r 1.90e+00
+[   27 s] balls holding 0 that nk_cert left unmultiplied: 0 in apply_A (largest 0.0e+00), 0 in apply_B (largest 0.0e+00)
+[   27 s] A(cZ) behind the run's R differs from A(cZ) at its final (Y, w) by at most 5.9e-12
+[   27 s] FAILS: R is the residual of an earlier center
+exit 1

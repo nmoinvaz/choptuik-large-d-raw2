@@ -1,0 +1,12 @@
+[    0 s] the run: nk_cert.py C.json 56 29 --M2=95 --rho=39/1024 --Jc=90 --Mc=51 --goal=1e-14: exit 0, Z 0.5792, R 3.51e-12, C 3.34e+07, r 1.67e-11
+[    0 s] balls holding 0 that nk_cert left unmultiplied: 0 in apply_A (largest 0.0e+00), 0 in apply_B (largest 0.0e+00)
+[    0 s] A(cZ) behind the run's R differs from A(cZ) at its final (Y, w) by at most 4.8e-47
+[   45 s] difference quotient, F' e(0,1): relative difference 7.8e-02
+[   45 s] difference quotient, F' e(3,-5): relative difference 2.1e-02
+[   45 s] difference quotient, F' w: relative difference 1.1e-29
+[   45 s] difference quotient, F'' e(0,1) e(0,1): relative difference 1.9e-18
+[   45 s] difference quotient, F'' e(0,1) e(2,-3): relative difference 6.3e-19
+[   45 s] difference quotient, F'' e(1,3) w: relative difference 3.1e-02
+[   45 s] difference quotient, F'' w w: relative difference 1.1e-18
+[   45 s] FAILS: derivative F' e(0,1), derivative F' e(3,-5), derivative F'' e(1,3) w
+exit 1

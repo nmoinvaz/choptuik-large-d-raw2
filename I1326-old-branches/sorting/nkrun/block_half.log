@@ -1,0 +1,10 @@
+[    0 s] the run: nk_cert.py C.json 56 29 --M2=95 --rho=39/1024 --Jc=90 --Mc=51 --goal=1e-14: exit 0, Z 0.5792, R 3.51e-12, C 3.34e+07, r 1.67e-11
+[    0 s] balls holding 0 that nk_cert left unmultiplied: 0 in apply_A (largest 0.0e+00), 0 in apply_B (largest 0.0e+00)
+[    0 s] A(cZ) behind the run's R differs from A(cZ) at its final (Y, w) by at most 4.8e-47
+[   41 s] fields to power 150 and harmonic 160; |cZ| on this box 85.048
+[   43 s] |X' F(x0)| here 1.534e-12, the run's R 3.509e-12, ratio 0.4371
+[   43 s] the center is its own reflection, exactly: True; X' commutes with the reflection, exactly: True
+[  130 s] column of w               1 columns: largest ratio 0.2454528 at j -1, mu 0 (|(1-X'F')e| 1.24495e-07, bound 5.07204e-07); over 1: 0
+[  130 s] block                    24 columns: largest ratio 1.9989491 at j 56, mu 1 (|(1-X'F')e| 0.0886268, bound 0.0886734); over 1: 12
+[  130 s] FAILS: block
+exit 1

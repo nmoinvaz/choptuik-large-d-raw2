@@ -1,0 +1,19 @@
+[    4 s] inverse of the block: 1711
+[   38 s] centre 0: |F| 3.1e-15
+[   38 s] rho 0.038086 J 56 M 29: |Y| 12.189, |c| 1.4882, |cY| 12.343, |cZ| 85.048, |X| 3.82e+06; left out: c 5e-28, cZ 4e-24; defect outside the block 1.53e-12; R 3.51e-12
+[  172 s] matrices (10530, 2784)
+[  174 s] columns of the block: 0.0887 at j 56, mu 1; next to it (mu <= 95): 0.5792 at j 57, mu 1; of these rounding 2.6e-05, cuts 4.1e-05, back 3.2e-06, the fields' errors 2.2e-05
+[  174 s] what moves by more than 20, 40, 60, 80 harmonics: 9e-03, 4e-07, 1e-11, 3e-16
+[  178 s] beyond j 57: 0.5247; beyond mu 95: 0.3675; the column of w: 5.07e-07   Z = 0.5792
+[  178 s] |X' F''| 3.34e+07; r 1.67e-11: R + (Z - 1) r + C r^2/2 = -3.50e-12, Z + C r = 0.5798
+CLOSES: J 56 M 29 rho 39/1024: one solution within 1.7e-11 of the centre; Delta = [1.6438937451 +/- 3.26e-11]
+[  215 s] the run: nk_cert.py C.json 56 29 --M2=95 --rho=39/1024 --Jc=90 --Mc=51 --goal=1e-14: exit 0, Z 0.5792, R 3.51e-12, C 3.34e+07, r 1.67e-11
+[  215 s] balls holding 0 that nk_cert left unmultiplied: 0 in apply_A (largest 0.0e+00), 0 in apply_B (largest 0.0e+00)
+[  215 s] A(cZ) behind the run's R differs from A(cZ) at its final (Y, w) by at most 4.8e-47
+[  256 s] fields to power 150 and harmonic 160; |cZ| on this box 85.048
+[  258 s] |X' F(x0)| here 1.534e-12, the run's R 3.509e-12, ratio 0.4371
+[  258 s] the center is its own reflection, exactly: True; X' commutes with the reflection, exactly: True
+[  344 s] column of w               1 columns: largest ratio 0.2454528 at j -1, mu 0 (|(1-X'F')e| 1.24495e-07, bound 5.07204e-07); over 1: 0
+[  344 s] block                    24 columns: largest ratio 0.9994746 at j 56, mu 1 (|(1-X'F')e| 0.0886268, bound 0.0886734); over 1: 0
+[  344 s] PASSES: nothing above its bound
+exit 0

@@ -1,0 +1,11 @@
+[    0 s] the run: nk_cert.py C.json 56 29 --M2=95 --rho=39/1024 --Jc=90 --Mc=51 --goal=1e-14: exit 0, Z 0.5792, R 3.51e-12, C 3.34e+07, r 1.67e-11
+[    0 s] balls holding 0 that nk_cert left unmultiplied: 0 in apply_A (largest 0.0e+00), 0 in apply_B (largest 0.0e+00)
+[    0 s] A(cZ) behind the run's R differs from A(cZ) at its final (Y, w) by at most 4.8e-47
+[  132 s] column j 0, mu 1: 0.0233729061353 on the box, 1.09582406945e-07 on the box with 50 more powers and 60 more harmonics, relative difference 2.1e+05
+[  163 s] column j 56, mu 1: 0.0886230607368 on the box, 0.0886268336174 on the box with 50 more powers and 60 more harmonics, relative difference 4.3e-05
+[  195 s] column j 57, mu 1: 0.579134518273 on the box, 0.579138235253 on the box with 50 more powers and 60 more harmonics, relative difference 6.4e-06
+[  226 s] column j 41, mu -33: 0.190024136998 on the box, 0.190026662898 on the box with 50 more powers and 60 more harmonics, relative difference 1.3e-05
+[  257 s] column j 57, mu 97: 0.0396203774572 on the box, 0.0396208639093 on the box with 50 more powers and 60 more harmonics, relative difference 1.2e-05
+[  287 s] column j 58, mu 1: 0.442158523613 on the box, 0.442162186273 on the box with 50 more powers and 60 more harmonics, relative difference 8.3e-06
+[  287 s] FAILS: box at j 0, mu 1, box at j 56, mu 1, box at j 57, mu 1, box at j 41, mu -33, box at j 57, mu 97, box at j 58, mu 1
+exit 1
