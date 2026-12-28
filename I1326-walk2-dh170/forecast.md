@@ -82,3 +82,8 @@ Cause stated: no extrapolation. The series states of 10 at D 22 and 23 ARE in ra
 so the note's recipe can be followed: solve D 22 and D 23 at M 97 and 105 with 2x50+78, then D 20.2 from the three states 21, 22, 23 (solve10c.sh, unit w2s10c). Written 2026-12-27 22:05 UTC.
 Forecast for D 20.2 then: 3.80341 (5 points), expected miss 1e-5 (the three states give an extrapolation, not a polynomial of five points); the start's miss is the number to watch.
 The return test of 11 (back11.sh) follows in the same unit.
+
+Solution 10 at D 20.2 from the states of D 21, 22, 23 (M 105, 2x50+78): STOPPED BY ME at 2026-12-27 23:58 UTC after 85 min of its first solve (started 22:32:47), 23 factorings and no result line,
+with the cap 01:12 UTC near. D 22 and D 23 solved on the way: D 22 M 105 Delta 3.5177067551765 (series 3.517706753652, +1.5e-9), steps +2.9e-8 in M; D 23 M 105 Delta 3.3827580755688
+(series 3.382758075298, +2.7e-10), steps -4.4e-10 in M. These two are not points of the table (no step in points, no return test) and are not counted. Solution 10 below 21 is NOT solved: three
+runs (one state to D 20.2, one state to D 20.8, three states to D 20.2) did not converge. Cause not found.

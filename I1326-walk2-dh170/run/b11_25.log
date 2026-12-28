@@ -1,1 +1,47 @@
-start 2026-12-27 22:04:37
+start 2026-12-27 23:57:07
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 1: step 2.92e-04  dw -1.94e-05  damping 1  Delta 3.2795320029407  480.5 s  factors 124.4 s (LU 105.4), 7.24 GB and 0.21 of columns, 5 passes to 5e-35 in 98.5 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 2e-64 in 184 s, smallest singular value about 1e-45, residual of the whole system 5e-54, the last of 1 sweeps changed the step by 4e-18
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 2: step 6.91e-04  dw -6.19e-05  damping 1  Delta 3.2796379549636  518.1 s  factors 122.5 s (LU 103.3), 7.24 GB and 0.21 of columns, 5 passes to 2e-33 in 98.5 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 9e-63 in 200 s, smallest singular value about 3e-49, residual of the whole system 1e-51, the last of 1 sweeps changed the step by 4e-16
+  it 3: step 3.81e-07  dw +1.46e-08  damping 1  Delta 3.2796379299049  25.2 s  old factors
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 3e-09 with a shift of 144
+  it 4: step 6.68e-04  dw +6.08e-05  damping 1  Delta 3.2795338177815  501.9 s  factors 122.3 s (LU 102.9), 7.24 GB and 0.21 of columns, 5 passes to 5e-35 in 99.1 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 6e-66 in 184 s, smallest singular value about 4e-52, residual of the whole system 2e-49, the last of 1 sweeps changed the step by 1e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 5: step 3.21e-05  dw +1.38e-06  damping 1  Delta 3.2795314588359  514.8 s  factors 121.9 s (LU 102.6), 7.24 GB and 0.21 of columns, 5 passes to 3e-33 in 98.5 s, small system 260 with condition 5e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 2e-62 in 197 s, smallest singular value about 3e-52, residual of the whole system 7e-53, the last of 1 sweeps changed the step by 2e-13
+  blocks, 1/condition (bound 1e-12): 0: 4e-12, 1: 3e-08, 2: 2e-09 with a shift of 144
+  it 6: step 3.14e-06  dw -1.23e-07  damping 1  Delta 3.2795316694626  519.1 s  factors 121.8 s (LU 102.5), 7.24 GB and 0.21 of columns, 5 passes to 1e-32 in 99.6 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 1e-61 in 200 s, smallest singular value about 4e-52, residual of the whole system 6e-53, the last of 1 sweeps changed the step by 2e-13
+  it 7: step 3.88e-09  dw -2.41e-10  damping 1  Delta 3.2795316698745  25.2 s  old factors
+  it 8: step 4.08e-11  dw -3.17e-12  damping 1  Delta 3.2795316698800  25.1 s  old factors
+  it 9: step 2.04e-12  dw -9.22e-14  damping 1  Delta 3.2795316698801  25.0 s  old factors
+ok   D 25 M 113 2x56+104: from -3.3e-05 off back to 3.2795316698801, +1.0e-12 from the stored 3.2795316698791, last step 2e-12, residual 1.2e-16, floor 3.0e-58
+  the equations not solved for at the cuts leave 1.2e-16
+  the weakest direction: tangent times it is 3.2e-50, from a random right side 3e-50
+  Newton's step here 5.47e-12, dw +2.45e-13, of the right side 1.2e-16 it leaves 1.3e-71  residual of the whole system 7e-51, the last of 1 sweeps changed the step by 2e-13
+ok   the weakest direction: comes back within 2.0e-13 (residual of the whole system 2e-06, the last of 1 sweeps changed the step by 2e-13)
+ok   a smooth change: comes back within 4.1e-12 (residual of the whole system 2e-56, the last of 1 sweeps changed the step by 4e-11)
+ok   a random z: comes back within 3.8e-11 (residual of the whole system 2e-56, the last of 1 sweeps changed the step by 5e-11)
+	Command being timed: "timeout 2h nice -n 10 /home/nathan/Source/venv-1326s5/bin/python back11.py st/c11_D25_M113_N2x56+104_1.6_0.177_n1.npz --off=1e-5 --points=st/c11_points.jsonl"
+	User time (seconds): 11412.30
+	System time (seconds): 74.35
+	Percent of CPU this job got: 410%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 46:35.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12847284
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 21678730
+	Voluntary context switches: 3180699
+	Involuntary context switches: 238555
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+end 2026-12-28 00:43:43
