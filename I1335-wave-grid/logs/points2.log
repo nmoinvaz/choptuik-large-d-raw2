@@ -1,0 +1,14 @@
+== D 10 zero --beta=0.3 --spectral=1
+[    5 s]   [ok] D 10.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: -6.379e-05-9.099e-10j; 1 - cos of its eigenfunction against the exact one 1.6e-06
+[    5 s]   [ok] D 10.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: -3.049e-05+5.258e-11j; 1 - cos of its eigenfunction against the exact one 3.5e-08
+== D 10 scan tensor l=2 near -2 --beta=0.3 --spectral=1
+[    8 s] beta 0.3 Nx 18 M 12: -2.005270-0.0000i (off 4e-09); -1.902025+0.9314i (off 4e-09); -1.902025-0.9314i (off 1e-08)   [8 s]
+[   17 s] beta 0.3 Nx 20 M 12: -2.003659+0.0000i (off 4e-10); -1.882209+0.9751i (off 8e-10); -1.882208-0.9751i (off 8e-09)   [9 s]
+[   25 s] beta 0.3 Nx 22 M 12: -1.998648-0.0000i (off 4e-10); -1.890018+0.9881i (off 9e-10); -1.890036-0.9881i (off 3e-08)   [8 s]
+== D 6 zero --beta=0.3 --spectral=1
+[    6 s]   [ok] D 6.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: -3.040e-05+4.825e-12j; 1 - cos of its eigenfunction against the exact one 7.5e-05
+[    7 s]   [ok] D 6.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: -1.944e-05+4.699e-12j; 1 - cos of its eigenfunction against the exact one 2.0e-05
+== D 6 scan tensor l=2 near -2 --beta=0.3 --spectral=1
+[   11 s] beta 0.3 Nx 18 M 12: -1.999873+0.0000i (off 4e-07); -1.508522+0.3894i (off 3e-06); -1.508522-0.3894i (off 3e-06)   [11 s]
+[   23 s] beta 0.3 Nx 20 M 12: -2.038365+0.0000i (off 5e-08); -2.561756-0.0000i (off 3e-08); -1.520327+0.4129i (off 4e-07)   [11 s]
+[   34 s] beta 0.3 Nx 22 M 12: -2.004148+0.0000i (off 8e-09); -1.518006+0.4049i (off 8e-08); -1.518006-0.4049i (off 8e-08)   [12 s]

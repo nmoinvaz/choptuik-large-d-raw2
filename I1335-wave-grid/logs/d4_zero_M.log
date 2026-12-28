@@ -1,0 +1,9 @@
+== D4 M 16 Nx 32 beta 0.05
+[    8 s]   [ok] D 4.0000 tensor l 0 odd (Nx 32, M 16): eigenvalue nearest 0: -4.141e-05+1.226e-13j; 1 - cos of its eigenfunction against the exact one 3.7e-03
+[   10 s]   [ok] D 4.0000 vector l 1 odd (Nx 32, M 16): eigenvalue nearest 0: -4.193e-05+3.166e-13j; 1 - cos of its eigenfunction against the exact one 6.7e-04
+== D4 M 20 Nx 32 beta 0.05
+[    9 s]   [ok] D 4.0000 tensor l 0 odd (Nx 32, M 20): eigenvalue nearest 0: -1.105e-05-1.223e-13j; 1 - cos of its eigenfunction against the exact one 7.9e-04
+[   14 s]   [ok] D 4.0000 vector l 1 odd (Nx 32, M 20): eigenvalue nearest 0: -1.955e-05-2.561e-13j; 1 - cos of its eigenfunction against the exact one 1.4e-04
+== D4 M 24 Nx 32 beta 0.05
+[   11 s]   [ok] D 4.0000 tensor l 0 odd (Nx 32, M 24): eigenvalue nearest 0: -3.233e-07+4.312e-14j; 1 - cos of its eigenfunction against the exact one 1.7e-04
+[   18 s]   [ok] D 4.0000 vector l 1 odd (Nx 32, M 24): eigenvalue nearest 0: 2.326e-06-2.491e-13j; 1 - cos of its eigenfunction against the exact one 2.8e-05

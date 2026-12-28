@@ -1,0 +1,40 @@
+== D 4 Nx 28 M 12 beta 0.05
+[    6 s]   background: N = phi_tau + x phi_x against pt: largest difference 6.3e-06 of max |pt|
+[    7 s]   [ok] D 4.0000 tensor l 0 odd (Nx 28, M 12): eigenvalue nearest 0: -2.206e-04+8.547e-14j; 1 - cos of its eigenfunction against the exact one 1.7e-02
+[    8 s]   [ok] D 4.0000 vector l 1 odd (Nx 28, M 12): eigenvalue nearest 0: -1.303e-04-2.802e-14j; 1 - cos of its eigenfunction against the exact one 3.4e-03
+[    5 s]   [ok] D 4.0000 Nx 28: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 8.6e-06 of max c
+== D 4 Nx 32 M 12 beta 0.05
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 9.6e-07 of max |pt|
+[    6 s]   [ok] D 4.0000 tensor l 0 odd (Nx 32, M 12): eigenvalue nearest 0: -2.029e-04+2.845e-13j; 1 - cos of its eigenfunction against the exact one 1.7e-02
+[    8 s]   [ok] D 4.0000 vector l 1 odd (Nx 32, M 12): eigenvalue nearest 0: -1.919e-04-1.968e-13j; 1 - cos of its eigenfunction against the exact one 3.4e-03
+[    5 s]   [ok] D 4.0000 Nx 32: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 1.5e-06 of max c
+== D 4 Nx 36 M 12 beta 0.05
+[    6 s]   background: N = phi_tau + x phi_x against pt: largest difference 1.5e-07 of max |pt|
+[    8 s]   [ok] D 4.0000 tensor l 0 odd (Nx 36, M 12): eigenvalue nearest 0: -2.049e-04+1.556e-12j; 1 - cos of its eigenfunction against the exact one 1.7e-02
+[    9 s]   [ok] D 4.0000 vector l 1 odd (Nx 36, M 12): eigenvalue nearest 0: -1.821e-04+1.554e-12j; 1 - cos of its eigenfunction against the exact one 3.4e-03
+[    6 s]   [ok] D 4.0000 Nx 36: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 2.6e-07 of max c
+== D 4 Nx 40 M 12 beta 0.05
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 5.9e-08 of max |pt|
+[    7 s]   [ok] D 4.0000 tensor l 0 odd (Nx 40, M 12): eigenvalue nearest 0: -2.067e-04+4.981e-14j; 1 - cos of its eigenfunction against the exact one 1.7e-02
+[    9 s]   [ok] D 4.0000 vector l 1 odd (Nx 40, M 12): eigenvalue nearest 0: -1.844e-04-4.573e-14j; 1 - cos of its eigenfunction against the exact one 3.4e-03
+[    5 s]   [ok] D 4.0000 Nx 40: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 4.4e-08 of max c
+== D 4 Nx 28 M 12 beta 0.1
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 2.4e-04 of max |pt|
+[    6 s]   [ok] D 4.0000 tensor l 0 odd (Nx 28, M 12): eigenvalue nearest 0: -8.476e-04+3.544e-13j; 1 - cos of its eigenfunction against the exact one 1.5e-02
+[    7 s]   [FAIL] D 4.0000 vector l 1 odd (Nx 28, M 12): eigenvalue nearest 0: -4.172e-03+5.936e-13j; 1 - cos of its eigenfunction against the exact one 3.6e-03
+[    5 s]   [ok] D 4.0000 Nx 28: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 8.1e-06 of max c
+== D 4 Nx 32 M 12 beta 0.1
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 6.4e-05 of max |pt|
+[    6 s]   [ok] D 4.0000 tensor l 0 odd (Nx 32, M 12): eigenvalue nearest 0: -1.172e-04+3.242e-14j; 1 - cos of its eigenfunction against the exact one 1.5e-02
+[    7 s]   [ok] D 4.0000 vector l 1 odd (Nx 32, M 12): eigenvalue nearest 0: -7.179e-05+2.768e-13j; 1 - cos of its eigenfunction against the exact one 3.2e-03
+[    5 s]   [ok] D 4.0000 Nx 32: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 2.3e-06 of max c
+== D 4 Nx 36 M 12 beta 0.1
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 1.4e-05 of max |pt|
+[    7 s]   [ok] D 4.0000 tensor l 0 odd (Nx 36, M 12): eigenvalue nearest 0: -2.116e-04+1.361e-11j; 1 - cos of its eigenfunction against the exact one 1.5e-02
+[    8 s]   [ok] D 4.0000 vector l 1 odd (Nx 36, M 12): eigenvalue nearest 0: -1.669e-04-8.667e-12j; 1 - cos of its eigenfunction against the exact one 3.2e-03
+[    6 s]   [ok] D 4.0000 Nx 36: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 5.5e-07 of max c
+== D 4 Nx 40 M 12 beta 0.1
+[    6 s]   background: N = phi_tau + x phi_x against pt: largest difference 3.6e-06 of max |pt|
+[    7 s]   [ok] D 4.0000 tensor l 0 odd (Nx 40, M 12): eigenvalue nearest 0: -2.074e-04+3.639e-13j; 1 - cos of its eigenfunction against the exact one 1.5e-02
+[    9 s]   [ok] D 4.0000 vector l 1 odd (Nx 40, M 12): eigenvalue nearest 0: -1.857e-04-1.174e-12j; 1 - cos of its eigenfunction against the exact one 3.2e-03
+[    5 s]   [ok] D 4.0000 Nx 40: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 1.5e-07 of max c

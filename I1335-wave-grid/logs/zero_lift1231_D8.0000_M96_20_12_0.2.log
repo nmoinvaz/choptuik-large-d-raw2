@@ -1,0 +1,5 @@
+[  150 s]   background: N = phi_tau + x phi_x against pt: largest difference 8.2e-09 of max |pt|
+[  178 s]   [ok] D 8.0000 tensor l 0 even (Nx 20, M 12): eigenvalue nearest 0: -2.029e-08+1.024e-11j; 1 - cos of its eigenfunction against the exact one 1.1e-16
+[  202 s]   [FAIL] D 8.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: 1.190e-04-1.544e-11j; 1 - cos of its eigenfunction against the exact one 6.7e-06
+[  233 s]   [ok] D 8.0000 vector l 1 even (Nx 20, M 12): eigenvalue nearest 0: -9.954e-01+1.759e-09j (no exact zero expected in this class)
+[  255 s]   [FAIL] D 8.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: 9.903e-05+2.068e-11j; 1 - cos of its eigenfunction against the exact one 5.2e-07

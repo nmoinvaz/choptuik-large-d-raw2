@@ -1,0 +1,4 @@
+[   48 s] D 10.0000 tensor l 2 even: 8 physical eigenvalues at (Nx 22, M 14, beta 0.2), 2 stable to 2e-03 under Nx - 2 and M - 4   [48 s]
+[   48 s]    #1: lam -2.0006165 +0.000000i  kappa Delta -5.04371  change Nx-2: 1.3e-04  change M-4: 5.5e-07  off-grid 8e-09
+[   48 s]    #2: lam -2.9581654 +0.000001i  kappa Delta -7.45777  change Nx-2: 6.0e-04  change M-4: 2.1e-05  off-grid 1e-08
+[   48 s]    unstable (largest Re; the change under Nx - dNx and M - dM): -1.8881+0.921i (1e-01, 1e-04); -2.4472+1.622i (2e-01, 2e-04); -2.5790+1.677i (2e-01, 5e-05); -2.9843+0.393i (4e-01, 8e-04); -3.6398+2.252i (2e-01, 5e-04); -4.1743+0.538i (2e-01, 3e-02); rejected by the off-grid residual: 

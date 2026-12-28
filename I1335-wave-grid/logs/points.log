@@ -1,0 +1,84 @@
+== D 10 zero --beta=0.3
+[    5 s]   [ok] D 10.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: -6.937e-05+1.000e-09j; 1 - cos of its eigenfunction against the exact one 1.7e-06
+[    5 s]   [ok] D 10.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: 1.102e-04+3.176e-10j; 1 - cos of its eigenfunction against the exact one 4.0e-08
+== D 10 scan tensor l=2 near -2 --beta=0.3
+[    8 s] beta 0.3 Nx 18 M 12: -2.000147-0.0000i (off 3e-09); -1.902928+0.9320i (off 4e-09); -1.902928-0.9320i (off 2e-08)   [8 s]
+[   15 s] beta 0.3 Nx 20 M 12: -2.000064+0.0000i (off 3e-10); -1.883017+0.9749i (off 4e-10); -1.883002-0.9749i (off 2e-08)   [8 s]
+[   23 s] beta 0.3 Nx 22 M 12: -1.999151-0.0000i (off 1e-10); -1.890710+0.9885i (off 2e-10); -1.890766-0.9885i (off 2e-08)   [8 s]
+== D 10 zero --beta=0.3 --spectral
+Traceback (most recent call last):
+  File "~/wwavelow/solver/inner_conv/mode_wave_grid2.py", line 33, in <module>
+    import mode_scalar_grid as sg  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_scalar_grid.py", line 33, in <module>
+    import mode_scalar as ms  # noqa: E402  (removes --mutate= from argv)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_scalar.py", line 35, in <module>
+    import mode_tensor as mt  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_tensor.py", line 31, in <module>
+    kw = dict(v[2:].split("=", 1) for v in sys.argv[1:] if v.startswith("--"))
+ValueError: dictionary update sequence element #3 has length 1; 2 is required
+== D 10 scan tensor l=2 near -2 --beta=0.3 --spectral
+Traceback (most recent call last):
+  File "~/wwavelow/solver/inner_conv/mode_wave_grid2.py", line 33, in <module>
+    import mode_scalar_grid as sg  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_scalar_grid.py", line 33, in <module>
+    import mode_scalar as ms  # noqa: E402  (removes --mutate= from argv)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_scalar.py", line 35, in <module>
+    import mode_tensor as mt  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_tensor.py", line 31, in <module>
+    kw = dict(v[2:].split("=", 1) for v in sys.argv[1:] if v.startswith("--"))
+ValueError: dictionary update sequence element #5 has length 1; 2 is required
+== D 10 zero --beta=0
+[    4 s]   [FAIL] D 10.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: 1.588e-02-1.096e-08j; 1 - cos of its eigenfunction against the exact one 1.8e-03
+[    5 s]   [FAIL] D 10.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: 1.025e-01+2.895e-01j; 1 - cos of its eigenfunction against the exact one 6.3e-02
+== D 10 scan tensor l=2 near -2 --beta=0
+[    8 s] beta 0.0 Nx 18 M 12: -2.389238-0.0000i (off 2e-06); -1.184686+0.0000i (off 4e-07); -1.037592+0.3155i (off 3e-06)   [8 s]
+[   16 s] beta 0.0 Nx 20 M 12: -1.263964+0.0515i (off 4e-07); -1.263966-0.0515i (off 4e-07); -0.835579-0.0000i (off 2e-07)   [8 s]
+[   24 s] beta 0.0 Nx 22 M 12: -1.135395+0.1387i (off 7e-08); -1.135394-0.1387i (off 7e-08); -2.176882+0.9121i (off 1e-07)   [8 s]
+== D 6 zero --beta=0.3
+[    7 s]   [ok] D 6.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: -3.002e-05-3.417e-11j; 1 - cos of its eigenfunction against the exact one 7.5e-05
+[    7 s]   [ok] D 6.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: -1.904e-05-1.496e-11j; 1 - cos of its eigenfunction against the exact one 2.0e-05
+== D 6 scan tensor l=2 near -2 --beta=0.3
+[   11 s] beta 0.3 Nx 18 M 12: -1.995594-0.0000i (off 4e-07); -1.508647+0.3894i (off 3e-06); -1.508647-0.3894i (off 3e-06)   [11 s]
+[   23 s] beta 0.3 Nx 20 M 12: -2.036951+0.0000i (off 5e-08); -2.565847-0.0000i (off 3e-08); -1.520311+0.4128i (off 4e-07)   [12 s]
+[   35 s] beta 0.3 Nx 22 M 12: -2.004967-0.0000i (off 8e-09); -1.518185+0.4047i (off 9e-08); -1.518185-0.4047i (off 9e-08)   [12 s]
+== D 6 zero --beta=0.3 --spectral
+Traceback (most recent call last):
+  File "~/wwavelow/solver/inner_conv/mode_wave_grid2.py", line 33, in <module>
+    import mode_scalar_grid as sg  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_scalar_grid.py", line 33, in <module>
+    import mode_scalar as ms  # noqa: E402  (removes --mutate= from argv)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_scalar.py", line 35, in <module>
+    import mode_tensor as mt  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_tensor.py", line 31, in <module>
+    kw = dict(v[2:].split("=", 1) for v in sys.argv[1:] if v.startswith("--"))
+ValueError: dictionary update sequence element #3 has length 1; 2 is required
+== D 6 scan tensor l=2 near -2 --beta=0.3 --spectral
+Traceback (most recent call last):
+  File "~/wwavelow/solver/inner_conv/mode_wave_grid2.py", line 33, in <module>
+    import mode_scalar_grid as sg  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_scalar_grid.py", line 33, in <module>
+    import mode_scalar as ms  # noqa: E402  (removes --mutate= from argv)
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_scalar.py", line 35, in <module>
+    import mode_tensor as mt  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/wwavelow/solver/inner_conv/mode_tensor.py", line 31, in <module>
+    kw = dict(v[2:].split("=", 1) for v in sys.argv[1:] if v.startswith("--"))
+ValueError: dictionary update sequence element #5 has length 1; 2 is required
+== D 6 zero --beta=0
+[    6 s]   [FAIL] D 6.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: -6.530e-02+1.955e-10j; 1 - cos of its eigenfunction against the exact one 6.0e-01
+[    6 s]   [FAIL] D 6.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: -1.604e-02-1.280e-09j; 1 - cos of its eigenfunction against the exact one 4.4e-01
+== D 6 scan tensor l=2 near -2 --beta=0
+[   12 s] beta 0.0 Nx 18 M 12: -0.840120+0.3753i (off 8e-04); -0.840120-0.3753i (off 8e-04); -0.827141+1.1472i (off 8e-04)   [12 s]
+[   24 s] beta 0.0 Nx 20 M 12: -0.878096+0.3225i (off 2e-04); -0.878096-0.3225i (off 2e-04); -0.770178+0.9055i (off 2e-04)   [12 s]
+[   36 s] beta 0.0 Nx 22 M 12: -0.808365+0.0973i (off 4e-05); -0.808365-0.0973i (off 4e-05); -0.892018+0.6037i (off 5e-05)   [12 s]

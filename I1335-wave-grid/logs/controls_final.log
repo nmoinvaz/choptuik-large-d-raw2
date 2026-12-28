@@ -1,0 +1,96 @@
+$ mode_wave_grid2.py flat
+[    0 s]   [ok] flat tensor l 2 n 8 (Nx 4): rightmost real [-2. -3. -4. -5.], -l - k found to 3.9e-10
+[    0 s]   [ok] flat tensor l 2 n 6 (Nx 4): rightmost real [-2. -3. -4. -5.], -l - k found to 9.4e-10
+[    0 s]   [ok] flat tensor l 2 n 3 (Nx 4): rightmost real [-2. -3. -4. -5.], -l - k found to 4.6e-11
+[    0 s]   [ok] flat tensor l 3 n 8 (Nx 4): rightmost real [-3. -4. -5. -6.], -l - k found to 1.1e-08
+exit 0
+$ mode_wave_grid2.py flat --mutate=parity
+[    0 s]   [FAIL] flat tensor l 2 n 8 (Nx 4): rightmost real [], -l - k found to inf
+[    0 s]   [FAIL] flat tensor l 2 n 6 (Nx 4): rightmost real [], -l - k found to inf
+[    0 s]   [FAIL] flat tensor l 2 n 3 (Nx 4): rightmost real [], -l - k found to inf
+[    0 s]   [FAIL] flat tensor l 3 n 8 (Nx 4): rightmost real [], -l - k found to inf
+exit 1
+$ mode_wave_grid2.py flat --mutate=angular
+[    0 s]   [FAIL] flat tensor l 2 n 8 (Nx 4): rightmost real [], -l - k found to inf
+[    0 s]   [FAIL] flat tensor l 2 n 6 (Nx 4): rightmost real [], -l - k found to inf
+[    0 s]   [FAIL] flat tensor l 2 n 3 (Nx 4): rightmost real [], -l - k found to inf
+[    0 s]   [FAIL] flat tensor l 3 n 8 (Nx 4): rightmost real [], -l - k found to inf
+exit 1
+$ mode_wave_grid2.py opcheck ~/inlowrot/up_D10.0000.npz --type=tensor --l=2 --Nx=12 --M=12 --beta=0.2
+[    4 s]   [ok] D 10.0000 tensor l 2 (Nx 12, M 12): the assembled pencil against R_T1 evaluated directly, largest difference 1.1e-15 of the largest entry
+exit 0
+$ mode_wave_grid2.py opcheck ~/inlowrot/up_D10.0000.npz --type=tensor --l=2 --Nx=12 --M=12 --beta=0.2 --mutate=a1
+[    4 s]   [FAIL] D 10.0000 tensor l 2 (Nx 12, M 12): the assembled pencil against R_T1 evaluated directly, largest difference 3.5e-03 of the largest entry
+exit 1
+$ mode_wave_grid2.py opcheck ~/inlowrot/up_D10.0000.npz --type=tensor --l=2 --Nx=12 --M=12 --beta=0.2 --mutate=angular
+[    4 s]   [FAIL] D 10.0000 tensor l 2 (Nx 12, M 12): the assembled pencil against R_T1 evaluated directly, largest difference 6.1e-02 of the largest entry
+exit 1
+$ mode_wave_grid2.py opcheck ~/inlowrot/up_D10.0000.npz --type=vector --l=2 --Nx=12 --M=12 --beta=0.2
+[    3 s]   [ok] D 10.0000 vector l 2 (Nx 12, M 12): the assembled pencil against R_T1 evaluated directly, largest difference 9.1e-16 of the largest entry
+exit 0
+$ mode_wave_grid2.py opcheck ~/inlowrot/up_D10.0000.npz --type=vector --l=2 --Nx=12 --M=12 --beta=0.2 --mutate=a1
+[    3 s]   [FAIL] D 10.0000 vector l 2 (Nx 12, M 12): the assembled pencil against R_T1 evaluated directly, largest difference 1.9e-03 of the largest entry
+exit 1
+$ mode_wave_grid2.py opcheck ~/inlowrot/up_D10.0000.npz --type=vector --l=2 --Nx=12 --M=12 --beta=0.2 --mutate=angular
+[    3 s]   [FAIL] D 10.0000 vector l 2 (Nx 12, M 12): the assembled pencil against R_T1 evaluated directly, largest difference 2.6e-02 of the largest entry
+exit 1
+$ mode_wave_grid2.py opcheck ~/inlowrot/d4hm_D4.0000_M96.npz --type=vector --l=3 --Nx=14 --M=12 --beta=0.1
+[    5 s]   [ok] D 4.0000 vector l 3 (Nx 14, M 12): the assembled pencil against R_T1 evaluated directly, largest difference 3.6e-15 of the largest entry
+exit 0
+$ mode_wave_grid2.py bgcheck ~/inlowrot/up_D10.0000.npz --Nx=24 --beta=0.3
+[    3 s]   [ok] D 10.0000 Nx 24: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 2.9e-10 of max c
+exit 0
+$ mode_wave_grid2.py bgcheck ~/inlowrot/d4hm_D4.0000_M96.npz --Nx=40 --beta=0.05
+[    6 s]   [ok] D 4.0000 Nx 40: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 4.4e-08 of max c
+exit 0
+$ mode_wave_grid2.py bgcheck ~/inlowrot/d4hm_D4.0000_M96.npz --Nx=24 --beta=0.1
+[    5 s]   [FAIL] D 4.0000 Nx 24: x c_x from the field equations against the spectral derivative of c, largest difference at x > 0.1 3.2e-05 of max c
+exit 1
+$ mode_wave_grid2.py static ~/inlowrot/d4hm_D4.0000_M96.npz --beta=0.2
+[    5 s]   [ok] D 4.0000 n 2 vector l 1: |E(-l) 1| / size = 8.0e-02
+[    5 s]   [ok] D 4.0000 n 2 vector l 2: |E(-l) 1| / size = 1.0e-15   (l = n: exact solution expected)
+[    5 s]   [ok] D 4.0000 n 2 vector l 3: |E(-l) 1| / size = 1.7e-01
+[    5 s]   [ok] D 4.0000 n 2 vector l 4: |E(-l) 1| / size = 3.5e-01
+exit 0
+$ mode_wave_grid2.py static ~/inlowrot/lift1231_D5.0000_M96.npz --beta=0.2
+[    5 s]   [ok] D 5.0000 n 3 vector l 1: |E(-l) 1| / size = 8.9e-02
+[    5 s]   [ok] D 5.0000 n 3 vector l 2: |E(-l) 1| / size = 5.7e-02
+[    5 s]   [ok] D 5.0000 n 3 vector l 3: |E(-l) 1| / size = 6.3e-15   (l = n: exact solution expected)
+[    5 s]   [ok] D 5.0000 n 3 vector l 4: |E(-l) 1| / size = 8.5e-02
+exit 0
+$ mode_wave_grid2.py static ~/inlowrot/lift1231_D6.0000_M96.npz --beta=0.2
+[    5 s]   [ok] D 6.0000 n 4 vector l 1: |E(-l) 1| / size = 1.1e-01
+[    5 s]   [ok] D 6.0000 n 4 vector l 2: |E(-l) 1| / size = 9.0e-02
+[    5 s]   [ok] D 6.0000 n 4 vector l 3: |E(-l) 1| / size = 5.1e-02
+[    5 s]   [ok] D 6.0000 n 4 vector l 4: |E(-l) 1| / size = 5.3e-15   (l = n: exact solution expected)
+exit 0
+$ mode_wave_grid2.py zero ~/inlowrot/up_D10.0000.npz --Nx=20 --M=12 --beta=0.3
+[    4 s]   [ok] D 10.0000 tensor l 0 even (Nx 20, M 12): eigenvalue nearest 0: 1.179e-07+2.262e-09j; 1 - cos of its eigenfunction against the exact one 0.0e+00
+[    4 s]   [ok] D 10.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: -6.937e-05+1.627e-09j; 1 - cos of its eigenfunction against the exact one 1.7e-06
+[    4 s]   [ok] D 10.0000 vector l 1 even (Nx 20, M 12): eigenvalue nearest 0: -9.980e-01+6.552e-08j (no exact zero expected in this class)
+[    4 s]   [ok] D 10.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: 1.102e-04-1.677e-11j; 1 - cos of its eigenfunction against the exact one 4.0e-08
+exit 0
+$ mode_wave_grid2.py zero ~/inlowrot/up_D10.0000.npz --Nx=20 --M=12 --beta=0.3 --mutate=parity
+[    4 s]   [FAIL] D 10.0000 tensor l 0 even (Nx 20, M 12): eigenvalue nearest 0: -6.937e-05+1.627e-09j; 1 - cos of its eigenfunction against the exact one nan
+[    4 s]   [FAIL] D 10.0000 tensor l 0 odd (Nx 20, M 12): eigenvalue nearest 0: 1.179e-07+2.262e-09j; 1 - cos of its eigenfunction against the exact one 9.4e-01
+[    4 s]   [ok] D 10.0000 vector l 1 even (Nx 20, M 12): eigenvalue nearest 0: 1.102e-04-1.677e-11j (no exact zero expected in this class)
+[    4 s]   [FAIL] D 10.0000 vector l 1 odd (Nx 20, M 12): eigenvalue nearest 0: -9.980e-01+6.552e-08j; 1 - cos of its eigenfunction against the exact one 9.3e-01
+exit 1
+$ mode_wave_grid2.py zero ~/inlowrot/lift1231_D5.0000_M96.npz --Nx=32 --M=24 --beta=0.05
+[    7 s]   [ok] D 5.0000 tensor l 0 even (Nx 32, M 24): eigenvalue nearest 0: -1.726e-10-4.955e-13j; 1 - cos of its eigenfunction against the exact one 0.0e+00
+[    9 s]   [ok] D 5.0000 tensor l 0 odd (Nx 32, M 24): eigenvalue nearest 0: -1.522e-04+2.426e-12j; 1 - cos of its eigenfunction against the exact one 1.1e-06
+[   10 s]   [ok] D 5.0000 vector l 1 even (Nx 32, M 24): eigenvalue nearest 0: -9.486e-01-8.032e-11j (no exact zero expected in this class)
+[   12 s]   [ok] D 5.0000 vector l 1 odd (Nx 32, M 24): eigenvalue nearest 0: -2.269e-06+4.057e-13j; 1 - cos of its eigenfunction against the exact one 1.6e-07
+exit 0
+$ mode_wave_grid2.py zero ~/inlowrot/d4hm_D4.0000_M96.npz --Nx=32 --M=24 --beta=0.05
+[    7 s]   [ok] D 4.0000 tensor l 0 even (Nx 32, M 24): eigenvalue nearest 0: 1.196e-11-1.405e-13j; 1 - cos of its eigenfunction against the exact one 1.1e-16
+[    7 s]   [ok] D 4.0000 tensor l 0 odd (Nx 32, M 24): eigenvalue nearest 0: -3.233e-07+1.420e-13j; 1 - cos of its eigenfunction against the exact one 1.7e-04
+[    9 s]   [ok] D 4.0000 vector l 1 even (Nx 32, M 24): eigenvalue nearest 0: -8.936e-01-1.142e-10j (no exact zero expected in this class)
+[   10 s]   [ok] D 4.0000 vector l 1 odd (Nx 32, M 24): eigenvalue nearest 0: 2.326e-06+9.217e-14j; 1 - cos of its eigenfunction against the exact one 2.8e-05
+exit 0
+$ mode_wave_grid2.py zero ~/inlowrot/d4hm_D4.0000_M96.npz --Nx=24 --M=12 --beta=0.1
+[    6 s]   [ok] D 4.0000 tensor l 0 even (Nx 24, M 12): eigenvalue nearest 0: -3.260e-11+1.490e-13j; 1 - cos of its eigenfunction against the exact one -2.2e-16
+[    6 s]   [ok] D 4.0000 tensor l 0 odd (Nx 24, M 12): eigenvalue nearest 0: 7.746e-04+7.085e-14j; 1 - cos of its eigenfunction against the exact one 1.7e-02
+[    7 s]   [ok] D 4.0000 vector l 1 even (Nx 24, M 12): eigenvalue nearest 0: -4.757e-01+1.049e-13j (no exact zero expected in this class)
+[    7 s]   [FAIL] D 4.0000 vector l 1 odd (Nx 24, M 12): eigenvalue nearest 0: 6.773e-03+9.152e-14j; 1 - cos of its eigenfunction against the exact one 2.2e-03
+exit 1

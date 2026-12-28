@@ -1,0 +1,3 @@
+[   30 s] D 10.0000 vector l 2 even: 7 physical eigenvalues at (Nx 20, M 12, beta 0.3), 1 stable to 2e-03 under Nx - 2 and M - 4   [30 s]
+[   30 s]    #1: lam -1.9870834 +0.000001i  kappa Delta -5.00959  change Nx-2: 1.8e-03  change M-4: 5.4e-05  off-grid 1e-09
+[   30 s]    unstable (largest Re; the change under Nx - dNx and M - dM): -1.2394+1.597i (5e-03, 7e-04); -2.6267+1.557i (1e-01, 6e-04); -2.6733+1.938i (3e-01, 6e-03); -2.8824+0.000i (1e-02, 1e-04); -3.3348+0.425i (4e-01, 2e-03); -4.0384+1.368i (7e-01, 9e-03); rejected by the off-grid residual: 

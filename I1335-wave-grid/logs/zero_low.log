@@ -1,0 +1,56 @@
+== D 5 Nx 24 M 12 beta 0.1
+[    6 s]   background: N = phi_tau + x phi_x against pt: largest difference 2.3e-08 of max |pt|
+[    6 s]   [ok] D 5.0000 tensor l 0 even (Nx 24, M 12): eigenvalue nearest 0: -3.830e-10+3.206e-13j; 1 - cos of its eigenfunction against the exact one -2.2e-16
+[    7 s]   [ok] D 5.0000 tensor l 0 odd (Nx 24, M 12): eigenvalue nearest 0: -2.091e-04-1.360e-12j; 1 - cos of its eigenfunction against the exact one 1.1e-03
+[    7 s]   [ok] D 5.0000 vector l 1 even (Nx 24, M 12): eigenvalue nearest 0: -9.492e-01-1.857e-10j (no exact zero expected in this class)
+[    8 s]   [ok] D 5.0000 vector l 1 odd (Nx 24, M 12): eigenvalue nearest 0: -1.061e-04+8.927e-15j; 1 - cos of its eigenfunction against the exact one 2.3e-04
+exit 0
+== D 5 Nx 22 M 12 beta 0.1
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 8.2e-08 of max |pt|
+[    6 s]   [ok] D 5.0000 tensor l 0 even (Nx 22, M 12): eigenvalue nearest 0: -9.110e-11+3.900e-13j; 1 - cos of its eigenfunction against the exact one 1.1e-16
+[    6 s]   [ok] D 5.0000 tensor l 0 odd (Nx 22, M 12): eigenvalue nearest 0: -3.571e-04-8.270e-13j; 1 - cos of its eigenfunction against the exact one 1.1e-03
+[    6 s]   [ok] D 5.0000 vector l 1 even (Nx 22, M 12): eigenvalue nearest 0: -9.483e-01-1.603e-11j (no exact zero expected in this class)
+[    7 s]   [ok] D 5.0000 vector l 1 odd (Nx 22, M 12): eigenvalue nearest 0: -7.767e-05+3.682e-14j; 1 - cos of its eigenfunction against the exact one 2.3e-04
+exit 0
+== D 5 Nx 24 M 8 beta 0.1
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 2.3e-08 of max |pt|
+[    6 s]   [ok] D 5.0000 tensor l 0 even (Nx 24, M 8): eigenvalue nearest 0: -2.000e-10-6.323e-15j; 1 - cos of its eigenfunction against the exact one 0.0e+00
+[    6 s]   [ok] D 5.0000 tensor l 0 odd (Nx 24, M 8): eigenvalue nearest 0: -1.453e-03+1.392e-13j; 1 - cos of its eigenfunction against the exact one 1.2e-02
+[    6 s]   [ok] D 5.0000 vector l 1 even (Nx 24, M 8): eigenvalue nearest 0: -9.501e-01+3.773e-11j (no exact zero expected in this class)
+[    6 s]   [ok] D 5.0000 vector l 1 odd (Nx 24, M 8): eigenvalue nearest 0: -1.125e-03+2.769e-13j; 1 - cos of its eigenfunction against the exact one 2.9e-03
+exit 0
+== D 5 Nx 24 M 12 beta 0.2
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 5.1e-07 of max |pt|
+[    6 s]   [ok] D 5.0000 tensor l 0 even (Nx 24, M 12): eigenvalue nearest 0: -4.912e-10+1.126e-12j; 1 - cos of its eigenfunction against the exact one -2.2e-16
+[    6 s]   [ok] D 5.0000 tensor l 0 odd (Nx 24, M 12): eigenvalue nearest 0: -1.179e-04+3.143e-12j; 1 - cos of its eigenfunction against the exact one 9.0e-04
+[    7 s]   [ok] D 5.0000 vector l 1 even (Nx 24, M 12): eigenvalue nearest 0: -9.409e-01-8.026e-10j (no exact zero expected in this class)
+[    7 s]   [ok] D 5.0000 vector l 1 odd (Nx 24, M 12): eigenvalue nearest 0: -1.256e-04-3.584e-12j; 1 - cos of its eigenfunction against the exact one 2.1e-04
+exit 0
+== D 4 Nx 24 M 12 beta 0.1
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 9.9e-04 of max |pt|
+[    6 s]   [ok] D 4.0000 tensor l 0 even (Nx 24, M 12): eigenvalue nearest 0: -3.096e-11-3.084e-13j; 1 - cos of its eigenfunction against the exact one -2.2e-16
+[    6 s]   [ok] D 4.0000 tensor l 0 odd (Nx 24, M 12): eigenvalue nearest 0: 7.746e-04+4.802e-13j; 1 - cos of its eigenfunction against the exact one 1.7e-02
+[    6 s]   [ok] D 4.0000 vector l 1 even (Nx 24, M 12): eigenvalue nearest 0: -4.757e-01-1.198e-12j (no exact zero expected in this class)
+[    7 s]   [FAIL] D 4.0000 vector l 1 odd (Nx 24, M 12): eigenvalue nearest 0: 6.773e-03-2.519e-14j; 1 - cos of its eigenfunction against the exact one 2.2e-03
+exit 1
+== D 4 Nx 22 M 12 beta 0.1
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 1.8e-03 of max |pt|
+[    5 s]   [ok] D 4.0000 tensor l 0 even (Nx 22, M 12): eigenvalue nearest 0: -1.432e-12-7.650e-14j; 1 - cos of its eigenfunction against the exact one 0.0e+00
+[    6 s]   [FAIL] D 4.0000 tensor l 0 odd (Nx 22, M 12): eigenvalue nearest 0: -3.484e-03-2.820e-13j; 1 - cos of its eigenfunction against the exact one 1.4e-02
+[    6 s]   [ok] D 4.0000 vector l 1 even (Nx 22, M 12): eigenvalue nearest 0: -7.498e-01+9.827e-12j (no exact zero expected in this class)
+[    6 s]   [FAIL] D 4.0000 vector l 1 odd (Nx 22, M 12): eigenvalue nearest 0: -1.100e-02-3.951e-13j; 1 - cos of its eigenfunction against the exact one 2.4e-03
+exit 1
+== D 4 Nx 24 M 8 beta 0.1
+[    5 s]   background: N = phi_tau + x phi_x against pt: largest difference 9.9e-04 of max |pt|
+[    6 s]   [ok] D 4.0000 tensor l 0 even (Nx 24, M 8): eigenvalue nearest 0: -6.983e-12-2.823e-13j; 1 - cos of its eigenfunction against the exact one -2.2e-16
+[    6 s]   [FAIL] D 4.0000 tensor l 0 odd (Nx 24, M 8): eigenvalue nearest 0: -1.448e-03+6.538e-13j; 1 - cos of its eigenfunction against the exact one 6.3e-02
+[    6 s]   [ok] D 4.0000 vector l 1 even (Nx 24, M 8): eigenvalue nearest 0: 6.645e-01+5.780e-01j (no exact zero expected in this class)
+[    6 s]   [FAIL] D 4.0000 vector l 1 odd (Nx 24, M 8): eigenvalue nearest 0: -2.952e-03+1.973e-13j; 1 - cos of its eigenfunction against the exact one 1.3e-02
+exit 1
+== D 4 Nx 24 M 12 beta 0.2
+[    6 s]   background: N = phi_tau + x phi_x against pt: largest difference 8.3e-03 of max |pt|
+[    6 s]   [ok] D 4.0000 tensor l 0 even (Nx 24, M 12): eigenvalue nearest 0: 2.123e-11+6.386e-14j; 1 - cos of its eigenfunction against the exact one -2.2e-16
+[    6 s]   [FAIL] D 4.0000 tensor l 0 odd (Nx 24, M 12): eigenvalue nearest 0: -3.985e-02-4.040e-12j; 1 - cos of its eigenfunction against the exact one 2.2e-02
+[    6 s]   [ok] D 4.0000 vector l 1 even (Nx 24, M 12): eigenvalue nearest 0: -4.581e-01-5.426e-01j (no exact zero expected in this class)
+[    7 s]   [FAIL] D 4.0000 vector l 1 odd (Nx 24, M 12): eigenvalue nearest 0: 1.468e-02+2.019e-01j; 1 - cos of its eigenfunction against the exact one 5.2e-02
+exit 1
