@@ -1,0 +1,29 @@
+c8f56581e EVEN_SPACING: score eight blind tests of the period law
+ref A 8 rc 0 10:31
+ref B 8 rc 0
+refined 8 D inf: M 25 J 100 1.075725104088 -> M 41 J 180 1.075719255585, change -5.85e-06
+refined 8 D inf: M 41 J 180 1.075719255585 -> M 57 J 220 1.075719255563, change -2.14e-11
+  n8.txt: solution 8, D inf, 2 pi / omega 1.0757192555633, table 1.0757192556054 (row), relative -3.9e-11
+ref A 9 rc 0 10:32
+ref B 9 rc 0
+refined 9 D inf: M 25 J 100 1.037428950540 -> M 41 J 180 1.037424502982, change -4.45e-06
+refined 9 D inf: M 41 J 180 1.037424502982 -> M 57 J 220 1.037424503168, change +1.86e-10
+  n9.txt: solution 9, D inf, 2 pi / omega 1.0374245031685, table 1.0374245029913 (row), relative +1.7e-10
+ref A 10 rc 0 10:34
+ref B 10 rc 0
+refined 10 D inf: M 25 J 100 1.003225813753 -> M 41 J 180 1.003357825356, change +1.32e-04
+refined 10 D inf: M 41 J 180 1.003357825356 -> M 57 J 220 1.003357826592, change +1.24e-09
+  n10.txt: solution 10, D inf, 2 pi / omega 1.0033578265919, table 1.0033578250455 (row), relative +1.5e-09
+spectrum 8 110 37 rc 1 1071 s: rates 0, 1, 2 missed by at most 3.8e-07, the copies at Im +-omega by 1.1e-03; 0 found twice; total 1071 s FAIL spectrum_J110_M37 
+multiplicity 8 110 37 rc 0:   PASS: the eigenvalue -2 + i omega is simple
+spectrum 9 120 41 rc 0 2083 s: rates 0, 1, 2 missed by at most 4.0e-06, the copies at Im +-omega by 2.1e-03; 0 found twice; total 2083 s PASS spectrum_J120_M41 
+spectrum 8 130 41 rc 1 2362 s: rates 0, 1, 2 missed by at most 4.6e-07, the copies at Im +-omega by 7.2e-07; 0 found twice; total 2362 s FAIL spectrum_J130_M41 
+multiplicity 9 120 41 rc 0:   PASS: the eigenvalue -2 + i omega is simple
+multiplicity 8 130 41 rc 0:   PASS: the eigenvalue -2 + i omega is simple
+spectrum 9 140 45 rc 0 2101 s: rates 0, 1, 2 missed by at most 8.0e-06, the copies at Im +-omega by 8.8e-06; 0 found twice; total 2101 s PASS spectrum_J140_M45 
+multiplicity 9 140 45 rc 0:   PASS: the eigenvalue -2 + i omega is simple
+spectrum 10 130 41 rc 1 1407 s: rates 0, 1, 2 missed by at most 9.2e-05, the copies at Im +-omega by 3.5e-03; 0 found twice; total 1406 s FAIL spectrum_J130_M41 
+multiplicity 10 130 41 rc 0:   PASS: the eigenvalue -2 + i omega is simple
+spectrum 10 150 47 rc 0 2913 s: rates 0, 1, 2 missed by at most 2.5e-05, the copies at Im +-omega by 1.2e-04; 0 found twice; total 2913 s PASS spectrum_J150_M47 
+multiplicity 10 150 47 rc 0:   PASS: the eigenvalue -2 + i omega is simple
+all done 13:41
