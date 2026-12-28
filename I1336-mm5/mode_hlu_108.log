@@ -1,0 +1,23 @@
+/Users/nathan/Source/out-1336/md108-site/numpy/linalg/_linalg.py:2366: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/out-1336/md108-site/numpy/linalg/_linalg.py:2366: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/out-1336/md108-site/numpy/linalg/_linalg.py:2366: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+blocks  1 of  6, border 0: determinant 6.8e-16, solve 4.7e-16 (dense 4.7e-16), transposed 4.9e-13 (dense 8.1e-13)
+blocks  2 of  6, border 1: determinant 1.4e-14, solve 9.7e-16 (dense 1.5e-15), transposed 3.1e-13 (dense 7.6e-13)
+blocks  7 of  6, border 0: determinant 2.8e-14, solve 1.3e-14 (dense 2.6e-14), transposed 2.6e-11 (dense 1.1e-10)
+blocks  7 of  6, border 1: determinant 7.8e-15, solve 2.3e-14 (dense 2.0e-14), transposed 6.4e-12 (dense 2.9e-11)
+blocks 12 of 10, border 1: determinant 1.2e-13, solve 4.4e-13 (dense 5.5e-13), transposed 1.7e-10 (dense 2.1e-09)
+blocks 30 of  8, border 0: determinant 1.2e-13, solve 1.5e-10 (dense 1.8e-10), transposed 1.0e-08 (dense 1.4e-06)
+double-double,  1 powers of 4, scaling 1.0, at z0: determinant 1.8e-15, solve 0.0e+00, conjugate solve 0.0e+00, bordered 0.0e+00 (float64's solve 1.7e-16)
+double-double,  1 powers of 4, scaling 1.0, near an eigenvalue: determinant 3.6e-15, solve 6.3e-18, conjugate solve 2.7e-18, bordered 0.0e+00 (float64's solve 1.2e-01)
+double-double,  2 powers of 4, scaling 1.0, at z0: determinant 4.4e-16, solve 0.0e+00, conjugate solve 0.0e+00, bordered 0.0e+00 (float64's solve 1.0e-14)
+double-double,  2 powers of 4, scaling 1.0, near an eigenvalue: determinant 5.4e-15, solve 5.7e-17, conjugate solve 1.3e-16, bordered 0.0e+00 (float64's solve 1.2e-01)
+double-double,  5 powers of 4, scaling 0.8, at z0: determinant 2.9e-14, solve 0.0e+00, conjugate solve 0.0e+00, bordered 0.0e+00 (float64's solve 3.6e-15)
+double-double,  5 powers of 4, scaling 0.8, near an eigenvalue: determinant 2.9e-14, solve 1.2e-18, conjugate solve 8.1e-18, bordered 0.0e+00 (float64's solve 4.5e-01)
+double-double,  8 powers of 5, scaling 1.0, at z0: determinant 2.9e-14, solve 0.0e+00, conjugate solve 0.0e+00, bordered 0.0e+00 (float64's solve 4.7e-14)
+double-double,  8 powers of 5, scaling 1.0, near an eigenvalue: determinant 4.3e-14, solve 5.5e-18, conjugate solve 5.9e-17, bordered 0.0e+00 (float64's solve 1.2e+00)
+double-double, 12 powers of 3, scaling 1.25, at z0: determinant 1.6e-15, solve 0.0e+00, conjugate solve 0.0e+00, bordered 0.0e+00 (float64's solve 7.8e-14)
+double-double, 12 powers of 3, scaling 1.25, near an eigenvalue: determinant 2.8e-14, solve 3.3e-21, conjugate solve 8.2e-19, bordered 0.0e+00 (float64's solve 1.2e+00)
+PASS: largest difference over its limit 2.8e-02

@@ -16,3 +16,11 @@ The scripts name this machine's paths, as run. The C++ builds are of commit 645e
 - `lu/refine.sh`, `lu/cmp_refine.log`: `mode_second.py --factor=dd` through both kernels.
 - `lu/check*.log`: `mode_hlu.py check` and its controls.
 - `lints/`: the repository's checks on the branch.
+
+multidouble 10.8.0 and `LADDER_NUM=big` (Big<5>), branch wip/i1336-rust at a8b819c1c:
+
+- `checks108.sh`, `checks108.log`, `checks108/`: the ladder checks on 10.8.0, and `check_ladder_dd.py --num=big` with its
+  controls (`checks108/big*.log`).
+- `la_dd_bits*.txt`, `mode_hlu_108*.log`: `la_dd_bits.py` on 10.6.0, 10.7.0 and 10.8.0, and `mode_hlu.py check` on 10.8.0.
+- `acc_big.sh`, `acc_big/`, `acc_big_summary.md`: solution 6 at D = infinity in C++, octo-double and Big<5>.
+- `prof/big.*`, `prof/cpp.*`, `prof_summary.py`, `prof_summary.md`: samples of the Big<5> and C++ solves.

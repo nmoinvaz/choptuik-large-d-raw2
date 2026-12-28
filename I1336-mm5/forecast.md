@@ -49,3 +49,26 @@ Right: s6_inf wall 4.6x. Memory at s6_inf was 1.38x, forecast 1.3x. Whole run 9 
 Wrong on one control: --mutate=pivot passes the walk (exit 0), with the C++ kernel too; the other controls exit non-zero. Counts, determinants (<= 1.09e-11, forecast <= 1e-11: missed by 9%) and the shifted-value control as forecast. The (96,31) walks took 39 min, forecast 30 to 60.
 ## score of refine.sh
 Right: both exit 0, about 4 min in all, the 7 refined values within 8.2e-23.
+
+## Task B: Big<N> for D = infinity (written 2026-12-28 01:39 UTC, before any code change)
+
+N = 5 (320 bits).
+
+- The C++ solve is fixed point with FL = 4 fraction words (cpp_fx writes 79 digits = 19 FL + 3): every number is held to
+  2^-256, whatever its size.
+- Big<N> is floating point: its error at a value x is |x| 2^(-64 N). To be no coarser than 2^-256 it needs
+  64 N >= 256 + log2 |x|.
+- The fields reach 8.4e3 < 2^14 (the log), and a part of the elimination reaches up to 2^60 before the parts are
+  combined (TOP = 60; the C++ IL = 2 allows the same GROW = 60). So 64 N >= 316, N = 5.
+- N = 4 would keep only 2^-196 at a part value near 2^60, 18 digits coarser than the C++.
+- Zero cut: values below 2^-256, the fixed point's last bit. Output: 80 digits (C++ 79).
+
+Forecast: Big<5> agrees with the C++ to the C++'s own error (omega within 1e-72). Its wall time is between +20% and +150%
+of the C++ time (8.36 s on a loaded machine), so it likely misses the +25% bar.
+
+01:42 UTC, checks108.sh (the ladder checks with 10.8.0, 4 threads): about 20 min; the 5 clean runs exit 0 with the
+differences of the 10.7.0 run, the 7 controls exit 1.
+01:57 score: 5 clean runs exit 0, 7 controls exit 1, differences as with 10.7.0; took 15 min.
+02:03 UTC, check_ladder_dd.py --num=big on s3 D 16 (clean, product, elimination): under 5 min; clean exit 0, both controls exit 1.
+Score (acc_big_summary.md, prof_summary.md): N = 5 agrees with C++ to 4.0e-69 and omega to 7.6e-74, and with octo-double to 1.0e-96. Wall +46.8%, inside the forecast +20% to +150%: the +25% bar is missed.
+Score of the --num=big check (checks108/big*.log): clean exit 0, product and elimination exit 1, as forecast; took about 10 min, not under 5.
