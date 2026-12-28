@@ -1,0 +1,16 @@
+check  exit 0
+  known vectors, |(A + lam) v|/|v|: lam 0: 9.6e-14, lam 1: 8.9e-14
+PASS
+check --mutate=lam_y exit 1
+  known vectors, |(A + lam) v|/|v|: lam 0: 9.6e-14, lam 1: 1.1e-01
+  [FAIL] the two known modes as vectors
+1 FAILED
+check --mutate=lam_z exit 1
+  known vectors, |(A + lam) v|/|v|: lam 0: 9.6e-14, lam 1: 8.9e-01
+  [FAIL] the two known modes as vectors
+1 FAILED
+check --mutate=dc exit 1
+  [FAIL] operator against conv_v's Jacobian, D inf: largest relative difference 6.0e-02
+  [FAIL] eigenvalues at s 1 and 0.7, D inf: largest difference 1.8e+01
+  [FAIL] operator against conv_v's Jacobian, D 50.0: largest relative difference 1.7e-02
+  [FAIL] eigenvalues at s 1 and 0.7, D 50.0: largest difference 2.6e+01

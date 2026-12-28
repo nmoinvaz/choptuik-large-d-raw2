@@ -1,0 +1,13 @@
+s4_D90.2901_M33_J170_a0.07: D 90.2901, omega 3.9455190874, rho_v 0.6971, s 0.5925, block J 120 M 17; state: relative residual 3.2e-12, Delta - table 4.221067939624845e-13
+  n 4356: build 13 s, eig 65 s, 9 eigenvalues with Re > -0.1 and |Im| <= 1.05 omega; largest Re of all 4.539
+  known modes: lam 0 off by 1.2e-03, lam 1 off by 2.5e-04
+  Hessenberg determinant against slogdet of -A - lam at two points: phase differs by 4.5e-07, log |det| by 1.1e-07
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.25: +9.000000 (124 points, largest phase step 0.80), list 9  11 s
+  wrote ~/outfincount/I1326-finite-modes/sol4/s4_D90.2901_L120x17_M17_J120_s0.5925.json
+    +3.2814038 +2.5875418i
+    +2.6893524 +1.6458048i
+    +2.0814017 +0.6999605i
+    +1.8907290 +0.0000011i
+    -0.0012098 +0.0000005i
+known modes FAIL
+  winding step 0.25: +9.000000 against the list's 9: ok

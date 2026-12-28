@@ -1,0 +1,15 @@
+s3_D234.315_M33_J130_a0.08: D 234.315, omega 4.2469265526, rho_v 0.5916, s 0.5028, block J 60 M 33; state: relative residual 2.7e-15, Delta - table 4.474198789239381e-13
+  n 4148: build 19 s, eig 62 s, 7 eigenvalues with Re > -0.1 and |Im| <= 1.05 omega; largest Re of all 3.599
+  known modes: lam 0 off by 3.0e-09, lam 1 off by 3.9e-10
+  Hessenberg determinant against slogdet of -A - lam at two points: phase differs by 4.0e-10, log |det| by 2.3e-09
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.25: +7.000000 (123 points, largest phase step 0.76), list 7  10 s
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.125: +7.000000 (176 points, largest phase step 0.76), list 7  14 s
+  wrote ~/outfincount/I1326-finite-modes/sol3/s3_D234.315_A_M33_J60_s0.5028.json
+    +2.7642211 +2.0773465i
+    +2.1579715 +1.0062373i
+    +1.9806744 -0.0000000i
+    +1.0000000 +0.0000000i
+    -0.0000000 -0.0000000i
+known modes ok
+  winding step 0.25: +7.000000 against the list's 7: ok
+  winding step 0.125: +7.000000 against the list's 7: ok

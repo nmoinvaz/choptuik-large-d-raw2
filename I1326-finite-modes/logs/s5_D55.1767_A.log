@@ -1,0 +1,17 @@
+s5_D55.1767_M41_J170_a0.065: D 55.1767, omega 3.5152677030, rho_v 0.7031, s 0.5976, block J 100 M 21; state: relative residual 4.7e-13, Delta - table 4.5274894944213884e-13
+  n 4444: build 36 s, eig 66 s, 17 eigenvalues with Re > -0.1 and |Im| <= 1.05 omega; largest Re of all 6.072
+  known modes: lam 0 off by 3.1e-01, lam 1 off by 1.7e-01
+  Hessenberg determinant against slogdet of -A - lam at two points: phase differs by 1.6e-04, log |det| by 5.4e-04
+  winding of det along Re -0.1..7.0719652483685875, Im +-1.05 omega, step 0.25: +17.000000 (291 points, largest phase step 0.78), list 17  29 s
+  wrote ~/outfincount/I1326-finite-modes/sol5/s5_D55.1767_A_M21_J100_s0.5976.json
+    +3.7256262 +2.8193581i
+    +3.1405753 +2.0035794i
+    +2.5694866 +1.2094582i
+    +2.0160914 +0.3312199i
+    +1.5400145 +0.0049155i
+    +0.4368168 +3.4535828i
+    +0.4020978 +2.3688143i
+    +0.3086660 +1.2150062i
+    +0.3079403 +0.0018268i
+known modes FAIL
+  winding step 0.25: +17.000000 against the list's 17: ok

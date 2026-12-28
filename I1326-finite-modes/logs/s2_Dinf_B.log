@@ -1,0 +1,12 @@
+s2_Dinf_M17_J130_a0.08: D inf, omega 4.1999262158, rho_v 0.8505, s 0.5953, block J 60 M 13; state: relative residual 1.8e-15, Delta - table None
+  n 1708: build 1 s, eig 4 s, 5 eigenvalues with Re > -0.1 and |Im| <= 1.05 omega; largest Re of all 2.863
+  known modes: lam 0 off by 4.2e-05, lam 1 off by 1.7e-05
+  Hessenberg determinant against slogdet of -A - lam at two points: phase differs by 1.5e-11, log |det| by 9.1e-12
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.25: +5.000000 (123 points, largest phase step 0.73), list 5  2 s
+  wrote ~/outfincount/I1326-finite-modes/sol2/s2_Dinf_B_M13_J60_s0.5953.json
+    +2.2069777 +1.1873821i
+    +2.0000035 +0.0000000i
+    +0.9999834 +0.0000000i
+    +0.0000420 -0.0000000i
+known modes ok
+  winding step 0.25: +5.000000 against the list's 5: ok

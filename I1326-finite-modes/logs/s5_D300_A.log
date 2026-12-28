@@ -1,0 +1,14 @@
+s5_D300_M41_J130_a0.065: D 300.0, omega 4.7222822422, rho_v 0.5100, s 0.4335, block J 100 M 21; state: relative residual 1.9e-14, Delta - table 4.6074255521944e-13
+  n 4444: build 11 s, eig 54 s, 11 eigenvalues with Re > -0.1 and |Im| <= 1.05 omega; largest Re of all 5.396
+  known modes: lam 0 off by 1.2e-04, lam 1 off by 3.4e-05
+  Hessenberg determinant against slogdet of -A - lam at two points: phase differs by 4.3e-04, log |det| by 1.6e-04
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.25: +11.000000 (138 points, largest phase step 0.79), list 11  13 s
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.125: +11.000000 (191 points, largest phase step 0.77), list 11  18 s
+  wrote ~/outfincount/I1326-finite-modes/sol5/s5_D300_A_M21_J100_s0.4335.json
+    +3.8107583 +4.0138318i
+    +3.2412910 +2.9778997i
+    +2.6753162 +1.9584167i
+    +2.0893857 +0.9449384i
+known modes ok
+  winding step 0.25: +11.000000 against the list's 11: ok
+  winding step 0.125: +11.000000 against the list's 11: ok
