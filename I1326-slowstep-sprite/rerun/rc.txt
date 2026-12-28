@@ -1,0 +1,11 @@
+orbit rc 0 246s FAIL 0 Traceback 0 | wrote ~/Source/out-rvctr/csv/orbit.csv
+step rc 0 1s FAIL 0 Traceback 0 | wrote ~/Source/out-rvctr/csv/step.csv
+planted rc 0 1s FAIL 0 Traceback 0 | planted: all pass
+planted_refuse rc 1 1s FAIL 4 Traceback 0 | planted: 4 fail
+planted_truth rc 1 1s FAIL 4 Traceback 0 | planted: 4 fail
+ratios rc 0 0s FAIL 0 Traceback 0 | D 25, solutions 8..11: ratio of step differences +0.880; the guess's +0.812; 1/k: 0.819, 1/k^2: 0.741
+self rc 0 13s FAIL 0 Traceback 0 | ok   n = 8: self-similar ODE at kappa = 0.23570 against the exact Friedmann solution: h off by 9.5e-07, phi_tau off by 8.9e-10
+self_clock rc 1 11s FAIL 4 Traceback 0 | ok   n = 8: self-similar ODE at kappa = 0.23570 against the exact Friedmann solution: h off by 9.5e-07, phi_tau off by 8.9e-10
+self_sample rc 1 11s FAIL 3 Traceback 0 | ok   n = 8: self-similar ODE at kappa = 0.23570 against the exact Friedmann solution: h off by 9.5e-07, phi_tau off by 8.9e-10
+self_ode rc 1 10s FAIL 2 Traceback 0 | FAIL n = 8: self-similar ODE at kappa = 0.23570 against the exact Friedmann solution: h off by 8.5e-04, phi_tau off by 8.9e-10
+measure rc 0 354s FAIL 0 Traceback 0 | wrote ~/Source/out-rvctr/csv/measure.csv

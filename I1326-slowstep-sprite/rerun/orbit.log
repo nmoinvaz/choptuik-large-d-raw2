@@ -1,0 +1,32 @@
+D 8.5 solution 3 Delta 4.524450 arrival 0.467 leave 1.222 (half echo 2.262) least d 0.0475
+D 8.5 solution 4 Delta 5.447633 arrival 0.449 leave 1.577 (half echo 2.724) least d 0.0175
+  D 8.5 3->4 fwd: window 0.449  max|dm| 0.01554  max|dY0| 0.75855 (peak 5.820); edge clock 0.02398 0.56527
+  D 8.5 3->4 bwd: window 1.040  max|dm| 0.06410  max|dY0| 1.95044 (peak 5.682); edge clock 0.08676 1.58947
+D 10.0 solution 3 Delta 3.911370 arrival 0.479 leave 1.059 (half echo 1.956) least d 0.0801
+D 10.0 solution 4 Delta 4.588932 arrival 0.459 leave 1.333 (half echo 2.294) least d 0.0384
+D 10.0 solution 5 Delta 5.263023 arrival 0.445 leave 1.600 (half echo 2.632) least d 0.0196
+D 10.0 solution 6 Delta 5.935312 arrival 0.436 leave 1.864 (half echo 2.968) least d 0.0107
+  D 10.0 3->4 fwd: window 0.459  max|dm| 0.01242  max|dY0| 1.02245 (peak 5.980); edge clock 0.03248 0.63399
+  D 10.0 3->4 bwd: window 0.897  max|dm| 0.05267  max|dY0| 1.45313 (peak 5.916); edge clock 0.05645 0.80724
+  D 10.0 4->5 fwd: window 0.445  max|dm| 0.01106  max|dY0| 0.73417 (peak 6.141); edge clock 0.01884 0.53784
+  D 10.0 4->5 bwd: window 0.962  max|dm| 0.05132  max|dY0| 1.49916 (peak 6.022); edge clock 0.05895 1.03246
+  D 10.0 5->6 fwd: window 0.436  max|dm| 0.01057  max|dY0| 0.48381 (peak 6.268); edge clock 0.01195 0.38646
+  D 10.0 5->6 bwd: window 1.032  max|dm| 0.04890  max|dY0| 1.49389 (peak 6.101); edge clock 0.05965 1.18047
+D 12.0 solution 3 Delta 3.396246 arrival 0.493 leave 0.900 (half echo 1.698) least d 0.1252
+D 12.0 solution 4 Delta 3.881117 arrival 0.464 leave 1.122 (half echo 1.941) least d 0.0717
+D 12.0 solution 5 Delta 4.361442 arrival 0.449 leave 1.325 (half echo 2.181) least d 0.0433
+D 12.0 solution 6 Delta 4.839179 arrival 0.439 leave 1.520 (half echo 2.420) least d 0.0274
+  D 12.0 3->4 fwd: window 0.464  max|dm| 0.01393  max|dY0| 0.97598 (peak 6.219); edge clock 0.05201 0.30514
+  D 12.0 3->4 bwd: window 0.798  max|dm| 0.03838  max|dY0| 1.02453 (peak 6.206); edge clock 0.02087 0.40244
+  D 12.0 4->5 fwd: window 0.449  max|dm| 0.00870  max|dY0| 0.88173 (peak 6.397); edge clock 0.02630 0.51807
+  D 12.0 4->5 bwd: window 0.819  max|dm| 0.04035  max|dY0| 1.08506 (peak 6.339); edge clock 0.03485 0.42811
+  D 12.0 5->6 fwd: window 0.439  max|dm| 0.00730  max|dY0| 0.73589 (peak 6.536); edge clock 0.01662 0.51881
+  D 12.0 5->6 bwd: window 0.856  max|dm| 0.04050  max|dY0| 1.12581 (peak 6.437); edge clock 0.03857 0.62593
+D 20.0 solution 8 Delta 3.460990 arrival 0.407 leave 1.111 (half echo 1.730) least d 0.0759
+D 20.0 solution 9 Delta 3.650096 arrival 0.401 leave 1.198 (half echo 1.825) least d 0.0615
+D 20.0 solution 10 Delta 3.839196 arrival 0.396 leave 1.283 (half echo 1.920) least d 0.0505
+  D 20.0 8->9 fwd: window 0.401  max|dm| 0.00427  max|dY0| 0.49655 (peak 7.920); edge clock 0.01611 0.22774
+  D 20.0 8->9 bwd: window 0.620  max|dm| 0.01942  max|dY0| 0.50581 (peak 7.835); edge clock 0.01060 0.17489
+  D 20.0 9->10 fwd: window 0.396  max|dm| 0.00364  max|dY0| 0.49248 (peak 8.023); edge clock 0.01281 0.28277
+  D 20.0 9->10 bwd: window 0.627  max|dm| 0.02007  max|dY0| 0.52215 (peak 7.916); edge clock 0.01137 0.14780
+wrote ~/Source/out-rvctr/csv/orbit.csv
