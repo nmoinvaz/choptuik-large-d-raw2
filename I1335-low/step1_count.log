@@ -1,0 +1,12 @@
+$ ~/venv/bin/python mode_tensor.py count 2 70 --states=~/outlowrot/I1335-low/statesA --parity=even
+[   15 s] first D 70 l 2 even: winding of det(1 - K) on Re lam -0.1 .. 8.0, Im -3.034 .. 3.998: -0.0000; eigenvalues of the block in it: 0, poles of K in it: 0
+exit 0
+$ ~/venv/bin/python mode_vector.py count 2 70 --states=~/outlowrot/I1335-low/statesA --parity=even --a=-1.5
+[   16 s] first D 70 l 2 even: winding of det(1 - K) on Re lam -1.5 .. 8.0, Im -3.034 .. 3.998: +1.0000; eigenvalues of the block in it: 1, poles of K in it: 0
+exit 0
+$ ~/venv/bin/python mode_vector.py count 2 70 --states=~/outlowrot/I1335-low/statesA --parity=even --a=-0.5
+[   15 s] first D 70 l 2 even: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -3.034 .. 3.998: -0.0000; eigenvalues of the block in it: 0, poles of K in it: 0
+exit 0
+$ ~/venv/bin/python mode_vector.py count 2 70 --states=~/outlowrot/I1335-low/statesA --parity=even --a=-0.5 --want=1
+[   16 s] first D 70 l 2 even: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -3.034 .. 3.998: -0.0000; eigenvalues of the block in it: 0, poles of K in it: 0  FAIL
+exit 1

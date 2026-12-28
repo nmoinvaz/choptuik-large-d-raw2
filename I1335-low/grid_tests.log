@@ -1,0 +1,85 @@
+$ ~/venv/bin/python mode_wave_grid.py flat
+  [ok] flat tensor n 2.0 l 2 even Nq 6: rightmost real [-2. -3. -4. -5.]; -l - k found to 7.6e-08
+  [ok] flat tensor n 2.0 l 3 even Nq 6: rightmost real [-3. -4. -5. -6.]; -l - k found to 8.3e-08
+  [ok] flat tensor n 8.0 l 2 even Nq 6: rightmost real [-2.       -3.       -4.000001 -4.999997]; -l - k found to 3.4e-06
+  [ok] flat tensor n 8.0 l 3 even Nq 6: rightmost real [-3.       -4.       -5.000001 -5.999997]; -l - k found to 3.3e-06
+  [ok] flat tensor n 65.74 l 2 even Nq 4: rightmost real [-2.       -3.000004 -3.999984 -5.000039]; -l - k found to 3.9e-05
+  [ok] flat tensor n 65.74 l 3 even Nq 4: rightmost real [-3.       -3.999999 -5.000004 -5.99999 ]; -l - k found to 9.9e-06
+  [ok] flat vector n 2.0 l 2 even Nq 6: rightmost real [-2. -3. -4. -5.]; -l - k found to 7.6e-08
+  [ok] flat vector n 2.0 l 3 even Nq 6: rightmost real [-3. -4. -5. -6.]; -l - k found to 2.0e-08
+  [ok] flat vector n 8.0 l 2 even Nq 6: rightmost real [-2.       -3.       -4.000001 -4.999992]; -l - k found to 7.9e-06
+  [ok] flat vector n 8.0 l 3 even Nq 6: rightmost real [-3.       -4.       -5.000001 -5.999995]; -l - k found to 4.8e-06
+  [ok] flat vector n 65.74 l 2 even Nq 4: rightmost real [-2.       -2.999998 -4.000008 -4.999982]; -l - k found to 1.8e-05
+  [ok] flat vector n 65.74 l 3 even Nq 4: rightmost real [-3.       -3.999998 -5.000006 -5.999986]; -l - k found to 1.4e-05
+PASS
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py flat --mutate=parity
+  [FAIL] flat tensor n 2.0 l 2 odd Nq 6: rightmost real []; -l - k found to inf
+  [FAIL] flat tensor n 2.0 l 3 odd Nq 6: rightmost real []; -l - k found to inf
+  [FAIL] flat tensor n 8.0 l 2 odd Nq 6: rightmost real []; -l - k found to inf
+  [FAIL] flat tensor n 8.0 l 3 odd Nq 6: rightmost real []; -l - k found to inf
+  [FAIL] flat tensor n 65.74 l 2 odd Nq 4: rightmost real []; -l - k found to inf
+  [FAIL] flat tensor n 65.74 l 3 odd Nq 4: rightmost real []; -l - k found to inf
+  [FAIL] flat vector n 2.0 l 2 odd Nq 6: rightmost real []; -l - k found to inf
+  [FAIL] flat vector n 2.0 l 3 odd Nq 6: rightmost real []; -l - k found to inf
+  [FAIL] flat vector n 8.0 l 2 odd Nq 6: rightmost real []; -l - k found to inf
+  [FAIL] flat vector n 8.0 l 3 odd Nq 6: rightmost real []; -l - k found to inf
+  [FAIL] flat vector n 65.74 l 2 odd Nq 4: rightmost real []; -l - k found to inf
+  [FAIL] flat vector n 65.74 l 3 odd Nq 4: rightmost real []; -l - k found to inf
+12 FAILED
+exit 1
+$ ~/venv/bin/python mode_wave_grid.py bgcheck ~/inlowrot/up70_D67.7422.npz --nq=24 --bg=~/outlowrot/I1335-low/bg
+[    0 s] up70_D67.7422.npz Nq 24: D 67.74217 omega 3.507136; max |c_q - c(n-1)g/2| 1.4e-04 (of 0.1), |a_q - ...| 7.5e-05 (of 0.0017), |c(1) - 1| 0.0e+00
+exit 1
+$ ~/venv/bin/python mode_wave_grid.py zero ~/inlowrot/up70_D67.7422.npz --nq=4 --mp=8 --bg=~/outlowrot/I1335-low/bg --tol=1e-4
+[    0 s]   [ok] l = 0 even class (operator class even), Nq 4, Mp 8: lam nearest 0 = -6.28e-09-6.82e-09j; 1 - cos to psi = 1: -2.2e-16
+[    0 s]   [FAIL] l = 0 odd class (operator class odd), Nq 4, Mp 8: lam nearest 0 = 1.78e+00+1.47e-01j; 1 - cos to the field (p - m)/2x: 5.9e-01
+exit 1
+$ ~/venv/bin/python mode_wave_grid.py zero ~/inlowrot/up70_D67.7422.npz --nq=6 --mp=8 --bg=~/outlowrot/I1335-low/bg --tol=1e-4
+[    0 s]   [ok] l = 0 even class (operator class even), Nq 6, Mp 8: lam nearest 0 = -8.02e-05-5.97e-06j; 1 - cos to psi = 1: 1.1e-12
+[    0 s]   [FAIL] l = 0 odd class (operator class odd), Nq 6, Mp 8: lam nearest 0 = -1.89e+00+2.95e-06j; 1 - cos to the field (p - m)/2x: 9.7e-01
+exit 1
+$ ~/venv/bin/python mode_wave_grid.py zero ~/inlowrot/up_D10.0000.npz --nq=14 --mp=16 --bg=~/outlowrot/I1335-low/bg --tol=1e-3
+[    1 s]   [ok] l = 0 even class (operator class even), Nq 14, Mp 16: lam nearest 0 = -7.94e-07-8.20e-06j; 1 - cos to psi = 1: 1.3e-13
+[    1 s]   [FAIL] l = 0 odd class (operator class odd), Nq 14, Mp 16: lam nearest 0 = -6.73e+00+4.35e-06j; 1 - cos to the field (p - m)/2x: 3.3e-01
+exit 1
+$ ~/venv/bin/python mode_wave_grid.py zero ~/inlowrot/up_D10.0000.npz --nq=18 --mp=16 --bg=~/outlowrot/I1335-low/bg --tol=1e-3
+[    1 s]   [FAIL] l = 0 even class (operator class even), Nq 18, Mp 16: lam nearest 0 = -4.28e-03-8.10e-04j; 1 - cos to psi = 1: 4.9e-08
+[    2 s]   [FAIL] l = 0 odd class (operator class odd), Nq 18, Mp 16: lam nearest 0 = -1.89e-01-1.05e+00j; 1 - cos to the field (p - m)/2x: 6.8e-01
+exit 1
+$ ~/venv/bin/python mode_wave_grid.py mp_monodromy ~/inlowrot/up_D10.0000.npz --nq=18 --steps=150 --bg=~/outlowrot/I1335-low/bg --type=tensor --l=0
+[   28 s] up_D10.0000.npz tensor l 0 Nq 18 steps 150: rightmost Floquet exponents (mod 2 i omega) in 256-bit arithmetic: (4.08341 + 0.658661j), (4.08341 - 0.658661j), (3.83543 + 2.08571j), (3.83543 - 2.08571j), (3.74343 - 7.76678e-72j), (3.50599 + 4.17347e-71j
+exit 1
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/up_D10.0000.npz --nqs=10,12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=odd --l=0
+[    0 s] tensor l 0 odd up_D10.0000.npz first-order Nq 10 Mp 12: nearest 0: [0.6405-0.1461j], rightmost [0.871+8.025j 0.871-8.025j 0.865-3.04j ]
+[    0 s] tensor l 0 odd up_D10.0000.npz first-order Nq 12 Mp 12: nearest 0: [0.5521-0.1235j], rightmost [0.658-8.988j 0.658+8.988j 0.64 -5.937j]
+[    1 s] tensor l 0 odd up_D10.0000.npz first-order Nq 14 Mp 12: nearest 0: [0.4165-0.1805j], rightmost [0.48 -5.156j 0.48 +5.156j 0.416+0.181j]
+[    1 s] tensor l 0 odd up_D10.0000.npz first-order Nq 16 Mp 12: nearest 0: [-0.0679-0.3762j], rightmost [0.371-5.378j 0.371+5.378j 0.345-4.545j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/up_D10.0000.npz --nqs=10,12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=odd --l=0 --second
+[    0 s] tensor l 0 odd up_D10.0000.npz second-order Nq 10 Mp 12: nearest 0: [0.0024+0.j], rightmost [0.326-6.836j 0.326+6.836j 0.323+8.1j  ]
+[    0 s] tensor l 0 odd up_D10.0000.npz second-order Nq 12 Mp 12: nearest 0: [0.0595-0.0521j], rightmost [0.118+5.906j 0.118-5.906j 0.091-9.907j]
+[    1 s] tensor l 0 odd up_D10.0000.npz second-order Nq 14 Mp 12: nearest 0: [-0.1632+0.1316j], rightmost [0.+7.477j 0.-2.492j 0.-7.477j]
+[    1 s] tensor l 0 odd up_D10.0000.npz second-order Nq 16 Mp 12: nearest 0: [-0.4667+0.3067j], rightmost [-0.   -2.492j -0.001+2.492j -0.001+7.477j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/up70_D67.7422.npz --nqs=4,6,8,10 --mp=10 --bg=~/outlowrot/I1335-low/bg --parity=odd --l=0 --second
+[    0 s] tensor l 0 odd up70_D67.7422.npz second-order Nq 4 Mp 10: nearest 0: [1.2194+0.0552j], rightmost [1.318 -3.507j 1.318 +3.507j 1.318-10.521j]
+[    0 s] tensor l 0 odd up70_D67.7422.npz second-order Nq 6 Mp 10: nearest 0: [0.5553+0.6884j], rightmost [1.593 +2.03j  1.593 -2.03j  1.593+11.997j]
+[    0 s] tensor l 0 odd up70_D67.7422.npz second-order Nq 8 Mp 10: nearest 0: [0.4666-0.j], rightmost [4.628+0.j    4.627-7.016j 4.627+7.016j]
+[    0 s] tensor l 0 odd up70_D67.7422.npz second-order Nq 10 Mp 10: nearest 0: [-1.7713+0.8665j], rightmost [7.143 -9.216j 7.143 +9.216j 7.143+11.829j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py flat --nq=14
+  [FAIL] flat tensor n 2.0 l 2 even Nq 14: rightmost real [-2.       -3.000003 -3.999825]; -l - k found to inf
+  [FAIL] flat tensor n 2.0 l 3 even Nq 14: rightmost real [-3.       -4.000006]; -l - k found to inf
+  [FAIL] flat tensor n 8.0 l 2 even Nq 14: rightmost real [-1.99995  -3.003709]; -l - k found to inf
+  [FAIL] flat tensor n 8.0 l 3 even Nq 14: rightmost real [-3.000127]; -l - k found to inf
+  [FAIL] flat tensor n 65.74 l 2 even Nq 14: rightmost real []; -l - k found to inf
+  [FAIL] flat tensor n 65.74 l 3 even Nq 14: rightmost real []; -l - k found to inf
+  [FAIL] flat vector n 2.0 l 2 even Nq 14: rightmost real [-2.       -3.000001 -3.999905]; -l - k found to inf
+  [FAIL] flat vector n 2.0 l 3 even Nq 14: rightmost real [-3.       -4.000013 -4.999456]; -l - k found to inf
+  [FAIL] flat vector n 8.0 l 2 even Nq 14: rightmost real [-1.999916]; -l - k found to inf
+  [FAIL] flat vector n 8.0 l 3 even Nq 14: rightmost real [-2.999876 -4.008559]; -l - k found to inf
+  [FAIL] flat vector n 65.74 l 2 even Nq 14: rightmost real []; -l - k found to inf
+  [FAIL] flat vector n 65.74 l 3 even Nq 14: rightmost real []; -l - k found to inf
+12 FAILED
+exit 1

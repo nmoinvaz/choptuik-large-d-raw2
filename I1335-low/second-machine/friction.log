@@ -1,0 +1,9 @@
+  [ok] flat, l 0, D inf: rightmost real lam [-0. -1. -2.], the ten -l - k found to 0.0e+00
+  [ok] flat, l 0, D 200: rightmost real lam [-0. -1. -2.], the ten -l - k found to 0.0e+00
+  [ok] flat, l 2, D inf: rightmost real lam [-2. -3. -4.], the ten -l - k found to 0.0e+00
+  [ok] flat, l 2, D 200: rightmost real lam [-2. -3. -4.], the ten -l - k found to 0.0e+00
+  [FAIL] flat, l 2, D 200: Omega = r^(n+l) (t^2 + b r^2) of the flat Omega equation has b = 0.0049261084 (sympy); the eigenvector for lam = -l - 2 gives 0.0049254925
+  [ok] flat, l 3, D inf: rightmost real lam [-3. -4. -5.], the ten -l - k found to 0.0e+00
+  [ok] flat, l 3, D 200: rightmost real lam [-3. -4. -5.], the ten -l - k found to 0.0e+00
+  [FAIL] flat, l 3, D 200: Omega = r^(n+l) (t^2 + b r^2) of the flat Omega equation has b = 0.0048780488 (sympy); the eigenvector for lam = -l - 2 gives 0.0048772034
+2 FAILED

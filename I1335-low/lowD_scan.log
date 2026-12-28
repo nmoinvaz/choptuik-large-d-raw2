@@ -1,0 +1,75 @@
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/up_D10.0000.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=odd --l=0 --second
+[    0 s] tensor l 0 odd up_D10.0000.npz second-order Nq 12 Mp 12: nearest 0.0: [0.0595-0.0521j], rightmost [0.118+5.906j 0.118-5.906j 0.091-9.907j]
+[    0 s] tensor l 0 odd up_D10.0000.npz second-order Nq 14 Mp 12: nearest 0.0: [-0.1632+0.1316j], rightmost [0.+7.477j 0.-2.492j 0.-7.477j]
+[    1 s] tensor l 0 odd up_D10.0000.npz second-order Nq 16 Mp 12: nearest 0.0: [-0.4667+0.3067j], rightmost [-0.   -2.492j -0.001+2.492j -0.001+7.477j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/up_D10.0000.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=tensor --target=-2
+[    0 s] tensor l 2 even up_D10.0000.npz second-order Nq 12 Mp 12: nearest -2.0: [-1.4369+0.539j], rightmost [-0.596+7.885j -0.596-7.885j -0.602+2.899j]
+[    0 s] tensor l 2 even up_D10.0000.npz second-order Nq 14 Mp 12: nearest -2.0: [-1.2842+0.2232j], rightmost [-0.795-8.886j -0.795+8.886j -0.798+3.896j]
+[    1 s] tensor l 2 even up_D10.0000.npz second-order Nq 16 Mp 12: nearest -2.0: [-1.2547+0.j], rightmost [-0.939+6.258j -0.939-6.258j -0.961+7.382j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/up_D10.0000.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=vector --target=-1
+[    0 s] vector l 2 even up_D10.0000.npz second-order Nq 12 Mp 12: nearest -1.0: [-0.3323+0.j], rightmost [-0.114+7.943j -0.114-7.943j -0.123+2.954j]
+[    0 s] vector l 2 even up_D10.0000.npz second-order Nq 14 Mp 12: nearest -1.0: [-1.0266+0.1989j], rightmost [-0.347-5.94j  -0.347+5.94j  -0.412-0.974j]
+[    1 s] vector l 2 even up_D10.0000.npz second-order Nq 16 Mp 12: nearest -1.0: [-0.975+0.j], rightmost [-0.499-5.022j -0.499+5.022j -0.52 +7.44j ]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D8.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=odd --l=0 --second
+[   73 s] tensor l 0 odd lift1231_D8.0000_M96.npz second-order Nq 12 Mp 12: nearest 0.0: [0.1997-0.2271j], rightmost [0.267+5.408j 0.267-5.408j 0.266+8.488j]
+[  144 s] tensor l 0 odd lift1231_D8.0000_M96.npz second-order Nq 14 Mp 12: nearest 0.0: [0.1296+0.j], rightmost [0.237-8.599j 0.237+8.599j 0.164+3.949j]
+[  217 s] tensor l 0 odd lift1231_D8.0000_M96.npz second-order Nq 16 Mp 12: nearest 0.0: [-0.1772+0.2881j], rightmost [ 0.013-7.719j  0.013+7.719j -0.   -6.951j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D8.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=tensor --target=-2
+[    0 s] tensor l 2 even lift1231_D8.0000_M96.npz second-order Nq 12 Mp 12: nearest -2.0: [-1.0834+0.j], rightmost [ 0.002-7.241j  0.002+7.241j -0.002-2.605j]
+[    0 s] tensor l 2 even lift1231_D8.0000_M96.npz second-order Nq 14 Mp 12: nearest -2.0: [-1.0076-0.3558j], rightmost [-0.148-8.317j -0.148+8.317j -0.155-3.682j]
+[    1 s] tensor l 2 even lift1231_D8.0000_M96.npz second-order Nq 16 Mp 12: nearest -2.0: [-1.369+0.2135j], rightmost [-0.339-4.541j -0.339+4.541j -0.342-9.313j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D8.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=vector --target=-1
+[    0 s] vector l 2 even lift1231_D8.0000_M96.npz second-order Nq 12 Mp 12: nearest -1.0: [-0.7568-0.j], rightmost [0.24 +7.239j 0.24 -7.239j 0.235+2.604j]
+[    0 s] vector l 2 even lift1231_D8.0000_M96.npz second-order Nq 14 Mp 12: nearest -1.0: [-0.686+0.j], rightmost [0.108+8.264j 0.108-8.264j 0.101+3.631j]
+[    1 s] vector l 2 even lift1231_D8.0000_M96.npz second-order Nq 16 Mp 12: nearest -1.0: [-1.2764+0.j], rightmost [-0.046+4.624j -0.046-4.624j -0.065+0.j   ]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D6.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=odd --l=0 --second
+[   11 s] tensor l 0 odd lift1231_D6.0000_M96.npz second-order Nq 12 Mp 12: nearest 0.0: [0.0262+0.3906j], rightmost [0.904+7.534j 0.904-7.534j 0.904-3.36j ]
+[   22 s] tensor l 0 odd lift1231_D6.0000_M96.npz second-order Nq 14 Mp 12: nearest 0.0: [0.1534+0.3177j], rightmost [0.833+3.997j 0.833-3.997j 0.826-8.515j]
+[   33 s] tensor l 0 odd lift1231_D6.0000_M96.npz second-order Nq 16 Mp 12: nearest 0.0: [-0.1285-0.2562j], rightmost [0.763-9.535j 0.763+9.535j 0.76 +5.363j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D6.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=tensor --target=-2
+[    0 s] tensor l 2 even lift1231_D6.0000_M96.npz second-order Nq 12 Mp 12: nearest -2.0: [-0.7007+0.j], rightmost [0.953+6.346j 0.953-6.346j 0.951-2.17j ]
+[    0 s] tensor l 2 even lift1231_D6.0000_M96.npz second-order Nq 14 Mp 12: nearest -2.0: [-0.7627+0.j], rightmost [0.987+11.53j  0.987-11.53j  0.985 +7.354j]
+[    1 s] tensor l 2 even lift1231_D6.0000_M96.npz second-order Nq 16 Mp 12: nearest -2.0: [-0.8354-0.j], rightmost [1.05 -4.161j 1.05 +4.161j 1.031+0.j   ]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D6.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=vector --target=-1
+[    0 s] vector l 2 even lift1231_D6.0000_M96.npz second-order Nq 12 Mp 12: nearest -1.0: [-0.3953+0.3956j], rightmost [1.238+6.259j 1.238-6.259j 1.23 +2.086j]
+[    0 s] vector l 2 even lift1231_D6.0000_M96.npz second-order Nq 14 Mp 12: nearest -1.0: [-0.5476+0.3837j], rightmost [1.16 +11.408j 1.16 -11.408j 1.157 +7.232j]
+[    1 s] vector l 2 even lift1231_D6.0000_M96.npz second-order Nq 16 Mp 12: nearest -1.0: [-0.954-0.4148j], rightmost [1.124+16.579j 1.124-16.579j 1.12 +12.404j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D5.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=odd --l=0 --second
+[   10 s] tensor l 0 odd lift1231_D5.0000_M96.npz second-order Nq 12 Mp 12: nearest 0.0: [0.0592+0.3217j], rightmost [1.128+1.089j 1.128-1.089j 1.127+2.811j]
+[   21 s] tensor l 0 odd lift1231_D5.0000_M96.npz second-order Nq 14 Mp 12: nearest 0.0: [0.1824-0.2913j], rightmost [1.138+0.175j 1.138-0.175j 1.136-3.725j]
+[   32 s] tensor l 0 odd lift1231_D5.0000_M96.npz second-order Nq 16 Mp 12: nearest 0.0: [0.0122-0.1321j], rightmost [1.148-0.725j 1.148+0.725j 1.147+4.625j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D5.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=tensor --target=-2
+[    0 s] tensor l 2 even lift1231_D5.0000_M96.npz second-order Nq 12 Mp 12: nearest -2.0: [-3.3816+0.j], rightmost [1.41 +2.047j 1.41 -2.047j 1.408-1.853j]
+[    1 s] tensor l 2 even lift1231_D5.0000_M96.npz second-order Nq 14 Mp 12: nearest -2.0: [-0.6569-0.j], rightmost [1.554+2.683j 1.554-2.683j 1.553+6.582j]
+[    1 s] tensor l 2 even lift1231_D5.0000_M96.npz second-order Nq 16 Mp 12: nearest -2.0: [-0.6965-0.j], rightmost [1.652-15.255j 1.652+15.255j 1.651+11.356j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/lift1231_D5.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=vector --target=-1
+[    0 s] vector l 2 even lift1231_D5.0000_M96.npz second-order Nq 12 Mp 12: nearest -1.0: [-0.4475+0.3705j], rightmost [1.603-1.639j 1.603+1.639j 1.603-9.437j]
+[    1 s] vector l 2 even lift1231_D5.0000_M96.npz second-order Nq 14 Mp 12: nearest -1.0: [-0.5036+0.3507j], rightmost [1.703+14.204j 1.703-14.204j 1.703 +2.506j]
+[    1 s] vector l 2 even lift1231_D5.0000_M96.npz second-order Nq 16 Mp 12: nearest -1.0: [-0.5791-0.3288j], rightmost [1.777-15.093j 1.777+15.093j 1.775+11.194j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/d4hm_D4.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=odd --l=0 --second
+[   11 s] tensor l 0 odd d4hm_D4.0000_M96.npz second-order Nq 12 Mp 12: nearest 0.0: [0.1546-0.3636j], rightmost [0.797+2.305j 0.797-2.305j 0.797+1.342j]
+[   21 s] tensor l 0 odd d4hm_D4.0000_M96.npz second-order Nq 14 Mp 12: nearest 0.0: [0.2848+0.2301j], rightmost [0.759+10.488j 0.759-10.488j 0.758 -6.841j]
+[   32 s] tensor l 0 odd d4hm_D4.0000_M96.npz second-order Nq 16 Mp 12: nearest 0.0: [0.1613-0.1209j], rightmost [0.751-10.003j 0.751+10.003j 0.75  +6.356j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/d4hm_D4.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=tensor --target=-2
+[    0 s] tensor l 2 even d4hm_D4.0000_M96.npz second-order Nq 12 Mp 12: nearest -2.0: [-1.7666+0.j], rightmost [1.483+8.748j 1.483-8.748j 1.482+5.101j]
+[    0 s] tensor l 2 even d4hm_D4.0000_M96.npz second-order Nq 14 Mp 12: nearest -2.0: [-1.8306-0.j], rightmost [1.64-9.482j 1.64+9.482j 1.64-5.835j]
+[    1 s] tensor l 2 even d4hm_D4.0000_M96.npz second-order Nq 16 Mp 12: nearest -2.0: [-1.9092+0.j], rightmost [1.714-10.229j 1.714+10.229j 1.714 +2.935j]
+exit 0
+$ ~/venv/bin/python mode_wave_grid.py scan ~/inlowrot/d4hm_D4.0000_M96.npz --nqs=12,14,16 --mp=12 --bg=~/outlowrot/I1335-low/bg --parity=even --l=2 --second --type=vector --target=-1
+[    0 s] vector l 2 even d4hm_D4.0000_M96.npz second-order Nq 12 Mp 12: nearest -1.0: [-0.5748+0.3447j], rightmost [1.639+8.438j 1.639-8.438j 1.639-4.791j]
+[    0 s] vector l 2 even d4hm_D4.0000_M96.npz second-order Nq 14 Mp 12: nearest -1.0: [-0.6362-0.328j], rightmost [1.721-9.182j 1.721+9.182j 1.72 -5.535j]
+[    1 s] vector l 2 even d4hm_D4.0000_M96.npz second-order Nq 16 Mp 12: nearest -1.0: [-0.7042+0.3144j], rightmost [1.73-9.971j 1.73+9.971j 1.73-6.324j]
+exit 0

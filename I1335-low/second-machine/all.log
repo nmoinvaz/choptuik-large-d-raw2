@@ -1,0 +1,27 @@
+733c1189f
+residt_ang exit 1 (wanted 1) 18 s | [   18 s] first D 70 l 2 even: eigenvalue -2.068169627+0.000072150j; |R_T1| / (size of its terms) at 4 points of the disc, at most 9.6e-01
+residt exit 0 (wanted 0) 19 s | [   18 s] first D 60.01 l 2 even: eigenvalue -2.000004521-0.000002178j; |R_T1| / (size of its terms) at 4 points of the disc, at most 5.7e-12
+residv exit 0 (wanted 0) 20 s | [   20 s] first D 60.01 l 2 odd: eigenvalue -1.064322359+0.000000000j; |R_T1| / (size of its terms) at 4 points of the disc, at most 1.5e-10
+friction exit 1 (wanted 1) 5 s | 2 FAILED
+flat exit 0 (wanted 0) 1 s | PASS
+flat_parity exit 1 (wanted 1) 1 s | 12 FAILED
+zero_parity exit 1 (wanted 1) 38 s |   [FAIL] l = 0, J 46, M 17, even: |Mat v|/|v| = 0.0e+00 for v from Y; lam nearest 0: -0.00e+00-0.00e+00j; angle to its eigenvector: 1 - cos = 1.0e+00
+a1 exit 1 (wanted 1) 27 s | [   28 s] first D 70 l 2 even: eigenvalue -2.000000000-0.000000000j; |R_T1| / (size of its terms) at 4 points of the disc, at most 3.1e-05
+residv_ang exit 1 (wanted 1) 29 s | [   29 s] first D 70 l 2 odd: eigenvalue -1.049183791-0.000000000j; |R_T1| / (size of its terms) at 4 points of the disc, at most 6.9e-03
+zero_60.01 exit 0 (wanted 0) 48 s |   [ok] l = 0, J 46, M 17, odd: |Mat v|/|v| = 2.7e-05 for v from Y; lam nearest 0: 1.02e-09-2.96e-10j; angle to its eigenvector: 1 - cos = 1.2e-13
+zero_45.05 exit 0 (wanted 0) 49 s |   [ok] l = 0, J 46, M 17, odd: |Mat v|/|v| = 2.9e-05 for v from Y; lam nearest 0: 4.52e-07-4.30e-08j; angle to its eigenvector: 1 - cos = 3.1e-11
+zero_150 exit 0 (wanted 0) 54 s |   [ok] l = 0, J 46, M 17, odd: |Mat v|/|v| = 2.4e-05 for v from Y; lam nearest 0: 1.00e-10-5.92e-11j; angle to its eigenvector: 1 - cos = 7.6e-14
+count_t exit 0 (wanted 0) 56 s | [   55 s] first D 60.01 l 2 even: winding of det(1 - K) on Re lam -0.1 .. 8.0, Im -2.996 .. 3.947: +0.0000; eigenvalues of the block in it: 0, poles of K in it: 0
+count_v exit 0 (wanted 0) 58 s | [   58 s] first D 60.01 l 2 even: winding of det(1 - K) on Re lam -0.5 .. 8.0, Im -2.996 .. 3.947: +0.0000; eigenvalues of the block in it: 0, poles of K in it: 0
+t_2_150 exit 0 (wanted 0) 163 s | [  162 s] first D 150 l 2 odd -: lam -2.017663851 +0.000000i  J 46 M 17  change J-8: 6.90e-11  change M-4: 1.94e-08
+v_4_150 exit 0 (wanted 0) 169 s | [  169 s] first D 150 l 4 odd +: lam -4.000277394 +3.670370i  J 46 M 17  change J-8: 1.09e-07  change M-4: 2.11e-07
+t_2_60.01 exit 0 (wanted 0) 164 s | [  164 s] first D 60.01 l 2 odd -: lam -2.191152192 +0.000000i  J 46 M 17  change J-8: 2.84e-05  change M-4: 5.16e-08
+t_4_150 exit 0 (wanted 0) 178 s | [  178 s] first D 150 l 4 odd -: lam -4.094030970 +0.000000i  J 46 M 17  change J-8: 1.49e-10  change M-4: 4.22e-08
+t_4_60.01 exit 0 (wanted 0) 140 s | [  139 s] first D 60.01 l 4 odd -: lam -5.349202708 +0.000002i  J 46 M 17  change J-8: 9.01e-03  change M-4: 2.15e-05
+v_2_150 exit 0 (wanted 0) 193 s | [  192 s] first D 150 l 2 odd +: lam -2.000059612 +3.670370i  J 46 M 17  change J-8: 4.28e-08  change M-4: 2.10e-07
+v_2_60.01 exit 0 (wanted 0) 163 s | [  163 s] first D 60.01 l 2 odd +: lam -2.000512761 +3.471606i  J 46 M 17  change J-8: 3.60e+00  change M-4: 5.04e-06
+t_2_45.05 exit 0 (wanted 0) 63 s | [   63 s] first D 45.05 l 2 odd -: lam -3.332536758 +0.000115i  J 46 M 17  change J-8: 3.06e-01  change M-4: 9.52e-03
+v_2_45.05 exit 0 (wanted 0) 66 s | [   66 s] first D 45.05 l 2 odd -: lam -1.110752153 +0.000000i  J 46 M 17  change J-8: 2.29e-03  change M-4: 2.26e-05
+t_4_45.05 exit 0 (wanted 0) 59 s | [   59 s] first D 45.05 l 4 odd -: lam -5.221195461 +0.000441i  J 46 M 17  change J-8: 2.96e+00  change M-4: 7.61e-02
+v_4_45.05 exit 0 (wanted 0) 50 s | [   49 s] first D 45.05 l 4 odd -: lam -4.449228633 +0.000042i  J 46 M 17  change J-8: 3.16e+00  change M-4: 1.83e-01
+v_4_60.01 exit 0 (wanted 0) 80 s | [   79 s] first D 60.01 l 4 odd -: lam -4.500525173 +0.000001i  J 46 M 17  change J-8: 3.31e-03  change M-4: 1.59e-05
