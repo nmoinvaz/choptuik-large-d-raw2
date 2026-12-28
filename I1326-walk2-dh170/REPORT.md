@@ -2,15 +2,21 @@
 
 ## Verdict
 
-PARTIAL. The control passed. Of the walk, three points are in the table, each solved: solution 7 at D 11.75 (start test not run), solution 8 at D 16.9 (complete) and solution 9 at D 21 again (complete). Solution 11 at D 25 is solved but its return test is `@@B11@@`. Solution 10 below D 21 is NOT solved (three runs did not converge, cause not found). Round 2 (7 at 11.3, 8 at 16.2, 9 at 18.3, 10 at 19.3, 11 at 24) did not start: dh170 is about three times slower than the Mac mini, and the cap of 9 hours ended the time. Exact commands for it are in `cmds.md` (copied to the raw folder).
+PARTIAL. The control passed. Four points are in the table: solution 7 at D 11.75 (start test not run), solution 8 at D
+16.9, solution 9 at D 21 again and solution 11 at D 25 (the last three complete). Solution 10 below D 21 is NOT solved
+(three runs did not converge, cause not found). Round 2 (7 at 11.3, 8 at 16.2, 9 at 18.3, 10 at 19.3, 11 at 24) did not
+start: dh170 is about three times slower than the Mac mini, and the cap of 9 hours ended the time. Exact commands for it
+are in `cmds.md` (copied to the raw folder).
 
-## Commits (branch `wip/i1326-walk2`, tip in the last line of this section)
+## Commits (branch `wip/i1326-walk2`, the last commit is the copy of this report)
 
 - `c05f2fdfa` data: solution 7 at D 11.75 and solution 8 at D 16.9 solved on dh170 (2 rows)
 - `fc0698867` data: solution 9 at D 21 solved again on dh170 with its return test (1 row)
-@@COMMITS@@
+- `b0673edf0` data: solution 11 at D 25 solved on dh170 with its return test (1 row; replaces the earlier row of D 25,
+  which had no step in points and no return test)
 
-Raw output: `I1326-walk2-dh170` in choptuik-large-d-raw2. Three early pushes contained `md-107a-site`, `__pycache__` and series text states by mistake; they were removed in later commits but stay in history (no force push is allowed there).
+Raw output: `I1326-walk2-dh170` in choptuik-large-d-raw2. Three early pushes contained `md-107a-site`, `__pycache__` and
+series text states by mistake; they were removed in later commits but stay in history (no force push is allowed there).
 
 ## Results
 
@@ -20,10 +26,12 @@ Raw output: `I1326-walk2-dh170` in choptuik-large-d-raw2. Three early pushes con
 | 7 at 11.75 | 5.4432030751329 | +5.6e-7 (forecast +3e-7) | -2.9e-7 | +6.0e-13 | not run (start 1.8e-7 off) | 2497 s of solves, 10.64 GB |
 | 8 at 16.9 | 4.0275816700721 | -9.1e-7 (forecast -1.5e-6) | +1.0e-9 | -1.0e-9 | returns 5.9e-22, start 4.0e-5 off | 1123 s, 6.54 GB |
 | 9 at 21 | 3.4953975150669 | -1.68e-6 (forecast -1.7e-6) | +1.8e-11 | -1.9e-11 | returns 4.1e-16, start 3.5e-5 off | 822 s, 7.63 GB |
-| 11 at 25 | 3.2795316698791 | -6.1e-7 | +1.7e-10 | -2.5e-10 | @@B11@@ | 576 s, 12.7 GB |
+| 11 at 25 | 3.2795316698791 | -6.1e-7 | +1.7e-10 | -2.5e-10 | returns 3.8e-11, start 3.3e-5 off, back to +1.0e-12 (stop 1e-11, not the tool's 1e-14) | 576 s, 12.7 GB |
 | 10 at 20.2 and 20.8 | not solved | | | | | |
 
-Each miss is the polynomial in ln(D - 3) through the five nearest points above, against the solved period. No miss was ten times the one before (largest ratio 2.4). The table error of 7 at 11.75 is 8.7e-7, from the miss, not an enclosure. The period of 9 at 21 is +4.6e-10 from the series row 3.495397514611.
+Each miss is the polynomial in ln(D - 3) through the five nearest points above, against the solved period. No miss was
+ten times the one before (largest ratio 2.4). The table error of 7 at 11.75 is 8.7e-7, from the miss, not an enclosure.
+The period of 9 at 21 is +4.6e-10 from the series row 3.495397514611.
 
 ## Commands, exit codes and decisive lines
 
@@ -44,18 +52,30 @@ Run in the worktree `~/Worktrees/choptuik-large-d/wip-i1326-walk2` with `nice -n
 
 ## Not done
 
-- Solution 10 at D 20.2, 20.8 and every point below: three runs failed. One state to D 20.2 (9 steps, ended at 3.6074 against forecast 3.8034, 41 min); one state to D 20.8 (4 steps, 3.6729 against 3.7013, 18 min); three states (D 21, 22, 23, as the note says) to D 20.2: 85 min, 23 factorings, no result, stopped by me. D 22 and D 23 at M 105 solved on the way (+1.5e-9 and +2.7e-10 from the series rows); they are not table points.
+- Solution 10 at D 20.2, 20.8 and every point below: three runs failed. One state to D 20.2 (9 steps, ended at 3.6074
+  against forecast 3.8034, 41 min); one state to D 20.8 (4 steps, 3.6729 against 3.7013, 18 min); three states (D 21,
+  22, 23, as the note says) to D 20.2: 85 min, 23 factorings, no result, stopped by me. D 22 and D 23 at M 105 solved on
+  the way (+1.5e-9 and +2.7e-10 from the series rows); they are not table points.
 - Start test (1e-5) of solution 7 at D 11.75.
 - Round 2, all five points.
 - Solution 9 at D 20.2 is not a point of this walk and was not touched.
 
 ## Wrong or missing in the notes
 
-1. The brief said the series states of solution 10 at D 22 and 23 were in no folder. They are in raw2 `I1326-s1011low-mm5/walk10/states/` (`s10_D22_M89_J1320_a0.048.txt`, `s10_D23_M89_J1140_a0.048.txt`), and those of 11 at D 24 to 26 in `walk11/states/`.
-2. `log_inputs.py back` stops Newton at 1e-14 (`s.newton(X, 20, 1e-14, ...)`). For solution 11 at D 25 the floor is about 3e-12, so it runs all 20 iterations at about 520 s: the note's `$TEST back $X --off=1e-5` timed out at 2 h (exit 124). With the stop at 1e-11 it takes 45 min. The tool should take `--tol`.
-3. `log_colloc.py rows OUT.csv SRC...` rewrites the whole table from the sources given, so adding a row to `points_log_s6_s11.csv` needs all earlier sources, or a merge (`mergerows.py` in the out folder does it by (solution, D)).
-4. The hc link to `nathans-macbook-air-m5-3/t5` returned "not connected" on every try; no message reached t5 until the end.
-5. A solve of 10 from one state does not converge at 0.8% or 3.5% off the period. The note's three-state start is needed. I do not know why the three-state start also failed at D 20.2 (its first M 105 solve showed 1/condition 1e-8 to 3e-8 in blocks 1 and 2 with a shift of 136 at every factoring).
+1. The brief said the series states of solution 10 at D 22 and 23 were in no folder. They are in raw2
+   `I1326-s1011low-mm5/walk10/states/` (`s10_D22_M89_J1320_a0.048.txt`, `s10_D23_M89_J1140_a0.048.txt`), and those of 11
+   at D 24 to 26 in `walk11/states/`.
+2. `log_inputs.py back` stops Newton at 1e-14 (`s.newton(X, 20, 1e-14, ...)`). For solution 11 at D 25 the floor is
+   about 3e-12, so it runs all 20 iterations at about 520 s: the note's `$TEST back $X --off=1e-5` timed out at 2 h
+   (exit 124). With the stop at 1e-11 it takes 45 min. The tool should take `--tol`.
+3. `log_colloc.py rows OUT.csv SRC...` rewrites the whole table from the sources given, so adding a row to
+   `points_log_s6_s11.csv` needs all earlier sources, or a merge (`mergerows.py` in the out folder does it by (solution,
+   D)).
+4. The hc link to `nathans-macbook-air-m5-3/t5` returned "not connected" on every try; no message reached t5 until the
+   end.
+5. A solve of 10 from one state does not converge at 0.8% or 3.5% off the period. The note's three-state start is
+   needed. I do not know why the three-state start also failed at D 20.2 (its first M 105 solve showed 1/condition 1e-8
+   to 3e-8 in blocks 1 and 2 with a shift of 136 at every factoring).
 
 ## Proposed findings row (status: numerical evidence, partial)
 
@@ -63,4 +83,8 @@ Run in the worktree `~/Worktrees/choptuik-large-d/wip-i1326-walk2` with `nice -n
 
 ## Proposed issue comment
 
-dh170 (6 threads, M 89 to 113) walked solutions 7 to 11 below their lowest D. Control 7 at D 12.2: period 5.2183909357, -1.0e-8 from 5.218390946. New rows in `hp/data/points_log_s6_s11.csv` (branch wip/i1326-walk2): 7 at 11.75 (5.4432030751), 8 at 16.9 (4.0275816701), 9 at 21 (3.4953975151), 11 at 25 (3.2795316699). Solution 10 at D 20.2 and 20.8 did not converge from one or three states; 7 at 11.3, 8 at 16.2, 9 at 18.3, 10 at 19.3 and 11 at 24 were not run. Raw: I1326-walk2-dh170 in choptuik-large-d-raw2.
+dh170 (6 threads, M 89 to 113) walked solutions 7 to 11 below their lowest D. Control 7 at D 12.2: period 5.2183909357,
+-1.0e-8 from 5.218390946. New rows in `hp/data/points_log_s6_s11.csv` (branch wip/i1326-walk2): 7 at 11.75
+(5.4432030751), 8 at 16.9 (4.0275816701), 9 at 21 (3.4953975151), 11 at 25 (3.2795316699). Solution 10 at D 20.2 and
+20.8 did not converge from one or three states; 7 at 11.3, 8 at 16.2, 9 at 18.3, 10 at 19.3 and 11 at 24 were not run.
+Raw: I1326-walk2-dh170 in choptuik-large-d-raw2.
