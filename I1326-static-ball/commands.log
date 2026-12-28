@@ -1,0 +1,13 @@
+$ -I ~/wstarcore/solver/cauchy/static_ball.py derive -> exit 0 :: PASS
+$ -I ~/wstarcore/solver/cauchy/static_ball.py derive --mutate=ricci -> exit 1 :: 2 FAILED
+$ -I ~/wstarcore/solver/cauchy/static_ball.py derive --mutate=rate -> exit 1 :: 5 FAILED
+$ -I ~/wstarcore/solver/cauchy/static_ball.py ball -> exit 0 :: PASS
+$ -I ~/wstarcore/solver/cauchy/static_ball.py ball --mutate=exponent -> exit 1 :: 10 FAILED
+$ -I ~/wstarcore/solver/cauchy/ball_slice.py selftest -> exit 0 :: PASS
+$ -I ~/wstarcore/solver/cauchy/ball_slice.py selftest --mutate=planted -> exit 1 :: 1 FAILED
+$ -I ~/wstarcore/solver/cauchy/ball_slice.py check ~/instar/s3_D8.5_M41_J1100.txt.gz 8.5 3 -> exit 0 :: PASS
+$ -I ~/wstarcore/solver/cauchy/ball_slice.py check ~/instar/s4_D8.5_M57_J2800.txt.gz 8.5 4 -> exit 0 :: PASS
+$ -I ~/wstarcore/solver/cauchy/ball_slice.py check ~/instar/s5_D9.5m65_D9.5_M65_N124_1.3_0.022_n1.npz 9.5 5 -> exit 0 :: PASS
+$ -I ~/wstarcore/solver/cauchy/ball_slice.py check ~/instar/s5_D10_n112_D10_M57_N112_1.3_0.0276_n1.npz 10 5 -> exit 0 :: PASS
+$ -I ~/wstarcore/solver/cauchy/ball_slice.py check ~/instar/s3_D8.5_M41_J1100.txt.gz 8.5 3 --mutate=omega -> exit 1 :: 1 FAILED
+$ -I ~/wstarcore/solver/cauchy/ball_slice.py check ~/instar/s3_D8.5_M41_J1100.txt.gz 8.5 3 --mutate=cone -> exit 1 :: 1 FAILED
