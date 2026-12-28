@@ -1,0 +1,17 @@
+== 20:51 mode_field.py walk ~/Source/out-modes11/s11_Dinf_M57_J180_a0.0158017.txt --J=140 --M=51 --top=1.08 --out=~/Source/out-modes11/top108 --list=~/Source/out-modes11/top108/spectrum_J140_M51.json --pieces=48 --procs=3
+walk along Re -2.1 and 7.89156e+19, |Im| <= 6.975813, scalings 0.7 and 0.85, 48 pieces a side, 3 processes; 0 points read
+    point 1: z = 7.89156e+19+0.871977i, 4.95 s a point, 7 s in all
+    point 101: z = 0.38149+6.97581i, 4.64 s a point, 164 s in all
+    point 201: z = -2.1+0i, 4.64 s a point, 321 s in all
+    point 301: z = -2.1+1.41696i, 4.67 s a point, 479 s in all
+    point 401: z = -2.1+5.43169i, 4.76 s a point, 639 s in all
+    point 501: z = -2.1+1.79845i, 4.88 s a point, 794 s in all
+    point 601: z = -1.01907+6.97581i, 4.73 s a point, 953 s in all
+    point 701: z = -0.257792+6.97581i, 4.85 s a point, 1114 s in all
+segment right: 4 steps, argument +0.000000, largest step 0.000, scalings differ by at most 0.0e+00
+segment top  : 191 steps, argument +3.349479, largest step 0.642, scalings differ by at most 2.1e-04
+segment left : 199 steps, argument +94.039798, largest step 0.696, scalings differ by at most 7.0e-04
+winding 30.999970: 31 eigenvalues in the rectangle, the list holds 31
+total 1255 s
+PASS walk_J140_M51_p48
+exit 0

@@ -1,0 +1,38 @@
+== 19:00 mode_field.py spectrum ~/Source/out-modes11/s11_Dinf_M57_J180_a0.0158017.txt --J=120 --M=43 --top=1.08 --out=~/Source/out-modes11/top108 --procs=1
+state ~/Source/out-modes11/s11_Dinf_M57_J180_a0.0158017.txt (bfc8e5f1b7d80663), block (120, 43), order 10648, omega 6.459085965696718
+dense eigenvalues in 745 s
+31 with Re > -2.1 and |Im| <= 1.08 omega; 0 near the top side
+  lam +4.856536344919 +2.433843603119i  L +6.856536344919  step 1.1e-13  scalings 8.3e-14  from dense 2.8e-11
+  lam +4.856536344919 -2.433843603119i  L +6.856536344919  step 7.0e-14  scalings 2.6e-13  from dense 2.8e-11
+  lam +4.330382514074 -3.506024184670i  L +6.330382514074  step 6.3e-13  scalings 6.7e-13  from dense 5.8e-10
+  lam +4.330382514073 +3.506024184670i  L +6.330382514073  step 5.4e-13  scalings 9.9e-13  from dense 2.7e-10
+  lam +3.801957085870 +4.569116621250i  L +5.801957085870  step 8.4e-12  scalings 3.8e-12  from dense 1.6e-09
+  lam +3.801957085866 -4.569116621255i  L +5.801957085866  step 8.0e-12  scalings 4.9e-12  from dense 5.4e-09
+  lam +3.271209874363 -5.623796720558i  L +5.271209874363  step 8.2e-12  scalings 2.7e-11  from dense 2.9e-08
+  lam +3.271209874330 +5.623796720555i  L +5.271209874330  step 2.1e-11  scalings 4.1e-11  from dense 6.3e-09
+  lam +2.738086720674 -6.670857516948i  L +4.738086720674  step 8.1e-11  scalings 2.4e-10  from dense 1.1e-07
+  lam +2.738086720668 +6.670857517092i  L +4.738086720668  step 9.0e-11  scalings 5.3e-11  from dense 2.2e-08
+  lam +2.738086720062 +6.247314417301i  L +4.738086720062  step 1.1e-10  scalings 2.2e-10  from dense 6.0e-08
+  lam +2.738086720054 -6.247314417286i  L +4.738086720054  step 1.3e-11  scalings 4.1e-11  from dense 1.7e-08
+  lam +2.202913145806 +5.206443753395i  L +4.202913145806  step 2.9e-10  scalings 2.8e-10  from dense 2.6e-07
+  lam +2.202913145181 -5.206443753079i  L +4.202913145181  step 4.8e-10  scalings 4.4e-10  from dense 5.3e-08
+  lam +1.666872673776 -4.170305704378i  L +3.666872673776  step 1.0e-09  scalings 7.0e-10  from dense 8.2e-08
+  lam +1.666872673740 +4.170305704300i  L +3.666872673740  step 1.1e-09  scalings 1.5e-09  from dense 1.2e-06
+  lam +1.132349707267 +3.136873145241i  L +3.132349707267  step 6.0e-09  scalings 1.3e-08  from dense 4.4e-06
+  lam +1.132349700102 -3.136873149620i  L +3.132349700102  step 2.0e-09  scalings 5.6e-09  from dense 3.2e-07
+  lam +0.603990362481 +2.106180496782i  L +2.603990362481  step 1.2e-08  scalings 3.5e-08  from dense 1.2e-05
+  lam +0.603990370260 -2.106180495930i  L +2.603990370260  step 1.8e-08  scalings 3.4e-08  from dense 2.8e-06
+  lam +0.050137086942 +1.067051968737i  L +2.050137086942  step 5.5e-08  scalings 8.7e-08  from dense 2.2e-05
+  lam +0.050137037609 -1.067051856956i  L +2.050137037609  step 6.0e-08  scalings 9.8e-08  from dense 1.2e-05
+  lam +0.000000000000 +6.459085965697i  L +2.000000000000  step 0.0e+00  scalings 0.0e+00  from dense 0.0e+00
+  lam -0.000000000000 -6.459085965697i  L +2.000000000000  step 0.0e+00  scalings 0.0e+00  from dense 0.0e+00
+  lam +0.000000050220 -0.000000004510i  L +2.000000050220  step 9.4e-08  scalings 9.7e-08  from dense 1.6e-05
+  lam -1.000001247313 +0.000003657440i  L +0.999998752687  step 2.9e-06  scalings 4.4e-06  from dense 6.2e-04
+  lam -0.999993918352 -6.459085965574i  L +1.000006081648  step 2.5e-08  scalings 3.2e-08  from dense 5.2e-06
+  lam -0.999993949137 +6.459085962508i  L +1.000006050863  step 5.7e-09  scalings 1.4e-08  from dense 2.8e-06
+  lam -1.999982225396 -0.000017032655i  L +0.000017774604  step 3.6e-05  scalings 2.5e-05  from dense 9.0e-03
+  lam -2.056511418649 -6.459094948956i  L -0.056511418649  step 6.4e-05  scalings 4.5e-05  from dense 4.0e-02
+  lam -2.056503338578 +6.459086147028i  L -0.056503338578  step 1.9e-05  scalings 7.0e-05  from dense 3.6e-02
+rates 0, 1, 2 missed by at most 2.5e-05, the copies at Im +-omega by 5.7e-02; 0 found twice; total 1061 s
+PASS spectrum_J120_M43
+exit 0
