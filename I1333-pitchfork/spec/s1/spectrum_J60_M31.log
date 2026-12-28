@@ -1,0 +1,18 @@
+state ~/inpitch/law_states/n1.txt (3f10a8603a8474d7), block (60, 31), order 3904, omega 3.82213590495805
+dense eigenvalues in 67 s
+13 with Re > -4.1 and |Im| <= 1.08 omega; 0 near the top side
+  lam -0.000000000000 -0.000000000000i  L +2.000000000000  step 1.6e-12  scalings 2.7e-15  from dense 1.6e-12
+  lam +0.000000000000 +3.822135904958i  L +2.000000000000  step 0.0e+00  scalings 0.0e+00  from dense 0.0e+00
+  lam +0.000000000000 -3.822135904958i  L +2.000000000000  step 0.0e+00  scalings 0.0e+00  from dense 0.0e+00
+  lam -1.000000000000 -3.822135904958i  L +1.000000000000  step 2.5e-13  scalings 2.3e-15  from dense 2.5e-13
+  lam -1.000000000000 +3.822135904958i  L +1.000000000000  step 1.2e-13  scalings 1.8e-15  from dense 1.2e-13
+  lam -1.000000000000 -0.000000000000i  L +1.000000000000  step 4.0e-13  scalings 1.0e-14  from dense 4.0e-13
+  lam -2.000000000000 -0.000000000000i  L -0.000000000000  step 1.1e-12  scalings 2.9e-14  from dense 1.1e-12
+  lam -2.000000000000 +3.822135904958i  L +0.000000000000  step 5.8e-12  scalings 1.5e-13  from dense 5.8e-12
+  lam -2.000000000000 -3.822135904958i  L +0.000000000000  step 5.5e-12  scalings 2.0e-14  from dense 5.5e-12
+  lam -3.270057991068 -3.415808977460i  L -1.270057991068  step 2.2e-12  scalings 5.0e-13  from dense 1.2e-10
+  lam -3.270057991066 +3.415808977458i  L -1.270057991066  step 4.2e-12  scalings 3.8e-12  from dense 1.6e-10
+  lam -3.381665447248 -3.822135904958i  L -1.381665447248  step 5.1e-12  scalings 3.2e-12  from dense 2.5e-10
+  lam -3.381665447240 +3.822135904958i  L -1.381665447240  step 1.2e-11  scalings 9.5e-12  from dense 4.1e-10
+rates 0, 1, 2 missed by at most 1.4e-14, the copies at Im +-omega by 3.2e-13; 0 found twice; total 74 s
+PASS spectrum_J60_M31

@@ -1,0 +1,88 @@
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py check
+184 rows ({'rate': 56, 'multiplicity': 7, 'scan': 63, 'control': 6, 'count': 52}), 10 solutions in mode_field.csv, 0 faults, 0 branch candidates
+exit 0
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py check --mutate=swap
+  FAIL solution 10, mode_field swap: a real opposite-parity rate +2.000000
+214 rows ({'rate': 86, 'multiplicity': 7, 'scan': 63, 'control': 6, 'count': 52}), 10 solutions in mode_field.csv, 3 faults, 30 branch candidates (mutation swap)
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py check --mutate=shifts
+  FAIL solution 7, mode_field 110,37: a real opposite-parity rate -0.000000
+184 rows ({'rate': 56, 'multiplicity': 7, 'scan': 63, 'control': 6, 'count': 52}), 10 solutions in mode_field.csv, 0 faults, 42 branch candidates (mutation shifts)
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py check --mutate=count
+  FAIL mutation count: one count raised by one
+184 rows ({'rate': 56, 'multiplicity': 7, 'scan': 63, 'control': 6, 'count': 52}), 10 solutions in mode_field.csv, 0 faults, 2 branch candidates (mutation count)
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py check --mutate=edge
+  FAIL solution 2, D 8, rt M=24: -1 zeros in the opposite-parity strip left of 0
+184 rows ({'rate': 56, 'multiplicity': 7, 'scan': 63, 'control': 6, 'count': 52}), 10 solutions in mode_field.csv, 0 faults, 9 branch candidates (mutation edge)
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py check --mutate=rt
+  FAIL lambda / mu = 3.64723385 is not 4 pi / Delta = 1.82361692
+184 rows ({'rate': 56, 'multiplicity': 7, 'scan': 63, 'control': 6, 'count': 52}), 10 solutions in mode_field.csv, 1 faults, 0 branch candidates (mutation rt)
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py check --mutate=dict
+  FAIL the K program's opposite-parity rate -1.3806654473000002 of solution 1 is none of the test field's [-1.381665346, -1.381665447]
+184 rows ({'rate': 56, 'multiplicity': 7, 'scan': 63, 'control': 6, 'count': 52}), 10 solutions in mode_field.csv, 1 faults, 0 branch candidates (mutation dict)
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py multiplicity ~/inpitch/law_states/n1.txt --J=40 --M=21 --list=~/outpitchfork/spec/s1/spectrum_J40_M21.json
+  listed eigenvalues inside the circle: 1
+  PASS: the eigenvalue -2 + i omega is simple
+exit 0
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py multiplicity ~/inpitch/law_states/n1.txt --J=30 --M=15 --mutate=center
+  scaling 0.85: winding +0.000000 round -1.500 +3.822136i, radius 0.3, 96 steps, largest 0.14 rad
+  FAIL: not a count of one
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py multiplicity ~/inpitch/law_states/n1.txt --J=30 --M=15 --mutate=double
+  scaling 0.85: winding +2.000000 round -2.000 +3.822136i, radius 0.3, 96 steps, largest 0.29 rad
+  FAIL: not a count of one
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py shiftmap ~/inpitch/law_states/n1.txt --J=40 --M=41 --im=1
+  other p entries relative to it, powers < 12, |mu| <= 15: 1.2e-11; g relative to it: 7.1e-12
+  PASS: the image is a constant
+exit 0
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py shiftmap ~/inpitch/law_states/n1.txt --J=40 --M=41 --im=0
+  other p entries relative to it, powers < 12, |mu| <= 15: 1.0e+00; g relative to it: 3.4e-01
+  FAIL: the image is no constant
+exit 1
+
+$ ~/venv/bin/python solver/newmath/winding_pitchfork.py periods ~/inpitch/law_states/n1.txt --solution=1
+  n1.txt: solution 1, D inf, 2 pi / omega 1.6438937451254, table 1.6438937451254 (row), relative +1.3e-18
+exit 0
+
+$ ~/venv/bin/python wrap_prose.py --since 645e0ec79
+notes/WINDING_MODES.md: 1 prose lines over 120, 0 at 645e0ec79
+1 of 352 files gained prose lines over 120 since 645e0ec79
+exit 1
+
+$ ~/venv/bin/python proof_status_lint.py
+proof_status_lint: 0 lines listed, 56 results in the reference
+exit 0
+
+$ ~/venv/bin/python check_links.py
+3027 links checked, 0 broken (40 in quoted proposal text, also resolved from the root); 0 split table rows
+exit 0
+
+$ ~/venv/bin/python make_doc_index.py check
+check: pass
+exit 0
+
+$ ~/venv/bin/python check_csv_makers.py
+737 tracked CSVs: 660 named by a script, 127 covered by the registry (51 by both), 106 registry rows
+exit 0
+
+$ ~/venv/bin/python check_la_sites.py
+check_la_sites: 397 files (369 under solver/proof, 28 outside it), 3215 sites, 3215 exempt (132 in the 30 files of the claim of #1159, 3083 outside it), 0 left, 0 stale exemptions, 0 false premises
+exit 0
+

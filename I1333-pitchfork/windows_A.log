@@ -1,0 +1,5 @@
+00:51 first_inf.npz window
+state first_inf.npz: D inf, box (36, 17), Re -1.5 to 0.5, Im lam 3.3221 to 4.3221: winding +2.000000 (68 points, largest phase step 0.76); poles 1; zeros +3.000000
+00:51 lo_17_46_70.npz window
+Terminated                 nice -n 10 ~/venv/bin/python $P window $st --box=36:17 --a=-1.5 --b=0.5 --h=0.5 --csv=$HOME/outpitchfork/windows/windows.csv
+00:53 done

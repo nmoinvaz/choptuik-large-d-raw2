@@ -1,0 +1,52 @@
+16:27 first_inf box 36:17 opposite
+state first_inf.npz: D inf, omega np.float64(3.8221359049586514), box (36, 17), 666 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.05
+  0 sign changes; largest phase step between neighbours without one: 6.25e-05 pi
+state first_inf.npz: D inf, omega 3.8221359049586514, box (36, 17), 666 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  sign change at L = -1.381665421 (the phase of det turned 1.000 pi between the two grid points)
+  1 sign changes; largest phase step between neighbours without one: 1.06e-05 pi
+16:28 first_inf box 44:17 opposite
+state first_inf.npz: D inf, omega 3.8221359049586514, box (44, 17), 810 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.05
+  0 sign changes; largest phase step between neighbours without one: 1.73e-04 pi
+state first_inf.npz: D inf, omega 3.8221359049586514, box (44, 17), 810 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  sign change at L = -1.381665421 (the phase of det turned 1.000 pi between the two grid points)
+  1 sign changes; largest phase step between neighbours without one: 1.26e-04 pi
+16:30 first_inf control (solution's parity)
+state first_inf.npz: D inf, omega 3.8221359049586514, box (36, 17), 666 unknowns, shift 0 omega, L in [-0.45, 2.95] step 0.05
+  sign change at L = 0.000000000 (the phase of det turned 0.889 pi between the two grid points)
+  sign change at L = 1.000000000 (the phase of det turned 0.823 pi between the two grid points)
+  sign change at L = 2.000000000 (the phase of det turned 0.923 pi between the two grid points)
+  3 sign changes; largest phase step between neighbours without one: 1.77e-01 pi
+16:32 first_10000 box 36:17 opposite
+state first_10000.npz: D 10000, omega 3.8197257795807635, box (36, 17), 666 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.05
+  0 sign changes; largest phase step between neighbours without one: 6.36e-05 pi
+state first_10000.npz: D 10000, omega 3.8197257795807635, box (36, 17), 666 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  sign change at L = -1.381591845 (the phase of det turned 1.000 pi between the two grid points)
+  1 sign changes; largest phase step between neighbours without one: 1.15e-05 pi
+16:35 first_10000 box 44:17 opposite
+state first_10000.npz: D 10000, omega 3.8197257795807635, box (44, 17), 810 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.05
+  0 sign changes; largest phase step between neighbours without one: 1.75e-04 pi
+state first_10000.npz: D 10000, omega 3.8197257795807635, box (44, 17), 810 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  sign change at L = -1.381591797 (the phase of det turned 1.000 pi between the two grid points)
+  1 sign changes; largest phase step between neighbours without one: 1.28e-04 pi
+16:40 first_10000 control (solution's parity)
+state first_10000.npz: D 10000, omega 3.8197257795807635, box (36, 17), 666 unknowns, shift 0 omega, L in [-0.45, 2.95] step 0.05
+  sign change at L = 0.000000000 (the phase of det turned 0.935 pi between the two grid points)
+  sign change at L = 1.000000000 (the phase of det turned 0.667 pi between the two grid points)
+  sign change at L = 2.000302962 (the phase of det turned 1.000 pi between the two grid points)
+  3 sign changes; largest phase step between neighbours without one: 3.33e-01 pi
+16:44 first_2002 box 36:17 opposite
+state first_2002.npz: D 2002, omega 3.810140602518772, box (36, 17), 666 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.05
+  0 sign changes; largest phase step between neighbours without one: 6.82e-05 pi
+state first_2002.npz: D 2002, omega 3.810140602518772, box (36, 17), 666 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  sign change at L = -1.381125796 (the phase of det turned 1.000 pi between the two grid points)
+  1 sign changes; largest phase step between neighbours without one: 1.50e-05 pi
+16:47 first_2002 box 44:17 opposite
+state first_2002.npz: D 2002, omega 3.810140602518772, box (44, 17), 810 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.05
+  0 sign changes; largest phase step between neighbours without one: 1.83e-04 pi
+state first_2002.npz: D 2002, omega 3.810140602518772, box (44, 17), 810 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  sign change at L = -1.381125751 (the phase of det turned 1.000 pi between the two grid points)
+  1 sign changes; largest phase step between neighbours without one: 1.36e-04 pi
+00:22 first_2002 control (solution's parity)
+state first_2002.npz: D 2002, omega 3.810140602518772, box (36, 17), 666 unknowns, shift 0 omega, L in [-0.45, 2.95] step 0.05
+Terminated                 nice -n 10 ~/venv/bin/python $P scan $S/$st.npz --box=36:17 --shift=0 --lo=-0.45 --hi=2.95 --step=0.05 --csv=$OUT/scans.csv
+00:22 done

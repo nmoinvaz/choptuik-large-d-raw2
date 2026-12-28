@@ -1,0 +1,28 @@
+00:22 lo_17_46_70 box 36:17 opposite
+state lo_17_46_70.npz: D 70, omega 3.516180573887072, box (36, 17), 666 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.1
+  0 sign changes; largest phase step between neighbours without one: 5.92e-04 pi
+state lo_17_46_70.npz: D 70, omega 3.516180573887072, box (36, 17), 666 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  sign change at L = -1.105859375 (the phase of det turned 0.995 pi between the two grid points)
+  1 sign changes; largest phase step between neighbours without one: 5.02e-03 pi
+00:24 lo_17_46_50 box 36:17 opposite
+state lo_17_46_50.npz: D 50, omega 3.4116979835139243, box (36, 17), 666 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.1
+  0 sign changes; largest phase step between neighbours without one: 3.72e-01 pi
+state lo_17_46_50.npz: D 50, omega 3.4116979835139243, box (36, 17), 666 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  0 sign changes; largest phase step between neighbours without one: 2.09e-03 pi
+00:26 lo_17_46_45.05 box 36:17 opposite
+state lo_17_46_45.05.npz: D 45.05, omega 3.3737435439970183, box (36, 17), 666 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.1
+  0 sign changes; largest phase step between neighbours without one: 1.96e-01 pi
+state lo_17_46_45.05.npz: D 45.05, omega 3.3737435439970183, box (36, 17), 666 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  0 zeros, 0 poles; largest phase step between neighbours without one: 2.99e-03 pi
+00:27 lo_17_46_45.05 box 44:17 opposite
+state lo_17_46_45.05.npz: D 45.05, omega 3.3737435439970183, box (44, 17), 810 unknowns, shift 1 omega, L in [-0.95, 2.95] step 0.1
+  0 zeros, 0 poles; largest phase step between neighbours without one: 3.09e-01 pi
+state lo_17_46_45.05.npz: D 45.05, omega 3.3737435439970183, box (44, 17), 810 unknowns, shift 1 omega, L in [-1.95, -1.05] step 0.05
+  0 zeros, 0 poles; largest phase step between neighbours without one: 1.18e-02 pi
+00:30 lo_17_46_45.05 control (solution's parity)
+state lo_17_46_45.05.npz: D 45.05, omega 3.3737435439970183, box (36, 17), 666 unknowns, shift 0 omega, L in [-0.45, 2.95] step 0.1
+  sign change at L = -0.004141808, a zero (the phase of det turned 1.000 pi between the two grid points)
+  sign change at L = 0.998800230, a zero (the phase of det turned 1.000 pi between the two grid points)
+  sign change at L = 2.056803770, a zero (the phase of det turned 1.000 pi between the two grid points)
+  3 zeros, 0 poles; largest phase step between neighbours without one: 4.44e-07 pi
+00:33 done

@@ -1,0 +1,63 @@
+== target -2,3.8221359049580500
+mode_shift_review2.py numtest 
+  [ok] state solves kappa_s = D^2 kappa - sigma kappa^3 (own equation, sigma = 1/2, s = u t^2 / 2) (max 1.0e-13 against 1.1e+02, powers < 12, |mu| <= 25; omega 3.822135905)
+   growing test-field eigenvalues (Re > 0.05, 0 < Im < omega): 
+  [ok] the pair's rate is within 1e-5 of 0.2069764859 + 1.1873818809i (solution 2's spherical rate minus 2, data/modes_by_solution.csv) (lam = -2.0000000001+3.8221359050j)
+   eigenvalue after inverse iteration -2.000000000108+3.822135904958j, residual 4.2e-14
+   sizes: max |chi| 5.00e-01, |f| 1.00e+00, |a| 3.11e-01, |p| 1.68e+01
+  [ok] g = 0 at s = 0 (the gauge) (max |G_0| 2.2e-16)
+  [FAIL] linearized wave equation 2 P_u = c^-1 (ls + 1 + i mu om + 2T) K - G c^-1 (1 + ..) Y holds at rate lt + 2 (relative residual 2.1e-02, powers < 12)
+  [FAIL] linearized c equation G_u = sigma Y K holds at rate lt + 2 (relative residual 2.4e-03)
+  [ok] the converse recovers f = Q from (p, g) (relative difference 7.7e-16, powers < 12)
+  [ok] the converse recovers a (3.6e-16)
+  [ok] the converse recovers u = chi, the eigenvector of the test field (3.7e-15)
+2 FAILED (61 s)
+exit 0
+== target -1,3.8221359049580500
+mode_shift_review2.py numtest 
+  [ok] state solves kappa_s = D^2 kappa - sigma kappa^3 (own equation, sigma = 1/2, s = u t^2 / 2) (max 1.0e-13 against 1.1e+02, powers < 12, |mu| <= 25; omega 3.822135905)
+   growing test-field eigenvalues (Re > 0.05, 0 < Im < omega): 
+  [ok] the pair's rate is within 1e-5 of 0.2069764859 + 1.1873818809i (solution 2's spherical rate minus 2, data/modes_by_solution.csv) (lam = -1.0000000000+3.8221359050j)
+   eigenvalue after inverse iteration -1.000000000000+3.822135904958j, residual 5.2e-15
+   sizes: max |chi| 1.00e+00, |f| 1.00e+00, |a| 3.18e-01, |p| 3.45e-01
+  [ok] g = 0 at s = 0 (the gauge) (max |G_0| 8.7e-19)
+  [FAIL] linearized wave equation 2 P_u = c^-1 (ls + 1 + i mu om + 2T) K - G c^-1 (1 + ..) Y holds at rate lt + 2 (relative residual 1.0e+00, powers < 12)
+  [FAIL] linearized c equation G_u = sigma Y K holds at rate lt + 2 (relative residual 1.1e+00)
+  [FAIL] the converse recovers f = Q from (p, g) (relative difference 5.4e-02, powers < 12)
+  [FAIL] the converse recovers a (5.4e-02)
+  [FAIL] the converse recovers u = chi, the eigenvector of the test field (5.4e-02)
+5 FAILED (62 s)
+exit 0
+== target 0,3.8221359049580500
+  [ok] the pair's rate is within 1e-5 of 0.2069764859 + 1.1873818809i (solution 2's spherical rate minus 2, data/modes_by_solution.csv) (lam = -0.0000000000+3.8221359050j)
+   eigenvalue after inverse iteration 0.000000000000+3.822135904958j, residual 0.0e+00
+   sizes: max |chi| 1.00e+00, |f| 0.00e+00, |a| 0.00e+00, |p| 0.00e+00
+  [ok] g = 0 at s = 0 (the gauge) (max |G_0| 0.0e+00)
+~/wpitchfork/solver/inner_conv/mode_shift_review2.py:237: RuntimeWarning: invalid value encountered in scalar divide
+  r1, r2 = np.abs(rd(e1)).max() / s1, np.abs(rd(e2)).max() / s2
+  [FAIL] linearized wave equation 2 P_u = c^-1 (ls + 1 + i mu om + 2T) K - G c^-1 (1 + ..) Y holds at rate lt + 2 (relative residual nan, powers < 12)
+  [FAIL] linearized c equation G_u = sigma Y K holds at rate lt + 2 (relative residual nan)
+~/wpitchfork/solver/inner_conv/mode_shift_review2.py:267: RuntimeWarning: invalid value encountered in divide
+  Xb = np.zeros_like(X); Xb[0] = Qb[0] / (lt + 1j * bg.mu * om + 0j)
+~/wpitchfork/solver/inner_conv/mode_shift_review2.py:272: RuntimeWarning: invalid value encountered in scalar divide
+  dq = np.abs(rd(Qb - Qf)).max() / np.abs(rd(Qf)).max(); da = np.abs(rd(Ab - Aa)).max() / np.abs(rd(Aa)).max()
+  [FAIL] the converse recovers f = Q from (p, g) (relative difference nan, powers < 12)
+  [FAIL] the converse recovers a (nan)
+  [FAIL] the converse recovers u = chi, the eigenvector of the test field (nan)
+5 FAILED (72 s)
+exit 0
+== target -2,0
+mode_shift_review2.py numtest 
+  [ok] state solves kappa_s = D^2 kappa - sigma kappa^3 (own equation, sigma = 1/2, s = u t^2 / 2) (max 1.0e-13 against 1.1e+02, powers < 12, |mu| <= 25; omega 3.822135905)
+   growing test-field eigenvalues (Re > 0.05, 0 < Im < omega): 
+  [ok] the pair's rate is within 1e-5 of 0.2069764859 + 1.1873818809i (solution 2's spherical rate minus 2, data/modes_by_solution.csv) (lam = -2.0000000000+0.0000000000j)
+   eigenvalue after inverse iteration -2.000000000000+0.000000000000j, residual 2.6e-14
+   sizes: max |chi| 2.32e-01, |f| 1.00e+00, |a| 6.85e-01, |p| 1.09e+01
+  [ok] g = 0 at s = 0 (the gauge) (max |G_0| 2.8e-17)
+  [ok] linearized wave equation 2 P_u = c^-1 (ls + 1 + i mu om + 2T) K - G c^-1 (1 + ..) Y holds at rate lt + 2 (relative residual 3.4e-13, powers < 12)
+  [ok] linearized c equation G_u = sigma Y K holds at rate lt + 2 (relative residual 3.3e-14)
+  [ok] the converse recovers f = Q from (p, g) (relative difference 1.2e-15, powers < 12)
+  [ok] the converse recovers a (1.0e-15)
+  [ok] the converse recovers u = chi, the eigenvector of the test field (1.8e-14)
+PASS (145 s)
+exit 0

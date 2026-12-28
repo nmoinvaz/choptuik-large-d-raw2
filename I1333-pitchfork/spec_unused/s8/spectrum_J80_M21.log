@@ -1,0 +1,35 @@
+state ~/inpitch/law_states/n8.txt (c9f3a8154a61a162), block (80, 21), order 3564, omega 5.840883775328005
+dense eigenvalues in 62 s
+30 with Re > -4.1 and |Im| <= 1.08 omega; 4 near the top side
+  lam +3.351841244906 -4.218442748151i  L +5.351841244906  step 6.5e-12  scalings 6.6e-14  from dense 6.5e-12
+  lam +3.351841244906 +4.218442748151i  L +5.351841244906  step 3.3e-12  scalings 2.8e-14  from dense 3.3e-12
+  lam +2.811975100715 +5.302162390310i  L +4.811975100715  step 4.2e-13  scalings 1.1e-12  from dense 2.6e-11
+  lam +2.811975100715 -5.302162390311i  L +4.811975100715  step 3.4e-13  scalings 8.7e-13  from dense 5.2e-11
+  lam +2.269648190292 +5.306669431378i  L +4.269648190292  step 4.6e-12  scalings 2.0e-12  from dense 7.3e-10
+  lam +2.269648190288 -5.306669431379i  L +4.269648190288  step 3.2e-12  scalings 3.1e-13  from dense 1.2e-10
+  lam +1.724493713687 -4.242902062652i  L +3.724493713687  step 1.5e-11  scalings 2.4e-11  from dense 1.3e-09
+  lam +1.724493713702 +4.242902062644i  L +3.724493713702  step 1.6e-11  scalings 5.7e-11  from dense 3.9e-09
+  lam +1.179776411370 -3.186001670973i  L +3.179776411370  step 5.2e-11  scalings 2.1e-10  from dense 5.5e-09
+  lam +1.179776411373 +3.186001670969i  L +3.179776411373  step 3.4e-11  scalings 2.8e-10  from dense 1.8e-08
+  lam +0.803062776316 +3.980411885977i  L +2.803062776316  step 4.4e-12  scalings 5.0e-12  from dense 8.0e-10
+  lam +0.803062776314 -3.980411885982i  L +2.803062776314  step 1.1e-11  scalings 9.4e-12  from dense 1.7e-09
+  lam +0.641810611141 +2.135240126709i  L +2.641810611141  step 2.5e-10  scalings 1.2e-09  from dense 6.5e-08
+  lam +0.641810611185 -2.135240126714i  L +2.641810611185  step 5.1e-10  scalings 5.4e-10  from dense 2.6e-08
+  lam +0.137785107587 +1.061336060861i  L +2.137785107587  step 1.6e-09  scalings 1.3e-09  from dense 1.6e-07
+  lam +0.137785107468 -1.061336057857i  L +2.137785107468  step 3.3e-09  scalings 2.4e-09  from dense 3.0e-08
+  lam +0.112412836070 +0.000000000410i  L +2.112412836070  step 5.7e-10  scalings 1.0e-09  from dense 5.3e-08
+  lam -0.000000000000 +5.840883775328i  L +2.000000000000  step 0.0e+00  scalings 0.0e+00  from dense 0.0e+00
+  lam +0.000000000000 -5.840883775328i  L +2.000000000000  step 0.0e+00  scalings 0.0e+00  from dense 0.0e+00
+  lam -0.000307545090 +1.648963844857i  L +1.999692454910  step 5.1e-11  scalings 4.7e-10  from dense 1.2e-08
+  lam -0.000307546289 -1.648963845082i  L +1.999692453711  step 1.0e-09  scalings 1.4e-09  from dense 4.2e-08
+  lam -0.316599143892 -0.000000003923i  L +1.683400856108  step 3.0e-09  scalings 6.4e-09  from dense 2.1e-07
+  lam -0.318606034799 +2.955790139021i  L +1.681393965201  step 1.4e-10  scalings 9.7e-11  from dense 2.4e-09
+  lam -0.318606034623 -2.955790139632i  L +1.681393965377  step 4.5e-10  scalings 5.9e-10  from dense 1.9e-09
+  lam -1.001863132608 -5.840881854548i  L +0.998136867392  step 1.4e-12  scalings 1.6e-12  from dense 3.4e-11
+  lam -1.001863132609 +5.840881854547i  L +0.998136867391  step 9.1e-13  scalings 8.4e-13  from dense 1.0e-10
+  lam -1.437247977812 -0.000000025191i  L +0.562752022188  step 5.7e-08  scalings 1.5e-07  from dense 7.4e-06
+  lam -1.482735980900 +0.000000058620i  L +0.517264019100  step 5.7e-08  scalings 4.2e-08  from dense 6.9e-06
+  lam -3.907474150301 +1.378246889906i  L -1.907474150301  step 6.5e-09  scalings 4.0e-09  from dense 8.5e-07
+  lam -3.907474147475 -1.378246886961i  L -1.907474147475  step 6.1e-09  scalings 5.4e-09  from dense 3.7e-07
+rates 0, 1, 2 missed by at most 5.2e-01, the copies at Im +-omega by 1.0e+00; 0 found twice; total 84 s
+FAIL spectrum_J80_M21
