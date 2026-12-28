@@ -1,0 +1,51 @@
+start 01:42
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 4e-08, 2: 7e-08, 3: 1e-08 with a shift of 120
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 4e-08, 2: 7e-08, 3: 1e-08 with a shift of 120
+D 22 M 89 N 3x36+74 uend 1.3 u0 0.162 bend n1: Delta 3.3580082550850  start off by -1.8e-09    6 steps (2 LU), last 3e-17, residual 4e-21 (floor 2e-58)  tails N 7e-31 M 1e-13  cone 0.263 to 0.429  284 s, 6.0 GB  factors 18.0 s (LU 15.6), 2.50 GB and 0.11 of columns, 4 passes to 2e-33 in 19.4 s, small system 212 with condition 3e+16 (bound 5e+27), 212 weak columns in quad-double 5 passes to 5e-67 in 34 s, smallest singular value about 8e-47, residual of the whole system 1e-51, the last of 1 sweeps changed the step by 1e-17, at the cone the last coefficients are 3e-46, 3.8e+00 of that value
+solve 22 rc 0
+  blocks, 1/condition (bound 1e-12): 0: 7e-12, 1: 3e-08, 2: 6e-08, 3: 1e-08 with a shift of 120
+  blocks, 1/condition (bound 1e-12): 0: 7e-12, 1: 3e-08, 2: 6e-08, 3: 1e-08 with a shift of 120
+D 23 M 89 N 3x36+74 uend 1.3 u0 0.184 bend n1: Delta 3.2352005535632  start off by +1.3e-08    5 steps (2 LU), last 1e-16, residual 1e-20 (floor 2e-58)  tails N 2e-31 M 1e-13  cone 0.235 to 0.373  266 s, 6.0 GB  factors 17.1 s (LU 14.8), 2.50 GB and 0.11 of columns, 4 passes to 4e-34 in 19.2 s, small system 212 with condition 4e+16 (bound 5e+27), 212 weak columns in quad-double 5 passes to 2e-67 in 34 s, smallest singular value about 2e-47, residual of the whole system 2e-51, the last of 1 sweeps changed the step by 3e-17, at the cone the last coefficients are 6e-47, 3.1e+00 of that value
+solve 23 rc 0
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 7e-08, 2: 7e-08, 3: 1e-08 with a shift of 120
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 7e-08, 2: 7e-08, 3: 1e-08 with a shift of 120
+D 24 M 89 N 3x36+74 uend 1.3 u0 0.206 bend n1: Delta 3.1247867596829  start off by +5.5e-09    5 steps (2 LU), last 2e-16, residual 1e-21 (floor 2e-58)  tails N 4e-32 M 2e-13  cone 0.212 to 0.327  281 s, 6.0 GB  factors 17.9 s (LU 15.6), 2.50 GB and 0.11 of columns, 4 passes to 3e-33 in 19.4 s, small system 212 with condition 4e+16 (bound 5e+27), 212 weak columns in quad-double 5 passes to 7e-66 in 39 s, smallest singular value about 7e-48, residual of the whole system 9e-52, the last of 1 sweeps changed the step by 2e-17, at the cone the last coefficients are 2e-47, 2.4e+00 of that value
+solve 24 rc 0
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 9e-10 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 9e-10 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 1e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 2e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 4e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 3e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 8e-10 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 9e-10 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 9e-10 with a shift of 128
+D 18.6 M 97 N 3x36+74 uend 1.3 u0 0.0975 bend n1: Delta 3.9024803876145  start off by -2.2e-07    12 steps (9 LU), last 2e-18, residual 5e-25 (floor 2e-58)  tails N 1e-28 M 4e-14  cone 0.413 to 0.761  1346 s, 7.2 GB  factors 20.8 s (LU 18.1), 2.96 GB and 0.13 of columns, 5 passes to 2e-35 in 20.9 s, small system 228 with condition 3e+16 (bound 4e+27), 228 weak columns in quad-double 6 passes to 3e-65 in 45 s, smallest singular value about 2e-46, residual of the whole system 7e-52, the last of 1 sweeps changed the step by 7e-20, at the cone the last coefficients are 2e-41, 8.1e+04 of that value
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 2e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 5e-08, 3: 2e-08 with a shift of 136
+D 18.6 M 105 N 3x36+74 uend 1.3 u0 0.0975 bend n1: Delta 3.9024760924807  start off by +4.3e-06  change -4.3e-06  5 steps (2 LU), last 9e-19, residual 5e-26 (floor 2e-58)  tails N 1e-28 M 2e-15  cone 0.413 to 0.761  464 s, 8.1 GB  factors 31.2 s (LU 27.6), 3.47 GB and 0.15 of columns, 4 passes to 7e-32 in 32.1 s, small system 244 with condition 3e+16 (bound 4e+27), 244 weak columns in quad-double 5 passes to 2e-63 in 67 s, smallest singular value about 4e-45, residual of the whole system 2e-53, the last of 1 sweeps changed the step by 3e-19, at the cone the last coefficients are 2e-39, 5.9e+05 of that value
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 8e-09, 2: 1e-08, 3: 1e-08 with a shift of 136
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 8e-09, 2: 1e-08, 3: 1e-08 with a shift of 136
+D 18.6 M 105 N 3x39+81 uend 1.3 u0 0.0975 bend n1: Delta 3.9024801466472  start off by -4.1e-06  change +4.1e-06  4 steps (2 LU), last 4e-17, residual 6e-24 (floor 2e-58)  tails N 4e-31 M 2e-15  cone 0.413 to 0.761  348 s, 9.3 GB  factors 19.6 s (LU 16.4), 4.11 GB and 0.16 of columns, 4 passes to 5e-30 in 21.8 s, small system 244 with condition 3e+16 (bound 2e+27), 244 weak columns in quad-double 5 passes to 8e-61 in 43 s, smallest singular value about 2e-46, residual of the whole system 2e-52, the last of 1 sweeps changed the step by 3e-18, at the cone the last coefficients are 2e-44, 6.9e+01 of that value
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 8e-09, 2: 1e-08, 3: 6e-09 with a shift of 144
+D 18.6 M 113 N 3x39+81 uend 1.3 u0 0.0975 bend n1: Delta 3.9024803439100  start off by -2.0e-07  change +2.0e-07  4 steps (1 LU), last 6e-17, residual 1e-23 (floor 2e-58)  tails N 4e-31 M 9e-17  cone 0.413 to 0.761  270 s, 10.8 GB  factors 33.2 s (LU 29.1), 4.75 GB and 0.19 of columns, 5 passes to 3e-34 in 36.1 s, small system 260 with condition 6e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 2e-63 in 67 s, smallest singular value about 3e-46, residual of the whole system 2e-51, the last of 1 sweeps changed the step by 2e-19, at the cone the last coefficients are 2e-42, 5.4e+03 of that value
+  blocks, 1/condition (bound 1e-12): 0: 4e-11, 1: 5e-09, 2: 6e-10, 3: 2e-10 with a shift of 144
+D 18.6 M 113 N 3x42+88 uend 1.3 u0 0.0975 bend n1: Delta 3.9024801455870  start off by +2.0e-07  change -2.0e-07  4 steps (1 LU), last 2e-16, residual 8e-23 (floor 2e-58)  tails N 2e-33 M 9e-17  cone 0.413 to 0.761  275 s, 12.5 GB  factors 30.3 s (LU 25.8), 5.56 GB and 0.20 of columns, 5 passes to 2e-33 in 34.9 s, small system 260 with condition 3e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 4e-64 in 70 s, smallest singular value about 2e-48, residual of the whole system 2e-39, the last of 1 sweeps changed the step by 5e-18, at the cone the last coefficients are 1e-47, 6.8e+00 of that value
+POINT {"D": "18.6", "Delta": "3.9024801455870", "M": 113, "N": 214, "degrees": "3x42+88", "M_step": 1.9726280031662213e-07, "N_step": -1.9832300024447136e-07, "start_off": -2.2307609448546373e-07, "residual": 8.310131848585929e-23, "floor": 2.393384458095274e-58, "seconds_last": 275.3, "seconds_all": 2708.3, "GB": 12.45, "cone": [0.4131, 0.76145, 0.56562], "tail_M": 8.857021858861836e-17, "tail_N": 1.640003102261486e-33, "u0": "0.0975", "bend": "n1", "uend": "1.3", "state": "w9_D18.6_M113_N3x42+88_1.3_0.0975_n1.npz", "utc": "2026-12-28 02:41", "cone_tail": 1.1216544601941488e-47, "weakest": 1.6549288109354764e-48, "tail_ratio": 6.777659877466963}
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 3e-08, 3: 6e-09 with a shift of 144
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 3e-08, 3: 8e-09 with a shift of 144
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 3e-08, 3: 1e-08 with a shift of 144
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 3e-09 with a shift of 144
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 6e-09 with a shift of 144
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 8e-09 with a shift of 144
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 8e-09 with a shift of 144
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 8e-09 with a shift of 144
+D 18.3 M 113 N 3x36+74 uend 1.3 u0 0.0925 bend n1: Delta 3.9625812548559  start off by +4.3e-04    12 steps (8 LU), last 3e-18, residual 5e-25 (floor 2e-58)  tails N 2e-28 M 3e-16  cone 0.432 to 0.807  1653 s, 12.5 GB  factors 38.3 s (LU 33.9), 4.01 GB and 0.17 of columns, 4 passes to 3e-32 in 39.3 s, small system 260 with condition 4e+16 (bound 4e+27), 260 weak columns in quad-double 5 passes to 7e-64 in 81 s, smallest singular value about 5e-45, residual of the whole system 1e-53, the last of 1 sweeps changed the step by 4e-20, at the cone the last coefficients are 1e-37, 2.9e+07 of that value
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 4e-09 with a shift of 152
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 1e-09 with a shift of 152
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 2e-09 with a shift of 152
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 4e-08, 2: 4e-08, 3: 1e-08 with a shift of 152
+D 18.3 M 121 N 3x36+74 uend 1.3 u0 0.0925 bend n1: Delta 3.9593803493634  start off by +3.2e-03  change -3.2e-03  13 steps (4 LU), last 3e-19, residual 4e-22 (floor 2e-58)  tails N 2e-28 M 1e-17  cone 0.430 to 0.802  1179 s, 12.5 GB  factors 36.4 s (LU 32.1), 4.59 GB and 0.20 of columns, 4 passes to 1e-32 in 39.8 s, small system 276 with condition 4e+16 (bound 4e+27), 276 weak columns in quad-double 5 passes to 8e-65 in 79 s, smallest singular value about 6e-45, residual of the whole system 1e-54, the last of 1 sweeps changed the step by 1e-19, at the cone the last coefficients are 1e-36, 1.9e+08 of that value
+s9_c.sh: line 2: 22766 Terminated: 15          $CHAIN walk st/w9 18.6,18.3 st/c9_D19_M97_N3x44+78_1.3_0.104_n1.npz,st/c9_D20_M89_N3x44+78_1.3_0.122_n1.npz,st/c9_D21_M97_N3x44+78_1.3_0.141_n1.npz,$(ls st/g9_D2[234]_*.npz | paste -sd, -) --exact --harm=25.5 --cone=74
+walk rc 143
+end rc 0 03:29
