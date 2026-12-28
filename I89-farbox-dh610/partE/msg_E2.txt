@@ -1,0 +1,8 @@
+dh610 #89, dN is a function of the block's M (the J 90 test, 03:32 UTC, one section J 90 M2 41 Lm 216 N1 140, D 100 centre, float, J0 90):
+| block M | n | d_N | c | a_dag |
+| 25 | 2366 | 0.40980 | 0.0707005 | 8.9002e7 |
+| 29 (node8) | 2730 | 0.38057 | 0.0706997 | 8.9002e7 |
+| 33 (blk_full3) | 3094 | 0.35223 | 0.0706996 | 8.9002e7 |
+| 37 | 3458 | 0.3193 (M2 41 is only 4 above, too short to trust) | | |
+| 41 | 3822 | 0.2042 (M = M2: nothing outside, not a value) | | |
+Node8's float d_N 0.38057417 is reproduced to 1e-6 (M2 41 against its 158), and the reference's 0.35240 (M2 167) to 5e-4 at M 33. So the +8% is the block size, not an error. Each +4 in M lowers d_N by about 7%. The cost: n 2730 -> 3094 (+13%), the block inverse and the certified a, d_N stages scale with n^2 to n^3; the section does not change (it depends on M2). Peak memory of the certified d_N stage (36 GiB at M 29) at M 33 is unmeasured: it needs a run. M 37/45 with M2 49 is running now (about 25 min). Next: five D's (enclosures running, 1 thread each).

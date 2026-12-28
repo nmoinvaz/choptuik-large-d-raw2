@@ -1,0 +1,29 @@
+#89 table 1 (dN at five D, block M, N). Float at J 90, section M2 41, at each D's own e and omega (dN_D*.json, all rc 0). D 100 reproduces 0.3806 (M 29: 0.380573) and 0.3524 (M 33: 0.352235).
+
+D | a_dag | bN | c | dN M29 | dN M33
+100 | 8.900e7 | 0.54473 | 0.07070 | 0.38057 | 0.35223
+115 | 4.506e7 | 0.47514 | 0.06574 | 0.34632 | 0.32026
+130 | 2.742e7 | 0.42691 | 0.06183 | 0.32030 | 0.29600
+150 | 1.685e7 | 0.38148 | 0.05775 | 0.29401 | 0.27150
+175 | 1.091e7 | 0.34225 | 0.05387 | 0.26990 | 0.24904
+
+Every constant falls with D, so the true maxima are D 100's: the D 120 split does not change the D 100 end. With rho 3 the factor f depends on N only: split halves at N 21/25/29 do not close at D 100-120 (N 29, M 41: margin 0.01), so a split needs a larger rho per half (not derived). Not recommended.
+
+dN is the block's M (J 90, D 100, float; M2 49 section): M 29 0.3806, M 33 0.3524, M 37 0.3256, M 41 0.3004 (-7.5% per +4; M 45 not converged in M2). c and a_dag do not change with M, bN does not either (M 29 and 33 equal to 1e-14). Certified = float + 0.0102521 (node8 offset). Written in A_far_box.md 5.8.
+
+Box [1/173,1/98], rho 3, B_g 1e4, kz2 8444.49, dH 0.61144 at 1/98, node constants = max at D 100 with certified offsets, centre norms of the stand-in model. Margin at dH x1.00 / x1.05, r_new at x1.05 (target 4e-14), hours = nodes x node8's stages rescaled to M, one node at a time, 8 threads (5204 s at M 29):
+N | M | f | dN cert | margin x1.00 | margin x1.05 | r_new | hours
+41 | 29 | 1.152 | 0.3908 | 1.90 | 0.80 | 1.2e-14 | 59
+41 | 33 | 1.152 | 0.3627 | 2.73 | 1.35 | 9.6e-15 | 60
+41 | 37 | 1.152 | 0.3360 | 3.60 | 1.96 | 8.1e-15 | 61
+41 | 41 | 1.152 | 0.3108 | 4.47 | 2.60 | 7.1e-15 | 62
+45 | 29 | 1.126 | 0.3908 | 3.26 | 1.73 | 8.4e-15 | 65
+45 | 33 | 1.126 | 0.3627 | 4.34 | 2.52 | 7.1e-15 | 66
+45 | 37 | 1.126 | 0.3360 | 5.44 | 3.34 | 6.3e-15 | 67
+49 | 29 | 1.107 | 0.3908 | 4.58 | 2.71 | 6.8e-15 | 71
+49 | 33 | 1.107 | 0.3627 | 5.86 | 3.68 | 5.9e-15 | 71
+So N 41 with M 37 (1.96, 61 h) beats N 45 with M 29 (1.73, 65 h) and N 49 with M 29 (71 h). N 41 with M 33 (1.35) misses 1.5 at dH x1.05. M 37 and M 41 dN at D 100 come from the M2 49 section (+1e-4, +2e-4 for the unconverged gap), at other D by the D 100 ratio; bN, c, a_dag taken as M 33's (unchanged with M in all runs so far). Radius: every closing row has r_new <= 1.2e-14, below 4e-14. This does not include the sum-first gain (Lemma S) and uses stand-in centre norms, not a measured Cheb fit.
+
+Memory at M 33 (model from the arrays' shapes, not yet measured): the d_N stage's dense block is the complement of the block, so it shrinks with M. M 29: Dm (27726 x 11806) complex 5.2 GB; M 33: (27362 x 11442) 5.0 GB; Gram H 2.1 GB; real embedding (2m)^2 float64 4.2 GB each, about 4 alive in verified_pd (embedding, t I - H, eye, Cholesky). Peak 36.0 GiB measured at M 29, model 35 at M 33 and 33 at M 37. What grows is certified a (10.6 GiB at M 29, 13.5 at M 33, about 17 at M 37), not the peak. Your n^2 scaling to 46 GiB applies to a only. Fits in 62 GB if the other jobs stay under 25 GB. A leaner d_N (delete Dm and H before the Cholesky, in-place Cholesky) would peak near 16 GiB; not written. I will measure the real peak with stage_mem.sh when you let me compute; no M 33 node before your word.
+
+Threads: the section ran 2400-2700 s per job at 4 threads with five jobs at once (load 22 on 20 cores), against 942 s at 10 threads for the same shape: thread-seconds equal, so the FFT stage scales linearly to 10 threads. Five sections side by side at 4 threads give 1.8x the throughput of one at a time at 10 (8.6 GiB each, 43 GiB for five). The d_N stage (36 GiB) must run alone. Time at 14 and 20 threads is not measured; it needs idle cores, I wait for your word.

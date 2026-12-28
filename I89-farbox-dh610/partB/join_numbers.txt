@@ -1,0 +1,7 @@
+D 100 end (e = 1/98): old block J 90 M 33, lambda 0.799969, radius 2.3195e-15; new block J 90 M 29, lambda 0.8, radius 5.0000e-15
+  kappa old -> new 1.280655, new -> old 1.600781
+  (a) old in new: centres within 2.0295e-15 in the new norm (needs radius_new >= 2.9705e-15)
+  (b) new in old: centres within -5.6844e-15 in the old norm (needs radius_new <= 1.4490e-15)
+  S_B^2 510.392854, S_tot^2 1364.912976, kappa to l1 59.1542 (the cone's rt = kappa r)
+D 175 end (e = 1/173): old = nk_box.py's l1 ball at rho = 41/1024 (data/nk_box5.json, radius 6.03e-13), new rho = 1/25 (far_weighted_cert.py sets ct.r = 1/25):
+  rho_new 1/25 < rho_old 41/1024: the new ball is not in the old norm's ball

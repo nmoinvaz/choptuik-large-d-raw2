@@ -1,0 +1,26 @@
+ok   degree 11 at 13 nodes, the extremal polynomial T_11(s/x0): sup 2.0270 <= node maximum 1.0000 x 4.1786
+ok   1/(1.6 - s), N 13, d 8, ellipse 2.2: sup 1.66667 <= 2.92945
+ok   random complex matrix polynomials of degree 8 at 13 nodes: worst sup / (node maximum x factor) 0.5984
+ok   planted defect: sup_s |X' F(x0(s); s)|_* = 2.8394e-14 <= the box's R 3.1344e-14 (d 11, rho 10.00, tau 1.579e-14, eps 6.33e-17)
+ok   planted defect: the node bound R0 + (1 + Z + C tau) tau = 2.8480e-14 >= the largest |X' F(x0(s_i); s_i)|_* at the nodes 2.3111e-14
+ok   planted defect: and the bound is not loose by more than 40: ratio 1.10
+node 0 e 0.006645351 D 152.4811 |R| 8.1e-16 42 s
+node 1 e 0.006651937 D 152.3321 |R| 4.7e-16 39 s
+node 2 e 0.006664728 D 152.0436 |R| 7.0e-16 39 s
+node 3 e 0.006682979 D 151.6339 |R| 6.6e-16 17 s
+node 4 e 0.006705629 D 151.1284 |R| 6.6e-16 24 s
+node 5 e 0.006731363 D 150.5583 |R| 1.5e-15 38 s
+node 6 e 0.006758685 D 149.9578 |R| 1.5e-15 18 s
+node 7 e 0.006786007 D 149.3621 |R| 7.1e-16 16 s
+node 8 e 0.006811741 D 148.8053 |R| 9.6e-16 16 s
+node 9 e 0.006834392 D 148.3188 |R| 1.3e-15 16 s
+node 10 e 0.006852643 D 147.9291 |R| 7.2e-16 16 s
+node 11 e 0.006865433 D 147.6572 |R| 8.0e-16 16 s
+node 12 e 0.006872020 D 147.5176 |R| 5.8e-16 16 s
+ok   the interpolated centre (7 terms) is 3.98e-13 from the nodes' own solves at lambda 1; the norms of the dropped terms sum to 6.60e-13
+B on the ellipse: H_g: B = Bg x the node maximum on the ellipse rhog (hypothesis), Bg 1e+09, rhog 10.0
+R_NODE 1.900e-16 R_REST 3.430e-16: D 100 values of far_box_plan (not measured for this box)
+{"variant": "base", "K": 5, "Kc": 7, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": 3.4463885188436e-14, "a": 0.009326177938645663, "adag": 17964627.334287085, "bN": 0.48341853767923865, "bQ": 1.477322492102415, "c": 0.07357993609034665, "dN": 0.42597909422051067, "d2": 0.094, "dH": 0.5794465373454291, "kz2": 6077.801620442531, "closes": true, "test": {"lam": 1.8343804848224874, "Z": 0.8602683515802424, "C": 283266576930.4233, "R": 6.92455239966627e-16, "radius": 9.911215501966638e-15, "margin": 49.77056017382003, "ok": true}, "defect": {"d": 11, "rho": 10.0, "tau": 5.572029562506093e-22, "R0": 6.681652681532701e-16, "M": 6.681663093587284e-16, "eps": 1.4848140207971744e-18, "cs": 0.9125031964500688, "B": 6.681663093587285e-07}}
+{"variant": "base", "K": 6, "Kc": 7, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": 3.423855922991001e-14, "a": 0.007357343934236133, "adag": 18084892.58615449, "bN": 0.48346580192323135, "bQ": 1.4872125142162047, "c": 0.07357993609034665, "dN": 0.42597909422051067, "d2": 0.094, "dH": 0.5794465373454291, "kz2": 6077.801620442531, "closes": true, "test": {"lam": 1.8342401267140866, "Z": 0.8602580240395965, "C": 285172920305.8718, "R": 6.924022566515843e-16, "radius": 9.909724717901218e-15, "margin": 49.44894228896021, "ok": true}, "defect": {"d": 11, "rho": 10.0, "tau": 5.572029562506093e-22, "R0": 6.850555884314666e-16, "M": 6.850566316558332e-16, "eps": 1.5223480703462959e-18, "cs": 0.9125031964500688, "B": 6.850566316558332e-07}}
+{"variant": "base", "K": 7, "Kc": 7, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": 3.345400110898483e-14, "a": 0.0074034482528358425, "adag": 18233719.788390893, "bN": 0.48352429101370875, "bQ": 1.4994513304860457, "c": 0.07357993609034665, "dN": 0.42597909422051067, "d2": 0.094, "dH": 0.5794465373454291, "kz2": 6077.801620442531, "closes": true, "test": {"lam": 1.8527048963375645, "Z": 0.8616166606084149, "C": 286213128270.9778, "R": 6.993724610615667e-16, "radius": 1.0107755227420025e-14, "margin": 47.83431286128356, "ok": true}, "defect": {"d": 11, "rho": 10.0, "tau": 5.572029562506093e-22, "R0": 6.850555884314666e-16, "M": 6.850566316558332e-16, "eps": 1.5223480703462959e-18, "cs": 0.9125031964500688, "B": 6.850566316558332e-07}}
+closes for K = [5, 6, 7] exit 0

@@ -1,0 +1,16 @@
+check  rc 0
+exit 0
+check --mutate=noconv rc 1
+exit 1
+check --mutate=nodist rc 1
+exit 1
+check --mutate=norho rc 1
+exit 1
+check --mutate=sums rc 1
+exit 1
+check --mutate=cone rc 1
+exit 1
+check  rc 0
+ok   a join with different J0 is refused (J0 differs (90 against 45): the conversion is not computed)
+check --mutate=noj0 rc 1
+FAIL a join with different J0 is refused (accepted)

@@ -1,0 +1,18 @@
+[       0 s] float block (X', a_dag, a): 0.0 s, peak 0.38 GiB, n 54
+[       0 s] certified a_dag: 0.0 s, peak 0.38 GiB, a_dag 2261.3810685941075
+[       0 s] certified a (exact product): 0.0 s, peak 0.38 GiB, a_hat 1.1642206062403822e-12
+[       0 s] b_N float product and its bound: 0.0 s, peak 0.38 GiB, product_bound 4.47359937133946e-11
+[       0 s] b_N Gram test: 0.0 s, peak 0.38 GiB, bN_hat 3292.5844714262917
+[       0 s] c: 0.0 s, peak 0.38 GiB, c_hat 0.27761698045169186
+[       0 s] d_N: 0.0 s, peak 0.38 GiB, d_hat 0.7789857779271022
+[       0 s] errors of the section: 0.0 s, peak 0.38 GiB
+[       0 s] FFT rounding bound: 0.0 s, peak 0.38 GiB, blockrows 0.0, allrows 0.0
+ok   b_N: the float product's bound covers its actual error: (2.857640459276203e-13, 4.47359937133946e-11)
+FAIL a: the certified error includes the FFT rounding bound of the block rows: (np.float64(0.0), 1.260368664946172e-11)
+ok   certified a_dag not below the exact-product reference's float value: (2261.3810685941075, 2261.381065201938)
+ok   certified bN not below the exact-product reference's float value: (np.float64(3370.2738406560593), 3292.584466487225)
+ok   certified c not below the exact-product reference's float value: (np.float64(3.3799489873044766), 0.27761698003517854)
+ok   certified dN not below the exact-product reference's float value: (np.float64(8.38536623868407), 0.7789857767578989)
+ok   float b_N within the certified one: (3292.584466487327, np.float64(3370.2738406560593))
+ok   the product bound is below 1e-6 of b_N: (3292.5844714262917, np.float64(3292.5844714261475))
+exit 1

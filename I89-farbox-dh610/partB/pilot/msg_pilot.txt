@@ -1,0 +1,9 @@
+i89 item 2 pilot, 02:50 UTC 28 Dec. All 4 enclosures CLOSE (X 1.2, SG 0.02, N 200, L 160, 886 s each, 4 at once; fields at a cubic-polynomial centre at the top, solved real state at the right end):
+rho 3 right end e=0.011679 (D 87.6): q 0.678, s 1.000000001. top e'=0.007992+0.002949i: q 0.536, s 1.000136 (Im omega -0.060).
+rho 2 right end e=0.010757 (D 95.0): q 0.636. top imag 0.001659: q 0.513, s 1.0000432.
+Largest disc the Om growth closes on, Y' and omega' allowed to vary 1x / 3x of the centre polynomial's |dY/de|, |domega/de| (|dY/de|_Om = 8.2-8.9 |Y|, |domega/de| 19-20):
+ rho3 right 4.9e-5 / 2.4e-5; top 9.8e-5 / 5.0e-5.  rho2 right 6.3e-5 / 3.1e-5; top 1.10e-4 / 5.7e-5.
+Your 1.5e-4 is not reached. With 3x (my choice; 1x is first order only), left end not piloted, assumed = top: rho 3 needs 131 discs, 32 h of enclosures, 8.1 h on 4 machines; rho 2 needs 76 discs, 19 h, 4.7 h on 4 (14.8 min per enclosure, not 10.6; node8 FFT part not included). Sup-step factor (far_box_factor, N 41): rho 3 B_g 10 1.046, 100 1.073, 1e4 1.152, 1e6 1.274; rho 2: 1.116, 1.190, 1.429, 1.901. So rho 3 with B_g <= 1e4 costs <= 15%.
+Next: item 1, then 3, 4, 5.
+Also (not yet reported): (1) far_weighted_cert.py hard-codes D 100, r 1/25, e 1/98 in Center, `fields`, bounds_main, k_main: the --rho file must also take e per node, and K Z2/lemma C need an e_i-aware driver (far_box_pilot enclose is e-aware). (2) node8 (8 threads, D 100 full size) rc 0, 5203 s, peak 36.0 GiB; but certified-vs-old d_N 0.3806 vs 0.3524 (+8%), a_dag, b_N, c agree to 1e-3..1e-7. I will look at d_N next after item 1.
+Files: out-i89box/partB/pilot/{disc_*.txt,count_discs.txt}; branch wip/i89-far-box.

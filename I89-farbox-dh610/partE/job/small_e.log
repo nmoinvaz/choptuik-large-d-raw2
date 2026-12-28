@@ -1,0 +1,16 @@
+[       3 s] load the fields: 2.7 s, peak 0.18 GiB
+[       5 s] section (FFT): 1.9 s, peak 0.19 GiB, P 44, Q 160, nc 61
+[       5 s] float block (X', a_dag, a): 0.0 s, peak 0.19 GiB, n 54
+[       5 s] certified a_dag: 0.0 s, peak 0.19 GiB, a_dag 2261.381068635107
+[       5 s] certified a (exact product): 0.0 s, peak 0.19 GiB, a_hat 1.6498037956450212e-12
+[       5 s] b_N float product and its bound: 0.0 s, peak 0.19 GiB, product_bound 4.4735993714203663e-11
+[       5 s] b_N Gram test: 0.0 s, peak 0.19 GiB, bN_hat 3292.5844714877744
+[       5 s] c: 0.0 s, peak 0.19 GiB, c_hat 0.2776169804516792
+[       5 s] d_N: 0.0 s, peak 0.19 GiB, d_hat 0.7789857779271027, lean True
+[       5 s] errors of the section: 0.0 s, peak 0.19 GiB
+[       5 s] FFT rounding bound: 0.0 s, peak 0.19 GiB, blockrows 1.1893590580075155e-11, allrows 3.8240510022025234e-11
+[      65 s] bQ: 60.0 s, peak 0.71 GiB
+[     168 s] tails and defect of the centre: 103.0 s, peak 0.71 GiB
+certified {'a': 31.70996601079763, 'a_dag': 2261.381068635107, 'bN': 3370.296869004113, 'c': 3.379960231551974, 'dN': 8.385378355196089}
+total 167.7 s, peak 0.71 GiB
+wrote /home/nathan/Source/out-i89box/partE/job/small_e_node.json

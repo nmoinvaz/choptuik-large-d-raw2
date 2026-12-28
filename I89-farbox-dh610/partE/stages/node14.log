@@ -1,0 +1,39 @@
+enclosure: 628.7 s, peak 0.36 GiB of the larger process
+[     633 s] load the fields: 4.8 s, peak 0.38 GiB
+[    4531 s] section (FFT): 3897.5 s, peak 8.63 GiB, P 288, Q 594, nc 7269
+[    4537 s] float block (X', a_dag, a): 5.6 s, peak 8.63 GiB, n 3458
+[    4544 s] certified a_dag: 7.9 s, peak 8.63 GiB, a_dag 89002035.80367877
+[    4796 s] certified a (exact product): 251.8 s, peak 14.77 GiB, a_hat 5.420612485579167e-07
+[    4807 s] b_N float product and its bound: 10.5 s, peak 14.77 GiB, product_bound 1.6811315894843003e-12
+[    4817 s] b_N Gram test: 10.6 s, peak 14.77 GiB, bN_hat 0.5447284076292366
+[    4843 s] c: 26.0 s, peak 14.77 GiB, c_hat 0.07069961811074328
+[    5235 s] d_N: 391.8 s, peak 20.95 GiB, d_hat 0.3256353890101614, lean True
+[    5235 s] errors of the section: 0.0 s, peak 20.95 GiB
+[    5235 s] FFT rounding bound: 0.0 s, peak 20.95 GiB, blockrows 1.9200003152422887e-10, allrows 8.074243717765384e-10
+[    5286 s] bQ: 50.4 s, peak 20.95 GiB
+[    5332 s] tails and defect of the centre: 46.1 s, peak 20.95 GiB
+certified {'a': 0.05239170798706377, 'a_dag': 89002035.80367877, 'bN': 0.595992073549281, 'c': 0.07069961931584776, 'dN': 0.3358874378614503}
+total 5331.8 s, peak 20.95 GiB
+	Command being timed: "/home/nathan/Source/venv-1326n/bin/python -u far_box_node.py run --center=/home/nathan/Source/out-farblock/c90_73r_90_100.npz --enclose=1 --tmp=/home/nathan/Source/out-i89box/partE/stages/enc14 --J=90 --M=37 --M2=158 --Lm=216 --N1=140 --J0=90 --lean=1 --out=/home/nathan/Source/out-i89box/partE/stages/node14.json"
+	User time (seconds): 52821.27
+	System time (seconds): 8666.09
+	Percent of CPU this job got: 1153%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:28:52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 21970716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 233638482
+	Voluntary context switches: 5272
+	Involuntary context switches: 504421
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 33928
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

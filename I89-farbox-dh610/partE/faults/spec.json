@@ -1,0 +1,28 @@
+{
+ "new": {
+  "record": "/home/nathan/Source/out-i89box/partE/faults/rec_small_r.json"
+ },
+ "ends": [
+  {
+   "label": "1/98",
+   "e": "1/98",
+   "old": "d100",
+   "new_center": {
+    "kind": "conv",
+    "path": "/home/nathan/Source/out-farblock/c90_73r_90_100.npz",
+    "sha256": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781"
+   },
+   "old_center": {
+    "kind": "conv",
+    "path": "/home/nathan/Source/out-farblock/c90_73r_90_100.npz",
+    "sha256": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781"
+   },
+   "old_declared": {
+    "J": 90,
+    "M": 33,
+    "J0": 90,
+    "lam": 0.7999691981405367
+   }
+  }
+ ]
+}

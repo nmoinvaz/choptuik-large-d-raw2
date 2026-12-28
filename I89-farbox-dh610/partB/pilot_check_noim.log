@@ -1,0 +1,9 @@
+  ok   e (0.01020408163265306, 0.0) omega (3.6275, 0.0): numpy G(E) - E in Om 4.220e-11 <= 1e-09, q 0.1490
+  ok   s = 1.000000001 against numpy max |2 (p + 1)/(2 p + 2 + i mu omega)| = 1.000000000
+  ok   e (0.01020408163265306, 0.0): complex code against far_weighted_cert's real code: |E - E_real| 0.00e+00 <= sum of the radii 1.31e-02
+  FAIL e (0.00799, 0.0029) omega (3.65, -0.058): numpy G(E) - E in Om 1.130e-01 <= 1e-09, q 0.1245
+  ok   s = 1.000000001 against numpy max |2 (p + 1)/(2 p + 2 + i mu omega)| = 1.000000000
+  ok   e (0.0117, 0.0) omega (3.6, 0.0): numpy G(E) - E in Om 7.445e-11 <= 1e-09, q 0.1710
+  ok   s = 1.000000001 against numpy max |2 (p + 1)/(2 p + 2 + i mu omega)| = 1.000000000
+  ok   e (0.0117, 0.0): complex code against far_weighted_cert's real code: |E - E_real| 0.00e+00 <= sum of the radii 1.41e-02
+check FAILED: ('np', (0.00799, 0.0029)) (mutate noim)

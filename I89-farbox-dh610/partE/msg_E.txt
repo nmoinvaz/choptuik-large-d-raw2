@@ -1,0 +1,22 @@
+dh610 #89, table for your item 2 (partE/table.py, scan.py, one.py; far_box_close.BoxR and closing on numbers I have, no new runs). Every row: all between-node quantities x factor, Bg 1e4, centre tail from the 17 measured Chebyshev norms (Kc 16; the margin does not change for Kc 12-20), margin with dN 0.3908 (certified), K Z2 8444 at D 100 (the other box: K Z2 and dH by linear interpolation in e of my three nodes, scaled to 8444; dN and the rest of the D 100 values kept, NOT measured at the split: box150n's dN at D 150 was 0.426, so that is an assumption), "x1.05" = dH x1.05 before the factor. Hours = nodes x 5203 s (node8, 8 threads, one after the other), not a 20-thread timing.
+One box D 100-175 (rho 3, h 2.21e-3), degree d = 13:
+| N | factor | margin | margin, dH x1.05 | hours |
+| 41 | 1.1517 | 1.90 | 0.80 | 59 |
+| 43 | 1.1378 | 2.58 | 1.25 | 62 |
+| 45 | 1.1259 | 3.26 | 1.73 | 65 |
+| 49 | 1.1067 | 4.58 | 2.71 | 71 |
+| 57 | 1.0808 | 6.88 | 4.50 | 82 |
+| 61 | 1.0717 | 7.84 | 5.27 | 88 |
+(Bg 5e4: 1.69 at N 45, the factor is the same to 4 digits.) Factor 1.05 needs N about 70.
+Two boxes (ellipse of the same height, so rho' = 5-13 on the shorter one; smallest N each with both margins >= 1.5):
+| split | box | N | d | factor | margin | x1.05 | total nodes | hours |
+| D 110 | 100-110 | 17 | 5 | 1.1288 | 3.08 | 1.60 | | |
+|       | 110-175 | 32 | 10 | 1.1706 | 2.97 | 1.59 | 49 | 71 |
+| D 115 | 100-115 | 21 | 6 | 1.1214 | 3.55 | 1.94 | | |
+|       | 115-175 | 28 | 9 | 1.1861 | 3.10 | 1.73 | 49 | 71 |
+| D 120 | 100-120 | 24 | 7 | 1.1239 | 3.38 | 1.82 | | |
+|       | 120-175 | 25 | 9 | 1.1977 | 3.39 | 1.98 | 49 | 71 |
+| D 130 | 100-130 | 28 | 8 | 1.1313 | 2.94 | 1.50 | | |
+|       | 130-175 | 19 | 7 | 1.2271 | 3.44 | 2.07 | 47 | 68 |
+Reading: the end box with D 100 needs a factor near 1.12 whatever the split, so a split does not buy cushion there; it only moves nodes from the long box to the short one. One box at N 45 reaches 1.73 with 45 nodes, two boxes need 47-49 nodes and two ellipses (about 1.4x the discs, my estimate, not computed). So the cheapest way to your goal is ONE box with N 45 (margin 1.73 at dH x1.05); N 49 gives 2.71. The ceiling of any design is the D 100 end: K Z2 and dN there. A lower certified dN is the other lever (J 90 test running; 03:18).
+Not covered by the table: Bg per quantity (task E) must stay below about 5e4; the table assumes the shorter boxes' Bg is 1e4 too, which the discs have to show.

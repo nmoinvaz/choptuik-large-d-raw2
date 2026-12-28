@@ -1,0 +1,12 @@
+  iter 0: defect 1.368e+00 (array 1.368e+00, remainder 1.980e-20) [110.6 s]
+  iter 1: defect 4.308e-03 (array 4.308e-03, remainder 5.565e-20) [100.5 s]
+  iter 2: defect 1.397e-05 (array 1.397e-05, remainder 5.669e-20) [128.6 s]
+  iter 3: defect 5.713e-08 (array 5.713e-08, remainder 5.666e-20) [135.8 s]
+  iter 4: defect 2.777e-10 (array 2.777e-10, remainder 5.666e-20) [128.0 s]
+  iter 5: defect 1.450e-12 (array 1.450e-12, remainder 5.666e-20) [137.4 s]
+  iter 6: defect 7.760e-15 (array 7.760e-15, remainder 5.666e-20) [118.0 s]
+  iter 7: defect 4.182e-17 (array 4.176e-17, remainder 5.666e-20) [126.3 s]
+  iter 8: defect 2.805e-19 (array 2.239e-19, remainder 5.666e-20) [141.9 s]
+  iter 9: defect 5.785e-20 (array 1.189e-21, remainder 5.666e-20) [118.9 s]
+closes True q 0.4298 eps 1.025e-19 defect 5.785e-20 [1370 s]
+norms {'Y': np.float64(18.99029), 'E': np.float64(94.60086), 'c': np.float64(1.83843), 'W': np.float64(22.0473), 'Z': np.float64(155.51592), 'P': np.float64(98.89971), 'PE': np.float64(4.29889), 'PE2': np.float64(90.30203), 'inner': np.float64(98.9276), 'tau': 0.0408} s 1.000000001

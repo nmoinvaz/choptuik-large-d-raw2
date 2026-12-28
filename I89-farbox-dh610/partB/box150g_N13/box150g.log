@@ -1,0 +1,37 @@
+ok   degree 11 at 13 nodes, the extremal polynomial T_11(s/x0): sup 2.0270 <= node maximum 1.0000 x 4.1786
+ok   1/(1.6 - s), N 13, d 8, ellipse 2.2: sup 1.66667 <= 2.92945
+ok   random complex matrix polynomials of degree 8 at 13 nodes: worst sup / (node maximum x factor) 0.5984
+ok   planted defect: sup_s |X' F(x0(s); s)|_* = 2.8394e-14 <= the box's R 8.1232e-14 (d 9, rho 10.00, tau 1.579e-14, eps 6.33e-15)
+ok   planted defect: the node bound R0 + (1 + Z + C tau) tau = 2.8480e-14 >= the largest |X' F(x0(s_i); s_i)|_* at the nodes 2.3111e-14
+ok   planted defect: and the bound is not loose by more than 40: ratio 2.86
+node 0 e 0.006645351 D 152.4811 |R| 8.1e-16 49 s
+node 1 e 0.006651937 D 152.3321 |R| 4.7e-16 41 s
+node 2 e 0.006664728 D 152.0436 |R| 7.0e-16 26 s
+node 3 e 0.006682979 D 151.6339 |R| 6.6e-16 28 s
+node 4 e 0.006705629 D 151.1284 |R| 6.6e-16 27 s
+node 5 e 0.006731363 D 150.5583 |R| 1.5e-15 26 s
+node 6 e 0.006758685 D 149.9578 |R| 1.5e-15 26 s
+node 7 e 0.006786007 D 149.3621 |R| 7.1e-16 26 s
+node 8 e 0.006811741 D 148.8053 |R| 9.6e-16 28 s
+node 9 e 0.006834392 D 148.3188 |R| 1.3e-15 40 s
+node 10 e 0.006852643 D 147.9291 |R| 7.2e-16 26 s
+node 11 e 0.006865433 D 147.6572 |R| 8.0e-16 27 s
+node 12 e 0.006872020 D 147.5176 |R| 5.8e-16 25 s
+ok   the interpolated centre (7 terms) is 3.98e-13 from the nodes' own solves at lambda 1; the norms of the dropped terms sum to 6.60e-13
+B on the ellipse: H_g: B = Bg x the node maximum on the ellipse rhog (hypothesis), Bg 1e+09, rhog 10.0
+R_NODE 1.900e-16 R_REST 3.430e-16: D 100 values of far_box_plan (not measured for this box)
+{"variant": "base", "K": 4, "Kc": 7, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 0.6419861974493165, "adag": 18988000.50880395, "bN": 1.2420159100100152, "bQ": 4.04680639816696, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+{"variant": "base", "K": 5, "Kc": 7, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 0.01340824646144147, "adag": 20050786.262240294, "bN": 1.2424335848239956, "bQ": 4.2733119844130085, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+{"variant": "base", "K": 6, "Kc": 7, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 0.008797125598300969, "adag": 21572828.16085174, "bN": 1.2430317472901726, "bQ": 4.597696265460564, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+{"variant": "base", "K": 7, "Kc": 7, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 0.009631448646006907, "adag": 23719217.87576995, "bN": 1.2438752784481315, "bQ": 5.055144306251558, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+{"variant": "inverse0", "K": 1, "Kc": 1, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 171067.18336905498, "adag": 16875749.260071814, "bN": 1.237040762374796, "bQ": 3.596634097826961, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+{"variant": "center", "K": 4, "Kc": 1, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 0.6419861974493165, "adag": 18988000.50880395, "bN": 1.2420159100100152, "bQ": 4.04680639816696, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+{"variant": "center", "K": 5, "Kc": 1, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 0.01340824646144147, "adag": 20050786.262240294, "bN": 1.2424335848239956, "bQ": 4.2733119844130085, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+{"variant": "center", "K": 6, "Kc": 1, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 0.008797125598300969, "adag": 21572828.16085174, "bN": 1.2430317472901726, "bQ": 4.597696265460564, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+{"variant": "center", "K": 7, "Kc": 1, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": null, "a": 0.009631448646006907, "adag": 23719217.87576995, "bN": 1.2438752784481315, "bQ": 5.055144306251558, "c": 0.19069332906009498, "dN": 1.0876704927902678, "d2": 0.094, "dH": 1.501721739089024, "kz2": 15751.525345379725, "closes": false, "test": null, "defect": null}
+ok   control inverse0 K 1 Kc 1: does not close
+ok   control center K 4 Kc 1: does not close
+ok   control center K 5 Kc 1: does not close
+ok   control center K 6 Kc 1: does not close
+ok   control center K 7 Kc 1: does not close
+closes for K = [] exit 1

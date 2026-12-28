@@ -1,0 +1,45 @@
+ok   random d 8 N 17: largest true/bound 0.7466; bound / (sum of separate bounds) 0.974
+ok   random d 13 N 49: largest true/bound 0.9158; bound / (sum of separate bounds) 0.933
+ok   random d 13 N 45: largest true/bound 0.9006; bound / (sum of separate bounds) 0.967
+ok   random d 20 N 61: largest true/bound 0.8711; bound / (sum of separate bounds) 0.969
+ok   extremal d 13 N 49 p (1.0, 1.0): true sup 2.17941, bound 2.18720, node maximum 2.00000
+ok   extremal d 13 N 49 p (1.0, 0.0): true sup 1.08971, bound 1.09360, node maximum 1.00000
+ok   extremal d 13 N 45 p (1.0, 1.0): true sup 2.21207, bound 2.22520, node maximum 2.00000
+ok   extremal d 13 N 45 p (1.0, 0.0): true sup 1.10604, bound 1.11260, node maximum 1.00000
+ok   extremal d 13 N 41 p (1.0, 1.0): true sup 2.25964, bound 2.27658, node maximum 2.00000
+ok   extremal d 13 N 41 p (1.0, 0.0): true sup 1.12982, bound 1.13829, node maximum 1.00000
+ok   the node maximum alone is too small (so the factor is needed): true 1.12982, node maximum 1.00000
+ok   rising + falling d 13 N 49: true sup 2.0000, sum-first bound 2.1872, sum of the separate bounds 3.0616
+ok   rising + falling d 13 N 45: true sup 2.0000, sum-first bound 2.2252, sum of the separate bounds 3.1147
+mutate '' rc 0
+FAIL random 20 61 7.996689962028718 7.995725753607752
+FAIL random 20 61 3.7698292973043355 3.769082487267651
+FAIL random 20 61 5.768104960592468 5.766314294851471
+FAIL random 20 61 11.489036712798399 11.48393986157728
+FAIL random 20 61 5.726897140811774 5.723810589317097
+FAIL random 20 61 8.124214647244338 8.120625554302778
+ok   random d 20 N 61: largest true/bound 1.0010; bound / (sum of separate bounds) 0.843
+FAIL extremal d 13 N 49 p (1.0, 1.0): true sup 2.17941, bound 2.00000, node maximum 1.82883
+FAIL extremal d 13 N 49 p (1.0, 0.0): true sup 1.08971, bound 1.00000, node maximum 0.91441
+FAIL extremal d 13 N 45 p (1.0, 1.0): true sup 2.21207, bound 2.00000, node maximum 1.79759
+FAIL extremal d 13 N 45 p (1.0, 0.0): true sup 1.10604, bound 1.00000, node maximum 0.89879
+FAIL extremal d 13 N 41 p (1.0, 1.0): true sup 2.25964, bound 2.00000, node maximum 1.75702
+FAIL extremal d 13 N 41 p (1.0, 0.0): true sup 1.12982, bound 1.00000, node maximum 0.87851
+ok   the node maximum alone is too small (so the factor is needed): true 1.12982, node maximum 1.00000
+ok   rising + falling d 13 N 49: true sup 2.0000, sum-first bound 2.0000, sum of the separate bounds 3.0616
+ok   rising + falling d 13 N 45: true sup 2.0000, sum-first bound 2.0000, sum of the separate bounds 3.1147
+mutate '--mutate=nofactor' rc 1
+ok   random d 8 N 17: largest true/bound 0.7466; bound / (sum of separate bounds) 1.000
+ok   random d 13 N 49: largest true/bound 0.9153; bound / (sum of separate bounds) 1.000
+ok   random d 13 N 45: largest true/bound 0.9002; bound / (sum of separate bounds) 1.000
+ok   random d 20 N 61: largest true/bound 0.8711; bound / (sum of separate bounds) 1.000
+ok   extremal d 13 N 49 p (1.0, 1.0): true sup 2.17941, bound 2.18720, node maximum 2.00000
+ok   extremal d 13 N 49 p (1.0, 0.0): true sup 1.08971, bound 1.09360, node maximum 1.00000
+ok   extremal d 13 N 45 p (1.0, 1.0): true sup 2.21207, bound 2.22520, node maximum 2.00000
+ok   extremal d 13 N 45 p (1.0, 0.0): true sup 1.10604, bound 1.11260, node maximum 1.00000
+ok   extremal d 13 N 41 p (1.0, 1.0): true sup 2.25964, bound 2.27658, node maximum 2.00000
+ok   extremal d 13 N 41 p (1.0, 0.0): true sup 1.12982, bound 1.13829, node maximum 1.00000
+ok   the node maximum alone is too small (so the factor is needed): true 1.12982, node maximum 1.00000
+FAIL rising + falling d 13 N 49: true sup 2.0000, sum-first bound 3.0616, sum of the separate bounds 3.0616
+FAIL rising + falling d 13 N 45: true sup 2.0000, sum-first bound 3.1147, sum of the separate bounds 3.1147
+mutate '--mutate=max_of_sums' rc 1

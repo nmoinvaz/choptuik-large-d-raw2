@@ -1,0 +1,43 @@
+enclosure: 635.4 s, peak 0.36 GiB of the larger process
+[     640 s] load the fields: 4.1 s, peak 0.38 GiB
+[    4288 s] section (FFT): 3648.2 s, peak 8.63 GiB, P 288, Q 594, nc 7269
+[    4292 s] float block (X', a_dag, a): 3.9 s, peak 8.63 GiB, n 2730
+[    4298 s] certified a_dag: 6.0 s, peak 8.63 GiB, a_dag 89002035.80356462
+[    4493 s] certified a (exact product): 195.4 s, peak 10.55 GiB, a_hat 4.876923572714156e-07
+[    4503 s] b_N float product and its bound: 9.7 s, peak 10.55 GiB, product_bound 3.009125933250283e-11
+[    4513 s] b_N Gram test: 10.1 s, peak 10.55 GiB, bN_hat 0.544728407657101
+[    4539 s] c: 26.1 s, peak 10.55 GiB, c_hat 0.07069965229228636
+[    5095 s] d_N: 556.6 s, peak 36.03 GiB, d_hat 0.3805741946369618
+[    5095 s] errors of the section: 0.0 s, peak 36.03 GiB
+[    5095 s] FFT rounding bound: 0.0 s, peak 36.03 GiB, blockrows 1.7810429987916156e-10, allrows 8.074243717765384e-10
+[    5134 s] bQ: 38.5 s, peak 36.03 GiB
+[    5203 s] tails and defect of the centre: 69.5 s, peak 36.03 GiB
+vs blk_full3 float a_dag: new 89002035.27 old 89002035.29 diff -0.0177
+vs blk_full3 float bN: new 0.5447284043 old 0.5447284043 diff -1.11e-16
+vs blk_full3 float c: new 0.07069965186 old 0.07069961863 diff 3.32e-08
+vs blk_full3 float dN: new 0.3805741745 old 0.3523992001 diff 0.0282
+certified {'a': 0.05115490521271427, 'a_dag': 89002035.80356462, 'bN': 0.594755324171342, 'c': 0.07069965349658705, 'dN': 0.3908262434882507}
+total 5203.5 s, peak 36.03 GiB
+	Command being timed: "/home/nathan/Source/venv-1326n/bin/python -u far_box_node.py run --center=/home/nathan/Source/out-farblock/c90_73r_90_100.npz --enclose=1 --tmp=/home/nathan/Source/out-i89box/step5/enc8 --J=90 --M=29 --M2=158 --Lm=216 --N1=140 --J0=90 --out=/home/nathan/Source/out-i89box/step5/node8.json --ref=/home/nathan/Source/out-farblock/blk_full3.json"
+	User time (seconds): 31060.70
+	System time (seconds): 3773.18
+	Percent of CPU this job got: 669%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26:44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 37775092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 64
+	Minor (reclaiming a frame) page faults: 221204685
+	Voluntary context switches: 3794
+	Involuntary context switches: 136743
+	Swaps: 0
+	File system inputs: 12568
+	File system outputs: 33352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

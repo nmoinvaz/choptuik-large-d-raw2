@@ -1,0 +1,23 @@
+ok   degree 11 at 13 nodes, the extremal polynomial T_11(s/x0): sup 2.0270 <= node maximum 1.0000 x 4.1786
+ok   1/(1.6 - s), N 13, d 8, ellipse 2.2: sup 1.66667 <= 2.92945
+ok   random complex matrix polynomials of degree 8 at 13 nodes: worst sup / (node maximum x factor) 0.5984
+ok   planted defect: sup_s |X' F(x0(s); s)|_* = 2.8394e-14 <= the box's R 3.1344e-14 (d 11, rho 10.00, tau 1.579e-14, eps 6.33e-17)
+ok   planted defect: the node bound R0 + (1 + Z + C tau) tau = 2.8480e-14 >= the largest |X' F(x0(s_i); s_i)|_* at the nodes 2.3111e-14
+ok   planted defect: and the bound is not loose by more than 40: ratio 1.10
+node 0 e 0.009902095 D 102.9887 |R| 7.7e-16 252 s
+node 1 e 0.009910838 D 102.8996 |R| 8.4e-16 130 s
+node 2 e 0.009927816 D 102.7271 |R| 1.5e-15 84 s
+node 3 e 0.009952042 D 102.4819 |R| 1.9e-15 86 s
+node 4 e 0.009982109 D 102.1792 |R| 6.9e-16 86 s
+node 5 e 0.010016269 D 101.8376 |R| 1.0e-15 86 s
+node 6 e 0.010052536 D 101.4774 |R| 8.3e-16 87 s
+node 7 e 0.010088803 D 101.1198 |R| 1.1e-15 83 s
+node 8 e 0.010122963 D 100.7853 |R| 7.1e-16 81 s
+node 9 e 0.010153029 D 100.4928 |R| 8.7e-16 82 s
+node 10 e 0.010177256 D 100.2583 |R| 4.8e-16 99 s
+node 11 e 0.010194234 D 100.0947 |R| 9.9e-16 122 s
+node 12 e 0.010202977 D 100.0106 |R| 8.5e-16 122 s
+ok   the interpolated centre (7 terms) is 7.96e-13 from the nodes' own solves at lambda 1; the norms of the dropped terms sum to 1.13e-12
+B on the ellipse: H_g: B = Bg x the node maximum on the ellipse rhog (hypothesis), Bg 1e+09, rhog 10.0
+R_NODE 1.900e-16 R_REST 3.430e-16: D 100 values of far_box_plan (not measured for this box)
+{"variant": "base", "K": 5, "Kc": 7, "R_NODE": 1.9e-16, "R_REST": 3.43e-16, "R_source": "D 100 values of far_box_plan (not measured for this box)", "R_allowed": 2.300960716894046e-15, "a": 0.12288646095934702, "adag": 90006000.2918931, "bN": 0.6348036212665708, "bQ": 0.4523740648149019, "c": 0.077782558612878, "dN": 0.4288057921916942, "d2": 0.094, "dH": 0.6728690994260833, "kz2": 8444.491489953913, "closes": true, "test": {"lam": 1.0252786564690495, "Z": 0.88316612569993, "C": 2966185837885.628, "R": 3.870362899931324e-16, "radius": 6.6254122327414834e-15, "margin": 5.945077442052978, "ok": true}, "defect": {"d": 11, "rho": 10.0, "tau": 3.5269878439505265e-21, "R0": 3.7628751971108226e-16, "M": 3.762941812687668e-16, "eps": 8.362092917083707e-19, "cs": 0.9125031964500688, "B": 3.762941812687668e-07}}

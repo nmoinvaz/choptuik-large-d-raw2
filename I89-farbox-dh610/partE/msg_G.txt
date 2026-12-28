@@ -1,0 +1,7 @@
+dh610 #89 box, M 37 measured (05:24 UTC 28 Dec). Section at D 100, J 90, M2 65 (nc 3037), 14 threads: 1584 s. Float constants from that one section:
+M | d_N float | gap to M2 49 | b_N | c | a_dag | d_N cert (+0.0102521)
+33 | 0.352399 | 0 | 0.544728 | 0.0706996186 | 8.9002035e7 | 0.36265
+37 | 0.325635 | +5e-7 | 0.544728 | 0.0706996177 | 8.9002035e7 | 0.33589
+41 | 0.300523 | +1.3e-4 | 0.544728 | 0.0706996177 | 8.9002035e7 | 0.31077
+45 | 0.277188 | +5.2e-3 | 0.544728 | 0.0706996177 | 8.9002035e7 | 0.28744
+So M 37 converges (gap 5e-7 at M2-M 28; my +1e-4 guess was too high), and b_N, c, a_dag at M 37 are the M 33 values to 1e-9. N 41 / M 37: margin 3.60 (dH x1), 1.96 (dH x1.05), r_new 8.1e-15, 61 h one node at a time at 8 threads (unchanged). Working choice stands. Lean d_N: code and checks in (bit equal to the old bound on planted matrices, 3 mutations fail); peak at the real shape is running now. Node job + merge (far_box_job.py) committed, small case reproduces the plain run bit for bit; merge refuses missing/doubled/mismatched. Branch wip/i89-far-box. No node of the real run started.

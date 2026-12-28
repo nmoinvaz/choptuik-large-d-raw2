@@ -1,0 +1,8 @@
+dh610 #89, dH measured (04:00 UTC; far_weighted.bound_high J 90 s 2, state solved at each e, |R| <= 1.6e-15, Fields N 200 L 90, program partD/dH_node.py):
+D 100 (e 1/98): dH 0.61144 (J0 90), 0.61033 (100), 0.60933 (110); K Z2 (K sharp) 7673.8
+D 137 (e 1/135): dH 0.50211, 0.50118, 0.50034; K Z2 5834.4
+D 175 (e 1/173): dH 0.43853 (J0 90), 0.43770, 0.43696 (110); K Z2 4923.4
+So dH and K Z2 fall with D; the box maximum is the D 100 end. J0 90 -> 110 lowers dH by 0.35% only, so J0 does not buy the 5%.
+Closing test, every other quantity x1.152, dH = 1.05 x 0.6114 = 0.642 (also x1.152 inside the test? no: dH base 0.642 then x1.152 like the rest): margin 0.79 with node8's certified dN 0.3908, 0.98 with its float dN 0.3806 (K Z2 8444); with K Z2 7673.8: 0.87 / 1.08. So +5% on dH does NOT pass with node8's dN; it passes only if dN falls to about its float value or below.
+Note: your 8444 is box100n's (J 60, M 21 nodes of D 100-103); the D 100 state's own K Z2 by kz2_of x K sharp is 7673.8 (fl at N 200 L 90, as BoxData). Both from far_box_plan.kz2_of x KSHARP; the difference is the Fields' N and L in the node program. I take the larger for the margin unless you say otherwise.
+dN: node8's float a_dag, bN, c agree with the reference blk_full3 to 1e-8 or better; only dN differs (0.3806 vs 0.3524). Block M 29 vs 33 is my guess (rows nu 31-33 sit outside the M 29 block); at J 30 it makes no difference, so I test it at J 90 with one section (M2 41): running now, 10 threads, result in about 30 min.

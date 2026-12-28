@@ -1,0 +1,18 @@
+hosts: dh610-fedora dh610-fedora+tampered
+versions A: {'python_flint': '0.9.0', 'flint': '3.6.0', 'numpy': '2.5.4', 'scipy': '1.18.1', 'python': '3.14.10', 'machine': 'x86_64', 'system': 'Linux'}
+versions B: {'python_flint': '0.9.0', 'flint': '3.6.0', 'numpy': '2.5.4', 'scipy': '1.18.1', 'python': '3.14.10', 'machine': 'x86_64', 'system': 'Linux'}
+  ok   cert a: 31.68632165186153 31.68632165186153 relative difference 0.00e+00
+  ok   cert a_dag: 2261.3810685941075 2261.3810685941075 relative difference 0.00e+00
+  ok   cert bN: 3370.273840684561 3370.273840684561 relative difference 0.00e+00
+  ok   cert c: 3.379948987345 3.379948987345 relative difference 0.00e+00
+  FAIL cert dN: 8.385366238724593 8.393751604963317 relative difference 9.99e-04
+float a: 5.047999383649348e-13 5.047999383649348e-13 relative difference 0.00e+00
+float a_dag: 2261.3810652020084 2261.3810652020084 relative difference 0.00e+00
+float bN: 3292.584466487327 3292.584466487327 relative difference 0.00e+00
+float c: 0.27761698003517843 0.27761698003517843 relative difference 0.00e+00
+float dN: 0.7789857767578989 0.7789857767578989 relative difference 0.00e+00
+sources of the two nodes: same
+  ok   merge of A alone: accepted
+  ok   merge of B alone: accepted
+  ok   merge of A and B together: refused: node(s) ['small'] given twice
+xtest FAILED (1)
