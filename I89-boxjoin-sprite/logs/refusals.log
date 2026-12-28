@@ -1,0 +1,12 @@
+exit 1 | 1/98: old M declared 29 (the proof has 33) | FAIL 1/98: REFUSED: 1/98: the spec declares M 29, the proof d100 has 33
+exit 1 | 1/98: old lambda declared 0.8 (the proof has 0.799969) | FAIL 1/98: REFUSED: 1/98: lambda 0.8 is not the proof's 0.7999691981405367
+exit 1 | 1/98: old J0 declared 45 | FAIL 1/98: REFUSED: 1/98: the spec declares J0 45, the proof d100 has 90
+exit 1 | 1/98: new J0 45 | FAIL 1/98: REFUSED: 1/98: J0 45 of the new proof against J0 90 of d100: another norm
+exit 1 | 1/98: old center is c90_73 (not the proof's) | FAIL 1/98: REFUSED: 1/98: the file ~/inboxjoin/c90_73_90_100.npz is not the center of proof d100 (sha256 differs)
+exit 1 | 1/98: old center sha256 declared wrongly | FAIL 1/98: REFUSED: 1/98: the center's sha256 0000000000000000 is not that of proof d100 (7600ed7d3dbf2651)
+exit 1 | 1/98: new center file's sha256 declared wrongly | FAIL 1/98: REFUSED: ~/inboxjoin/c90_73r_90_100.npz: sha256 7600ed7d3dbf2651 is not the 0000000000000000 of the spec
+exit 0 | 1/98: new rho 1/25 against 41/1024 is fine for D 100 (equal rho) | ok   1/98 (old proof d100): dist 1.5617e-59, kappa 1.6008, r_new 2.000e-15: need 3.2016e-15 <= unique radius 7.6074e-14; the join holds for r_new up to 4.7523e-14
+exit 1 | 1/173: new rho 1/25 < 41/1024 | FAIL 1/173: REFUSED: 1/173: rho_new 1/25 < rho_old 41/1024: the new ball is not inside the old norm's ball
+exit 1 | 1/173: old center is box 4's polynomial | FAIL 1/173: REFUSED: 1/173: the file ~/inboxjoin/box4_poly.json is not the center of proof box5 (sha256 differs)
+exit 1 | 1/173: e outside box 5 (1/198 side of box 4) | FAIL 1/173: REFUSED: e = 1/150 is outside the box [1/198, 1/173]
+exit 1 | 1/173: new block M 99 beyond the center's harmonics | FAIL 1/173: REFUSED: 1/173: the new center reaches J 130, M 71, short of its block J 90, M 99

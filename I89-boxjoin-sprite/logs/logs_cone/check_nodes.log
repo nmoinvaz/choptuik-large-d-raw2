@@ -1,0 +1,7 @@
+planted rho' 0.014883 between the roots 0.014803 (m = nc) and 0.014963 (m = nc + a) at e = 1/98, r_t = 0.003; root without a ball 0.014803
+ok   the planted center, no ball (r_t 1e-12): accepted (e m^2 0.014621 < rho' 0.014883)
+FAIL the same center with the ball r_t = 0.003: ACCEPTED, it must be refused (the rows or the contraction do not close; e m^2 0.014718 against rho' 0.014883; with m = nc it would be 0.014829)
+ok   the planted center on the box [e (1 - 1/32), e] in 8 pieces, no ball: accepted (e m^2 0.014608 < rho' 0.014883)
+FAIL a planted peak between the 8 nodes (Y times 1 + 0.01 T_8(s), the base at the nodes): ACCEPTED, it must be refused (the rows or the contraction do not close; e m^2 0.014608 against rho' 0.014883)
+exit 1
+exit 1

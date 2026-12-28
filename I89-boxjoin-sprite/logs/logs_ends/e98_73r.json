@@ -1,0 +1,61 @@
+{
+ "ends": [
+  {
+   "label": "1/98",
+   "e": "1/98",
+   "old": "d100",
+   "why": null,
+   "dist": 1.5617227112745264e-59,
+   "kappa": 1.600781059359813,
+   "r_new": 2e-15,
+   "need": 3.2015621187196262e-15,
+   "r_unique": 7.607407998908686e-14,
+   "r_new_max": 4.7523101016394163e-14,
+   "ok": true,
+   "dist_block": 1.5617227112745264e-59,
+   "dist_rest": 3.6741097545847875e-66
+  }
+ ],
+ "ok": true,
+ "mutate": null,
+ "sha256": {
+  "1/98 new_center": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781",
+  "1/98 old_center": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781"
+ },
+ "code": "ae6ba54de73c8367013b5db19c0b787cf41721933797b11435c2bb0b9815fa4b",
+ "python_flint": "0.9.0",
+ "flint": "3.6.0",
+ "spec": {
+  "new": {
+   "rho": "41/1024",
+   "J": 90,
+   "M": 29,
+   "J0": 90,
+   "lam": 0.8,
+   "r": "2e-15"
+  },
+  "ends": [
+   {
+    "label": "1/98",
+    "e": "1/98",
+    "old": "d100",
+    "new_center": {
+     "kind": "conv",
+     "path": "~/inboxjoin/c90_73r_90_100.npz",
+     "sha256": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781"
+    },
+    "old_center": {
+     "kind": "conv",
+     "path": "~/inboxjoin/c90_73r_90_100.npz",
+     "sha256": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781"
+    },
+    "old_declared": {
+     "J": 90,
+     "M": 33,
+     "J0": 90,
+     "lam": 0.7999691981405367
+    }
+   }
+  ]
+ }
+}

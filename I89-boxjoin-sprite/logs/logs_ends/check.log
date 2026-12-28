@@ -1,0 +1,27 @@
+ok   conversion rho_c 0.05 -> 41/1024 against numpy ((rho/rho_c)^p): largest difference 1.1e-19
+ok   l1 distance of two planted centers (one has a coefficient at p 9, beyond the other's support): 5.583436e-04, numpy 5.583436e-04
+ok   star distance (J 4, M 5, J0 8, lambda 0.7): 1.357188e-03, numpy 1.357188e-03
+ok   the coefficients beyond the smaller support are in the distance: with them 5.5834e-04, without 1.6736e-05 (must be smaller)
+ok   round trip rho_c -> 41/1024 -> rho_c: largest difference 1.1e-19
+ok   box 5 uniqueness radius 4.1431e-12: below (1 - Z)/C of the printed values 4.1509e-12, above Lemma 2's r 6.035e-13
+ok   toy F = x + 3 x^2/2: contraction radius 0.323333 <= (1 - Z)/C 0.323333, the other zero lies 0.676667 from the center
+ok   dist + kappa r <= r_u: equality passes, one hundredth more fails
+ok   kappa new (M 29, 0.8) -> old (M 33, 0.799969): 1.6008 (A_far_box.md 5.6: 1.6008)
+ok   kappa new -> l1: 59.154 (A_far_box.md 5.6: 59.154)
+ok   refused: rho_new 1/25 against an old 41/1024
+ok   refused: J0 45 against 90
+ok   refused: old M declared 29
+ok   refused: old J declared 80
+ok   refused: old lambda declared 0.7
+ok   refused: old rho declared 1/30
+ok   the declared fields of the proof itself are accepted
+ok   refused: an old center whose sha256 is not the proof's
+     (planted spread difference: l1 4.000e-11, star 3.856e-12, unique radius 1.157e-11)
+ok   planted end 'same center, stored at another rho': join holds (dist 2.902e-62, need 1.601e-13 against 1.000e-12); expected to hold
+ok   planted end 'omega 3e-9 away (inside the ball)': join holds (dist 3.000e-09, need 3.016e-09 against 1.000e-08); expected to hold
+ok   planted end 'omega 3e-8 away (outside the ball)': join does not hold (dist 3.000e-08, need 3.002e-08 against 1.000e-08); expected not to hold
+ok   planted end 'the new center has no coefficient beyond p 5, the old one does': join does not hold (dist 6.222e-05, need 6.222e-05 against 1.000e-08); expected not to hold
+ok   planted end 'a difference spread over the block: star norm inside, l1 sum outside': join holds (dist 3.856e-12, need 3.856e-12 against 1.157e-11); expected to hold
+ok   planted end 'dist 4e-9 between the old radius 1e-9 and the unique radius 1e-8': join holds (dist 4.000e-09, need 5.601e-09 against 1.000e-08); expected to hold
+exit 0
+exit 0

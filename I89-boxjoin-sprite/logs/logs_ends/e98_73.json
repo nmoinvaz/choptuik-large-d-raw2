@@ -1,0 +1,61 @@
+{
+ "ends": [
+  {
+   "label": "1/98",
+   "e": "1/98",
+   "old": "d100",
+   "why": "dist 4.636e-13 + kappa 1.6008 r_new 2.000e-15 = 4.669e-13 > r_unique 7.607e-14",
+   "dist": 4.636491135585843e-13,
+   "kappa": 1.600781059359813,
+   "r_new": 2e-15,
+   "need": 4.66850675677304e-13,
+   "r_unique": 7.607407998908686e-14,
+   "r_new_max": 0.0,
+   "ok": false,
+   "dist_block": 4.636491135585843e-13,
+   "dist_rest": 4.089298839196791e-18
+  }
+ ],
+ "ok": false,
+ "mutate": null,
+ "sha256": {
+  "1/98 new_center": "51bcbaebec0744b25a29bf0ad1f0c760d5c75076728e5cc87d10952b535f9b6b",
+  "1/98 old_center": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781"
+ },
+ "code": "ae6ba54de73c8367013b5db19c0b787cf41721933797b11435c2bb0b9815fa4b",
+ "python_flint": "0.9.0",
+ "flint": "3.6.0",
+ "spec": {
+  "new": {
+   "rho": "41/1024",
+   "J": 90,
+   "M": 29,
+   "J0": 90,
+   "lam": 0.8,
+   "r": "2e-15"
+  },
+  "ends": [
+   {
+    "label": "1/98",
+    "e": "1/98",
+    "old": "d100",
+    "new_center": {
+     "kind": "conv",
+     "path": "~/inboxjoin/c90_73_90_100.npz",
+     "sha256": "51bcbaebec0744b25a29bf0ad1f0c760d5c75076728e5cc87d10952b535f9b6b"
+    },
+    "old_center": {
+     "kind": "conv",
+     "path": "~/inboxjoin/c90_73r_90_100.npz",
+     "sha256": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781"
+    },
+    "old_declared": {
+     "J": 90,
+     "M": 33,
+     "J0": 90,
+     "lam": 0.7999691981405367
+    }
+   }
+  ]
+ }
+}

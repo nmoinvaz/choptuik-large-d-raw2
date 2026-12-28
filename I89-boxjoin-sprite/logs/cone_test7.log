@@ -1,0 +1,4 @@
+box [1/173, 1/98] (D 100.00 to 175.00), center test_poly7.json: K 7 terms, powers to 130, harmonics to 71; r_new 1.000e-14, kappa_l1 59.1542, r_t 5.9154e-13
+  depth 0: 16 pieces tried, 0 do not close and are cut in two
+16 pieces (covering the box exactly: True); largest m 1.5264854; largest e m^2 0.023351411 on [0.0099276, 0.0102041] against rho 0.0400391 (rho/(e m^2) >= 1.7146); least |Y(0,1)| 2.7331552; largest allowed |dc|_1 3.157e-12; every piece also closes up to r_t = 1.439e-02; defect of the selection equation at 3 points 1.24e-11 (< 1e-5)
+PASS: every piece closes

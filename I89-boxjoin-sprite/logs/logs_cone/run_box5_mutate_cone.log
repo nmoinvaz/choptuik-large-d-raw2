@@ -1,0 +1,6 @@
+box [1/198, 1/173] (D 175.00 to 200.00), center box5_poly.json: K 10 terms, powers to 130, harmonics to 71; r_new 1.030e-14, kappa_l1 59.1542, r_t 6.0905e-13
+  depth 0: 2 pieces tried, 0 do not close and are cut in two
+2 pieces (covering the box exactly: True); largest m 4.59982; largest e m^2 0.12208856 on [0.00541543, 0.00578035] against rho 0.0400391 (rho/(e m^2) >= 0.3280); least |Y(0,1)| 2.7314477; largest allowed |dc|_1 1.468e-12; every piece also closes up to r_t = 4.354e-02; defect of the selection equation at 3 points 6.58e-12 (< 1e-5)
+pieces that do not close at the last depth: [(0.005050505050505051, 0.00541542593565715, 'e m^2 or Y(0,1)'), (0.00541542593565715, 0.005780346820809248, 'e m^2 or Y(0,1)')]
+FAIL: 2 pieces do not close
+exit 1

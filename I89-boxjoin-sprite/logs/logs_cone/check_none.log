@@ -1,0 +1,11 @@
+planted rho' 0.014883 between the roots 0.014803 (m = nc) and 0.014963 (m = nc + a) at e = 1/98, r_t = 0.003; root without a ball 0.014803
+  depth 0: 1 pieces tried, 0 do not close and are cut in two
+ok   the planted center, no ball (r_t 1e-12): accepted (e m^2 0.014829 < rho' 0.014883)
+  depth 0: 1 pieces tried, 0 do not close and are cut in two
+ok   the same center with the ball r_t = 0.003: refused (e m^2 >= rho (1 pieces by the cone, 0 by the rows); e m^2 0.014936 against rho' 0.014883; with m = nc it would be 0.014829)
+  depth 0: 8 pieces tried, 0 do not close and are cut in two
+ok   the planted center on the box [e (1 - 1/32), e] in 8 pieces, no ball: accepted (e m^2 0.014643 < rho' 0.014883)
+  depth 0: 8 pieces tried, 0 do not close and are cut in two
+ok   a planted peak between the 8 nodes (Y times 1 + 0.01 T_8(s), the base at the nodes): refused (e m^2 >= rho (2 pieces by the cone, 6 by the rows); e m^2 0.016045 against rho' 0.014883)
+exit 0
+exit 0
