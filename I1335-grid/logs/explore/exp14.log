@@ -1,0 +1,21 @@
+== ~/ingrid/bench_D30.0688_M32.npz Nx 12 M 24 herm 0 beta 0.5
+[   32 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -7.63e-02 +2.5e-08i, last step 3.6e-08, eigenvector distance 4.2e-01
+[   35 s]   [FAIL] D 30.0688 base (Nx 12, M 24, N 1188): closed form in the four solved equations 6.0e-08, in the unused ones 4.9e-08; eigenvalue of the eigenvector nearest to the closed form: 0.92371774+0.00000003j (lam - 1 = -7.6e-02); distance of that eigenvector 4.2e-01 (|m| <= 5); its unused constraints 3.0e-07
+[   46 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -1.94e-01 -8.0e-10i, last step 3.4e-09, eigenvector distance 5.3e-01
+[   47 s]   [FAIL] D 30.0688 Nx-2 (Nx 10, M 24, N 990): closed form in the four solved equations 7.2e-07, in the unused ones 7.1e-07; eigenvalue of the eigenvector nearest to the closed form: 0.80620511-0.00000000j (lam - 1 = -1.9e-01); distance of that eigenvector 5.3e-01 (|m| <= 5); its unused constraints 3.9e-06
+[   60 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -7.63e-02 +3.4e-08i, last step 6.6e-08, eigenvector distance 4.2e-01
+[   63 s]   [FAIL] D 30.0688 M-4 (Nx 12, M 20, N 996): closed form in the four solved equations 6.0e-08, in the unused ones 4.9e-08; eigenvalue of the eigenvector nearest to the closed form: 0.92371775+0.00000003j (lam - 1 = -7.6e-02); distance of that eigenvector 4.2e-01 (|m| <= 5); its unused constraints 3.0e-07
+== ~/ingrid/bench_D30.0688_M32.npz Nx 16 M 24 herm 0 beta 0.5
+[   25 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -3.25e-02 +6.3e-06i, last step 5.2e-06, eigenvector distance 9.7e-02
+[   26 s]   [FAIL] D 30.0688 base (Nx 16, M 24, N 1584): closed form in the four solved equations 3.2e-08, in the unused ones 4.9e-09; eigenvalue of the eigenvector nearest to the closed form: 0.96746091+0.00000834j (lam - 1 = -3.3e-02); distance of that eigenvector 9.7e-02 (|m| <= 5); its unused constraints 1.9e-09
+[   48 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -5.29e-02 -5.4e-08i, last step 2.9e-07, eigenvector distance 2.2e-01
+[   49 s]   [FAIL] D 30.0688 Nx-2 (Nx 14, M 24, N 1386): closed form in the four solved equations 3.1e-08, in the unused ones 4.9e-09; eigenvalue of the eigenvector nearest to the closed form: 0.94710463+0.00000034j (lam - 1 = -5.3e-02); distance of that eigenvector 2.2e-01 (|m| <= 5); its unused constraints 2.3e-08
+[   59 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -3.25e-02 -1.7e-06i, last step 3.7e-06, eigenvector distance 9.7e-02
+[   60 s]   [FAIL] D 30.0688 M-4 (Nx 16, M 20, N 1328): closed form in the four solved equations 3.2e-08, in the unused ones 4.9e-09; eigenvalue of the eigenvector nearest to the closed form: 0.96745807+0.00000184j (lam - 1 = -3.3e-02); distance of that eigenvector 9.7e-02 (|m| <= 5); its unused constraints 1.9e-09
+== ~/ingrid/bench_D30.0688_M32.npz Nx 10 M 24 herm 0 beta 0
+[   15 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -5.13e-01 +3.3e-06i, last step 5.7e-06, eigenvector distance 6.3e-01
+[   16 s]   [FAIL] D 30.0688 base (Nx 10, M 24, N 990): closed form in the four solved equations 1.2e-08, in the unused ones 2.2e-09; eigenvalue of the eigenvector nearest to the closed form: -1.66093221+0.00137021j (lam - 1 = -2.7e+00); distance of that eigenvector 2.8e-01 (|m| <= 5); its unused constraints 4.7e-09
+[   25 s]     inverse-iteration Newton from (1, closed form): lam - 1 = +8.26e-01 +2.2e-05i, last step 9.5e-02, eigenvector distance 4.7e-01
+[   25 s]   [FAIL] D 30.0688 Nx-2 (Nx 8, M 24, N 792): closed form in the four solved equations 2.3e-07, in the unused ones 2.3e-07; eigenvalue of the eigenvector nearest to the closed form: -0.35872097-1.52207674j (lam - 1 = -1.4e+00); distance of that eigenvector 3.9e-01 (|m| <= 5); its unused constraints 4.6e-08
+[   34 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -5.13e-01 -2.1e-05i, last step 5.2e-05, eigenvector distance 6.3e-01
+[   34 s]   [FAIL] D 30.0688 M-4 (Nx 10, M 20, N 830): closed form in the four solved equations 1.2e-08, in the unused ones 2.2e-09; eigenvalue of the eigenvector nearest to the closed form: -1.65888057-0.00060913j (lam - 1 = -2.7e+00); distance of that eigenvector 2.8e-01 (|m| <= 5); its unused constraints 4.8e-09

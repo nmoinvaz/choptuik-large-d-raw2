@@ -1,0 +1,6 @@
+== ~/ingrid/d4hm_D4.0000_M96.npz Nx 32 M 32 herm 9
+[   30 s]   [FAIL] D 4.0000 base (Nx 32, M 32, N 4192): closed form in the four solved equations 5.0e-06, in the unused ones 3.8e-06; eigenvalue of the eigenvector nearest to the closed form: 0.15705713+0.00007311j (lam - 1 = -8.4e-01); distance of that eigenvector 8.2e-01 (|m| <= 5); its unused constraints 6.3e-03
+== ~/ingrid/d4hm_D4.0000_M96.npz Nx 36 M 32 herm 9
+[   35 s]   [FAIL] D 4.0000 base (Nx 36, M 32, N 4716): closed form in the four solved equations 1.1e-06, in the unused ones 2.2e-06; eigenvalue of the eigenvector nearest to the closed form: -0.07369405-0.21647005j (lam - 1 = -1.1e+00); distance of that eigenvector 8.8e-01 (|m| <= 5); its unused constraints 7.1e-03
+== ~/ingrid/d4hm_D4.0000_M96.npz Nx 40 M 32 herm 9
+[   40 s]   [FAIL] D 4.0000 base (Nx 40, M 32, N 5240): closed form in the four solved equations 2.5e-07, in the unused ones 2.1e-06; eigenvalue of the eigenvector nearest to the closed form: 2.27521103-0.00000559j (lam - 1 = +1.3e+00); distance of that eigenvector 9.4e-01 (|m| <= 5); its unused constraints 1.0e-02

@@ -1,0 +1,18 @@
+4db63a7c3
+2.5.4 1.18.1 1.14.0
+delta exit 0 (wanted 0) 0 s | [    0 s]   [ok] D 10.000000: Delta(state) 2.521078919562, Delta(csv, D 10) 2.521078919562, difference 0.0e+00
+delta_M48 exit 1 (wanted 1) 0 s | [    0 s]   [FAIL] D 4.000000: Delta(state) 3.445452796165, Delta(csv, D 4) 3.445452402228, difference 3.9e-07
+bg10 exit 0 (wanted 0) 12 s | [   11 s] consistency: phi_t,r from the two routes (pt.dx against pr.dt): 1.1e-13
+bg10_mut exit 1 (wanted 1) 12 s | [   12 s] consistency: phi_t,r from the two routes (pt.dx against pr.dt): 2.7e-14
+tr8 exit 0 (wanted 0) 56 s | [   56 s]   [ok] D 8.0000 M-4 (Nx 20, M 12, N 1020): closed form in the four solved equations 5.2e-05, in the unused ones 3.1e-06; eigenvalue of the eigenvector nearest t
+flat_mut exit 1 (wanted 1) 94 s | [   93 s] 16 FAILED
+flat exit 0 (wanted 0) 97 s | [   96 s] PASS
+tr8_coupling exit 1 (wanted 1) 90 s | [   88 s]   [FAIL] D 8.0000 M-4 (Nx 20, M 12, N 1020): closed form in the four solved equations 2.0e-01, in the unused ones 2.9e-03; eigenvalue of the eigenvector nearest
+tr8_gauge exit 1 (wanted 1) 96 s | [   95 s]   [FAIL] D 8.0000 M-4 (Nx 20, M 12, N 1020): closed form in the four solved equations 1.8e-02, in the unused ones 1.2e-03; eigenvalue of the eigenvector nearest
+tr8_norm exit 1 (wanted 1) 97 s | [   96 s]   [FAIL] D 8.0000 M-4 (Nx 20, M 12, N 1020): closed form in the four solved equations 1.7e-01, in the unused ones 2.7e-03; eigenvalue of the eigenvector nearest
+m6 exit 0 (wanted 0) 132 s | [  132 s]    unstable (largest Re; the change under Nx - dNx and M - dM): -1.9533+1.365i (3e-01, 6e-06); -1.9558+0.000i (4e-02, 4e-04); -2.2622+0.048i (3e-02, 2e-03); -2.
+bash: line 1: -0.1+0.5j: command not found
+bash: line 1: -0.3+1.2j: command not found
+m8 exit 0 (wanted 0) 589 s | [  587 s]    unstable (largest Re; the change under Nx - dNx and M - dM): -1.9252+0.000i (2e-02, 2e-05); -2.3906+1.731i (4e-02, 5e-04); -2.3906+1.731i (4e-02, 5e-04); -2.
+bash: line 1: -0.1+0.5j: command not found
+bash: line 1: -0.3+1.2j: command not found

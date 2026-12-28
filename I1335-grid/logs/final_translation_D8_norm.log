@@ -1,0 +1,6 @@
+[   16 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -1.72e+00 +6.7e-09i, last step 3.0e-08, eigenvector distance 1.2e+00
+[   18 s]   [FAIL] D 8.0000 base (Nx 20, M 20, N 1660): closed form in the four solved equations 1.7e-01, in the unused ones 2.7e-03; eigenvalue of the eigenvector nearest to the closed form: -1.84729848+2.31699051j (lam - 1 = -2.8e+00); distance of that eigenvector 1.1e+00 (|m| <= 5); its unused constraints 4.8e-03
+[   29 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -1.72e+00 +4.5e-09i, last step 7.4e-09, eigenvector distance 1.2e+00
+[   30 s]   [FAIL] D 8.0000 Nx-2 (Nx 18, M 20, N 1494): closed form in the four solved equations 1.8e-01, in the unused ones 3.3e-03; eigenvalue of the eigenvector nearest to the closed form: 0.13387360-2.31698824j (lam - 1 = -8.7e-01); distance of that eigenvector 1.2e+00 (|m| <= 5); its unused constraints 2.0e-03
+[   41 s]     inverse-iteration Newton from (1, closed form): lam - 1 = -1.72e+00 -3.2e-09i, last step 1.9e-08, eigenvector distance 1.2e+00
+[   42 s]   [FAIL] D 8.0000 M-4 (Nx 20, M 16, N 1340): closed form in the four solved equations 1.7e-01, in the unused ones 2.7e-03; eigenvalue of the eigenvector nearest to the closed form: -1.84737230-2.31692131j (lam - 1 = -2.8e+00); distance of that eigenvector 1.1e+00 (|m| <= 5); its unused constraints 4.8e-03

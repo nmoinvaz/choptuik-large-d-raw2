@@ -1,0 +1,14 @@
+[   75 s] D 5.0000 l 3 even: 30 physical eigenvalues at (Nx 26, M 28, beta 0.1), 5 stable to 1e-02 under Nx - 2 and M - 4   [75 s]
+[   75 s]    #1: lam -1.1332805 +0.536602i  kappa Delta -3.65109  change Nx-2: 1.1e-03  change M-4: 2.7e-04  constraints 1e-05
+[   75 s]    #2: lam -1.6911379 +1.807040i  kappa Delta -5.44834  change Nx-2: 8.7e-04  change M-4: 3.4e-04  constraints 8e-06
+[   75 s]    #3: lam -2.7835374 +1.181457i  kappa Delta -8.96773  change Nx-2: 2.3e-01  change M-4: 4.2e-02  constraints 3e-05
+[   75 s]    #4: lam -2.7835500 +1.181454i  kappa Delta -8.96777  change Nx-2: 2.3e-01  change M-4: 4.2e-02  constraints 3e-05
+[   75 s]    #5: lam -2.8790172 +0.000002i  kappa Delta -9.27534  change Nx-2: 1.3e-01  change M-4: 7.3e-02  constraints 2e-05
+[   75 s]    unstable (largest Re; the change under Nx - dNx and M - dM): -2.7835+1.181i (2e-01, 4e-02); -2.7836+1.181i (2e-01, 4e-02); -2.8790+0.000i (1e-01, 7e-02); -2.8790+0.000i (1e-01, 7e-02); -2.8863+0.000i (1e-01, 7e-02); -2.8863+0.000i (1e-01, 7e-02); rejected by a constraint: -3.0000+0.000i (3e-02)
+[  141 s] D 5.0000 l 3 odd: 24 physical eigenvalues at (Nx 26, M 28, beta 0.1), 2 stable to 1e-02 under Nx - 2 and M - 4   [66 s]
+[  141 s]    #1: lam -1.1332808 +1.413695i  kappa Delta -3.65109  change Nx-2: 1.2e-03  change M-4: 3.4e-04  constraints 1e-05
+[  141 s]    #2: lam -1.6908239 +0.143395i  kappa Delta -5.44733  change Nx-2: 4.9e-04  change M-4: 7.9e-04  constraints 8e-06
+[  141 s]    #3: lam -2.7876725 +0.767794i  kappa Delta -8.98105  change Nx-2: 2.2e-01  change M-4: 3.8e-02  constraints 3e-05
+[  141 s]    #4: lam -2.7876737 +0.767794i  kappa Delta -8.98105  change Nx-2: 2.2e-01  change M-4: 3.8e-02  constraints 3e-05
+[  141 s]    #5: lam -2.8846467 +1.946011i  kappa Delta -9.29347  change Nx-2: 3.2e-01  change M-4: 6.0e-02  constraints 3e-05
+[  141 s]    unstable (largest Re; the change under Nx - dNx and M - dM): -2.7877+0.768i (2e-01, 4e-02); -2.7877+0.768i (2e-01, 4e-02); -2.8846+1.946i (3e-01, 6e-02); -2.8846+1.946i (3e-01, 6e-02); -2.9838+1.649i (3e-01, 2e-04); -3.0674+0.000i (2e-02, 7e-03); rejected by a constraint: -3.0000+1.950i (4e-02)

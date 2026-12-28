@@ -1,0 +1,8 @@
+[   76 s] D 4.0000 l 2 even: 11 physical eigenvalues at (Nx 30, M 44, beta 0.1), 0 stable to 2e-02 under Nx - 2 and M - 4   [76 s]
+[   76 s]    #1: lam +0.4524795 +0.272311i  kappa Delta +1.55900  change Nx-2: 5.4e-01  change M-4: 1.1e-01  constraints 2e-03
+[   76 s]    #2: lam +0.3290268 +1.028753i  kappa Delta +1.13365  change Nx-2: 1.6e-02  change M-4: 1.9e-01  constraints 2e-03
+[   76 s]    #3: lam +0.2145581 +0.883859i  kappa Delta +0.73925  change Nx-2: 1.8e-01  change M-4: 1.1e-01  constraints 2e-03
+[   76 s]    #4: lam -0.0606657 +0.727352i  kappa Delta -0.20902  change Nx-2: 1.5e-01  change M-4: 9.1e-02  constraints 9e-05
+[   76 s]    #5: lam -0.1063672 +1.576669i  kappa Delta -0.36648  change Nx-2: 4.2e-01  change M-4: 6.8e-01  constraints 1e-03
+[   76 s]    #6: lam -0.2063362 +0.344651i  kappa Delta -0.71092  change Nx-2: 3.4e-01  change M-4: 1.3e-01  constraints 4e-04
+[   76 s]    unstable (largest Re; the change under Nx - dNx and M - dM): +0.4525+0.272i (5e-01, 1e-01); +0.3290+1.029i (2e-02, 2e-01); +0.2146+0.884i (2e-01, 1e-01); -0.0607+0.727i (2e-01, 9e-02); -0.1064+1.577i (4e-01, 7e-01); -0.2063+0.345i (3e-01, 1e-01); rejected by a constraint: +0.6079+1.448i (6e-03)

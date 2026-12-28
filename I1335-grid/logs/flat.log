@@ -1,0 +1,17 @@
+[    8 s]   [ok] flat l 2 D 6 even (Nx 8, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-2. -3. -4.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 2
+[   12 s]   [ok] flat l 2 D 6 odd (Nx 8, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-2. -3. -4.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 0
+[   16 s]   [ok] flat l 2 D 12 even (Nx 6, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-2. -3. -4.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 2
+[   20 s]   [ok] flat l 2 D 12 odd (Nx 6, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-2. -3. -4.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 0
+[   23 s]   [ok] flat l 2 D 30 even (Nx 6, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-2. -3. -4.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 2
+[   27 s]   [ok] flat l 2 D 30 odd (Nx 6, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-2. -3. -4.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 0
+[   31 s]   [ok] flat l 2 D 66 even (Nx 5, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-2.      -3.      -4.00001]; -l - k, k = 0..2, each once expected; rejected by a constraint: 2
+[   35 s]   [ok] flat l 2 D 66 odd (Nx 5, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-2.      -3.00001 -3.99992]; -l - k, k = 0..2, each once expected; rejected by a constraint: 0
+[   38 s]   [ok] flat l 3 D 6 even (Nx 8, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-3. -4. -5.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 2
+[   42 s]   [ok] flat l 3 D 6 odd (Nx 8, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-3. -4. -5.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 0
+[   46 s]   [ok] flat l 3 D 12 even (Nx 6, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-3. -4. -5.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 1
+[   50 s]   [ok] flat l 3 D 12 odd (Nx 6, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-3. -4. -5.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 0
+[   53 s]   [ok] flat l 3 D 30 even (Nx 6, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-3.      -4.      -4.99998]; -l - k, k = 0..2, each once expected; rejected by a constraint: 2
+[   57 s]   [ok] flat l 3 D 30 odd (Nx 6, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-3.      -4.00001 -4.99991]; -l - k, k = 0..2, each once expected; rejected by a constraint: 0
+[   61 s]   [ok] flat l 3 D 66 even (Nx 5, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-3. -4. -5.]; -l - k, k = 0..2, each once expected; rejected by a constraint: 2
+[   65 s]   [ok] flat l 3 D 66 odd (Nx 5, M 2): eigenvalues in (-l - 2.5, 0.5) with every constraint at most 1e-02 [-3.      -4.00001 -4.99995]; -l - k, k = 0..2, each once expected; rejected by a constraint: 0
+[   65 s] PASS

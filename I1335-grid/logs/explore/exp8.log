@@ -1,0 +1,4 @@
+== ~/ingrid/d4hm_D4.0000_M96.npz Nx 32 M 32 herm 9
+[   35 s]   [FAIL] D 4.0000 base (Nx 32, M 32, N 4192): closed form in the four solved equations 5.0e-06, in the unused ones 3.8e-06; eigenvalue nearest 1: 0.6791405156-0.0000410579j (lam - 1 = -3.2e-01); eigenvector against the closed form (|m| <= 5): distance 9.7e-01; its unused constraints 6.6e-03
+== ~/ingrid/d4hm_D4.0000_M96.npz Nx 36 M 32 herm 9
+Traceback (most recent call last):

@@ -1,0 +1,50 @@
+translation D 10 (Nx 20 M 16 beta 0.2) exit 0
+translation D 8 (Nx 20 M 20 beta 0.2) exit 0
+translation D 6 (Nx 24 M 24 beta 0.1) exit 0
+flat exit 0
+flat_angular exit 1
+bgcheck_D10 exit 0
+bgcheck_D10_norm exit 1
+bgcheck_D4 exit 0
+bgcheck_D4_norm exit 1
+translation_D8_coupling exit 1
+translation_D8_gauge exit 1
+translation_D8_norm exit 1
+modes 2 D 10 (Nx 20 M 16 beta 0.2) exit 0
+modes 2 D 8 (Nx 20 M 20 beta 0.2) exit 0
+modes 2 D 6 (Nx 24 M 24 beta 0.1) exit 0
+modes 2 D 5 (Nx 26 M 28 beta 0.1) exit 0
+modes 2 D 4 (Nx 30 M 36 beta 0.1) exit 143
+modes 3 D 10 (Nx 20 M 16 beta 0.2) exit 0
+translation D 5 (Nx 26 M 28 beta 0.1 tol 2e-3) exit 0
+translation D 4 (Nx 30 M 36 beta 0.1 tol 2e-3) exit 0
+translation D 30.07 (Nx 16 M 24 beta 0.5) exit 1 (expected 1)
+translation D 30.07 (Nx 12 M 24 beta 0.5) exit 1 (expected 1)
+modes 3 D 8 (Nx 20 M 20 beta 0.2) exit 0
+translation D 67.74 (Nx 8 M 16 beta 0.7) exit 1 (expected 1)
+translation D 67.74 (Nx 6 M 16 beta 0.7) exit 1 (expected 1)
+modes 3 D 6 (Nx 24 M 24 beta 0.1) exit 0
+modes 3 D 5 (Nx 26 M 28 beta 0.1) exit 0
+modes 3 D 10_all (Nx 20 M 16 beta 0.2) exit 1
+modes 3 D 8_all (Nx 20 M 20 beta 0.2) exit 1
+modes 3 D 6_all (Nx 24 M 24 beta 0.1) exit 1
+modes 3 D 5_all (Nx 26 M 28 beta 0.1) exit 1
+modes 2 D 6 beta 0.3 (Nx 20 M 20) exit 0
+modes 3 D 10_all (Nx 20 M 16 beta 0.2) exit 0
+modes 3 D 8_all (Nx 20 M 20 beta 0.2) exit 0
+modes 3 D 6_all (Nx 24 M 24 beta 0.1) exit 0
+modes 3 D 5_all (Nx 26 M 28 beta 0.1) exit 0
+modes 2 D 4 big (Nx 30 M 44 beta 0.1) exit 0
+deltacheck exit 0
+deltacheck M48 state (control, expected 1) exit 1
+modes 2 D 10 beta 0.4 (Nx 22 M 20, even) exit 0
+final_flat exit 0
+modes 2 D 8 beta 0.4 (Nx 22 M 20, even) exit 0
+final_flat_angular exit 1
+final_bgcheck_D10 exit 0
+final_bgcheck_D10_norm exit 1
+modes 2 D 5 beta 0.2 (Nx 24 M 28, even) exit 0
+final_translation_D8 exit 0
+final_translation_D8_coupling exit 1
+final_translation_D8_gauge exit 1
+final_translation_D8_norm exit 1

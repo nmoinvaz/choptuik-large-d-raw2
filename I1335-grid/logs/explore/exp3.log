@@ -1,0 +1,10 @@
+== Nx 24 M 16 herm 9
+[   18 s]   [FAIL] D 10.0000 base (Nx 24, M 16, N 1608): closed form in the four solved equations 9.8e-09, in the unused ones 6.5e-06; eigenvalue nearest 1: 1.0012910815-0.0014262367j (lam - 1 = +1.3e-03); eigenvector against the closed form (|m| <= 5): distance 7.4e-03; its unused constraints 1.5e-07
+== Nx 24 M 16 herm 12
+[   17 s]   [FAIL] D 10.0000 base (Nx 24, M 16, N 1608): closed form in the four solved equations 9.7e-09, in the unused ones 6.5e-06; eigenvalue nearest 1: 0.9465398101-0.0022780898j (lam - 1 = -5.3e-02); eigenvector against the closed form (|m| <= 5): distance 1.5e-01; its unused constraints 5.5e-06
+== Nx 28 M 16 herm 9
+[   17 s]   [FAIL] D 10.0000 base (Nx 28, M 16, N 1876): closed form in the four solved equations 8.7e-09, in the unused ones 1.1e-05; eigenvalue nearest 1: 0.9963177425-0.0007233909j (lam - 1 = -3.7e-03); eigenvector against the closed form (|m| <= 5): distance 3.9e-02; its unused constraints 1.2e-07
+== Nx 28 M 24 herm 12
+[   27 s]   [FAIL] D 10.0000 base (Nx 28, M 24, N 2772): closed form in the four solved equations 1.1e-08, in the unused ones 1.1e-05; eigenvalue nearest 1: 0.9230135182+0.0043392060j (lam - 1 = -7.7e-02); eigenvector against the closed form (|m| <= 5): distance 6.3e-01; its unused constraints 9.4e-06
+== Nx 24 M 24 herm 12
+[   19 s]   [FAIL] D 10.0000 base (Nx 24, M 24, N 2376): closed form in the four solved equations 9.7e-09, in the unused ones 6.5e-06; eigenvalue nearest 1: 0.9297520415+0.0100614368j (lam - 1 = -7.0e-02); eigenvector against the closed form (|m| <= 5): distance 3.1e-01; its unused constraints 1.9e-05

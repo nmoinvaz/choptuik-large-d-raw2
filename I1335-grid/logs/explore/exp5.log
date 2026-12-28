@@ -1,0 +1,10 @@
+== ~/ingrid/bench_D30.0688_M32.npz Nx 6 M 20 herm 0
+[   13 s]   [FAIL] D 30.0688 base (Nx 6, M 20, N 498): closed form in the four solved equations 2.2e-05, in the unused ones 2.2e-05; eigenvalue nearest 1: 0.1541747990-0.9484808637j (lam - 1 = -8.5e-01); eigenvector against the closed form (|m| <= 5): distance 4.0e-01; its unused constraints 1.3e-05
+== ~/ingrid/bench_D30.0688_M32.npz Nx 6 M 28 herm 2
+[   14 s]   [FAIL] D 30.0688 base (Nx 6, M 28, N 690): closed form in the four solved equations 2.2e-05, in the unused ones 2.2e-05; eigenvalue nearest 1: 0.1836274124+1.0527468142j (lam - 1 = -8.2e-01); eigenvector against the closed form (|m| <= 5): distance 4.1e-01; its unused constraints 2.1e-05
+== ~/ingrid/bench_D30.0688_M32.npz Nx 8 M 20 herm 3
+[   14 s]   [FAIL] D 30.0688 base (Nx 8, M 20, N 664): closed form in the four solved equations 2.3e-07, in the unused ones 2.3e-07; eigenvalue nearest 1: 1.7598685484-0.0000000188j (lam - 1 = +7.6e-01); eigenvector against the closed form (|m| <= 5): distance 2.5e-01; its unused constraints 1.1e-06
+== ~/ingrid/bench_D30.0688_M32.npz Nx 8 M 28 herm 0
+[   12 s]   [FAIL] D 30.0688 base (Nx 8, M 28, N 920): closed form in the four solved equations 2.3e-07, in the unused ones 2.3e-07; eigenvalue nearest 1: 1.0551515724+0.6760260721j (lam - 1 = +5.5e-02); eigenvector against the closed form (|m| <= 5): distance 8.3e-01; its unused constraints 2.8e-07
+== ~/ingrid/bench_D30.0688_M32.npz Nx 6 M 28 herm 4
+[   14 s]   [FAIL] D 30.0688 base (Nx 6, M 28, N 690): closed form in the four solved equations 2.2e-05, in the unused ones 2.2e-05; eigenvalue nearest 1: 1.8894655642+0.6718951374j (lam - 1 = +8.9e-01); eigenvector against the closed form (|m| <= 5): distance 9.7e-01; its unused constraints 5.9e-04
