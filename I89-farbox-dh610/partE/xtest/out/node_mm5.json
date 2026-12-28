@@ -1,0 +1,264 @@
+{
+ "J": 8,
+ "M": 5,
+ "M2": 11,
+ "Lm": 40,
+ "J0": 45,
+ "n": 54,
+ "nc": 61,
+ "rows": 840,
+ "float": {
+  "a": 6.801978625632096e-13,
+  "a_dag": 2261.381065202016,
+  "bN": 3292.584466487339,
+  "c": 0.27761698003517826,
+  "dN": 0.7789857767578979
+ },
+ "hat": {
+  "a": 1.56028765553402e-12,
+  "a_dag": 2261.3810685941153,
+  "bN": 3292.584471426305,
+  "c": 0.277616980451692,
+  "dN": 0.7789857779271029
+ },
+ "err": {
+  "Amax": 0.27033138011738567,
+  "op1": 105.97893396319556,
+  "op1_err": 105.97893396319566,
+  "gamma": 8.288836284009449e-13,
+  "m_it": 8,
+  "round": 8.784420331747766e-11,
+  "round_omega": 2.0721708798089528e-11,
+  "iter": 2.1408439152912656e-14,
+  "iter_omega": 2.1408439152912656e-14,
+  "field": 9.947598300641403e-14,
+  "field_omega": 1.7763568394002505e-14,
+  "leave_out": 7.606380460668996,
+  "leave_out_sigma": 0.15,
+  "leave_blk": 0.03435483303091894,
+  "leave_blk_sigma": 0.15,
+  "leave_bb": 0.013967632775825831,
+  "leave_bb_sigma": 0.15,
+  "leave_out_b": 3.0925235157517372,
+  "leave_out_b_sigma": 0.15,
+  "leave_omega": 0.2464998675687232,
+  "leave_omega_sigma": 0.15,
+  "leave_omega_b": 0.0011133366042174423,
+  "leave_omega_b_sigma": 0.15
+ },
+ "fft": {
+  "rounding_allrows": 4.052362508935136e-11,
+  "rounding_blockrows": 1.260368664946172e-11,
+  "P": 44,
+  "Q": 240,
+  "eps": 3.264055692397987e-14
+ },
+ "cert": {
+  "a": 31.686321651847376,
+  "a_dag": 2261.3810685941153,
+  "bN": 3370.273840684561,
+  "c": 3.379948987344994,
+  "dN": 8.385366238724588
+ },
+ "errs_used": {
+  "e_bb": 0.014011933721345328,
+  "e_N": 0.03435483313148772,
+  "e_c": 3.102332006893302,
+  "e_d": 7.606380460797485
+ },
+ "bQ_cert": [
+  57637.907962526115,
+  0.19,
+  68.1445487099602
+ ],
+ "bQ_float": [
+  57637.91667749441,
+  0.19
+ ],
+ "tail": {
+  "c_harm": [
+   0.10312687596064603,
+   0.19,
+   68.1445487099602
+  ],
+  "d_harm": [
+   0.32245385335422455,
+   0.19,
+   68.1445487099602
+  ],
+  "c_pow": [
+   11.13262749015605,
+   1.19,
+   89.77619891596966
+  ],
+  "d_pow": [
+   11.13262749015605,
+   1.19,
+   89.77619891596966
+  ]
+ },
+ "y0": {
+  "45": [
+   2.217881270942677e-15,
+   1.0293241016309078e-15,
+   1.1885571693117696e-15
+  ]
+ },
+ "y0_float": 5.213718186408029e-15,
+ "time": {
+  "load the fields": 2.0456299781799316,
+  "section (FFT)": 1.0867540836334229,
+  "float block (X', a_dag, a)": 0.0012371540069580078,
+  "certified a_dag": 0.0033211708068847656,
+  "certified a (exact product)": 0.006504058837890625,
+  "b_N float product and its bound": 0.0009129047393798828,
+  "b_N Gram test": 0.0003819465637207031,
+  "c": 0.008259057998657227,
+  "d_N": 0.0031342506408691406,
+  "errors of the section": 0.012489795684814453,
+  "FFT rounding bound": 0.00027871131896972656,
+  "bQ": 24.44428586959839,
+  "tails and defect of the centre": 40.40468621253967,
+  "total": 68.02185297012329
+ },
+ "parts": [
+  {
+   "part": "load the fields",
+   "s": 2.0456299781799316,
+   "peak_gib": 635.53125
+  },
+  {
+   "part": "section (FFT)",
+   "s": 1.0867540836334229,
+   "peak_gib": 703.75,
+   "P": 44,
+   "Q": 240,
+   "nc": 61
+  },
+  {
+   "part": "float block (X', a_dag, a)",
+   "s": 0.0012371540069580078,
+   "peak_gib": 703.75,
+   "n": 54
+  },
+  {
+   "part": "certified a_dag",
+   "s": 0.0033211708068847656,
+   "peak_gib": 703.75,
+   "a_dag": 2261.3810685941153
+  },
+  {
+   "part": "certified a (exact product)",
+   "s": 0.006504058837890625,
+   "peak_gib": 703.75,
+   "a_hat": 1.56028765553402e-12
+  },
+  {
+   "part": "b_N float product and its bound",
+   "s": 0.0009129047393798828,
+   "peak_gib": 703.75,
+   "product_bound": 4.473599371339477e-11
+  },
+  {
+   "part": "b_N Gram test",
+   "s": 0.0003819465637207031,
+   "peak_gib": 703.75,
+   "bN_hat": 3292.584471426305
+  },
+  {
+   "part": "c",
+   "s": 0.008259057998657227,
+   "peak_gib": 703.75,
+   "c_hat": 0.277616980451692
+  },
+  {
+   "part": "d_N",
+   "s": 0.0031342506408691406,
+   "peak_gib": 703.75,
+   "d_hat": 0.7789857779271029,
+   "lean": true
+  },
+  {
+   "part": "errors of the section",
+   "s": 0.012489795684814453,
+   "peak_gib": 703.859375
+  },
+  {
+   "part": "FFT rounding bound",
+   "s": 0.00027871131896972656,
+   "peak_gib": 703.859375,
+   "blockrows": 1.260368664946172e-11,
+   "allrows": 4.052362508935136e-11
+  },
+  {
+   "part": "bQ",
+   "s": 24.44428586959839,
+   "peak_gib": 1693.09375
+  },
+  {
+   "part": "tails and defect of the centre",
+   "s": 40.40468621253967,
+   "peak_gib": 1750.5
+  }
+ ],
+ "rss_gib": 1750.5,
+ "meta": {
+  "code": "153c25d0e949bb2e21a8c7397dd530aa35d37abdd79c79a8baa8d6655cb54a98",
+  "center": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781",
+  "threads": 2,
+  "e": "1/98",
+  "omega": "3.600624611277334",
+  "rho": "1/25",
+  "sources": {
+   "__main__": "153c25d0e949bb2e21a8c7397dd530aa35d37abdd79c79a8baa8d6655cb54a98",
+   "conv": "b3c0af38302dae09a13295a6e96734829b44596747ffd84ea74ec389265f9bdf",
+   "far_box_bn": "5f49bd1448ecf4747b5aad9fe10bf394173c9a2860bc2ab77fbfb1a045e2e0a2",
+   "far_box_efix": "d9a43067cdc686e887673145acaae170d021f02088db90c273cf8023ef3d69a3",
+   "far_box_fft": "9dbcb69b5f59918669a95abce2cc28e8ea66b373be14b3e1973946bc293a69ce",
+   "far_box_lean": "937a0519e23cb2ea88d3b88a1ed3f68fcc911e39f2aa60a2997372a736d90df5",
+   "far_weighted": "bd0c7a7757fb21accacf681a1cce0d5a430bc4a1fa4b6323121d776716e8a96b",
+   "far_weighted_block": "b2ac6c50922fa102107ebaaca123fd1dd0c2f7d3b3669754b1e538fdecac182d",
+   "far_weighted_cert": "2a389476362886c6adf133fe2b138285686b2f2b45a4a1d368461d3e6a6ddc4e",
+   "far_weighted_whole": "4fc3e57a2ad4b7cbcebd869a20a897f98d891f110f84489d9b4a4d5ab33728cc",
+   "low_symbol": "3933fddc8cc87574ff7a8313729aa82f0513e3fd3e4dd3e137ceca16004f0a2f",
+   "nk_cert": "cca0c4c491c7ad59d1670ffa8040fbc06aa5a4e97a3b97e39545011d08c37b43",
+   "nk_fixed": "d3f3b95bd18eb55420d8115b23dd1fe92fddc55132c23849547ddd4d70e378f4",
+   "nk_pilot": "63fe4e20cd0da1a6a656173dfc606f0612a9be9c9a5d3aecdeaeb6e27a3b9e27",
+   "nk_point": "a17507fca38755d620e76ffad189a7077d0854e6b95e96a7cf5263cdac2da29f"
+  },
+  "versions": {
+   "python_flint": "0.9.0",
+   "flint": "3.6.0",
+   "numpy": "2.5.4",
+   "scipy": "1.18.1",
+   "python": "3.14.10",
+   "machine": "arm64",
+   "system": "Darwin"
+  },
+  "host": "Nathans-Mac-Mini.local"
+ },
+ "job": {
+  "spec": {
+   "id": "small",
+   "e": "1/98",
+   "center": "/Users/nathan/Source/out-89xtest/in/c90_73r_90_100.npz",
+   "rho": "1/25",
+   "J": 8,
+   "M": 5,
+   "M2": 11,
+   "Lm": 40,
+   "N1": 20,
+   "J0": 45,
+   "lean": 1,
+   "fields": "/Users/nathan/Source/out-89xtest/in/f90r.pkl",
+   "fields_x": "/Users/nathan/Source/out-89xtest/in/f90rx12.pkl",
+   "threads": 2
+  },
+  "spec_sha256": "3b4a96ee52d714e600c4d2fa4efeecc2cc168e5d4ab9d4373dec22902e828a1a",
+  "job_code": "bc4b0128ed7c7c9c3d1fcd6c9e71ad3ee7d4354ebfb15e26318b7e1d547636a8",
+  "command": "/Users/nathan/Source/venv-1326k/bin/python -u /Users/nathan/Worktrees/choptuik-large-d/i89-far-box/solver/inner_conv/far_box_node.py run --center=/Users/nathan/Source/out-89xtest/in/c90_73r_90_100.npz --e=1/98 --J=8 --M=5 --M2=11 --Lm=40 --N1=20 --J0=45 --lean=1 --out=/Users/nathan/Source/out-89xtest/out/node_mm5.json.node --fields=/Users/nathan/Source/out-89xtest/in/f90r.pkl --fields_x=/Users/nathan/Source/out-89xtest/in/f90rx12.pkl",
+  "seconds": 69.13532590866089,
+  "center_sha256": "7600ed7d3dbf26518117171e08d5dc6ce10c5574b86525a99a5591d0c2008781",
+  "host": "Nathans-Mac-Mini.local"
+ }
+}

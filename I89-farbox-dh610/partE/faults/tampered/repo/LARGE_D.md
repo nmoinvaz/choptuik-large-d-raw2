@@ -1,1 +1,0 @@
-/home/nathan/Worktrees/choptuik-large-d/wip-i89-far-box/LARGE_D.md

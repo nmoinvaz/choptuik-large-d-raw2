@@ -1,1 +1,0 @@
-/home/nathan/Worktrees/choptuik-large-d/wip-i89-far-box/solver/inner_conv/cut_second_review_faults.py

@@ -1,0 +1,26 @@
+#89 dh610, step 2 and the dh610 leg of step 3 (28 Dec 08:50 UTC). No node of the real run started.
+
+Step 2. One D 100 node, J 90, M 37, M2 158, lean d_N, run alone (raw I89-farbox-dh610/partE/stages, commit 2a3be01):
+stage (s)            8 thr (M 29, old d_N)  14 thr   20 thr
+enclosure                 635               629       585
+section FFT              3648              3898      4498
+cert a                    195               252       250
+d_N                       557               392       308
+rest                      168               161       126
+total                    5203              5332      5766
+peak GiB                  36.0              20.95     20.95   (section 8.6, cert a 14.8, d_N 21.0)
+More threads do not help: 14 threads -> +2.5% vs 8, 20 threads +8.2% vs 14 (section +15.4%). The 14-thread run had my cone/fault tests beside it (3-4 nice-10 processes, 05:50-06:55); the 20-thread run had nothing but the 1-core job of i1328rttest. Throughput comes from concurrent nodes, not threads.
+The certified constants differ in the last digits between 14 and 20 threads (a 0.0523917 vs 0.0523918, 2.4e-6 relative; dN 1e-16). Both are valid bounds; a rerun is bit-equal only at the same thread count (2 threads, small node: bit-equal, below).
+
+Hours for 41 nodes at 5332 s each (split.py; assumes the same time per node on mm5 and win2 and no slowdown when 2-3 nodes run side by side: NOT measured):
+plan                              slots  worst peak GiB (fits)   hours
+dh610 alone, 1 node at a time      1       34 of 62                60.7
+dh610 alone, 2 nodes at 8-10 thr   2       55 of 62                31.1
+dh610 2 + mm5 1                    3       55                      20.7
+dh610 2 + mm5 1 + win2 2           5       55                      13.3
+dh610 2 + mm5 2 + win2 3           7       63 (win2 of 95)          8.9
+The split assumes a peak of 20.95 GiB per node, 13 GiB for the other job on dh610. mm5 with 2 nodes needs 42 of its 48 GB. On win2 the d_N Cholesky matrix is 4.2 GiB: AGENTS.md's OpenBLAS crash starts at 3.44 GiB, so run win2 nodes with one BLAS thread or test that first. Please say which plan, or let me measure 2 nodes side by side on dh610 (about 100 min).
+
+Step 3. dh610 cannot reach mm5: hc machine ls is empty here and the ssh host keys are not verified, so I could not run the mm5 leg. dh610 leg done: small node (e 1/98, J 8, M 5, 2 threads), 90.5 s. Against a node made by the same code earlier on dh610: every constant bit-equal; merge accepts either one, refuses both ("given twice"); control --tamper (dN x1.001) exits 1. For mm5: README_mm5.md in I89-farbox-dh610/partE/xtest holds the three inputs (16 MB), xtest_run.sh and xtest_compare.py; mm5 needs a checkout of wip/i89-far-box (tip ece84a997) and python 3.14 with python-flint 0.9.0. Send me the node file and I compare.
+
+Five conditions (r14): done, on the branch (ece84a997). Ends faults E1-E12 each refused for their own reason, with exit 1 under --mutate=baseline and --mutate=expect. Cone faults on a real 7-term polynomial: C1-C6 caught; C3 (perturbation vanishing at the old 3 points) caught now, NOT caught under --mutate=three, so the 2K+1 points are what catches it. Cone check exit 0; --mutate=nochange and =nodes exit 1. For M 37 kappa_star is 1.2806, not 1.0000 (that holds at M 33 only): r_new may reach 5.94e-14 at D 100; the box's r_new is 8.1e-15. E9 (box 5 record with box 4's Z, C) is covered in ends check; the full run needs box5_poly.json, which dh610 does not have.

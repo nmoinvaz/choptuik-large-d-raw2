@@ -1,0 +1,16 @@
+[       2 s] load the fields: 2.0 s, peak 635.53 GiB
+[       3 s] section (FFT): 1.1 s, peak 703.75 GiB, P 44, Q 240, nc 61
+[       3 s] float block (X', a_dag, a): 0.0 s, peak 703.75 GiB, n 54
+[       3 s] certified a_dag: 0.0 s, peak 703.75 GiB, a_dag 2261.3810685941153
+[       3 s] certified a (exact product): 0.0 s, peak 703.75 GiB, a_hat 1.56028765553402e-12
+[       3 s] b_N float product and its bound: 0.0 s, peak 703.75 GiB, product_bound 4.473599371339477e-11
+[       3 s] b_N Gram test: 0.0 s, peak 703.75 GiB, bN_hat 3292.584471426305
+[       3 s] c: 0.0 s, peak 703.75 GiB, c_hat 0.277616980451692
+[       3 s] d_N: 0.0 s, peak 703.75 GiB, d_hat 0.7789857779271029, lean True
+[       3 s] errors of the section: 0.0 s, peak 703.86 GiB
+[       3 s] FFT rounding bound: 0.0 s, peak 703.86 GiB, blockrows 1.260368664946172e-11, allrows 4.052362508935136e-11
+[      28 s] bQ: 24.4 s, peak 1693.09 GiB
+[      68 s] tails and defect of the centre: 40.4 s, peak 1750.50 GiB
+certified {'a': 31.686321651847376, 'a_dag': 2261.3810685941153, 'bN': 3370.273840684561, 'c': 3.379948987344994, 'dN': 8.385366238724588}
+total 68.0 s, peak 1750.50 GiB
+wrote ~/Source/out-89xtest/out/node_mm5.json
