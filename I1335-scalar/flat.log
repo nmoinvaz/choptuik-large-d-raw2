@@ -1,0 +1,9 @@
+[   11 s]   [ok] flat l 2 D 200 even: eigenvalues with every constraint at rounding level [-2. -3. -4. -5. -6. -7. -8.]; -l - k, k = 0..6, each once expected; rejected by a constraint: 4
+[   15 s]   [ok] flat l 2 D 200 odd: eigenvalues with every constraint at rounding level [-2.       -3.       -4.       -5.       -6.       -7.       -8.000001]; -l - k, k = 0..6, each once expected; rejected by a constraint: 0
+[   18 s]   [ok] flat l 2 D 1114 even: eigenvalues with every constraint at rounding level [-2. -3. -4. -5. -6. -7. -8.]; -l - k, k = 0..6, each once expected; rejected by a constraint: 4
+[   21 s]   [ok] flat l 2 D 1114 odd: eigenvalues with every constraint at rounding level [-2.       -3.       -4.       -5.       -6.       -7.       -8.000001]; -l - k, k = 0..6, each once expected; rejected by a constraint: 0
+[   24 s]   [ok] flat l 3 D 200 even: eigenvalues with every constraint at rounding level [-3. -4. -5. -6. -7. -8. -9.]; -l - k, k = 0..6, each once expected; rejected by a constraint: 4
+[   27 s]   [ok] flat l 3 D 200 odd: eigenvalues with every constraint at rounding level [-3. -4. -5. -6. -7. -8. -9.]; -l - k, k = 0..6, each once expected; rejected by a constraint: 0
+[   31 s]   [ok] flat l 3 D 1114 even: eigenvalues with every constraint at rounding level [-3. -4. -5. -6. -7. -8. -9.]; -l - k, k = 0..6, each once expected; rejected by a constraint: 4
+[   34 s]   [ok] flat l 3 D 1114 odd: eigenvalues with every constraint at rounding level [-3. -4. -5. -6. -7. -8. -9.]; -l - k, k = 0..6, each once expected; rejected by a constraint: 0
+[   34 s] PASS
