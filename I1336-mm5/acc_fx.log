@@ -1,0 +1,14 @@
+exit=0 cpp run 1 05:15:44 wall 4.47 cpu 15.98 rss 206.6 MB instructions 2.8467e+07 load 1.41 to 1.54 steps 1 last: solved to |R| 4.64e-69
+exit=0 fixed run 1 05:15:49 wall 5.08 cpu 17.20 rss 217.0 MB instructions 2.8085e+07 load 1.54 to 1.74 steps 1 last: solved to |R| 4.64e-69
+exit=0 big run 1 05:15:57 wall 7.81 cpu 27.95 rss 255.6 MB instructions 2.8087e+07 load 1.74 to 1.92 steps 1 last: solved to |R| 1.92e-94
+exit=0 cpp run 2 05:16:02 wall 4.58 cpu 16.39 rss 206.6 MB instructions 2.8526e+07 load 1.92 to 2.08 steps 1 last: solved to |R| 4.64e-69
+exit=0 fixed run 2 05:16:07 wall 4.97 cpu 17.56 rss 217.0 MB instructions 2.8120e+07 load 2.08 to 2.40 steps 1 last: solved to |R| 4.64e-69
+exit=0 big run 2 05:16:15 wall 7.95 cpu 28.50 rss 255.6 MB instructions 2.8111e+07 load 2.40 to 2.64 steps 1 last: solved to |R| 1.92e-94
+exit=0 cpp run 3 05:16:19 wall 4.61 cpu 16.51 rss 206.6 MB instructions 2.8488e+07 load 2.64 to 2.75 steps 1 last: solved to |R| 4.64e-69
+exit=0 fixed run 3 05:16:24 wall 5.02 cpu 17.72 rss 217.1 MB instructions 2.8500e+07 load 2.75 to 2.93 steps 1 last: solved to |R| 4.64e-69
+exit=0 big run 3 05:16:32 wall 7.96 cpu 28.54 rss 255.6 MB instructions 2.8118e+07 load 2.93 to 3.10 steps 1 last: solved to |R| 1.92e-94
+diff cpp fixed: omega differs by 0.000e+00, largest difference 0.000e+00 at word 0 of 21101
+cpp fixed: same bytes
+diff cpp big: omega differs by 7.573e-74, largest difference 4.039e-69 at word 21100 of 21101
+cpp big: bytes differ
+done=1

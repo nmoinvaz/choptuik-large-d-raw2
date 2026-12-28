@@ -1,0 +1,33 @@
+   Compiling ladder v0.1.0 (/Users/nathan/Worktrees/choptuik-large-d/wip-i1336-rust/solver/inner_conv/ladder)
+warning: unused macro definition: `columns`
+  --> src/fixed.rs:97:22
+   |
+97 |         macro_rules! columns {
+   |                      ^^^^^^^
+   |
+   = note: `#[warn(unused_macros)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ladder` (lib test) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 5.70s
+     Running unittests src/lib.rs (target/release/build/ladder/8f7c341e516958d0/out/ladder-8f7c341e516958d0)
+
+running 3 tests
+test fixed::tests::integers ... ok
+test fixed::tests::dot_is_the_exact_sum_less_the_low_columns ... FAILED
+test fixed::tests::big_round_trip_and_rounding ... ok
+
+failures:
+
+---- fixed::tests::dot_is_the_exact_sum_less_the_low_columns stdout ----
+
+thread 'fixed::tests::dot_is_the_exact_sum_less_the_low_columns' (93918208) panicked at src/fixed.rs:343:9:
+4+2 words, 1 terms: 22766554304586460000 units from the columns that are kept
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    fixed::tests::dot_is_the_exact_sum_less_the_low_columns
+
+test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--lib`

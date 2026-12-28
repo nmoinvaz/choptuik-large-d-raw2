@@ -1,0 +1,30 @@
+2^None: exit 0, fixed point of 4 fraction and 2 integer words; refused: []; from od by 6.8e-67: ok
+  cpp_fx: exit 0, same bytes
+  cpp_fx3: exit 0, DIFFERENT bytes
+  cpp_fx8: exit 0, DIFFERENT bytes
+2^70: exit 0, fixed point of 4 fraction and 3 integer words; refused: ['a part reaches 1.4e34 in one row: too large for 2 integer words']; from od by 9.7e-61: ok
+  cpp_fx: exit 1, a part reaches 1.4e+34 in one row: too large for IL 2, GROW 60
+  cpp_fx3: exit 0, same bytes
+  cpp_fx8: exit 0, DIFFERENT bytes
+2^115: exit 0, fixed point of 4 fraction and 3 integer words; refused: ["the iterate's fields reach 1.7e+38: too large for 2 integer words"]; from od by 9.7e-61: ok
+  cpp_fx: exit 1, the iterate's fields reach 1.7e+38: too large for IL 2
+  cpp_fx3: exit 0, same bytes
+  cpp_fx8: exit 0, DIFFERENT bytes
+2^130: exit 0, fixed point of 6 fraction and 4 integer words; refused: ['overflow', 'a part reaches 3.6e53 in one row: too large for 3 integer words']; from od by 9.7e-61: ok
+  cpp_fx: exit 1, overflow
+  cpp_fx3: exit 1, a part reaches 3.6e+53 in one row: too large for IL 3, GROW 124
+  cpp_fx8: exit 0, same bytes
+2^200: exit 1, fixed point of 6 fraction and 4 integer words; refused: ['overflow', 'overflow', 'a part reaches 8.1e72 in one row: too large for 4 integer words']; nothing written: ok
+  cpp_fx: exit 1, overflow
+  cpp_fx3: exit 1, overflow
+  cpp_fx8: exit 1, a part reaches 8.1e+72 in one row: too large for IL 4, GROW 188
+PASS
+exit 0
+2^None: exit 0, fixed point of 4 fraction and 2 integer words; refused: []; from od by 6.8e-67: ok
+2^70: exit 0, fixed point of 4 fraction and 2 integer words; refused: []; from od by 6.8e-67: WRONG
+2^115: exit 0, fixed point of 4 fraction and 2 integer words; refused: []; from od by 6.8e-67: WRONG
+2^130: exit 0, fixed point of 4 fraction and 2 integer words; refused: []; from od by 6.8e-67: WRONG
+2^200: exit 0, fixed point of 4 fraction and 2 integer words; refused: []; from od by 6.8e-67: WRONG
+FAIL
+mutate exit 1
+04:23:57

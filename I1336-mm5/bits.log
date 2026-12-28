@@ -1,0 +1,28 @@
+s3_16 new dd: 0.3 s
+s3_16 old dd: 0.3 s
+  same bytes
+s3_16 new od: 16.1 s
+s3_16 old od: 15.4 s
+  same bytes
+s3_16 new1 dd f64: 0.4 s
+s3_16 old1 dd f64: 0.4 s
+  same bytes
+s7_D24 new dd: 4.0 s
+s7_D24 old dd: 4.1 s
+  same bytes
+s7_D24 new od: 268.6 s
+s7_D24 old od: 269.8 s
+  same bytes
+s7_D24 new1 dd f64: 5.5 s
+s7_D24 old1 dd f64: 5.5 s
+  same bytes
+s6_inf new dd: 0.7 s
+s6_inf old dd: 0.7 s
+  same bytes
+s6_inf new od: 36.1 s
+s6_inf old od: 36.0 s
+  same bytes
+s6_inf new1 dd f64: 1.2 s
+s6_inf old1 dd f64: 1.2 s
+  same bytes
+PASS

@@ -1,0 +1,42 @@
+s3_16 new dd: 0.4 s
+s3_16 old od: 15.8 s
+  DIFFER
+s3_16 new od: 16.0 s
+s3_16 old dd: 0.4 s
+  DIFFER
+s3_16 new1 dd f64: 0.5 s
+s3_16 old1 od: 15.9 s
+  DIFFER
+FAIL
+bits mutate exit 1
+s3_16 cpp: exit 0, 3.39 s, solved to |R| 3.97e-61
+s3_16 rust: exit 0, 3.65 s, solved to |R| 3.97e-61
+  same bytes: 0 of 11629 numbers, omega by 0.0e+00, the coefficients by 0.0e+00
+s6_inf cpp: exit 0, 7.80 s, solved to |R| 4.64e-69
+s6_inf rust: exit 0, 8.29 s, solved to |R| 4.64e-69
+  same bytes: 0 of 21101 numbers, omega by 0.0e+00, the coefficients by 0.0e+00
+s7_D24 cpp: exit 0, 123.30 s, solved to |R| 4.05e-67
+s7_D24 rust: exit 0, 150.01 s, solved to |R| 4.05e-67
+  same bytes: 0 of 54637 numbers, omega by 0.0e+00, the coefficients by 0.0e+00
+PASS
+fx exit 0
+s3_16 cpp: exit 0, 3.32 s, solved to |R| 3.97e-61
+s3_16 rust: exit 0, 3.73 s, solved to |R| 7.50e-56
+  DIFFER: 11629 of 11629 numbers, omega by 6.3e-61, the coefficients by 9.0e-26
+FAIL
+fx mutate exit 1
+2^None: exit 0, fixed point of 4 fraction and 2 integer words; refused before: None; from od by 6.8e-67: ok
+2^106: exit 0, fixed point of 4 fraction and 3 integer words; refused before: the iterate's fields reach 1.4e+36: too large for 2 integer words; from od by 9.7e-61: WRONG
+2^115: exit 0, fixed point of 4 fraction and 3 integer words; refused before: the iterate's fields reach 1.7e+38: too large for 2 integer words; from od by 9.7e-61: ok
+2^130: exit 0, fixed point of 6 fraction and 4 integer words; refused before: a part reaches 3.6e53 in one row: too large for 3 integer words; from od by 9.7e-61: WRONG
+2^200: exit 1, fixed point of 6 fraction and 4 integer words; refused before: overflow; from od by inf: WRONG
+FAIL
+overflow exit 1
+2^None: exit 0, fixed point of 4 fraction and 2 integer words; refused before: None; from od by 6.8e-67: ok
+2^106: exit 0, fixed point of 4 fraction and 2 integer words; refused before: None; from od by 6.8e-67: WRONG
+2^115: exit 0, fixed point of 4 fraction and 2 integer words; refused before: None; from od by 6.8e-67: WRONG
+2^130: exit 0, fixed point of 4 fraction and 2 integer words; refused before: None; from od by 6.8e-67: WRONG
+2^200: exit 0, fixed point of 4 fraction and 2 integer words; refused before: None; from od by 6.8e-67: WRONG
+FAIL
+overflow mutate exit 1
+04:16:57

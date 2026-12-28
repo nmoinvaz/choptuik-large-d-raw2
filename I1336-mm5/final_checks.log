@@ -1,0 +1,11 @@
+exit=0 fx 05:34:13   same bytes: 0 of 54637 numbers, omega by 0.0e+00, the coefficients by 0.0e+00 PASS 
+exit=1 fx_control 05:34:25   DIFFER: 11629 of 11629 numbers, omega by 6.3e-61, the coefficients by 9.0e-26 FAIL 
+exit=0 hold 05:34:49 noise: exit C++ 0 Rust 0, lines 3 and 3 same, state 1006022 bytes same; last: solved to |R| 9.94e-41 PASS 
+exit=1 hold_control 05:35:13 noise: exit C++ 0 Rust 0, lines 3 and 3 DIFFER, state 1006022 bytes DIFFER; last: solved to |R| 1.00e-40 FAIL 
+exit=0 overflow 05:41:23   cpp_fx8: exit 1, a part reaches 8.1e+72 in one row: too large for IL 4, GROW 188 PASS 
+exit=1 overflow_control 05:42:27 2^200: exit 0, fixed point of 4 fraction and 2 integer words; refused: []; from od by 6.8e-67: WRONG FAIL 
+exit=0 dot test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+exit=101 dot_control test result: FAILED. 2 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+exit=0 build
+./final_checks.sh: line 24: ./checks_fixed.sh: Permission denied
+done=1

@@ -72,3 +72,30 @@ differences of the 10.7.0 run, the 7 controls exit 1.
 02:03 UTC, check_ladder_dd.py --num=big on s3 D 16 (clean, product, elimination): under 5 min; clean exit 0, both controls exit 1.
 Score (acc_big_summary.md, prof_summary.md): N = 5 agrees with C++ to 4.0e-69 and omega to 7.6e-74, and with octo-double to 1.0e-96. Wall +46.8%, inside the forecast +20% to +150%: the +25% bar is missed.
 Score of the --num=big check (checks108/big*.log): clean exit 0, product and elimination exit 1, as forecast; took about 10 min, not under 5.
+
+## Task C: Big<5> at large M (written 2026-12-28 02:18 UTC, before any run or code change)
+
+What it should lose. Big<5> keeps 320 bits of each number, relative. If the parts of one elimination reach 2^p and
+cancel to order 1, the sum keeps about 2^(p-320). On solution 6 at M 49, p = 62 (15 eliminations over 280 decades).
+The C++ took 3 and then 8 integer words at M >= 29 (-DIL=3, -DIL=4), so a row there passed 2^104, up to about 2^168
+or 2^232. Then Big<5> keeps 2^-216 (1e-65), 2^-152 (2e-46) or 2^-88 (3e-27). The octo-double holds about 420 bits,
+so od against big measures big's loss.
+Forecast: at M 57 od and big differ by less than 1e-45 on both states (p below 170): pass. A p above 187 would fail.
+Time: 15 min for both states and the control.
+
+States: the largest M stored at D = inf is 57 (solutions 9, 10, 11; raw s11_Dinf_M57_J250, the longest series of the
+highest), and at finite D solution 9 at D 56, M 57, J 300.
+
+## score of Task C (large M), 2026-12-28 02:32 UTC (largeM.log, largeM_mutate.log, largeM_other.log, held.log)
+Right: od against big passes at M 57 on both states (coefficients 1.0e-96 and 0.0, bar 1e-40). Time about 8 min, forecast 15.
+Not tested: the loss at large parts. The mean part at an elimination was 10^18.8 and 10^18.4 (p about 62), not p near 170.
+The extra held solve on s11 gave no comparison: octo-double diverged (81 eliminations over 3189 decades, held.log).
+
+## Task D: fixed point in Rust (written 2026-12-28 02:33 UTC, before any code)
+Fixed<4,2> with the C++'s column sum. Basis: t5's fxbench, 160-term sums: C++ 9.14-9.57 ns, the same loop in Rust 9.09-9.55,
+BigAcc<5> 12.55-12.6 ns a product. The C++ solves s6 at D = inf in 7.91 s, Big<5> in 11.61 s.
+Forecast: Fixed solves it in 8.1 s (7.6 to 8.7), +2% of the C++ time (-4% to +10%), at this machine's load.
+Its output equals the C++'s bit for bit once the operations are in the C++'s order.
+
+Score (06:22 UTC): bytes equal, as forecast. On an empty machine (acc_fx.log) fixed takes 5.02 s: faster than the 7.6 to
+8.7 s forecast, which was for a loaded machine, and +9.6% of the C++'s 4.58 s, inside -4% to +10% but over the +5% bar.

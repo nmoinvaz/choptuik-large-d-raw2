@@ -1,0 +1,638 @@
+Analysis of sampling cpp_g (pid 59875) every 1 millisecond
+Process:         cpp_g [59875]
+Path:            /Users/USER/*/cpp_g
+Load Address:    0x102e58000
+Identifier:      cpp_g
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  zsh [59873]
+Target Type:     live task
+
+Date/Time:       2026-12-27 21:18:28.964 -0800
+Launch Time:     2026-12-27 21:18:28.938 -0800
+OS Version:      macOS 27.2.1 (26B131)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+----
+
+Call graph:
+    12500 Thread_93875365   DispatchQueue_1: com.apple.main-thread  (serial)
+      12500 start  (in dyld) + 6652  [0x1950b4d7c]
+        7533 main  (in cpp_g) + 5404  [0x102e59c5c]  ladder_newton_n.cpp:483
+        + 2807 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 88  [0x102e63834]  ladder_core.h:506
+        + ! 528 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 2844  [0x102e5ee7c]  ladder_core.h:163
+        + ! : 528 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,1072,...  [0x102e603d8,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! 517 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 260  [0x102e5e464]  ladder_core.h:121
+        + ! : 517 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! 485 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3064  [0x102e5ef58]  ladder_core.h:161
+        + ! : 485 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! 317 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3324  [0x102e5f05c]  ladder_core.h:169
+        + ! : 159 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! : | 159 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,164,...  [0x102e604a0,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + ! : 152 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + ! : | 152 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,632,...  [0x102e604a0,0x102e605ac,...]  ladder_newton_n.cpp:125
+        + ! : 3 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 224  [0x102e60ac4]  ladder_core.h:53
+        + ! : | 3 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 0,164,...  [0x102e60334,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + ! : 3 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 296  [0x102e60b0c]  ladder_core.h:54
+        + ! :   3 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 108,364,...  [0x102e603a0,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! 314 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 648  [0x102e5e5e8]  ladder_core.h:124
+        + ! : 165 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + ! : | 165 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,868,...  [0x102e605ac,0x102e60698,...]  ladder_newton_n.cpp:125
+        + ! : 148 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! : | 148 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,1248,...  [0x102e604a0,0x102e60814,...]  ladder_newton_n.cpp:125
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 224  [0x102e60ac4]  ladder_core.h:53
+        + ! :   1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632  [0x102e605ac]  ladder_newton_n.cpp:125
+        + ! 303 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3340  [0x102e5f06c]  ladder_core.h:170
+        + ! : 300 wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 328  [0x102e5e260]  ladder_core.h:61
+        + ! : | 300 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! : 3 wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 472,500,...  [0x102e5e2f0,0x102e5e30c,...]  ladder_core.h:63
+        + ! 290 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 2688  [0x102e5ede0]  ladder_core.h:158
+        + ! : 287 wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 328  [0x102e5e260]  ladder_core.h:61
+        + ! : | 287 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,364,...  [0x102e60764,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! : 3 wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 496,524,...  [0x102e5e308,0x102e5e324,...]  ladder_core.h:63
+        + ! 16 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3404  [0x102e5f0ac]  ladder_core.h:180
+        + ! : 6 divi(Fx const&, unsigned long long)  (in cpp_g) + 208  [0x102e60974]  ladder_newton_n.cpp:151
+        + ! : | 5 __udivmodti4  (in libcompiler_rt.dylib) + 0,36,...  [0x2e2a43728,0x2e2a4374c,...]
+        + ! : | 1 DYLD-STUB$$__udivti3  (in cpp_g) + 4  [0x102e66a80]
+        + ! : 5 divi(Fx const&, unsigned long long)  (in cpp_g) + 236  [0x102e60990]  ladder_newton_n.cpp:151
+        + ! : | 5 __udivmodti4  (in libcompiler_rt.dylib) + 248,300,...  [0x2e2a43820,0x2e2a43854,...]
+        + ! : 4 divi(Fx const&, unsigned long long)  (in cpp_g) + 180  [0x102e60958]  ladder_newton_n.cpp:151
+        + ! : | 4 __udivmodti4  (in libcompiler_rt.dylib) + 36,248,...  [0x2e2a4374c,0x2e2a43820,...]
+        + ! : 1 divi(Fx const&, unsigned long long)  (in cpp_g) + 60  [0x102e608e0]  ladder_newton_n.cpp:147
+        + ! 12 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3512  [0x102e5f118]  ladder_core.h:173
+        + ! : 12 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,1352,...  [0x102e604a0,0x102e6087c,...]  ladder_newton_n.cpp:125
+        + ! 8 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3528  [0x102e5f128]  ladder_core.h:174
+        + ! : 4 muli(Fx const&, long)  (in cpp_g) + 144,108,...  [0x102e5fa68,0x102e5fa44,...]  ladder_newton_n.cpp:138
+        + ! : 2 muli(Fx const&, long)  (in cpp_g) + 32  [0x102e5f9f8]  ladder_newton_n.cpp:133
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 8  [0x102e5f9e0]  ladder_newton_n.cpp:131
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 4  [0x102e5f9dc]  ladder_newton_n.cpp:132
+        + ! 6 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 2748  [0x102e5ee1c]  ladder_core.h:159
+        + ! 6 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3620  [0x102e5f184]  ladder_core.h:177
+        + ! : 2 muli(Fx const&, long)  (in cpp_g) + 168  [0x102e5fa80]  ladder_newton_n.cpp:138
+        + ! : 2 muli(Fx const&, long)  (in cpp_g) + 184  [0x102e5fa90]  ladder_newton_n.cpp:141
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 72  [0x102e5fa20]  ladder_newton_n.cpp:133
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 88  [0x102e5fa30]  ladder_newton_n.cpp:137
+        + ! 2 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3512,3528  [0x102e5f118,0x102e5f128]  ladder_core.h:174
+        + ! 1 divi(Fx const&, unsigned long long)  (in cpp_g) + 312  [0x102e609dc]  ladder_newton_n.cpp:156
+        + ! 1 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 2976  [0x102e5ef00]  ladder_core.h:161
+        + ! 1 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3096  [0x102e5ef78]  ladder_core.h:163
+        + 1270 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 548  [0x102e63a00]  ladder_core.h:506
+        + ! 492 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 444  [0x102e5fc80]  ladder_core.h:105
+        + ! : 492 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,1072,...  [0x102e603d8,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! 458 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 620  [0x102e5fd30]  ladder_core.h:107
+        + ! : 458 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,1248,...  [0x102e603d8,0x102e60814,...]  ladder_newton_n.cpp:125
+        + ! 319 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + ! : 162 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + ! : | 162 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868,164,...  [0x102e60698,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + ! : 147 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! : | 147 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,1072,...  [0x102e605ac,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! : 8 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 296  [0x102e60b0c]  ladder_core.h:54
+        + ! : | 8 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 132  [0x102e60a68]  ladder_core.h:51
+        + ! : | 1 std::vector<Fx>::resize[abi:nqe230107](unsigned long)  (in cpp_g) + 212  [0x102e5d888]  vector.h:1314
+        + ! : |   1 _platform_memset  (in libsystem_platform.dylib) + 140  [0x19a151b1c]
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 224  [0x102e60ac4]  ladder_core.h:53
+        + ! :   1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072  [0x102e60764]  ladder_newton_n.cpp:125
+        + ! 1 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 676  [0x102e5fd68]  ladder_core.h:108
+        + 1254 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 1848  [0x102e63f14]  ladder_core.h:506
+        + ! 530 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 444  [0x102e5fc80]  ladder_core.h:105
+        + ! : 530 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! 398 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 620  [0x102e5fd30]  ladder_core.h:107
+        + ! : 398 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,164,...  [0x102e60764,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + ! 323 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + ! : 164 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + ! : | 164 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868,364,...  [0x102e60698,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! : 156 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! : | 156 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,1248,...  [0x102e604a0,0x102e60814,...]  ladder_newton_n.cpp:125
+        + ! : 3 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 224  [0x102e60ac4]  ladder_core.h:53
+        + ! :   3 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 108,164,...  [0x102e603a0,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + ! 1 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 176  [0x102e5fb74]  ladder_core.h:102
+        + ! : 1 _platform_memset  (in libsystem_platform.dylib) + 140  [0x19a151b1c]
+        + ! 1 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 556  [0x102e5fcf0]  ladder_core.h:107
+        + ! 1 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 552  [0x102e5fcec]  ladder_newton_n.cpp:0
+        + 1184 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 2548  [0x102e641d0]  ladder_core.h:506
+        + ! 445 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 444  [0x102e5fc80]  ladder_core.h:105
+        + ! : 445 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! 445 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 620  [0x102e5fd30]  ladder_core.h:107
+        + ! : 445 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,632,...  [0x102e603d8,0x102e605ac,...]  ladder_newton_n.cpp:125
+        + ! 292 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + ! : 150 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! : | 150 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! : 141 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + ! : | 141 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,1072,...  [0x102e605ac,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 296  [0x102e60b0c]  ladder_core.h:54
+        + ! :   1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 280  [0x102e6044c]  ladder_newton_n.cpp:125
+        + ! 1 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 112  [0x102e5fb34]  ladder_core.h:102
+        + ! : 1 operator new(unsigned long)  (in libc++abi.dylib) + 52  [0x1998b13c0]
+        + ! :   1 malloc_type_malloc  (in libsystem_malloc.dylib) + 16  [0x196a93870]
+        + ! 1 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 176  [0x102e5fb74]  ladder_core.h:102
+        + !   1 __bzero  (in libsystem_platform.dylib) + 0  [0x19a151a30]
+        + 322 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 2328  [0x102e640f4]  ladder_core.h:506
+        + ! 322 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,364,...  [0x102e605ac,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + 310 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 3264  [0x102e6449c]  ladder_core.h:506
+        + ! 310 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + 303 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 1520  [0x102e63dcc]  ladder_core.h:506
+        + ! 303 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,1072,...  [0x102e605ac,0x102e60764,...]  ladder_newton_n.cpp:125
+        + 19 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 1736  [0x102e63ea4]  ladder_core.h:506
+        + ! 6 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 672  [0x102e60160]  ladder_core.h:83
+        + ! : 6 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,1248,...  [0x102e604a0,0x102e60814,...]  ladder_newton_n.cpp:125
+        + ! 3 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 784  [0x102e601d0]  ladder_core.h:85
+        + ! : 3 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 820,868,...  [0x102e60668,0x102e60698,...]  ladder_newton_n.cpp:125
+        + ! 2 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 408  [0x102e60058]  ladder_core.h:78
+        + ! : 2 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,632  [0x102e604a0,0x102e605ac]  ladder_newton_n.cpp:125
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 896  [0x102e60240]  ladder_core.h:0
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 308  [0x102e5fff4]  ladder_core.h:75
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 364  [0x102e6002c]  ladder_core.h:77
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 184  [0x102e5fa90]  ladder_newton_n.cpp:141
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 536  [0x102e600d8]  ladder_core.h:80
+        + ! : 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632  [0x102e605ac]  ladder_newton_n.cpp:125
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 584  [0x102e60108]  ladder_core.h:81
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 628  [0x102e60134]  ladder_core.h:83
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 800  [0x102e601e0]  ladder_core.h:85
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 168  [0x102e5fa80]  ladder_newton_n.cpp:138
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 940  [0x102e6026c]  ladder_core.h:89
+        + !   1 muli(Fx const&, long)  (in cpp_g) + 0  [0x102e5f9d8]  ladder_newton_n.cpp:132
+        + 15 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 3332,2456,...  [0x102e644e0,0x102e64174,...]  ladder_core.h:506
+        + 12 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 448  [0x102e6399c]  ladder_core.h:506
+        + ! 4 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 672  [0x102e60160]  ladder_core.h:83
+        + ! : 4 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 764,868,...  [0x102e60630,0x102e60698,...]  ladder_newton_n.cpp:125
+        + ! 2 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 940  [0x102e6026c]  ladder_core.h:89
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 0  [0x102e5f9d8]  ladder_newton_n.cpp:132
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 228  [0x102e5fabc]  ladder_newton_n.cpp:141
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 308  [0x102e5fff4]  ladder_core.h:75
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 364  [0x102e6002c]  ladder_core.h:77
+        + ! : 1 muli(Fx const&, long)  (in cpp_g) + 184  [0x102e5fa90]  ladder_newton_n.cpp:141
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 408  [0x102e60058]  ladder_core.h:78
+        + ! : 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 844  [0x102e60680]  ladder_newton_n.cpp:125
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 576  [0x102e60100]  ladder_core.h:81
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 784  [0x102e601d0]  ladder_core.h:85
+        + ! : 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 112  [0x102e603a4]  ladder_newton_n.cpp:125
+        + ! 1 wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g) + 800  [0x102e601e0]  ladder_core.h:85
+        + !   1 muli(Fx const&, long)  (in cpp_g) + 180  [0x102e5fa8c]  ladder_newton_n.cpp:143
+        + 11 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 2960  [0x102e6436c]  ladder_core.h:506
+        + ! 11 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,872,...  [0x102e603d8,0x102e6069c,...]  ladder_newton_n.cpp:125
+        + 7 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 2124  [0x102e64028]  ladder_core.h:506
+        + ! 7 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,304,...  [0x102e605ac,0x102e60464,...]  ladder_newton_n.cpp:125
+        + 6 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 3004  [0x102e64398]  ladder_core.h:506
+        + ! 2 muli(Fx const&, long)  (in cpp_g) + 8  [0x102e5f9e0]  ladder_newton_n.cpp:131
+        + ! 2 muli(Fx const&, long)  (in cpp_g) + 32  [0x102e5f9f8]  ladder_newton_n.cpp:133
+        + ! 1 muli(Fx const&, long)  (in cpp_g) + 228  [0x102e5fabc]  ladder_newton_n.cpp:141
+        + ! 1 muli(Fx const&, long)  (in cpp_g) + 180  [0x102e5fa8c]  ladder_newton_n.cpp:143
+        + 4 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 784  [0x102e63aec]  ladder_core.h:506
+        + ! 4 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + 4 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 2752  [0x102e6429c]  ladder_core.h:506
+        + ! 2 divi(Fx const&, unsigned long long)  (in cpp_g) + 124  [0x102e60920]  ladder_newton_n.cpp:151
+        + ! : 2 __udivmodti4  (in libcompiler_rt.dylib) + 0,16  [0x2e2a43728,0x2e2a43738]
+        + ! 1 divi(Fx const&, unsigned long long)  (in cpp_g) + 152  [0x102e6093c]  ladder_newton_n.cpp:151
+        + ! : 1 __udivmodti4  (in libcompiler_rt.dylib) + 0  [0x2e2a43728]
+        + ! 1 divi(Fx const&, unsigned long long)  (in cpp_g) + 236  [0x102e60990]  ladder_newton_n.cpp:151
+        + !   1 __udivmodti4  (in libcompiler_rt.dylib) + 0  [0x2e2a43728]
+        + 2 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 1448  [0x102e63d84]  ladder_core.h:506
+        + ! 1 std::vector<Fx>::resize[abi:nqe230107](unsigned long)  (in cpp_g) + 152  [0x102e5d84c]  vector.h:1313
+        + ! : 1 operator new(unsigned long)  (in libc++abi.dylib) + 52  [0x1998b13c0]
+        + ! :   1 _xzm_malloc_tc  (in libsystem_malloc.dylib) + 80  [0x196aafc44]
+        + ! 1 std::vector<Fx>::resize[abi:nqe230107](unsigned long)  (in cpp_g) + 212  [0x102e5d888]  vector.h:1314
+        + !   1 _platform_memset  (in libsystem_platform.dylib) + 140  [0x19a151b1c]
+        + 1 divi(Fx const&, unsigned long long)  (in cpp_g) + 312  [0x102e609dc]  ladder_newton_n.cpp:156
+        + 1 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 2628  [0x102e64220]  ladder_core.h:506
+        + ! 1 std::vector<Fx>::resize[abi:nqe230107](unsigned long)  (in cpp_g) + 152  [0x102e5d84c]  vector.h:1313
+        + !   1 operator new(unsigned long)  (in libc++abi.dylib) + 52  [0x1998b13c0]
+        + !     1 _xzm_xzone_malloc_freelist_outlined  (in libsystem_malloc.dylib) + 324  [0x196aaa318]
+        + !       1 _xzm_xzone_find_and_malloc_from_freelist_chunk  (in libsystem_malloc.dylib) + 340  [0x196aaac18]
+        + !         1 _xzm_xzone_malloc_from_freelist_chunk  (in libsystem_malloc.dylib) + 960  [0x196aaaa80]
+        + 1 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g) + 3532  [0x102e645a8]  ladder_core.h:506
+        +   1 _xzm_free_tc  (in libsystem_malloc.dylib) + 156  [0x196ab1b78]
+        4677 main  (in cpp_g) + 6392  [0x102e5a038]  ladder_newton_n.cpp:483
+        + 4606 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 8456  [0x102e62dc8]  ladder_core.h:445
+        + ! 4483 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 1000  [0x102e65090]  ladder_core.h:459
+        + ! : 4483 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,1072,...  [0x102e604a0,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! 53 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 676,664,...  [0x102e64f4c,0x102e64f40,...]  ladder_core.h:454
+        + ! 28 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 1144,1124,...  [0x102e65120,0x102e6510c,...]  ladder_core.h:461
+        + ! 14 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 752,768  [0x102e64f98,0x102e64fa8]  ladder_core.h:455
+        + ! 9 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 876  [0x102e65014]  ladder_core.h:464
+        + ! 8 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 1184,624  [0x102e65148,0x102e64f18]  ladder_core.h:0
+        + ! 4 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 924,920,...  [0x102e65044,0x102e65040,...]  ladder_core.h:465
+        + ! 2 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 700  [0x102e64f64]  ladder_core.h:453
+        + ! 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 196  [0x102e64d6c]  ladder_core.h:449
+        + ! 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 788  [0x102e64fbc]  ladder_core.h:456
+        + ! 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 832  [0x102e64fe8]  ladder_core.h:457
+        + ! 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 980  [0x102e6507c]  ladder_core.h:459
+        + ! 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g) + 1008  [0x102e65098]  ladder_core.h:460
+        + 16 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 1580  [0x102e612ec]  ladder_core.h:366
+        + ! 9 mpfr_mul  (in libmpfr.6.dylib) + 972,1380,...  [0x102ef2fc0,0x102ef3158,...]
+        + ! 4 mpfr_mul  (in libmpfr.6.dylib) + 788  [0x102ef2f08]
+        + ! : 4 __gmpn_mul  (in libgmp.10.dylib) + 356  [0x102f72ef8]
+        + ! :   3 __gmpn_mul_basecase  (in libgmp.10.dylib) + 92  [0x102f759a4]
+        + ! :   | 3 __gmpn_addmul_1  (in libgmp.10.dylib) + 252,92  [0x102f704ec,0x102f7044c]
+        + ! :   1 __gmpn_mul_basecase  (in libgmp.10.dylib) + 48  [0x102f75978]
+        + ! :     1 __gmpn_mul_1  (in libgmp.10.dylib) + 20  [0x102f702fc]
+        + ! 1 DYLD-STUB$$mpfr_mul  (in cpp_g) + 4  [0x102e66bc4]
+        + ! 1 mpfr_mul  (in libmpfr.6.dylib) + 248  [0x102ef2cec]
+        + ! : 1 ___chkstk_darwin  (in libsystem_pthread.dylib) + 20  [0x195183ce8]
+        + ! 1 mpfr_mul  (in libmpfr.6.dylib) + 3572  [0x102ef39e8]
+        + !   1 __gmpn_lshift  (in libgmp.10.dylib) + 224  [0x102f709d0]
+        + 13 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 1672  [0x102e61348]  ladder_core.h:370
+        + ! 7 mpfr_mul  (in libmpfr.6.dylib) + 284,808,...  [0x102ef2d10,0x102ef2f1c,...]
+        + ! 6 mpfr_mul  (in libmpfr.6.dylib) + 788  [0x102ef2f08]
+        + !   5 __gmpn_mul  (in libgmp.10.dylib) + 356  [0x102f72ef8]
+        + !   | 3 __gmpn_mul_basecase  (in libgmp.10.dylib) + 92  [0x102f759a4]
+        + !   | + 3 __gmpn_addmul_1  (in libgmp.10.dylib) + 252,92  [0x102f704ec,0x102f7044c]
+        + !   | 1 __gmpn_mul_basecase  (in libgmp.10.dylib) + 48  [0x102f75978]
+        + !   | + 1 __gmpn_mul_1  (in libgmp.10.dylib) + 240  [0x102f703d8]
+        + !   | 1 __gmpn_mul_basecase  (in libgmp.10.dylib) + 92  [0x102f759a4]
+        + !   1 __gmpn_mul  (in libgmp.10.dylib) + 356  [0x102f72ef8]
+        + 10 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 4556  [0x102e61e8c]  ladder_core.h:405
+        + ! 10 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + 6 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 1608  [0x102e61308]  ladder_core.h:367
+        + ! 3 mpfr_add1sp  (in libmpfr.6.dylib) + 2488,3400,...  [0x102f14a1c,0x102f14dac,...]
+        + ! 2 mpfr_sub  (in libmpfr.6.dylib) + 76,216  [0x102efd258,0x102efd2e4]
+        + ! 1 mpfr_sub1sp  (in libmpfr.6.dylib) + 3356  [0x102f1187c]
+        + 5 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 3112  [0x102e618e8]  ladder_core.h:403
+        + ! 5 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,164,...  [0x102e60764,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + 4 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 1700  [0x102e61364]  ladder_core.h:371
+        + ! 3 mpfr_add1sp  (in libmpfr.6.dylib) + 1464,2532,...  [0x102f1461c,0x102f14a48,...]
+        + ! 1 mpfr_add1sp  (in libmpfr.6.dylib) + 2080  [0x102f14884]
+        + !   1 mpfr_addrsh  (in libmpfr.6.dylib) + 132  [0x102f14fa0]
+        + 3 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 3828  [0x102e61bb4]  ladder_core.h:404
+        + ! 3 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,876  [0x102e60764,0x102e606a0]  ladder_newton_n.cpp:125
+        + 2 mpfr_mul  (in libmpfr.6.dylib) + 2708  [0x102ef3688]
+        + 2 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 4336  [0x102e61db0]  ladder_core.h:405
+        + ! 2 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868,1044  [0x102e60698,0x102e60748]  ladder_newton_n.cpp:125
+        + 1 mpfr_add1sp  (in libmpfr.6.dylib) + 3264  [0x102f14d24]
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 1156  [0x102e61144]  ladder_core.h:355
+        + ! 1 mpfr_cmpabs  (in libmpfr.6.dylib) + 16  [0x102eeb908]
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 1348  [0x102e61204]  ladder_core.h:359
+        + ! 1 mpfr_ui_div  (in libmpfr.6.dylib) + 216  [0x102eff29c]
+        + !   1 mpfr_div  (in libmpfr.6.dylib) + 1224  [0x102eecaac]
+        + !     1 __gmpn_divrem  (in libgmp.10.dylib) + 380  [0x102f7118c]
+        + !       1 __gmpn_tdiv_qr  (in libgmp.10.dylib) + 1280  [0x102f7d4f8]
+        + !         1 __gmpn_sbpi1_div_qr  (in libgmp.10.dylib) + 360  [0x102f90288]
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 1388  [0x102e6122c]  ladder_core.h:360
+        + ! 1 mpfr_mul  (in libmpfr.6.dylib) + 788  [0x102ef2f08]
+        + !   1 __gmpn_mul  (in libgmp.10.dylib) + 356  [0x102f72ef8]
+        + !     1 __gmpn_mul_basecase  (in libgmp.10.dylib) + 92  [0x102f759a4]
+        + !       1 __gmpn_addmul_1  (in libgmp.10.dylib) + 220  [0x102f704cc]
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 3608  [0x102e61ad8]  ladder_core.h:404
+        + ! 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072  [0x102e60764]  ladder_newton_n.cpp:125
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 4580  [0x102e61ea4]  ladder_core.h:405
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 5244  [0x102e6213c]  ladder_core.h:407
+        + ! 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072  [0x102e60764]  ladder_newton_n.cpp:125
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 9064  [0x102e63028]  ladder_core.h:476
+        + ! 1 mpfr_clear  (in libmpfr.6.dylib) + 36  [0x102eeb740]
+        + !   1 mpfr_free_func  (in libmpfr.6.dylib) + 40  [0x102f12bd4]
+        + !     1 __gmp_get_memory_functions  (in libgmp.10.dylib) + 0  [0x102f59004]
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 9236  [0x102e630d4]  ladder_core.h:476
+        + ! 1 mpfr_clear  (in libmpfr.6.dylib) + 36  [0x102eeb740]
+        + !   1 mpfr_free_func  (in libmpfr.6.dylib) + 56  [0x102f12be4]
+        + !     1 _xzm_free_tc  (in libsystem_malloc.dylib) + 0  [0x196ab1adc]
+        + 1 wide::eliminate(std::vector<wide::Run*>&, int, int, int)  (in cpp_g) + 9356  [0x102e6314c]  ladder_core.h:476
+        +   1 mpfr_clear  (in libmpfr.6.dylib) + 36  [0x102eeb740]
+        +     1 mpfr_free_func  (in libmpfr.6.dylib) + 56  [0x102f12be4]
+        +       1 __xzm_xzone_free_to_freelist_chunk  (in libsystem_malloc.dylib) + 372  [0x196aada2c]
+        126 main  (in cpp_g) + 11460  [0x102e5b404]  ladder_newton_n.cpp:527
+        + 51 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 744  [0x102e5c71c]  ladder_core.h:223
+        + ! 14 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 380  [0x102e5e4dc]  ladder_core.h:121
+        + ! : 14 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,868,...  [0x102e605ac,0x102e60698,...]  ladder_newton_n.cpp:125
+        + ! 13 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3064  [0x102e5ef58]  ladder_core.h:161
+        + ! : 13 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1248,1072,...  [0x102e60814,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! 7 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 2688  [0x102e5ede0]  ladder_core.h:158
+        + ! : 7 wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 328  [0x102e5e260]  ladder_core.h:61
+        + ! :   7 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,164,...  [0x102e605ac,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + ! 7 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3324  [0x102e5f05c]  ladder_core.h:169
+        + ! : 5 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + ! : | 5 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,556,...  [0x102e603d8,0x102e60560,...]  ladder_newton_n.cpp:125
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! : | 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868  [0x102e60698]  ladder_newton_n.cpp:125
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 224  [0x102e60ac4]  ladder_core.h:53
+        + ! :   1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868  [0x102e60698]  ladder_newton_n.cpp:125
+        + ! 6 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3340  [0x102e5f06c]  ladder_core.h:170
+        + ! : 6 wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 328  [0x102e5e260]  ladder_core.h:61
+        + ! :   6 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! 3 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 648  [0x102e5e5e8]  ladder_core.h:124
+        + ! : 2 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + ! : | 2 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,868  [0x102e604a0,0x102e60698]  ladder_newton_n.cpp:125
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! :   1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072  [0x102e60764]  ladder_newton_n.cpp:125
+        + ! 1 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3404  [0x102e5f0ac]  ladder_core.h:180
+        + !   1 divi(Fx const&, unsigned long long)  (in cpp_g) + 152  [0x102e6093c]  ladder_newton_n.cpp:151
+        + !     1 __udivmodti4  (in libcompiler_rt.dylib) + 0  [0x2e2a43728]
+        + 24 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 1660  [0x102e5cab0]  ladder_core.h:239
+        + ! 17 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 376  [0x102e5fc3c]  ladder_core.h:105
+        + ! : 17 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868,1072,...  [0x102e60698,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! 7 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + !   4 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + !   | 4 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,604,...  [0x102e605ac,0x102e60590,...]  ladder_newton_n.cpp:125
+        + !   3 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + !     3 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 604,632,...  [0x102e60590,0x102e605ac,...]  ladder_newton_n.cpp:125
+        + 17 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 3152  [0x102e5d084]  ladder_core.h:256
+        + ! 13 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 376  [0x102e5fc3c]  ladder_core.h:105
+        + ! : 13 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868,1072,...  [0x102e60698,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! 4 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + !   2 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + !   | 2 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364  [0x102e603d8,0x102e604a0]  ladder_newton_n.cpp:125
+        + !   2 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + !     2 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,1072  [0x102e603d8,0x102e60764]  ladder_newton_n.cpp:125
+        + 15 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 3112  [0x102e5d05c]  ladder_core.h:256
+        + ! 10 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 376  [0x102e5fc3c]  ladder_core.h:105
+        + ! : 10 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,868,...  [0x102e604a0,0x102e60698,...]  ladder_newton_n.cpp:125
+        + ! 5 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + !   4 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + !   | 4 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632  [0x102e605ac]  ladder_newton_n.cpp:125
+        + !   1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + !     1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868  [0x102e60698]  ladder_newton_n.cpp:125
+        + 7 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 2700  [0x102e5cec0]  ladder_core.h:252
+        + ! 7 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,164,...  [0x102e60764,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + 6 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 540  [0x102e5c650]  ladder_core.h:219
+        + ! 6 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,164,...  [0x102e60764,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + 5 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 276  [0x102e5c548]  ladder_core.h:217
+        + ! 5 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 136,632,...  [0x102e603bc,0x102e605ac,...]  ladder_newton_n.cpp:125
+        + 1 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 2072  [0x102e5cc4c]  ladder_core.h:242
+        95 main  (in cpp_g) + 3076  [0x102e59344]  ladder_newton_n.cpp:453
+        + 31 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 744  [0x102e5c71c]  ladder_core.h:223
+        + ! 11 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 380  [0x102e5e4dc]  ladder_core.h:121
+        + ! : 11 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,868,...  [0x102e604a0,0x102e60698,...]  ladder_newton_n.cpp:125
+        + ! 11 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3064  [0x102e5ef58]  ladder_core.h:161
+        + ! : 11 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,164,...  [0x102e60764,0x102e603d8,...]  ladder_newton_n.cpp:125
+        + ! 4 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3340  [0x102e5f06c]  ladder_core.h:170
+        + ! : 4 wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 328  [0x102e5e260]  ladder_core.h:61
+        + ! :   4 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,364,...  [0x102e60764,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! 3 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 3324  [0x102e5f05c]  ladder_core.h:169
+        + ! : 2 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + ! : | 2 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,1072  [0x102e604a0,0x102e60764]  ladder_newton_n.cpp:125
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! :   1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632  [0x102e605ac]  ladder_newton_n.cpp:125
+        + ! 1 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 648  [0x102e5e5e8]  ladder_core.h:124
+        + ! : 1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! :   1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 328  [0x102e6047c]  ladder_newton_n.cpp:125
+        + ! 1 wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g) + 2688  [0x102e5ede0]  ladder_core.h:158
+        + !   1 wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 328  [0x102e5e260]  ladder_core.h:61
+        + !     1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1324  [0x102e60860]  ladder_newton_n.cpp:125
+        + 21 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 3152  [0x102e5d084]  ladder_core.h:256
+        + ! 14 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 376  [0x102e5fc3c]  ladder_core.h:105
+        + ! : 14 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072,364,...  [0x102e60764,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + ! 7 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + !   6 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + !   | 6 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,328,...  [0x102e603d8,0x102e6047c,...]  ladder_newton_n.cpp:125
+        + !   1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + !     1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1324  [0x102e60860]  ladder_newton_n.cpp:125
+        + 18 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 1660  [0x102e5cab0]  ladder_core.h:239
+        + ! 10 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 376  [0x102e5fc3c]  ladder_core.h:105
+        + ! : 10 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,632,...  [0x102e603d8,0x102e605ac,...]  ladder_newton_n.cpp:125
+        + ! 8 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + !   4 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + !   | 4 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,364,...  [0x102e603d8,0x102e604a0,...]  ladder_newton_n.cpp:125
+        + !   4 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + !     4 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,528,...  [0x102e603d8,0x102e60544,...]  ladder_newton_n.cpp:125
+        + 12 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 3112  [0x102e5d05c]  ladder_core.h:256
+        + ! 7 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 376  [0x102e5fc3c]  ladder_core.h:105
+        + ! : 7 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 364,1072,...  [0x102e604a0,0x102e60764,...]  ladder_newton_n.cpp:125
+        + ! 5 wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        + !   3 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + !   | 3 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,868,...  [0x102e603d8,0x102e60698,...]  ladder_newton_n.cpp:125
+        + !   1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 224  [0x102e60ac4]  ladder_core.h:53
+        + !   | 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 792  [0x102e6064c]  ladder_newton_n.cpp:125
+        + !   1 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + !     1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 868  [0x102e60698]  ladder_newton_n.cpp:125
+        + 11 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 2700  [0x102e5cec0]  ladder_core.h:252
+        + ! 11 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 632,1248,...  [0x102e605ac,0x102e60814,...]  ladder_newton_n.cpp:125
+        + 1 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 1828  [0x102e5cb58]  ladder_core.h:249
+        + ! 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 500  [0x102e60528]  ladder_newton_n.cpp:125
+        + 1 wide::values(wide::Run&, int, Fx const&, std::vector<std::vector<Fx>>&, std::vector<std::vector<Fx>>&)  (in cpp_g) + 2836  [0x102e5cf48]  ladder_core.h:253
+        29 main  (in cpp_g) + 7820  [0x102e5a5cc]  ladder_newton_n.cpp:483
+        + 14 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_1::operator()(int) const  (in cpp_g) + 684  [0x102e65948]  ladder_core.h:555
+        + ! 8 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        + ! : 8 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,632,...  [0x102e603d8,0x102e605ac,...]  ladder_newton_n.cpp:125
+        + ! 6 wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        + !   6 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,380,...  [0x102e603d8,0x102e604b0,...]  ladder_newton_n.cpp:125
+        + 9 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_1::operator()(int) const  (in cpp_g) + 304  [0x102e657cc]  ladder_core.h:553
+        + ! 9 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 60,96,...  [0x102e60370,0x102e60394,...]  ladder_newton_n.cpp:125
+        + 4 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_1::operator()(int) const  (in cpp_g) + 524  [0x102e658a8]  ladder_core.h:553
+        + ! 4 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 164,1072  [0x102e603d8,0x102e60764]  ladder_newton_n.cpp:125
+        + 2 wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_1::operator()(int) const  (in cpp_g) + 624,628  [0x102e6590c,0x102e65910]  ladder_core.h:552
+        9 main  (in cpp_g) + 4712  [0x102e599a8]  ladder_newton_n.cpp:483
+        + 2 wide::Run::init(int, bool)  (in cpp_g) + 76  [0x102e5c108]  ladder_core.h:31
+        + ! 2 std::vector<Fx>::assign[abi:nqe230107](unsigned long, Fx const&)  (in cpp_g) + 196,204  [0x102e5de90,0x102e5de98]  vector.h:1011
+        + 2 wide::Run::init(int, bool)  (in cpp_g) + 148  [0x102e5c150]  ladder_core.h:31
+        + ! 2 std::vector<Fx>::assign[abi:nqe230107](unsigned long, Fx const&)  (in cpp_g) + 196,204  [0x102e5de90,0x102e5de98]  vector.h:1011
+        + 2 wide::Run::init(int, bool)  (in cpp_g) + 184  [0x102e5c174]  ladder_core.h:31
+        + ! 2 std::vector<Fx>::assign[abi:nqe230107](unsigned long, Fx const&)  (in cpp_g) + 196,204  [0x102e5de90,0x102e5de98]  vector.h:1011
+        + 2 wide::Run::init(int, bool)  (in cpp_g) + 220  [0x102e5c198]  ladder_core.h:31
+        + ! 2 std::vector<Fx>::assign[abi:nqe230107](unsigned long, Fx const&)  (in cpp_g) + 196,204  [0x102e5de90,0x102e5de98]  vector.h:1011
+        + 1 wide::Run::init(int, bool)  (in cpp_g) + 112  [0x102e5c12c]  ladder_core.h:31
+        +   1 std::vector<Fx>::assign[abi:nqe230107](unsigned long, Fx const&)  (in cpp_g) + 196  [0x102e5de90]  vector.h:1011
+        8 main  (in cpp_g) + 6256  [0x102e59fb0]  ladder_newton_n.cpp:483
+        + 5 to(__mpfr_struct*, Fx const&)  (in cpp_g) + 100  [0x102e60bbc]  ladder_newton_n.cpp:191
+        + ! 3 __gmpz_import  (in libgmp.10.dylib) + 76,556,...  [0x102f654b4,0x102f65694,...]
+        + ! 2 __gmpz_import  (in libgmp.10.dylib) + 612  [0x102f656cc]
+        + !   2 __gmpz_realloc  (in libgmp.10.dylib) + 120  [0x102f6a534]
+        + !     2 __gmp_default_allocate  (in libgmp.10.dylib) + 20  [0x102f58f94]
+        + !       2 _xzm_malloc_tc  (in libsystem_malloc.dylib) + 92,360  [0x196aafc50,0x196aafd5c]
+        + 1 to(__mpfr_struct*, Fx const&)  (in cpp_g) + 140  [0x102e60be4]  ladder_newton_n.cpp:188
+        + 1 to(__mpfr_struct*, Fx const&)  (in cpp_g) + 240  [0x102e60c48]  ladder_newton_n.cpp:191
+        + ! 1 __gmpz_import  (in libgmp.10.dylib) + 568  [0x102f656a0]
+        + 1 to(__mpfr_struct*, Fx const&)  (in cpp_g) + 256  [0x102e60c58]  ladder_newton_n.cpp:192
+        +   1 mpfr_set_z_2exp  (in libmpfr.6.dylib) + 676  [0x102f27324]
+        5 main  (in cpp_g) + 12028  [0x102e5b63c]  ladder_newton_n.cpp:549
+        + 5 __gmpfr_fprintf  (in libmpfr.6.dylib) + 52  [0x102ef4bf4]
+        +   5 mpfr_vasnprintf_aux  (in libmpfr.6.dylib) + 3688  [0x102ef5cac]
+        +     5 sprnt_fp  (in libmpfr.6.dylib) + 892  [0x102ef6560]
+        +       4 regular_eg  (in libmpfr.6.dylib) + 140  [0x102ef7a28]
+        +       ! 2 mpfr_get_str  (in libmpfr.6.dylib) + 596  [0x102ef0a98]
+        +       ! : 1 mpfr_ceil_mul  (in libmpfr.6.dylib) + 84  [0x102ef05a8]
+        +       ! : | 1 mpfr_set_si_2exp  (in libmpfr.6.dylib) + 100  [0x102f15834]
+        +       ! : 1 mpfr_ceil_mul  (in libmpfr.6.dylib) + 140  [0x102ef05e0]
+        +       ! :   1 mpfr_get_si  (in libmpfr.6.dylib) + 120  [0x102f0e500]
+        +       ! 2 mpfr_get_str  (in libmpfr.6.dylib) + 2028  [0x102ef1030]
+        +       !   2 mpfr_get_str_aux  (in libmpfr.6.dylib) + 448  [0x102ef1620]
+        +       !     2 __gmpn_get_str  (in libgmp.10.dylib) + 432  [0x102f78808]
+        +       !       1 mpn_bc_get_str  (in libgmp.10.dylib) + 176  [0x102f788f8]
+        +       !       | 1 __gmpn_divrem_1  (in libgmp.10.dylib) + 332  [0x102f71454]
+        +       !       1 mpn_bc_get_str  (in libgmp.10.dylib) + 284  [0x102f78964]
+        +       1 regular_eg  (in libmpfr.6.dylib) + 440  [0x102ef7b54]
+        +         1 mpfr_allocate_func  (in libmpfr.6.dylib) + 48  [0x102f12b44]
+        +           1 __gmp_default_allocate  (in libgmp.10.dylib) + 20  [0x102f58f94]
+        +             1 _xzm_malloc_tc  (in libsystem_malloc.dylib) + 360  [0x196aafd5c]
+        5 main  (in cpp_g) + 12088  [0x102e5b678]  ladder_newton_n.cpp:550
+        + 4 __gmpfr_fprintf  (in libmpfr.6.dylib) + 52  [0x102ef4bf4]
+        + ! 2 mpfr_vasnprintf_aux  (in libmpfr.6.dylib) + 3688  [0x102ef5cac]
+        + ! : 1 sprnt_fp  (in libmpfr.6.dylib) + 892  [0x102ef6560]
+        + ! : | 1 regular_eg  (in libmpfr.6.dylib) + 140  [0x102ef7a28]
+        + ! : |   1 mpfr_get_str  (in libmpfr.6.dylib) + 596  [0x102ef0a98]
+        + ! : |     1 mpfr_ceil_mul  (in libmpfr.6.dylib) + 140  [0x102ef05e0]
+        + ! : |       1 mpfr_get_si  (in libmpfr.6.dylib) + 152  [0x102f0e520]
+        + ! : |         1 _tlv_get_addr  (in libdyld.dylib) + 20  [0x195063b1c]
+        + ! : 1 sprnt_fp  (in libmpfr.6.dylib) + 2652  [0x102ef6c40]
+        + ! :   1 clear_string_list  (in libmpfr.6.dylib) + 48  [0x102ef7404]
+        + ! :     1 mpfr_free_func  (in libmpfr.6.dylib) + 56  [0x102f12be4]
+        + ! :       1 _xzm_free_tc  (in libsystem_malloc.dylib) + 0  [0x196ab1adc]
+        + ! 2 mpfr_vasnprintf_aux  (in libmpfr.6.dylib) + 4428  [0x102ef5f90]
+        + !   2 mpfr_reallocate_func  (in libmpfr.6.dylib) + 68  [0x102f12b98]
+        + !     2 __gmp_default_reallocate  (in libgmp.10.dylib) + 32  [0x102f58fcc]
+        + !       1 _realloc  (in libsystem_malloc.dylib) + 252  [0x196ab54f8]
+        + !       | 1 xzm_malloc_zone_size  (in libsystem_malloc.dylib) + 460  [0x196aa4700]
+        + !       1 _realloc  (in libsystem_malloc.dylib) + 456  [0x196ab55c4]
+        + !         1 _malloc_zone_realloc  (in libsystem_malloc.dylib) + 148  [0x196ab4d98]
+        + !           1 xzm_malloc_zone_malloc_type_realloc  (in libsystem_malloc.dylib) + 1028  [0x196aa5754]
+        + !             1 __xzm_xzone_free_to_freelist_chunk  (in libsystem_malloc.dylib) + 424  [0x196aada60]
+        + !               1 mach_absolute_time  (in libsystem_kernel.dylib) + 112  [0x1951440fc]
+        + 1 __gmpfr_fprintf  (in libmpfr.6.dylib) + 80  [0x102ef4c10]
+        +   1 fwrite  (in libsystem_c.dylib) + 300  [0x1951c2628]
+        +     1 __sfvwrite  (in libsystem_c.dylib) + 232  [0x1951a5dd0]
+        +       1 __sflush  (in libsystem_c.dylib) + 232  [0x1951b16bc]
+        +         1 _swrite  (in libsystem_c.dylib) + 108  [0x1951b3970]
+        +           1 __swrite  (in libsystem_c.dylib) + 24  [0x1951d32a4]
+        +             1 __write_nocancel  (in libsystem_kernel.dylib) + 8  [0x195147be8]
+        4 main  (in cpp_g) + 6280  [0x102e59fc8]  ladder_newton_n.cpp:483
+        + 3 mpfr_clear  (in libmpfr.6.dylib) + 36  [0x102eeb740]
+        + ! 1 mpfr_free_func  (in libmpfr.6.dylib) + 40  [0x102f12bd4]
+        + ! : 1 DYLD-STUB$$__gmp_get_memory_functions  (in libmpfr.6.dylib) + 0  [0x102f38584]
+        + ! 1 mpfr_free_func  (in libmpfr.6.dylib) + 56  [0x102f12be4]
+        + ! : 1 DYLD-STUB$$free  (in libgmp.10.dylib) + 4  [0x102fa0118]
+        + ! 1 mpfr_free_func  (in libmpfr.6.dylib) + 40  [0x102f12bd4]
+        + 1 DYLD-STUB$$mpfr_clear  (in cpp_g) + 4  [0x102e66b40]
+        1 main  (in cpp_g) + 3104  [0x102e59360]  ladder_newton_n.cpp:456
+        + 1 mpfr_init2  (in libmpfr.6.dylib) + 96  [0x102f09d54]
+        +   1 mpfr_allocate_func  (in libmpfr.6.dylib) + 48  [0x102f12b44]
+        +     1 __gmp_default_allocate  (in libgmp.10.dylib) + 20  [0x102f58f94]
+        +       1 _xzm_xzone_thread_cache_fill_and_malloc  (in libsystem_malloc.dylib) + 132  [0x196aa8c40]
+        1 main  (in cpp_g) + 3316  [0x102e59434]  ladder_newton_n.cpp:456
+        + 1 mpfr_clear  (in libmpfr.6.dylib) + 36  [0x102eeb740]
+        +   1 mpfr_free_func  (in libmpfr.6.dylib) + 56  [0x102f12be4]
+        +     1 _xzm_free_tc  (in libsystem_malloc.dylib) + 132  [0x196ab1b60]
+        1 main  (in cpp_g) + 3468  [0x102e594cc]  ladder_newton_n.cpp:456
+        + 1 to(__mpfr_struct*, Fx const&)  (in cpp_g) + 100  [0x102e60bbc]  ladder_newton_n.cpp:191
+        +   1 DYLD-STUB$$__gmpz_import  (in cpp_g) + 4  [0x102e66a50]
+        1 main  (in cpp_g) + 4972  [0x102e59aac]  ladder_newton_n.cpp:483
+        + 1 dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 1072  [0x102e60764]  ladder_newton_n.cpp:125
+        1 main  (in cpp_g) + 6244  [0x102e59fa4]  ladder_newton_n.cpp:483
+        + 1 mpfr_init2  (in libmpfr.6.dylib) + 96  [0x102f09d54]
+        +   1 mpfr_allocate_func  (in libmpfr.6.dylib) + 48  [0x102f12b44]
+        +     1 __gmp_default_allocate  (in libgmp.10.dylib) + 20  [0x102f58f94]
+        +       1 _malloc_zone_malloc  (in libsystem_malloc.dylib) + 80  [0x196ab47ac]
+        1 main  (in cpp_g) + 7292  [0x102e5a3bc]  ladder_newton_n.cpp:483
+        + 1 mpfr_mul  (in libmpfr.6.dylib) + 3548  [0x102ef39d0]
+        1 main  (in cpp_g) + 7320  [0x102e5a3d8]  ladder_newton_n.cpp:483
+        + 1 mpfr_add1sp  (in libmpfr.6.dylib) + 3488  [0x102f14e04]
+        1 main  (in cpp_g) + 9244  [0x102e5ab5c]  ladder_newton_n.cpp:490
+        + 1 mpfr_init2  (in libmpfr.6.dylib) + 96  [0x102f09d54]
+        +   1 mpfr_allocate_func  (in libmpfr.6.dylib) + 48  [0x102f12b44]
+        +     1 __gmp_default_allocate  (in libgmp.10.dylib) + 20  [0x102f58f94]
+        +       1 _malloc_zone_malloc  (in libsystem_malloc.dylib) + 80  [0x196ab47ac]
+        1 mpfr_clear  (in libmpfr.6.dylib) + 44  [0x102eeb748]
+
+Total number in stack (recursive counted multiple, when >=5):
+        94       dot(Fx const*, Fx const*, int, int)  (in cpp_g) + 0  [0x102e60334]  ladder_newton_n.cpp:125
+        16       wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 200  [0x102e60aac]  ladder_core.h:53
+        15       wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 272  [0x102e60af4]  ladder_core.h:54
+        9       wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 876  [0x102e5fe30]  ladder_core.h:112
+        7       __udivmodti4  (in libcompiler_rt.dylib) + 0  [0x2e2a43728]
+        6       wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 328  [0x102e5e260]  ladder_core.h:61
+        6       wide::product(wide::Field const&, wide::Field const&, wide::Field const*, wide::Field const*, int, int, bool, Fx const*)  (in cpp_g) + 376  [0x102e5fc3c]  ladder_core.h:105
+        6       wide::project(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g) + 224  [0x102e60ac4]  ladder_core.h:53
+        5       __gmp_default_allocate  (in libgmp.10.dylib) + 20  [0x102f58f94]
+        5       mpfr_clear  (in libmpfr.6.dylib) + 36  [0x102eeb740]
+        5       mpfr_free_func  (in libmpfr.6.dylib) + 56  [0x102f12be4]
+        5       muli(Fx const&, long)  (in cpp_g) + 0  [0x102e5f9d8]  ladder_newton_n.cpp:141
+        5       std::vector<Fx>::assign[abi:nqe230107](unsigned long, Fx const&)  (in cpp_g) + 0  [0x102e5ddcc]  vector.h:1011
+
+Sort by top of stack, same collapsed (when >= 5):
+        dot(Fx const*, Fx const*, int, int)  (in cpp_g)        12187
+        wide::eliminate(std::vector<wide::Run*>&, int, int, int)::$_8::operator()(int) const  (in cpp_g)        123
+        muli(Fx const&, long)  (in cpp_g)        27
+        __udivmodti4  (in libcompiler_rt.dylib)        19
+        mpfr_mul  (in libmpfr.6.dylib)        19
+        wide::newton_step(wide::Run&, std::vector<wide::Run>&, int, int, int, Fx const&, std::vector<std::vector<Fx>> const&, std::vector<std::vector<Fx>> const&, wide::Step&)::$_0::operator()(int) const  (in cpp_g)        15
+        wide::metric(int, wide::Run&, wide::Run*)  (in cpp_g)        10
+        std::vector<Fx>::assign[abi:nqe230107](unsigned long, Fx const&)  (in cpp_g)        9
+        mpfr_add1sp  (in libmpfr.6.dylib)        8
+        __gmpn_addmul_1  (in libgmp.10.dylib)        7
+        wide::grid(std::vector<Fx> const&, std::vector<Fx>&, bool)  (in cpp_g)        6
+        wide::lhs(std::vector<std::vector<Fx>> const&, int, int, Fx const&, std::vector<std::vector<Fx>> const*, Fx const*)  (in cpp_g)        6
+
+Binary Images:
+       0x102e58000 -        0x102e67a6b +cpp_g (0) <73307430-3D84-37B3-B544-CA3D317F76C3> /Users/*/cpp_g
+       0x102ee8000 -        0x102f3f7e7 +libmpfr.6.dylib (0) <A5AA3040-31D1-3DE7-92ED-5C7C9EA830C4> /opt/homebrew/*/libmpfr.6.dylib
+       0x102f58000 -        0x102fad4b3 +libgmp.10.dylib (0) <49DD7233-8352-3FB2-A2ED-09DDABB0F255> /opt/homebrew/*/libgmp.10.dylib
+       0x195000000 -        0x19504f657  libobjc.A.dylib (973.1) <1FF743DE-675D-30F9-82EC-A3B6801513D7> /usr/lib/libobjc.A.dylib
+       0x195050000 -        0x19505a23f  libsharedcache.dylib (0) <CC10ABDC-ED8D-3926-B9DE-AC253B79A2CD> /usr/lib/libsharedcache.dylib
+       0x19505b000 -        0x195082d23  libdyld.dylib (27104) <7ADDD814-2C61-3D07-B047-E6FDD97BA360> /usr/lib/system/libdyld.dylib
+       0x195083000 -        0x195142c83  dyld (1.0.0 - 27104) <D8104ED6-185E-3A2F-AD71-B91EDDBE2598> /usr/lib/dyld
+       0x195143000 -        0x195181a5b  libsystem_kernel.dylib (13432.41.4) <F2BCEB9A-0FEC-3C92-B6EA-8E37157050A8> /usr/lib/system/libsystem_kernel.dylib
+       0x195182000 -        0x19518e8ab  libsystem_pthread.dylib (553.40.2) <D5E656B3-84B5-368D-A6E7-CCC1A736FB75> /usr/lib/system/libsystem_pthread.dylib
+       0x19518f000 -        0x1951a0b8b  libsystem_notify.dylib (368.40.2) <266B92EF-8350-347C-9086-B53BA04523CF> /usr/lib/system/libsystem_notify.dylib
+       0x1951a1000 -        0x195223cd3  libsystem_c.dylib (1786.40.6) <4BF47EBB-4CD0-3F4A-995A-717B8550CB12> /usr/lib/system/libsystem_c.dylib
+       0x196a75000 -        0x196acb0ff  libsystem_malloc.dylib (886.41.1) <22C6E10E-C6CC-3475-BDE0-270D72950E6A> /usr/lib/system/libsystem_malloc.dylib
+       0x196acc000 -        0x196ad5b13  libsystem_darwin.dylib (1786.40.6) <4EE808C0-2386-3971-804B-BB42288EE0C9> /usr/lib/system/libsystem_darwin.dylib
+       0x199760000 -        0x1997b5127  libxpc.dylib (3298.40.28) <F6D8FB8F-6BA0-3857-B356-21C448C954A1> /usr/lib/system/libxpc.dylib
+       0x1997b6000 -        0x19986b6b7  libcorecrypto.dylib (2109.40.22) <25AD16F2-2D5A-3301-A3FB-E77F118E4FE6> /usr/lib/system/libcorecrypto.dylib
+       0x19986c000 -        0x19989a9d3  libsystem_info.dylib (603.40.2) <840F592C-740F-3965-B23A-A11A234C6ABA> /usr/lib/system/libsystem_info.dylib
+       0x19989b000 -        0x1998b4eff  libc++abi.dylib (2200.32) <E7646A85-5F12-349C-B17F-5DF0797F24A0> /usr/lib/libc++abi.dylib
+       0x199f62000 -        0x199f681e7  libsystem_coreservices.dylib (203.1.1) <2A95AE6D-9363-34F5-9890-BCC9810000D3> /usr/lib/system/libsystem_coreservices.dylib
+       0x19a0e2000 -        0x19a10205b  libsystem_trace.dylib (1966.40.15.0.2) <ED20A12C-9BCA-3037-B78A-4AFF3B6E7EC2> /usr/lib/system/libsystem_trace.dylib
+       0x19a103000 -        0x19a10601f  libsystem_blocks.dylib (98.1) <69165407-EE1A-37A4-BC82-29A711B02FE6> /usr/lib/system/libsystem_blocks.dylib
+       0x19a107000 -        0x19a14d1df  libdispatch.dylib (1605.40.4) <6F5E8225-AD67-3644-AFEF-25A4A43BF604> /usr/lib/system/libdispatch.dylib
+       0x19a14e000 -        0x19a1574f3  libsystem_platform.dylib (402.40.3) <FDF30FD1-5E97-3348-BEE7-BA386574A75F> /usr/lib/system/libsystem_platform.dylib
+       0x19a158000 -        0x19a15ad2b  libsystem_featureflags.dylib (111) <6B6117CF-AFA9-3118-89B8-847366A4B863> /usr/lib/system/libsystem_featureflags.dylib
+       0x19a15b000 -        0x19a1f0033  libc++.1.dylib (2200.32) <29FF7149-AB23-3DEC-8DA3-39E2CB145F89> /usr/lib/libc++.1.dylib
+       0x19bca1000 -        0x19bcdcbdb  libsystem_containermanager.dylib (833.40.18.0.1) <BB240C3E-181D-3E64-81B5-FF7887CEA66A> /usr/lib/system/libsystem_containermanager.dylib
+       0x19c284000 -        0x19c29b277  libsystem_asl.dylib (409.40.3) <EEB736E2-F339-3BF3-9503-32C0418076B8> /usr/lib/system/libsystem_asl.dylib
+       0x19cbfc000 -        0x19cbfcf2f  libobjcMsgSend.dylib (973.1) <0B3C2D50-F0C7-3E78-8175-ADD879E8B1A1> /usr/lib/objc/libobjcMsgSend.dylib
+       0x1a47d8000 -        0x1a47f2e13  libsystem_networkextension.dylib (2365.40.3.0.2) <61ABFE3D-5B3B-3E48-9E91-3745FB6AD31E> /usr/lib/system/libsystem_networkextension.dylib
+       0x1a4a61000 -        0x1a4a67e03  libsystem_sandbox.dylib (3051.41.1) <041A67C3-6F5D-3406-8F91-4E212953E967> /usr/lib/system/libsystem_sandbox.dylib
+       0x1a4bfc000 -        0x1a4bfcf2f  libobjcMsgSend1.dylib (973.1) <670BD0AE-0137-3BFE-A1FF-7072BFCBC81C> /usr/lib/objc/libobjcMsgSend1.dylib
+       0x1a8735000 -        0x1a873cedf  libsystem_symptoms.dylib (2394.40.17) <DF6A7970-1174-31F7-AB3F-95CDB3D7473A> /usr/lib/system/libsystem_symptoms.dylib
+       0x1acbab000 -        0x1acbaf27f  libsystem_configuration.dylib (1453.40.1) <A24B3482-14E6-31AC-98CC-5B791865EB7B> /usr/lib/system/libsystem_configuration.dylib
+       0x1acbfc000 -        0x1acbfcf2f  libobjcMsgSend2.dylib (973.1) <6EA207E5-CF66-3C48-8E3C-1AA3019AA361> /usr/lib/objc/libobjcMsgSend2.dylib
+       0x1b4bfc000 -        0x1b4bfcf2f  libobjcMsgSend3.dylib (973.1) <BCB340D6-66C2-37A7-885E-389E166E39DF> /usr/lib/objc/libobjcMsgSend3.dylib
+       0x1bcbfc000 -        0x1bcbfcf2f  libobjcMsgSend4.dylib (973.1) <CBCE5322-7B74-37F3-AECE-7B6CFC07E0D8> /usr/lib/objc/libobjcMsgSend4.dylib
+       0x1c4bfc000 -        0x1c4bfcf2f  libobjcMsgSend5.dylib (973.1) <F928C2E1-E53A-3FEA-A87D-9E08A74C5185> /usr/lib/objc/libobjcMsgSend5.dylib
+       0x1cca7f000 -        0x1cca87af7  libsystem_dnssd.dylib (3111.40.45) <B45D8BC6-6E29-33AA-8A81-11F69B4A4809> /usr/lib/system/libsystem_dnssd.dylib
+       0x1ccbfc000 -        0x1ccbfcf2f  libobjcMsgSend6.dylib (973.1) <2D3B1A7D-6831-374A-8B66-40B27CB9A62D> /usr/lib/objc/libobjcMsgSend6.dylib
+       0x1d2f8d000 -        0x1d2f8ff73  libquarantine.dylib (217.40.5) <2ECF6314-D521-331B-9916-2E960002EC0D> /usr/lib/system/libquarantine.dylib
+       0x1d4a1e000 -        0x1d4a28837  libcopyfile.dylib (260.40.4) <6EE8B677-06A9-37C5-AC08-7767D5EF5BBE> /usr/lib/system/libcopyfile.dylib
+       0x1d4bfc000 -        0x1d4bfcf2f  libobjcMsgSend7.dylib (973.1) <AF8B3B4F-4E02-3956-9060-D971ECF3FF75> /usr/lib/objc/libobjcMsgSend7.dylib
+       0x1d8b72000 -        0x1d8b78fe5  libRosetta.dylib (385) <5C834D15-B729-3F75-AFDA-30B19B63DC44> /usr/lib/libRosetta.dylib
+       0x1dcbfc000 -        0x1dcbfcf2f  libobjcMsgSend8.dylib (973.1) <658E3612-5716-3180-9EE8-83D96DE6E7F2> /usr/lib/objc/libobjcMsgSend8.dylib
+       0x1e4bfc000 -        0x1e4bfcf2f  libobjcMsgSend9.dylib (973.1) <AD31DFEA-A911-3B57-AB36-83C141C0D8BF> /usr/lib/objc/libobjcMsgSend9.dylib
+       0x1ecbfc000 -        0x1ecbfcf2f  libobjcMsgSend10.dylib (973.1) <23386B45-C079-3D2E-BAED-B398BF97A29F> /usr/lib/objc/libobjcMsgSend10.dylib
+       0x1f4bfc000 -        0x1f4bfcf2f  libobjcMsgSend11.dylib (973.1) <82969568-5718-3C22-B36A-B348DF322515> /usr/lib/objc/libobjcMsgSend11.dylib
+       0x21cbfc000 -        0x21cbfcf2f  libobjcMsgSend12.dylib (973.1) <17C2F368-D514-3BD8-B246-BC090B818B06> /usr/lib/objc/libobjcMsgSend12.dylib
+       0x224bfc000 -        0x224bfcf2f  libobjcMsgSend13.dylib (973.1) <C332A9C4-E29E-32B8-97D4-29A70A65D4F8> /usr/lib/objc/libobjcMsgSend13.dylib
+       0x22cbfc000 -        0x22cbfcf2f  libobjcMsgSend14.dylib (973.1) <A497729E-0C57-35FC-B013-50AA706E031E> /usr/lib/objc/libobjcMsgSend14.dylib
+       0x234bfc000 -        0x234bfcf2f  libobjcMsgSend15.dylib (973.1) <5156CA8E-B192-394C-A66D-4B47F4219FFC> /usr/lib/objc/libobjcMsgSend15.dylib
+       0x23cbfc000 -        0x23cbfcf2f  libobjcMsgSend16.dylib (973.1) <C81F7E7F-1CD7-36DC-A83B-BCDFF4EEA863> /usr/lib/objc/libobjcMsgSend16.dylib
+       0x244bfc000 -        0x244bfcf2f  libobjcMsgSend17.dylib (973.1) <6226B8A9-985F-3275-8A2E-D88F748F7B59> /usr/lib/objc/libobjcMsgSend17.dylib
+       0x24cbfc000 -        0x24cbfcf2f  libobjcMsgSend18.dylib (973.1) <BF6781B2-12A7-3658-AC63-EC81A1879CAE> /usr/lib/objc/libobjcMsgSend18.dylib
+       0x254bfc000 -        0x254bfcf2f  libobjcMsgSend19.dylib (973.1) <B2368B3C-7008-357E-B973-AD4D0F30F24B> /usr/lib/objc/libobjcMsgSend19.dylib
+       0x25cbfc000 -        0x25cbfcf2f  libobjcMsgSend20.dylib (973.1) <FA79D27E-71FE-39C7-9379-8FA044F0E812> /usr/lib/objc/libobjcMsgSend20.dylib
+       0x264bfc000 -        0x264bfcf2f  libobjcMsgSend21.dylib (973.1) <B8FDD041-87E1-353B-871E-F960D33C8EFC> /usr/lib/objc/libobjcMsgSend21.dylib
+       0x26cbfc000 -        0x26cbfcf2f  libobjcMsgSend22.dylib (973.1) <6B1DA446-7FCF-36A1-9179-D1D824DDDB90> /usr/lib/objc/libobjcMsgSend22.dylib
+       0x274bfc000 -        0x274bfcf2f  libobjcMsgSend23.dylib (973.1) <60FB2667-7C9D-3311-8D3A-CCDE42F1C951> /usr/lib/objc/libobjcMsgSend23.dylib
+       0x27cbfc000 -        0x27cbfcf2f  libobjcMsgSend24.dylib (973.1) <19CCC5A5-0A8B-36C0-8F48-0CECB87241A7> /usr/lib/objc/libobjcMsgSend24.dylib
+       0x29cbfc000 -        0x29cbfcf2f  libobjcMsgSend25.dylib (973.1) <2A8B86D1-94AD-3956-AB1A-2B05E082FF00> /usr/lib/objc/libobjcMsgSend25.dylib
+       0x2a4bfc000 -        0x2a4bfcf2f  libobjcMsgSend26.dylib (973.1) <FC71F8AA-332D-37B3-8455-B0EE8A59CF5B> /usr/lib/objc/libobjcMsgSend26.dylib
+       0x2acbfc000 -        0x2acbfcf2f  libobjcMsgSend27.dylib (973.1) <FD74E202-C0E6-3368-9609-69DA09F23711> /usr/lib/objc/libobjcMsgSend27.dylib
+       0x2b4bfc000 -        0x2b4bfcf2f  libobjcMsgSend28.dylib (973.1) <43791422-EA8E-34A9-B3FB-429DA1C13635> /usr/lib/objc/libobjcMsgSend28.dylib
+       0x2bcbfc000 -        0x2bcbfcf2f  libobjcMsgSend29.dylib (973.1) <0DEC0355-9D46-39AB-BA10-6D12BC54E809> /usr/lib/objc/libobjcMsgSend29.dylib
+       0x2c4bfc000 -        0x2c4bfcf2f  libobjcMsgSend30.dylib (973.1) <135A8216-EDAA-375D-9CFE-6D060E9B76FD> /usr/lib/objc/libobjcMsgSend30.dylib
+       0x2ccbfc000 -        0x2ccbfcf2f  libobjcMsgSend31.dylib (973.1) <B17E30B3-B38A-3606-8B49-06D5DD6340B8> /usr/lib/objc/libobjcMsgSend31.dylib
+       0x2d4bfc000 -        0x2d4bfcf2f  libobjcMsgSend32.dylib (973.1) <F3EF7513-6B57-3613-92EB-9A6CCE530CB1> /usr/lib/objc/libobjcMsgSend32.dylib
+       0x2dcbfc000 -        0x2dcbfcf2f  libobjcMsgSend33.dylib (973.1) <1B0D5975-9F13-30A1-B356-02C655CFE91A> /usr/lib/objc/libobjcMsgSend33.dylib
+       0x2e0c97000 -        0x2e0c988f3  libSystem.B.dylib (1359.40.3) <DEAF2098-8EDD-3E5D-A821-F63A14D6C055> /usr/lib/libSystem.B.dylib
+       0x2e2a31000 -        0x2e2a35f1b  libcache.dylib (95) <F4C38893-98FF-369D-A029-12D5EB5F6EF3> /usr/lib/system/libcache.dylib
+       0x2e2a36000 -        0x2e2a42737  libcommonCrypto.dylib (600041.40.3) <EA957905-B0F9-37F1-A46A-709729B06F1D> /usr/lib/system/libcommonCrypto.dylib
+       0x2e2a43000 -        0x2e2a468bf  libcompiler_rt.dylib (103.4) <02546E21-E652-3DCC-AD99-D9E07DC6F9D5> /usr/lib/system/libcompiler_rt.dylib
+       0x2e2bb0000 -        0x2e2bb0e27  libkeymgr.dylib (31) <03BA9BC5-4D21-368F-BF2E-18FDF0B8CB9B> /usr/lib/system/libkeymgr.dylib
+       0x2e2bcb000 -        0x2e2bce4f7  libmacho.dylib (27104) <7CEA0703-3291-3697-84A9-E127BF93D284> /usr/lib/system/libmacho.dylib
+       0x2e2bcf000 -        0x2e2bd1987  libremovefile.dylib (96.40.3) <C21865A5-BE38-3A53-BAC4-7077D66BCAA4> /usr/lib/system/libremovefile.dylib
+       0x2e2bd2000 -        0x2e2bd707f  libsystem_collections.dylib (1786.40.6) <CF9D77A4-F719-3A57-ADE7-3077B28642ED> /usr/lib/system/libsystem_collections.dylib
+       0x2e2bd8000 -        0x2e2bdb75b  libsystem_darwindirectory.dylib (129.0.1) <12774D59-1A1E-3B7C-BCDC-5A391B39BBD8> /usr/lib/system/libsystem_darwindirectory.dylib
+       0x2e2bdc000 -        0x2e2be6f1b  libsystem_eligibility.dylib (446.41.1) <BF729533-95A7-3A1D-A13F-B95649FA3D88> /usr/lib/system/libsystem_eligibility.dylib
+       0x2e2be7000 -        0x2e2c24b67  libsystem_m.dylib (3326.40.2) <CA94FD98-6F85-3A92-84CD-F7DCA12C11F7> /usr/lib/system/libsystem_m.dylib
+       0x2e2c25000 -        0x2e2c2e42b  libsystem_sanitizers.dylib (32) <18C1008F-4D9F-3736-ABF5-02B613F44A3A> /usr/lib/system/libsystem_sanitizers.dylib
+       0x2e2c2f000 -        0x2e2c31f1f  libsystem_secinit.dylib (182.40.2) <56FFB40F-A7BF-39F7-BB0D-D1D464E026FB> /usr/lib/system/libsystem_secinit.dylib
+       0x2e2c32000 -        0x2e2c32a1b  libsystem_trial.dylib (511.1.2) <AD4C6ADB-6566-3F9C-8F4D-2525BAAE2156> /usr/lib/system/libsystem_trial.dylib
+       0x2e2c34000 -        0x2e2c3dc87  libunwind.dylib (2200.5) <C65DAC0C-6058-3F79-ABC3-06B7D1B54CD2> /usr/lib/system/libunwind.dylib
+       0x2e4bfc000 -        0x2e4bfcf2f  libobjcMsgSend34.dylib (973.1) <12502285-E2B1-3E0A-8475-278D2BF6DEB8> /usr/lib/objc/libobjcMsgSend34.dylib
+       0x2ecbfc000 -        0x2ecbfcf2f  libobjcMsgSend35.dylib (973.1) <3F84A789-91E0-36FF-8D95-884F84961AFE> /usr/lib/objc/libobjcMsgSend35.dylib
