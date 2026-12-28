@@ -1,0 +1,13 @@
+FAIL at the law's own period the phase condition is met (phase gap 1.8e-13) and the size gap is 5.0e-02 (bars 1e-6 and 1e-3: the law's Newton walk stops at 1e-10 in its own variables)
+ok   the size gap at the phase condition's theta_0 is within 0.071 of the gap at the state's own theta_0 over 20 states (bar 0.1)
+ok   Bal without a correction equals limit_next.balance: 3.3e-09 (bar 1e-6)
+plant c0         c = (0.1, 0.0, 0.0, 0.0): selected 1.00, decisive 1.00, recovered 1.00, zeros 1.00 of 28 fits
+plant c1         c = (0.0, 0.5, 0.0, 0.0): selected 1.00, decisive 1.00, recovered 1.00, zeros 1.00 of 28 fits
+plant c2         c = (0.0, 0.0, 2.5, 0.0): selected 1.00, decisive 1.00, recovered 1.00, zeros 1.00 of 28 fits
+plant none       c = (0.0, 0.0, 0.0, 0.0): selected 0.00, decisive 0.00, recovered 1.00, zeros 1.00 of 28 fits
+plant c0zero_c1  c = (0.0, 0.5, 0.0, 0.0): selected 1.00, decisive 1.00, recovered 1.00, zeros 1.00 of 28 fits
+plant c0zero_c2  c = (0.0, 0.0, 2.5, 0.0): selected 1.00, decisive 1.00, recovered 1.00, zeros 1.00 of 28 fits
+plant c0_c1      c = (0.1, 0.5, 0.0, 0.0): selected 0.00, decisive 0.00, recovered 1.00, zeros 1.00 of 28 fits
+ok   the planted test of the order fits passes on 4 seeds
+ok   the planted collapse finds the planted candidate and no other of nu, x, 1/n
+1 FAILED
