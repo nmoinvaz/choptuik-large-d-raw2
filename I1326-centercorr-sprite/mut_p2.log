@@ -1,0 +1,14 @@
+ok   Bal with no correction against limit_next.balance (complex path): 7.4e-09 (bar 1e-6)
+ok   an analytic center G0 + (G - G0)(1 + 0.6 S/(1 + 2S)^2): real-axis principal values and residues against the path above the poles: 2.8e-09 (bar 1e-6)
+ok   finite steps: the change of L per unit amplitude at 0.01 and 0.02: 0.4011-0.2153j and 0.4010-0.2153j; the full step is 0.453, of which 1% is not linear (bars 2%, 50%)
+ok   the four exact equations on 5 states at S = 0.05 and 0.5: largest relative residual 6.9e-13 (bar 1e-8)
+     state w 5.841 D inf: error of <c> at S = 0.02, 0.05, 0.12 by order 0, 1, 2: 2.4e-05 1.0e-04 2.6e-04 | 2.4e-05 1.0e-04 2.6e-04 | 2.4e-05 1.0e-04 2.6e-04
+     state w 8.527 D inf: error of <c> at S = 0.02, 0.05, 0.12 by order 0, 1, 2: 1.4e-05 5.6e-05 1.3e-04 | 1.4e-05 5.6e-05 1.3e-04 | 1.4e-05 5.6e-05 1.3e-04
+     state w 11.147 D inf: error of <c> at S = 0.02, 0.05, 0.12 by order 0, 1, 2: 8.5e-06 3.5e-05 7.7e-05 | 8.5e-06 3.4e-05 7.6e-05 | 8.5e-06 3.4e-05 7.6e-05
+     state w 4.963 D 152: error of <c> at S = 0.02, 0.05, 0.12 by order 0, 1, 2: 5.1e-04 8.2e-04 9.5e-04 | 5.1e-04 8.2e-04 9.5e-04 | 1.1e-04 4.2e-04 1.0e-03
+     state w 5.871 D 302: error of <c> at S = 0.02, 0.05, 0.12 by order 0, 1, 2: 1.9e-04 3.0e-04 3.2e-04 | 1.9e-04 3.0e-04 3.2e-04 | 5.0e-05 2.1e-04 5.2e-04
+FAIL 3 states at D = infinity, error of <c> at S = 0.05 against eps: slope 1.70 for order 0 (bar 1.6 to 2.4) and 1.70 for order 2 (bar 3.4 to 4.6)
+FAIL 2 states at finite D, error of <c> at S = 0.05, order 2 over order 0: largest 0.69 (bar 0.2)
+ok   the theta-odd drift of c at theta = 0.7 (odd part over the theta-slope) at S = 0.05 and 0.12, eps c1 of the hierarchy against the 5 states: largest miss 0.0061, beyond 12% of the drift 0.0054 (bar 0.007: the odd part of the state's own data at S = 0, which the hierarchy does not have)
+ok   hierarchy table, a(S) + nu b(S) at the state's theta_0 against (C^2 - closed)/(closed - 1) omega^2 of the 5 states at S = 0.05 to 2: largest miss 0.057 (bar 0.12)
+2 FAILED
