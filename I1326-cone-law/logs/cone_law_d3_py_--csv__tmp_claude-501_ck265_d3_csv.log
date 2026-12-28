@@ -1,0 +1,42 @@
+     n 8: solutions at N = 4.50000, 5.31974, 6.22496, 7.16639
+ok     the first is the flat homogeneous one, N = (n + 1)/2
+     number 1: Q 0.24808, shift of t at 1.3299, other rates over 1 - Q: 2.1602
+ok     stored in no_echo_pairs.csv: the same 1 rates to 1e-5
+     number 2: Q 0.35743, shift of t at 1.5562, other rates over 1 - Q: 2.1078, 3.2432
+ok     stored in no_echo_pairs.csv: the same 2 rates to 1e-5
+     number 3: Q 0.44184, shift of t at 1.7916, other rates over 1 - Q: 2.0774, 3.1827, 4.2927
+ok     stored in no_echo_pairs.csv: the same 3 rates to 1e-5
+     n 2.5: solutions at N = 1.75000, 2.59488, 3.52401, 4.48390
+ok     the first is the flat homogeneous one, N = (n + 1)/2
+     number 1: Q 0.51828, shift of t at 2.0759, other rates over 1 - Q: 2.4255
+ok     stored in no_echo_pairs.csv: the same 1 rates to 1e-5
+     number 2: Q 0.64529, shift of t at 2.8192, other rates over 1 - Q: 2.2005, 3.9068
+     number 3: Q 0.72123, shift of t at 3.5871, other rates over 1 - Q: 2.1156, 3.4453, 5.4110
+     n 2: solutions at N = 1.50000, 2.35922, 3.29901, 4.26602
+ok     the first is the flat homogeneous one, N = (n + 1)/2
+     number 1: Q 0.57613, shift of t at 2.3592, other rates over 1 - Q: 2.5101
+ok     D = 4: Q 0.5761 and one growing mode, published 0.577 and one
+     number 2: Q 0.69688, shift of t at 3.2990, other rates over 1 - Q: 2.2084, 4.0975
+     number 3: Q 0.76559, shift of t at 4.2660, other rates over 1 - Q: 2.1129, 3.4723, 5.7126
+     n 1.5: solutions at N = 1.25000, 2.14040, 3.10028, 4.08003
+ok     the first is the flat homogeneous one, N = (n + 1)/2
+     number 1: Q 0.64960, shift of t at 2.8539, other rates over 1 - Q: 2.6512
+     number 2: Q 0.75809, shift of t at 4.1337, other rates over 1 - Q: 2.1965, 4.3944
+     number 3: Q 0.81618, shift of t at 5.4400, other rates over 1 - Q: 2.0948, 3.4577, 6.1639
+     n 1.2: solutions at N = 2.03418, 3.01703, 4.01017
+     number 1: Q 0.70504, shift of t at 3.3903, other rates over 1 - Q: 2.8062
+     number 2: Q 0.80113, shift of t at 5.0284, other rates over 1 - Q: 2.1435, 4.6900
+     number 3: Q 0.85038, shift of t at 6.6836, other rates over 1 - Q: 2.0547, 3.3466, 6.5895
+     n 1.05: solutions at N = 2.00292, 3.00057, 4.00014
+     number 1: Q 0.73788, shift of t at 3.8151, other rates over 1 - Q: 2.9382
+     number 2: Q 0.82503, shift of t at 5.7154, other rates over 1 - Q: 2.0574, 4.9112
+     number 3: Q 0.86875, shift of t at 7.6193, other rates over 1 - Q: 2.0106, 3.1453, 6.8869
+     n 1.02: solutions at N = 2.00050, 3.00004, 4.00001
+     number 1: Q 0.74506, shift of t at 3.9226, other rates over 1 - Q: 2.9737
+ok     forecast for D near 3: N = 2 within 0.02, rates [3] within 0.05
+     number 2: Q 0.83000, shift of t at 5.8824, other rates over 1 - Q: 2.0260, 4.9637
+ok     forecast for D near 3: N = 3 within 0.02, rates [2, 5] within 0.05
+     number 3: Q 0.87250, shift of t at 7.8431, other rates over 1 - Q: 2.0024, 3.0669, 6.9542
+FAIL   forecast for D near 3: N = 4 within 0.02, rates [2, 3, 7] within 0.05
+ok   n 1.05 and 1.02 taken on along a line to n = 1 (added after the run): all six rates within 0.0147 of the published whole numbers (bar 0.02)
+1 FAILED

@@ -1,0 +1,7 @@
+     k/n 0 to 0.1: 17 cases, phase k_found - k mean +4.131, largest +7.871;  size left mean -0.42, largest -0.61
+     k/n 0.1 to 0.2: 41 cases, phase k_found - k mean +5.548, largest +9.881;  size left mean -0.27, largest -0.60
+     k/n 0.2 to 0.4: 53 cases, phase k_found - k mean +5.758, largest +9.894;  size left mean +0.40, largest +1.06
+     k/n 0.4 to 0.7: 37 cases, phase k_found - k mean +5.413, largest +9.884;  size left mean +2.33, largest +5.81
+     k/n 0.7 to 2: 6 cases, phase k_found - k mean +4.465, largest +5.000;  size left mean +7.54, largest +10.60
+FAIL 111 solved cases with k >= 3 and k/n < 0.4: the phase gives the number back within 9.894 (solution 11, n 43.4483; bar 0.25)
+1 FAILED

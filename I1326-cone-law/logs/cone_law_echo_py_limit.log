@@ -1,0 +1,9 @@
+     solution  5: 0, 1, 2 to 0.006; chain 2.128+1.622j, step 0.692+1.528j; stored 2.118+1.110j, step 0.565+1.094j; step off by 37%
+     solution  6: 0, 1, 2 to 0.004; chain 2.080+1.574j, step 0.645+1.481j; stored 2.102+1.098j, step 0.558+1.081j; step off by 34%
+     solution  7: 0, 1, 2 to 0.003; chain 2.044+1.537j, step 0.610+1.444j; stored 2.088+1.089j, step 0.551+1.072j; step off by 31%
+     solution  8: 0, 1, 2 to 0.003; chain 2.016+1.506j, step 0.582+1.413j; stored 2.077+1.082j, step 0.546+1.064j; step off by 29%
+     solution  9: 0, 1, 2 to 0.002; chain 1.993+1.479j, step 0.560+1.387j; stored 2.067+1.076j, step 0.541+1.057j; step off by 28%
+     solution 10: 0, 1, 2 to 0.002; chain 1.974+1.457j, step 0.541+1.364j; stored 2.058+1.071j, step 0.537+1.051j; step off by 27%
+ok   0, 1 and 2 are roots within 0.03
+FAIL the limit's step is the stored one within 10%: off by 37% at solution 5 and 27% at 10
+1 FAILED

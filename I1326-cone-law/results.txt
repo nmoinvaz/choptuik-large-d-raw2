@@ -1,0 +1,48 @@
+rc 0 1 s FAIL 0 TB 0 | cone_law.py table --csv=/tmp/claude-501/ck265/J.csv
+rc 0 1 s FAIL 0 TB 0 | cone_law.py phase --csv=/tmp/claude-501/ck265/phase.csv
+rc 0 1 s FAIL 0 TB 0 | cone_law.py d3
+rc 0 1 s FAIL 0 TB 0 | cone_law.py exponent
+rc 0 0 s FAIL 0 TB 0 | cone_law_rates.py derive
+rc 0 0 s FAIL 0 TB 0 | cone_law_rates.py shift
+rc 0 2 s FAIL 0 TB 0 | cone_law.py shuffle
+rc 0 44 s FAIL 0 TB 0 | cone_law_rates.py rates --only=0 --csv=/tmp/claude-501/ck265/m0.csv
+rc 0 0 s FAIL 0 TB 0 | cone_law_rates.py stored
+rc 1 36 s FAIL 4 TB 0 | cone_law_rates.py trial --csv=/tmp/claude-501/ck265/trial.csv
+rc 0 97 s FAIL 0 TB 0 | cone_law_rates.py rates --only=1 --csv=/tmp/claude-501/ck265/m1.csv
+rc 0 0 s FAIL 0 TB 0 | cone_law_echo.py chain --csv=/tmp/claude-501/ck265/echo.csv
+rc 1 1 s FAIL 2 TB 0 | cone_law_echo.py limit
+rc 0 0 s FAIL 0 TB 0 | cone_law_integrals.py symbolic
+rc 0 0 s FAIL 0 TB 0 | cone_law_integrals.py cone
+rc 0 32 s FAIL 0 TB 0 | cone_law_rates.py converge --csv=/tmp/claude-501/ck265/converge.csv
+rc 0 0 s FAIL 0 TB 0 | cone_law_integrals.py curve
+rc 0 121 s FAIL 0 TB 0 | cone_law_rates.py rates --only=2 --csv=/tmp/claude-501/ck265/m2.csv
+rc 1 1 s FAIL 3 TB 0 | cone_law.py exponent --mutate=mean
+rc 1 0 s FAIL 2 TB 0 | cone_law.py exponent --mutate=sign
+rc 1 0 s FAIL 3 TB 0 | cone_law.py d3 --mutate=sign
+rc 1 0 s FAIL 2 TB 0 | cone_law.py table --mutate=half
+rc 1 1 s FAIL 2 TB 0 | cone_law.py phase --mutate=turn
+rc 1 0 s FAIL 2 TB 0 | cone_law_rates.py derive --mutate=tip
+rc 1 1 s FAIL 4 TB 0 | cone_law_rates.py derive --mutate=focus
+rc 1 0 s FAIL 2 TB 0 | cone_law_rates.py shift --mutate=late
+rc 0 28 s FAIL 0 TB 0 | cone_law_integrals.py outward --csv=/tmp/claude-501/ck265/integrals.csv
+rc 1 0 s FAIL 2 TB 0 | cone_law_rates.py stored --mutate=al
+rc 1 39 s FAIL 7 TB 0 | cone_law_rates.py trial --mutate=quarter
+rc 1 48 s FAIL 2 TB 0 | cone_law_rates.py rates --only=0 --mutate=al
+rc 1 0 s FAIL 8 TB 0 | cone_law_echo.py chain --mutate=mix
+rc 1 0 s FAIL 2 TB 0 | cone_law_echo.py limit --mutate=turn
+rc 1 1 s FAIL 3 TB 0 | cone_law_integrals.py cone --mutate=g
+rc 1 34 s FAIL 9 TB 0 | cone_law_rates.py converge --mutate=quarter
+rc 1 0 s FAIL 4 TB 0 | cone_law_integrals.py curve --mutate=long
+rc 1 28 s FAIL 5 TB 0 | cone_law_integrals.py outward --mutate=dev
+rc 1 90 s FAIL 2 TB 0 | cone_law_d3.py --csv=/tmp/claude-501/ck265/d3.csv
+rc 0 220 s FAIL 0 TB 0 | cone_law_rates.py rates --only=3 --csv=/tmp/claude-501/ck265/m3.csv
+rc 1 77 s FAIL 9 TB 0 | cone_law_d3.py --mutate=off
+same J
+same phase
+same members
+same trial
+same converge
+same echo
+same integrals
+same d3
+18:01
