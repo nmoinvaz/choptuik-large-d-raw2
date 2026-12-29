@@ -1,0 +1,1 @@
+Terminated                 nice -n 10 $PY -m near_null tune "$1" "$2" "$3" "$4" 1e-9 "$O/tune/$5.jsonl" 3 > "$O/tune/$5.log" 2>&1

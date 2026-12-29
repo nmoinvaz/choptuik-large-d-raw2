@@ -1,0 +1,28 @@
+== selftest
+gamma_fit recovers the planted exponent      ok
+all checks passed
+exit 0: near_null.py selftest
+== selftest --mutate=period
+gamma_fit recovers the planted exponent      ok
+CHECK FAILED
+exit 1: near_null.py selftest --mutate=period
+== selftest --mutate=order
+gamma_fit recovers the planted exponent      ok
+CHECK FAILED
+exit 1: near_null.py selftest --mutate=order
+== selftest --mutate=count
+gamma_fit recovers the planted exponent      ok
+CHECK FAILED
+exit 1: near_null.py selftest --mutate=count
+== selftest --mutate=gamma
+gamma_fit recovers the planted exponent      FAILED
+CHECK FAILED
+exit 1: near_null.py selftest --mutate=gamma
+== cres /home/nathan/Source/out-nullcone/val/cres_chk 40 80 160 320
+N 160 -> 320 order 2.23
+all checks passed
+exit 0: near_null.py cres /home/nathan/Source/out-nullcone/val/cres_chk 40 80 160 320
+== cres --mutate=same /home/nathan/Source/out-nullcone/val/cres_chk 40 80 160 320
+N 40 -> 40 order 0.00
+CHECK FAILED
+exit 1: near_null.py cres --mutate=same /home/nathan/Source/out-nullcone/val/cres_chk 40 80 160 320

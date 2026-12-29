@@ -1,0 +1,16 @@
+== eqs --mutate=gr
+  [ok] R_uu - 2 n f_u^2 = 2 w (R_ur - 2 n f_u f_r) once g_u is the program's
+CHECK FAILED
+exit 1: near_null.py eqs --mutate=gr
+== eqs --mutate=wave
+  [ok] R_uu - 2 n f_u^2 = 2 w (R_ur - 2 n f_u f_r) once g_u is the program's
+CHECK FAILED
+exit 1: near_null.py eqs --mutate=wave
+== score /home/nathan/Source/out-nullcone/val/free_s1_N640.jsonl /home/nathan/Source/out-nullcone/val/free_s2_N640.jsonl
+s2:a:0 N 640 zeros 4 Delta ['2.9023', '2.9080'] ok
+all checks passed
+exit 0: near_null.py score /home/nathan/Source/out-nullcone/val/free_s1_N640.jsonl /home/nathan/Source/out-nullcone/val/free_s2_N640.jsonl
+== score --mutate=shift /home/nathan/Source/out-nullcone/val/free_s1_N640.jsonl /home/nathan/Source/out-nullcone/val/free_s2_N640.jsonl
+s2:a:0 N 640 zeros 4 Delta ['2.9023', '2.9080'] FAILED
+CHECK FAILED
+exit 1: near_null.py score --mutate=shift /home/nathan/Source/out-nullcone/val/free_s1_N640.jsonl /home/nathan/Source/out-nullcone/val/free_s2_N640.jsonl
