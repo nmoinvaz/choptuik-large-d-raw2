@@ -20,3 +20,5 @@ Commands, from the code repository's root, with BG the folder `in/bg`:
     python solver/newmath/ring_waves.py stored BG
     python solver/newmath/ring_waves.py scan BG --csv=OUT.csv --Ds=3.2 --ls=2,3,4,6,8,12,16,24,32,48,64
     python solver/newmath/ring_waves.py score solver/newmath/ring_waves_rates.csv solver/newmath/light_rays_rings.csv BG
+
+`review/`: the checks of the review (29 December 2026): `own_field.py`, the field of the solution itself through the matrix method; `o2_*` and `own_*`, the same through the time domain (`ring_waves.py own`); `s2_*`, D 3.5 on two more grids; `s38_*`, `s40_*`, the matrix method failing at D 3.8 and 4.
