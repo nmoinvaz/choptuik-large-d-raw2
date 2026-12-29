@@ -1,6 +1,6 @@
 # I1326-lowd28: records and logs of the log-radius solves of solutions 4 to 11 at low D
 
-Machine: mm5, dh170, dh370, macm3, win2, surface-laptop-4 (one folder each)
+Machine: mm5, dh170, dh370, dh610, macm3, win2, surface-laptop-4 (one folder each)
 Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1326
 
 - `*_points.jsonl`: one record per finished point, with its steps and start test.
