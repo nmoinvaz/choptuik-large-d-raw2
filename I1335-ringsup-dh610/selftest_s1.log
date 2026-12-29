@@ -1,0 +1,10 @@
+PASS lowDhm_D3.3000_M160_o96_nq160.npz: D 3.3: 2 rings against 2 stored (lift1231_D3.3000_M192_nq400); turns 1.1660 / 1.1659, 1.2841 / 1.2841; trace -1.668 / -1.669, +18.739 / +18.743; slope miss 8.9e-05
+PASS lowDhm_x0.000625-0.9_D3.2000_M192_o96_nq160.npz: D 3.2: 2 rings against 2 stored (lift1231_D3.2000_M256_nq400); turns 1.3174 / 1.3173, 1.6800 / 1.6799; trace -0.223 / -0.228, +34.885 / +34.857; slope miss 1.2e-05
+PASS lowDmac15_D3.5000_M160_o96_nq160.npz: D 3.5: 0 rings against 0 stored (lift1231_D3.5000_M192_nq240); turns ; trace ; slope miss 5.0e-06
+all checks passed
+exit 0
+FAIL lowDhm_D3.3000_M160_o96_nq160.npz: D 3.3: 2 rings against 2 stored (lift1231_D3.3000_M192_nq400); turns 1.1787 / 1.1659, 1.3005 / 1.2841; trace -1.691 / -1.669, +18.676 / +18.743; slope miss 4.7e+01
+FAIL lowDhm_x0.000625-0.9_D3.2000_M192_o96_nq160.npz: D 3.2: 1 rings against 2 stored (lift1231_D3.2000_M256_nq400); turns 1.3321 / 1.3173; trace -0.237 / -0.228; slope miss 6.3e+00
+FAIL lowDmac15_D3.5000_M160_o96_nq160.npz: D 3.5: 0 rings against 0 stored (lift1231_D3.5000_M192_nq240); turns ; trace ; slope miss 1.5e+01
+FAILED: lowDhm_D3.3000_M160_o96_nq160.npz, lowDhm_x0.000625-0.9_D3.2000_M192_o96_nq160.npz, lowDmac15_D3.5000_M160_o96_nq160.npz
+exit 1
