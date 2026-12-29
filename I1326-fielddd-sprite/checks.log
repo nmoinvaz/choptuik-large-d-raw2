@@ -1,0 +1,4 @@
+check  exit 0 : PASS check
+check --mutate=term exit 1 : FAIL check (mutation term)
+check --mutate=q exit 1 : FAIL check (mutation q)
+check --mutate=f64 exit 1 : FAIL check (mutation f64)

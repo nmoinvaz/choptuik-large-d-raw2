@@ -1,0 +1,16 @@
+== J 59 threads 4 keep 1 01:32 load 8.10 8.42 6.73
+order 3000 (J 59, n 50), threads 4: state 0 s, rows 0.02 s a block row (about 1 s in all, half-size rows on average), factorization 2.9 s wall, 2.9 s cpu, logdet 30384.011239, peak memory 0.24 GB, keep=1
+== J 59 threads 4 keep 0 01:33 load 7.61 8.31 6.70
+order 3000 (J 59, n 50), threads 4: state 0 s, rows 0.02 s a block row (about 1 s in all, half-size rows on average), factorization 2.9 s wall, 2.8 s cpu, logdet 30384.011239, peak memory 0.13 GB, keep=0
+== J 119 threads 4 keep 1 01:33 load 7.16 8.21 6.68
+order 6000 (J 119, n 50), threads 4: state 1 s, rows 0.05 s a block row (about 3 s in all, half-size rows on average), factorization 11.9 s wall, 11.6 s cpu, logdet 63478.054602, peak memory 0.68 GB, keep=1
+== J 119 threads 4 keep 0 01:33 load 6.51 8.04 6.64
+order 6000 (J 119, n 50), threads 4: state 0 s, rows 0.05 s a block row (about 3 s in all, half-size rows on average), factorization 10.4 s wall, 10.1 s cpu, logdet 63478.054602, peak memory 0.19 GB, keep=0
+== J 179 threads 4 keep 1 01:33 load 5.51 7.74 6.56
+order 9000 (J 179, n 50), threads 4: state 1 s, rows 0.06 s a block row (about 6 s in all, half-size rows on average), factorization 29.2 s wall, 28.6 s cpu, logdet 98596.520605, peak memory 1.39 GB, keep=1
+== J 179 threads 4 keep 0 01:34 load 4.23 7.22 6.43
+order 9000 (J 179, n 50), threads 4: state 0 s, rows 0.06 s a block row (about 6 s in all, half-size rows on average), factorization 26.5 s wall, 26.0 s cpu, logdet 98596.520605, peak memory 0.24 GB, keep=0
+== J 179 threads 8 keep 0 01:34 load 3.47 6.80 6.31
+order 9000 (J 179, n 50), threads 8: state 0 s, rows 0.06 s a block row (about 6 s in all, half-size rows on average), factorization 26.0 s wall, 25.6 s cpu, logdet 98596.520605, peak memory 0.24 GB, keep=0
+== J 179 threads 8 keep 1 01:34 load 3.06 6.39 6.18
+order 9000 (J 179, n 50), threads 8: state 0 s, rows 0.06 s a block row (about 5 s in all, half-size rows on average), factorization 27.6 s wall, 27.0 s cpu, logdet 98596.520605, peak memory 1.39 GB, keep=1

@@ -1,0 +1,55 @@
+state ~/outfielddd/states/n11.txt (bfc8e5f1b7d80663), block (120, 43), order 10648, omega 6.459085965696718
+  near L 6.877 +2.444i, 78 s: 6.856536 +2.433844i
+  near L 6.350 +3.516i, 71 s: 6.330383 +3.506024i
+  near L 5.822 +4.579i, 68 s: 5.801957 +4.569117i
+  near L 5.291 +5.634i, 82 s: 5.271210 +5.623797i
+  near L 4.758 +6.257i, 100 s: 4.738087 +6.247314i, 4.738087 +6.670858i
+  near L 4.223 +5.216i, 107 s: 4.202913 +5.206444i
+  near L 3.687 +4.180i, 81 s: 3.666873 +4.170306i
+  near L 3.152 +3.147i, 79 s: 3.132350 +3.136873i
+  near L 2.624 +2.116i, 87 s: 2.603990 +2.106181i
+  near L 2.070 +1.077i, 89 s: 2.050137 +1.067052i
+  near L 2.020 +0.010i, 68 s: 2.000000 +0.000000i
+  near L 2.020 +6.449i, 342 s: 2.000000 +6.459086i; 4 values dropped
+  near L 1.020 +0.010i, 64 s: 1.000000 +0.000000i
+  near L 1.020 +6.449i, 116 s: 1.000006 +6.459086i; 1 values dropped
+  near L 0.020 +0.010i, 61 s: -0.000001 -0.000000i
+  near L 0.020 +6.449i, 302 s: -0.056479 +6.459086i, -0.316546 +6.459086i; 3 values dropped
+  near L 0.020 +6.469i, 36 s: 
+  near L 0.000 +6.459i, 102 s: ; 1 values dropped
+33 roots near the rates of ~/outfielddd/spec/s11n_start.csv
+31 with Re > -2.1 and |Im| <= 1.08 omega; 0 near the top side
+  lam +4.856536344919 +2.433843603119i  L +6.856536344919  step 2.3e-30  scalings 0.0e+00  from start 0.0e+00
+  lam +4.856536344919 -2.433843603119i  L +6.856536344919  step 3.9e-30  scalings 0.0e+00  from start 0.0e+00
+  lam +4.330382514073 +3.506024184670i  L +6.330382514073  step 6.7e-29  scalings 0.0e+00  from start 0.0e+00
+  lam +4.330382514073 -3.506024184670i  L +6.330382514073  step 5.7e-29  scalings 0.0e+00  from start 0.0e+00
+  lam +3.801957085869 +4.569116621251i  L +5.801957085869  step 2.3e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +3.801957085869 -4.569116621251i  L +5.801957085869  step 1.6e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +3.271209874355 +5.623796720560i  L +5.271209874355  step 1.0e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +3.271209874355 -5.623796720560i  L +5.271209874355  step 2.4e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +2.738086720630 +6.670857517033i  L +4.738086720630  step 9.8e-27  scalings 0.0e+00  from start 0.0e+00
+  lam +2.738086720630 -6.670857517033i  L +4.738086720630  step 5.7e-27  scalings 0.0e+00  from start 0.0e+00
+  lam +2.738086720011 +6.247314417337i  L +4.738086720011  step 7.1e-27  scalings 0.0e+00  from start 0.0e+00
+  lam +2.738086720011 -6.247314417337i  L +4.738086720011  step 7.4e-27  scalings 0.0e+00  from start 0.0e+00
+  lam +2.202913145787 +5.206443753394i  L +4.202913145787  step 3.3e-26  scalings 0.0e+00  from start 0.0e+00
+  lam +2.202913145787 -5.206443753394i  L +4.202913145787  step 2.4e-26  scalings 0.0e+00  from start 0.0e+00
+  lam +1.666872672780 +4.170305703117i  L +3.666872672780  step 4.8e-26  scalings 0.0e+00  from start 0.0e+00
+  lam +1.666872672780 -4.170305703117i  L +3.666872672780  step 4.4e-26  scalings 0.0e+00  from start 0.0e+00
+  lam +1.132349701327 +3.136873148718i  L +3.132349701327  step 2.6e-25  scalings 0.0e+00  from start 0.0e+00
+  lam +1.132349701327 -3.136873148718i  L +3.132349701327  step 4.4e-25  scalings 0.0e+00  from start 0.0e+00
+  lam +0.603990346765 +2.106180502395i  L +2.603990346765  step 1.9e-24  scalings 0.0e+00  from start 0.0e+00
+  lam +0.603990346765 -2.106180502395i  L +2.603990346765  step 1.8e-24  scalings 0.0e+00  from start 0.0e+00
+  lam +0.050137112373 +1.067051964599i  L +2.050137112373  step 3.9e-24  scalings 0.0e+00  from start 0.0e+00
+  lam +0.050137112373 -1.067051964599i  L +2.050137112373  step 3.5e-24  scalings 0.0e+00  from start 0.0e+00
+  lam -0.000000000000 +6.459085965697i  L +2.000000000000  step 1.0e-28  scalings 4.4e-39  from start 2.2e-33
+  lam -0.000000000000 -6.459085965697i  L +2.000000000000  step 1.0e-28  scalings 4.1e-40  from start 2.2e-33
+  lam -0.000000002005 -0.000000000000i  L +1.999999997995  step 2.5e-24  scalings 2.9e-24  from start 2.8e-24
+  lam -0.999993941213 +6.459085965651i  L +1.000006058787  step 9.8e-25  scalings 0.0e+00  from start 0.0e+00
+  lam -0.999993941213 -6.459085965651i  L +1.000006058787  step 1.6e-24  scalings 0.0e+00  from start 0.0e+00
+  lam -0.999999805700 -0.000000000000i  L +1.000000194300  step 2.5e-22  scalings 2.0e-22  from start 2.5e-22
+  lam -2.000000804957 -0.000000000000i  L -0.000000804957  step 7.8e-22  scalings 2.9e-22  from start 2.6e-23
+  lam -2.056479436076 +6.459085894003i  L -0.056479436076  step 4.9e-21  scalings 0.0e+00  from start 0.0e+00
+  lam -2.056479436076 -6.459085894003i  L -0.056479436076  step 1.6e-21  scalings 0.0e+00  from start 0.0e+00
+largest way from a start 2.5e-22, largest last step 4.9e-21; 0 left the window
+rates 0, 1, 2 missed by at most 8.0e-07, the copies at Im +-omega by 5.6e-02; 0 found twice; total 2717 s
+PASS spectrum_J120_M43

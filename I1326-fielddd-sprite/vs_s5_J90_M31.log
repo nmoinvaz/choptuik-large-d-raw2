@@ -1,0 +1,16 @@
+  L +3.814530930 +4.390660020i  table (J 90, M 31) against ours: 2.9e-10; table's own change 7.4e-12  ok
+  L +3.814530930 -4.390660020i  table (J 90, M 31) against ours: 2.9e-10; table's own change 7.4e-12  ok
+  L +3.253125037 +3.285373686i  table (J 90, M 31) against ours: 1.4e-10; table's own change 8.9e-11  ok
+  L +3.253125037 -3.285373686i  table (J 90, M 31) against ours: 1.4e-10; table's own change 8.9e-11  ok
+  L +2.692782914 +2.192350898i  table (J 90, M 31) against ours: 1.5e-10; table's own change 5.1e-10  ok
+  L +2.692782914 -2.192350898i  table (J 90, M 31) against ours: 1.5e-10; table's own change 5.1e-10  ok
+  L +2.118373871 -1.109976043i  table (J 90, M 31) against ours: 3.8e-10; table's own change 2.0e-09  ok
+  L +2.118373871 +1.109976043i  table (J 90, M 31) against ours: 3.8e-10; table's own change 2.0e-09  ok
+  L +2.000000000 +0.000000000i  table (J 90, M 31) against ours: 4.7e-11; table's own change 5.3e-10  ok
+  L +1.000000000 +0.000000000i  table (J 90, M 31) against ours: 1.7e-10; table's own change 2.8e-08  ok
+  L -0.000000019 +0.000000000i  table (J 90, M 31) against ours: 5.0e-10; table's own change 1.8e-08  ok
+  L +2.000000000 +5.115715843i  test_only: 4.5e-10 from our nearest root, which is at L +2.000000000 +5.115715843i
+  L +1.000000000 +5.115715843i  test_only: 2.8e-10 from our nearest root, which is at L +1.000000000 +5.115715843i
+  L -0.000000016 -5.115715839i  test_only: 8.4e-10 from our nearest root, which is at L -0.000000015 -5.115715839i
+solution 5: 11 spherical rows of the table, our block (J 90, M 31); the largest difference is 0.27 of its allowance (times 10 the change + 1e-09)
+PASS vs_table

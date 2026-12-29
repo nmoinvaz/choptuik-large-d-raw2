@@ -1,0 +1,28 @@
+  L +6.856536345 -2.433843603i  table (J 140, M 51) against ours: 1.4e-10; table's own change 7.0e-14  ok
+  L +6.856536345 +2.433843603i  table (J 140, M 51) against ours: 1.4e-10; table's own change 8.1e-14  ok
+  L +6.330382514 +3.506024185i  table (J 140, M 51) against ours: 3.4e-10; table's own change 8.5e-13  ok
+  L +6.330382514 -3.506024185i  table (J 140, M 51) against ours: 3.4e-10; table's own change 3.2e-13  ok
+  L +5.801957086 -4.569116621i  table (J 140, M 51) against ours: 2.8e-10; table's own change 8.8e-13  ok
+  L +5.801957086 +4.569116621i  table (J 140, M 51) against ours: 2.8e-10; table's own change 7.5e-12  ok
+  L +5.271209874 -5.623796721i  table (J 140, M 51) against ours: 5.7e-10; table's own change 1.1e-11  ok
+  L +5.271209874 +5.623796721i  table (J 140, M 51) against ours: 5.7e-10; table's own change 1.6e-11  ok
+  L +4.738086720 -6.247314417i  table (J 140, M 51) against ours: 3.4e-10; table's own change 6.5e-11  ok
+  L +4.738086720 +6.247314417i  table (J 140, M 51) against ours: 3.4e-10; table's own change 1.0e-10  ok
+  L +4.202913145 -5.206443754i  table (J 140, M 51) against ours: 9.9e-10; table's own change 2.1e-10  ok
+  L +4.202913144 +5.206443754i  table (J 140, M 51) against ours: 1.9e-09; table's own change 9.0e-10  ok
+  L +3.666872675 -4.170305708i  table (J 140, M 51) against ours: 5.4e-09; table's own change 3.3e-09  ok
+  L +3.666872675 +4.170305706i  table (J 140, M 51) against ours: 3.6e-09; table's own change 2.0e-09  ok
+  L +3.132349707 -3.136873145i  table (J 140, M 51) against ours: 6.8e-09; table's own change 5.5e-09  ok
+  L +3.132349706 +3.136873145i  table (J 140, M 51) against ours: 6.0e-09; table's own change 4.4e-09  ok
+  L +2.603990352 +2.106180511i  table (J 140, M 51) against ours: 1.0e-08; table's own change 3.6e-08  ok
+  L +2.603990338 -2.106180476i  table (J 140, M 51) against ours: 2.8e-08; table's own change 2.2e-08  ok
+  L +2.050137091 -1.067051897i  table (J 140, M 51) against ours: 7.1e-08; table's own change 5.1e-08  ok
+  L +2.050137043 +1.067051983i  table (J 140, M 51) against ours: 7.2e-08; table's own change 1.0e-07  ok
+  L +1.999999943 -0.000000056i  table (J 140, M 51) against ours: 7.8e-08; table's own change 8.9e-08  ok
+  L +0.999998273 -0.000002184i  table (J 140, M 51) against ours: 2.9e-06; table's own change 4.5e-06  ok
+  L -0.000002125 +0.000015133i  table (J 140, M 51) against ours: 1.5e-05; table's own change 1.1e-05  ok
+  L +2.000000000 +6.459085966i  test_only: 3.0e-10 from our nearest root, which is at L +2.000000000 +6.459085966i
+  L +0.999999992 +6.459085959i  test_only: 6.1e-06 from our nearest root, which is at L +1.000006059 +6.459085966i
+  L +0.000055102 -6.459092471i  test_only: 5.7e-02 from our nearest root, which is at L -0.056479436 -6.459085894i
+solution 11: 23 spherical rows of the table, our block (J 120, M 43); the largest difference is 0.51 of its allowance (times 10 the change + 1e-09)
+PASS vs_table

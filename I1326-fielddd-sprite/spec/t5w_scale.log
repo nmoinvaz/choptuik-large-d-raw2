@@ -1,0 +1,12 @@
+walk along Re -2.1 and 5.26728e+06, |Im| <= 5.371502, scalings 0.7 and 0.85, 24 pieces a side, 2 processes; 0 points read
+    point 1: z = 5.26728e+06+1.34288i, 1.84 s a point, 4 s in all
+    point 101: z = -2.1+0.559531i, 3.62 s a point, 111 s in all
+    point 201: z = 0.200087+5.3715i, 1.91 s a point, 225 s in all
+    point 301: z = -2.1+0.475602i, 1.94 s a point, 320 s in all
+    point 401: z = 73.053+5.3715i, 2.48 s a point, 473 s in all
+segment right: 4 steps, argument +0.000000, largest step 0.000, scalings differ by at most 2.2e+00
+segment top  : 83 steps, argument +0.489597, largest step 0.653, scalings differ by at most 3.1e+00
+segment left : 114 steps, argument +62.342256, largest step 0.699, scalings differ by at most 1.6e-01
+winding 20.000000: not a count (the list holds 20)
+total 477 s
+FAIL walk_J50_M25_p24_scale (mutation scale)

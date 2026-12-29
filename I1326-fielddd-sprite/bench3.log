@@ -1,0 +1,9 @@
+== J 59 01:46 load 25.41 25.97 17.05
+order 3000 (J 59, n 50), threads 4: state 0 s, rows 0.02 s a block row (about 1 s in all, half-size rows on average), factorization 2.9 s wall, 2.9 s cpu, logdet 30384.011239, peak memory 0.24 GB, keep=1
+order 3000: around (8 roots, one factorization and the Arnoldi solves) 14 s wall, 46 s cpu; Newton from its nearest root 7 s (step 1.4e-31, stats {'factorizations': 2, 'kind': 'dd', 'switched': 0, 'residual': 4.742848337127292e-23, 'steps': 2, 'last_step': np.float64(1.4085857152836352e-31), 'sizes': [np.float64(1.242867925413249e-16), np.float64(1.4085857152836352e-31)]}); peak memory 0.68 GB
+== J 119 01:47 load 17.43 24.01 16.68
+order 6000 (J 119, n 50), threads 4: state 0 s, rows 0.05 s a block row (about 3 s in all, half-size rows on average), factorization 13.5 s wall, 13.3 s cpu, logdet 63478.054602, peak memory 0.68 GB, keep=1
+order 6000: around (8 roots, one factorization and the Arnoldi solves) 53 s wall, 84 s cpu; Newton from its nearest root 57 s (step 5.0e-28, stats {'factorizations': 4, 'kind': 'dd', 'switched': 0, 'residual': 9.400063076515495e-12, 'steps': 5, 'last_step': np.float64(4.9696410603789265e-28), 'sizes': [np.float64(1.003934698285258e-13), np.float64(1.2254830008585794e-12), np.float64(1.132691157548
+== J 179 01:49 load 3.62 16.63 14.87
+order 9000 (J 179, n 50), threads 4: state 0 s, rows 0.06 s a block row (about 6 s in all, half-size rows on average), factorization 28.1 s wall, 27.6 s cpu, logdet 98596.520605, peak memory 1.39 GB, keep=1
+order 9000: around (8 roots, one factorization and the Arnoldi solves) 120 s wall, 152 s cpu; Newton from its nearest root 167 s (step 1.0e-01, stats {'factorizations': 5, 'kind': 'dd', 'switched': 0, 'residual': 34.392119426013195, 'steps': 6, 'last_step': np.float64(0.10000000000000002), 'sizes': [np.float64(0.002072603392895369), np.float64(6.259854038591087e-13), np.float64(4.3464841862585655e

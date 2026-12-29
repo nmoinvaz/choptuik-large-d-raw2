@@ -1,0 +1,12 @@
+walk along Re -2.1 and 5.26728e+06, |Im| <= 5.371502, scalings 0.7 and 0.85, 24 pieces a side, 1 processes; 0 points read
+    point 1: z = 5.26728e+06+0i, 0.71 s a point, 1 s in all
+    point 101: z = -2.1+0.559531i, 1.01 s a point, 85 s in all
+    point 201: z = 0.200087+5.3715i, 0.89 s a point, 182 s in all
+    point 301: z = -2.1+0.475602i, 0.80 s a point, 275 s in all
+    point 401: z = 68.6805+5.3715i, 1.09 s a point, 362 s in all
+segment right: 4 steps, argument +0.000000, largest step 0.000, scalings differ by at most 0.0e+00
+segment top  : 83 steps, argument +0.489597, largest step 0.653, scalings differ by at most 1.9e-11
+segment left : 114 steps, argument +62.342256, largest step 0.699, scalings differ by at most 1.5e-11
+winding 20.000000: 20 eigenvalues in the rectangle, the list holds 20
+total 363 s
+PASS walk_J50_M25_p24

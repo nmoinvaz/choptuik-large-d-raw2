@@ -1,0 +1,25 @@
+series of c to power 80, harmonics +-98, at 253 bits in 15 s
+c and d as 30 x 30 blocks in 21 s
+rounded to double-double in 1 s; largest ball radius 3.7e-47, largest |c| 1, largest |d| 1
+state ~/outfielddd/states/n5.txt (c4ee8650b203767c), block (80, 29), order 4860, omega 5.115715842550937
+dense eigenvalues in 415 s
+17 with Re > -2.1 and |Im| <= 1.05 omega; 0 near the top side
+  lam +1.814530929759 +4.390660019847i  L +3.814530929759  step 1.4e-30  scalings 0.0e+00  from start 3.7e-13
+  lam +1.814530929759 -4.390660019847i  L +3.814530929759  step 5.9e-31  scalings 0.0e+00  from start 2.0e-12
+  lam +1.253125037058 +3.285373685974i  L +3.253125037058  step 2.4e-30  scalings 0.0e+00  from start 4.5e-12
+  lam +1.253125037058 -3.285373685974i  L +3.253125037058  step 7.5e-30  scalings 0.0e+00  from start 1.5e-11
+  lam +0.692782913920 -2.192350898360i  L +2.692782913920  step 4.3e-29  scalings 0.0e+00  from start 9.0e-11
+  lam +0.692782913920 +2.192350898360i  L +2.692782913920  step 3.3e-29  scalings 0.0e+00  from start 3.9e-11
+  lam +0.118373873002 -1.109976043905i  L +2.118373873002  step 2.9e-28  scalings 0.0e+00  from start 5.1e-10
+  lam +0.118373873002 +1.109976043905i  L +2.118373873002  step 1.1e-28  scalings 0.0e+00  from start 2.6e-10
+  lam +0.000000000572 +0.000000000000i  L +2.000000000572  step 9.1e-29  scalings 3.1e-29  from start 1.1e-10
+  lam +0.000000000000 +5.115715842551i  L +2.000000000000  step 3.4e-37  scalings 1.0e-43  from start 4.8e-51
+  lam -0.000000000000 -5.115715842551i  L +2.000000000000  step 4.0e-36  scalings 7.7e-43  from start 8.9e-50
+  lam -0.999999972254 +0.000000000000i  L +1.000000027746  step 4.5e-27  scalings 3.0e-27  from start 7.4e-09
+  lam -0.999999998853 -5.115715841227i  L +1.000000001147  step 9.2e-29  scalings 0.0e+00  from start 2.6e-10
+  lam -0.999999998853 +5.115715841227i  L +1.000000001147  step 5.7e-29  scalings 0.0e+00  from start 3.7e-11
+  lam -2.000000036715 +0.000000000000i  L -0.000000036715  step 2.0e-26  scalings 4.1e-26  from start 1.9e-07
+  lam -2.000065122059 -5.115715793607i  L -0.000065122059  step 8.8e-27  scalings 0.0e+00  from start 1.9e-07
+  lam -2.000065122059 +5.115715793607i  L -0.000065122059  step 7.2e-26  scalings 0.0e+00  from start 1.9e-07
+rates 0, 1, 2 missed by at most 3.7e-08, the copies at Im +-omega by 6.5e-05; 0 found twice; total 1041 s
+PASS spectrum_J80_M29

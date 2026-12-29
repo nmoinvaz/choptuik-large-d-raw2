@@ -1,0 +1,12 @@
+series of c to power 8, harmonics +-98, at 192 bits in 0 s
+c and d as 8 x 8 blocks in 0 s
+rounded to double-double in 0 s; largest ball radius 1.3e-55, largest |c| 1, largest |d| 1
+tj 0.7, z (-2.1+0.5j): entries 2.7e-01 of the largest, det M / det(z - L) - 1 = 1.0e+00
+tj 0.7, z (0.3+4j): entries 2.4e-01 of the largest, det M / det(z - L) - 1 = 1.0e+00
+tj 0.7, z (2+1j): entries 2.5e-01 of the largest, det M / det(z - L) - 1 = 1.0e+00
+tj 1.0, z (-2.1+0.5j): entries 3.9e-01 of the largest, det M / det(z - L) - 1 = 1.0e+00
+tj 1.0, z (0.3+4j): entries 3.4e-01 of the largest, det M / det(z - L) - 1 = 1.0e+00
+tj 1.0, z (2+1j): entries 3.5e-01 of the largest, det M / det(z - L) - 1 = 1.0e+00
+largest dd root 0.871852948426109-1.735031820376697j against float64's 0.514863621911450-1.876106837232745j: 3.8e-01
+over the limits: entries 3.9e+26, determinant 1.0e+09, root 3.8e+08
+FAIL check (mutation q)

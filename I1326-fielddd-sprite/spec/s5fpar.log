@@ -1,0 +1,33 @@
+state ~/outfielddd/states/n5.txt (c4ee8650b203767c), block (90, 31), order 5824, omega 5.115715842550937
+  near L 3.835 +4.401i, 78 s: 3.814531 +4.390660i
+  near L 3.273 +3.295i, 77 s: 3.253125 +3.285374i
+  near L 2.713 +2.202i, 98 s: 2.692783 +2.192351i
+  near L 2.138 +1.120i, 65 s: 2.118374 +1.109976i
+  near L 2.020 +0.010i, 69 s: 2.000000 +0.000000i
+  near L 2.020 +5.106i, 67 s: 2.000000 +5.115716i
+  near L 1.020 +0.010i, 75 s: 1.000000 +0.000000i
+  near L 1.020 +5.106i, 69 s: 1.000000 +5.115716i
+  near L 0.020 +5.106i, 63 s: -0.000000 +5.115716i
+  near L 0.020 +0.010i, 40 s: -0.000000 +0.000000i
+17 roots near the rates of ~/outfielddd/spec/s5_start.csv
+17 with Re > -2.1 and |Im| <= 1.05 omega; 0 near the top side
+  lam +1.814530929755 +4.390660019853i  L +3.814530929755  step 2.9e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +1.814530929755 -4.390660019853i  L +3.814530929755  step 6.7e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +1.253125037141 +3.285373686006i  L +3.253125037141  step 2.1e-29  scalings 0.0e+00  from start 0.0e+00
+  lam +1.253125037141 -3.285373686006i  L +3.253125037141  step 1.6e-29  scalings 0.0e+00  from start 0.0e+00
+  lam +0.692782914064 +2.192350897869i  L +2.692782914064  step 2.3e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +0.692782914064 -2.192350897869i  L +2.692782914064  step 1.6e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +0.118373871118 +1.109976043366i  L +2.118373871118  step 4.6e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +0.118373871118 -1.109976043366i  L +2.118373871118  step 1.1e-28  scalings 0.0e+00  from start 0.0e+00
+  lam +0.000000000047 -0.000000000000i  L +2.000000000047  step 2.4e-28  scalings 3.0e-28  from start 8.7e-29
+  lam +0.000000000000 +5.115715842551i  L +2.000000000000  step 6.1e-32  scalings 2.4e-32  from start 1.2e-32
+  lam +0.000000000000 -5.115715842551i  L +2.000000000000  step 2.7e-32  scalings 1.2e-32  from start 1.2e-32
+  lam -0.999999999831 +0.000000000000i  L +1.000000000169  step 1.9e-27  scalings 2.2e-27  from start 1.4e-27
+  lam -1.000000000059 +5.115715842727i  L +0.999999999941  step 2.9e-28  scalings 0.0e+00  from start 0.0e+00
+  lam -1.000000000059 -5.115715842727i  L +0.999999999941  step 1.1e-28  scalings 0.0e+00  from start 0.0e+00
+  lam -2.000000015195 +5.115715838771i  L -0.000000015195  step 1.3e-25  scalings 0.0e+00  from start 0.0e+00
+  lam -2.000000015195 -5.115715838771i  L -0.000000015195  step 4.5e-25  scalings 0.0e+00  from start 0.0e+00
+  lam -2.000000018502 +0.000000000000i  L -0.000000018502  step 4.4e-26  scalings 2.0e-26  from start 4.7e-26
+largest way from a start 4.7e-26, largest last step 4.5e-25; 0 left the window
+rates 0, 1, 2 missed by at most 1.9e-08, the copies at Im +-omega by 1.6e-08; 0 found twice; total 692 s
+PASS spectrum_J90_M31_f64 (mutation f64)
