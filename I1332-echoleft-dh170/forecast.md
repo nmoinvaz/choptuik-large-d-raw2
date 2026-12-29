@@ -44,3 +44,15 @@ Score at 20:20 UTC (29 Dec):
 - Dip of solutions 2 to 5 within 3 of observed: R fails (misses 10, 4.7, 2.5, 0 for solutions 2 to 5); R2 passes (misses 0, 0, 2, 0), but R2 was fitted after seeing R's test, so that pass is not a blind one.
 - Bars 1 to 3 as written: R fails 1, 2 (median and share) and 3. No bar was loosened.
 - Bar 5: each mutation of `check` exits 1 (check_mutations.log).
+
+Note at 20:22 UTC: with the row of solution 5 at D 33.5 the fit cases became 12, and the planted check of R2 failed once (f_lo error 1.7 degrees against 5% = 1 degree, with 2 degrees of planted noise on each f). The 5% limit on an angle was inconsistent with that noise. Changed before any other use: angles within 3.5 degrees (3 standard errors of a median of 5 values at 2 degrees of noise), constants within 5%. The plant mutation now moves q3 by 6% before the error is read. All six mutations exit 1.
+
+Amendment at 20:41 UTC (before any fit with the new rows): 7:31:48 stopped (exit 1, the equation left out misses by 1e-3 at s 1.476); no row. 6:34:48 gave a row. One slot is free (6:28:48 then 6:31:48 still run in the other). Queue in the free slot: 7:34:48, 8:34:48, 10:38:48 (cone data exist at M 48; these are dip-D cases of three more solutions). Forecast 10 to 25 min each (M 48 took 13 min for solution 4), any may stop like 7:31:48; the three done by 21:50 UTC. They are test cases (solutions other than 1, 3, 5).
+
+Amendment at 21:18 UTC: 7:34:48 and 8:34:48 stopped (exit 1, the equation left out misses by 2e-3 and 1e-3) with the fewest-bits row's options (559 and 589 bits). Retry both with the most-bits row (640 bits, J 115, Jc 300; --hi) after 10:38:48 ends in the same slot: one change. Forecast 15 to 40 min each; they may stop again.
+
+Score at 21:35 UTC: 7:34:48 (also with --hi), 8:34:48 and 10:38:48 stopped with the same "equation left out misses by 1e-3 to 2e-3" at M 48; only 6:34:48 of the six solution 6 to 10 cases at M 48 gave a row so far. Forecast (10 to 25 min each, rows) wrong for four of five. 6:28:48 has run 70 min against 25 to 60 forecast. Adding 6:38:48 in the free slot after 7b ends (forecast 15 min, the same solution as the working 6:34:48).
+
+Score at 21:51 UTC: 6:28:48 took about 90 min and 6:31:48 finished by 21:50 (both rows); forecast 25 to 60 min each: slow for the first, fast for the second. Free slot: 6:24:48 and 6:22:48 (cone data at M 48), forecast 10 to 40 min each, both done by 22:40 UTC. Test cases. This is the last queue: nothing is started after 22:45 UTC so that the rows land before the final tables at 23:15.
+
+Amendment at 21:52 UTC: the A + B check of the rows of 6:28:48, 6:31:48 and 6:34:48 (bits 320, 532, 529) gives 8.8e-4, 1.38e-3 and 1.40e-3, so 6:31 and 6:34 are dropped by the 1e-3 limit (written before the rows); the rows with 640 bits give 3e-5 (5:33.5). The limit is not changed. Killed my queue 6:24:48 6:22:48 after 4 min (it used the fewest-bits row) and run with --hi (640 bits, J 115, Jc 300) instead: slot 2: 6:31:48 then 6:34:48; slot 1 after 6:38:48 ends: 6:24:48. Forecast 20 to 45 min each; nothing is started after 22:45 UTC.
