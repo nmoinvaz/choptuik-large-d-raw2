@@ -1,0 +1,15 @@
+  43 determining equations (coefficients of the monomials in the jets p1..p5, q1..q5)
+  [ok] d_s satisfies all determining equations
+  [ok] d_phi satisfies all determining equations
+  [ok] s d_s + c/2 d_c satisfies all determining equations
+  [FAIL] f(t) d_t - f'(t) c d_c satisfies all determining equations
+  [ok] the family f(t) d_t + (lambda s + gamma) d_s + beta d_phi + c (lambda/2 - f') d_c satisfies all of them
+  [ok] extra d_c is refuted by the determining equations
+  [ok] extra s d_t is refuted by the determining equations
+  [ok] extra phi d_phi is refuted by the determining equations
+  [ok] weight of d_s: 2
+  [ok] weight of d_phi: 0
+  [ok] weight of s d_s + c/2 d_c: 0
+  [ok] weight of t^m d_t - m t^(m-1) c d_c: 1 - m
+  [ok] S = (t d_t - c d_c) + 2 (s d_s + c/2 d_c)
+1 FAILED

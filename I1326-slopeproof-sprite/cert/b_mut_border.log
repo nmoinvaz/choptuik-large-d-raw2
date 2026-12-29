@@ -1,0 +1,19 @@
+block 2058, 3800 columns, 6500 rows; |Y| 10.420 |c| 1.3637 |cY| 10.257 |cZ| 64.372, errors 4e-15 7e-16 1e-14 7e-13; w 3.822135904958050
+[59 s] r' = 41/1280 = 0.032031; block 2058; Fields at rho 0.040039
+fields at r': |Y| 10.4198 |c| 1.3637 |W| 10.2569 |Z| 63.7392 |G| 64.3717; errors 3.9e-15 7.2e-16 9.9e-15 5.2e-13 6.7e-13; at rho 4.3e-15 1.1e-15 1.7e-14 7.3e-13 1.1e-12
+[60 s] h0 = Y_u - eta G: |h0| 321.6235, error 4.30e-12
+[64 s] rt: |rt| 425.8296, error 1.92e-10
+    errors: Y_u 2.2e-13 Z_u 3.7e-11 G_u 5.6e-11 h0 4.3e-12 r_E 4.0e-11 g 8.9e-13 r1 1.1e-10 inner 5.8e-10
+[69 s] qt: |qt| 80.6284, error 1.21e-10
+[75 s] svd of the block: smallest 6.7e-17, next 1.8e-06, then 1.6e-02; border of 2
+Traceback (most recent call last):
+  File "~/wslopeproof/solver/newmath/front_slope_cert.py", line 394, in <module>
+    main()
+    ~~~~^^
+  File "~/wslopeproof/solver/newmath/front_slope_cert.py", line 261, in main
+    Xh = np.linalg.inv(Bh)
+  File "~/venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py", line 659, in inv
+    ainv = _umath_linalg.inv(a, signature=signature)
+  File "~/venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py", line 144, in _raise_linalgerror_singular
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix

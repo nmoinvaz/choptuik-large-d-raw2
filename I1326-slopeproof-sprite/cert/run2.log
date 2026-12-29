@@ -1,0 +1,26 @@
+block 1710, 3712 columns, 6424 rows; |Y| 10.420 |c| 1.3637 |cY| 10.257 |cZ| 64.372, errors 4e-15 7e-16 1e-14 7e-13; w 3.822135904958050
+[56 s] r' = 41/1280 = 0.032031; block 1710; Fields at rho 0.040039
+fields at r': |Y| 10.4198 |c| 1.3637 |W| 10.2569 |Z| 63.7392 |G| 64.3717; errors 3.9e-15 9.4e-16 9.9e-15 5.2e-13 6.4e-13; at rho 4.3e-15 1.1e-15 1.7e-14 7.3e-13 1.1e-12
+[57 s] h0 = Y_u - eta G: |h0| 321.6235, error 4.18e-12
+[61 s] rt: |rt| 425.8296, error 1.92e-10
+[65 s] qt: |qt| 80.6284, error 1.19e-10
+[69 s] svd of the block: smallest 7.5e-17, next 1.8e-06, then 1.6e-02; border of 2
+[76 s] near 0.6221 high 0.5081 wide 0.4120; nu 6.4e-09, |X| columns max 1.027e+02, XA 3.199e+00, defect 1.23e-12
+columns of the inverse: max 1.027e+02
+[76 s] rt: border part [2.099473e-06+5.401326e-06j 2.861642e-06-1.973693e-06j], error 5.522e-05 (residual 2.08e-05, operator 1.26e-09, right side 1.97e-08; block residual 6.8e-13, outside 7.0e-06)
+[76 s] qt: border part [-9.392505e-07-2.416415e-06j  9.436728e-07-6.508571e-07j], error 1.832e-06 (residual 6.80e-07, operator 2.26e-10, right side 1.22e-08; block residual 1.0e-13, outside 8.2e-08)
+[76 s] e0: border part [-1.085560e-08+2.570464e-20j -3.596312e-19+2.173886e-19j], error 5.256e-08 (residual 1.99e-08, operator 3.92e-12, right side 0.00e+00; block residual 4.9e-16, outside 0.0e+00)
+[76 s] e1: border part [ 1.158948e-19+3.196577e-19j -1.240076e-22-8.670398e-23j], error 4.337e-08 (residual 1.64e-08, operator 3.92e-12, right side 0.00e+00; block residual 6.3e-16, outside 0.0e+00)
+S = [[-1.0856e-08+2.5705e-20j  1.1589e-19+3.1966e-19j]
+ [-3.5963e-19+2.1739e-19j -1.2401e-22-8.6704e-23j]], radii [5.26e-08 4.34e-08]
+singular values of S: [1.086e-08 1.513e-22]
+Traceback (most recent call last):
+  File "~/wslopeproof/solver/newmath/front_slope_cert.py", line 368, in <module>
+    main()
+    ~~~~^^
+  File "~/wslopeproof/solver/newmath/front_slope_cert.py", line 350, in main
+    t1 = ddiv(Dc(-Sc[0, 0], Sr[0]), Dc(Sc[1, 0], Sr[0]))
+  File "~/wslopeproof/solver/newmath/front_slope_cert.py", line 345, in ddiv
+    assert abs(y[0]) > y[1], "a denominator disc contains 0"
+           ^^^^^^^^^^^^^^^^
+AssertionError: a denominator disc contains 0

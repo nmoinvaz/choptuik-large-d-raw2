@@ -1,0 +1,18 @@
+block 2058, 3800 columns, 6500 rows; |Y| 10.420 |c| 1.3637 |cY| 10.257 |cZ| 64.372, errors 4e-15 7e-16 1e-14 7e-13; w 3.822135904958050
+[56 s] r' = 41/1280 = 0.032031; block 2058; Fields at rho 0.040039
+fields at r': |Y| 10.4198 |c| 1.3637 |W| 10.2569 |Z| 63.7392 |G| 64.3717; errors 3.9e-15 9.4e-16 9.9e-15 5.2e-13 6.4e-13; at rho 4.3e-15 1.1e-15 1.7e-14 7.3e-13 1.1e-12
+[57 s] h0 = Y_u - eta G: |h0| 321.6235, error 4.18e-12
+[61 s] rt: |rt| 425.8296, error 1.92e-10
+[66 s] qt: |qt| 80.6284, error 1.19e-10
+[72 s] svd of the block: smallest 6.7e-17, next 1.8e-06, then 1.6e-02; border of 2
+[80 s] near 0.7769 high 0.5907 wide 0.3335; nu 7.7e-09, |X| columns max 1.027e+02, XA 3.199e+00, defect 1.23e-12
+columns of the inverse: max 1.027e+02
+[80 s] rt: border part [ 3.890024e-06+4.295325e-06j -3.107783e-06-1.557608e-06j], error 2.265e-07 (residual 2.96e-08, operator 1.26e-09, right side 1.97e-08; block residual 5.6e-13, outside 4.0e-09)
+[80 s] qt: border part [-1.740297e-06-1.921619e-06j -1.024842e-06-5.136465e-07j], error 7.513e-08 (residual 4.36e-09, operator 2.26e-10, right side 1.22e-08; block residual 1.1e-13, outside 3.4e-11)
+[80 s] e0: border part [-1.085560e-08+2.138766e-19j  3.070882e-20+1.512667e-19j], error 2.769e-10 (residual 5.79e-11, operator 3.92e-12, right side 0.00e+00; block residual 2.9e-16, outside 0.0e+00)
+[80 s] e1: border part [2.274899e-19-1.249079e-19j 1.346088e-22+1.030772e-22j], error 3.011e-10 (residual 6.33e-11, operator 3.92e-12, right side 0.00e+00; block residual 4.9e-16, outside 0.0e+00)
+S = [[-1.0856e-08+2.1388e-19j  2.2749e-19-1.2491e-19j]
+ [ 3.0709e-20+1.5127e-19j  1.3461e-22+1.0308e-22j]], radii [2.77e-10 3.01e-10]
+singular values of S: [1.086e-08 1.695e-22]
+s = pi_0 / pi_1 = 2.83e-12+1.39e-11j +- 2.62e-02 (|S[0, 0]| 1.09e-08 +- 2.8e-10)
+a1 = +3.032452167583 -1.3e-13i  +- 8.226e-01  (|a1 - 3.032452167583| = 3.0e-13; theta 0.777, block 2058, border 2)

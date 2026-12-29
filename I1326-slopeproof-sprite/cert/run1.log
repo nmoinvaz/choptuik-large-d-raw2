@@ -1,0 +1,12 @@
+block 1710, 3712 columns, 6424 rows; |Y| 10.420 |c| 1.3637 |cY| 10.257 |cZ| 64.372, errors 4e-15 7e-16 1e-14 7e-13; w 3.822135904958050
+[56 s] r' = 41/1280 = 0.032031; block 1710; Fields at rho 0.040039
+fields at r': |Y| 10.4198 |c| 1.3637 |W| 10.2569 |Z| 63.7392 |G| 64.3717; errors 3.9e-15 9.4e-16 9.9e-15 5.2e-13 6.4e-13; at rho 4.3e-15 1.1e-15 1.7e-14 7.3e-13 1.1e-12
+[57 s] h0 = Y_u - eta G: |h0| 321.6235, error 4.18e-12
+[61 s] rt: |rt| 425.8296, error 1.92e-10
+[65 s] qt: |qt| 80.6284, error 1.19e-10
+[69 s] svd of the block: smallest 7.5e-17, next 1.8e-06
+[75 s] near 0.6221 high 0.5081 wide 0.4120; nu 6.9e-05, |X| columns max 4.784e+05, XA 1.276e+04, defect 1.23e-12
+a-row of the inverse: max 5.516e-03, 1-norm 1.252e-01; border column scale 1.38e+01
+[75 s] rt: a = +0.000002861642 -2.0e-06i, error 3.262e-04 (residual 2.22e-05, operator 9.32e-06, right side 9.18e-05; block residual 4.3e-12, outside 7.0e-06)
+[75 s] qt: a = +0.000000943673 -6.5e-07i, error 1.796e-04 (residual 6.95e-06, operator 4.19e-06, right side 5.67e-05; block residual 5.7e-13, outside 8.2e-08)
+the bound on a' is larger than a'; no enclosure of the quotient from this run

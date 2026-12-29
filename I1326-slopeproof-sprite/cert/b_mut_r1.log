@@ -1,0 +1,20 @@
+block 2058, 3800 columns, 6500 rows; |Y| 10.420 |c| 1.3637 |cY| 10.257 |cZ| 64.372, errors 4e-15 7e-16 1e-14 7e-13; w 3.822135904958050
+[59 s] r' = 41/1280 = 0.032031; block 2058; Fields at rho 0.040039
+fields at r': |Y| 10.4198 |c| 1.3637 |W| 10.2569 |Z| 63.7392 |G| 64.3717; errors 3.9e-15 7.2e-16 9.9e-15 5.2e-13 6.7e-13; at rho 4.3e-15 1.1e-15 1.7e-14 7.3e-13 1.1e-12
+[60 s] h0 = Y_u - eta G: |h0| 321.6235, error 4.30e-12
+[64 s] rt: |rt| 323.9962, error 1.55e-10
+    errors: Y_u 2.2e-13 Z_u 3.7e-11 G_u 5.6e-11 h0 4.3e-12 r_E 4.0e-11 g 8.9e-13 r1 3.8e-56 inner 4.7e-10
+[68 s] qt: |qt| 80.6284, error 1.21e-10
+[74 s] svd of the block: smallest 6.7e-17, next 1.8e-06, then 1.6e-02; border of 2
+[81 s] near 0.7769 high 0.5907 wide 0.3335; nu 7.7e-09, |X| columns max 1.027e+02, XA 3.199e+00, defect 1.23e-12
+columns of the inverse: max 1.027e+02
+[81 s] rt: border part [-3.409515e-06-3.764752e-06j -3.030097e-06-1.518672e-06j], error 1.688e-07 (residual 2.09e-08, operator 8.63e-10, right side 1.59e-08; block residual 2.8e-13, outside 1.9e-09)
+[81 s] qt: border part [-1.740297e-06-1.921619e-06j -1.024842e-06-5.136465e-07j], error 7.628e-08 (residual 4.36e-09, operator 2.26e-10, right side 1.24e-08; block residual 1.1e-13, outside 3.4e-11)
+[81 s] e0: border part [-1.085560e-08+2.138766e-19j  3.070882e-20+1.512667e-19j], error 2.769e-10 (residual 5.79e-11, operator 3.92e-12, right side 0.00e+00; block residual 2.9e-16, outside 0.0e+00)
+[81 s] e1: border part [2.274899e-19-1.249079e-19j 1.346088e-22+1.030772e-22j], error 3.011e-10 (residual 6.33e-11, operator 3.92e-12, right side 0.00e+00; block residual 4.9e-16, outside 0.0e+00)
+S = [[-1.0856e-08+2.1388e-19j  2.2749e-19-1.2491e-19j]
+ [ 3.0709e-20+1.5127e-19j  1.3461e-22+1.0308e-22j]], radii [2.77e-10 3.01e-10]
+singular values of S: [1.086e-08 1.695e-22]
+s = pi_0 / pi_1 = 2.83e-12+1.39e-11j +- 2.62e-02 (|S[0, 0]| 1.09e-08 +- 2.8e-10)
+a1 = +2.956649141093 -3.3e-15i  +- 7.382e-01  (|a1 - 3.032452167583| = 7.6e-02; theta 0.777, block 2058, border 2)
+the enclosure contains the fit value 3.032452167583; a1 > 0 certified
