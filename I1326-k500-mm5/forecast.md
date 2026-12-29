@@ -66,3 +66,14 @@ Time: 1300 s a step at 4 threads, so 3.6 h for M 105 and 3.2 h for J+20; less wi
 - Memory, scaled from 125's 8.41 GB by J and words: 12 GB at M 105, 14 GB at M 113.
 - Bars for the leap: step at it 2 at most 1e-5 of the step at it 1, and at it 3 at most 1e-2 of the step at it 2.
   (110 and 125 leaps: 3e-7 and 6e-10 at it 2, 3e-5 and 6e-6 at it 3.)
+
+## Solution 150 again, words 8,6 (written 2026-12-29 21:05 UTC, before the solve)
+
+- The run on 8,5 stopped in step 2: a part reached 4.4e89, and 5 integer words take 2^296 = 1.3e89.  6 take 2^360 = 2.3e108.
+- Step 2 ran about 9270 s against 2102 s for step 1, and was not finished.  No pause, sleep or thermal warning is on
+  record, and the other session's jobs ran on through it.  The elimination count prints only for a finished step, so the
+  cause is not known.  This run records CPU time (run/time150.txt).
+- Forecast: step 1 about 1.8e69 again, step 2 passes.  Same start guess, 8 threads, bin2/ladder sha256 012d2e121ec0...
+- Time: 0.65 h a step for the leap, 18 steps, 12 h; 0.75 h a step at M 113, 11 steps, 8 h.  A step over 2 h is looked
+  into at the end (time150.txt); a projected total over 48 h stops.
+- Memory: 13 GB at M 105, 15 GB at M 113.

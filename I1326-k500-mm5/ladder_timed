@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/time -a -l -o /Users/nathan/Source/out-k500/run/time150.txt /Users/nathan/Source/out-k500/bin2/ladder "$@"

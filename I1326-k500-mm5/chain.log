@@ -75,3 +75,14 @@ solution 125: M 105 -> 97, J 1085 -> 1105, a 0.001802 -> 0.001802
 ## solution 150 step leap words 8,5 threads 8
 2026-12-29 17:39:20
 solution 150 from [75, 90, 100, 110, 125]: M 105 J 1296 a 0.001518  start omega 18.488478 A 25.665159
+   fixed point of 8 fraction and 5 integer words
+   it 0  |R| 6.47e+04  step 1.80e+69  center 2.07e-04  d omega -1.30e-05  24 eliminations over 1477 decades, 2102.1 s  A 25.665170439549243  omega 18.488464727369738  fields to 3.1e+08
+   a part reaches 4.4e89 in one row: too large for 5 integer words
+   no convergence, nothing written 
+   1 steps, 11372 s, exit 1, peak 11.87 GB
+## chain exit 1 2026-12-29 20:48:57
+{"started":true,"status":"working","turn":4602}
+## 28 GB available, 18 wanted 2026-12-29 21:05:48
+## solution 150 step leap words 8,6 threads 8
+2026-12-29 21:05:48
+solution 150 from [75, 90, 100, 110, 125]: M 105 J 1296 a 0.001518  start omega 18.488478 A 25.665159
