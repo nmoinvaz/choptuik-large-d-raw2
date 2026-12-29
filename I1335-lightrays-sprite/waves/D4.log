@@ -1,0 +1,10 @@
+[  784 s] D 4.0000 vector l 2 even: 15 physical eigenvalues at (Nx 28, M 24, beta 0.1), 0 stable to 1e-02 under Nx - 2 and M - 4   [784 s]
+[  784 s]    #1: lam +0.4680640 +0.052005i  kappa Delta +1.61269  change Nx-2: 1.3e+00  change M-4: 1.2e+00  off-grid 2e-03
+[  784 s]    #2: lam -0.2820472 +0.313563i  kappa Delta -0.97178  change Nx-2: 6.3e-01  change M-4: 9.4e-01  off-grid 3e-04
+[  784 s]    #3: lam -0.6145753 +1.733952i  kappa Delta -2.11749  change Nx-2: 1.4e-01  change M-4: 4.3e-01  off-grid 4e-05
+[  784 s]    #4: lam -0.7708602 +1.360786i  kappa Delta -2.65596  change Nx-2: 3.3e-01  change M-4: 1.9e-01  off-grid 2e-05
+[  784 s]    #5: lam -1.2178758 +0.000000i  kappa Delta -4.19613  change Nx-2: 1.6e-01  change M-4: 7.8e-01  off-grid 6e-06
+[  784 s]    #6: lam -1.7634174 +1.648359i  kappa Delta -6.07577  change Nx-2: 5.3e-01  change M-4: 1.9e-01  off-grid 1e-05
+[  784 s]    #7: lam -1.8925152 +0.000000i  kappa Delta -6.52057  change Nx-2: 2.4e-02  change M-4: 1.1e-01  off-grid 7e-06
+[  784 s]    #8: lam -2.1296374 +0.888144i  kappa Delta -7.33756  change Nx-2: 2.1e-01  change M-4: 3.0e-01  off-grid 6e-06
+[  784 s]    unstable (largest Re; the change under Nx - dNx and M - dM): +0.4681+0.052i (1e+00, 1e+00); -0.2820+0.314i (6e-01, 9e-01); -0.6146+1.734i (1e-01, 4e-01); -0.7709+1.361i (3e-01, 2e-01); -1.2179+0.000i (2e-01, 8e-01); -1.7634+1.648i (5e-01, 2e-01); rejected by the off-grid residual: -2.0000+0.000i (4e-03)

@@ -1,0 +1,100 @@
+$ derive
+PASS geodesic, covariant: x', pi', phi' of the reduced flow against u^mu and dp_mu/dlambda of g, 4 points x 1 future root: worst 7.11e-15
+PASS geodesic, Christoffel: x'' from -Gamma u u against the flow's d/dtau: worst relative 1.89e-11
+PASS symbol of T1: principal symbol of the tensor/vector wave equation + c a^2 g^(mu nu) k k = 0
+PASS Jacobian: against central differences 3.57e-10; trace of J (Hamiltonian flow: 0) 0.00e+00
+all checks passed
+exit 0
+$ derive --mutate=sign
+FAIL geodesic, covariant: x', pi', phi' of the reduced flow against u^mu and dp_mu/dlambda of g, 4 points x 1 future root: worst 5.00e+00
+FAIL geodesic, Christoffel: x'' from -Gamma u u against the flow's d/dtau: worst relative 1.74e-01
+PASS symbol of T1: principal symbol of the tensor/vector wave equation + c a^2 g^(mu nu) k k = 0
+FAIL Jacobian: against central differences 3.00e+00; trace of J (Hamiltonian flow: 0) 0.00e+00
+FAILED: geodesic, covariant, geodesic, Christoffel, Jacobian
+exit 1
+$ derive --mutate=shift
+FAIL geodesic, covariant: x', pi', phi' of the reduced flow against u^mu and dp_mu/dlambda of g, 4 points x 1 future root: worst 2.50e+00
+FAIL geodesic, Christoffel: x'' from -Gamma u u against the flow's d/dtau: worst relative 1.29e+00
+PASS symbol of T1: principal symbol of the tensor/vector wave equation + c a^2 g^(mu nu) k k = 0
+PASS Jacobian: against central differences 2.02e-10; trace of J (Hamiltonian flow: 0) 0.00e+00
+FAILED: geodesic, covariant, geodesic, Christoffel
+exit 1
+$ derive --mutate=jac
+PASS geodesic, covariant: x', pi', phi' of the reduced flow against u^mu and dp_mu/dlambda of g, 4 points x 1 future root: worst 7.11e-15
+PASS geodesic, Christoffel: x'' from -Gamma u u against the flow's d/dtau: worst relative 1.89e-11
+PASS symbol of T1: principal symbol of the tensor/vector wave equation + c a^2 g^(mu nu) k k = 0
+FAIL Jacobian: against central differences 1.87e-02; trace of J (Hamiltonian flow: 0) 0.00e+00
+FAILED: Jacobian
+exit 1
+$ flat
+PASS conserved energy: e^tau S = E/L along 4 rays over tau = 0..6: relative drift 2.4e-11
+PASS x >= b e^tau: x / (b e^tau) at its smallest 1.000000 (b = L/E): x grows without bound, so no ray stays at bounded x
+PASS no fixed point of P: Newton from 132 starts, T = 1: none converges, best residual 0.916
+PASS control: the same scan finds the planted ray: Schwarzschild, same code: 30 of 132 starts converge
+all checks passed
+exit 0
+$ flat --mutate=shift
+FAIL conserved energy: e^tau S = E/L along 4 rays over tau = 0..6: relative drift 3.8e+02
+FAIL x >= b e^tau: x / (b e^tau) at its smallest 0.025874 (b = L/E): x grows without bound, so no ray stays at bounded x
+PASS no fixed point of P: Newton from 132 starts, T = 1: none converges, best residual 0.000
+PASS control: the same scan finds the planted ray: Schwarzschild, same code: 30 of 132 starts converge
+FAILED: conserved energy, x >= b e^tau
+exit 1
+$ static
+PASS scan finds the planted ray: 30 of 132 starts converge, all at x = [3.], y = 1.6e-14
+PASS Omega: found 0.192450089730, 1/(3 sqrt 3 M) from the formula 0.192450089730, difference 2.8e-17
+PASS Lyapunov exponent: found 0.192450089730, Cardoso et al. eq. (11) 0.192450089730, difference 2.1e-15
+all checks passed
+exit 0
+$ static --mutate=r
+FAIL scan finds the planted ray: 30 of 132 starts converge, all at x = [3.0003], y = 1.1e-14
+FAIL Omega: found 0.192430846645, 1/(3 sqrt 3 M) from the formula 0.192450089730, difference 1.9e-05
+FAIL Lyapunov exponent: found 0.192430846645, Cardoso et al. eq. (11) 0.192450089730, difference 1.9e-05
+FAILED: scan finds the planted ray, Omega, Lyapunov exponent
+exit 1
+$ planted
+PASS construction: x' = 0.0e+00, pi' = 2.2e-16 at (x0, pi0) = (0.6, -1.490712); alpha_x = 1.500000
+PASS scan finds the ray: 93 of 270 starts converge, x = [0.6]
+PASS Omega: found 1.118033988750, from phi' at the point 1.118033988750
+PASS Lyapunov exponent: found 1.224744871392, largest Re of the eigenvalues of the flow's Jacobian 1.224744871392
+PASS survey sees the ray: 700 of 1800 starts alive after 12 periods (a planted ray with L > 0 must leave some)
+all checks passed
+exit 0
+$ planted --mutate=k
+PASS construction: x' = 0.0e+00, pi' = 2.2e-16 at (x0, pi0) = (0.6, -1.490712); alpha_x = 1.500000
+PASS scan finds the ray: 187 of 270 starts converge, x = [0.6]
+PASS Omega: found 1.118033988750, from phi' at the point 1.118033988750
+FAIL Lyapunov exponent: found 0.000000000000, largest Re of the eigenvalues of the flow's Jacobian -0.000000000000
+PASS survey sees the ray: 362 of 1800 starts alive after 12 periods (a planted ray with L > 0 must leave some)
+FAILED: Lyapunov exponent
+exit 1
+$ cone ~/outlightrays/bg/bench_D30.0688_M32_nq40.npz ~/outlightrays/bg/d4hm_D4.0000_M96_nq40.npz ~/outlightrays/bg/lift1231_D5.0000_M96_nq40.npz ~/outlightrays/bg/lift1231_D6.0000_M96_nq40.npz ~/outlightrays/bg/lift1231_D8.0000_M96_nq40.npz ~/outlightrays/bg/lowD_D4.0000_M48_nq40.npz ~/outlightrays/bg/up14_D60.0056_nq40.npz ~/outlightrays/bg/up70_D67.7422_nq40.npz ~/outlightrays/bg/up7_D40.0201_nq40.npz ~/outlightrays/bg/up_D10.0000_nq40.npz --J=~/wlightrays/solver/newmath/cone_law_J.csv
+PASS cone exponent = 1 - x: 6 states with a row in cone_law_J.csv, worst difference 3.2e-08 (bar 5e-5)
+all checks passed
+exit 0
+$ cone ~/outlightrays/bg/bench_D30.0688_M32_nq40.npz ~/outlightrays/bg/d4hm_D4.0000_M96_nq40.npz ~/outlightrays/bg/lift1231_D5.0000_M96_nq40.npz ~/outlightrays/bg/lift1231_D6.0000_M96_nq40.npz ~/outlightrays/bg/lift1231_D8.0000_M96_nq40.npz ~/outlightrays/bg/lowD_D4.0000_M48_nq40.npz ~/outlightrays/bg/up14_D60.0056_nq40.npz ~/outlightrays/bg/up70_D67.7422_nq40.npz ~/outlightrays/bg/up7_D40.0201_nq40.npz ~/outlightrays/bg/up_D10.0000_nq40.npz --J=~/wlightrays/solver/newmath/cone_law_J.csv --mutate=k
+FAIL cone exponent = 1 - x: 6 states with a row in cone_law_J.csv, worst difference 1.0e-03 (bar 5e-5)
+FAILED: cone exponent = 1 - x
+exit 1
+$ waves --grid=~/outlightrays/waves/D10_all.csv,~/outlightrays/waves/D4_vector_all.csv --out=/tmp/w.csv
+  tensor D 10 l 4: steps between reproduced real rates 0.9651
+  tensor D 10 l 8: steps between reproduced real rates 0.8564
+  vector D 10 l 2: steps between reproduced real rates 0.8953
+  vector D 10 l 4: steps between reproduced real rates 0.9173
+  vector D 10 l 8: steps between reproduced real rates 0.9185
+PASS tensor D 10: rightmost reproduced rate within 0.5 of -l: 3 of the l values have a reproduced rate
+FAIL vector D 4: rightmost reproduced rate within 0.5 of -l: 0 of the l values have a reproduced rate
+FAIL vector D 10: rightmost reproduced rate within 0.5 of -l: 4 of the l values have a reproduced rate; missed at l = [2, 4]
+FAILED: vector D 4: rightmost reproduced rate within 0.5 of -l, vector D 10: rightmost reproduced rate within 0.5 of -l
+exit 1
+$ waves --grid=~/outlightrays/waves/D10_all.csv,~/outlightrays/waves/D4_vector_all.csv --out=/tmp/w.csv --mutate=delta
+  tensor D 10 l 4: steps between reproduced real rates 0.9651
+  tensor D 10 l 8: steps between reproduced real rates 0.8564
+  vector D 10 l 2: steps between reproduced real rates 0.8953
+  vector D 10 l 4: steps between reproduced real rates 0.9173
+  vector D 10 l 8: steps between reproduced real rates 0.9185
+FAIL tensor D 10: rightmost reproduced rate within 0.5 of -l: 3 of the l values have a reproduced rate; missed at l = [2, 4, 8]
+FAIL vector D 4: rightmost reproduced rate within 0.5 of -l: 0 of the l values have a reproduced rate
+FAIL vector D 10: rightmost reproduced rate within 0.5 of -l: 4 of the l values have a reproduced rate; missed at l = [2, 4, 8, 12]
+FAILED: tensor D 10: rightmost reproduced rate within 0.5 of -l, vector D 4: rightmost reproduced rate within 0.5 of -l, vector D 10: rightmost reproduced rate within 0.5 of -l
+exit 1
