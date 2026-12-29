@@ -1,0 +1,5 @@
+highm15_D3.7000_M80.npz delta : 3 steps, lam [1.0, 1.0, 1.0], end converged, bit for bit  (2212 s)
+highm15_D3.7000_M80.npz f64retry: 6 steps, lam [1.0, 1.0, 1.0, 1.0, 1.0, 1.0], end stall, bit for bit  (362 s)
+highm15_D3.7000_M80.npz dd4   : 4 steps, lam [1.0, 1.0, 1.0, 1.0], end line search, bit for bit  (555 s)
+reached: ['dd4 retry', 'line search', 'stall']
+PASS: every case bit for bit, the f64g cases within their bound

@@ -1,0 +1,97 @@
+venv start 2026-12-29 15:42:56 UTC
+Using CPython 3.14.10 interpreter at: /usr/bin/python3.14
+Creating virtual environment at: /home/nathan/Source/venv-loopchk
+Activate with: source /home/nathan/Source/venv-loopchk/bin/activate
+Using Python 3.14.10 environment at: /home/nathan/Source/venv-loopchk
+Resolved 7 packages in 428ms
+Installed 7 packages in 337ms
+ + gmpy2==2.3.2
+ + maturin==1.16.0
+ + mpmath==1.3.0
+ + numpy==2.5.4
+ + python-flint==0.9.0
+ + scipy==1.18.1
+ + sympy==1.14.0
+build start 2026-12-29 15:42:57 UTC
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded multisolver v0.12.0
+  Downloaded multishoot v15.0.0
+  Downloaded multidouble v10.11.0
+🍹 Building a mixed python/rust project
+🐍 Found CPython 3.14 at /home/nathan/Source/venv-loopchk/bin/python
+🔗 Found pyo3 bindings
+📡 Using build options features from pyproject.toml
+   Compiling target-lexicon v0.13.5
+   Compiling autocfg v1.5.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling crossbeam-epoch v0.9.21
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling crossbeam-deque v0.8.8
+   Compiling unicode-ident v1.0.27
+   Compiling num-traits v0.2.19
+   Compiling rayon-core v1.13.0
+   Compiling libc v0.2.191
+   Compiling pyo3-macros-backend v0.30.1
+   Compiling pyo3-build-config v0.30.1
+   Compiling syn v3.0.9
+   Compiling matrixmultiply v0.3.11
+   Compiling heck v0.5.0
+   Compiling either v1.19.0
+   Compiling rawpointer v0.2.1
+   Compiling num-integer v0.1.47
+   Compiling pyo3-ffi v0.30.1
+   Compiling pyo3 v0.30.1
+   Compiling rayon v1.12.0
+   Compiling numpy v0.30.0
+   Compiling num-complex v0.4.6
+   Compiling once_cell v1.21.4
+   Compiling ndarray v0.17.2
+   Compiling rustc-hash v2.1.3
+   Compiling multidouble v10.11.0
+   Compiling pyo3-macros v0.30.1
+   Compiling multisolver v0.12.0
+   Compiling multishoot v15.0.0
+   Compiling hpkernel v0.1.0 (/home/nathan/Worktrees/choptuik-large-d/loopchk/hp)
+    Finished `release` profile [optimized] target(s) in 93m 35s
+📦 Built wheel for CPython 3.14 to /home/nathan/Worktrees/choptuik-large-d/loopchk/hp/dist/hpkernel-0.1.0-cp314-cp314-manylinux_2_34_x86_64.whl
+Using Python 3.14.10 environment at: /home/nathan/Source/venv-loopchk
+Resolved 1 package in 3ms
+Prepared 1 package in 598ms
+Installed 1 package in 360ms
+ + hpkernel==0.1.0 (from file:///home/nathan/Worktrees/choptuik-large-d/loopchk/hp/dist/hpkernel-0.1.0-cp314-cp314-manylinux_2_34_x86_64.whl)
+Using Python 3.14.10 environment at: /home/nathan/Source/venv-loopchk
+   Updating https://github.com/nmoinvaz/multidouble (203010dbd3905af51aaa6454d85aee404d90184a)
+    Updated https://github.com/nmoinvaz/multidouble (203010dbd3905af51aaa6454d85aee404d90184a)
+Resolved 1 package in 1.31s
+   Building multidouble @ git+https://github.com/nmoinvaz/multidouble@203010dbd3905af51aaa6454d85aee404d90184a#subdirectory=python
+      Built multidouble @ git+https://github.com/nmoinvaz/multidouble@203010dbd3905af51aaa6454d85aee404d90184a#subdirectory=python
+Prepared 1 package in 2m 24s
+Installed 1 package in 42ms
+ + multidouble==10.8.0 (from git+https://github.com/nmoinvaz/multidouble@203010dbd3905af51aaa6454d85aee404d90184a#subdirectory=python)
+hpkernel avx2 multidouble avx2
+	Command being timed: "bash hp/build.sh"
+	User time (seconds): 9863.97
+	System time (seconds): 71.85
+	Percent of CPU this job got: 172%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:36:13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 16133904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3368
+	Minor (reclaiming a frame) page faults: 12184915
+	Voluntary context switches: 1820036
+	Involuntary context switches: 649798
+	Swaps: 0
+	File system inputs: 1323160
+	File system outputs: 3812952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+build end 2026-12-29 17:19:11 UTC rc 0

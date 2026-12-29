@@ -1,0 +1,8 @@
+/home/nathan/Source/venv-loopchk/lib64/python3.14/site-packages/hpkernel/driver.py:163: RuntimeWarning: overflow encountered in square
+  return float(np.sqrt(np.sum((Fh + Fl) ** 2)))
+highm15_D3.7000_M80.npz retry : 3 steps, lam [1.0, 1.0, 1.0], retry_dd at 0, retry_dd at 1, retry_dd at 2, end converged, bit for bit  (1783 s)
+highm15_D3.7000_M80.npz dd4retry: 3 steps, lam [1.0, 1.0, 1.0], end converged, bit for bit  (506 s)
+highm15_D3.7000_M80.npz f64g  : steps 3/3, products [3, 3, 3]/[3, 3, 3], dDelta +0.0e+00 (bound 2.2e-26), within the bound  (287 s)
+highm15_D3.7000_M80.npz f64gblock: steps 3/3, products [3, 3, 3]/[3, 3, 3], dDelta +0.0e+00 (bound 2.5e-26), within the bound  (413 s)
+reached: ['dd4 retry', 'products', 'retry_dd']
+PASS: every case bit for bit, the f64g cases within their bound

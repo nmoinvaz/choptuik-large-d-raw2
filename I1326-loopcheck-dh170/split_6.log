@@ -1,0 +1,5 @@
+highm15_D3.7000_M80.npz f64floor: 6 steps, lam [1.0, 1.0, 1.0, 1.0, 1.0, 1.0], end stall, bit for bit  (1034 s)
+highm15_D3.7000_M80.npz f64hcut: 9 steps, lam [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0625, 0.015625, 0.00390625], switch_dd at 6, end line search, bit for bit  (3624 s)
+highm15_D3.7000_M80.npz f64hg : steps 3/3, products [3, 3, 3]/[3, 3, 3], dDelta +0.0e+00 (bound 1.6e-26), within the bound  (945 s)
+reached: ['lam < 1', 'line search', 'products', 'stall', 'switch_dd']
+PASS: every case bit for bit, the f64g cases within their bound

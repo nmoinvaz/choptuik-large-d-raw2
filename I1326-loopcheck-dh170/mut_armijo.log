@@ -1,0 +1,10 @@
+highm15_D3.7000_M80.npz f64hcut: 9 steps, lam [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0625, 0.015625, 0.00390625], switch_dd at 6, end line search, DIFFERS  (2808 s)
+    zl: 5096 of 5121 differ
+    lu_solve lo: 5121 of 5121 differ
+    records: 10 against 7
+    record 4 lam: 1.0 against 0.5
+    record 4 dDelta: 2.8977078505666717e-30 against 1.4488539252833358e-30
+    record 5 F: 5.8794789342253536e-30 against 5.164573738868812e-30
+reached: ['lam < 1', 'line search', 'switch_dd']
+FAIL: 1 case(s) differ (control armijo: fires)
+EXIT 1
