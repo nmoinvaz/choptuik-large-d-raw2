@@ -1,0 +1,6 @@
+  [ok] recursion against the matrix, e = 0.0: largest relative difference 4.6e-16 < 1e-9
+  [ok] recursion against the matrix, e = 0.01: largest relative difference 6.1e-16 < 1e-9
+  [ok] the terms' F_e add up to conv_v's: largest relative difference 5.7e-12 < 1e-7
+  [ok] the terms' a1 add up to dot_slope.py's: 533.327023-440.866177j against 533.327023-440.866177j: relative 1.3e-10 < 1e-6
+  [FAIL] a1 against the eigenvalues on solved backgrounds: 533.327023-440.866177j against 1.433360-26.136240j: relative 2.6e+01 < 1e-5
+1 FAILED
