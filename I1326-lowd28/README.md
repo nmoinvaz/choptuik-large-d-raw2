@@ -10,3 +10,5 @@ Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1326
 - `startdiag.py`, `rough.py`: the error and the coefficients of a predicted start.
 
 The rows are in `hp/data/points_log_s4.csv` and `points_log_s6_s11.csv`. The states follow in a later folder.
+
+`states/`: the solved states of solution 6 at D 7.4, 8 at D 11.6 and 11 at D 20.5 and 20 (three sizes each), read by `solver/inner_conv/log_colloc.py`.
