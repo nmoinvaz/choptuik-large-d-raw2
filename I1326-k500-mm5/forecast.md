@@ -39,3 +39,9 @@ solution 100 times (J M^2 ratio)^1.15 and (words/6 or /8)^2. Delta at 175: my om
 | 175 | 9,4 | leap | 113 | 13 | 18 | 0.317 |
 | 175 | 9,4 | M | 121 | 9 | 15 | same to 1e-5 |
 | 175 | 9,4 | J+20 | 113 | 8 | 11 | same to 1e-6 |
+
+## 04:36 (29th) score of 110, and 125 from 110's rate
+110 took: leap 15 steps 4.44 h (forecast 13, 3.4 h), M 10 steps 2.85 h (9, 2.9 h), J+20 10 steps 2.47 h (8, 2.2 h).
+Delta 0.390708678795 against 0.390738 forecast (-2.9e-5).
+125 (7,4; 4 threads): 1700 s a step from 110's 1050 s. Leap 15 steps 7.1 h, M 10 steps 5.7 h, J+20 10 steps 4.8 h.
+The row is due about 22:00 UTC on the 29th. A solve past 3 times its hours is looked into.

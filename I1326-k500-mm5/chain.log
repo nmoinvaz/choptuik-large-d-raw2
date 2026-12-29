@@ -1,0 +1,34 @@
+## solution 110 step leap words 6,4 threads 4
+2026-12-28 18:48:22
+solution 110 from [60, 70, 80, 90, 100]: M 97 J 959 a 0.002032  start omega 16.081660 A 22.141717
+   it 12  |R| 2.38e-06  step 6.29e-06  center 2.46e-08  d omega -7.93e-08  17 eliminations over 971 decades, 1126.4 s  A 22.141842623263539  omega 16.081509530243029  fields to 1.2e+07
+   it 13  |R| 1.22e-12  step 6.07e-12  center 8.91e-14  d omega -4.10e-14  17 eliminations over 971 decades, 953.1 s  A 22.141842623263628  omega 16.081509530242990  fields to 1.2e+07
+   it 14  |R| 3.56e-24  step 1.46e-23  center 4.17e-26  d omega -2.01e-25  17 eliminations over 971 decades, 860.3 s  A 22.141842623263628  omega 16.081509530242990  fields to 1.2e+07
+   solved to |R| 6.34e-48 
+   15 steps, 15967 s, exit 0, peak 5.94 GB
+solution 110  M 97  J 959  omega 16.081509530243  A 22.141842623264  off the start by -0.0023 +0.0013 steps
+solution 110  turns 110.20553, less the remainder 0.20311 of the others: number 110.00242
+## solution 110 step M words 6,4 threads 4
+2026-12-28 23:14:32
+solution 110: M 105 J 959 a 0.002032
+   it 7  |R| 8.40e-11  step 3.36e-10  center 4.29e-12  d omega -1.51e-12  18 eliminations over 1029 decades, 1073.3 s  A 22.141843269951796  omega 16.081509442154456  fields to 1.2e+07
+   it 8  |R| 9.67e-21  step 4.96e-20  center 3.90e-22  d omega -3.88e-22  18 eliminations over 1029 decades, 1060.0 s  A 22.141843269951796  omega 16.081509442154456  fields to 1.2e+07
+   it 9  |R| 1.13e-40  step 4.81e-28  center 1.96e-30  d omega 7.11e-30  18 eliminations over 1029 decades, 910.5 s  A 22.141843269951796  omega 16.081509442154456  fields to 1.2e+07
+   solved to |R| 1.22e-56 
+   10 steps, 10246 s, exit 0, peak 6.83 GB
+solution 110  M 105  J 959  Delta 0.390708678795379  A 22.1418432699518  change +2.14e-09
+## solution 110 step Jup words 6,4 threads 4
+2026-12-29 02:05:19
+solution 110: M 105 -> 97, J 959 -> 979, a 0.002032 -> 0.002032
+   it 7  |R| 3.91e-07  step 1.04e-06  center 6.23e-09  d omega -1.97e-08  17 eliminations over 971 decades, 971.6 s  A 22.141842623263628  omega 16.081509530242990  fields to 1.4e+07
+   it 8  |R| 5.51e-14  step 1.56e-13  center 1.92e-15  d omega -2.29e-15  17 eliminations over 971 decades, 1058.0 s  A 22.141842623263628  omega 16.081509530242990  fields to 1.4e+07
+   it 9  |R| 1.60e-27  step 1.81e-27  center 4.91e-29  d omega -5.79e-29  17 eliminations over 971 decades, 1075.1 s  A 22.141842623263628  omega 16.081509530242990  fields to 1.4e+07
+   solved to |R| 8.48e-55 
+   10 steps, 8909 s, exit 0, peak 6.07 GB
+110 105 959 0.00203201 6,4 16.081509442154456 0.39070867879537939348 22.141843269952 2.14e-9 3.28e-27 110.00242 35122 4
+1 rows, failing: none
+## solution 110 done 2026-12-29 04:33:48
+{"started":true,"status":"working","turn":4553}
+## solution 125 step leap words 7,4 threads 4
+2026-12-29 04:33:49
+solution 125 from [70, 80, 90, 100, 110]: M 97 J 1085 a 0.001802  start omega 17.027461 A 23.528581

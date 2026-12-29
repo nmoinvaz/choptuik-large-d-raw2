@@ -14,3 +14,6 @@ Code: branch `wip/i1326-k500` of the code repository; the solver binary is built
 - `sizes/`: words, M, J, hours and memory forecast for solutions above 100 (`forecast.py`).
 - `chain_high.sh N:NEAR ...`: the runs, one solution at a time, with `words.txt`; `timing.sh`: one step at 4, 8 and 12
   threads; `forecast.md`: the forecasts written before the runs.
+- `s110/`: solution 110, its row (`ladder_inf_high.csv`), the states of the leap (`n110_M97`), of the step in M
+  (`n110_M105`) and of the step in J (`n110_Jup`), gzipped, with the solver's logs (`x110.txt.log` is the leap's) and the
+  start of the leap (`start110.txt.gz`). `chain.log` is the chain's log to 04:35 UTC on 2026-12-29.
