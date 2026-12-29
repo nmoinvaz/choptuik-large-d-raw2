@@ -1,0 +1,40 @@
+[    0 s] k   6 x 0.001 n 23976.00 omega   3.369  mean 2.391632  Im L +1.332366  sq +1.775199  J 104  dJ8 1.1e-10
+[    1 s] k   6 x 0.100 n   216.00 omega   3.074  mean 2.417033  Im L +1.231766  sq +1.517246  J 112  dJ8 6.3e-10
+[    1 s] k   6 x 0.200 n    96.00 omega   2.763  mean 2.435248  Im L +1.121922  sq +1.258708  J 120  dJ8 9.2e-10
+[    1 s] k   6 x 0.300 n    56.00 omega   2.440  mean 2.444136  Im L +1.004279  sq +1.008576  J 129  dJ8 1.3e-09
+[    1 s] k   6 x 0.350 n    44.57 omega   2.273  mean 2.444559  Im L +0.942562  sq +0.888424  J 133  dJ8 8.6e-09
+[    2 s] k   6 x 0.400 n    36.00 omega   2.103  mean 2.441952  Im L +0.878931  sq +0.772519  J 137  dJ8 3.5e-08
+[    2 s] k   8 x 0.001 n 31968.00 omega   3.890  mean 2.334241  Im L +1.327253  sq +1.761600  J 132  dJ8 8.4e-08
+[    2 s] k   8 x 0.100 n   288.00 omega   3.549  mean 2.368629  Im L +1.231529  sq +1.516664  J 143  dJ8 1.0e-07
+[    3 s] k   8 x 0.200 n   128.00 omega   3.191  mean 2.395746  Im L +1.124966  sq +1.265549  J 154  dJ8 2.5e-07
+[    3 s] k   8 x 0.300 n    74.67 omega   2.818  mean 2.412980  Im L +1.009160  sq +1.018404  J 165  dJ8 9.8e-07
+[    3 s] k   8 x 0.350 n    59.43 omega   2.625  mean 2.417300  Im L +0.947866  sq +0.898451  J 171  dJ8 2.0e-06
+[    4 s] k   8 x 0.400 n    48.00 omega   2.428  mean 2.418360  Im L +0.884354  sq +0.782082  J 176  dJ8 7.2e-06
+[    4 s] k  10 x 0.001 n 39960.00 omega   4.349  mean 2.285970  Im L +1.318506  sq +1.738458  J 160  dJ8 5.4e-06
+[    5 s] k  10 x 0.100 n   360.00 omega   3.968  mean 2.327530  Im L +1.228394  sq +1.508951  J 174  dJ8 3.8e-05
+[    5 s] k  10 x 0.200 n   160.00 omega   3.568  mean 2.362015  Im L +1.125815  sq +1.267459  J 188  dJ8 4.4e-05
+[    6 s] k  10 x 0.300 n    93.33 omega   3.150  mean 2.386501  Im L +1.012659  sq +1.025478  J 202  dJ8 2.7e-04
+[    7 s] k  10 x 0.350 n    74.29 omega   2.935  mean 2.395365  Im L +0.951637  sq +0.905613  J 209  dJ8 2.5e-03
+[    8 s] k  10 x 0.400 n    60.00 omega   2.715  mean 2.403935  Im L +0.887454  sq +0.787574  J 215  dJ8 7.4e-04
+[    8 s] wrote /home/nathan/Source/out-fintones/high/high_float.csv
+[    8 s] x 0.10 mean 1/k        limit 2.19820 slope +1.3241 rms 3.52e-03
+[    8 s] x 0.10 mean 1/omega^2  limit 2.19820 slope +2.0849 rms 3.52e-03
+[    8 s] x 0.10 sq   1/k        limit 1.49951 slope +0.1132 rms 2.15e-03
+[    8 s] x 0.10 sq   1/omega^2  limit 1.49951 slope +0.1782 rms 2.15e-03
+[    8 s] x 0.20 mean 1/k        limit 2.25626 slope +1.0831 rms 2.92e-03
+[    8 s] x 0.20 mean 1/omega^2  limit 2.25626 slope +1.3786 rms 2.92e-03
+[    8 s] x 0.20 sq   1/k        limit 1.28148 slope -0.1346 rms 6.40e-04
+[    8 s] x 0.20 sq   1/omega^2  limit 1.28148 slope -0.1713 rms 6.40e-04
+[    8 s] x 0.30 mean 1/k        limit 2.30323 slope +0.8526 rms 2.27e-03
+[    8 s] x 0.30 mean 1/omega^2  limit 2.30323 slope +0.8461 rms 2.27e-03
+[    8 s] x 0.30 sq   1/k        limit 1.05035 slope -0.2517 rms 3.43e-04
+[    8 s] x 0.30 sq   1/omega^2  limit 1.05035 slope -0.2498 rms 3.43e-04
+[    8 s] x 0.35 mean 1/k        limit 2.32385 slope +0.7294 rms 1.63e-03
+[    8 s] x 0.35 mean 1/omega^2  limit 2.32385 slope +0.6282 rms 1.63e-03
+[    8 s] x 0.35 sq   1/k        limit 0.93093 slope -0.2561 rms 3.34e-04
+[    8 s] x 0.35 sq   1/omega^2  limit 0.93093 slope -0.2206 rms 3.34e-04
+[    8 s] x 0.40 mean 1/k        limit 2.34702 slope +0.5698 rms 7.87e-05
+[    8 s] x 0.40 mean 1/omega^2  limit 2.34702 slope +0.4199 rms 7.87e-05
+[    8 s] x 0.40 sq   1/k        limit 0.81026 slope -0.2262 rms 7.14e-05
+[    8 s] x 0.40 sq   1/omega^2  limit 0.81026 slope -0.1667 rms 7.14e-05
+[    8 s] wrote /home/nathan/Source/out-fintones/high/high_float_fits.csv
