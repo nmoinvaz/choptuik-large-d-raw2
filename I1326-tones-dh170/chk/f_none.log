@@ -1,0 +1,11 @@
+  averaged  -0.25791   4.57984   again  -0.25791   4.57984   corrected  -0.37073   3.48893
+  averaged   0.13546   5.77032   again   0.13546   5.77032   corrected   0.15597   5.68799
+  averaged   0.67628   6.92097   again   0.67628   6.92097   corrected   0.75643   6.80022
+PASS  unfold of the folded swings, solution 12, 11 dots: wrong pairs [], least margin 0.862
+PASS  unfold of the folded swings, solution 15, 14 dots: wrong pairs [], least margin 0.000
+PASS  unfold of mode_field.csv, solution 10 against the hand-unfolded Im L: wrong dots []
+PASS  solution 3: c0 powers 0..12 of the flint recursion against mode_finite.py's float64: largest difference 1.02e-16
+PASS  solution 3: averaged tones above the front one number 2: 2 found at J 50
+PASS  solution 3: c0 = 1 gives no tone with growth above 2: 2 tones, largest growth 2.000
+PASS  solution 3: corrected tones within 0.02 of the 2 solved dots: largest miss 0.0158
+exit 0
