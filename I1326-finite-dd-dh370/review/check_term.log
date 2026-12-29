@@ -1,0 +1,12 @@
+s3_D24.4812_M33_J160_a0.08.txt: D 24.4812, block J 12 M 9, s 0.6613, mutation 'term'
+series to power 12, harmonics 9, 256 bits, in 1 s; largest ball radius 2.9e-74
+  chunk 0: 1 s
+  chunk 8: 0 s
+built /tmp/mfdd_check_ocv15yc1/a: N 260, 1 s wall, 1 s cpu in the chunks, ball radius 2.9e-74
+  (a) block against mode_finite.Pencil.A, largest difference / largest entry: 3.0e-04  limit 1e-14  FAIL
+series to power 12, harmonics 9, 512 bits, in 1 s; largest ball radius 2.3e-151
+  (b) block at 512 bits, unmutated, against the block, largest difference / largest entry: 3.2e-03  limit 1e-28  FAIL
+  (c) winding of det round Re -0.1..6.50, Im +-1.05 omega at step 0.5: +8.0000 (65 points) against the float64 list's 8  ok
+  (d) Newton from float64's eigenvalue 1.00312231+2.09316548j: 1.00312231153583+2.09316548354904j, last step 1.1e-28, residual 2.0e-29, 2 factorizations  ok
+  (e) known modes 0 and 1 of the float64 list off by 2.3e+00 and 2.1e+00 (no limit set)
+FAIL (mutation term)

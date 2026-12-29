@@ -1,0 +1,8 @@
+check_drop rc 1 fail 2 traceback 0
+check_term rc 1 fail 3 traceback 0
+check rc 0 fail 0 traceback 0
+check_f64 rc 1 fail 2 traceback 0
+self rc 0 fail 0 traceback 0
+self_shift rc 1 fail 1 traceback 0
+fit rc 0 fail 0 traceback 0
+fit36 rc 0 fail 0 traceback 0

@@ -1,0 +1,8 @@
+n2: block J 60 M 17, omega1 -47.446977, 2 growing rates
+  [ok] the known rates 0 and 1 do not move: largest |a1| 6.4e-10 < 1e-3 (L = 4.0e-15, 1.000000000)
+  [FAIL] the front rate against front_slope.csv: a1 +0.472662, there -0.472663, relative miss 2.0e+00 < 5e-4
+  [FAIL] every growing rate against the eigenvalues on solved backgrounds: largest relative miss 2.0e+00 < 1e-6 (omega1 3.1e-08)
+  [ok] x1 left out misses the pairs: smallest relative change of a pair's a1 2.13 > 0.02; the front changes by 7.9e+01
+  [ok] x1 against the stored states of largest D: D 1468.42, 371.121, 167.939, 96.8499: relative miss of (x(D) - x(inf))/e 1.64e-02, 6.21e-02, 1.28e-01, 2.04e-01; extrapolated in e from 2 and 4 of them 1.1e-03, 3.0e-05 (bar 2e-4); omega1 5.0e-04, 9.7e-06
+  [ok] x2 of the light cone against the stored states: x1 13.539008, x2 -281.4645; (x(D) - x1 e)/e^2 -277.37, -265.89, -249.06, -229.34, extrapolated from 3 and 4 -281.4370, -281.4592: relative miss 1.9e-05 < 1e-3
+2 FAILED  [116 s]

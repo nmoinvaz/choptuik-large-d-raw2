@@ -21,3 +21,5 @@ repository: they were made by earlier runs on the same machine) and `SOL6` the f
 its CSV is those seven joined. `second.log`, `table_blocks1.log` and `compare_blocks1.log` are earlier runs (a pencil
 scale of 0.6, smaller blocks) that the CSVs do not use. `noise.py` fits solution 5's solves with a1 held at the derived
 value (output `noise.log`), and `guard.log` is the control that the table refuses solution 6 at `--s=0.6`.
+
+`review/`: the checks and controls run again on 29 December 2026, and the slopes of solution 8 (`slopes_8.log`). Home folders in the logs are written as ~.

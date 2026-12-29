@@ -21,3 +21,5 @@ python finite_dd_meeting.py table data/mode_finite_dd.csv; python finite_dd_meet
 ```
 
 The blocks (T files, 0.7 to 1.4 GB each) are not stored; the states are in `I1326-ninth-mm5/` and `I1326-chaind-dh370`.
+
+`review/`: the checks and controls run again on 29 December 2026. Home folders in the logs are written as ~.
