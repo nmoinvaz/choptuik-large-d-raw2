@@ -84,3 +84,4 @@ Score at 22:19: partner root not found (forecast a second real root near 2.0: mi
 ## 2026-12-29 22:20, S/S(infinity) against q = (omega(D)/omega(infinity))^2
 A reproduction, not blind: rms 0.0046 (q) and 0.0075 (z) were reported for cubics over solutions 5 to 11. Own data: tracked runs of solutions 2 to 9. Bar, fixed now: on k = 5 to 9 the cubic in q - 1 has rms <= 0.007; the control, omega(infinity) of solution k + 1, has rms >= 0.02 and so fails that bar. Forecast: q rms 0.005, z rms 0.008, within 30%.
 Score at 22:21: q rms 0.0035 and z rms 0.0066 on 43 runs of k = 5 to 9 (forecast 0.005, 0.008 within 30%: q is 30% below, z within). Bar rms <= 0.007: met. The control gives 0.0092: it fails the bar, but not the 0.02 forecast for it (missed). Delta/Delta_inf does better than q as the cubic's variable, 0.0023.
+Score of 21:52 (k = 14 at (137, 25)), written 22:36: dS/dz -18.903 (forecast -18.9 +- 0.15: met); eigen residual 2e-6 (forecast below 1e-7: missed).
