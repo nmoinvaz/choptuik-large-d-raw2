@@ -1,0 +1,5 @@
+flux   D=3.5  l=4  p=0 theirs +0.832193 mine +0.329147 diff -5.0e-01 FAIL
+two_re D=3.5  l=4  p=0 theirs +0.277994 mine +0.277984 diff -1.0e-05 
+flux   D=3.5  l=4  p=1 theirs +2.317496 mine +1.413230 diff -9.0e-01 FAIL
+flux   D=3.5  l=4  p=2 theirs +4.158398 mine +3.252890 diff -9.1e-01 FAIL
+worst differences: flux 9.06e-01, two_re 1.04e-05; 3 of 4 rows over the bar

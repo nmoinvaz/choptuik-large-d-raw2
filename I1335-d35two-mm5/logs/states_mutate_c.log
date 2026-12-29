@@ -1,0 +1,18 @@
+FAIL flat space: radial crossing time                     0.68329 against 0.69315 (bar 1e-06)
+FAIL flat space: longest time at x < 0.5                  1.07000 against 1.09861 (bar 0.015)
+D=3.2   compactness 0.91207 at x 0.050  c0 0.027534..0.131545  crossing 0.7779..1.1852  ring yes turns -  inside -
+D=3.25  compactness 0.88359 at x 0.060  c0 0.032326..0.152758  crossing 0.7441..1.1359  ring -   turns -  inside -
+D=3.3   compactness 0.85486 at x 0.070  c0 0.037120..0.174462  crossing 0.7170..1.0961  ring yes turns -  inside -
+D=3.35  compactness 0.82636 at x 0.080  c0 0.041940..0.196528  crossing 0.6949..1.0631  ring -   turns -  inside -
+D=3.4   compactness 0.79837 at x 0.090  c0 0.046795..0.218639  crossing 0.6766..1.0351  ring yes turns -  inside -
+D=3.425 compactness 0.78463 at x 0.095  c0 0.049242..0.229507  crossing 0.6685..1.0226  ring yes turns -  inside -
+D=3.45  compactness 0.77110 at x 0.101  c0 0.051694..0.240633  crossing 0.6610..1.0109  ring yes turns 27.2638 (cut)  inside 27.3300 (cut)
+D=3.475 compactness 0.75779 at x 0.106  c0 0.054161..0.251684  crossing 0.6540..1.0000  ring no  turns 5.5869  inside 6.2900
+D=3.5   compactness 0.74469 at x 0.111  c0 0.056641..0.262567  crossing 0.6476..0.9898  ring no  turns 4.0512  inside 4.8200
+FAIL D = 3.5: most turns against light_rays_turns.csv     4.05120 against 4.10370 (bar 0.01)
+D=3.55  compactness 0.71922 at x 0.122  c0 0.061635..0.283876  crossing 0.6361..0.9711  ring -   turns 3.0433  inside 3.9300
+D=3.6   compactness 0.69471 at x 0.132  c0 0.066684..0.305267  crossing 0.6263..0.9544  ring -   turns 2.5635  inside 3.5000
+D=3.65  compactness 0.67120 at x 0.143  c0 0.071760..0.325729  crossing 0.6174..0.9394  ring -   turns 2.2562  inside 3.2700
+D=3.7   compactness 0.64867 at x 0.154  c0 0.076878..0.346117  crossing 0.6097..0.9258  ring -   turns 2.0342  inside 3.1100
+D=4.0   compactness 0.53284 at x 0.216  c0 0.108230..0.455452  crossing 0.5787..0.8644  ring no  turns 1.3686  inside 2.4600
+ok   D = 4.0: most turns against light_rays_turns.csv     1.36860 against 1.36990 (bar 0.01)

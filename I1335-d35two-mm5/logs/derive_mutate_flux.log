@@ -1,0 +1,8 @@
+ok   d x / d t
+ok   d x / d r
+ok   d tau / d t
+ok   r does not change at fixed r
+ok   box phi = 0 is d_tau Pi = -x d_x Pi - Pi + c (W_xx + (n/x + c_x/c) W_x - a^2 Lambda W / x^2)
+ok   d_tau (rho x^n e) = d_x (flux) + rho x^n (source), e = Pi^2 + W_x^2 + a^2 Lambda W^2/x^2
+FAIL at x = c = 1 the flux is -rho ((Pi - W_x)^2 + a^2 Lambda W^2), never positive
+ok   with rho = a^-2 the source is a^-2 ((n-1) e + (c/x)(m^2 (Pi+W_x)^2 - p^2 (Pi-W_x)^2))
