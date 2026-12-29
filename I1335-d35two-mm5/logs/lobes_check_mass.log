@@ -1,0 +1,6 @@
+FAIL flat static solution, l = 8, error in W over its largest initial value 2.250e-03 (bar 1e-06)
+ok   flat static solution, l = 32, error in W over its largest initial value 6.253e-08 (bar 1e-06)
+ok   D = 3.45, l = 8, |Re| difference from wave_second_rates.csv 1.330e-03 (bar 2e-03)
+ok   D = 3.5, l = 8, |Re| difference from wave_second_rates.csv 6.581e-04 (bar 2e-03)
+FAIL D = 3.55, l = 8, |Re| difference from wave_second_rates.csv 3.223e-03 (bar 2e-03)
+ok   D = 3.5, l = 16, |Re| difference from wave_second_rates.csv 1.920e-03 (bar 2e-03)

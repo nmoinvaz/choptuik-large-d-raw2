@@ -2,7 +2,8 @@
 
 Machine: macmini-m5-pro (Apple M5 Pro), at most 4 processes of one thread each, 2026-12-29.
 Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1335
-Code: branch wip/i1335-d35two, `solver/newmath/wave_second.py`, `plot_wave_second.py`, `light_rays.py`;
+Code: branch wip/i1335-d35two, `solver/newmath/wave_second.py`, `wave_lobes.py`, `light_rays.py` and the
+`plot_wave_*.py` scripts;
 note `notes/RING_WAVES_SECOND.md`.
 
 ## Commands, from the root of the code repository
@@ -10,13 +11,16 @@ note `notes/RING_WAVES_SECOND.md`.
 `S=hp/data/lowD_states`, `BG` is `bg/` of this folder.
 
     wave_second.py derive
-    wave_second.py check   --out=solver/newmath/wave_second_checks.csv      (exit 1: the momentum rows)
+    wave_second.py check   --out=solver/newmath/wave_second_checks.csv      (logs/check3.log; the momentum rows are in `constraint`)
     wave_second.py rates   --out=solver/newmath/wave_second_rates.csv
     wave_second.py balance --out=solver/newmath/wave_second_balance.csv
     light_rays.py sample S/STATE.npz --out=BG --Nq=400 --refine=20
     light_rays.py rings BG/STATE_nq400.npz --out=CSV
     wave_second.py states  --bg=BG --out=solver/newmath/wave_second_states.csv
-    wave_second.py compare --out=solver/newmath/wave_second_compare.csv     (exit 1: one rate at D 3.6, l 16)
+    wave_second.py compare --out=solver/newmath/wave_second_compare.csv     (against main's ring_waves_cause_*.csv: exit 0)
+    wave_second.py constraint
+    wave_second.py rates   --field=vector --out=solver/newmath/wave_second_vector.csv
+    wave_lobes.py  check | zeros | above
 
 ## Contents
 

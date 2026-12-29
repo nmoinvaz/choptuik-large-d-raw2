@@ -34,3 +34,56 @@ Ray runs (samples, ring search, most turns) take under 15 min. Ring ends between
 - Control: --mutate=weight (weight 1 in place of c) must fail.
 - Expect the split at p = 0 to give the input a share of the fall of 2 Re lambda (3.4 to 3.6, l 2, 4, 8) under 15%, far below
   my a^-2 (19 to 29%) and flat (32 to 42%) weights. Time: under 3 min on 4 processes.
+
+## Item 2, forecasts, written 19:25 UTC, before any run at l = 32
+
+law,l,D_end,constants,fitted_to
+power,32,3.4923,A=0.1681 p=0.4982,l=8 and 16
+log,32,3.4893,K=0.5675,l=16
+power,64,3.4836,A=0.1681 p=0.4982,l=8 and 16
+log,64,3.4811,K=0.5675,l=16
+power,128,3.4775,A=0.1681 p=0.4982,l=8 and 16
+log,128,3.4762,K=0.5675,l=16
+log constant at known l,2,3.5511,K=0.2063,
+log constant at known l,4,3.5397,K=0.3852,
+log constant at known l,8,3.5212,K=0.5038,
+log constant at known l,16,3.5044,K=0.5675,
+
+Expectation: the constant of the log law still rises at the known l (0.21, 0.39, 0.50, 0.57), so the log law from l = 16
+should put the end a little low at l = 32. My guess is D_end(32) between 3.488 and 3.494, D_end(64) between 3.478 and
+3.487.
+
+## Item 2, zero search, 19:34 UTC
+
+About 45 minutes (l = 128 at 9600 points is the slow one). l = 8 and 16 should land within 0.0005 of 3.5212 and 3.5044; l = 32
+below 3.5, since the rate there is -0.157 at D = 3.5.
+
+## Item 1, momentum constraint, written 19:35 UTC before looking
+
+Bar at each node x, from the state's own last harmonics. T_f(x) is the sum of |f_k(x)| over the top eighth of the kept
+harmonics. bar(x) = |omega| M T_a + (c a / x) (max|p| T_p + max|m| T_m). The first term is what dropping the harmonics
+above M does to d a / d theta, the second what it does to the product c a (p^2 - m^2) / 2x.
+Expectation: |residual| <= bar at every node of every state; at D 3.4 and 3.5 the residual falls from M 160 to 192 to
+256, by at least a factor 3 from 160 to 256; more than half of the residual's power is in the top quarter of harmonics.
+
+## Inner edge at l = 128, written 20:37 UTC
+Re at D 3.476215, N 9600: x_in 0.025 and 0.035 agree within 1e-3 and differ from 0.05 (-0.000019) by about -0.023, so 0.05 is too far out. About 8 min.
+
+## Scoring the inner edge forecast and the rerun, 21:13 UTC
+Edge: right, -0.02268 +- 0.00002 for x_in 0.0125 to 0.042 against -0.000019 at 0.05 (lobes_edge128.log).
+Rerun of zeros with x_in 0.035 at l 128: l 8 to 64 unchanged, l 128 ends at 3.47575 +- 0.00002, edge shift below 5e-5. About 70 min at 3 processes.
+
+## vector type (written 2026-12-29 21:25 UTC, before the run)
+
+`rates --field=vector`, 56 jobs, 2 processes: 25 min (l=8 took 19 s, l=12 95 s).  Exit 0.  The ends agree with the given copy
+within 0.0002: vector 3.4776, 3.5166, 3.5238, 3.5221, 3.5173, 3.5093, 3.5035 and test 3.5511, 3.5462, 3.5396, 3.5288, 3.5210,
+3.5108, 3.5043 for l = 2, 3, 4, 6, 8, 12, 16.
+
+zeros rerun, scored 22:26: l=128 3.47575 (forecast 3.47575 +- 0.00002), l=8 to 64 unchanged, largest shift 1.0e-5 (< 5e-5). Right.
+
+## above each end (written 22:27, before the run)
+`above`, 2 processes, 30 min: every leading rate negative, exit 0; `--mutate=below` exit 1; `zeros --l=64 --mutate=edge` exit 1.
+
+## scores, 23:10 UTC
+vector: right. Exit 0; the ends equal the given ones to four decimals. About 13 min against 25 forecast.
+above each end: right. All 17 leading rates negative, exit 0; `--mutate=below` exit 1; `--mutate=edge` exit 1. 40 min against 30 forecast.

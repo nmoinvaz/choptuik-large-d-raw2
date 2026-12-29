@@ -1,0 +1,76 @@
+ok   D=3.45  psi = x^n at l = n = 1.45: nearest rate to -n is off by 2.391e-11 (bar 1e-06)
+ok   D=3.475 psi = x^n at l = n = 1.475: nearest rate to -n is off by 4.467e-11 (bar 1e-06)
+ok   D=3.5   psi = x^n at l = n = 1.5: nearest rate to -n is off by 1.111e-11 (bar 1e-06)
+ok   D=3.55  psi = x^n at l = n = 1.55: nearest rate to -n is off by 1.036e-12 (bar 1e-06)
+test   D=3.45  l=2  re +0.213587 im 1.427025  finer +5.7e-07  dt/2 +7.7e-08  turned down above 0
+test   D=3.475 l=2  re +0.158436 im 1.241425  finer +3.4e-07  dt/2 +5.1e-08  turned down above 0
+test   D=3.5   l=2  re +0.104696 im 1.069400  finer -3.7e-10  dt/2 +3.3e-08  turned down above 0
+test   D=3.55  l=2  re +0.002247 im 0.759700  finer +8.2e-09  dt/2 +1.1e-08  turned down above 1
+test   D=3.45  l=3  re +0.272986 im 1.366184  finer -1.4e-06  dt/2 +3.8e-07  turned down above 0
+test   D=3.475 l=3  re +0.201019 im 1.083683  finer -4.6e-07  dt/2 +2.6e-07  turned down above 0
+test   D=3.5   l=3  re +0.129345 im 0.821446  finer +1.8e-08  dt/2 +1.8e-07  turned down above 0
+test   D=3.55  l=3  re -0.010414 im 0.348517  finer +1.4e-07  dt/2 +6.7e-08  turned down above 1
+test   D=3.45  l=4  re +0.313499 im 1.323026  finer -2.2e-06  dt/2 +1.4e-06  turned down above 0
+test   D=3.475 l=4  re +0.226926 im 0.943018  finer -1.6e-06  dt/2 +9.8e-07  turned down above 0
+test   D=3.5   l=4  re +0.138992 im 0.589956  finer +8.9e-07  dt/2 +6.6e-07  turned down above 0
+test   D=3.55  l=4  re -0.035758 im 0.047307  finer +6.9e-07  dt/2 +2.7e-07  turned down above 1
+test   D=3.45  l=6  re +0.368569 im 1.259974  finer +7.3e-06  dt/2 +3.5e-07  turned down above 0
+test   D=3.475 l=6  re +0.256694 im 0.683914  finer +5.5e-06  dt/2 +2.4e-07  turned down above 0
+test   D=3.5   l=6  re +0.139020 im 0.148079  finer +4.5e-06  dt/2 +1.7e-07  turned down above 0
+test   D=3.55  l=6  re -0.102159 im 0.819800  finer +2.4e-06  dt/2 +7.5e-08  turned down above 1
+test   D=3.45  l=8  re +0.406577 im 1.211840  finer +2.3e-05  dt/2 +1.6e-06  turned down above 0
+test   D=3.475 l=8  re +0.272703 im 0.438877  finer -2.4e-06  dt/2 +1.1e-06  turned down above 0
+test   D=3.5   l=8  re +0.127491 im 0.280690  finer -4.5e-05  dt/2 +7.9e-07  turned down above 0
+test   D=3.55  l=8  re -0.177599 im 1.580811  finer -2.8e-05  dt/2 +3.6e-07  turned down above 1
+test   D=3.45  l=12 re +0.459389 im 1.135069  finer +2.1e-08  dt/2 +4.9e-07  turned down above 0
+test   D=3.475 l=12 re +0.287356 im 0.033262  finer +1.4e-08  dt/2 +3.4e-07  turned down above 0
+test   D=3.5   l=12 re +0.090438 im 1.121949  finer +5.4e-09  dt/2 +2.4e-07  turned down above 0
+test   D=3.55  l=12 re -0.338781 im 0.563477  finer +4.3e-07  dt/2 +1.1e-07  turned down above 1
+test   D=3.45  l=16 re +0.496627 im 1.070918  finer +4.3e-07  dt/2 +2.5e-06  turned down above 0
+test   D=3.475 l=16 re +0.291496 im 0.493951  finer +3.5e-07  dt/2 +1.8e-06  turned down above 0
+test   D=3.5   l=16 re +0.045537 im 1.718190  finer +3.7e-07  dt/2 +1.2e-06  turned down above 0
+test   D=3.55  l=16 re -0.505420 im 0.936880  finer -2.8e-06  dt/2 +5.9e-07  turned down above 1
+vector D=3.45  l=2  re +0.059540 im 0.251936  finer -8.4e-09  dt/2 +3.0e-08  turned down above 1
+vector D=3.475 l=2  re +0.005411 im 0.082262  finer +1.1e-07  dt/2 +2.2e-08  turned down above 1
+vector D=3.5   l=2  re -0.046155 im 0.075340  finer +6.8e-07  dt/2 +1.0e-08  turned down above 1
+vector D=3.55  l=2  re -0.141712 im 0.360246  finer -2.7e-07  dt/2 -2.9e-09  turned down above 1
+vector D=3.45  l=3  re +0.193128 im 0.594523  finer +5.8e-07  dt/2 +2.3e-07  turned down above 0
+vector D=3.475 l=3  re +0.119412 im 0.321520  finer +2.9e-06  dt/2 +1.5e-07  turned down above 0
+vector D=3.5   l=3  re +0.047054 im 0.067891  finer +1.1e-06  dt/2 +9.6e-08  turned down above 1
+vector D=3.55  l=3  re -0.091750 im 0.390268  finer +3.5e-07  dt/2 +2.3e-08  turned down above 1
+vector D=3.45  l=4  re +0.262582 im 0.743499  finer +9.9e-07  dt/2 +1.1e-06  turned down above 0
+vector D=3.475 l=4  re +0.173653 im 0.370189  finer +1.7e-06  dt/2 +7.2e-07  turned down above 0
+vector D=3.5   l=4  re +0.084363 im 0.023261  finer -1.8e-05  dt/2 +5.6e-07  turned down above 0
+vector D=3.55  l=4  re -0.091041 im 0.603511  finer -1.1e-06  dt/2 +1.7e-07  turned down above 1
+vector D=3.45  l=6  re +0.341330 im 0.870970  finer -1.1e-05  dt/2 +3.1e-07  turned down above 0
+vector D=3.475 l=6  re +0.226943 im 0.299032  finer -7.5e-06  dt/2 +2.1e-07  turned down above 0
+vector D=3.5   l=6  re +0.107624 im 0.232956  finer -5.8e-06  dt/2 +1.5e-07  turned down above 0
+vector D=3.55  l=6  re -0.135030 im 1.194166  finer -3.3e-06  dt/2 +6.2e-08  turned down above 1
+vector D=3.45  l=8  re +0.389050 im 0.918428  finer +3.5e-05  dt/2 +1.5e-06  turned down above 0
+vector D=3.475 l=8  re +0.252743 im 0.148362  finer +5.6e-05  dt/2 +1.0e-06  turned down above 0
+vector D=3.5   l=8  re +0.105648 im 0.568398  finer +3.0e-04  dt/2 +6.9e-07  turned down above 0
+vector D=3.55  l=8  re -0.200682 im 1.789038  finer -3.0e-05  dt/2 +3.2e-07  turned down above 1
+vector D=3.45  l=12 re +0.450056 im 0.938131  finer +7.2e-09  dt/2 +4.7e-07  turned down above 0
+vector D=3.475 l=12 re +0.275928 im 0.228414  finer +1.0e-08  dt/2 +3.3e-07  turned down above 0
+vector D=3.5   l=12 re +0.077611 im 1.315297  finer +7.6e-09  dt/2 +2.3e-07  turned down above 0
+vector D=3.55  l=12 re -0.353067 im 0.373336  finer +1.9e-07  dt/2 +1.1e-07  turned down above 1
+vector D=3.45  l=16 re +0.490714 im 0.922620  finer +3.1e-07  dt/2 +2.5e-06  turned down above 0
+vector D=3.475 l=16 re +0.283721 im 0.641005  finer +3.0e-07  dt/2 +1.7e-06  turned down above 0
+vector D=3.5   l=16 re +0.036539 im 1.572471  finer +3.7e-07  dt/2 +1.2e-06  turned down above 0
+vector D=3.55  l=16 re -0.515700 im 1.080200  finer -2.9e-06  dt/2 +5.8e-07  turned down above 1
+test   l=2  growth ends at D = 3.5511 (parabola differs by 0.0000)
+test   l=3  growth ends at D = 3.5462 (parabola differs by 0.0000)
+test   l=4  growth ends at D = 3.5396 (parabola differs by 0.0001)
+test   l=6  growth ends at D = 3.5288 (parabola differs by 0.0002)
+test   l=8  growth ends at D = 3.5210 (parabola differs by 0.0002)
+test   l=12 growth ends at D = 3.5108 (parabola differs by 0.0002)
+test   l=16 growth ends at D = 3.5043 (parabola differs by 0.0001)
+vector l=2  growth ends at D = 3.4776 (parabola differs by 0.0000)
+vector l=3  growth ends at D = 3.5166 (parabola differs by 0.0000)
+vector l=4  growth ends at D = 3.5238 (parabola differs by 0.0001)
+vector l=6  growth ends at D = 3.5221 (parabola differs by 0.0002)
+vector l=8  growth ends at D = 3.5173 (parabola differs by 0.0002)
+vector l=12 growth ends at D = 3.5093 (parabola differs by 0.0002)
+vector l=16 growth ends at D = 3.5035 (parabola differs by 0.0001)
+worst change with resolution 3.00e-04 (bar 2e-3); test wave against wave_second_rates.csv 4.96e-07 (bar 1e-5)
+exit 0

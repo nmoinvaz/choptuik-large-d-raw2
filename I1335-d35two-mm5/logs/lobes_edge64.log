@@ -1,0 +1,15 @@
+l=64  N=3200  x_in=0.08 D=3.475000 re -1.228266 im 0.72575 res 8.8e-11
+l=64  N=3200  x_in=0.08 D=3.500000 re -1.194497 im 0.29996 res 2.5e-10
+l=64  N=3200  x_in=0.08 D=3.540000 re -1.244484 im 1.08119 res 4.3e-10
+l=64  N=6400  x_in=0.08 D=3.475000 re -1.229557 im 0.72825 res 9.8e-09
+l=64  N=3200  x_in=0.08 D=3.440000 re -1.356019 im 1.64870 res 5.6e-09
+l=64  N=3200  x_in=0.08 D=3.540000 re -1.244484 im 1.08119 res 4.3e-10
+l=64  N=3200  growth ends at D = 3.54000 (dRe/dD 1.12)
+l=64  N=6400  x_in=0.08 D=3.500000 re -1.195651 im 0.29744 res 1.0e-09
+l=64  N=6400  x_in=0.08 D=3.540000 re -1.245388 im 1.08401 res 4.8e-09
+l=64  N=6400  x_in=0.08 D=3.440000 re -1.357503 im 1.65138 res 1.4e-10
+l=64  N=6400  x_in=0.08 D=3.540000 re -1.245388 im 1.08401 res 4.8e-09
+l=64  N=6400  growth ends at D = 3.54000 (dRe/dD 1.12)
+{'l': 64, 'D_end': '3.54000', 'N': 6400, 'D_end_coarse': '3.54000', 'N_coarse': 3200, 'x_in': '0.08', 'shift_x_in_halved': '1.9e+00', 'slope': '1.12'}
+largest change of D_end with resolution or inner edge 1.9e+00 (bar 5e-05)
+exit 1
