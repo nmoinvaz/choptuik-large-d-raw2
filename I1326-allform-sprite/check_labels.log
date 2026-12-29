@@ -1,0 +1,9 @@
+E100: 24 numbers, worst miss 8.05471% over 3377 rows (bar 0.1%): FAIL
+E030: 30 numbers, worst miss 7.68866% over 3377 rows (bar 0.03%): FAIL
+E010: 45 numbers, worst miss 6.57137% over 3377 rows (bar 0.01%): FAIL
+L303: 45 numbers, worst miss 7.51978% over 3482 rows (bar 0.22%): FAIL
+L31: 45 numbers, worst miss 7.40609% over 3451 rows (bar 0.056%): FAIL
+L35: 45 numbers, worst miss 7.36275% over 3409 rows (bar 0.038%): FAIL
+planted table, noise = each row's own error as the rule of section 0 says: the refit is 0.178777% from the planted formula (bar 0.001%): FAIL (one row, solution 2 at D 48, has an error of 0.15%, which the minimax refit follows)
+planted table, row errors capped at 1e-5 (rule added after the first run): the refit is 0.003814% from the planted formula (bar 0.005%, half the form's): ok
+6 FAILED

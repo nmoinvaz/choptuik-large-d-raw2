@@ -1,0 +1,85 @@
+$ nice -n 10 ~/venv/bin/python solver/newmath/period_every.py check
+planted table, row errors capped at 1e-5 (rule added after the first run): the refit is 0.003814% from the planted formula (bar 0.005%, half the form's): ok
+PASS
+exit 0
+
+$ nice -n 10 ~/venv/bin/python solver/newmath/period_every.py check --mutate=move
+planted table, row errors capped at 1e-5 (rule added after the first run): the refit is 0.003814% from the planted formula (bar 0.005%, half the form's): ok
+5 FAILED
+exit 1
+
+$ nice -n 10 ~/venv/bin/python solver/newmath/period_every.py check --mutate=labels
+planted table, row errors capped at 1e-5 (rule added after the first run): the refit is 0.003814% from the planted formula (bar 0.005%, half the form's): ok
+6 FAILED
+exit 1
+
+$ nice -n 10 ~/venv/bin/python solver/newmath/period_every.py check --mutate=coef
+planted table, row errors capped at 1e-5 (rule added after the first run): the refit is 0.003814% from the planted formula (bar 0.005%, half the form's): ok
+1 FAILED
+exit 1
+
+$ nice -n 10 ~/venv/bin/python solver/newmath/period_every.py check --mutate=plant
+planted table, row errors capped at 1e-5 (rule added after the first run): the refit is 0.148795% from the planted formula (bar 0.005%, half the form's): FAIL
+1 FAILED
+exit 1
+
+$ nice -n 10 ~/venv/bin/python solver/newmath/period_every.py check --mutate=formula
+planted table, row errors capped at 1e-5 (rule added after the first run): the refit is 0.003814% from the planted formula (bar 0.005%, half the form's): ok
+1 FAILED
+exit 1
+
+$ ~/venv/bin/python solver/newmath/period_every_asym.py /tmp/a.csv
+PASS []
+exit 0
+
+$ ~/venv/bin/python solver/newmath/period_every_asym.py /tmp/a.csv --mutate=labels
+FAIL [('s_n15', 8, '7.6533'), ('s_n15', 9, '7.6435'), ('s_n15', 10, '7.6093'), ('s_n15', 12, '7.5588'), ('s_n15', 14, '7.4709'), ('s_n15', 16, '7.4035'), ('s_n15', 18, '7.2993'), ('s_n15', 20, '7.2217
+exit 1
+
+$ ~/venv/bin/python solver/newmath/period_every_why1.py /tmp/w.csv
+control q = k (must fail): fails: same sign at 0% of 15 points; crossings [] against [5.51, 6.81], r = +nan
+controls ok
+exit 0
+
+$ ~/venv/bin/python solver/newmath/period_every_why1.py /tmp/w.csv --mutate=swap
+control q = k (must fail): fails: same sign at 0% of 15 points; crossings [] against [5.51, 6.81], r = +nan
+CONTROL MISBEHAVES
+exit 1
+
+$ ~/venv/bin/python solver/newmath/plot_period_every.py /tmp/p.svg
+wrote /tmp/p.svg worst miss 0.00905% over 3377 rows (bar 0.01%)
+exit 0
+
+$ ~/venv/bin/python solver/newmath/plot_period_every.py /tmp/p.svg --mutate=shift
+wrote /tmp/p.svg worst miss 0.05868% over 3377 rows (bar 0.01%)
+exit 1
+
+$ ~/venv/bin/python solver/newmath/period_every.py 4 4.6
+12.490034014
+x = 1.5385; error estimate 1% (worst left-out miss of 'k 4 to 50, x above 1', E010); worst miss in the fit 0.01% or less
+exit 0
+
+$ ~/venv/bin/python wrap_prose.py --since 5392d459c
+0 of 370 files gained prose lines over 120 since 5392d459c
+exit 0
+
+$ ~/venv/bin/python proof_status_lint.py
+proof_status_lint: 0 lines listed, 56 results in the reference
+exit 0
+
+$ ~/venv/bin/python check_links.py
+3130 links checked, 0 broken (40 in quoted proposal text, also resolved from the root); 0 split table rows
+exit 0
+
+$ ~/venv/bin/python make_doc_index.py check
+check: pass
+exit 0
+
+$ ~/venv/bin/python check_csv_makers.py
+860 tracked CSVs: 761 named by a script, 169 covered by the registry (71 by both), 148 registry rows
+exit 0
+
+$ ~/venv/bin/python check_la_sites.py
+check_la_sites: 397 files (369 under solver/proof, 28 outside it), 3215 sites, 3215 exempt (132 in the 30 files of the claim of #1159, 3083 outside it), 0 left, 0 stale exemptions, 0 false premises
+exit 0
+
