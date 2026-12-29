@@ -1,0 +1,1 @@
+while true; do ps -eo rss,cmd | grep "mode_finite.py" | grep -v grep | grep -v rsswatch | awk '{s+=$1} END {printf "%s %d MB\n", strftime("%H:%M:%S"), s/1024}' >> $HOME/Source/out-chaind/new/I1326-chaind-dh370/logs/rss.log; sleep 20; done

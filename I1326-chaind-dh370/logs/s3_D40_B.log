@@ -1,0 +1,11 @@
+s3_D40_M33_J60_a0.08: D 40.0, omega 3.2505414937, rho_v 0.7390, s 0.5173, block J 60 M 29; state: relative residual 2.5e-14, Delta - table None
+  n 3660: build 19 s, eig 69 s, 7 eigenvalues with Re > -0.1 and |Im| <= 1.05 omega; largest Re of all 3.545
+  known modes: lam 0 off by 6.7e-03, lam 1 off by 1.1e-04
+  Hessenberg determinant against slogdet of -A - lam at two points: phase differs by 2.9e-05, log |det| by 3.1e-05
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.25: +7.000000 (110 points, largest phase step 0.80), list 7  7 s
+  wrote /home/nathan/Source/out-chaind/new/I1326-chaind-dh370/sol3/s3_D40_B_M29_J60_s0.5173.json
+    +2.7657936 +1.3301262i
+    +2.1466803 +0.4225801i
+    +1.7457801 +0.0000124i
+known modes FAIL
+  winding step 0.25: +7.000000 against the list's 7: ok

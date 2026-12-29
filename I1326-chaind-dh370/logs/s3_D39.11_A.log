@@ -1,0 +1,15 @@
+s3_D39.11_M41_J200_a0.08: D 39.11, omega 3.2295737312, rho_v 0.7840, s 0.6664, block J 100 M 33; state: relative residual 2.1e-13, Delta - table 1.554312234475219e-14
+  n 6868: build 111 s, eig 395 s, 7 eigenvalues with Re > -0.1 and |Im| <= 1.05 omega; largest Re of all 3.541
+  known modes: lam 0 off by 1.8e-08, lam 1 off by 2.0e-08
+  Hessenberg determinant against slogdet of -A - lam at two points: phase differs by 1.3e-08, log |det| by 4.5e-08
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.25: +7.000000 (110 points, largest phase step 0.78), list 7  18 s
+  winding of det along Re -0.1..6.5, Im +-1.05 omega, step 0.125: +7.000000 (154 points, largest phase step 0.77), list 7  26 s
+  wrote /home/nathan/Source/out-chaind/new/I1326-chaind-dh370/sol3/s3_D39.11_A_M33_J100_s0.6664.json
+    +2.7654491 +1.3132823i
+    +2.1480057 +0.4087258i
+    +1.7347816 -0.0000000i
+    +1.0000000 +0.0000000i
+    -0.0000000 -0.0000000i
+known modes ok
+  winding step 0.25: +7.000000 against the list's 7: ok
+  winding step 0.125: +7.000000 against the list's 7: ok
