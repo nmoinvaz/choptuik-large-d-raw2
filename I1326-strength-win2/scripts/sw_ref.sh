@@ -1,6 +1,6 @@
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 cd D:/choptuik-strength
-O=D:/choptuik-strength-out; P=C:/Users/nathan/Source/venv-i1274/Scripts/python.exe
+O=D:/choptuik-strength-out; P=~/Source/venv-i1274/Scripts/python.exe
 wait-arriba proc --full 'sw_near\.sh' --timeout 90m
 wait-arriba proc --full 'sw_off3\.sh' --timeout 30m
 run() { f=$(ls $O/states/fin/s$1_D$2_*.txt); $P solver/newmath/pull_strength.py switch $1 $2 $f --reaction=$O/reaction --switch=$3 --start=$4 --J=80 --M=17 --csv=$O/sw_ref.csv; }

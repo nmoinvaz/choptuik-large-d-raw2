@@ -1,6 +1,6 @@
 cd D:/choptuik-strength
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-P=C:/Users/nathan/Source/venv-i1274/Scripts/python.exe
+P=~/Source/venv-i1274/Scripts/python.exe
 run() { echo "=== $*"; nice -n 10 $P solver/newmath/pull_strength.py "$@" 2>&1 | grep -E "\[ok\]|\[FAIL\]|PASS|FAIL|Error|Traceback" | tail -8; echo "exit ${PIPESTATUS[0]}"; date -u +%H:%M:%S; }
 run check D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n2.txt
 for m in drop recur psi; do run check D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n2.txt --mutate=$m; done

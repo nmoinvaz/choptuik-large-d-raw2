@@ -1,6 +1,6 @@
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 cd D:/choptuik-strength
-O=D:/choptuik-strength-out; P=C:/Users/nathan/Source/venv-i1274/Scripts/python.exe
+O=D:/choptuik-strength-out; P=~/Source/venv-i1274/Scripts/python.exe
 run() { f=$(ls $O/states/fin/s$1_D$2_*.txt); $P solver/newmath/pull_strength.py switch $1 $2 $f --reaction=$O/reaction --switch=$3 --start=solved --J=$4 --M=17 --csv=$5 $6; echo "exit $?"; }
 run 3 32.5204 none 60 $O/scratch/sw_mutate.csv --mutate=sign
 run 3 27.8642 none 80 $O/sw_ref.csv
