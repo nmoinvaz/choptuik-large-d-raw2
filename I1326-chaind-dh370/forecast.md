@@ -12,9 +12,9 @@ Result forecast: sol 3 at D 44 and 40: 5 growing modes, known modes within 1e-3 
 Sol 4 at D 45: 7 growing; D 35: the pair m = 1 gets near the real axis (the models put its Im at 0.01 to 0.23): the count may change, which would be a result.
 Dots: within 0.1 of M10's forecast for sol 3 D 44 (round 2 split B worst was 8% of a step = 0.09 at D 46).
 
-## F2 (written 2026-12-29 00:33 UTC, after t5's reordering at 00:31)
+## F2 (written 2026-12-29 00:33 UTC, after the stored reordering at 00:31)
 
-Order asked by t5: solution 4 at D 45 then 35; solution 3 at D 44, 40, 28; solution 2 down to D 35, 28, 20.
+Order asked by the maintainer: solution 4 at D 45 then 35; solution 3 at D 44, 40, 28; solution 2 down to D 35, 28, 20.
 Changes to F1:
 - No conv_v state of solution 2 at D 46.1451 exists (raw2 I1326-finite-modes has spectra only; its states were not saved).  Solution 2 is continued from its stored D 55 state (M 33, J 60): steps 46.1451, 35, 28, 20.  D 46.1451 is a stepping stone (its rates are in the table already).
 - Solution 3 continues from the D 40 state to D 34 and 28 once its first continue (D 52, 48, 44, 40) ends.
@@ -26,15 +26,15 @@ Result forecasts (chain_finite_forecast.csv, models fitted on every stored rate;
 Time forecasts (sprite times, divided by 2 for this slower core; unverified): sol 3 continue 4 steps 15 min, sol 3 D 34 and 28 10 min, sol 2 continue 4 steps 15 min, sol 4 continue 4 steps 30 min.  Spectra: sol 3 per D (A with winding at two step sizes + B) 8 min; sol 4 per D 20 min; sol 2 per D 6 min.
 Score after the runs.
 
-## F3 (t5's forecasts, received 2026-12-29 01:08 UTC, written by t5 before the runs below; not mine and not used to tune any model)
+## F3 (the stored forecasts, received 2026-12-29 01:08 UTC, written by the maintainer before the runs below; not mine and not used to tune any model)
 
 Solution 3, first pair Im (absolute, as in the rates tables): D 37 0.37; D 34 0.30 to 0.32; D 31 0.20 to 0.26; D 28 still a pair, 0.08 to 0.19; the pair meets the real line between D 24 and 29.
-Earlier t5 forecasts (01:05): D 44 0.476 (run: 0.479804), D 40 0.414 (run: 0.422596).
-Rule from t5: if D 28 still shows a pair, continue solution 3 to D 26 and 24 before solution 2; below D 40 raise J first when a known mode is off by more than 1e-3; block B at D 40 has its known mode off by 6.7e-3, noted in the CSV.
+Earlier the maintainer forecasts (01:05): D 44 0.476 (run: 0.479804), D 40 0.414 (run: 0.422596).
+Rule from the maintainer: if D 28 still shows a pair, continue solution 3 to D 26 and 24 before solution 2; below D 40 raise J first when a known mode is off by more than 1e-3; block B at D 40 has its known mode off by 6.7e-3, noted in the CSV.
 
-## F4 (t5's forecasts, written 2026-12-29 01:37 UTC before my runs on the accurate states; not mine, not used to tune any model)
+## F4 (the stored forecasts, written 2026-12-29 01:37 UTC before my runs on the accurate states; not mine, not used to tune any model)
 
-Im of the first pair, middle (range). Spectra on t5's accurate states (rawpush-rt3 I1326-ninth-mm5/newton/nodes, J 170 to 200, periods equal to the table to 1e-12).
+Im of the first pair, middle (range). Spectra on the stored accurate states (rawpush-rt3 I1326-ninth-mm5/newton/nodes, J 170 to 200, periods equal to the table to 1e-12).
 
 | Solution | D | Forecast |
 |---|---|---|
@@ -47,13 +47,13 @@ Im of the first pair, middle (range). Spectra on t5's accurate states (rawpush-r
 | 2 | 28.5071 | 0.416 (0.38 to 0.50) |
 | 2 | 23.8003 | 0.25 (0.09 to 0.43) |
 
-Order set by t5: solution 3 at 39.11 (block A J 100 M 33, block B J 120 M 29), then 3 at 32.5204, 27.8642, 24.4812; solution 4 at 45.6005, 38.9488, 34.116; solution 2 at 28.5071, 23.8003, 20.4744; solution 5 last. Quote a point only when both blocks agree, the known modes hold to 1e-4 and the winding equals the list.
+Order set by the maintainer: solution 3 at 39.11 (block A J 100 M 33, block B J 120 M 29), then 3 at 32.5204, 27.8642, 24.4812; solution 4 at 45.6005, 38.9488, 34.116; solution 2 at 28.5071, 23.8003, 20.4744; solution 5 last. Quote a point only when both blocks agree, the known modes hold to 1e-4 and the winding equals the list.
 
 ## F5 (model forecasts for the accurate-state targets, written 2026-12-29 02:29 UTC)
 
 `chain_finite.py forecast` (models M3 N, M6, M7, M9, M10 fitted on all rows of mode_finite.csv, no new data) for solution 3 at D 39.11, 32.5204, 27.8642, 24.4812; solution 4 at 45.6005, 38.9488, 34.116 (plus the earlier 50, 45, 40, 35); solution 2 at 28.5071, 23.8003, 20.4744; solution 5 at 49.7935, 46.9096. File: solver/newmath/chain_finite_forecast.csv. Solution 3 at D 39.11 and 32.5204 had already been run when this was written (their inputs are not used by the models); the later D were not.
 
-## F6 (t5's forecasts for solution 4 at D 34.116, received 2026-12-29 03:20 UTC, written before the run; not mine)
+## F6 (the stored forecasts for solution 4 at D 34.116, received 2026-12-29 03:20 UTC, written before the run; not mine)
 
 Still a pair just above its meeting (meeting at D 33.6, the same k/(D - 2) = 0.1266 as solution 3), or two real rates.
 
@@ -69,5 +69,5 @@ Still a pair just above its meeting (meeting at D 33.6, the same k/(D - 2) = 0.1
 | 4 | 38.9488 | 0.18 (two real to 0.37) | 0.240126 | pair, not two real; 0.06 above the middle (33%) |
 | 4 | 34.116 | pair just above its meeting, or two real | pair, first pair Im 0.124677 (block A, known mode off 2.2e-3: block C pending) | pair |
 
-Every forecast of the middle that missed, missed on the high side: the first pair's Im falls more slowly than the models and the t5 forecasts had it.
+Every forecast of the middle that missed, missed on the high side: the first pair's Im falls more slowly than the models and the the maintainer forecasts had it.
 Model forecasts F5 are scored by `chain_finite.py scorenew` (chain_finite_new.csv); D 44 and D 40 forecasts (0.476, 0.414) were scored on J 60 states whose period is off the table and are not quoted.
