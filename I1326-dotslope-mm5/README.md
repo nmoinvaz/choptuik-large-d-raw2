@@ -23,3 +23,4 @@ scale of 0.6, smaller blocks) that the CSVs do not use. `noise.py` fits solution
 value (output `noise.log`), and `guard.log` is the control that the table refuses solution 6 at `--s=0.6`.
 
 `review/`: the checks and controls run again on 29 December 2026, and the slopes of solution 8 (`slopes_8.log`). Home folders in the logs are written as ~.
+`review/slopes_8c.log`: solution 8 from `review/states_inf/n8.txt` (41 harmonics, 90 powers). `review/solves/`: the `mode_finite.py` spectra of solutions 7 to 9 behind `solver/newmath/dot_slope_blind_solves.csv`.
