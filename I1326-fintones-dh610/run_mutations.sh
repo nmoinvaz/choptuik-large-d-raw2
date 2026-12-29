@@ -1,9 +1,9 @@
 #!/bin/bash
 # runs check and each --mutate= control; writes check_summary.txt
-cd /home/nathan/Worktrees/choptuik-large-d/fintones/solver/newmath
+cd ~/Worktrees/choptuik-large-d/fintones/solver/newmath
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-P=/home/nathan/Source/venv-1326n/bin/python
-O=/home/nathan/Source/out-fintones
+P=~/Source/venv-1326n/bin/python
+O=~/Source/out-fintones
 : > $O/check_summary.txt
 for m in none c1 half sign ecoef e0 shift twin chain arbe omega; do
   a=; [ $m != none ] && a=--mutate=$m

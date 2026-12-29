@@ -1,0 +1,13 @@
+[    0 s] PASS  e = 0 first order, solution 2: averaged tone 2.137846 5.481341 against the table 2.137846 5.481341, miss 1.6e-07 (bound 5e-6)
+[    1 s] PASS  e = 0 second order, solution 2: corrected tone 2.205294 5.378254 against the table 2.205294 5.378254, miss 2.0e-07 (bound 2e-4)
+[    2 s] PASS  e = 0 first order, solution 3: averaged tone 2.135463 5.770316 against the table 2.135463 5.770316, miss 3.0e-07 (bound 5e-6)
+[    3 s] PASS  e = 0 second order, solution 3: corrected tone 2.155970 5.687994 against the table 2.155970 5.687994, miss 1.2e-07 (bound 2e-4)
+[    4 s] PASS  J 60 and J 80, solution 2: first tones differ by 2.4e-14 (bound 1e-6)
+[    7 s] FAIL  front L = 2 at finite e, solution 2 D 35.4278: the stack's real tone is nan (K 6, J 40; bound 3e-3 of truncation)
+[   16 s] FAIL  e changes the pair, solution 2 D 35.4278: sq +nan with e, +0.3300 with e = 0 (bound 0.05)
+[   45 s] PASS  float64 and arb eigenvalues of the first tone, k 6, x 0.1, J 80: 0.41703295+1.23176557j and 0.41703295+1.23176557j, miss 5.3e-10 (bound 1e-7)
+[   45 s] FAIL  high reproduces its stored row, k 6, x 0.1: mean 1.41703295 and Im L 1.23176557 against 2.417032948 and 1.231765566, miss 1.0e+00 (bound 1e-6)
+[   45 s] PASS  growth of dot 1 against 1/omega^2, solutions 4-8: limit 1.9398 slope 4.6719 (the quoted 1.9398 and 4.672, bound 5e-4, 5e-3)
+[   45 s] PASS  planted twin block: the two block eigenvalues are 7.7e-15 from the exact stack's (bound 1e-9), P 0.093700-0.004000j
+[   45 s] PASS  planted chain of dots: dot 1 from the cubic through dots 2 to 5: 1.772000000 against 1.772000000 (bound 1e-9)
+[   45 s] FAILED: front L = 2 at finite e, solution 2 D 35.4278, e changes the pair, solution 2 D 35.4278, high reproduces its stored row, k 6, x 0.1

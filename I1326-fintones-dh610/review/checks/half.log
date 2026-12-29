@@ -1,0 +1,11 @@
+[    0 s] FAIL  e = 0 first order, solution 2: no first tone
+[    0 s] FAIL  e = 0 first order, solution 3: no first tone
+[    1 s] FAIL  J 60 and J 80, solution 2: first tones differ by inf (bound 1e-6)
+[    4 s] PASS  front L = 2 at finite e, solution 2 D 35.4278: the stack's real tone is 2.00000 (K 6, J 40; bound 3e-3 of truncation)
+[   12 s] PASS  e changes the pair, solution 2 D 35.4278: sq +0.3057 with e, +0.2294 with e = 0 (bound 0.05)
+[   35 s] FAIL  float64 and arb eigenvalues of the first tone, k 6, x 0.1, J 80: 0.33467866+0.75834460j and 0.41703295+1.23176557j, miss 4.8e-01 (bound 1e-7)
+[   35 s] FAIL  high reproduces its stored row, k 6, x 0.1: mean 2.33467866 and Im L 0.75834460 against 2.417032948 and 1.231765566, miss 4.7e-01 (bound 1e-6)
+[   35 s] PASS  growth of dot 1 against 1/omega^2, solutions 4-8: limit 1.9398 slope 4.6719 (the quoted 1.9398 and 4.672, bound 5e-4, 5e-3)
+[   35 s] PASS  planted twin block: the two block eigenvalues are 7.5e-15 from the exact stack's (bound 1e-9), P 0.093700-0.004000j
+[   35 s] PASS  planted chain of dots: dot 1 from the cubic through dots 2 to 5: 1.772000000 against 1.772000000 (bound 1e-9)
+[   35 s] FAILED: e = 0 first order, solution 2, e = 0 first order, solution 3, J 60 and J 80, solution 2, float64 and arb eigenvalues of the first tone, k 6, x 0.1, J 80, high reproduces its stored row, k 6, x 0.1

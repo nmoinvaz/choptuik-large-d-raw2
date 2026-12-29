@@ -12,3 +12,5 @@ Commands (from solver/newmath, one thread each, `nice -n 10`):
   k 12 to 20 (`--x0=0`, one x per file); `high/merge.log`: `merge --in=<those CSVs>` (mode_tones_finite_high*.csv).
 - `checks/check_<mutation>.log`, `checks/check_summary.txt`: `check` and each `--mutate=` control (`run_mutations.sh`).
 - `ablate_s3_D24.log`: `ablate` (J 30, M 15; not converged, no split quoted). `forecast.md`: forecasts and their scores.
+
+`review/`: the checks of the review (29 December 2026). `avg_*`: `mode_tones_finite_check.py avg` and its controls. `k2` to `k4`, `k3n`, `m4a`, `m4b`: its `full` on 8 families, N 56, 44, 72 and 88. `copies_*`: its `copies`. `stk*`: the stack of `mode_tones_finite.py` at other sizes. `checks/`: `check` and its ten controls again. Home folders in the logs are written as ~.
