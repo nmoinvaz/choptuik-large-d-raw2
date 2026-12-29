@@ -45,3 +45,24 @@ solution 100 times (J M^2 ratio)^1.15 and (words/6 or /8)^2. Delta at 175: my om
 Delta 0.390708678795 against 0.390738 forecast (-2.9e-5).
 125 (7,4; 4 threads): 1700 s a step from 110's 1050 s. Leap 15 steps 7.1 h, M 10 steps 5.7 h, J+20 10 steps 4.8 h.
 The row is due about 22:00 UTC on the 29th. A solve past 3 times its hours is looked into.
+
+## 12:05 (29th) 125, M 105 again, then J+20 (chain_125.sh), words 7,4, same binary
+M 105 was stopped at 12:00:19 after 2 steps of 2.94e+35. The same opening converged in other solves: 110's step in M
+(3.14e+26 twice, then 9.8e11, 2.9e-2), its step in J (4.28e+28 twice) and 125's leap (4.52e+49 twice, then 2.8e40).
+Forecast: it 0 step 2.94e+35 again, it 2 at most 1e+28, it 3 at most 1e+20, converged in 9 to 11 steps.
+If it 2 or it 3 misses, the guess of too few fraction words stands: stop, and run 8,4.
+Time: 1300 s a step at 4 threads, so 3.6 h for M 105 and 3.2 h for J+20; less with 8 threads.
+- scored 13:02: it 2 step 3.21e+21 (at most 1e28), it 3 4.77e+06 (at most 1e20): both met, so not too few words.
+  About 900 s a step at 8 threads.
+
+## Solution 150 (written 2026-12-29 17:39 UTC, before the solve)
+
+- Start guess from the solved states 75, 90, 100, 110, 125 (`ladder_climb.py leap up 150 105 --near=75,90,100,110,125 --more=125`, no solve):
+  omega 18.488478, A 25.665159, Delta 0.339843.  Without 75: 0.339842; without 75 and 80: 0.339844.
+  The law's stored forecast (ladder_inf_beyond.csv): Delta 0.339943.  The guess lies 1.0e-4 below it; 110 and 125 came out
+  2.9e-5 and 5.5e-5 below theirs.
+- Words 8,5, 8 threads, bin2/ladder (main 06422216e, sha256 9c2767457a59...).  Leap M 105 J 1296, then M 113 J 1296.  No J step.
+- Time: leap about 18 steps of 1500 s, 7.5 h; M 113 about 11 steps of 1700 s, 5.2 h.
+- Memory, scaled from 125's 8.41 GB by J and words: 12 GB at M 105, 14 GB at M 113.
+- Bars for the leap: step at it 2 at most 1e-5 of the step at it 1, and at it 3 at most 1e-2 of the step at it 2.
+  (110 and 125 leaps: 3e-7 and 6e-10 at it 2, 3e-5 and 6e-6 at it 3.)

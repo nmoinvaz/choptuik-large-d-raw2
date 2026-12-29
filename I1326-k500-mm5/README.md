@@ -16,4 +16,8 @@ Code: branch `wip/i1326-k500` of the code repository; the solver binary is built
   threads; `forecast.md`: the forecasts written before the runs.
 - `s110/`: solution 110, its row (`ladder_inf_high.csv`), the states of the leap (`n110_M97`), of the step in M
   (`n110_M105`) and of the step in J (`n110_Jup`), gzipped, with the solver's logs (`x110.txt.log` is the leap's) and the
-  start of the leap (`start110.txt.gz`). `chain.log` is the chain's log to 04:35 UTC on 2026-12-29.
+  start of the leap (`start110.txt.gz`).
+- `s125/`: solution 125 the same way (`x125.txt.log` is the leap's, words 7,4). `n125_M105_stopped.log` is a first run of
+  the step in M that was stopped after 2 Newton steps, while its step was still large; the rerun on the same words
+  converged. `chain_125.sh` ran the steps in M and J.
+- `chain_150.sh`: solution 150, started 2026-12-29 17:39 UTC. `chain.log` is the chains' log up to that start.

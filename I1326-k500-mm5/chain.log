@@ -32,3 +32,46 @@ solution 110: M 105 -> 97, J 959 -> 979, a 0.002032 -> 0.002032
 ## solution 125 step leap words 7,4 threads 4
 2026-12-29 04:33:49
 solution 125 from [70, 80, 90, 100, 110]: M 97 J 1085 a 0.001802  start omega 17.027461 A 23.528581
+   it 14  |R| 2.86e-07  step 1.96e-07  center 1.88e-09  d omega -6.91e-09  18 eliminations over 1028 decades, 1210.3 s  A 23.528476807558501  omega 17.027589117695765  fields to 1.8e+08
+   it 15  |R| 3.72e-15  step 2.48e-14  center 6.44e-16  d omega -6.43e-16  18 eliminations over 1028 decades, 1199.1 s  A 23.528476807558505  omega 17.027589117695765  fields to 1.8e+08
+   it 16  |R| 9.18e-29  step 7.82e-28  center 4.03e-30  d omega -1.44e-29  18 eliminations over 1028 decades, 1135.1 s  A 23.528476807558505  omega 17.027589117695765  fields to 1.8e+08
+   solved to |R| 3.79e-56 
+   17 steps, 22422 s, exit 0, peak 7.42 GB
+solution 125  M 97  J 1085  omega 17.027589117696  A 23.528476807559  off the start by +0.0021 -0.0012 steps
+solution 125  turns 125.26244, less the remainder 0.25877 of the others: number 125.00367
+## solution 125 step M words 7,4 threads 4
+2026-12-29 10:47:37
+solution 125: M 105 J 1085 a 0.001802
+   fixed point of 7 fraction and 4 integer words
+   it 0  |R| 8.30e-08  step 2.94e+35  center 6.84e-15  d omega -2.16e-15  19 eliminations over 1088 decades, 1230.0 s  A 23.528476807558501  omega 17.027589117695761  fields to 1.8e+08
+   it 1  |R| 6.26e+21  step 2.94e+35  center 7.04e-15  d omega -8.63e-16  19 eliminations over 1088 decades, 1604.7 s  A 23.528476807558501  omega 17.027589117695761  fields to 1.2e+42 
+   2 steps, 4362 s, exit -15, peak 8.45 GB
+## chain exit 1 2026-12-29 12:00:19
+{"started":true,"status":"working","turn":4579}
+## solution 125 step M words 7,4 threads 8
+2026-12-29 12:02:51
+solution 125: M 105 J 1085 a 0.001802
+   it 8  |R| 1.86e-09  step 2.08e-09  center 1.74e-11  d omega -6.30e-11  19 eliminations over 1088 decades, 796.9 s  A 23.528475234041917  omega 17.027586716613129  fields to 1.8e+08
+   it 9  |R| 5.14e-19  step 1.68e-18  center 4.48e-20  d omega -3.30e-20  19 eliminations over 1088 decades, 1012.4 s  A 23.528475234041917  omega 17.027586716613129  fields to 1.8e+08
+   it 10  |R| 4.44e-37  step 5.75e-36  center 5.64e-38  d omega -2.02e-37  19 eliminations over 1088 decades, 941.6 s  A 23.528475234041917  omega 17.027586716613129  fields to 1.8e+08
+   solved to |R| 3.29e-72 
+   11 steps, 10219 s, exit 0, peak 8.41 GB
+solution 125  M 105  J 1085  Delta 0.369000341137557  A 23.5284752340419  change +5.20e-08
+## solution 125 step Jup words 7,4 threads 8
+2026-12-29 14:53:10
+solution 125: M 105 -> 97, J 1085 -> 1105, a 0.001802 -> 0.001802
+   it 8  |R| 1.41e-09  step 4.37e-09  center 1.72e-11  d omega -6.16e-11  19 eliminations over 1085 decades, 716.8 s  A 23.528476807558505  omega 17.027589117695765  fields to 7.9e+07
+   it 9  |R| 4.77e-19  step 3.27e-18  center 4.24e-20  d omega -3.00e-20  19 eliminations over 1085 decades, 804.8 s  A 23.528476807558505  omega 17.027589117695765  fields to 7.9e+07
+   it 10  |R| 9.16e-37  step 1.65e-35  center 1.01e-37  d omega -1.23e-37  19 eliminations over 1085 decades, 786.7 s  A 23.528476807558505  omega 17.027589117695765  fields to 7.9e+07
+   solved to |R| 9.72e-72 
+   11 steps, 9601 s, exit 0, peak 7.56 GB
+110 105 959 0.00203201 6,4 16.081509442154456 0.39070867879537939348 22.141843269952 2.14e-9 3.28e-27 110.00242 35122 4
+125 105 1085 0.00180225 7,4 17.027586716613129 0.36900034113755745884 23.528475234042 5.2e-8 4.7e-29 125.00367 42242 8
+2 rows, failing: none
+## solution 125 done 2026-12-29 17:33:12
+{"started":true,"status":"working","turn":4589}
+## chain exit 0 2026-12-29 17:33:12
+## 29 GB available, 17 wanted 2026-12-29 17:39:20
+## solution 150 step leap words 8,5 threads 8
+2026-12-29 17:39:20
+solution 150 from [75, 90, 100, 110, 125]: M 105 J 1296 a 0.001518  start omega 18.488478 A 25.665159
