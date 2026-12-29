@@ -1,7 +1,7 @@
 # Resume: #1332 echoleft (written 29 Dec 2026, dh170)
 
-State: branch `wip/i1332-echoleft` tip 9d1d7de6b (work 6b44b1660; the last commit only adds REPORT_echoleft.md, which t5
-drops). Worktree `/home/nathan/Worktrees/choptuik-large-d/echoleft`. Python `~/Source/venv-1326s5/bin/python`. Raw folder
+State: branch `wip/i1332-echoleft` tip 9d1d7de6b (work 6b44b1660; the last commit only adds REPORT_echoleft.md, which the reviewer
+drops). Worktree `~/Worktrees/choptuik-large-d/echoleft`. Python `~/Source/venv-1326s5/bin/python`. Raw folder
 `I1332-echoleft-dh170` in `~/Source/choptuik-large-d-raw2` (pushed). No process of mine is running.
 
 ## Open replays
