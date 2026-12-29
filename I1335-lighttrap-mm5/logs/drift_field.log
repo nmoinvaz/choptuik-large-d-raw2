@@ -1,0 +1,8 @@
+start: the stable closed ray of D 3.45 at tau = 0, x = 0.079500, y = -0.858202
+FAIL D 3.45: the second integrator puts the ray at the first 1 reopenings within 3.8e+00 of these (bar 1e-4)
+FAIL D 3.45: the closed ray is at the same x and y at all 1 reopenings within 0.0e+00 (bar 0.0001)
+D 3.45: reopens at 0.6937; at the reopenings x = 0.5881; first reopening from which it does not stay one more pulse: 1 (0 = all 1 stay); cells that stay 1 more pulse 16712, 6 more 309
+FAIL D 3.475: the second integrator puts the ray at the first 1 reopenings within 3.5e+00 of these (bar 1e-4)
+D 3.475: reopens at 0.6951; at the reopenings x = 0.5615; first reopening from which it does not stay one more pulse: 1 (0 = all 1 stay); cells that stay 1 more pulse 16855, 6 more 0
+FAIL D 3.5: the second integrator puts the ray at the first 1 reopenings within 3.2e+00 of these (bar 1e-4)
+D 3.5: reopens at 0.6965; at the reopenings x = 0.5396; first reopening from which it does not stay one more pulse: 1 (0 = all 1 stay); cells that stay 1 more pulse 16915, 6 more 0

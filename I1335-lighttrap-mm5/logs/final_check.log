@@ -1,0 +1,15 @@
+PASS light_trap_turn.svg: 213 marks against 213 rows of the tables, farthest 0.006 px (bar 0.05)
+PASS light_trap_drift.svg: 14 marks against 14 rows of the tables, farthest 0.005 px (bar 0.05)
+PASS light_trap.svg D3.4: drawn frames are within 3.0e-05 of the second integrator (bar 0.001, the light cone's radius is 1)
+PASS light_trap.svg D3.4: 0 rays leave; 0 disagree with the second integrator
+PASS light_trap.svg D3.4: shaded area at 193 moments, gone at 54; 0 moments with an area where there is no trap or the reverse; its edges within 3.9e-05 in x (bar 0.002, the drawing is written to 0.01 px)
+PASS light_trap.svg D3.4: the gravity mark is at the metric's value and the clock's moment within 3.6e-05 (bar 0.002)
+PASS light_trap.svg D3.5: drawn frames are within 1.9e-04 of the second integrator (bar 0.001, the light cone's radius is 1)
+PASS light_trap.svg D3.5: 12 rays leave; 0 disagree with the second integrator
+PASS light_trap.svg D3.5: shaded area at 193 moments, gone at 60; 0 moments with an area where there is no trap or the reverse; its edges within 3.8e-05 in x (bar 0.002, the drawing is written to 0.01 px)
+PASS light_trap.svg D3.5: the gravity mark is at the metric's value and the clock's moment within 3.5e-05 (bar 0.002)
+PASS light_trap.svg D3.8: drawn frames are within 1.5e-04 of the second integrator (bar 0.001, the light cone's radius is 1)
+PASS light_trap.svg D3.8: 12 rays leave; 0 disagree with the second integrator
+PASS light_trap.svg D3.8: shaded area at 193 moments, gone at 96; 0 moments with an area where there is no trap or the reverse; its edges within 4.9e-05 in x (bar 0.002, the drawing is written to 0.01 px)
+PASS light_trap.svg D3.8: the gravity mark is at the metric's value and the clock's moment within 3.4e-05 (bar 0.002)
+all checks passed
