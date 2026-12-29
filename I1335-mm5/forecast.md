@@ -55,3 +55,6 @@ Forecast: D 3.4 area moves by less than 30%; D 3.3 and 3.2 by less than 15%; the
 
 ## 2026-12-29 05:36 UTC scan C split by D (three processes), its first process stopped at its own CPU budget's reach
 Forecast: done by 07:30; no l at D = 3.8, 4 or 5 has Re lambda above 0; most rows stay unconverged.
+
+## 2026-12-29 08:02 UTC scan C scored
+Done 07:58, not by 07:30 (missed by 28 min). No rate above 0 at D = 3.8, 4 or 5 (largest -0.41): met. 28 of 33 leading rows unconverged: met.
