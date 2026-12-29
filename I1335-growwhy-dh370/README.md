@@ -17,3 +17,6 @@ Branch of the code: `wip/i1335-growwhy` of choptuik-large-d; the note is `notes/
 
 Decisive tables are the tracked `solver/newmath/ring_waves_cause_*.csv` of the branch. The first weighted-energy run
 (`res/old/`) double-weighted the transport term and is kept as the record of that bug (F8).
+
+`energy3/`: the 16 runs of `ring_waves_cause.py energy` behind the tables `ring_waves_cause_energy.csv` (e_D_l.csv) and
+`ring_waves_cause_profile.csv` (p_D_l.csv) of the main repository, with the flux through the inner edge as its own column.

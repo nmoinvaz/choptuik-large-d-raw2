@@ -113,8 +113,8 @@ Forecast from F5 row 4 and the rows at 3.4, 3.5, 3.6: the feed stays 1.1 to 1.25
 Refutation: ratio above 0.7 at 3.425, or below 0.7 at 3.55; or the feed outside 0.9 to 1.4 at any of the four.
 Time: 4 energy runs of 8 to 15 min and 3 leak runs of about 3 min, 2 at a time beside the controls: done by 19:25 UTC (+-20 min).
 
-Pause note 18:47 UTC: t5 says busy jobs on dh370 are paused 4 to 8 min for another session benchmark; they resume by themselves. Excluded from the F10 run times.
-Pause note retracted 18:47 UTC: t5 says the pause was called off, nothing was paused; the F10 timings count as usual.
+Pause note 18:47 UTC: a note said busy jobs on dh370 are paused 4 to 8 min for another session benchmark; they resume by themselves. Excluded from the F10 run times.
+Pause note retracted 18:47 UTC: a note said the pause was called off, nothing was paused; the F10 timings count as usual.
 
 ## F10 score (read from ring_waves_cause.py tables, window table)
 Ratio -flux / K_2_3 at 3.425, 3.45, 3.475, 3.55: 0.515, 0.662, 0.779, 0.948. Forecast below 0.7 at the first two: met. Within 0.7 to 1.3 at the last two: met. Feed 1.108 to 1.160 at the four D (bar 0.9 to 1.4): met. 2 Re lambda at l 4: +0.7932, +0.6270, +0.4538 inside the forecast values, and -0.0715 at 3.55, 0.0015 outside the forecast range 0.00 to -0.07 (not met by that margin). The ratio rises smoothly with D and passes 1 near D 3.6: no sharp edge at the birth of the ring pair.
