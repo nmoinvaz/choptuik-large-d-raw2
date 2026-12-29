@@ -1,0 +1,3 @@
+From t5 (hc, 13:46 UTC), run on dh170-fedora, ~/Source/out-reaction170/rate_M21.log and rate_M25.log (not read by me):
+solution 4 D 30.5369, J 110, scale 1, from 1.3895: M 21 1.397844018, M 25 1.394567586 (Im 5e-8 and 2e-7). M 29 pending.
+Command as sent to t5: mode_reaction.py rates s4_D30.5369_M41_J200_a0.07.txt --D=30.5369 --J=110 --M=<21|25|29> --lam=1.3895 --scale=1
