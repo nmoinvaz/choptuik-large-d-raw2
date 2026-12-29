@@ -1,0 +1,36 @@
+    iter 0: lam_test -0.610500080 -0.000000344i  step 3.53e-07
+    iter 1: lam_test -0.601789910 +0.000852501i  step 8.75e-03
+    iter 2: lam_test -0.602159153 +0.000003406i  step 9.26e-04
+    iter 3: lam_test -0.602155926 +0.000000031i  step 4.67e-06
+    iter 4: lam_test -0.602155948 -0.000000128i  step 1.61e-07
+    iter 5: lam_test -0.602156071 -0.000000143i  step 1.25e-07
+    iter 6: lam_test -0.602156045 -0.000000002i  step 1.43e-07
+    iter 7: lam_test -0.602155897 +0.000000015i  step 1.49e-07
+    iter 8: lam_test -0.602156151 -0.000000071i  step 2.67e-07
+    iter 9: lam_test -0.602155969 +0.000000081i  step 2.36e-07
+    iter 10: lam_test -0.602156032 +0.000000105i  step 6.72e-08
+    iter 11: lam_test -0.602155982 +0.000000051i  step 7.33e-08
+mode rate 1.397844018 +0.000000051i from 1.3895
+	Command being timed: "/home/nathan/Source/venv-1326s5/bin/python mode_reaction.py rates /home/nathan/Source/out-reaction170/s4_D30.5369_M41_J200_a0.07.txt --D=30.5369 --J=110 --M=21 --lam=1.3895 --scale=1"
+	User time (seconds): 10575.93
+	System time (seconds): 150.63
+	Percent of CPU this job got: 385%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 46:24.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6943644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 6138632
+	Voluntary context switches: 2131
+	Involuntary context switches: 608835
+	Swaps: 0
+	File system inputs: 2056
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
