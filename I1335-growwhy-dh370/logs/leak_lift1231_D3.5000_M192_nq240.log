@@ -1,0 +1,5 @@
+[     0 s]   [ok] planted K0 0.7: K_1_2 0.70000, relative miss 6.6e-07 (bar 0.001)
+[     0 s]   [ok] planted K0 0.7: K_2_3 0.70000, relative miss 2.4e-06 (bar 0.001)
+[     0 s]   [ok] planted K0 0.7: K_3_5 0.70001, relative miss 1.3e-05 (bar 0.001)
+FAIL lift1231_D3.5000_M192_nq240.npz: inside after 1, 2, 3, 5 half echoes: 5698, 983, 189, 3 of 20000; the last stay between x 0.0539 and 0.9805
+[    40 s]   state lift1231_D3.5000_M192_nq240, D 3.5, n 1.5, T_half 1.71140, rays 20000, after_1 5698, after_2 983, after_3 189, after_5 3, K_1_2 1.0268, K_2_3 0.9635, K_3_5 0.6562, K_3_5_is_bound 1, n_over_2_minus_K_3_5_over_2 0.4219, mutate 

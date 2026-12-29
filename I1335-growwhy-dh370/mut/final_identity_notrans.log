@@ -1,0 +1,8 @@
+[     1 s]   [ok] tau 0.3 p 0: dE/dtau +1.41887588e+01, terms +7.3007e+00 +6.3685e+00 +7.6565e+00 transport +0.0000e+00 flux -4.9554e+01 residual +4.2417e+01; relative miss 5.0e-16 (bar 1e-9)
+[     1 s]   [FAIL] tau 0.3 p 1: dE/dtau +1.27416386e+01, terms +6.4136e+00 +5.8048e+00 +6.8320e+00 transport +0.0000e+00 flux -4.9554e+01 residual +3.7900e+01; relative miss 4.2e-01 (bar 1e-9)
+[     1 s]   [FAIL] tau 0.3 p 2: dE/dtau +1.15640240e+01, terms +5.7246e+00 +5.3314e+00 +6.1705e+00 transport +0.0000e+00 flux -4.9554e+01 residual +3.4263e+01; relative miss 8.3e-01 (bar 1e-9)
+[     1 s]   [ok] tau 1.1 p 0: dE/dtau -2.17088916e+01, terms +4.8558e+00 +5.0266e+00 +4.4388e+00 transport +0.0000e+00 flux -4.2785e+01 residual +6.7548e+00; relative miss 4.9e-16 (bar 1e-9)
+[     1 s]   [FAIL] tau 1.1 p 1: dE/dtau -1.93153228e+01, terms +4.2578e+00 +4.5131e+00 +3.9668e+00 transport +0.0000e+00 flux -4.2785e+01 residual +5.9528e+00; relative miss 2.5e-01 (bar 1e-9)
+[     1 s]   [FAIL] tau 1.1 p 2: dE/dtau -1.74069773e+01, terms +3.7957e+00 +4.0981e+00 +3.5875e+00 transport +0.0000e+00 flux -4.2785e+01 residual +5.3274e+00; relative miss 4.9e-01 (bar 1e-9)
+[     1 s] 4 FAILED
+exit 1

@@ -1,0 +1,5 @@
+[     0 s]   [ok] planted K0 0.7: K_1_2 0.70000, relative miss 6.6e-07 (bar 0.001)
+[     0 s]   [ok] planted K0 0.7: K_2_3 0.70000, relative miss 2.4e-06 (bar 0.001)
+[     0 s]   [ok] planted K0 0.7: K_3_5 0.70001, relative miss 1.3e-05 (bar 0.001)
+FAIL lowDmac15_D3.4500_M160_nq400.npz: inside after 1, 2, 3, 5 half echoes: 6190, 1149, 311, 55 of 20000; the last stay between x 0.0370 and 0.9366
+[    59 s]   state lowDmac15_D3.4500_M160_nq400, D 3.45, n 1.45, T_half 1.69931, rays 20000, after_1 6190, after_2 1149, after_3 311, after_5 55, K_1_2 0.9910, K_2_3 0.7690, K_3_5 0.5098, K_3_5_is_bound 0, n_over_2_minus_K_3_5_over_2 0.4701, mutate 

@@ -1,0 +1,7 @@
+energy --mutate=noda exit 0
+energy --mutate=nodc exit 1
+energy --mutate=novol exit 1
+energy --mutate=noflux exit 1
+energy --mutate=signflux exit 1
+MUTDONE
+energy --mutate=noda (bar 1e-3) exit 1
