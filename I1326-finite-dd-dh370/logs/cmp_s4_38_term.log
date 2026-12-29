@@ -1,0 +1,9 @@
+  reference 1.5639600+0.0000000i: nearest 1.398136872-0.000000000i, distance 1.66e-01  FAIL
+  reference 2.0679607+0.2401461i: nearest 2.094443570+0.393361833i, distance 1.55e-01  FAIL
+  reference 2.0679607-0.2401461i: nearest 2.094443570-0.393361833i, distance 1.55e-01  FAIL
+  reference 2.6278689+1.0987355i: nearest 2.655058874+1.073026511i, distance 3.74e-02  FAIL
+  reference 2.6278689-1.0987355i: nearest 2.655058874-1.073026511i, distance 3.74e-02  FAIL
+  reference 3.2296499+1.8847037i: nearest 3.234128914+1.863466137i, distance 2.17e-02  FAIL
+  reference 3.2296499-1.8847037i: nearest 3.234128914-1.863466137i, distance 2.17e-02  FAIL
+FAIL: 7 reference rates within 0.002 of the list of 9 (known modes off by 3.5e-03, 1.9e-02)
+term control exit 1
