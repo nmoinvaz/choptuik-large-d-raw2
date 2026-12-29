@@ -1,0 +1,7 @@
+mutate=none exit 0 : 0 FAIL lines; check passed
+mutate=swap exit 1 : 2 FAIL lines; check FAILED
+mutate=phase exit 1 : 7 FAIL lines; check FAILED
+mutate=plant exit 1 : 3 FAIL lines; check FAILED
+mutate=dropB exit 1 : 7 FAIL lines; check FAILED
+mutate=stale exit 1 : 7 FAIL lines; check FAILED
+mutate=extrap exit 1 : 2 FAIL lines; check FAILED
