@@ -130,3 +130,12 @@ Time: 16 runs of 2 to 4 min, 4 at a time: done by 19:45 UTC (+-15 min).
 ## F12 score (read from ring_waves_cause.py tables, 2026-12-29 19:10 UTC)
 V table: A has an extremum at D 3.5 (x 0.0740) and none at 3.55; B none at 3.5; C none at 3.4; E 0.0744 at 3.475 and none at 3.5; D has extrema at 3.5. Met, and it reproduces the readings forecast. D and F have extrema up to D 3.65, not 3.6 as expected: not met by one step. Planted check (bar 1e-9, all six averages) passes; `--mutate=novterm` exits 1.
 Frozen pairs, l 2 and 4: both (i) and (ii) are above the real rate at every D and l, including 3.55 and 3.6 (differences +0.05 to +0.14 for (ii), +0.22 to +0.72 for (i)). Refuted: "the averaged background grows faster than the real one" is not withdrawn. The size of the margin depends strongly on the pair. Run times 44 to 184 s, all done by 19:05 UTC, inside the forecast.
+
+## F13. 2026-12-29 19:24 UTC: D 3.6, l 16 (row -0.926289, starred; another program has -1.080), written before the runs
+Runs: `ring_waves.py rates` on lowDhm_D3.6000_M96_nq240 at l 16, --nochecks, dxi 0.0125, 0.01 and 0.0075 (default 0.02 gave -0.926, its grid check -0.964), 3 at a time.
+Forecast: Re lambda moves toward -1.08 as dxi falls and the three finer values agree within 0.02 with each other: the dxi 0.0075 value is in -1.00 to -1.12 (65%). If it does not settle the row is dropped.
+Time: 15 to 60 min each (cost goes as dxi^-2 or worse), done by 20:35 UTC (+-30 min).
+Added 19:35 UTC: dxi 0.0125 -> -1.0212, 0.01 -> -1.0641 (rank 1 logs); dxi 0.006 and 0.005 started to see whether it settles.
+
+## F13 score (2026-12-29 20:10 UTC, read from scan/l16_dxi*.log)
+Rank 1 at dxi 0.02, 0.0125, 0.01, 0.0075, 0.006, 0.005: -0.926, -1.021, -1.064, -1.072, -1.036, -1.042. The dxi 0.0075 value is in -1.00 to -1.12: met. The three finer values agree within 0.02: refuted (0.01, 0.0075, 0.006 spread 0.036; the four finest 0.036). Re lambda does move toward -1.08 as dxi falls from 0.02 to 0.0075, then moves back. Time: done 20:11 UTC, inside the window. Outcome by the rule written: the row is dropped.

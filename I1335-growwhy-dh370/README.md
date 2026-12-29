@@ -5,11 +5,11 @@ Branch of the code: `wip/i1335-growwhy` of choptuik-large-d; the note is `notes/
 
 | folder | holds |
 |---|---|
-| `forecast.md` | every forecast F1 to F11, written before the run it names, and the scores of F8 to F10 |
+| `forecast.md` | every forecast F1 to F13, written before the run it names, and the scores of F8 to F10 |
 | `in/` | the task text and the earlier inputs the runs started from |
 | `bg/` | background states sampled with `light_rays.py sample` (npz, nq 240 and 400) |
 | `res/` | outputs of `ring_waves_cause.py` (energy, profile, frozen, leak) before they were merged into the tracked tables |
-| `scan/` | rates at D 3.425, 3.45, 3.475, l = 2 to 24 (`birth_<D>_<l>.csv` and logs) |
+| `scan/` | rates at D 3.425, 3.45, 3.475, l = 2 to 24 (`birth_<D>_<l>.csv` and logs); D 3.6, l 16 at dxi 0.0125 to 0.005 (`l16_dxi<dxi>.csv` and logs, F13) |
 | `csv/` | ring tables of `light_rays.py rings` for the real and the echo-averaged background |
 | `mut/` | control runs (each mutated run ends with an `exit` line) |
 | `jobs/` | the command lines of every queue |
