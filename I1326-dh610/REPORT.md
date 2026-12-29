@@ -34,7 +34,7 @@ The target 1.3895 was my `solved_rows` taking the first row of D in `chain_finit
 - The forecast that H ≥ 2 merges the pair was wrong (H 2–4: sq 0.13–0.19).
 - My first forecast "dw-off rates within 3e-3 of the table" missed two of four (J 60, M 13 truncation).
 - `mode_reaction.py check` was run without the thread caps and used all cores for about a minute.
-- t5's ablation table and the dh170 runs were taken as received; I did not read the macmini files.
+- the ablation table of I1326-pair-pull and the dh170 runs were taken as received; I did not read the macmini files.
 
 ## Proposed findings row
 solution 4 D 30.5369: a reaction-eigenproblem steady rate at J 110 reaches 1.394520 (M 29) against the solved 1.394818; the first pair of solution 2 reaches sq 0 at D 19.22–19.23 and needs lop and harmonics ≥ 8. *numerical evidence*, notes/MODE_REACTION.md, wip/i1326-reaction.
