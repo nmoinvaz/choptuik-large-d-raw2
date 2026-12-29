@@ -1,0 +1,36 @@
+== D3.2000 l 8
+[     4 s]   [ok] D 3.200 l 8 N 200 delta 0.04, 1184 steps: nearest +0.58756 0.15462i, from the time domain's +0.58761 0.15489i by 2.7e-04; rightmost shared (first grid)
+[    29 s]   [ok] D 3.200 l 8 N 240 delta 0.1, 2764 steps: nearest +0.59165 0.15532i, from the time domain's +0.58761 0.15489i by 4.1e-03; rightmost shared +0.59165 0.15532i
+exit 0
+== D3.2000 l 16
+[    14 s]   [ok] D 3.200 l 16 N 200 delta 0.04, 2341 steps: nearest +0.59249 1.71667i, from the time domain's +0.59687 1.71306i by 5.7e-03; rightmost shared (first grid)
+[    39 s]   [FAIL] D 3.200 l 16 N 240 delta 0.1, 2768 steps: nearest +0.48306 1.69679i, from the time domain's +0.59687 1.71306i by 1.1e-01; rightmost shared none
+exit 1
+== D3.3000 l 16
+[    17 s]   [ok] D 3.300 l 16 N 200 delta 0.04, 3209 steps: nearest +0.62727 0.45359i, from the time domain's +0.62813 0.45930i by 5.8e-03; rightmost shared (first grid)
+[    35 s]   [ok] D 3.300 l 16 N 240 delta 0.1, 2680 steps: nearest +0.62747 0.45456i, from the time domain's +0.62813 0.45930i by 4.8e-03; rightmost shared +0.62747 0.45456i
+exit 0
+== D3.4000 l 8
+[     8 s]   [ok] D 3.400 l 8 N 200 delta 0.04, 2090 steps: nearest +0.60546 0.79942i, from the time domain's +0.60545 0.79940i by 1.8e-05; rightmost shared (first grid)
+[    27 s]   [ok] D 3.400 l 8 N 240 delta 0.1, 2383 steps: nearest +0.60546 0.79942i, from the time domain's +0.60545 0.79940i by 1.7e-05; rightmost shared +0.60546 0.79942i
+exit 0
+== D3.4000 l 16
+[    23 s]   [ok] D 3.400 l 16 N 200 delta 0.04, 4107 steps: nearest +0.67975 0.74860i, from the time domain's +0.67942 0.74972i by 1.2e-03; rightmost shared (first grid)
+[    46 s]   [ok] D 3.400 l 16 N 240 delta 0.1, 2574 steps: nearest +0.67975 0.74859i, from the time domain's +0.67942 0.74972i by 1.2e-03; rightmost shared +0.67975 0.74859i
+exit 0
+== D3.5000 l 8
+[    10 s]   [ok] D 3.500 l 8 N 200 delta 0.04, 2564 steps: nearest +0.12742 0.28074i, from the time domain's +0.12741 0.28080i by 5.9e-05; rightmost shared (first grid)
+[    24 s]   [ok] D 3.500 l 8 N 240 delta 0.1, 2267 steps: nearest +0.12745 0.28073i, from the time domain's +0.12741 0.28080i by 7.9e-05; rightmost shared +0.12745 0.28073i
+exit 0
+== D3.5000 l 16
+[    18 s]   [ok] D 3.500 l 16 N 200 delta 0.04, 5021 steps: nearest +0.04550 1.71820i, from the time domain's +0.04443 1.71882i by 1.2e-03; rightmost shared (first grid)
+[    40 s]   [ok] D 3.500 l 16 N 240 delta 0.1, 3147 steps: nearest +0.04546 1.71799i, from the time domain's +0.04443 1.71882i by 1.3e-03; rightmost shared +0.04546 1.71799i
+exit 0
+== control: a = 1, D3.4 l8
+[     8 s]   [FAIL] D 3.400 l 8 N 200 delta 0.04, 2090 steps: nearest -0.36051 0.23147i, from the time domain's +0.60545 0.79940i by 1.1e+00; rightmost shared (first grid)
+[    22 s]   [FAIL] D 3.400 l 8 N 240 delta 0.1, 2381 steps: nearest -0.20429 1.25557i, from the time domain's +0.60545 0.79940i by 9.3e-01; rightmost shared -0.62222 0.18812i
+exit 1
+== control: --at = the time domain's rank 2, D3.4 l16 (the shared-rightmost half must fire)
+[    14 s]   [ok] D 3.400 l 16 N 200 delta 0.04, 4107 steps: nearest +0.34840 1.86617i, from the time domain's +0.34709 1.86509i by 1.7e-03; rightmost shared (first grid)
+[    28 s]   [FAIL] D 3.400 l 16 N 240 delta 0.1, 2574 steps: nearest +0.34840 1.86615i, from the time domain's +0.34709 1.86509i by 1.7e-03; rightmost shared +0.67975 0.74859i
+exit 1

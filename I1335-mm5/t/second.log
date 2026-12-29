@@ -1,0 +1,50 @@
+== D3.4000 l 8
+[     1 s]   [ok] D 3.400 l 8 N 140, 791 steps: nearest +0.60542 0.79944i, from the time domain's +0.60545 0.79940i by 4.5e-05; rightmost +0.60542 0.79944i
+[     6 s]   [ok] D 3.400 l 8 N 200, 1492 steps: nearest +0.60546 0.79942i, from the time domain's +0.60545 0.79940i by 2.0e-05; rightmost +0.60546 0.79942i
+exit 0
+== D3.4000 l 16
+[     2 s]   [ok] D 3.400 l 16 N 140, 1501 steps: nearest +0.67980 0.74902i, from the time domain's +0.67942 0.74972i by 7.9e-04; rightmost +0.67980 0.74902i
+[     9 s]   [ok] D 3.400 l 16 N 200, 2145 steps: nearest +0.67974 0.74858i, from the time domain's +0.67942 0.74972i by 1.2e-03; rightmost +0.67974 0.74858i
+exit 0
+== D3.3000 l 16
+[     2 s]   [FAIL] D 3.300 l 16 N 140, 1173 steps: nearest +0.36139 0.52118i, from the time domain's +0.62813 0.45930i by 2.7e-01; rightmost +0.40563 0.88571i
+[     7 s]   [ok] D 3.300 l 16 N 200, 1676 steps: nearest +0.62046 0.46275i, from the time domain's +0.62813 0.45930i by 8.4e-03; rightmost +0.62046 0.46275i
+exit 1
+== D3.2000 l 8
+[     1 s]   [FAIL] D 3.200 l 8 N 140, 905 steps: nearest +0.48135 0.21851i, from the time domain's +0.58761 0.15489i by 1.2e-01; rightmost +0.48135 0.21851i
+[     7 s]   [ok] D 3.200 l 8 N 200, 1629 steps: nearest +0.59225 0.16168i, from the time domain's +0.58761 0.15489i by 8.2e-03; rightmost +0.59225 0.16168i
+exit 1
+== D3.2000 l 16
+[     1 s]   [FAIL] D 3.200 l 16 N 140, 917 steps: nearest +0.22253 1.36897i, from the time domain's +0.59687 1.71306i by 5.1e-01; rightmost +0.22253 1.36897i
+[     7 s]   [FAIL] D 3.200 l 16 N 200, 1637 steps: nearest +0.28900 1.43775i, from the time domain's +0.59687 1.71306i by 4.1e-01; rightmost +0.40915 0.95112i
+exit 1
+== D3.5000 l 8
+[     1 s]   [FAIL] D 3.500 l 8 N 140, 937 steps: nearest +0.12751 0.28076i, from the time domain's +0.12741 0.28080i by 1.1e-04; rightmost +0.35070 0.81537i
+[     6 s]   [FAIL] D 3.500 l 8 N 200, 1517 steps: nearest +0.12748 0.28072i, from the time domain's +0.12741 0.28080i by 1.1e-04; rightmost +0.32565 1.21167i
+exit 1
+== D3.5000 l 16
+[     2 s]   [FAIL] D 3.500 l 16 N 140, 1834 steps: nearest +0.04541 1.71824i, from the time domain's +0.04443 1.71882i by 1.1e-03; rightmost +0.25052 1.72253i
+[    12 s]   [FAIL] D 3.500 l 16 N 200, 2622 steps: nearest +0.04551 1.71812i, from the time domain's +0.04443 1.71882i by 1.3e-03; rightmost +0.29241 1.78704i
+exit 1
+== D3.4 l8 mutate a1
+[     1 s]   [FAIL] D 3.400 l 8 N 140, 790 steps: nearest -0.18663 1.24833i, from the time domain's +0.60545 0.79940i by 9.1e-01; rightmost -0.18663 1.24833i
+[     6 s]   [FAIL] D 3.400 l 8 N 200, 1496 steps: nearest -0.25297 1.02245i, from the time domain's +0.60545 0.79940i by 8.9e-01; rightmost -0.25297 1.02245i
+exit 1
+== D3.2 l16 delta 0.04
+[     2 s]   [FAIL] D 3.200 l 16 N 140, 1638 steps: nearest +0.44550 1.64781i, from the time domain's +0.59687 1.71306i by 1.6e-01; rightmost +0.44550 1.64781i
+[    10 s]   [ok] D 3.200 l 16 N 200, 2341 steps: nearest +0.59249 1.71667i, from the time domain's +0.59687 1.71306i by 5.7e-03; rightmost +0.59249 1.71667i
+[    32 s]   [FAIL] D 3.200 l 16 N 260, 3045 steps: nearest +0.59929 1.72682i, from the time domain's +0.59687 1.71306i by 1.4e-02; rightmost +0.67896 0.68549i
+exit 1
+== D3.2 l16 delta 0.02
+[     4 s]   [FAIL] D 3.200 l 16 N 140, 2781 steps: nearest +0.59079 1.69567i, from the time domain's +0.59687 1.71306i by 1.8e-02; rightmost +0.59079 1.69567i
+[    17 s]   [FAIL] D 3.200 l 16 N 200, 3977 steps: nearest +0.59956 1.72476i, from the time domain's +0.59687 1.71306i by 1.2e-02; rightmost +0.64467 0.76335i
+[    59 s]   [FAIL] D 3.200 l 16 N 260, 5172 steps: nearest +0.59932 1.72586i, from the time domain's +0.59687 1.71306i by 1.3e-02; rightmost +0.67714 0.09753i
+exit 1
+== D3.2 l8 delta .04
+[     2 s]   [FAIL] D 3.200 l 8 N 140, 829 steps: nearest +0.59470 0.15463i, from the time domain's +0.58761 0.15489i by 7.1e-03; rightmost +0.63383 0.48141i
+[     9 s]   [FAIL] D 3.200 l 8 N 200, 1184 steps: nearest +0.58756 0.15462i, from the time domain's +0.58761 0.15489i by 2.7e-04; rightmost +0.67406 1.32884i
+exit 1
+== D3.3 l16 delta .04
+[     5 s]   [ok] D 3.300 l 16 N 140, 2244 steps: nearest +0.62736 0.45885i, from the time domain's +0.62813 0.45930i by 8.9e-04; rightmost +0.62736 0.45885i
+[    23 s]   [ok] D 3.300 l 16 N 200, 3209 steps: nearest +0.62727 0.45359i, from the time domain's +0.62813 0.45930i by 5.8e-03; rightmost +0.62727 0.45359i
+exit 0

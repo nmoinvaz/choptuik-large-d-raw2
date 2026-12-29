@@ -1,0 +1,18 @@
+== lift1231_D3.4000_M192_nq* l 8
+[     0 s]   [ok] D 3.400 l 8 N 60, 328 steps: nearest +0.60444 0.80795i, from the time domain's +0.60545 0.79940i by 8.6e-03; rightmost +0.60444 0.80795i
+[     0 s]   [ok] D 3.400 l 8 N 90, 491 steps: nearest +0.60519 0.79846i, from the time domain's +0.60545 0.79940i by 9.8e-04; rightmost +0.60519 0.79846i
+[     1 s]   [ok] D 3.400 l 8 N 140, 791 steps: nearest +0.60542 0.79944i, from the time domain's +0.60545 0.79940i by 4.5e-05; rightmost +0.60542 0.79944i
+[     7 s]   [ok] D 3.400 l 8 N 200, 1492 steps: nearest +0.60546 0.79942i, from the time domain's +0.60545 0.79940i by 2.0e-05; rightmost +0.60546 0.79942i
+exit 0
+== lift1231_D3.5000_M192_nq* l 8
+[     0 s]   [FAIL] D 3.500 l 8 N 60, 401 steps: nearest +0.11566 0.28763i, from the time domain's +0.12741 0.28080i by 1.4e-02; rightmost +0.16875 1.25137i
+[     0 s]   [FAIL] D 3.500 l 8 N 90, 602 steps: nearest +0.12865 0.27941i, from the time domain's +0.12741 0.28080i by 1.9e-03; rightmost +0.30758 0.11974i
+[     2 s]   [FAIL] D 3.500 l 8 N 140, 937 steps: nearest +0.12751 0.28076i, from the time domain's +0.12741 0.28080i by 1.1e-04; rightmost +0.35070 0.81537i
+[     7 s]   [FAIL] D 3.500 l 8 N 200, 1517 steps: nearest +0.12748 0.28072i, from the time domain's +0.12741 0.28080i by 1.1e-04; rightmost +0.32565 1.21167i
+exit 1
+== *_D5.0000_* l 3
+[     0 s]   [FAIL] D 5.000 l 3 N 60, 536 steps: nearest -1.84182 1.18612i, from the time domain's -1.81959 1.17055i by 2.7e-02; rightmost -1.84182 1.18612i
+[     1 s]   [FAIL] D 5.000 l 3 N 90, 807 steps: nearest -1.82711 1.23034i, from the time domain's -1.81959 1.17055i by 6.0e-02; rightmost -1.51089 0.31873i
+[     2 s]   [FAIL] D 5.000 l 3 N 140, 1257 steps: nearest -1.84419 1.01605i, from the time domain's -1.81959 1.17055i by 1.6e-01; rightmost -1.11136 1.95027i
+[     9 s]   [FAIL] D 5.000 l 3 N 200, 1797 steps: nearest -1.82603 1.20403i, from the time domain's -1.81959 1.17055i by 3.4e-02; rightmost -0.44837 0.00000i
+exit 1

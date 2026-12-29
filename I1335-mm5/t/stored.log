@@ -1,0 +1,21 @@
+== stored 
+[     2 s]   [ok] D 6 l 2: stored -1.518 0.407i, pencil -1.51873 +0.40645i; evolved one half echo: relative error 1.2e-04 (bar 5e-3), fitted lambda -1.51872 +0.40644i, difference 9.5e-06 (bar 5e-3)
+[     4 s]   [ok] D 6 l 3: stored -2.189 1.643i, pencil -2.20770 +1.64345i; evolved one half echo: relative error 2.1e-04 (bar 5e-3), fitted lambda -2.20771 +1.64345i, difference 9.7e-06 (bar 5e-3)
+[     6 s]   [ok] D 5 l 2: stored -1.250 1.166i, pencil -1.25031 +1.16562i; evolved one half echo: relative error 1.0e-03 (bar 5e-3), fitted lambda -1.25033 +1.16557i, difference 5.4e-05 (bar 5e-3)
+[     9 s]   [ok] D 5 l 3: stored -1.819 1.171i, pencil -1.81961 +1.17059i; evolved one half echo: relative error 1.0e-03 (bar 5e-3), fitted lambda -1.81959 +1.17055i, difference 4.3e-05 (bar 5e-3)
+[     9 s] PASS
+exit 0
+== stored --mutate=a1
+[     2 s]   [FAIL] D 6 l 2: stored -1.518 0.407i, pencil -1.51873 +0.40645i; evolved one half echo: relative error 5.6e-01 (bar 5e-3), fitted lambda -1.52643 +0.02778i, difference 3.8e-01 (bar 5e-3)
+[     4 s]   [FAIL] D 6 l 3: stored -2.189 1.643i, pencil -2.20770 +1.64345i; evolved one half echo: relative error 7.9e-01 (bar 5e-3), fitted lambda -2.23308 +1.09790i, difference 5.5e-01 (bar 5e-3)
+[     6 s]   [FAIL] D 5 l 2: stored -1.250 1.166i, pencil -1.25031 +1.16562i; evolved one half echo: relative error 1.0e+00 (bar 5e-3), fitted lambda -1.31271 +0.48467i, difference 6.8e-01 (bar 5e-3)
+[     9 s]   [FAIL] D 5 l 3: stored -1.819 1.171i, pencil -1.81961 +1.17059i; evolved one half echo: relative error 1.2e+00 (bar 5e-3), fitted lambda -1.84754 +1.98561i, difference 8.2e-01 (bar 5e-3)
+[     9 s] 4 FAILED
+exit 1
+== stored --mutate=noang
+[     2 s]   [FAIL] D 6 l 2: stored -1.518 0.407i, pencil -1.51873 +0.40645i; evolved one half echo: relative error 3.1e+01 (bar 5e-3), fitted lambda +0.25001 +1.99386i, difference 2.4e+00 (bar 5e-3)
+[     4 s]   [FAIL] D 6 l 3: stored -2.189 1.643i, pencil -2.20770 +1.64345i; evolved one half echo: relative error 8.4e+01 (bar 5e-3), fitted lambda -0.14380 +2.51970i, difference 2.2e+00 (bar 5e-3)
+[     6 s]   [FAIL] D 5 l 2: stored -1.250 1.166i, pencil -1.25031 +1.16562i; evolved one half echo: relative error 2.5e+01 (bar 5e-3), fitted lambda +0.37005 +2.01512i, difference 1.8e+00 (bar 5e-3)
+[     9 s]   [FAIL] D 5 l 3: stored -1.819 1.171i, pencil -1.81961 +1.17059i; evolved one half echo: relative error 5.8e+01 (bar 5e-3), fitted lambda +0.17542 +1.61255i, difference 2.0e+00 (bar 5e-3)
+[     9 s] 4 FAILED
+exit 1

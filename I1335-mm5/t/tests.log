@@ -1,0 +1,75 @@
+== stored 
+[     1 s]   [FAIL] D 6 l 2: no eigenvalue of Op near the stored -1.518 0.407i
+[     2 s]   [FAIL] D 6 l 3: no eigenvalue of Op near the stored -2.189 1.643i
+[     3 s]   [FAIL] D 5 l 2: no eigenvalue of Op near the stored -1.25 1.166i
+[     4 s]   [FAIL] D 5 l 3: no eigenvalue of Op near the stored -1.819 1.171i
+[     4 s] 4 FAILED
+exit 1
+== stored a1
+[     1 s]   [FAIL] D 6 l 2: no eigenvalue of Op near the stored -1.518 0.407i
+[     2 s]   [FAIL] D 6 l 3: no eigenvalue of Op near the stored -2.189 1.643i
+[     3 s]   [FAIL] D 5 l 2: no eigenvalue of Op near the stored -1.25 1.166i
+[     4 s]   [FAIL] D 5 l 3: no eigenvalue of Op near the stored -1.819 1.171i
+[     4 s] 4 FAILED
+exit 1
+== stored noang
+[     1 s]   [FAIL] D 6 l 2: no eigenvalue of Op near the stored -1.518 0.407i
+[     2 s]   [FAIL] D 6 l 3: no eigenvalue of Op near the stored -2.189 1.643i
+[     3 s]   [FAIL] D 5 l 2: no eigenvalue of Op near the stored -1.25 1.166i
+[     4 s]   [FAIL] D 5 l 3: no eigenvalue of Op near the stored -1.819 1.171i
+[     4 s] 4 FAILED
+exit 1
+== flat 
+[     1 s]   [ok] flat n 1.2 l 2 k 0: lambda -2, T 1.5708: error relative to the final state 8.3e-07 (first bar 1e-4: met), to the initial state 3.6e-08 (second bar 1e-5)
+[     3 s]   [ok] flat n 1.2 l 2 k 1: lambda -3, T 1.5708: error relative to the final state 1.9e-06 (first bar 1e-4: met), to the initial state 1.7e-08 (second bar 1e-5)
+[     4 s]   [ok] flat n 1.2 l 2 k 2: lambda -4, T 1.5708: error relative to the final state 1.6e-05 (first bar 1e-4: met), to the initial state 2.9e-08 (second bar 1e-5)
+[     6 s]   [ok] flat n 1.2 l 2 k 3: lambda -5, T 1.5708: error relative to the final state 9.6e-05 (first bar 1e-4: met), to the initial state 3.7e-08 (second bar 1e-5)
+[     8 s]   [ok] flat n 1.2 l 3 k 0: lambda -3, T 1.5708: error relative to the final state 1.7e-05 (first bar 1e-4: met), to the initial state 1.5e-07 (second bar 1e-5)
+[     9 s]   [ok] flat n 1.2 l 3 k 1: lambda -4, T 1.5708: error relative to the final state 4.3e-05 (first bar 1e-4: met), to the initial state 8.0e-08 (second bar 1e-5)
+[    11 s]   [ok] flat n 1.2 l 3 k 2: lambda -5, T 1.5708: error relative to the final state 2.0e-04 (first bar 1e-4: missed), to the initial state 7.7e-08 (second bar 1e-5)
+[    12 s]   [ok] flat n 1.2 l 3 k 3: lambda -6, T 1.5708: error relative to the final state 1.0e-03 (first bar 1e-4: missed), to the initial state 8.2e-08 (second bar 1e-5)
+[    14 s]   [ok] flat n 2.0 l 2 k 0: lambda -2, T 1.5708: error relative to the final state 1.3e-06 (first bar 1e-4: met), to the initial state 5.8e-08 (second bar 1e-5)
+[    15 s]   [ok] flat n 2.0 l 2 k 1: lambda -3, T 1.5708: error relative to the final state 3.4e-06 (first bar 1e-4: met), to the initial state 3.0e-08 (second bar 1e-5)
+[    17 s]   [ok] flat n 2.0 l 2 k 2: lambda -4, T 1.5708: error relative to the final state 2.6e-05 (first bar 1e-4: met), to the initial state 4.9e-08 (second bar 1e-5)
+[    18 s]   [ok] flat n 2.0 l 2 k 3: lambda -5, T 1.5708: error relative to the final state 1.7e-04 (first bar 1e-4: missed), to the initial state 6.4e-08 (second bar 1e-5)
+[    19 s]   [ok] flat n 2.0 l 3 k 0: lambda -3, T 1.5708: error relative to the final state 2.8e-05 (first bar 1e-4: met), to the initial state 2.5e-07 (second bar 1e-5)
+[    21 s]   [ok] flat n 2.0 l 3 k 1: lambda -4, T 1.5708: error relative to the final state 7.4e-05 (first bar 1e-4: met), to the initial state 1.4e-07 (second bar 1e-5)
+[    22 s]   [ok] flat n 2.0 l 3 k 2: lambda -5, T 1.5708: error relative to the final state 3.3e-04 (first bar 1e-4: missed), to the initial state 1.3e-07 (second bar 1e-5)
+[    24 s]   [ok] flat n 2.0 l 3 k 3: lambda -6, T 1.5708: error relative to the final state 1.7e-03 (first bar 1e-4: missed), to the initial state 1.4e-07 (second bar 1e-5)
+[    25 s]   [ok] flat n 3.0 l 2 k 0: lambda -2, T 1.5708: error relative to the final state 2.8e-06 (first bar 1e-4: met), to the initial state 1.2e-07 (second bar 1e-5)
+[    27 s]   [ok] flat n 3.0 l 2 k 1: lambda -3, T 1.5708: error relative to the final state 8.0e-06 (first bar 1e-4: met), to the initial state 7.1e-08 (second bar 1e-5)
+[    28 s]   [ok] flat n 3.0 l 2 k 2: lambda -4, T 1.5708: error relative to the final state 6.2e-05 (first bar 1e-4: met), to the initial state 1.2e-07 (second bar 1e-5)
+[    30 s]   [ok] flat n 3.0 l 2 k 3: lambda -5, T 1.5708: error relative to the final state 4.1e-04 (first bar 1e-4: missed), to the initial state 1.6e-07 (second bar 1e-5)
+[    31 s]   [ok] flat n 3.0 l 3 k 0: lambda -3, T 1.5708: error relative to the final state 5.9e-05 (first bar 1e-4: met), to the initial state 5.3e-07 (second bar 1e-5)
+[    32 s]   [ok] flat n 3.0 l 3 k 1: lambda -4, T 1.5708: error relative to the final state 1.7e-04 (first bar 1e-4: missed), to the initial state 3.1e-07 (second bar 1e-5)
+[    34 s]   [ok] flat n 3.0 l 3 k 2: lambda -5, T 1.5708: error relative to the final state 7.8e-04 (first bar 1e-4: missed), to the initial state 3.0e-07 (second bar 1e-5)
+[    35 s]   [ok] flat n 3.0 l 3 k 3: lambda -6, T 1.5708: error relative to the final state 4.2e-03 (first bar 1e-4: missed), to the initial state 3.4e-07 (second bar 1e-5)
+[    35 s] PASS (second bar); first bar missed by 9 of 24
+exit 0
+== flat noang
+[     1 s]   [FAIL] flat n 1.2 l 2 k 0: lambda -2, T 1.5708: error relative to the final state 1.0e+02 (first bar 1e-4: missed), to the initial state 4.3e+00 (second bar 1e-5)
+[     3 s]   [FAIL] flat n 1.2 l 2 k 1: lambda -3, T 1.5708: error relative to the final state 2.4e+02 (first bar 1e-4: missed), to the initial state 2.1e+00 (second bar 1e-5)
+[     4 s]   [FAIL] flat n 1.2 l 2 k 2: lambda -4, T 1.5708: error relative to the final state 5.9e+02 (first bar 1e-4: missed), to the initial state 1.1e+00 (second bar 1e-5)
+[     6 s]   [FAIL] flat n 1.2 l 2 k 3: lambda -5, T 1.5708: error relative to the final state 1.7e+03 (first bar 1e-4: missed), to the initial state 6.6e-01 (second bar 1e-5)
+[     7 s]   [FAIL] flat n 1.2 l 3 k 0: lambda -3, T 1.5708: error relative to the final state 6.6e+02 (first bar 1e-4: missed), to the initial state 5.9e+00 (second bar 1e-5)
+[     9 s]   [FAIL] flat n 1.2 l 3 k 1: lambda -4, T 1.5708: error relative to the final state 1.7e+03 (first bar 1e-4: missed), to the initial state 3.2e+00 (second bar 1e-5)
+[    10 s]   [FAIL] flat n 1.2 l 3 k 2: lambda -5, T 1.5708: error relative to the final state 4.5e+03 (first bar 1e-4: missed), to the initial state 1.7e+00 (second bar 1e-5)
+[    12 s]   [FAIL] flat n 1.2 l 3 k 3: lambda -6, T 1.5708: error relative to the final state 1.3e+04 (first bar 1e-4: missed), to the initial state 1.1e+00 (second bar 1e-5)
+[    13 s]   [FAIL] flat n 2.0 l 2 k 0: lambda -2, T 1.5708: error relative to the final state 2.0e+02 (first bar 1e-4: missed), to the initial state 8.4e+00 (second bar 1e-5)
+[    15 s]   [FAIL] flat n 2.0 l 2 k 1: lambda -3, T 1.5708: error relative to the final state 4.7e+02 (first bar 1e-4: missed), to the initial state 4.2e+00 (second bar 1e-5)
+[    16 s]   [FAIL] flat n 2.0 l 2 k 2: lambda -4, T 1.5708: error relative to the final state 1.2e+03 (first bar 1e-4: missed), to the initial state 2.2e+00 (second bar 1e-5)
+[    17 s]   [FAIL] flat n 2.0 l 2 k 3: lambda -5, T 1.5708: error relative to the final state 3.5e+03 (first bar 1e-4: missed), to the initial state 1.4e+00 (second bar 1e-5)
+[    19 s]   [FAIL] flat n 2.0 l 3 k 0: lambda -3, T 1.5708: error relative to the final state 1.4e+03 (first bar 1e-4: missed), to the initial state 1.2e+01 (second bar 1e-5)
+[    20 s]   [FAIL] flat n 2.0 l 3 k 1: lambda -4, T 1.5708: error relative to the final state 3.6e+03 (first bar 1e-4: missed), to the initial state 6.7e+00 (second bar 1e-5)
+[    22 s]   [FAIL] flat n 2.0 l 3 k 2: lambda -5, T 1.5708: error relative to the final state 9.5e+03 (first bar 1e-4: missed), to the initial state 3.7e+00 (second bar 1e-5)
+[    23 s]   [FAIL] flat n 2.0 l 3 k 3: lambda -6, T 1.5708: error relative to the final state 2.9e+04 (first bar 1e-4: missed), to the initial state 2.4e+00 (second bar 1e-5)
+[    25 s]   [FAIL] flat n 3.0 l 2 k 0: lambda -2, T 1.5708: error relative to the final state 2.8e+02 (first bar 1e-4: missed), to the initial state 1.2e+01 (second bar 1e-5)
+[    26 s]   [FAIL] flat n 3.0 l 2 k 1: lambda -3, T 1.5708: error relative to the final state 6.8e+02 (first bar 1e-4: missed), to the initial state 6.1e+00 (second bar 1e-5)
+[    28 s]   [FAIL] flat n 3.0 l 2 k 2: lambda -4, T 1.5708: error relative to the final state 1.7e+03 (first bar 1e-4: missed), to the initial state 3.2e+00 (second bar 1e-5)
+[    29 s]   [FAIL] flat n 3.0 l 2 k 3: lambda -5, T 1.5708: error relative to the final state 5.4e+03 (first bar 1e-4: missed), to the initial state 2.1e+00 (second bar 1e-5)
+[    30 s]   [FAIL] flat n 3.0 l 3 k 0: lambda -3, T 1.5708: error relative to the final state 2.2e+03 (first bar 1e-4: missed), to the initial state 2.0e+01 (second bar 1e-5)
+[    32 s]   [FAIL] flat n 3.0 l 3 k 1: lambda -4, T 1.5708: error relative to the final state 5.8e+03 (first bar 1e-4: missed), to the initial state 1.1e+01 (second bar 1e-5)
+[    33 s]   [FAIL] flat n 3.0 l 3 k 2: lambda -5, T 1.5708: error relative to the final state 1.5e+04 (first bar 1e-4: missed), to the initial state 6.0e+00 (second bar 1e-5)
+[    34 s]   [FAIL] flat n 3.0 l 3 k 3: lambda -6, T 1.5708: error relative to the final state 4.8e+04 (first bar 1e-4: missed), to the initial state 3.9e+00 (second bar 1e-5)
+[    34 s] 24 FAILED (second bar); first bar missed by 24 of 24
+exit 1
