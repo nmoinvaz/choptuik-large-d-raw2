@@ -1,0 +1,30 @@
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:86: RuntimeWarning: overflow encountered in add
+  s = s + A[j] * B[k - j]
+C:\Users\nathan\Source\venv-i1274\Lib\site-packages\numpy\fft\_pocketfft.py:101: RuntimeWarning: overflow encountered in irfft
+  return ufunc(a, fct, axes=[(axis,), (), (axis,)], out=out)
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:143: RuntimeWarning: invalid value encountered in multiply
+  wpu = sum(W[j] * (Kk - j + 1) * P[Kk - j + 1] for j in range(1, Kk + 2) if Kk - j + 1 >= 0)
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:146: RuntimeWarning: invalid value encountered in multiply
+  P[Kk] = self.solve_periodic(kappa + 0 * r, -r, omega)
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:86: RuntimeWarning: overflow encountered in multiply
+  s = s + A[j] * B[k - j]
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:157: RuntimeWarning: invalid value encountered in subtract
+  aG = self.cs(A, Q2, Kk) + (n - 1) * (A[Kk] - A3)
+C:\Users\nathan\Source\venv-i1274\Lib\site-packages\numpy\fft\_pocketfft.py:101: RuntimeWarning: invalid value encountered in rfft_n_even
+  return ufunc(a, fct, axes=[(axis,), (), (axis,)], out=out)
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:165: RuntimeWarning: invalid value encountered in multiply
+  zmu = sum(Zc[j] * (Kk - j + 1) * M[Kk - j + 1] for j in range(1, Kk + 2) if Kk - j + 1 >= 0)
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:86: RuntimeWarning: invalid value encountered in add
+  s = s + A[j] * B[k - j]
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:165: RuntimeWarning: overflow encountered in multiply
+  zmu = sum(Zc[j] * (Kk - j + 1) * M[Kk - j + 1] for j in range(1, Kk + 2) if Kk - j + 1 >= 0)
+D:\choptuik-vectorw\solver\inner_conv\..\dss.py:143: RuntimeWarning: overflow encountered in multiply
+  wpu = sum(W[j] * (Kk - j + 1) * P[Kk - j + 1] for j in range(1, Kk + 2) if Kk - j + 1 >= 0)
+Traceback (most recent call last):
+  File "D:\choptuik-vectorw\solver\newmath\light_rays.py", line 584, in <module>
+    cmds[ARGS[0]]()
+    ~~~~~~~~~~~~~^^
+  File "D:\choptuik-vectorw\solver\newmath\light_rays.py", line 446, in cmd_sample
+    F, om, n = W.sample(f, nq, refine=int(kw.get("refine", 1))); assert np.isfinite(F).all(), "not finite: raise --refine"; np.savez(os.path.join(kw["out"], f"{os.path.basename(f)[:-4]}_nq{nq}.npz"), F=F, om=om, n=n)
+                                                                        ~~~~~~~~~~~~~~~~~~^^
+AssertionError: not finite: raise --refine

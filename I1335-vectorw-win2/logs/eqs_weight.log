@@ -1,0 +1,15 @@
+1. psi = Omega / r^n: r^(-n) M[r^n psi] is the test operator with a^2 Lam_T replaced by a^2 Lam_T - n^2 (a^2 - 1), given the background's r c_r / c = (n - 1)(a^2 - 1), c = al / a; symbolic n, l, al, a
+  [FAIL] r^(-n) M[r^n psi] - reduced = 0 (residual 2*n*(n*psi(t, r) + r*Derivative(psi(t, r), r))/(r**2*a(t, r)**2))
+2. manufactured solution: c = exp(x^2 (3/10 + cos(2 tau) / 10)), a^2 = 1 + x c_x / ((n - 1) c), n = 7/5, l = 3, psi = x^l (1 + x^2 sin(2 tau) / 2 + x^4 / 7) e^(3 tau / 10);
+   M[r^n psi] from section 1 in (t, r) against the first-order system (psi, Pi) and (Omega, Pi) in (tau, x): al^2 (-t)^2 r^(-n) M = c S for psi, al^2 (-t)^2 M = c S_Om for Omega
+  [FAIL] psi: the covariant form equals the first-order system at three points (largest relative difference 1.1e+01)
+  [FAIL] omega: the covariant form equals the first-order system at three points (largest relative difference 1.1e+01)
+3. the rate: F_t = r^(1-n) c Omega_r, F_r = r^(1-n) Omega_t / c; with Omega = e^(k tau) w(x) (c = c(x)) both carry (-t)^-(k + n), and so does psi = Omega / r^n
+  [ok] F_t / al times (-t)^(k + n) depends on x only 
+  [ok] F_r / a times (-t)^(k + n) depends on x only 
+  [ok] psi times (-t)^(k + n) depends on x only 
+4. flat space, homogeneity: Omega = r^(n + l) solves M = 0 (l >= 2), so k = -(n + l) and the rate of the metric perturbation is k + n = -l; the regular solutions are polynomials, the rates -l - j
+  [FAIL] M[r^(n+l)] = 0 on flat space (residual 2*n*r**(l + n - 2)*(l + n))
+5. the exact mode: psi = r^l solves the reduced equation on every background with r c_r / c = (n - 1)(a^2 - 1) when l = n
+  [FAIL] r^(-n) M[r^(n+l)] = (l + n)(n - l)(a^2 - 1) r^(l - 2) / a^2 
+5 FAILED

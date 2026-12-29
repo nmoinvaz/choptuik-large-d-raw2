@@ -1,0 +1,25 @@
+eqs | exit 0 | PASS
+eqs_notwist | exit 1 | 2 FAILED
+eqs_weight | exit 1 | 5 FAILED
+eqs_shift | exit 1 | 3 FAILED
+eqs_coord | exit 1 | 2 FAILED
+mms_psi | exit 0 | [     0 s] PASS
+mms_omega | exit 0 | [     0 s] PASS
+mms_test | exit 0 | [     0 s] PASS
+mms_psi_notwist | exit 1 | [     0 s] FAILED
+mms_omega_weight | exit 1 | [     0 s] FAILED
+flat_psi | exit 0 | [    56 s] PASS
+flat_omega | exit 0 | [    57 s] PASS
+flat_omega_weight | exit 1 | [    56 s] 24 FAILED
+flat_omega_shift | exit 1 | [    58 s] 19 FAILED
+exact | exit 0 | [    24 s] PASS
+exact_notwist | exit 1 | [    24 s] 19 FAILED
+exact_diss05 | exit 1 | [    24 s] 3 FAILED
+stored | exit 0 | [    22 s] PASS
+stored_omega | exit 0 | [    22 s] PASS
+stored_notwist | exit 1 | [    21 s] 4 FAILED
+resid200 | exit 0 | [     8 s] PASS
+resid200_notwist | exit 1 | [     8 s] 2 FAILED
+second_D4 | exit 1 | [   103 s]   [FAIL] D 4.000 l 2 N 240 delta 0.1, 2274 steps: nearest -0.61758 1.66249i, from the time domain's -0.67773 1.67637i by 6.2e-02; rightmost shared -5.78474 1.82362i
+second_notwist | exit 1 | [    24 s]   [FAIL] D 3.500 l 2 N 200 delta 0.04, 1162 steps: nearest +0.41501 0.30826i, from the time domain's -0.04636 0.07530i by 5.2e-01; rightmost shared (first grid)
+done
