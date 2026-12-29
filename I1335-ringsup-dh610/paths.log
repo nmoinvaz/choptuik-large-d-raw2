@@ -1,12 +1,1 @@
-Traceback (most recent call last):
-  File "/home/nathan/Worktrees/choptuik-large-d/ringsup/solver/newmath/plot_light_rings_higher.py", line 139, in <module>
-    cmd_paths(ARGS[1:])
-    ~~~~~~~~~^^^^^^^^^^
-  File "/home/nathan/Worktrees/choptuik-large-d/ringsup/solver/newmath/plot_light_rings_higher.py", line 37, in cmd_paths
-    b = L.state(f)
-  File "/home/nathan/Worktrees/choptuik-large-d/ringsup/solver/newmath/light_rays_check.py", line 44, in state
-    z = np.load(path); F, om, n = z["F"], float(z["om"]), float(z["n"]); m, N = F.shape[1], F.shape[2]
-  File "/home/nathan/Source/venv-1326n/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
-    fid = stack.enter_context(open(os.fspath(file), "rb"))
-                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-ringsup/bg/s1/s1_lift1231_D5.0000_M96_nq160.npz'
+1037 points

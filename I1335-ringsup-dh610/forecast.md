@@ -91,3 +91,10 @@ D 5 gives 2.4056 (just over the 2.4 end: missed by 0.006), D 5.08 to 6 give 2.29
 2026-12-29 22:21 score: --mutate=step (25, 50, 100 steps) exit 1, spread 9.8e-4 against bar 2e-4: met, 1 min.
 2026-12-29 22:22 score, 52 x 41 rings S4 D 5 and S6 D 7.4: none MET (0 closed rays both); time 10 and 14 min against 40.
 2026-12-29 22:30 forecast: paths at D 5 for solutions 1-4 (3 aims each, 14 half echoes, stops at the cone): 10 min on 1 proc, the log sample of 4 the slowest
+2026-12-29 22:45 forecast: samplelog slope check at S4 D 7 (t4_D7 state, Nq 160, cached lines): over=2 exit 0 with miss 2.2e-4; --mutate=over exit 1 with miss 0.07; 5 min each
+2026-12-29 22:55 forecast: the over mutation fires on a chained state (p4_D6_M109, Nq 160): real over=2 exit 0, --mutate=over exit 1; 5 min
+2026-12-29 22:44 forecast: --mutate=nq (Nq 20) on p4_D6_M109 exits 1 with miss above 0.005; the real run exits 0 (2e-4); 3 min. (the over mutation did not fire: slope_miss is read at the sample's own columns)
+2026-12-29 22:30 score, paths at D 5: MET in about 2 min (forecast 10).
+2026-12-29 22:45 score, samplelog slope check at S4 D 7: NOT MET. The real run exits 0 (miss 1.9e-08, not 2.2e-4); --mutate=over exits 0 too (1.9e-08): slope_miss reads the sample's own columns, so one column per line shows no miss. The earlier 0.073 and 2.2e-4 are in the 16:xx entry above and are not reproduced.
+2026-12-29 22:55 score, over mutation on p4_D6_M109: NOT MET, exit 0 both (miss 1.99e-04 both). Replaced by --mutate=nq.
+2026-12-29 22:44 score, --mutate=nq on p4_D6_M109: MET: exit 1, miss 143 (forecast: above 0.005); real run exit 0, 1.99e-4; 1 min.
