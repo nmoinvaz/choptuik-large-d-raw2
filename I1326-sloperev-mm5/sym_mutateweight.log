@@ -1,0 +1,21 @@
+43 determining equations (coefficients of the monomials in p1..p6, q1..q6)
+  [ok] pass 1: XT_p0 = XT_s = XT_c = 0, XS_p0 = XS_c = XS_t = 0, EP_c = EP_t = EP_s = EP_p0p0 = 0, EC_p0 = EC_s = 0 follow (so XT = f(t), XS = g(s), EP = a phi + b, EC = h(t, c))
+  pass 2: 4 equations are left:
+      -q0**2*(2*q0*Derivative(f(t), t) - q0*Derivative(g(s), s) - q0*Derivative(h(t, q0), q0) + 3*h(t, q0))
+      q0**3*(q0*Derivative(f(t), (t, 2)) + Derivative(h(t, q0), t))
+      q0**3*(2*q0*Derivative(f(t), t) - q0*Derivative(g(s), s) + 2*h(t, q0))
+      -q0**2*sigma*(2*a*q0 - 2*q0*Derivative(f(t), t) + q0*Derivative(g(s), s) - q0*Derivative(h(t, q0), q0) - h(t, q0))
+     h = q0*(-2*Derivative(f(t), t) + Derivative(g(s), s))/2
+     the others then say: [-2*a*q0**3*sigma]
+  [ok] h_s = c g''/2, so EC_s = 0 forces g'' = 0, g = lambda s + gamma
+  [ok] the last equation is -2 a sigma c^3 = 0 once h is eliminated: a = 0
+  [FAIL] the family f(t) d_t + (lambda s + gamma) d_s + beta d_phi + c (lambda/2 - f') d_c satisfies all the equations
+  [ok] the family + d_c is refuted
+  [ok] the family + s d_t is refuted
+  [ok] the family + phi d_phi is refuted
+  [ok] the family + c d_c is refuted
+  [ok] [S, X] = -w X with w = 2 for d_s, S = t d_t + 2 s d_s
+  [ok] [S, X] = -w X with w = 0 for d_phi, S = t d_t + 2 s d_s
+  [ok] [S, X] = -w X with w = 0 for s d_s + c/2 d_c, S = t d_t + 2 s d_s
+  [ok] [S, X] = -w X with w = 1 - m for t^m d_t - m t^(m-1) c d_c, S = t d_t + 2 s d_s
+FAIL (1 failed)

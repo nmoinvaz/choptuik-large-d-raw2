@@ -1,0 +1,16 @@
+block 2394, 4408 columns, 7300 rows; |Y| 10.420 |c| 1.3637 |cY| 10.257 |cZ| 64.372, errors 4e-15 7e-16 1e-14 7e-13; w 3.822135904958050
+[34 s] r' = 41/1280 = 0.032031; block 2394; Fields at rho 0.040039
+fields at r': |Y| 10.4198 |c| 1.3637 |W| 10.2569 |Z| 63.7392 |G| 64.3717; errors 3.9e-15 7.2e-16 9.9e-15 5.2e-13 6.7e-13; at rho 4.3e-15 1.1e-15 1.7e-14 7.3e-13 1.1e-12
+[35 s] h0 = Y_u - eta G: |h0| 321.6235, error 4.30e-12
+[36 s] rt: |rt| 425.8296, error 1.92e-10
+    errors: Y_u 2.2e-13 Z_u 3.7e-11 G_u 5.6e-11 h0 4.3e-12 r_E 4.0e-11 g 8.9e-13 r1 1.1e-10 inner 5.8e-10
+[37 s] qt: |qt| 80.6284, error 1.21e-10
+[44 s] svd of the block: smallest 1.6e-15, next 1.8e-06, then 1.6e-02; border of 1
+[50 s] near 0.6221 high 0.5081 wide 0.3335; nu 9.6e-05, |X| columns max 4.784e+05, XA 1.276e+04, defect 1.23e-12
+columns of the inverse: max 4.784e+05
+[50 s] rt: border part [-3.408924e-06-6.809555e-07j], error 2.844e-04 (residual 5.98e-06, operator 9.32e-06, right side 9.21e-05; block residual 4.1e-12, outside 4.0e-09)
+[50 s] qt: border part [-1.124148e-06-2.24556e-07j], error 1.715e-04 (residual 2.67e-06, operator 4.19e-06, right side 5.79e-05; block residual 9.8e-13, outside 3.4e-11)
+[50 s] e0: border part [1.29744e-22-3.222534e-22j], error 7.094e-08 (residual 1.12e-08, operator 1.56e-08, right side 0.00e+00; block residual 3.8e-15, outside 0.0e+00)
+S = [[1.2974e-22-3.2225e-22j]], radii [7.09e-08]
+singular values of S: [3.474e-22]
+the quotient is written for k = 2

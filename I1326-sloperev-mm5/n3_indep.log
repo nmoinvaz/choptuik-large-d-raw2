@@ -1,0 +1,21 @@
+[   127 s] Jacobian at e = 0, n 13100, |R| 3.7e-12
+[   161 s] lam near 2 at e = 0: (2.00000000000073-0j); |A v + 2 v| 1.9e-13, |psi^T A + 2 psi^T| 3.0e-13; omega1 -72.758237
+[   161 s] a1 adjoint (central difference in eps = 1e-4, 5e-5, 2.5e-5): [-3.664017050035523, -3.663341189756588, -3.663172222965084]
+      161.17 real       160.19 user         0.71 sys
+          7330594816  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              448386  page reclaims
+                  11  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+               20686  involuntary context switches
+       1743124715983  instructions retired
+        613017268794  cycles elapsed
+          7315871432  peak memory footprint

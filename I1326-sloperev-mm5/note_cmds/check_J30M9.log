@@ -1,0 +1,15 @@
+symbolic (sympy):
+  [ok] shift identity, equation 1
+  [ok] shift identity, equation 2
+  [ok] shift identity, equation 3
+  [ok] shift identity, equation 4
+  [ok] relabeling identity, equation 1
+  [ok] relabeling identity, equation 2
+  [ok] relabeling identity, equation 3
+  [ok] relabeling identity, equation 4
+numeric, n1.txt block J 30 M 9 s 0.6: a1 = +3.032459041 -8.3e-14i, fit +3.032452168, miss +6.9e-06  [0 s]
+  [FAIL] a1 against the fit: |a1 - fit| = 6.9e-06 < 1e-6
+  [FAIL] psi is a left null vector of A + 2: |psi (A + 2)| = 1.4e-06 < 1e-6
+  [FAIL] known modes lam 0, 1 as vectors: largest residual 2.1e-02 < 5e-3
+  [ok] psi kills the relabeled time vectors: |psi x_time| / |psi b| = 1.0e-06 < 1e-5
+3 FAILED

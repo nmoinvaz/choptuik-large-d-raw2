@@ -1,0 +1,20 @@
+front_slope.py: the first slope a1 of the front growth rate, L = 2 + a1/n + ..., n = D - 2, from the solution at D = infinity alone (proof/FRONT_SLOPE.md, #1326).
+
+Variables of solver/inner_conv/mode_finite.py (Y, Z, E, c of u with d_u at fixed theta, e = 1/n, operator A with the modes A x = -L x on x = (y, z)).
+At e = 0 the shift u -> u + h exp(2 tau) is a symmetry. At e > 0 the shifted fields leave a residual e h exp(2 tau) (r1, 0, rE, 0) with
+    r1 = c (2 Z_u + E Z)  in the Y equation,      rE = Z^2/2 - 2 E_u  in the E equation (exact in e: FRONT_SLOPE.md 1.2).
+Eliminating the variations of E and c as mode_finite.py does turns it into R = (r1 - g W, c rE Y - g B) with 2 g_u = g E - c rE, g(0) = 0.
+The gauge c(0) = 1 is restored by a relabeling of time, x -> x - eta x_time, x_time = (c W, c B), which every left null vector of A + 2 annihilates.
+With psi the left null vector of A + 2 and b = (Y_u, Z_u):    a1 = - <psi, R> / <psi, b>.
+
+    front_slope.py check STATE [--J=44 --M=13 --s=0.6] [--mutate=r1|rE|g|gauge]     the two identities symbolically, a1 of STATE (solution 1) against the fit of
+                                                                                      hp/data/gamma_form_s_fit.csv, psi against the relabeled time vectors; exit 1 when one fails
+    front_slope.py symmetries [--mutate=weight]                                      the point symmetries of phi_s = D^2 phi, c_s = sigma kappa^2 c and their weights (proof/FRONT_SLOPE.md 5)
+    front_slope.py finite STATEDIR [--csv=FILE] [--mutate=a1]                        the mode near 2 of the pencil at D = 5002, 2002, 1002, 502 against 2 + a1 e + a2 e^2 + a3 e^3 of the fit; solver/newmath/front_slope_finite.csv
+                                                                                      is written by `front_slope.py finite DIR --csv=solver/newmath/front_slope_finite.csv`, DIR from `mode_finite.py continue` (states s1_D..._M49_J36_...txt)
+    front_slope.py a1 STATE... [--J= --M= --s=] [--mutate=r1|rE|g]                    a1 of each state, with the residuals of psi and of the known modes
+    front_slope.py table STATEDIR --csv=FILE [--solutions=1,2,3,4,5,6,7]              a1 of n1.txt .. n7.txt on two blocks each (J 60 M 17 and J 80 M 21; J 80 M 21 and J 100 M 25 for solutions 6 and 7); solver/newmath/front_slope.csv is
+                                                                                      written by `front_slope.py table STATEDIR --csv=solver/newmath/front_slope.csv`
+
+STATE is a file of mode_finite.py's format at D = infinity (M J a omega, then [j][Y, Z][harmonic][re, im]); n1.txt .. n7.txt of the raw-data repository's I1326-slopeproof folder.
+Needs no 80-bit numbers: float64 and complex128 only.
