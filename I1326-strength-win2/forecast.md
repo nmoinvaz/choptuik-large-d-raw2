@@ -55,3 +55,32 @@ Score at 20:37: (80, 17): none within 1.1% of solved at D 38.9488 and 2.3% at 45
 
 ## 2026-12-29 20:37, solution 4 lop off, D 38.9488 and 45.6005
 (80, 13), 17 steps from the test field, two processes, 30 min. Forecast S 0.75 to 0.85 at scale 1.
+Score at 20:48: k = 12 at (120, 29) gives R = 0.9359 (forecast 0.936 +- 0.002: met). k = 16 at (120, 29): not obtained, the background did not converge (|F| 1.7); n16 has J 141.
+Score at 21:03: solution 4 lop off at D 38.9488 and 45.6005: S 0.723, 0.707 (forecast 0.75 to 0.85: missed; kept apart).
+
+## 2026-12-29 21:03, last switch solves
+Mutation --mutate=sign at solution 3 D 32.5204: S off the solved value by more than 0.003, exit 1. (80, 17) at D 27.8642: none 0.02581, lop_dw within 0.001 of the (60, 17) value plus 0.001. 10 min.
+
+## 2026-12-29 21:03, lop and dw only below the table
+Solution 3 at D 24.4812 and solution 4 at D 30.5369, where the full pair is real. Forecast from a line through the two lowest D: a swinging pair still, S near 0.007 (solution 3) and 0.009 (solution 4).
+Score at 21:31: solution 3 D 24.4812 lop and dw: a swinging pair, S 0.0295 (forecast 0.007: further from the meeting than a line gives). Solution 4 D 30.5369: the iteration did not converge (step 2e-4 after 14, root 1.936 almost real).
+
+## 2026-12-29 21:31
+Solution 4 D 30.5369 lop and dw from two real starts, 8 min each. Forecast: two real roots, near 1.9 and 2.0.
+Score at 21:46: k = 14 at (120, 29): dS/dz -20.62, a1 -2.5 - 136.5i, off the sequence, residual 3e-6.
+
+## 2026-12-29 21:46
+k = 14 at (110, 29), 15 min. Forecast: if the break is truncation the two blocks differ by more than 1% in Im a1; a converged value would lie near dS/dz -18.9.
+Score at 21:51: k = 14 at (110, 29): the background did not converge (|F| 0.5). The state has J 137: the powers, not the harmonics, were short.
+
+## 2026-12-29 21:52
+k = 14 at (137, 25), 20 min. Forecast: dS/dz -18.9 +- 0.15 and residual below 1e-7.
+Score at 22:02: solution 4 D 30.5369 lop and dw: a real root 1.935937 from 1.936+0.02j (forecast two real roots near 1.9 and 2.0: one found, at 1.94).
+
+## 2026-12-29 22:02
+Partner of that root, starts 2.005 and 1.97+0.06i, 16 min. Forecast: a second real root near 2.0.
+Score at 22:19: partner root not found (forecast a second real root near 2.0: missed); starts 2.005 and 1.97+0.06i end on 1.93594.
+
+## 2026-12-29 22:20, S/S(infinity) against q = (omega(D)/omega(infinity))^2
+A reproduction, not blind: rms 0.0046 (q) and 0.0075 (z) were reported for cubics over solutions 5 to 11. Own data: tracked runs of solutions 2 to 9. Bar, fixed now: on k = 5 to 9 the cubic in q - 1 has rms <= 0.007; the control, omega(infinity) of solution k + 1, has rms >= 0.02 and so fails that bar. Forecast: q rms 0.005, z rms 0.008, within 30%.
+Score at 22:21: q rms 0.0035 and z rms 0.0066 on 43 runs of k = 5 to 9 (forecast 0.005, 0.008 within 30%: q is 30% below, z within). Bar rms <= 0.007: met. The control gives 0.0092: it fails the bar, but not the 0.02 forecast for it (missed). Delta/Delta_inf does better than q as the cubic's variable, 0.0023.

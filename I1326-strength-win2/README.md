@@ -13,3 +13,7 @@ and `I1326-ninth-mm5/newton/nodes/` (choptuik-large-d-raw).
 - `check_*.log`: `pull_strength.py check` and its mutations.
 - `scripts/`: the queue scripts, with the paths of this machine.
 - `forecast.md`: each long run, written before it, and its score.
+- `scripts/merge.py`: joins `terms_*.csv` into `pull_strength_terms.csv`, one row per (solution, M, J, term).
+- `terms_k.csv` holds k = 14 at (J 120, M 29), 17 powers short of the state: it is not used. `terms_m.csv` has all 137.
+- `sw_real*.csv`, `sw_last.log`: searches for a second real root below the table (solution 4, D 30.5369); none found.
+- `final_checks.log`, `final_switch.log`: every check and its mutation on the last code, with exit codes.

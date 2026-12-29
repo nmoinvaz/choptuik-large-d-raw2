@@ -1,0 +1,89 @@
+=== check D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n2.txt
+  [ok] recursion against the matrix, e = 0.0: largest relative difference 4.6e-16 < 1e-9
+  [ok] recursion against the matrix, e = 0.01: largest relative difference 6.1e-16 < 1e-9
+  [ok] the terms' F_e add up to conv_v's: largest relative difference 5.7e-12 < 1e-7
+  [ok] the terms' a1 add up to dot_slope.py's: 1.433937-26.135849j against 1.433937-26.135849j: relative 1.0e-11 < 1e-6
+  [ok] a1 against the eigenvalues on solved backgrounds: 1.433937-26.135849j against 1.433937-26.135848j: relative 2.1e-08 < 1e-5
+PASS
+exit 0
+22:25:34
+=== check D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n2.txt --mutate=drop
+  [ok] recursion against the matrix, e = 0.0: largest relative difference 4.6e-16 < 1e-9
+  [ok] recursion against the matrix, e = 0.01: largest relative difference 6.1e-16 < 1e-9
+  [FAIL] the terms' F_e add up to conv_v's: largest relative difference 9.8e-01 < 1e-7
+  [FAIL] the terms' a1 add up to dot_slope.py's: -2.546404-27.861967j against 1.433937-26.135849j: relative 1.7e-01 < 1e-6
+  [FAIL] a1 against the eigenvalues on solved backgrounds: -2.546404-27.861967j against 1.433937-26.135848j: relative 1.7e-01 < 1e-5
+3 FAILED
+exit 1
+22:26:09
+=== check D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n2.txt --mutate=recur
+  [FAIL] recursion against the matrix, e = 0.0: largest relative difference 9.9e-07 < 1e-9
+  [FAIL] recursion against the matrix, e = 0.01: largest relative difference 9.9e-07 < 1e-9
+  [ok] the terms' F_e add up to conv_v's: largest relative difference 5.7e-12 < 1e-7
+  [ok] the terms' a1 add up to dot_slope.py's: 1.433937-26.135849j against 1.433937-26.135849j: relative 1.0e-11 < 1e-6
+  [ok] a1 against the eigenvalues on solved backgrounds: 1.433937-26.135849j against 1.433937-26.135848j: relative 2.1e-08 < 1e-5
+2 FAILED
+exit 1
+22:26:42
+=== check D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n2.txt --mutate=psi
+  [ok] recursion against the matrix, e = 0.0: largest relative difference 4.6e-16 < 1e-9
+  [ok] recursion against the matrix, e = 0.01: largest relative difference 6.1e-16 < 1e-9
+  [ok] the terms' F_e add up to conv_v's: largest relative difference 5.7e-12 < 1e-7
+  [ok] the terms' a1 add up to dot_slope.py's: 533.327023-440.866177j against 533.327023-440.866177j: relative 1.3e-10 < 1e-6
+  [FAIL] a1 against the eigenvalues on solved backgrounds: 533.327023-440.866177j against 1.433360-26.136240j: relative 2.6e+01 < 1e-5
+1 FAILED
+exit 1
+22:27:16
+=== waves D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n2.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n3.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n4.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n5.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n6.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n7.txt
+  [ok] solution 2: waves per echo [1] on v 0..0.8 (u to 0.189); |Y1|/omega 0.873 -> 0.183; phase of Y1 moves 0.197 rad
+  [ok] solution 3: waves per echo [1] on v 0..0.8 (u to 0.142); |Y1|/omega 0.962 -> 0.225; phase of Y1 moves 0.181 rad
+  [ok] solution 4: waves per echo [1] on v 0..0.8 (u to 0.115); |Y1|/omega 1.021 -> 0.254; phase of Y1 moves 0.164 rad
+  [ok] solution 5: waves per echo [1] on v 0..0.8 (u to 0.097); |Y1|/omega 1.063 -> 0.275; phase of Y1 moves 0.154 rad
+  [ok] solution 6: waves per echo [1] on v 0..0.8 (u to 0.084); |Y1|/omega 1.096 -> 0.291; phase of Y1 moves 0.148 rad
+  [ok] solution 7: waves per echo [1] on v 0..0.8 (u to 0.074); |Y1|/omega 1.122 -> 0.304; phase of Y1 moves 0.141 rad
+PASS
+exit 0
+22:27:16
+=== waves D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n2.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n3.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n4.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n5.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n6.txt D:/choptuik-strength-out/states/I1326-slopeproof-sprite/states/n7.txt --mutate=wave
+  [FAIL] solution 2: waves per echo [1] on v 0..0.8 (u to 0.189); |Y1|/omega 0.873 -> 0.183; phase of Y1 moves 15.212 rad
+  [FAIL] solution 3: waves per echo [1] on v 0..0.8 (u to 0.142); |Y1|/omega 0.962 -> 0.225; phase of Y1 moves 15.237 rad
+  [FAIL] solution 4: waves per echo [1] on v 0..0.8 (u to 0.115); |Y1|/omega 1.021 -> 0.254; phase of Y1 moves 15.239 rad
+  [FAIL] solution 5: waves per echo [1] on v 0..0.8 (u to 0.097); |Y1|/omega 1.063 -> 0.275; phase of Y1 moves 15.234 rad
+  [FAIL] solution 6: waves per echo [1] on v 0..0.8 (u to 0.084); |Y1|/omega 1.096 -> 0.291; phase of Y1 moves 15.227 rad
+  [FAIL] solution 7: waves per echo [1] on v 0..0.8 (u to 0.074); |Y1|/omega 1.122 -> 0.304; phase of Y1 moves 15.221 rad
+6 FAILED
+exit 1
+22:27:17
+=== scaling
+  [ok] equation Y: -(nu*(2*S*f(S, theta)*z(S, theta) + 2*S*Derivative(z(S, theta), S) + z(S, theta))/w**2 + z(S, theta))*c(S, theta) + Derivative(y(S, theta), theta) + (2*S*Derivative(y(S, theta), S) + (lam + 1)*y(S, theta))/w
+  [ok] equation Z: -(f(S, theta)*y(S, theta) + Derivative(y(S, theta), S))*c(S, theta) + Derivative(z(S, theta), theta) + (2*S*Derivative(z(S, theta), S) + (lam + 2)*z(S, theta))/w
+  [ok] equation E: -S*nu*z(S, theta)**2/w**2 - 2*S*nu*(S*nu*z(S, theta)**2/w**2 - f(S, theta) + y(S, theta)**2/2)*f(S, theta)/(w**2*(-nu/w**2 + 1)) + 2*nu*(S*Derivative(f(S, theta), S) + f(S, theta))/(w**2*(-nu/w**2 + 1)) + f(S, theta) - y(S, theta)**2/2
+  [ok] equation c: -c(S, theta)*f(S, theta) + Derivative(c(S, theta), S)
+PASS
+exit 0
+22:27:18
+=== scaling --mutate=power
+  [FAIL] equation Y: -(nu*(2*S*f(S, theta)*z(S, theta) + 2*S*Derivative(z(S, theta), S) + z(S, theta))/w + z(S, theta))*c(S, theta) + Derivative(y(S, theta), theta) + (2*S*Derivative(y(S, theta), S) + (lam + 1)*y(S, theta))/w
+  [ok] equation Z: -(f(S, theta)*y(S, theta) + Derivative(y(S, theta), S))*c(S, theta) + Derivative(z(S, theta), theta) + (2*S*Derivative(z(S, theta), S) + (lam + 2)*z(S, theta))/w
+  [FAIL] equation E: -2*S*nu*(S*nu*z(S, theta)**2/w**2 - f(S, theta) + y(S, theta)**2/2)*f(S, theta)/(w*(-nu/w + 1)) - S*nu*z(S, theta)**2/w**2 + 2*nu*(S*Derivative(f(S, theta), S) + f(S, theta))/(w*(-nu/w + 1)) + f(S, theta) - y(S, theta)**2/2
+  [ok] equation c: -c(S, theta)*f(S, theta) + Derivative(c(S, theta), S)
+2 FAILED
+exit 1
+22:27:19
+=== limit
+  [ok] planted alpha = 3.3: 15 fits, farthest 0.0102 from 3.3 (< 0.02)
+exit 0
+22:27:22
+=== limit --mutate=plant
+  [FAIL] planted alpha = 3.3: 15 fits, farthest 0.3546 from 3.3 (< 0.02)
+exit 1
+22:27:26
+=== curve
+  [ok] one curve in q over solutions 5 to 9: rms 0.00348 <= 0.007
+exit 0
+22:27:26
+=== curve --mutate=other
+  [FAIL] one curve in q over solutions 5 to 9: rms 0.00917 <= 0.007
+exit 1
+22:27:27
+ALLDONE

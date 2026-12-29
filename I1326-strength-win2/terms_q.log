@@ -8,3 +8,31 @@ solution 12 (J 120 M 29): L 2.04306254 +1.06353723i  a1 -28.72345 -109.22658i  d
     e3   explicit    +0.0000  background    -0.0000  sum    +0.0000 (Im a1)
   [1087 s]
 n16 J 120 M 29 e 0.0: the background did not converge, |F| 1.7e+00
+solution 2 (J 70 M 29): L 2.20697649 +1.18738188i  a1 +1.43405 -26.13628i  dS/dz -31.0337  [eigen 75 s, residual 2e-13]
+    dw   explicit   -10.9542  background   -16.9083  sum   -27.8625 (Im a1)
+    uez  explicit    +4.4599  background    -4.5358  sum    -0.0759 (Im a1)
+    pz   explicit    -2.0904  background    +2.1664  sum    +0.0759 (Im a1)
+    e2   explicit   -18.5572  background   +20.2835  sum    +1.7262 (Im a1)
+    e3   explicit    +0.0000  background    +0.0000  sum    +0.0000 (Im a1)
+  [157 s]
+solution 3 (J 104 M 29): L 2.16701330 +1.14952692i  a1 -2.06743 -35.18347i  dS/dz -26.9629  [eigen 239 s, residual 3e-13]
+    dw   explicit    -3.3397  background   -33.6068  sum   -36.9464 (Im a1)
+    uez  explicit    +5.7698  background    -5.8230  sum    -0.0532 (Im a1)
+    pz   explicit    -2.5667  background    +2.6199  sum    +0.0532 (Im a1)
+    e2   explicit   -24.1350  background   +25.8980  sum    +1.7630 (Im a1)
+    e3   explicit    +0.0000  background    +0.0000  sum    +0.0000 (Im a1)
+  [445 s]
+solution 4 (J 104 M 29): L 2.13927310 +1.12608663i  a1 -5.40288 -43.91433i  dS/dz -24.7257  [eigen 242 s, residual 3e-13]
+    dw   explicit    +8.7894  background   -54.4741  sum   -45.6848 (Im a1)
+    uez  explicit    +7.2176  background    -7.2620  sum    -0.0443 (Im a1)
+    pz   explicit    -3.0151  background    +3.0594  sum    +0.0443 (Im a1)
+    e2   explicit   -30.3316  background   +32.1020  sum    +1.7704 (Im a1)
+    e3   explicit    -0.0000  background    -0.0000  sum    -0.0000 (Im a1)
+  [426 s]
+solution 5 (J 104 M 29): L 2.11837387 +1.10997605i  a1 -8.60726 -52.43527i  dS/dz -23.2808  [eigen 319 s, residual 7e-13]
+    dw   explicit   +25.3375  background   -79.5414  sum   -54.2039 (Im a1)
+    uez  explicit    +8.7658  background    -8.8062  sum    -0.0404 (Im a1)
+    pz   explicit    -3.3796  background    +3.4200  sum    +0.0404 (Im a1)
+    e2   explicit   -36.9321  background   +38.7007  sum    +1.7686 (Im a1)
+    e3   explicit    -0.0000  background    +0.0000  sum    -0.0000 (Im a1)
+  [537 s]

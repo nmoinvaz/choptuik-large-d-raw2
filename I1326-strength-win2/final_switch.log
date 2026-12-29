@@ -1,0 +1,9 @@
+solution 3 D 32.5204 J 60 M 17 none scale 1.0000: rate 2.1624438 +0.2871719i sq 0.082468 (solved 0.082508); 4 iterations, last 7e-10, 6.5e-04 off the prediction [85 s]
+  [ok] with every term on, sq at scale 1 is the solved one within 0.003: off by 4.0e-05
+exit 0 mutate=[]
+22:29:02
+solution 3 D 32.5204 J 60 M 17 none scale 1.0000: rate 0.2100790 +1.0279361i sq 1.056653 (solved 0.082508); 14 iterations, last 6e-02, 2.1e+00 off the prediction [232 s]
+  [FAIL] with every term on, sq at scale 1 is the solved one within 0.003: off by 9.7e-01
+exit 1 mutate=[--mutate=sign]
+22:32:54
+ALLDONE
