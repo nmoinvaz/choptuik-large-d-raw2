@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Source/out-highlow/tool/log_chain.py", line 513, in <module>
+    if a[:1] == ["solve"]: first = a[1].split(","); sys.exit(lc.solve(a[2], a[3:], first if len(first) > 1 else first[0], kw.get("out"), kw))
+                                                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-highlow/tool/log_colloc.py", line 667, in solve
+    r = one(D, spec, first, out, kw, last)
+  File "/Users/nathan/Source/out-highlow/tool/log_colloc.py", line 642, in one
+    g.more = float(kw.get("gam", 1)); x = predict(g, path) if isinstance(path, list) else start(g, path); d0 = s.period(x); s.bends(g.gam)
+                                                                                          ~~~~~^^^^^^^^^
+  File "/Users/nathan/Source/out-highlow/tool/log_colloc.py", line 494, in start
+    t, xt = load(path, lambda *a, **k: type(s)(*a, num=num, **k)); yy, zz, ll, w = t.unpack(xt); k = min(2 * s.K, 2 * t.K); mp.mp.dps = 50 if arr is DD else 75; l = arr(np.zeros(s.L)); i = min(s.L, t.L); l[:i] = ll[:i]
+            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Source/out-highlow/tool/log_colloc.py", line 479, in load
+    q = np.load(path); t = make(str(q["D"]), int(q["M"]), str(q["degrees"]) if "degrees" in q else int(q["N"]), str(q["uend"]), str(q["u0"]), str(q["bend"]) if "bend" in q else "0", cut=str(q["cut"]) if "cut" in q else None); t.bends(q["gam"] if "gam" in q else [0.0]); return t, DD(q["h"], q["l"]) if t.arr is DD else QD(q["h"], q["l"], *(q["rest"] if "rest" in q else ()))
+  File "/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'st/c15e_2x34+40.npz'
