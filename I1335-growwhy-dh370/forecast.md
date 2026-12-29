@@ -121,3 +121,12 @@ Ratio -flux / K_2_3 at 3.425, 3.45, 3.475, 3.55: 0.515, 0.662, 0.779, 0.948. For
 
 ## F11. 2026-12-29 18:50 UTC: final control runs, written before they start
 10 runs (identity, leak, avgring, tables plain and mutated, flat), 3 at a time. Forecast: every plain run exits 0, every mutated run exits 1, all done by 19:12 UTC (flat takes about 5 min, the others 1 to 3). Refuted if a mutated run exits 0.
+
+## F12. 2026-12-29 19:02 UTC: averaged-V rings and consistent frozen pairs, written before the runs
+V = alpha^2/x^2 - a^2 extrema (planted: constant c 1.3, a = 1 + 6 x^2, roots 0.4779 and 0.7855 from the polynomial 2 b s^2 - b c^2 s + c^2 = 0, s = x^2). Forecast: the table repeats the earlier reading of five averages (A means of a and c: extremum at D 3.5 near x 0.074, none at 3.55; B means of a and alpha: none at 3.5; C means of a^2 and alpha^2: none at 3.4; D means of ln: extrema up to 3.6; E ray energy: extremum at 3.475 near 0.0745, none at 3.5). Refuted if A has an extremum at 3.55 or D has none at 3.5.
+Frozen runs, l 2 and 4 at D 3.4, 3.5, 3.55, 3.6: (i) c = exp(mean ln c), a^2 = mean a^2 (satisfies x c_x = (n-1) c (a^2-1) to 1e-9), (ii) means of c and a with the W_x/x coefficient n + x c_x / c. Forecast: neither is above the real rate at D 3.55 and 3.6 for both l, so "the averaged background grows faster than the real one" is withdrawn at those two D; at D 3.4 both stay positive. Refuted if both variants exceed the real rate at 3.55 and 3.6 for both l.
+Time: 16 runs of 2 to 4 min, 4 at a time: done by 19:45 UTC (+-15 min).
+
+## F12 score (read from ring_waves_cause.py tables, 2026-12-29 19:10 UTC)
+V table: A has an extremum at D 3.5 (x 0.0740) and none at 3.55; B none at 3.5; C none at 3.4; E 0.0744 at 3.475 and none at 3.5; D has extrema at 3.5. Met, and it reproduces the readings forecast. D and F have extrema up to D 3.65, not 3.6 as expected: not met by one step. Planted check (bar 1e-9, all six averages) passes; `--mutate=novterm` exits 1.
+Frozen pairs, l 2 and 4: both (i) and (ii) are above the real rate at every D and l, including 3.55 and 3.6 (differences +0.05 to +0.14 for (ii), +0.22 to +0.72 for (i)). Refuted: "the averaged background grows faster than the real one" is not withdrawn. The size of the margin depends strongly on the pair. Run times 44 to 184 s, all done by 19:05 UTC, inside the forecast.
