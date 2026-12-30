@@ -1,0 +1,34 @@
+   Compiling crossbeam-utils v0.8.23
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crossbeam-deque v0.8.8
+   Compiling rayon-core v1.13.0
+   Compiling either v1.19.0
+   Compiling rayon v1.12.0
+   Compiling multidouble v10.5.1
+   Compiling multisolver v0.11.0
+   Compiling multishoot v14.0.0
+   Compiling rtshoot v0.1.0 (/home/nathan/Worktrees/choptuik-large-d/countlow/solver/rt/shoot)
+    Finished `quick` profile [optimized] target(s) in 16m 35s
+	Command being timed: "cargo build --profile quick --features all-sizes --locked"
+	User time (seconds): 1380.74
+	System time (seconds): 12.60
+	Percent of CPU this job got: 140%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 16:35.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9285740
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 372
+	Minor (reclaiming a frame) page faults: 9495287
+	Voluntary context switches: 4643
+	Involuntary context switches: 8545
+	Swaps: 0
+	File system inputs: 744256
+	File system outputs: 886688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

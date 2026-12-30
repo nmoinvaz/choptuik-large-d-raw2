@@ -1,0 +1,27 @@
+modes: D 4 M 16 mu 0.1683070789157706 Delta 3.44545228733307912732057227
+  plans: order 60 at 1e-38, 8 steps; the coarser, order 50 at 1e-34, 10 steps
+  trend of degree 6: ln|det| leaves at most 1.90 of it; 684 s
+  box 0.05..1.1 + (-0.05..0.55)i: 2 zeros less poles (2.000000 turns, resolved), their sum 0.866630 -0.023871i; 77 values, 4302 s, ratio to a coarser plan within 2.4e-2 of 1
+	Command being timed: "/home/nathan/Source/out-countlow/target/quick/rtshoot modes r1/s1_D4_M16n.rts --box=0.05,1.1,-0.05,0.55"
+	User time (seconds): 4267.83
+	System time (seconds): 4.26
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:11:41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 55468
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1817416
+	Voluntary context switches: 66
+	Involuntary context switches: 49508
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
