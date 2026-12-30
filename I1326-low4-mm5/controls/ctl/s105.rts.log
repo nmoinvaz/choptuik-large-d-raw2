@@ -1,0 +1,26 @@
+  and --full=1: the last noise stage always factors J exactly
+  start Delta 10.12529979571736183183574357
+  jacobian 0: strong 2e-1 5e38 half 3e29 half 2e21 half 9e12 half 2e8 half 2e4 half 3e0 8e184; Delta 10.22250922982220601313038310; 62 s, the factors at 33 s
+  jacobian 1: factors 34.4 s, subspaces 16.6 s, the small matrix 7.8 s
+  jacobian 1: 90 weak of sigma 3.8e-6 up, next 1.1e-3, f64 factors; Delta 10.22250922982220601313038310; 121 s, the factors at 97 s
+    the lowest: 3.798e-6 1.956e-5 4.218e-5 6.315e-5 9.376e-5 1.395e-4 1.776e-4 2.139e-4 2.428e-4 2.756e-4 3.489e-4 4.088e-4 4.356e-4 5.108e-4 6.769e-4
+    noise 1e-12: strong 8e183 NaN; C 0.0e0; weak step 0.0e0, Delta -9223372036854775808.00000000000099999999999999 NaN +- 0.0e0; 122 s
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 0 (NaN)
+      123.54 real       123.26 user         0.24 sys
+           599932928  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               47760  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                9849  involuntary context switches
+       1602395594867  instructions retired
+        488178858705  cycles elapsed
+           453673824  peak memory footprint

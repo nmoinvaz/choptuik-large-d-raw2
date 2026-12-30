@@ -1,20 +1,2 @@
-/Users/nathan/Source/out-low4/rtm.sh regrid /Users/nathan/Source/out-low4/s4walk/M96/5.rts /Users/nathan/Source/out-low4/s4walk/nodes96/start_5.rts --M=96 --nodes=0.05,0.14,0.24,0.34,0.44,0.54,0.64,0.74,0.84,0.92
+/Users/nathan/Source/out-low4/rtf.sh regrid /Users/nathan/Source/out-low4/s4walk/M96/5.rts /Users/nathan/Source/out-low4/s4walk/nodes96/start_5.rts --M=96 --nodes=0.05,0.14,0.24,0.34,0.44,0.54,0.64,0.74,0.84,0.92
   M 96, nodes [0.05, 0.14, 0.24, 0.34, 0.44, 0.54, 0.64, 0.74, 0.84, 0.92]
-        0.35 real         0.35 user         0.00 sys
-            29458432  maximum resident set size
-                   0  average shared memory size
-                   0  average unshared data size
-                   0  average unshared stack size
-                1997  page reclaims
-                   0  page faults
-                   0  swaps
-                   0  block input operations
-                   0  block output operations
-                   0  messages sent
-                   0  messages received
-                   0  signals received
-                   0  voluntary context switches
-                  34  involuntary context switches
-          6462086776  instructions retired
-          1369759951  cycles elapsed
-            27132384  peak memory footprint
