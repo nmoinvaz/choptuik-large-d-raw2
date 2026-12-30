@@ -1,0 +1,19 @@
+== none
+  NW: n 100 vs n 130: l1 distance of coefficients 4.737e-19, remainders 1.925e-08 + 6.007e-15
+PASS slice
+exit 0
+== coef
+  polynomial part against float64 N on the nodes: q 2.338e-05, W 2.505e-13, relative to max|N| 2.338e+01
+FAIL float64_comparison: polynomial part differs from cone_core.N by 2.338e-05 (> 1e-9 max|N|)
+exit 1
+== tail
+  chat: n 100 vs n 130: l1 distance of coefficients 5.792e-22, remainders 2.569e-53 + 2.859e-50
+FAIL enclosure_vs_higher_degree: chat: the degree 130 result lies outside the degree 100 enclosure (5.792e-22 > 2.861e-50)
+exit 1
+== nodefect
+  chat: n 100 vs n 130: l1 distance of coefficients 5.792e-22, remainders 0.000e+00 + 0.000e+00
+FAIL enclosure_vs_higher_degree: chat: the degree 130 result lies outside the degree 100 enclosure (5.792e-22 > 0.000e+00)
+exit 1
+== otherD
+FAIL state_of_another_D: orb4_n80.npz has D 4.0 but --D 3.46
+exit 1

@@ -15,4 +15,5 @@ Inputs: the stored orbit files `orb4_n80.npz` (D 4) and `wD3.46_n80.npz` (D 3.46
 | `logs/series_D4_n350_K54.log`, `series_D346_n350_K54.log` | window at the proof size, with `/usr/bin/time -v` |
 | `logs/series_D4_n350_K54_run1_sample_noise.log` | first run, stopped by the float64 sample check's noise floor; void |
 | `logs/series_controls.log` | the controls of the window code, with exit codes |
+| `logs/window_controls.log` | the controls of the slice code, with exit codes |
 | `logs/forecast.md` | predictions and their scores |
