@@ -1,10 +1,11 @@
-/Users/nathan/Source/out-low5/rtc.sh predict /Users/nathan/Source/out-low5/walk/M128/pre_6.rts /Users/nathan/Source/out-low5/walk/M128/6.25.rts /Users/nathan/Source/out-low5/walk/M128/6.4205.rts /Users/nathan/Source/out-low5/walk/M128/6.5.rts /Users/nathan/Source/out-low5/walk/M128/6.6.rts /Users/nathan/Source/out-low5/walk/M128/6.7947.rts /Users/nathan/Source/out-low5/walk/M128/7.rts --to=6 --by=1/D
+/Users/nathan/Source/out-low5/rtc2.sh predict /Users/nathan/Source/out-low5/walk/M128/pre_6.rts /Users/nathan/Source/out-low5/walk/M128/6.125.rts /Users/nathan/Source/out-low5/walk/M128/6.25.rts /Users/nathan/Source/out-low5/walk/M128/6.4205.rts /Users/nathan/Source/out-low5/walk/M128/6.5.rts /Users/nathan/Source/out-low5/walk/M128/6.6.rts /Users/nathan/Source/out-low5/walk/M128/6.7947.rts --to=6 --by=1/D
+rtshoot: predict: the state at D 6.25 is not on the first one's grid, or in W
         0.00 real         0.00 user         0.00 sys
-             4800512  maximum resident set size
+             4685824  maximum resident set size
                    0  average shared memory size
                    0  average unshared data size
                    0  average unshared stack size
-                 493  page reclaims
+                 491  page reclaims
                    0  page faults
                    0  swaps
                    0  block input operations
@@ -13,7 +14,7 @@
                    0  messages received
                    0  signals received
                    0  voluntary context switches
-                  23  involuntary context switches
-           117247871  instructions retired
-            33516619  cycles elapsed
-             3572216  peak memory footprint
+                  16  involuntary context switches
+            86490919  instructions retired
+            24762212  cycles elapsed
+             3539472  peak memory footprint

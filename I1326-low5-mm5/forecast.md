@@ -65,3 +65,19 @@ Score (22:22 UTC): met. Six of six, the largest difference 5.1e-8 (D 6.5), the l
 ## Three more points at 96, D 6.9, 6.7, 6.35 (2026-12-30 22:22 UTC)
 The leave-one-out rule needs nine points. Forecast: under 1 hour for the three on 2 threads, each within 1e-6 of a polynomial in
 1/D through the six solved ones, rows under 3e-7.
+Score (22:32 UTC): failed. Refused at the 1e-26 level: first step 1.2e-3, then 59.
+
+## D 6.125 and then D 6 on 96 points (2026-12-30 22:32 UTC)
+The top quarter of harmonics is 2e-9 to 2e-8 at D 6.25 and 6.5 and 1.4e-6 in the refused D 6 state, so that state is taken to be a
+bad start and not truncation. Forecast: D 6.125 solves in under 1 hour on 3 threads with a top quarter under 1e-7.
+
+## D 6.125 on 96 points with exact factors and a noise ladder (2026-12-30 23:21 UTC)
+1e-19 to 1e-26 in six steps, from the unconverged walk state. Forecast: solves in under 50 minutes on 3 threads, Delta 10.132992 within
+2e-6, rows under 3e-7, top quarter under 1e-7.
+Threads over the budget once more: 23:21 UTC, about 10 s, 6 threads, r15 was still running when r16 started.
+
+## D 7.5 from its log-grid state on 96 points (2026-12-30 23:22 UTC)
+Forecast: under 30 minutes on 2 threads, Delta within 1e-6 of the stored 7.508786832074, rows under 3e-7.
+
+## D 6.35 and D 6.7 on 96 points from predictions by the clean states, exact factors, noise 1e-19,1e-22,1e-24 (2026-12-30 23:41 UTC)
+Forecast: under 40 minutes for both on 2 threads. D 6.35 solves with rows under 3e-7; D 6.7 too, though the last try failed.
