@@ -1,0 +1,31 @@
+mode (-0.0110580018318488+0.5628846901847598j) 76.2
+orders 76.3
+static 81.2
+solved 2 (2, 0) sing 9.309714613873212e-10 124.8
+solved 2 (1, 1) sing 1.1388805611610924e-09 124.8
+solved 4 (2, 0) sing 3.1957309469824756e-10 124.8
+solved 4 (1, 1) sing 4.1474520140428727e-10 124.8
+(0.2, (2, 0), 2) residual 4.510e-04 source 6.760e+00 ratio 6.67e-05
+(0.2, (2, 0), 4) residual 4.313e-04 source 1.220e+01 ratio 3.53e-05
+(0.2, (1, 1), 2) residual 2.484e-04 source 4.665e+00 ratio 5.32e-05
+(0.2, (1, 1), 4) residual 5.015e-04 source 9.356e+00 ratio 5.36e-05
+(0.4, (2, 0), 2) residual 1.059e-04 source 6.536e-01 ratio 1.62e-04
+(0.4, (2, 0), 4) residual 6.925e-05 source 1.271e+00 ratio 5.45e-05
+(0.4, (1, 1), 2) residual 5.256e-05 source 1.347e+00 ratio 3.90e-05
+(0.4, (1, 1), 4) residual 8.637e-05 source 2.654e+00 ratio 3.26e-05
+(0.55, (2, 0), 2) residual 5.301e-05 source 3.739e-01 ratio 1.42e-04
+(0.55, (2, 0), 4) residual 2.968e-05 source 7.135e-01 ratio 4.16e-05
+(0.55, (1, 1), 2) residual 2.799e-05 source 7.336e-01 ratio 3.82e-05
+(0.55, (1, 1), 4) residual 4.337e-05 source 1.420e+00 ratio 3.05e-05
+(0.84, (2, 0), 2) residual 2.381e-05 source 1.740e-01 ratio 1.37e-04
+(0.84, (2, 0), 4) residual 1.075e-05 source 3.263e-01 ratio 3.30e-05
+(0.84, (1, 1), 2) residual 1.516e-05 source 3.373e-01 ratio 4.50e-05
+(0.84, (1, 1), 4) residual 2.384e-05 source 6.392e-01 ratio 3.73e-05
+order 2 worst ratio 1.62e-04 (tol 5.0e-03)
+round 131.2
+round solved (2, 0) sing [3.83588843e-08 9.58273027e-09 6.81627371e-09] 171.0
+round solved (1, 1) sing [3.18133291e-08 1.17091740e-08 1.17089157e-08] 204.8
+c_ell (-9.773499758404501-57.800787081363495j) c_fd (-9.32385179784483-62.974828616177874j) scale (1.0000000043788875-6.357297797075792e-08j) misfit 1.3250525371643137e-06 589.0
+order 3 ratios x0.20 4.85e-02 x0.40 3.37e-02 x0.55 2.97e-02 x0.84 2.87e-02 worst 4.85e-02 (tol 1.0e-02)
+threshold size by eps nan by c_A nan
+FAIL: order 3 residual 4.85e-02 of its source, tolerance 1.0e-02

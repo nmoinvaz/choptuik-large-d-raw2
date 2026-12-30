@@ -1,0 +1,45 @@
+mode (-0.0173862038054697+0.5374026630315496j) 54.2
+orders 274.4
+static 1301.0
+solved 2 (2, 0) sing 1.1197767862124649e-09 1325.1
+solved 2 (1, 1) sing 1.153522723420772e-09 1325.1
+solved 4 (2, 0) sing 2.4331737486807915e-10 1325.1
+solved 4 (1, 1) sing 4.5074373386435746e-10 1325.1
+(0.2, (2, 0), 2) residual 4.117e-04 source 6.859e+00 ratio 6.00e-05
+(0.2, (2, 0), 4) residual 3.473e-04 source 1.235e+01 ratio 2.81e-05
+(0.2, (1, 1), 2) residual 2.318e-04 source 4.687e+00 ratio 4.95e-05
+(0.2, (1, 1), 4) residual 5.054e-04 source 9.365e+00 ratio 5.40e-05
+(0.4, (2, 0), 2) residual 9.643e-05 source 6.639e-01 ratio 1.45e-04
+(0.4, (2, 0), 4) residual 5.633e-05 source 1.288e+00 ratio 4.37e-05
+(0.4, (1, 1), 2) residual 4.794e-05 source 1.370e+00 ratio 3.50e-05
+(0.4, (1, 1), 4) residual 8.743e-05 source 2.690e+00 ratio 3.25e-05
+(0.55, (2, 0), 2) residual 4.829e-05 source 3.806e-01 ratio 1.27e-04
+(0.55, (2, 0), 4) residual 2.405e-05 source 7.242e-01 ratio 3.32e-05
+(0.55, (1, 1), 2) residual 2.559e-05 source 7.472e-01 ratio 3.42e-05
+(0.55, (1, 1), 4) residual 4.341e-05 source 1.442e+00 ratio 3.01e-05
+(0.84, (2, 0), 2) residual 2.166e-05 source 1.773e-01 ratio 1.22e-04
+(0.84, (2, 0), 4) residual 8.753e-06 source 3.317e-01 ratio 2.64e-05
+(0.84, (1, 1), 2) residual 1.395e-05 source 3.440e-01 ratio 4.05e-05
+(0.84, (1, 1), 4) residual 2.325e-05 source 6.503e-01 ratio 3.58e-05
+Exception ignored while finalizing file <_io.BufferedWriter name='./round20.pkl'>:
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1241, in round
+    pickle.dump(p0._pre, open(f, "wb"))
+OSError: [Errno 122] Disk quota exceeded
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1404, in <module>
+    run_chain(args[1], out=kw["out"], **run)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1360, in run_chain
+    ch.round()
+    ~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1241, in round
+    pickle.dump(p0._pre, open(f, "wb"))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded
+when serializing tuple item 1
+when serializing numpy.ndarray reconstructor arguments
+when serializing numpy.ndarray object
+when serializing dict item ('chi', (0, 1))
+when serializing dict item 'W'
+when serializing dict item 0.625

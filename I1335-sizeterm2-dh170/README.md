@@ -15,7 +15,7 @@ rounds where marked.
 
 ## r2: the chain command (`size_match.py chain`), one folder per state and J
 
-`D4_J18/` and `D4_J22/`: state d4hm_D4.0000_M96.npz, ku 36, 3 processes, `chain.log` and `chain_D4_J<J>.json` (c_ell, c_fd,
+`D4_J18/` (log only; its chain JSON is in `superseded_period_fit/`) and `D4_J22/`: state d4hm_D4.0000_M96.npz, ku 36, 3 processes, `chain.log` and `chain_D4_J<J>.json` (c_ell, c_fd,
 the order 3 controls, the period data, the amplitude conversion). `shift_diag/`: the null vector of the l = 0 matrix at
 nu = 0 against d phi0 / d tau (cone side agrees with a constant ratio, centre side does not; the period shift stays
 unvalidated). `J24_unresolved/`: J = 24 fails the order 2 check at ku 36 and 44, M96 and M128, ncirc 72 and 144 alike;
@@ -29,3 +29,13 @@ D 3.97), so their c is void. The files are named `failed_*.json` so that `size_t
 `step2_failed/D3.97_J20/l0diag.py`: the linear solve of the l = 0 (1, 1) system is exact (residual 9e-13, cond 1.6e8) and its
 solution is large (|u| 1404 against |rhs| 1.15, the period-shift term over delta 0.0038); the cause of the failed check is not
 found. `chain_failed_quota.log` are the first launches, killed by a full disk (the scratch folder hit its 12.8 GB quota).
+
+`D3.99_J20/`: state d39b_D3.9900_M64.npz, ku 36, `--tol=1e-10`, 3 processes. The order 2 check passes (l = 0 (1, 1) 5.7e-2,
+(2, 0) 2.0e-2, l = 4 (2, 0) 3e-2).
+`D4M128_J20/`: state d4hm_p1_D4.0000_M128.npz, ku 36, J 20; c_ell -8.266, against -8.26 at M 96 (same J). `chain_failed_quota.log`
+is its first launch, killed by the full scratch disk.
+`controls_D3.99_J20/`: `size_match.py verify` at J 20 on the D 3.99 caches, once unmutated and once for each of
+`--mutate=notie|nothird|pole10|wrong_lambda|wrong_null|scale2`; `exits.log` has the exit codes, `run_ctl.sh` the commands.
+`D3.95_J20/` and `D4_J22/` were rerun with the current period fit (the cone side only, x from 0.7); the chain JSON files
+made with the earlier fit over all x are in `superseded_period_fit/` (named `old_chain_*.json`, so `size_term_table.py`
+reads only the rerun ones in the other folders; c and lambda are the same to the last digits printed there).

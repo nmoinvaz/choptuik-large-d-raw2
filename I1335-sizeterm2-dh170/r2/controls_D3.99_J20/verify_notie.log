@@ -1,0 +1,25 @@
+mode (-0.0110580018318488+0.5628846901847598j) 77.4
+orders 77.5
+static 83.2
+solved 2 (2, 0) sing 9.309714613873212e-10 120.2
+solved 2 (1, 1) sing 1.1388805611610924e-09 120.2
+solved 4 (2, 0) sing 3.1957309469824756e-10 120.2
+solved 4 (1, 1) sing 4.1474520140428727e-10 120.2
+(0.2, (2, 0), 2) residual 2.396e+00 source 6.760e+00 ratio 3.54e-01
+(0.2, (2, 0), 4) residual 3.679e+00 source 1.220e+01 ratio 3.02e-01
+(0.2, (1, 1), 2) residual 3.474e+00 source 4.665e+00 ratio 7.45e-01
+(0.2, (1, 1), 4) residual 8.087e+00 source 9.356e+00 ratio 8.64e-01
+(0.4, (2, 0), 2) residual 4.792e-01 source 6.536e-01 ratio 7.33e-01
+(0.4, (2, 0), 4) residual 6.626e-01 source 1.271e+00 ratio 5.21e-01
+(0.4, (1, 1), 2) residual 1.478e+00 source 1.347e+00 ratio 1.10e+00
+(0.4, (1, 1), 4) residual 3.248e+00 source 2.654e+00 ratio 1.22e+00
+(0.55, (2, 0), 2) residual 3.009e-01 source 3.739e-01 ratio 8.05e-01
+(0.55, (2, 0), 4) residual 4.085e-01 source 7.135e-01 ratio 5.73e-01
+(0.55, (1, 1), 2) residual 9.236e-01 source 7.336e-01 ratio 1.26e+00
+(0.55, (1, 1), 4) residual 2.001e+00 source 1.420e+00 ratio 1.41e+00
+(0.84, (2, 0), 2) residual 1.461e-01 source 1.740e-01 ratio 8.40e-01
+(0.84, (2, 0), 4) residual 1.869e-01 source 3.263e-01 ratio 5.73e-01
+(0.84, (1, 1), 2) residual 4.856e-01 source 3.373e-01 ratio 1.44e+00
+(0.84, (1, 1), 4) residual 1.054e+00 source 6.392e-01 ratio 1.65e+00
+order 2 worst ratio 1.65e+00 (tol 5.0e-03)
+FAIL: order 2 residual 1.65e+00 of its source, tolerance 5.0e-03
