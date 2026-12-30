@@ -1,6 +1,6 @@
 # Forecast and bar, written before any D 4, 3.95, 3.9 or 3.85 rate from the second program
 
-Written 2026-12-30 04:36 UTC.
+Written and pushed 2026-12-30 04:34 UTC (commit 799c17b of this repository; an earlier line here said 04:36, typed by hand).
 
 Method: solver/newmath/cone_match.py, a Floquet eigenvalue problem in x = r/(-t), regular solutions at the centre and on
 the light cone matched in the middle.
