@@ -1,0 +1,18 @@
+D 3.8  n 80  G 35  T 1.068229740163549  eps 4.299e-13  phase row: comp 0 node 33  (9 s)
+largest multipliers of J U: 125.7188 2.9102 1.0000 0.3436   smallest |.| above 1e-3: 1.014e-03
+  lifted to degree 130: eta-norm of F (coefficients above 1e-13) 4.8200e-13  nodal max 4.143e-13  (4 s)
+  residual coefficient maxima by degree (q, W): 0:7.3e-14 10:2.8e-14 20:5.9e-15 30:6.4e-15 40:3.1e-15 50:4.4e-15 60:6.4e-15 70:4.6e-15 80:2.8e-15 90:3.6e-15 100:3.8e-15 110:4.2e-15 120:3.3e-15 130:1.9e-15
+  orbit coefficient decay rate (per degree): q 0.4797  W 0.4950;  maxima at 10,20,30,40,50: 3.5e-01 4.0e-03 4.3e-05 4.0e-07 3.2e-09
+  k1   40  Z1 1.2196e-01  (columns <= k1: 1.220e-01, > k1: 3.461e-02)  cond M_fin 1.26e+04  ||A_fin|| 4.613e+01
+  k1   45  Z1 2.7317e-02  (columns <= k1: 2.732e-02, > k1: 1.922e-02)  cond M_fin 1.26e+04  ||A_fin|| 4.613e+01
+  k1   50  Z1 1.0010e-02  (columns <= k1: 5.499e-03, > k1: 1.001e-02)  cond M_fin 1.26e+04  ||A_fin|| 4.613e+01
+  k1   55  Z1 5.6069e-03  (columns <= k1: 1.090e-03, > k1: 5.607e-03)  cond M_fin 1.26e+04  ||A_fin|| 4.613e+01
+  k1   60  Z1 3.2664e-03  (columns <= k1: 2.079e-04, > k1: 3.266e-03)  cond M_fin 1.26e+04  ||A_fin|| 4.613e+01
+  k1   65  Z1 1.8494e-03  (columns <= k1: 4.777e-05, > k1: 1.849e-03)  cond M_fin 1.26e+04  ||A_fin|| 4.613e+01
+  k1   70  Z1 9.7859e-04  (columns <= k1: 1.091e-05, > k1: 9.786e-04)  cond M_fin 1.26e+04  ||A_fin|| 4.613e+01
+  ||J U e_m|| (normalized, output degrees <= kmax): 0W:1.8e+03 10W:2.2e+01 20W:6.4e-01 30W:1.3e-01 40W:3.7e-02 50W:1.2e-02 60W:3.6e-03 70W:1.1e-03
+  ||S|| (block max norm, degrees <= 80) 3.4992e+03   (33 s)
+  K2 by probe degree (q, W): 0:1.2e+01/8.4e+00 5:3.0e+00/2.1e+00 10:3.9e-01/4.5e-01 20:1.7e-01/3.1e-01 30:1.5e-01/2.7e-01 40:1.4e-01/2.4e-01 50:1.3e-01/2.2e-01 60:1.3e-01/2.0e-01
+  K2 (largest over probes) 1.1937e+01
+  4 S^2 K2 eps = 2.513e-04   eps needed 1.710e-09
+PASS: table written; Z1 < 1 at the largest k1

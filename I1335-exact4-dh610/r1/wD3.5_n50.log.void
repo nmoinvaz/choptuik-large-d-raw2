@@ -1,0 +1,40 @@
+D 3.5  n 50  G 35  T0 1.072646840657322
+  newton 0: max|R| 2.846e-01  |phase| 0.0e+00  max|dX| 1.740e+01  dT -5.204e-01  T 1.072646840657322  3.3s
+/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_core.py:93: RuntimeWarning: overflow encountered in multiply
+  return Tan(self.v * o.v, j)
+/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_core.py:162: RuntimeWarning: invalid value encountered in matmul
+  L1 = np.eye(n1) - SA0 @ np.diag(W.v) + (2.0 / k) * SA0 @ np.diag(Psi2.v) @ SA0
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_orbit.py", line 134, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_orbit.py", line 128, in main
+    X, T, res = newton(C, X, T, G, a.h, psi, x0g)
+                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_orbit.py", line 49, in newton
+    ends, Us, fs = shoot(C, X, T, G, h)
+                   ~~~~~^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_orbit.py", line 37, in shoot
+    e, U = C.flow_tan(X[j], T / G, h)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_core.py", line 292, in flow_tan
+    v2, J2 = F(y2)
+             ~^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_core.py", line 284, in F
+    v, J = self.DN(y)
+           ~~~~~~~^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_core.py", line 247, in DN
+    Nq, NW = self.N(x[:n1], x[n1:], True)
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_core.py", line 223, in N
+    f = self.cone_funcs(q, W, jac)
+  File "/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/cone_core.py", line 163, in cone_funcs
+    f1 = lu(L1)
+  File "/home/nathan/Source/venv-1326n/lib/python3.14/site-packages/scipy/_lib/_util.py", line 1138, in wrapper
+    return f(*arrays, *other_args, **kwargs)
+  File "/home/nathan/Source/venv-1326n/lib/python3.14/site-packages/scipy/linalg/_decomp_lu.py", line 107, in lu_factor
+    a1 = asarray_chkfinite(a)
+  File "/home/nathan/Source/venv-1326n/lib/python3.14/site-packages/numpy/lib/_function_base_impl.py", line 685, in asarray_chkfinite
+    raise ValueError(
+        "array must not contain infs or NaNs")
+ValueError: array must not contain infs or NaNs

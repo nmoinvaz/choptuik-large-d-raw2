@@ -1,0 +1,13 @@
+D 3.8  n 50  G 35  T 1.068229740163236  eps 1.377e-13  phase row: comp 0 node 21  (3 s)
+largest multipliers of J U: 125.7188 2.9102 1.0000 0.3436   smallest |.| above 1e-3: 1.239e-03
+  orbit coefficient decay rate (per degree): q 0.4936  W 0.5010;  maxima at 10,20,30,40,50: 3.5e-01 4.0e-03 4.3e-05 4.0e-07 1.3e-09
+  k1   20  Z1 2.9186e+01  (columns <= k1: 2.919e+01, > k1: 3.797e-01)  cond M_fin 1.23e+04  ||A_fin|| 4.459e+01
+  k1   30  Z1 1.9967e+00  (columns <= k1: 1.997e+00, > k1: 1.079e-01)  cond M_fin 1.23e+04  ||A_fin|| 4.508e+01
+  k1   40  Z1 1.1371e-01  (columns <= k1: 1.137e-01, > k1: 3.464e-02)  cond M_fin 1.23e+04  ||A_fin|| 4.511e+01
+  k1   50  Z1 2.0844e-12  (columns <= k1: 2.084e-12, > k1: 0.000e+00)  cond M_fin 1.23e+04  ||A_fin|| 4.511e+01
+  ||J U e_m|| (normalized, output degrees <= kmax): 0W:1.8e+03 10W:2.2e+01 20W:6.4e-01 30W:1.3e-01 40W:3.7e-02 50W:1.3e-02
+  ||S|| (block max norm, degrees <= 50) 3.4360e+03   (9 s)
+  K2 by probe degree (q, W): 0:1.2e+01/8.4e+00 5:3.0e+00/2.1e+00 10:3.8e-01/4.5e-01 20:1.7e-01/3.1e-01 30:1.5e-01/2.6e-01 40:1.4e-01/2.2e-01 50:1.0e-01/1.4e-01
+  K2 (largest over probes) 1.1937e+01
+  4 S^2 K2 eps = 7.760e-05   eps needed 1.774e-09
+PASS: table written; Z1 < 1 at the largest k1
