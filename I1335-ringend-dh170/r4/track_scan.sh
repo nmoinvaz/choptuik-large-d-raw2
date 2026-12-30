@@ -1,4 +1,4 @@
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 cd ~/Source/out-ringend
-nice -n 10 /home/nathan/Source/venv-1326s5/bin/python -u /home/nathan/Worktrees/choptuik-large-d/ringend/solver/newmath/ring_end.py track r4/samp/D3.75_nq160.npz --scan=1 --out=r4/track_s2_scan375.csv > r4/track_s2_scan375.log 2>&1
+nice -n 10 $HOME/Source/venv-1326s5/bin/python -u $HOME/Worktrees/choptuik-large-d/ringend/solver/newmath/ring_end.py track r4/samp/D3.75_nq160.npz --scan=1 --out=r4/track_s2_scan375.csv > r4/track_s2_scan375.log 2>&1
 echo "exit $?" >> r4/track_s2_scan375.log

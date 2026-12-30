@@ -1,8 +1,8 @@
 set -uo pipefail
 export RAYON_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 cd ~/Source/out-ringend || exit 2
-PY=/home/nathan/Source/venv-1326s5/bin/python
-S=/home/nathan/Worktrees/choptuik-large-d/ringend/solver/newmath/light_rays_higher.py
+PY=$HOME/Source/venv-1326s5/bin/python
+S=$HOME/Worktrees/choptuik-large-d/ringend/solver/newmath/light_rays_higher.py
 prev=r4/w2_3.75/D3.731250000000008.rts; cur=r4/w2_3.75/D3.75.rts
 nice -n 10 $PY -u $S sample $cur --out=r4/samp --Nq=160 >> r4/s2_sample.log 2>&1
 for to in 3.77 3.79 3.81; do
