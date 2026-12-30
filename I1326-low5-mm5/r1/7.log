@@ -1,0 +1,28 @@
+  start Delta 8.27828618443335680448668382
+  jacobian 0: strong 2e-8 2e-13 1e-18 1e-23 8e-29; Delta 8.27828618469042209382551476; 65 s, the factors at 40 s
+  jacobian 1: factors 39.7 s, subspaces 13.5 s, the small matrix 257.9 s
+  jacobian 1: 254 weak of sigma 7.6e-21 up, next 9.4e-3, f64 factors; Delta 8.27828618469042209382551476; 377 s, the factors at 105 s
+    the lowest: 7.619e-21 2.344e-19 5.661e-19 1.252e-18 3.237e-18 1.046e-17 5.817e-17 4.233e-16 3.230e-15 6.227e-15 9.233e-15 1.241e-14 1.754e-14 2.673e-14 4.438e-14 4.892e-13
+    noise 1e-12: strong 3e-9 3e-12 2e-12; C 5.5e-10; weak step 8.6e-9, Delta 8.27828618465698304684297785 -8.2e-11 +- 1.0e-6; 379 s
+  jacobian 2: 254 weak of sigma 9.2e-21 up, next 2.6e-3, exact factors; Delta 8.27828618457526701754169926; 987 s, the factors at 831 s
+    the lowest: 9.210e-21 1.903e-19 2.959e-19 3.939e-19 5.933e-19 1.263e-18 4.502e-18 2.886e-17 3.568e-16 4.843e-16 5.621e-16 6.926e-16 8.916e-16 1.217e-15 2.037e-15 1.358e-14
+    noise 1e-19: strong 7e-12 2e-12 9e-13; C 2.5e-13; weak step 3.9e-9, Delta 8.27828618457526718777008009 +1.5e-12 +- 1.0e-6; 989 s
+SOLVED (Delta's error by the rows 1.0e-6; the equations alone +7.7e-11 +- 1.3e-6, the constraint alone +1.2e-16 +- 1.0e-6) D 7 Delta 8.27828618457674491399070010 M 128; constraint 2.1e-13, top quarter of harmonics 3.9e-12, series ends: centre 5.6e-80, light cone 1.2e-88; constraint at x 0.925
+      992.46 real      2771.27 user         4.80 sys
+          4306452480  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              295541  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              350562  involuntary context switches
+      36835006775706  instructions retired
+      10154024747659  cycles elapsed
+          2478509872  peak memory footprint

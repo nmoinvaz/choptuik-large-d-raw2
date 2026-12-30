@@ -1,0 +1,18 @@
+#!/bin/sh
+# copy scripts, logs and states into the raw-data worktree and push them
+set -e
+R=/Users/nathan/Worktrees/choptuik-large-d-raw2/low5
+F=$R/I1326-low5-mm5
+cd /Users/nathan/Source/out-low5
+mkdir -p $F
+cp conv.sh solve.sh rtm.sh rtf.sh drive.sh raw.sh forecast.md $F/
+cp fc/fc.py fc/fc.txt $F/
+for d in r[0-9]* walk; do [ -d $d ] || continue; mkdir -p $F/$d; (cd $d && find . -type f ! -name '*.new' | cpio -pdm $F/$d 2>/dev/null); done
+(cd in && shasum -a 256 *.npz) > $F/inputs.sha256
+cd $R
+python3 make_index.py
+git add I1326-low5-mm5 INDEX.md
+git commit -qm "I1326-low5-mm5: $1"
+git pull -q --rebase
+git push -q origin HEAD:main
+git log --oneline -1

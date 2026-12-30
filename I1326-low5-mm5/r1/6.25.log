@@ -1,0 +1,25 @@
+  start Delta 9.81863087573955436529696660
+  jacobian 0: strong 2e-8 1e-10 5e-14 2e-17 8e-21 3e-24 1e-27 7e-30; Delta 9.81863087598142526521541094; 94 s, the factors at 57 s
+  jacobian 1: factors 61.8 s, subspaces 21.5 s, the small matrix 310.3 s
+  jacobian 1: 254 weak of sigma 7.0e-20 up, next 1.1e-2, f64 factors; Delta 9.81863087598142526521541094; 489 s, the factors at 156 s
+    the lowest: 7.033e-20 9.721e-18 2.179e-17 4.931e-17 1.191e-16 3.900e-16 1.293e-15 5.675e-15 4.758e-14 7.546e-14 1.031e-13 1.449e-13 2.201e-13 3.187e-13 5.634e-13 1.984e-12
+    noise 1e-12: strong 7e-9 1e-10 8e-11; C 6.0e-10; weak step 1.8e-7, Delta 9.81863087583071969823352576 -8.0e-11 +- 9.9e-7; 490 s
+time: command terminated abnormally
+     1226.80 real      2423.70 user         4.21 sys
+          4221059072  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              289694  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              275820  involuntary context switches
+      33042425232555  instructions retired
+       8873546800548  cycles elapsed
+          2808712912  peak memory footprint

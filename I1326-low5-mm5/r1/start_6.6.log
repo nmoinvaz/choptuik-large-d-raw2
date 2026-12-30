@@ -1,0 +1,23 @@
+in/p5_D6.6_M149_N28+28+27+27+27+27+27+27+27+47_1.2_0.0024_n1.npz: D 6.6 grid 448 Delta 9.0317520458803; lam 0.20168455350778 mu 0.14495552730913; X 6.6907..17.7790; cone missed by 3.2e-14; 11 elements in x; 30 s
+  light-ray equations 1.5e-11 on the grid, 7.9e-11 between its angles; a against the radial equation 2.1e-14; 30 s
+  harmonics 0..10 on the line xi = 0.5 move by 4.7e-12 from 8 to 16 points of t per grid angle; 30 s
+  inversion 2.0e-12; Delta by RT's formula minus the state's +3.4e-10; ok; 32 s
+  r1/start_6.6.rts: M 128, harmonics to 33 kept, floor of the rest 1.7e-09
+       32.13 real        31.92 user         0.14 sys
+          1760821248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              108369  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 830  involuntary context switches
+        224354045251  instructions retired
+        121081003641  cycles elapsed
+          1742358376  peak memory footprint
