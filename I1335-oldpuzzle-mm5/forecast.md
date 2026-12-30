@@ -62,3 +62,8 @@ rows only; that rule was set after these results. The other rows are printed as 
 The first try (seeds_r1_fail.log) solved at 20 harmonics from shifted starts: D 5 passed, no D <= 4 start converged.
 This run starts at 12 harmonics and carries the root to 16 and 20. Forecast: every start returns the table's rate to
 1e-4 (chance 0.7; the 0.03 shifts are the doubt), about 4 minutes.
+
+## Score, starts away from the table (scored 2026-12-30 05:28 UTC)
+
+PASS. All 11 starts return the table's rate, the farthest by 4e-8 (cone_match_seeds.csv), inside 1e-4. The run was
+shorter than the 4 minutes forecast.

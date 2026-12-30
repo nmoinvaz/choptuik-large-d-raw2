@@ -20,3 +20,25 @@ exit 1
   [FAIL] planted solution keeps the constraints: lambda -0.017366 +0.537407i, residuals rr 1.7e-01, thth 6.6e-01, tt 1.2e-01, G 5.3e-02, T 1.7e-02, bar 1e-02
 FAIL: planted solution keeps the constraints
 exit 1
+== check  Wed Dec 30 05:24:43 UTC 2026
+  [ok] l = 1 translation has rate 1: lambda 1.0000002 +0.0000000i, |lambda - 1| 1.8e-07, bar 1e-05
+  [ok] l = 2 mode keeps the constraints: lambda -0.017366 +0.537407i, residuals rr 1.6e-03, thth 1.8e-03, tt 2.6e-04, G 5.6e-05, T 1.3e-05, bar 1e-02
+all controls pass
+exit 0
+== check --mutate=coupling Wed Dec 30 05:24:58 UTC 2026
+  [FAIL] l = 1 translation has rate 1: lambda 0.6269082 +0.1411071i, |lambda - 1| 4.0e-01, bar 1e-05
+FAIL: l = 1 translation has rate 1
+exit 1
+== check --mutate=cone Wed Dec 30 05:25:16 UTC 2026
+  [FAIL] l = 1 translation has rate 1: lambda 0.9194878 -0.0937418i, |lambda - 1| 1.2e-01, bar 1e-05
+FAIL: l = 1 translation has rate 1
+exit 1
+== check --mutate=parity Wed Dec 30 05:25:24 UTC 2026
+  [FAIL] l = 1 translation has rate 1: lambda 0.1770976 -0.2198728i, |lambda - 1| 8.5e-01, bar 1e-05
+FAIL: l = 1 translation has rate 1
+exit 1
+== check --mutate=planted Wed Dec 30 05:25:46 UTC 2026
+  [ok] l = 1 translation has rate 1: lambda 1.0000002 +0.0000000i, |lambda - 1| 1.8e-07, bar 1e-05
+  [FAIL] planted solution keeps the constraints: lambda -0.017366 +0.537407i, residuals rr 1.7e-01, thth 6.6e-01, tt 1.2e-01, G 5.3e-02, T 1.7e-02, bar 1e-02
+FAIL: planted solution keeps the constraints
+exit 1
