@@ -1,0 +1,12 @@
+# I1326-low4-mm5: the fourth echoing solution followed below D 5 with the shooting solver of RT's equations
+
+Machine macmini-m5-pro (Mac mini M5 Pro).  https://github.com/nmoinvaz/choptuik-large-d/issues/1326
+Code: branch wip/i1326-low4 of choptuik-large-d (solver/rt/log_to_rt.py, rt_low.py, rt_control.py); program rtshoot (solver/rt/shoot).
+
+- `start/`: the log-grid states of solution 4 mapped to shooting states (log_to_rt.py, M 96), with the converter's output.
+- `solves/`: the first solves at D 5 to 6, one `.rts` state and one `.log` each.
+- `s4walk/`: the walk (rt_low.py): `M<M>/<D>.rts` and `.log`, the second settings in `nodes<M>/`, one line a solve in `walk.jsonl`.
+- `controls/`: the converter unmutated and with its four mutations `r2_*.log` (exit 0, then 1 each), and a solve started 1e-4 off (`kick_5.5`).
+- `roundtrip_s3/`: solution 3 at D 10 through the same map and back to its period.
+
+`solves/step2.py` writes `solves/step2.txt`, the periods against the stored log-grid ones.

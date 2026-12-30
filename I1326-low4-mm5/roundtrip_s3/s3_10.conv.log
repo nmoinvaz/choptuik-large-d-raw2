@@ -1,0 +1,5 @@
+rt3/s3_D10_M41_N72_1.3_0.0645_n1.npz: D 10 grid 256 Delta 3.9113702525009; lam 0.40322240364192 mu 0.12550577753490; X 2.2379..3.0478; cone missed by 1.6e-10; 6 elements in x; 8 s
+  light-ray equations 7.8e-11 on the grid, 1.1e-11 between its angles; 8 s
+  harmonics 0..10 on the line xi = 0.5 move by 4.5e-13 from 8 to 16 points of t per grid angle; 8 s
+  inversion 1.2e-12; Delta by RT's formula minus the state's +1.3e-11; ok; 9 s
+  rt3/s3_10.rts: M 48, harmonics to 19 kept, floor of the rest 1.1e-10

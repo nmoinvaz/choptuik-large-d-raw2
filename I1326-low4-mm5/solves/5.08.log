@@ -1,0 +1,13 @@
+  start Delta 10.92328625114980610290362636
+  jacobian 0: strong 1e-7 3e-12 4e-16 5e-20 7e-24 1e-27 6e-30; Delta 10.92328625170250888868889315; 31 s, the factors at 17 s
+  jacobian 1: factors 17.2 s, subspaces 8.5 s, the small matrix 67.3 s
+  jacobian 1: 190 weak of sigma 7.7e-15 up, next 7.0e-3, f64 factors; Delta 10.92328625170250888868889315; 125 s, the factors at 48 s
+    the lowest: 7.724e-15 1.217e-13 2.067e-13 3.292e-13 4.995e-13 7.587e-13 1.194e-12 2.142e-12 4.988e-12 9.999e-12 1.340e-11 1.829e-11 2.584e-11 3.948e-11 5.730e-11 3.139e-10
+    noise 1e-12: strong 1e-8 6e-12 8e-17 1e-21 1e-26 8e-30; C 2.6e-9; weak step 7.3e-7, Delta 10.92328625158744919872855575 +4.2e-11 +- 1.1e-6; 126 s
+    noise 1e-19: strong 3e-12 2e-17 2e-22 1e-27 1e-29; C 3.3e-11; weak step 8.3e-7, Delta 10.92328625162889307983100686 +2.1e-8 +- 4.0e-8; 128 s
+    noise 1e-19: strong 1e-13 3e-18 2e-22 2e-27 4e-29; C 2.3e-10; weak step 2.4e-7, Delta 10.92328627277906472869692499 +1.9e-8 +- 4.0e-8; 129 s
+  jacobian 2: 190 weak of sigma 9.7e-17 up, next 7.0e-3, exact factors; Delta 10.92328629179013397254908307; 366 s, the factors at 291 s
+    the lowest: 9.665e-17 1.219e-13 2.164e-13 3.532e-13 5.546e-13 8.160e-13 1.322e-12 2.270e-12 4.887e-12 9.803e-12 1.318e-11 1.777e-11 2.518e-11 3.800e-11 5.337e-11 1.259e-10
+    noise 1e-26: strong 9e-14 1e-23 1e-29; C 1.9e-10; weak step 1.7e-5, Delta 10.92328629179015303826047672 +8.5e-7 +- 1.7e-10; 366 s
+    noise 1e-26: strong 6e-10 7e-15 6e-19 3e-22 7e-27 2e-29; C 3.1e-8; weak step 5.6e-2, Delta 10.92328714626549995262216426 -3.2e-3 +- 1.7e-10; 368 s
+SOLVED (stage 1e-19 kept, a finer one did not converge; Delta's error by the rows 4.0e-8) D 5.08 Delta 10.92328629179013397254908307 M 96; constraint 1.9e-10, top quarter of harmonics 4.0e-9, series ends: centre 9.3e-45, light cone 2.0e-99; constraint at x 0.06

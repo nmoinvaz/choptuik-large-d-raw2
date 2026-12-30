@@ -1,0 +1,5 @@
+in/p4_D5.18_M133_N26+26+26+26+26+26+26+26+26+26+26+26+47_1.2_0.000428_n1.npz: D 5.18 grid 448 Delta 10.6251739693177; lam 0.20133228715412 mu 0.17023137724498; X 11.2694..43.9837; cone missed by 1.5e-11; 14 elements in x; 76 s
+  light-ray equations 1.1e-11 on the grid, 1.8e-11 between its angles; 76 s
+  harmonics 0..10 on the line xi = 0.5 move by 1.0e-11 from 8 to 16 points of t per grid angle; 77 s
+  inversion 1.7e-12; Delta by RT's formula minus the state's -4.0e-11; ok; 79 s
+  s/g448_5.18.rts: M 96, harmonics to 37 kept, floor of the rest 1.5e-09
