@@ -55,3 +55,87 @@ within 2%, F 1.05 (F 1.03 to 1.1 gives the same edge to the grid, see `factors`)
 ## Forecast, step 2 first scan: FIXED:s1:a:1:0.1, q in [-0.4, 0.4], 33 points, N 320 then N 640 (started 02:03 UTC)
 - N 320 ~ 3 min, N 640 ~ 10 min. The data is cone + 0.1 of bump a, scaled by 1+q. Predict a single sign change of the
   first-departure side near q ~ -0.05..0.05 (the bump is 3.6 % of phi), with the edge in the same bin on both grids.
+
+## Score of the first FIXED scan (02:24 UTC)
+- N 320: fade for q <= -0.025, no_plateau at 0 (peak 2 already 3.3 % below peak 1), too_few at q >= 0.025 (collapse in 1-2 swings).
+  The sign change lies in (-0.025, 0.025), as predicted, but the q = 0 run is undecided by the rule (gate of 2 %), so the tune needs a bracket
+  with decided ends. N 640 scan stopped by me at 8 of 33 points (17 min; each fade run goes through 10 swings); all 8 fade (q -0.4..-0.225).
+- Not predicted: the cost of a fade run at N 640 (about 2 min), 8 x the cost of an N 640 collapse run.
+
+## Forecast, fine scan FIXED:s1:a:1:0.1 q -0.03..0.02, 21 points, N 320 (02:24 UTC)
+- 8 min. Edge between -0.025 and 0; the gate may leave a few points undecided (no_plateau) next to the edge.
+
+## Score of the fine scans FIXED:s1:a:1:0.1 at N 320 (02:38 UTC)
+- fade at q <= -0.00075 (j 6 to 16), collapse j 4 at q = 0.00025, undecided in between (no_plateau at -0.0005, -0.00025, 0, 0.0005) and
+  too_few at q >= 0.00075. The sign change is at q ~ 0.0002 to 0.0003 and the peak ratio P2/P1 is linear in q (0.834 at -0.0025,
+  0.998 at 0.00025), so the departure is the one growing mode. The big fixed bump leaves transients above the 2 % gate: undecided
+  band of width ~1e-3 around q*.
+
+## Forecast, tune FIXED:s1:a:1:0.1 N 320, bracket -0.00075 .. 0.00025, tol 1e-6 (02:40 UTC)
+- ksect may stop at the first undecided interior point (None), leaving a bracket of ~1e-3. If it does, the rule has a blind band at this bump size.
+- If it runs: p* near 0.0002, 20 min.
+
+## Rule revision 2, 6 % plateau gate (02:42 UTC, commit b90e91b47)
+- The fixed bump left a first ratio above 2 % in a band of q in (-0.0007, 0.0005) around the edge, so the N 320 tune could not narrow
+  below 1e-3 (r4/FIXED_a_N320_tune.log). Gate 6 %: the planted tests pass and the 5 mutations exit 1. Stored edges of the scale family
+  do not move (1 % to 10 % give the same edges at N 320, 640, 1280). The r4 files made before this are data under the 2 % gate.
+
+## Forecast, FIXED:s1:a:1:0.1 tune N 320 bracket 5e-5 .. 2.5e-4 (2 procs, tol 1e-8) and N 640 scan -0.0005..0.0007 9 pts (2 procs) (02:42 UTC)
+- N 320 tune: 20 min; edge (change of swing, fade j 3 / collapse j 4) between 1e-4 and 2.5e-4.
+- N 640 scan: 15 min; edge near the N 320 one, within a factor 2 (the offset ~ N^-2 of the scale family is 4x smaller).
+
+## Score of the N 320 fixed-bump tune (02:49 UTC): edge q = 2.27345e-4 (fade j 3 / collapse j 4), 5 min (predicted 20). The first
+ratios are 0.9985 and 0.952 for the fade side at the edge: a change-of-swing edge at the 5 % factor, not a zero.
+
+## Forecast, scan s2:a:1 then s2:b:1, N 320, p -0.06..0.03, 37 points, 2 procs each (02:49 UTC)
+- 30 min per bump. Edges near -0.039 (the black hole with 4 zeros vs 8) and near 0, as at N 640 in the first task.
+
+## Score of the N 640 fixed-bump scan (02:55 UTC)
+- fade j 3..4 for q in (-0.0002, 0.00025), collapse j 3 at 0.0004 and 0.00055: edge in (0.00025, 0.0004), not near the N 320 value 2.27e-4 in the
+  direction of N^-2 smaller offsets: it is larger. Predicted within a factor 2 of N 320: hit (1.1 to 1.8).
+- q = -0.0005 is called collapse j 6: its peaks fall from swing 2 (0.0541, 0.0495, 0.0391, 0.012, 0.0115) and the rule takes the flat
+  0.0115 -> 0.0115 at the bottom of the fall as a plateau, then the rise after it. A false echo far from the edge (flaw, reported to t5).
+
+## Forecast, N 640 tune of FIXED:s1:a:1:0.1 on (0.00025, 0.0004), tol 1e-8, 2 procs (02:55 UTC)
+- 25 min; edge a change of swing (fade j 4 / collapse j 3); p* from the two grids' difference extrapolated by N^-2 is about 4e-4.
+
+## Revision 3 (03:10 UTC, a1995af58): level condition
+- Added after seeing the N 640 fixed-bump series at q = -5e-4 (0.0541 0.0495 0.0391 0.012 0.0115 0.0211 ...): a false plateau at the bottom
+  of a fall, called collapse j 6. Plateau peak must be >= 0.5 of the largest earlier peak. Relabel of all stored series: r5/relabel.txt.
+  F (1.05) and the gate (ln F) stay fixed from here on.
+
+## Score of the s2:a:1 scan at N 320 (03:12 UTC)
+- all 37 points (p -0.06..0.03) end in a black hole after 2 swings (3 peaks, too_few): the rule decides nothing. Peak 1 = 0.0771..0.0778
+  is solution 2's level; P2/P1 crosses 1 at p ~ -0.0075 and the run still collapses at swing 3 (the other two growing modes are not tuned).
+  N 320 cannot show solution 2 beyond 2 swings. The bump b scan at N 320 finished too (37 points, r4/s2b1_N320_scan_partial.jsonl, misnamed by me: it is complete); same 3 peaks everywhere.
+- Predicted: edges near -0.039 and 0 as at N 640 in the first task: not seen at N 320 (they are N 640 features).
+
+## Forecast, scan s2:a:1 at N 640, p -0.06..0.03, 37 points, 2 procs (03:12 UTC)
+- 40 min (a run is ~1 min, 2 procs); expect 4 to 8 peaks near p = -0.039 and near 0, edges there.
+
+## Score of the N 640 tune of FIXED:s1:a:1:0.1 (03:11 UTC)
+- edge q = 2.579159e-4 (bracket 0.00025791588980726314 .. 0.0002579158909687918, fade j 4 / collapse j 5), N 320 2.273449e-4: differ by 12.6 %,
+  N^-2 extrapolation 2.681e-4. Predicted ~4e-4 (missed) and 25 min (took 15).
+
+## Forecast, scan gauss10 (D = 12 Gaussian) at N 320, p 0.838..0.843, 21 points, 2 procs (03:11 UTC)
+- 15 min. One sign change near 0.8404 (the first task's p*), the plateau (transient of the Gaussian) decided in the runs near it.
+
+## Score of the s2:a:1 scan at N 640 (03:21 UTC, stopped at 24 of 37 points, p -0.06..-0.0025)
+- all 24 points: 3 peaks, black hole after 2 swings (0.0771..0.0778 then 0.0759..0.0783, then 0.84..0.90): identical to N 320.
+  Predicted 4 to 8 peaks near -0.039 and 0: missed. The stored first-task rows show the edges at -0.040..-0.038 and near 0 only for
+  continuation 0 (s2:a:0: 4 zeros at -0.040, 8 at -0.038, 4 at 0); s2:a:1 at N 640 has 3 zeros at every p (near_null.csv). I had the wrong spec.
+
+## Forecast, scan s2:a:0 at N 640, p -0.046..0.01, 29 points, 2 procs (03:21 UTC)
+- 30 min. Decided runs only where >= 4 peaks: edges near -0.040/-0.038 (4 vs 8 zeros) and near 0.
+
+## Score of the first gauss10 scan (0.838..0.843, 21 points) and forecast of the second (03:32 UTC)
+- First scan stopped by me after 12 min with 0 records: the two first runs (p 0.838, 0.8385) were at stage 20 and 48 of the zero cap, undecided
+  (a Gaussian's transient needs several swings, and a fade run costs 5 min or more). Forecast of 15 min missed. Output void (g10_N320_scan_void.log).
+- Second scan: gauss10 at N 320, p 0.8403..0.8406, 9 points, 2 procs. Forecast 25 min; expect a change of side inside (the first task's p* 0.84045).
+
+## Score of the s2:a:0 scan at N 640 (03:48 UTC) and forecast of its tunes
+- 29 points -0.046..0.01 in 28 min. Decided: 25 of 29 (too_few at -0.046, -0.044 and 0.004..0.01). Two edges under the rule (F 1.05):
+  A in (-0.042, -0.04) collapse j 3 / fade j 3, B in (-0.002, 0) fade j 3 / collapse j 4. Fade runs from -0.04 to -0.002 hold 4 to 9 peaks.
+  Predicted two edges: right. Cause of the difference to continuation 1 (3 peaks everywhere, in the s2:a:1 scans at N 320 and 640) not known:
+  to report (the note says the continuation does not matter, but it compares 1 and 2 only).
+- Tune A at N 640, 2 procs, tol 1e-9: forecast 35 min. Tune B follows after the gauss10 scan ends. Result: p_A near -0.0410 to 4 digits.

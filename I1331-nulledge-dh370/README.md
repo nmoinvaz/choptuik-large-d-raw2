@@ -19,3 +19,7 @@ Commands, from the worktree root, with `NULL_BASE_DIR` pointing at the base cone
     python3 solver/matter/near_null_edge.py selftest
     python3 solver/matter/near_null_edge.py scan s1:c:1 640 -1e-4 1e-4 17 OUT.jsonl 4
     python3 solver/matter/near_null_edge.py tune s1:c:1 640 -1e-4 1e-4 1e-10 OUT.jsonl 4
+
+Rounds added later: r4 (fixed-bump FIXED:s1:a:1:0.1 scans and tunes at N 320 and 640, solution 2 scans at N 320 and 640 with
+continuations 0 and 1, gauss10 scans, run under rule revisions 2 and 3 of near_null_edge.py), r5 (relabel.txt: labels that
+change with the level condition). Void: r4/g10_N320_scan_void.log. Files named `*_partial` or stopped scans are incomplete.

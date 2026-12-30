@@ -1,0 +1,22 @@
+-0.002 fade  j=10 peaks 10 zeros 11 u=0.760758
+-0.0022500000000000003 fade  j=10 peaks 10 zeros 11 u=0.761512
+-0.0025000000000000001 fade  j=12 peaks 18 zeros 19 u=0.762223
+-0.00175 fade  j=16 peaks 18 zeros 19 u=0.759951
+-0.00125 fade  j=10 peaks 10 zeros 11 u=0.758119
+-0.00050000000000000001 None no_plateau j=None peaks 5 zeros 5 u=0.750738
+-0.00024999999999999979 None no_plateau j=None peaks 5 zeros 5 u=0.747276
+0 None no_plateau j=None peaks 6 zeros 6 u=0.743843
+-0.00075000000000000002 fade  j=6 peaks 10 zeros 11 u=0.755678
+0.00024999999999999979 collapse  j=4 peaks 4 zeros 4 u=0.739246
+0.00050000000000000001 None no_plateau j=None peaks 4 zeros 4 u=0.729668
+-0.0015 fade  j=16 peaks 16 zeros 17 u=0.759079
+0.00075000000000000023 None too_few j=None peaks 3 zeros 3 u=0.722869
+0.001 None too_few j=None peaks 3 zeros 3 u=0.718273
+0.0015 None too_few j=None peaks 3 zeros 3 u=0.711054
+0.0012499999999999998 None too_few j=None peaks 3 zeros 3 u=0.714448
+0.0017500000000000003 None too_few j=None peaks 3 zeros 3 u=0.707959
+0.0020000000000000005 None too_few j=None peaks 3 zeros 3 u=0.705078
+0.0022499999999999998 None too_few j=None peaks 3 zeros 3 u=0.702373
+0.0025000000000000001 None too_few j=None peaks 3 zeros 3 u=0.699791
+-0.001 fade  j=12 peaks 18 zeros 19 u=0.757027
+-0.0025:fade -0.00225:fade -0.002:fade -0.00175:fade -0.0015:fade -0.00125:fade -0.001:fade -0.00075:fade -0.0005:no_plateau -0.00025:no_plateau 0:no_plateau 0.00025:collapse 0.0005:no_plateau 0.00075:too_few 0.001:too_few 0.00125:too_few 0.0015:too_few 0.00175:too_few 0.002:too_few 0.00225:too_few 0.0025:too_few
