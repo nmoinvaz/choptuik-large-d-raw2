@@ -1,0 +1,15 @@
+  round: width 2.00e-04 [21:21:21 UTC]
+  round: width 4.00e-05 [21:26:17 UTC]
+  round: width 8.00e-06 [21:30:37 UTC]
+  round: width 1.60e-06 [21:33:10 UTC]
+  round: width 3.20e-07 [21:37:43 UTC]
+  round: width 6.40e-08 [21:42:12 UTC]
+  round: width 1.28e-08 [21:46:59 UTC]
+  round: width 2.56e-09 [21:51:19 UTC]
+  round: width 5.12e-10 [21:56:04 UTC]
+  round: width 1.02e-10 [22:01:03 UTC]
+  round: width 2.05e-11 [22:05:55 UTC]
+  round: width 4.10e-12 [22:10:58 UTC]
+fix J 80 c 0.25 d 0.05 floor 1: p 7.5074813439999999999999999999999999999999999999999999996173e-06 width 4.1e-12 [4304 s]
+  lo steps, 4 peaks, b - w(1) >= 0.000 | echo 2.9026 2.9025 2.9045 | peaks 0.07659 0.07486 0.06969 0.06418
+  hi collapse, 5 peaks, b - w(1) >= 0.000 | echo 2.9026 2.9025 2.9045 | peaks 0.07659 0.07486 0.06969 0.06418 0.40958

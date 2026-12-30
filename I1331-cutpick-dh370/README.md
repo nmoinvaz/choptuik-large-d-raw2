@@ -19,3 +19,8 @@ Code: `solver/matter/one_strength.py` on branch `wip/i1331-cutpick` of choptuik-
 - `forecast.md`: forecasts written before runs and their scores.
 
 Commands are in the first lines of each log and in `scripts/`.
+
+## Later rounds
+
+- r9: solution 2 double-double fixes (final). r10 to r14: plain-pulse side-flag tries (void). r15: plain pulse, light-ray edge, `--high=0.7 --ocol=0.7` (final), with J 60, J 100 and c .125 variants.
+- r16, r17: `one_strength.py check` and its mutations (r17 final). r18: untuned p = 0 runs of solution 1. r19: untuned p = 0 runs of solution 2.

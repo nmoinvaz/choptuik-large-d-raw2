@@ -3,7 +3,7 @@ import sys; sys.path.insert(0,'/home/nathan/Worktrees/choptuik-large-d/cutpick/s
 import one_strength as O, gmpy2
 from concurrent.futures import ProcessPoolExecutor
 if __name__=="__main__":
-    kw,A=O.args(sys.argv[1:]); cfg=O.configure(kw); cone=O.load_cone(A[2]); name=A[0]
+    kw,A=O.args(sys.argv[1:]); cfg=O.configure(kw); cone=None if A[2]=="none" else O.load_cone(A[2]); name=A[0]
     gmpy2.get_context().precision=O.PREC
     M=gmpy2.mpfr if cfg.get("dd") else float; p0=M(A[1]); ds=[M(x) for x in kw["deltas"].split(",")]
     with ProcessPoolExecutor(int(kw.get('procs',4))) as ex:

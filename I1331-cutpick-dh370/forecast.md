@@ -87,3 +87,30 @@ Data: a Gaussian shell, r0 .2, width .07, amplitude p, `plain_pulse.py`; `one_st
 - The tuned ends show echo 2.39 (within 1 %) for at least 2 half echoes: 55 %. Echo 2.90 for at least 2: 15 %. Neither: 30 %.
 - The first peaks are not .0545 (the pulse is not solution 1's data); the peaks approach .0545 after the first 2 swings if it ends on solution 1.
 Scored when the run ends.
+
+## 22:21 UTC, scores of the 17:55 and 21:06 forecasts; untuned dd runs of solution 1
+
+Score of the 17:55 forecast: p_c within 3e-7 of the ray's p: b yes (8.1e-8), c no (3.96e-7), a no (the reopen stage widened the bracket and
+found a change of side at 7.5e-6, 4.4e-4 from the ray's p). Echo 2.9026 for 6 to 8 peaks: failed, 4 peaks (3 echoes) in each. No end
+with echo 2.39: held. Time 8 to 12 min per family: failed (42, 45 and 72 min; the step cap and the machine's load).
+Score of the 21:06 forecast: a change of side between .03 and .1 (held), but the side flag needed 4 tries (peak thresholds .1, .3, .39, .4 each
+gave a bisection on a peak crossing, not a boundary; collapse at 1 - g > .7 did give one). The ends do not show echo 2.39 or 2.90: failed both
+(30 % case "neither"); they hover at peaks .35 to .44 for 12 swings with echo near 0.
+
+Forecast, p = 0 (untuned) solution 1 in double-double, both cones: echo 2.3892 within 1 % for 3 to 4 half echoes (the check run shows the first 2 exact).
+
+Score (22:28 UTC): untuned dd runs hold echo 2.3892 within 1 % for 6 half echoes and peaks within 2 % of .0545 for 4 (cone 2: 5), the same as the tuned ends: forecast 3 to 4 echoes failed. Tuning adds 0 half echoes; the bar of step 2 cannot be met by tuning at this edge law.
+
+## 22:29 UTC: untuned (p = 0) double-double runs of solution 2's three families
+
+Forecast: each holds echo 2.9026 for 3 to 4 half echoes with peaks .0766 .075 .070 .065, the same as the tuned ends (tuning one strength
+does not extend them, as for solution 1): 75 %. An untuned run that holds fewer echoes than its tuned end: 20 %.
+
+Score (22:41 UTC): untuned s2 runs (r19) hold 4 peaks, echo 2.9026 2.9026 2.9038 and the same peaks as the tuned ends: held (75 %). The tuning of one strength adds nothing to solution 2's data either.
+All of these end at the step cap (90000 or 150000), not by physics.
+
+## 22:40 UTC: the step-cap ends of solution 2's brackets with a cap of 900000 steps (r20)
+
+Forecast: p tuned in s2_b (hi end), s2_c (lo end), s2_a (lo end), up to 60 crossings, 20 to 35 min each in parallel. Echo 2.9026 holds for at least 5
+half echoes in each (the other modes grow by 13 per half echo only after the 2.9026 modes saturate?) and then the run leaves 2.9026: 50 %. It leaves
+for echo 2.39 with peak .0545 for two half echoes in at least one: 10 %. It runs to the end of the cone (u*) still on 2.9026 with 8 or more half echoes: 25 %.
