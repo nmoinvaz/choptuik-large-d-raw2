@@ -20,3 +20,12 @@ The states of solutions 10 and 11 at D = infinity are not among n1 .. n9, so 10 
 Step 5, T^2 - 4P in s = k/(D - 2): the curves for k = 2..9 approach one curve for growing k, with a spread falling about like 1/k, zero at s = 0.138 within 3%.
 
 Controls: dropping one order of X (j = 2) gives lam_j != 0 for the rates 0 and 1 (exit 1); dropping eps and gam gives a1 = -0.25, not 3.03 (exit 1; seen at M 17 J 60).
+
+## Solution 11 (written 2026-12-30 before the step-4 numbers of solutions 6-9 are quoted; the solved rows of D 78.3, 81 and 85 were not looked at)
+
+No D = infinity state exists for solutions 10 and 11, so the equations alone cannot give their meeting. The forecast is from
+the meetings of solutions 2-10 in notes/DOTS_MOVE.md (D 19.235, 25.707, 32.276, 39.0, 45.88, 52.93, drawn-curve values
+67.39 and 74.61 for 9 and 10): the steps between neighbours are 6.47, 6.57, 6.72, 6.88, 7.05, then about 7.2 and 7.3 (the
+solution-8 value lies near 60.1, not quoted). The meeting strength k/(D - 2) approaches 0.1378 from below. Both give
+D = 81.8 for solution 11, with a range of 81.3 to 82.4 (the range of the step 7.2 to 7.7 and of the strength 0.1376 to 0.1380).
+The derived chain of solutions 2-9 will be scored against this only as a trend; solution 11 itself is not derived.
