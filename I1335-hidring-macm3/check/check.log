@@ -1,0 +1,64 @@
+PASS ring: Newton closes the ray
+PASS second gauge: trace differs by 2.22e-06 (bar 0.01), turns by 4.69e-11 (bar 2e-5)
+PASS determinant: |det - 1| = 2.2e-10
+PASS solved wave: ring rate - solved rate at l = 128 is +0.0031 (bar 0.005)
+all checks passed
+mutate=none exit 0
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py", line 1104, in <module>
+    {"sample": cmd_sample, "interp": cmd_interp, "window": cmd_window, "rates": cmd_rates, "scan": cmd_scan, "ring": cmd_ring, "follow": cmd_follow, "complex": cmd_complex, "bridge": cmd_bridge, "low": cmd_low,
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     "beyond": cmd_beyond, "bend": cmd_bend, "growth": cmd_growth, "above": cmd_above, "check": cmd_check, "pairs": cmd_pairs, "shoot": cmd_shoot, "merger": cmd_merger}[ARGS[0]]()
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py", line 1032, in cmd_check
+    r = newton(bg, start, 0.0, 400)
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py", line 252, in newton
+    e, P, _ = half(bg, z, tau0, nsteps)
+              ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py", line 241, in half
+    a = f(t, z, P); b = f(t + h / 2, z + h / 2 * a[0], P + h / 2 * a[1])
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py", line 235, in f
+    X, Y, Ph, J = lr.field_y(bg, t, z[0], z[1])
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py", line 199, in field_y
+    pi = y / x; X, P, Ph, J = field(bg, tau, x, pi)
+                              ~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py", line 179, in field
+    a, ax, axx, al, alx, alxx = bg.eval(tau, x); sh = bg.sh
+                                                      ^^^^^
+AttributeError: 'Shifted' object has no attribute 'sh'
+mutate=phase exit 1
+/Users/nathan/Source/venv-1328s4/lib/python3.14/site-packages/numpy/polynomial/chebyshev.py:1166: RuntimeWarning: overflow encountered in multiply
+  c1 = tmp + c1 * x2
+/Users/nathan/Source/venv-1328s4/lib/python3.14/site-packages/numpy/polynomial/chebyshev.py:1166: RuntimeWarning: invalid value encountered in multiply
+  c1 = tmp + c1 * x2
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:180: RuntimeWarning: invalid value encountered in divide
+  S = np.sqrt(pi ** 2 / a ** 2 + 1 / x ** 2)
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:181: RuntimeWarning: invalid value encountered in divide
+  N = -(pi ** 2 * ax / a ** 3 + 1 / x ** 3)                    # S dS/dx
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:182: RuntimeWarning: invalid value encountered in divide
+  Sx, Sp = N / S, pi / (a ** 2 * S)
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:186: RuntimeWarning: invalid value encountered in divide
+  Ph = al / (x ** 2 * S)                                       # phi' = dh/dL at L = 1
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:187: RuntimeWarning: invalid value encountered in divide
+  Sxp = (-2 * pi * ax / a ** 3) / S - N * Sp / S ** 2          # d2S/dx dpi
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:188: RuntimeWarning: invalid value encountered in divide
+  Sxx = -(pi ** 2 * (axx / a ** 3 - 3 * ax ** 2 / a ** 4) - 3 / x ** 4) / S - N * Sx / S ** 2
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:189: RuntimeWarning: invalid value encountered in divide
+  Spp = 1 / (a ** 2 * S) - pi ** 2 / (a ** 4 * S ** 3)
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:190: RuntimeWarning: invalid value encountered in divide
+  Sp_x = -2 * pi * ax / (a ** 3 * S) - pi * Sx / (a ** 2 * S ** 2)
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:199: RuntimeWarning: invalid value encountered in divide
+  pi = y / x; X, P, Ph, J = field(bg, tau, x, pi)
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py:212: RuntimeWarning: invalid value encountered in divide
+  k = 0 if s.rt else s.n - 1; cx = c * k * (a ** 2 - 1) / x
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py:213: RuntimeWarning: invalid value encountered in divide
+  cxx = cx * k * (a ** 2 - 1) / x + c * k * (2 * a * ax / x - (a ** 2 - 1) / x ** 2)
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/light_rays.py:203: RuntimeWarning: invalid value encountered in divide
+  N = np.stack([np.stack([one, zero]), np.stack([-y / x ** 2, 1 / x])])
+FAIL ring: no closed ray from this start
+FAILED: ring
+mutate=neighbor exit 1
+FAIL ring: no closed ray from this start
+FAILED: ring
+mutate=real exit 1

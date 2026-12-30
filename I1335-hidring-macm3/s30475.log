@@ -1,0 +1,100 @@
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: overflow encountered in add
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: overflow encountered in multiply
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: invalid value encountered in add
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:98: RuntimeWarning: overflow encountered in add
+  Q2 = [self.cs(P, P, j) + self.cs(M, M, j) for j in range(k + 1)]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:112: RuntimeWarning: invalid value encountered in multiply
+  xcxp = sum(j * C[j] * P[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:113: RuntimeWarning: invalid value encountered in multiply
+  xcxm = sum(j * C[j] * M[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: invalid value encountered in multiply
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:98: RuntimeWarning: invalid value encountered in add
+  Q2 = [self.cs(P, P, j) + self.cs(M, M, j) for j in range(k + 1)]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:110: RuntimeWarning: overflow encountered in multiply
+  xpx = sum(X[j] * (k - j + 1) * P[k - j + 1] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:111: RuntimeWarning: overflow encountered in multiply
+  xmx = sum(Y[j] * (k - j + 1) * M[k - j + 1] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:112: RuntimeWarning: overflow encountered in multiply
+  xcxp = sum(j * C[j] * P[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:113: RuntimeWarning: overflow encountered in multiply
+  xcxm = sum(j * C[j] * M[k - j] for j in range(1, k + 1))
+/Users/nathan/Source/out-hidring/low/lift1231_D3.0475_M512_X0.07_nq400_r60.npz: join 9.5e-13, 46 s
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: overflow encountered in add
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: overflow encountered in multiply
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: invalid value encountered in add
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:98: RuntimeWarning: overflow encountered in add
+  Q2 = [self.cs(P, P, j) + self.cs(M, M, j) for j in range(k + 1)]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:112: RuntimeWarning: invalid value encountered in multiply
+  xcxp = sum(j * C[j] * P[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:113: RuntimeWarning: invalid value encountered in multiply
+  xcxm = sum(j * C[j] * M[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: invalid value encountered in multiply
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:98: RuntimeWarning: invalid value encountered in add
+  Q2 = [self.cs(P, P, j) + self.cs(M, M, j) for j in range(k + 1)]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:110: RuntimeWarning: overflow encountered in multiply
+  xpx = sum(X[j] * (k - j + 1) * P[k - j + 1] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:111: RuntimeWarning: overflow encountered in multiply
+  xmx = sum(Y[j] * (k - j + 1) * M[k - j + 1] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:112: RuntimeWarning: overflow encountered in multiply
+  xcxp = sum(j * C[j] * P[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:113: RuntimeWarning: overflow encountered in multiply
+  xcxm = sum(j * C[j] * M[k - j] for j in range(1, k + 1))
+/Users/nathan/Source/out-hidring/low/lift1231_D3.0475_M512_X0.05_nq300_r60.npz: join 7.7e-13, 39 s
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: overflow encountered in add
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: overflow encountered in multiply
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: invalid value encountered in add
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:98: RuntimeWarning: overflow encountered in add
+  Q2 = [self.cs(P, P, j) + self.cs(M, M, j) for j in range(k + 1)]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:112: RuntimeWarning: invalid value encountered in multiply
+  xcxp = sum(j * C[j] * P[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:113: RuntimeWarning: invalid value encountered in multiply
+  xcxm = sum(j * C[j] * M[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: invalid value encountered in multiply
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:98: RuntimeWarning: invalid value encountered in add
+  Q2 = [self.cs(P, P, j) + self.cs(M, M, j) for j in range(k + 1)]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:110: RuntimeWarning: overflow encountered in multiply
+  xpx = sum(X[j] * (k - j + 1) * P[k - j + 1] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:111: RuntimeWarning: overflow encountered in multiply
+  xmx = sum(Y[j] * (k - j + 1) * M[k - j + 1] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:112: RuntimeWarning: overflow encountered in multiply
+  xcxp = sum(j * C[j] * P[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:113: RuntimeWarning: overflow encountered in multiply
+  xcxm = sum(j * C[j] * M[k - j] for j in range(1, k + 1))
+/Users/nathan/Source/out-hidring/low/lift1231_D3.0475_M512_X0.07_nq400_r40.npz: join 4.8e-12, 35 s
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: overflow encountered in add
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: overflow encountered in multiply
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: invalid value encountered in add
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:98: RuntimeWarning: overflow encountered in add
+  Q2 = [self.cs(P, P, j) + self.cs(M, M, j) for j in range(k + 1)]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:112: RuntimeWarning: invalid value encountered in multiply
+  xcxp = sum(j * C[j] * P[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:113: RuntimeWarning: invalid value encountered in multiply
+  xcxm = sum(j * C[j] * M[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:86: RuntimeWarning: invalid value encountered in multiply
+  s = s + A[j] * B[k - j]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:98: RuntimeWarning: invalid value encountered in add
+  Q2 = [self.cs(P, P, j) + self.cs(M, M, j) for j in range(k + 1)]
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:110: RuntimeWarning: overflow encountered in multiply
+  xpx = sum(X[j] * (k - j + 1) * P[k - j + 1] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:111: RuntimeWarning: overflow encountered in multiply
+  xmx = sum(Y[j] * (k - j + 1) * M[k - j + 1] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:112: RuntimeWarning: overflow encountered in multiply
+  xcxp = sum(j * C[j] * P[k - j] for j in range(1, k + 1))
+/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/../dss.py:113: RuntimeWarning: overflow encountered in multiply
+  xcxm = sum(j * C[j] * M[k - j] for j in range(1, k + 1))
+/Users/nathan/Source/out-hidring/low/lift1231_D3.0475_M512_X0.05_nq300_r40.npz: join 3.9e-12, 27 s

@@ -1,0 +1,6 @@
+PASS ring: Newton closes the ray
+PASS second gauge: trace differs by 2.22e-06 (bar 0.01), turns by 4.69e-11 (bar 2e-5)
+PASS determinant: |det - 1| = 2.2e-10
+PASS solved wave: ring rate - solved rate at l = 128 is +0.0031 (bar 0.005)
+all checks passed
+exit 0

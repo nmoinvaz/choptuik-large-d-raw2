@@ -1,0 +1,24 @@
+D 3.0165 x 0.053791 y 0.43861 turns 4.48391 trace +0.6816
+D 3.0165 x 0.045308 y 0.41880 turns 4.48479 trace +3.3666
+D 3.0175 x 0.053128 y 0.41165 turns 4.46826 trace +0.9968
+D 3.0175 x 0.046628 y 0.39782 turns 4.46865 trace +3.0266
+D 3.0185 x 0.051820 y 0.38533 turns 4.45320 trace +1.5029
+D 3.0185 x 0.048579 y 0.37900 turns 4.45324 trace +2.5017
+D 3.006 x 0.044845 y 0.96073 turns 4.75251 trace +1.7481
+D 3.006 x 0.043730 y 0.95103 turns 4.75252 trace +2.2562
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py", line 1301, in <module>
+    {"sample": cmd_sample, "interp": cmd_interp, "window": cmd_window, "rates": cmd_rates, "scan": cmd_scan, "ring": cmd_ring, "follow": cmd_follow, "complex": cmd_complex, "bridge": cmd_bridge, "low": cmd_low,
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     "beyond": cmd_beyond, "bend": cmd_bend, "growth": cmd_growth, "above": cmd_above, "lower": cmd_lower, "check": cmd_check, "pairs": cmd_pairs, "shoot": cmd_shoot, "merger": cmd_merger, "map": cmd_map, "small": cmd_small, "smallnear": cmd_smallnear}[ARGS[0]]()
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/hidring/solver/newmath/ring_map.py", line 1137, in cmd_smallnear
+    assert r, f"ray {k} lost at D {D:g}"
+           ^
+AssertionError: ray 0 lost at D 3.0057
+D 3.046 x 0.087150 y -0.56395 turns 2.99647 trace +1.1065
+D 3.046 x 0.083697 y -0.90842 turns 2.99783 trace +2.7247
+D 3.047 x 0.087026 y -0.60202 turns 2.98969 trace +1.3554
+D 3.047 x 0.084436 y -0.85580 turns 2.99024 trace +2.5512
+D 3.0475 x 0.086886 y -0.62789 turns 2.98631 trace +1.5125
+D 3.0475 x 0.084879 y -0.82273 turns 2.98656 trace +2.4319

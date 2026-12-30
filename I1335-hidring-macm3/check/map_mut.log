@@ -1,0 +1,62 @@
+FAIL solution 1 pair last D 3.0438: traces 210.5, -0.2607
+FAIL solution 1 pair last D 3.045: traces 204.3, -0.2527
+FAIL solution 1 pair last D 3.0475: traces 192.9, -0.2368
+FAIL solution 1 pair last D 3.1: traces 83.68, 0.04035
+FAIL solution 1 pair last D 3.1125: traces 72.72, 0.08182
+FAIL solution 1 pair last D 3.125: traces 63.99, 0.1084
+FAIL solution 1 pair last D 3.15: traces 50.98, 0.1026
+FAIL solution 1 pair last D 3.175: traces 41.76, -0.003833
+FAIL solution 1 pair last D 3.2: traces 34.89, -0.2229
+FAIL solution 2 pair last D 3.05: traces 7.874e+04, 0.07568
+FAIL solution 2 pair second D 3.05: traces 40.52, -897.6
+FAIL solution 2 pair last D 3.0975: traces 1.318e+04, 0.05363
+FAIL solution 2 pair second D 3.0975: traces 24.1, -310.5
+FAIL solution 2 pair last D 3.1975: traces 1641, -1.309
+FAIL solution 2 pair second D 3.1975: traces 10.85, -79.97
+FAIL solution 2 pair last D 3.2975: traces 455, -1.335
+FAIL solution 2 pair second D 3.2975: traces 5.183, -31.51
+FAIL solution 2 pair last D 3.3344: traces 312.9, 0.9975
+FAIL solution 2 pair second D 3.3344: traces 2.941, -23.41
+FAIL solution 2 pair last D 3.3375: traces 303.7, 1.562
+FAIL solution 2 pair second D 3.3375: traces 2.425, -22.84
+FAIL solution 2 pair last D 3.3438: traces 286.2, -21.75
+FAIL solution 2 pair last D 3.3563: traces 254.9, -19.75
+FAIL solution 2 pair last D 3.3813: traces 204.2, -16.34
+FAIL solution 2 pair last D 3.4312: traces 142.2, -14.82
+FAIL solution 2 pair last D 3.5312: traces 64.66, -5.636
+FAIL solution 2 pair last D 3.7313: traces 7.087, -1.371
+FAIL solution 3 pair last D 3.05: traces 1.298e+07, -0.3206
+FAIL solution 3 pair second D 3.05: traces 3564, -3.549e+05
+FAIL solution 3 pair third D 3.05: traces 14.23, -66.35
+FAIL solution 3 pair last D 3.1: traces 8.98e+05, -0.4736
+FAIL solution 3 pair second D 3.1: traces 925.2, -4.426e+04
+FAIL solution 3 pair third D 3.1: traces 10.25, -31.53
+FAIL solution 3 pair last D 3.2: traces 4.396e+04, -1.89
+FAIL solution 3 pair second D 3.2: traces 172, -3972
+FAIL solution 3 pair third D 3.2: traces 4.752, -10.83
+FAIL solution 3 pair last D 3.26: traces 1.314e+04, -5.933
+FAIL solution 3 pair second D 3.26: traces 85.34, -1501
+FAIL solution 3 pair last D 3.3: traces 6745, -3.759
+FAIL solution 3 pair second D 3.3: traces 57.35, -877.5
+FAIL solution 3 pair last D 3.35: traces 3280, -2.023
+FAIL solution 3 pair second D 3.35: traces 36.47, -491
+FAIL solution 3 pair last D 3.4: traces 1755, -1.743
+FAIL solution 3 pair second D 3.4: traces 23.46, -296.9
+FAIL solution 3 pair last D 3.45: traces 1011, -2.479
+FAIL solution 3 pair second D 3.45: traces 14.17, -190.4
+FAIL solution 3 pair last D 3.5: traces 615.3, -0.3036
+FAIL solution 3 pair second D 3.5: traces 4.845, -127.7
+FAIL solution 3 pair last D 3.55: traces 390.8, -88.68
+FAIL solution 3 pair last D 3.6: traces 255.6, -63.13
+FAIL solution 3 pair last D 3.65: traces 170, -45.7
+FAIL solution 3 pair last D 3.7: traces 113.2, -33.35
+FAIL solution 3 pair last D 3.75: traces 73.51, -24.19
+FAIL solution 3 pair last D 3.8: traces 43.98, -16.79
+FAIL solution 3 pair last D 3.85: traces 18.71, -8.632
+left out: solution 3 D 3.22: 5 rays, 3 pairs
+solution 1 pair last real_from_D 3.0438 real_to_D 3.2 turns_near_D_3p1 2.674 1.599 trace_near_D_3p1 83.68 0.04035 near_D 3.1 D_meet 3.46268 turns_at_meet 0.9834 complex_to_D 10
+solution 2 pair last real_from_D 3.05 real_to_D 3.7313 turns_near_D_3p1 6.785 2.844 trace_near_D_3p1 1.318e+04 0.05363 near_D 3.0975 D_meet 3.74047 turns_at_meet 1.5118 complex_to_D 4.13125
+solution 2 pair second real_from_D 3.05 real_to_D 3.3375 turns_near_D_3p1 3.629 5.046 trace_near_D_3p1 24.1 -310.5 near_D 3.0975 D_meet 3.33829 turns_at_meet 2.1205 complex_to_D 3.43125
+solution 3 pair last real_from_D 3.05 real_to_D 3.85 turns_near_D_3p1 10.307 3.944 trace_near_D_3p1 8.98e+05 -0.4736 near_D 3.1 D_meet 3.87042 turns_at_meet 2.0264 complex_to_D 3.95
+solution 3 pair second real_from_D 3.05 real_to_D 3.5 turns_near_D_3p1 6.572 8.615 trace_near_D_3p1 925.2 -4.426e+04 near_D 3.1 D_meet 3.50520 turns_at_meet 2.6232 complex_to_D 3.6
+solution 3 pair third real_from_D 3.05 real_to_D 3.2 turns_near_D_3p1 4.379 5.097 trace_near_D_3p1 10.25 -31.53 near_D 3.1 D_meet 3.25372 turns_at_meet 3.2982 complex_to_D 3.3
