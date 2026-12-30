@@ -20,3 +20,5 @@ s1A, s1B and s2A are earlier runs at other truncations, which each JSON states. 
 turns the coefficients into the period at any D (notes/DERIVED_PERIOD.md).
 
 Added later: `s2D`, `s3D`, `s4D`, second truncations with 45 harmonics and 160 powers (desktop-pc, Windows), and `s5C`, `s6C`, `s7C`, solutions 5 to 7 with 49 harmonics and 180 powers (dh610-fedora).
+
+Added on 30 December: `s5D`, `s6D`, `s7D`, second truncations of solutions 5 to 7 with 45 harmonics and 160 powers (surface-laptop-4, Windows). Against `s5C` to `s7C` they agree to 1e-6 on 41, 31 and 24 orders.
