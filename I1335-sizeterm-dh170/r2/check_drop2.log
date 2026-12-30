@@ -1,0 +1,22 @@
+PASS shifted Tangherlini q = 1, 2: max residual 3.2e-15 (limit 1e-12)
+PASS first order at l = 2, x = 0.45 against cone_match: max entry difference 8.9e-15 of entries up to 3.0e+01 (limit 1e-9 relative)
+PASS pull-back by (t, r) -> exp(eps f(th)) (t, r), orders 1 to 3, l = 0 to 6
+  x = 0.2 order 1: M96 3.3e-05, M128 7.3e-07, coupling dropped 5.3e+01 
+  x = 0.2 order 2: M96 2.3e-03, M128 1.2e-04, coupling dropped 2.4e+02 
+  x = 0.2 order 3: M96 1.5e-01, M128 6.7e-03, coupling dropped 7.4e+02 
+  x = 0.45 order 1: M96 6.3e-06, M128 1.1e-07, coupling dropped 5.4e+00 
+  x = 0.45 order 2: M96 4.0e-04, M128 2.0e-05, coupling dropped 1.2e+01 
+  x = 0.45 order 3: M96 2.8e-02, M128 1.0e-03, coupling dropped 3.5e+01 
+  x = 0.8 order 1: M96 2.0e-06, M128 3.7e-08, coupling dropped 1.3e+00 
+  x = 0.8 order 2: M96 1.3e-04, M128 6.4e-06, coupling dropped 2.7e+00 
+  x = 0.8 order 3: M96 8.7e-03, M128 3.2e-04, coupling dropped 6.5e+00 
+FAIL time shift as polynomials in H0, H2, K, chi through metric_jets, l = 0
+  x = 0.2 order 1: M96 5.0e-05, M128 1.1e-06, coupling dropped 7.9e+01 
+  x = 0.2 order 2: M96 4.9e+02, M128 4.9e+02, coupling dropped 3.5e+02 FAIL
+  x = 0.2 order 3: M96 2.5e+03, M128 2.5e+03, coupling dropped 9.8e+02 FAIL
+  x = 0.45 order 1: M96 9.4e-06, M128 1.7e-07, coupling dropped 8.1e+00 
+  x = 0.45 order 2: M96 3.3e+01, M128 3.3e+01, coupling dropped 1.7e+01 FAIL
+  x = 0.45 order 3: M96 8.5e+01, M128 8.6e+01, coupling dropped 4.6e+01 FAIL
+  x = 0.8 order 1: M96 3.0e-06, M128 5.6e-08, coupling dropped 1.9e+00 
+  x = 0.8 order 2: M96 6.9e+00, M128 6.9e+00, coupling dropped 4.0e+00 FAIL
+  x = 0.8 order 3: M96 1.4e+01, M128 1.4e+01, coupling dropped 8.6e+00 FAIL

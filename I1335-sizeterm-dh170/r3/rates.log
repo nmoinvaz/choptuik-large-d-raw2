@@ -1,0 +1,14 @@
+cone_match l = 2 J = 6: 0.007099 +0.539221i converged True
+cone_match l = 2 J = 8: -0.011752 +0.538440i converged True
+cone_match l = 2 J = 12: -0.017067 +0.537496i converged True
+cone_match l = 2 J = 16: -0.017366 +0.537407i converged True
+colloc l = 2 J = 6 N = 16 b = 0.04: 0.049722 +0.546229i
+colloc l = 2 J = 6 N = 24 b = 0.04: 0.077640 +0.601108i
+colloc l = 2 J = 6 N = 32 b = 0.04: 0.043890 +0.533496i
+colloc l = 2 J = 6 N = 48 b = 0.04: 0.007522 +0.541902i
+colloc l = 2 J = 6 N = 64 b = 0.04: 0.006887 +0.540682i
+colloc l = 2 J = 6 N = 96 b = 0.04: 0.007038 +0.538420i
+colloc l = 2 J = 12 N = 24 b = 0.04: 0.009065 +0.535941i
+colloc l = 2 J = 12 N = 32 b = 0.04: -0.021591 +0.559256i
+colloc l = 2 J = 12 N = 40 b = 0.04: -0.044606 +0.527058i
+done
