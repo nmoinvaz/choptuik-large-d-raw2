@@ -16,3 +16,4 @@ Runs (`large_d_rates.py run STATE OUT.json --targets=... --M --J --a --K --prec`
 - `r8/s2A`, `r8/s2B`: solution 2's pair (lambda_0 = 2.2070 + 1.1874i), M 17 / J 100 and M 21 / J 130, 500 bits, 51 orders; `r8/s2Bf`: its front (lambda_0 = 2), M 21, J 130.
 - `r9/s3B`, `r9/s4B`: pairs of solutions 3 and 4, M 21, J 130, 500 bits, 51 orders.
 - Round r1 (an early test with a cancellation bug) is void and not stored.
+- `r11/s3f`, `r11/s4f`: fronts of solutions 3 and 4, M 21, J 130, 51 orders. `r11/s5pf`, `s6pf`, `s7pf`, `s8pf`, `s9pf`: pair and front together, M 21, 500 bits, 51 orders. The front's lambda_0 is exactly 2, so its error at order 0 gauges the harmonic truncation: 3.7e-6 (solution 5), 1.5e-5 (6), 1.8e-5 (7), 5e-5 (8), 1e-4 (9). These runs are too coarse for solutions 5 to 9 and are kept as the record of that; their series lose their steady ratio of successive coefficients from order about 45 (5), 20 (6), 15 (7) and 10 (8, 9).
