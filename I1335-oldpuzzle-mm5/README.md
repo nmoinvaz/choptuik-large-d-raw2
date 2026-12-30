@@ -6,3 +6,5 @@ Code: solver/newmath/cone_match.py (branch wip/i1335-oldpuzzle).
 
 Logs: rates_r2.log (the rate table), rates_r1_void.log (a stopped first run, not used), check.log (controls),
 amplitude*.log and size_curves.log (the cubic test and the curve reader), forecast.md (forecasts and scores).
+seeds.log (solves from other starting values and their mutation), seeds_r1_fail.log (the same at 20 harmonics only,
+which did not converge below D 5), plot.log. in/ holds the input states of solution 1 at D 3.95, 3.9, 3.85 (copies).

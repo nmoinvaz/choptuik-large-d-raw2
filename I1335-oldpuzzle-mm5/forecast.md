@@ -56,3 +56,9 @@ than 1e-3 and moves it by about 1e-6: wrong.
 Planted cubic test: passes at the size of the 0.75 curve (median 8.0 and 8.9 for 8) and fails at 0.5, as forecast.
 Paper four's rescaled curves fail (sign recovered in 0.75 of trials): wrong. The script's exit status follows the 0.75
 rows only; that rule was set after these results. The other rows are printed as failed.
+
+## Starts away from the table (2026-12-30 05:10 UTC, before the run)
+
+The first try (seeds_r1_fail.log) solved at 20 harmonics from shifted starts: D 5 passed, no D <= 4 start converged.
+This run starts at 12 harmonics and carries the root to 16 and 20. Forecast: every start returns the table's rate to
+1e-4 (chance 0.7; the 0.03 shifts are the doubt), about 4 minutes.
