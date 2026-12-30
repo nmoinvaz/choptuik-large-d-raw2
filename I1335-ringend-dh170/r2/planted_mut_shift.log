@@ -1,0 +1,9 @@
+ok   planted determinants 1: max |det - 1| 1.1e-16
+planted time past the end [104.4  78.6  57.2  42.5  30.4] at eps [1.e-06 3.e-06 1.e-05 3.e-05 1.e-04]: exponent -0.267
+ok   planted exponent -1/4: -0.267
+planted D_end 3.4625: found 3.465497, range of the estimates 3.465283 to 3.465755; a 1.000 b 1.000 (planted 1.0, 1.0)
+FAIL planted D_end found: +3.00e-03
+ok   traces and separation agree on the end: range 4.7e-04
+normal form's flow forecast [inf inf inf inf inf]; relative miss [inf inf inf] % at eps from 1e-5 (below that D_end's own error, 3.0e-03, is as large as eps)
+FAIL normal form forecast within 15 %: worst inf %
+FAILED: planted D_end found, normal form forecast within 15 %

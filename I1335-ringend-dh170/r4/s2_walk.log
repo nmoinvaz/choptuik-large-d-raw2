@@ -1,0 +1,11 @@
+[    0 s] D 3.74125 M 64 kc 80 ks 80
+  Newton |F| 1.3e-2 3.1e-5 2.6e-5 1.7e-7 5.1e-10 8.7e-13 6.4e-15 1.2e-17 3.4e-20 6.8e-23 4.7e-26 2.2e-28; Tol; 2 f64 Jacobians, 9 updates; 4033 unknowns, 386.4 s
+  theta_0 3.8e-1
+  prediction off by 1.3e-2; constraint 3.6e-8, top quarter of harmonics 3.8e-8, series ends: centre 4.6e-35, light cone 1.6e-38; constraint at x 0.3
+  the states moved to M 96, nodes [0.0688382744576878, 0.18219329969010734, 0.2955483249225268, 0.4089033501549464, 0.5222583753873659, 0.6356134006197853, 0.7489684258522048, 0.8623234510846244]
+[  394 s] D 3.74125 M 96 kc 80 ks 80
+  Newton |F| 3.1e-8 9.6e-16 2.4e-22 3.5e-28; Tol; 1 f64 Jacobians, 2 updates; 6049 unknowns, 612.1 s
+  theta_0 8.1e-6
+  prediction off by 1.3e-2; constraint 1.3e-12, top quarter of harmonics 1.5e-11, series ends: centre 7.6e-48, light cone 2.7e-51; constraint at x 0.2955483249225268
+walk stopped at p = 3.74125: the top quarter of harmonics is 1.5e-11 at M 96: 0 points, 0 steps refused
+walk done 02:06

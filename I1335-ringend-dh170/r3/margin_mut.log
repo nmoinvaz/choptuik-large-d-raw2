@@ -1,0 +1,16 @@
+D        need stable  need unstable  supply   margin stable  margin unstable
+3.399707 1.11306      1.24484        1.26789  +0.15483       +0.02305
+3.412207 1.11886      1.23768        1.25042  +0.13156       +0.01274
+3.424707 1.12570      1.22943        1.23355  +0.10785       +0.00412
+3.437207 1.13410      1.21955        1.21724  +0.08314       -0.00231
+3.445000 1.14064      1.21206        1.20735  +0.06671       -0.00471
+3.449707 1.14542      1.20670        1.20148  +0.05607       -0.00522
+3.457520 1.15620      1.19493        1.19190  +0.03570       -0.00302
+3.459863 1.16112      1.18970        1.18906  +0.02794       -0.00064
+3.462207 1.16953      1.18099        1.18623  +0.01670       +0.00524
+need of the merged ring at D_end 3.46266: 1.17523 (degree 1, last three pairs), 1.19523 (degree 2, last four)
+FAIL the two extrapolations of the need agree to 0.003: 0.02000
+supply at the last D below D_end 3.462207: 1.18623; first D above 3.462757: 1.18557
+the supply (linear between samples) falls to the need of the merged ring at D nan, which is +nan above D_end
+margin (supply minus need) at the last D below D_end: -0.00900
+FAILED: the two extrapolations of the need agree to 0.003

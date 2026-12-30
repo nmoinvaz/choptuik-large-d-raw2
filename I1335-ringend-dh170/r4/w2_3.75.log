@@ -1,0 +1,11 @@
+[    0 s] D 3.75 M 64 kc 80 ks 80
+  Newton |F| 2.5e-2 1.3e-2 6.1e-5 2.8e-6 2.1e-8 2.4e-10 1.0e-12 6.0e-15 5.1e-17 4.6e-19 1.5e-21 7.2e-24 6.8e-26 3.7e-28; Tol; 3 f64 Jacobians, 10 updates; 4033 unknowns, 301.2 s
+  theta_0 8.7e-1
+  prediction off by 2.4e-2; constraint 3.4e-8, top quarter of harmonics 3.6e-8, series ends: centre 3.8e-35, light cone 1.1e-38; constraint at x 0.3
+  the states moved to M 96, nodes [0.06869696036927568, 0.18211254878244326, 0.2955281371956108, 0.4089437256087784, 0.5223593140219459, 0.6357749024351135, 0.7491904908482809, 0.8626060792614486]
+[  306 s] D 3.75 M 96 kc 80 ks 80
+  Newton |F| 2.9e-8 8.5e-16 2.4e-22 2.2e-28; Tol; 1 f64 Jacobians, 2 updates; 6049 unknowns, 378.9 s
+  theta_0 7.7e-6
+  prediction off by 2.4e-2; constraint 1.2e-12, top quarter of harmonics 1.4e-11, series ends: centre 5.5e-48, light cone 1.5e-51; constraint at x 0.2955281371956108
+[  692 s] SOLVED D 3.75 Delta 8.22368233590997794586889920 next step 0.02
+walk reached: 1 points, 0 steps refused

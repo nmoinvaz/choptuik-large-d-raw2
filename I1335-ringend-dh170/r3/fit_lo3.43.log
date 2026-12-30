@@ -1,0 +1,21 @@
+D      x_stable   x_unstable  sep^2      trace_s    trace_u   sum-4
+3.43721 0.3283515 0.4064954 6.1065e-03 -0.98824 +6.28025 +1.29201
+3.44500 0.3356151 0.4008032 4.2495e-03 -0.58779 +5.46022 +0.87242
+3.44971 0.3407389 0.3966152 3.1222e-03 -0.27378 +4.90316 +0.62939
+3.45752 0.3518217 0.3870638 1.2420e-03 +0.49219 +3.75069 +0.24287
+3.45986 0.3566716 0.3826680 6.7581e-04 +0.86433 +3.26662 +0.13095
+3.46221 0.3646838 0.3751077 1.0866e-04 +1.52906 +2.49180 +0.02086
+D_end from sep2_1 (the single trace has a (D_end - D)^(3/2) term: not used): 3.46269   slope -0.23998
+D_end from sep2_2 (the single trace has a (D_end - D)^(3/2) term: not used): 3.46266   slope -0.24234
+D_end from ts_1 (the single trace has a (D_end - D)^(3/2) term: not used): 3.46366   slope -348.94
+D_end from ts_2 (the single trace has a (D_end - D)^(3/2) term: not used): 3.46279   slope -444.89
+D_end from tu_1 (the single trace has a (D_end - D)^(3/2) term: not used): nan   slope nan
+D_end from tu_2 (the single trace has a (D_end - D)^(3/2) term: not used): 3.46257   slope -584.91
+D_end from sep2_1: 3.46269
+D_end from sep2_2: 3.46266
+D_end from tr_diff_1: 3.46264
+D_end from tr_diff_2: 3.46266
+D_end from tr_sum_1: 3.46239
+D_end from tr_sum_2: 3.46266
+D_end range of the 6 analytic estimates 3.46239 to 3.46269, median 3.46266 (a spread over the quantity and the degree, not an error bar)
+normal form at D_end 3.46266: a b 128.92, a / b 0.06059, a 2.7947, b 46.129, centre xc0 0.36995 slope 0.0988

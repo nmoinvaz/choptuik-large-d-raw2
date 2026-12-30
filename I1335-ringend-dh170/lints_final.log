@@ -1,0 +1,7 @@
+wrap_prose.py --since origin/main -> exit 0 : 0 of 399 files gained prose lines over 120 since origin/main
+proof_status_lint.py -> exit 0 : proof_status_lint: 0 lines listed, 56 results in the reference
+check_links.py -> exit 0 : 3365 links checked, 0 broken (40 in quoted proposal text, also resolved from the root); 0 split table rows
+make_doc_index.py write -> exit 0 : wrote notes/README.md (208 notes) and SOFTWARE.md's folder list
+make_doc_index.py check -> exit 0 : check: pass
+solver/proof/check_la_sites.py -> exit 0 : check_la_sites: 398 files (370 under solver/proof, 28 outside it), 3215 sites, 3215 exempt (132 in the 30 files of the c
+check_csv_makers.py -> exit 0 : 1033 tracked CSVs: 931 named by a script, 174 covered by the registry (73 by both), 153 registry rows

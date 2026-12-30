@@ -1,0 +1,6 @@
+ok   x'/x = 1 + c s / x
+ok   y' = alpha S (1 + x s^2 a_x/a - x alpha_x/alpha)
+ok   h' = alpha_tau S - alpha pi^2 a_tau/(a^3 S)
+ok   Schwarzschild: x alpha_x/alpha = 1 at r = 3M
+ok   flat space: x alpha_x/alpha = 0
+all checks pass
