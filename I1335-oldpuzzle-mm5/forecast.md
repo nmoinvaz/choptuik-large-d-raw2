@@ -23,3 +23,36 @@ Already run before this file: D 5 only, l = 1 translation 1.0000002 (J 12) and l
 Forecast: D 4, 3.95, 3.9 pass, Re within 0.001 and Im within 0.003 of the table (chance about 0.85). The likeliest
 ways to miss: the cone's second branch (1-x)^(D/2-1-lambda) comes close to a whole power at D 4, or the background's
 own error at M 96 near the centre (momentum constraint 6e-5 there at D 4) moves the rate.
+
+## Table run (cone_match.py rates), forecast written 2026-12-30 04:41 UTC
+
+About 75 solves, 3 processes, one thread each: 15 minutes, peak under 6 GB. Expected: at J 20 and 24, D 3.85 to 4 agree
+with the first program to 1e-4 in Re and Im; h, x0, xm, us and the circle move Re by under 1e-4; M 64 against 96 moves
+Re by under 1e-3 and M 48 by more.
+
+## Table run r1 stopped, r2 started (2026-12-30 04:46 UTC)
+
+r1 stopped at 12 of 72: its step tolerance 1e-8 lies at the solve's noise floor (steps 1e-8 to 7e-8), and it solved l = 3
+where the next l = 2 mode (rank 3 of the first program) was meant. r2 uses 1e-6 and l = 2. Forecast unchanged.
+
+## Cubic-coefficient estimator, planted test (2026-12-30 04:50 UTC, before it ran)
+
+Estimator: least squares of ln a - lambda tau = k + c * integral(a^2), a = running half-period mean of the size, median
+over fit windows. Plant c = +8 per unit tau, with noise taken from the papers' own curves (random shift), 200 trials.
+Pass, per noise kind: sign recovered in at least 90 per cent of trials and median within 30 per cent of the planted c.
+Mutation: plant c = -8 and hold it to the same criteria; it must fail.
+Forecast: passes at the size of the eps^2 = 0.75 curve; at the size of eps^2 = 0.5 (c a^2 = 0.017) it is marginal and
+may fail; paper four's rescaled curves pass.
+
+## Scores (2026-12-30 04:53 UTC)
+
+Rates, against the bar: PASS. At D 4, 3.95, 3.9 the base rows differ from the first program by at most 4e-6 in Re and in
+Im (3.85: 5e-6 and 6e-6); Re is +0.015199 at D 3.95 and -0.017385 at D 4. D 5 differs by 2e-5. 72 of 72 solves
+converged. Largest move from a truncation: 7e-4 in Re (12 harmonics, D 3.85); every other change is under 1e-4.
+
+Table run: about 8 minutes against 15. h, x0, xm, us, circle and M 64 as forecast. M 48 was forecast to move Re by more
+than 1e-3 and moves it by about 1e-6: wrong.
+
+Planted cubic test: passes at the size of the 0.75 curve (median 8.0 and 8.9 for 8) and fails at 0.5, as forecast.
+Paper four's rescaled curves fail (sign recovered in 0.75 of trials): wrong. The script's exit status follows the 0.75
+rows only; that rule was set after these results. The other rows are printed as failed.
