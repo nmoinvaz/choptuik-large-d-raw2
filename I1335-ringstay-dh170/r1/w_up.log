@@ -1,0 +1,11 @@
+[    0 s] D 3.483 M 96 kc 80 ks 80
+  Newton |F| 4.5e-4 1.3e-7 1.1e-10 3.9e-14 5.6e-17 5.9e-20 2.9e-23 2.7e-26 1.3e-28; Tol; 1 f64 Jacobians, 7 updates; 7393 unknowns, 339.5 s
+  theta_0 1.1e-3
+  prediction off by 7.1e-4; constraint 3.8e-23, top quarter of harmonics 2.5e-19, series ends: centre 1.5e-54, light cone 1.0e-54; constraint at x 0.5
+[  345 s] SOLVED D 3.483 Delta 3.41538320567064454724391842 next step 0.008
+[  345 s] D 3.49 M 96 kc 80 ks 80
+  Newton |F| 1.6e-5 1.7e-10 3.4e-15 5.8e-20 2.6e-24 1.1e-28; Tol; 1 f64 Jacobians, 4 updates; 7393 unknowns, 302.6 s
+  theta_0 3.6e-5
+  prediction off by 2.5e-5; constraint 3.1e-23, top quarter of harmonics 2.3e-19, series ends: centre 1.3e-55, light cone 8.9e-56; constraint at x 0.5
+[  653 s] SOLVED D 3.49 Delta 3.41852845883518676203212510 next step 0.008
+walk reached: 2 points, 0 steps refused
