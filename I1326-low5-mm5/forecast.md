@@ -48,3 +48,11 @@ With 1e-22 the error by the rows was 9.9e-7, the prior's width: Delta not determ
 Forecast: 20 to 30 min on 2 threads, error by the rows below 1e-8, Delta within 1e-8 of 9.818630875217.
 Walk at D 6 restarted with 1e-26 (same forecast, 60 min).
 Threads over the budget again: about 25 s at 20:47 UTC, 8 threads, because a kill by name matched more processes than its limit and ended none.
+
+## 128 points at D 6.25 with a last noise of 1e-30 (2026-12-30 21:08 UTC)
+At 1e-26 the equations without the constraint leave Delta to 3.2e-7, over the 3e-7 bar. Forecast: under 40 minutes on 2 threads,
+that error under 1e-7, Delta within 1e-8 of 9.818630875719.
+Score (21:28 UTC): failed. A restart at 1e-26 then 1e-30 left the solution (f64 factors), and 1e-30 alone ended 6.5e-7 away, over the 3e-7 bar. 1e-26 stays the last level.
+
+## Second setting at 96 points, D 7 to 6.25 (nodes kind, 2 threads)
+Forecast: 2 hours for the six, each within 1e-7 of the walk's Delta, rows under 3e-7.

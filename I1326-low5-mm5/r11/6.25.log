@@ -1,0 +1,29 @@
+  also: --full=1 --curve=1e-14 --accept=1e-7 --pass=1e-4 --tol=1e-4
+  start Delta 9.81863087571877412783807469
+  jacobian 0: strong 1e-14 3e-21 1e-27 6e-30; Delta 9.81863087571877403579915675; 92 s, the factors at 54 s
+  jacobian 1: factors 52.9 s, subspaces 20.5 s, the small matrix 373.3 s
+  jacobian 1: 254 weak of sigma 1.2e-21 up, next 1.8e-3, f64 factors; Delta 9.81863087571877403579915675; 539 s, the factors at 145 s
+    the lowest: 1.155e-21 2.741e-20 9.244e-20 2.126e-19 3.225e-19 4.838e-19 8.861e-19 1.888e-18 4.654e-18 7.891e-18 1.220e-17 1.655e-17 2.387e-17 3.641e-17 8.273e-17 4.902e-14
+    noise 1e-26: strong 3e-12 8e-13 5e-13; C 3.3e-11; weak step 3.1e-6, Delta 9.81863087571877457733979100 -7.7e-8 +- 1.5e-8; 541 s
+    noise 1e-26: strong 1e-12 4e-13 9e-14 2e-14 3e-15 5e-16 8e-17 1e-17 2e-18 4e-19 7e-20 1e-20; C 2.2e-9; weak step 9.3e-6, Delta 9.81863079861179925380109216 +1.0e-6 +- 1.5e-8; 548 s
+time: command terminated abnormally
+      604.88 real      1174.81 user         3.07 sys
+          1875361792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              150039  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              158905  involuntary context switches
+      15352173504264  instructions retired
+       4334065380303  cycles elapsed
+           909542960  peak memory footprint
+./rtc2.sh: line 10: 27747 Terminated: 15          /usr/bin/time -l /Users/nathan/Source/out-low5/rtl10 "$@"
+     27748 Done                    | tee /Users/nathan/Source/out-low5/progress_$$.log
