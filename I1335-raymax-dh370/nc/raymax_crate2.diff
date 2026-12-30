@@ -1,0 +1,73 @@
+diff -ru /home/nathan/Source/out-ringidea/nc/crate/src/cone.rs crate/src/cone.rs
+--- /home/nathan/Source/out-ringidea/nc/crate/src/cone.rs	2026-12-29 20:30:32.430235557 -0800
++++ crate/src/cone.rs	2026-12-30 08:30:48.734043189 -0800
+@@ -127,6 +127,7 @@
+             let l = &a.lag[k * GL + q];
+             (0..ST).map(|j| l[j] * f[s + j]).sum()
+         };
++        let keep = if std::env::var_os("NC_DROP_DELTA").is_some() { 0.0 } else { 1.0 };
+         a.delta[0] = 0.0;
+         for k in 0..ni {
+             let mut acc = 0.0;
+@@ -134,7 +135,7 @@
+                 let f = interp(&a.phir, a, k, q);
+                 acc += a.weight[k * GL + q] * a.abscissa[k * GL + q] * f * f;
+             }
+-            a.delta[k + 1] = a.delta[k] - 2.0 * acc;
++            a.delta[k + 1] = a.delta[k] - 2.0 * keep * acc;
+         }
+         for i in 0..m {
+             a.work[i] = (-a.delta[i]).exp();
+diff -ru /home/nathan/Source/out-ringidea/nc/crate/src/rays.rs crate/src/rays.rs
+--- /home/nathan/Source/out-ringidea/nc/crate/src/rays.rs	2026-12-29 20:32:27.990190065 -0800
++++ crate/src/rays.rs	2026-12-30 10:20:29.392345229 -0800
+@@ -51,6 +51,8 @@
+     pub done: bool,
+     pub edge: bool,
+     pub steps: usize,
++    pub r0: f64,
++    pub psi: f64,
+ }
+ 
+ struct Pair<'a> {
+@@ -146,7 +148,7 @@
+ 
+ /// a ray at angle psi from the outward direction at radius r on a slice with the local g
+ pub fn spawn(r: f64, psi: f64, g: f64, u: f64, rexit: f64, group: usize) -> Ray {
+-    Ray { u, r, p: -(1.0 - psi.cos()) / g.sqrt(), ang: 0.0, l: r * psi.sin(), rexit, group, done: false, edge: false, steps: 0 }
++    Ray { u, r, p: -(1.0 - psi.cos()) / g.sqrt(), ang: 0.0, l: r * psi.sin(), rexit, group, done: false, edge: false, steps: 0, r0: r, psi }
+ }
+ 
+ /// 1 - g and the held-still ring indicator M = r a'/a of the static extension of the slice:
+diff -ru /home/nathan/Source/out-ringidea/nc/crate/src/run.rs crate/src/run.rs
+--- /home/nathan/Source/out-ringidea/nc/crate/src/run.rs	2026-12-29 20:31:35.926134476 -0800
++++ crate/src/run.rs	2026-12-30 10:20:29.392800080 -0800
+@@ -305,8 +305,8 @@
+         }
+     }
+     let mut hist = [0usize; 6];
+-    let mut groups = String::from("group,u0,s0,max_angle,r0_over_s,alive,count_gt_2pi\n");
+-    let mut gmax = vec![(0.0f64, 0.0f64, 0usize, 0usize); gstat.len()];
++    let mut groups = String::from("group,u0,s0,max_angle,r0_over_s,alive,count_gt_2pi,start_over_s,psi_over_pi\n");
++    let mut gmax = vec![(0.0f64, 0.0f64, 0usize, 0usize, 0.0f64, 0.0f64); gstat.len()];
+     for ry in &rays {
+         for (k, th) in [1.0f64, 2.0, 3.0, 4.0, 6.0, 8.0].iter().enumerate() {
+             if ry.ang >= th * std::f64::consts::PI {
+@@ -317,6 +317,8 @@
+         if ry.ang > e.0 {
+             e.0 = ry.ang;
+             e.1 = ry.r;
++            e.4 = ry.r0;
++            e.5 = ry.psi;
+         }
+         if !ry.done {
+             e.2 += 1;
+@@ -326,7 +328,7 @@
+         }
+     }
+     for (i, (u0, s0)) in gstat.iter().enumerate() {
+-        writeln!(groups, "{},{:.10e},{:.10e},{:.10e},{:.6e},{},{}", i, u0, s0, gmax[i].0, gmax[i].1 / s0, gmax[i].2, gmax[i].3).unwrap();
++        writeln!(groups, "{},{:.10e},{:.10e},{:.10e},{:.6e},{},{},{:.6e},{:.6e}", i, u0, s0, gmax[i].0, gmax[i].1 / s0, gmax[i].2, gmax[i].3, gmax[i].4 / s0, gmax[i].5 / std::f64::consts::PI).unwrap();
+     }
+     Out { ring: (mring, uring, rring, u1), groups, hist, rows, zeros, verdict, mbh, u: st.u, steps, regrids, dumps }
+ }

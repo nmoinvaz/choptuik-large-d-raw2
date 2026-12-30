@@ -56,3 +56,25 @@ which `--naim=121` reproduces). The ray integrator is the same in all of them, s
 The 12-half-echo ray at D 3.4 and 3.425 is still inside the cone at the end: those two numbers are lower bounds that grow with the
 follow time, and the random starts are already above them.
 Not yet: the start set of the collapse program (0.1 to 3 feature scales, see step 3).
+
+## Step 1 addition (2026-12-30 18:45 UTC)
+
+At D 3.425 with 48 half echoes the cone-start ray is still inside at the end: turning >= 87.60 pi (r3, not converged). The lower
+bound grows without a limit that this follow time shows, as the rings predict.
+
+## Step 2/3 forecast (written 18:45 UTC, after the first N 160 runs of D 3.5 to 3.8 were read; the later cases are not yet read)
+
+What the first runs showed (shell 3.5/3.6/3.8, gauss 3.5/3.6/3.8 at N 160, `s2/logs`): the largest turning of any ray rises with
+closeness, then stays flat from about 10^-5 on. Per spawn group, the flat part comes from the early groups (the first swing),
+and the late groups climb with depth to about 3 to 3.6 pi at D 3.5, then fall to about 1 pi where the grid no longer resolves.
+Matched start set in solution 1 (`turns_collapse.py matched`, D 3.5): a spike in phase, 5.18 pi at one of 98 phases, about 2.07 pi
+elsewhere. The collapse takes 14 groups per echo at 0.25 in tau, so it hits the spike or not by chance.
+
+Forecast, scored later:
+- Collapse levels (coarse sampling: 12 radii x 120 directions, 0.25 per group) stay below step 1's number at every D: 35 to 60 %
+  of it at D 3.5, closer at D 3.8 (60 to 80 %). They do not agree within 5 %.
+- Finer sampling (960 directions, 0.05 per group) lifts the late-group maximum at D 3.5 to 4.5 to 6 pi.
+- The number of echoes shown at D 3.5 within double precision is 3 (4.6 decades each) and at D 3.8 four; the climb is flat after
+  the first swing's value is passed at about 3 echoes. D 3.475 lies beyond double precision: forecast only.
+- p_ring / p*: gauss bump has a ring in the initial data above p about 1.15, so 1 - p_ring/p* is 5 to 20 % at D 3.5 to 3.8;
+  shell below 1 %.

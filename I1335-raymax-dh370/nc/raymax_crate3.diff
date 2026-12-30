@@ -1,0 +1,149 @@
+diff -ru /home/nathan/Source/out-ringidea/nc/crate/src/cone.rs crate3/src/cone.rs
+--- /home/nathan/Source/out-ringidea/nc/crate/src/cone.rs	2026-12-29 20:30:32.430235557 -0800
++++ crate3/src/cone.rs	2026-12-30 10:24:43.792112080 -0800
+@@ -127,6 +127,7 @@
+             let l = &a.lag[k * GL + q];
+             (0..ST).map(|j| l[j] * f[s + j]).sum()
+         };
++        let keep = if std::env::var_os("NC_DROP_DELTA").is_some() { 0.0 } else { 1.0 };
+         a.delta[0] = 0.0;
+         for k in 0..ni {
+             let mut acc = 0.0;
+@@ -134,7 +135,7 @@
+                 let f = interp(&a.phir, a, k, q);
+                 acc += a.weight[k * GL + q] * a.abscissa[k * GL + q] * f * f;
+             }
+-            a.delta[k + 1] = a.delta[k] - 2.0 * acc;
++            a.delta[k + 1] = a.delta[k] - 2.0 * keep * acc;
+         }
+         for i in 0..m {
+             a.work[i] = (-a.delta[i]).exp();
+diff -ru /home/nathan/Source/out-ringidea/nc/crate/src/main.rs crate3/src/main.rs
+--- /home/nathan/Source/out-ringidea/nc/crate/src/main.rs	2026-12-29 20:31:35.926582783 -0800
++++ crate3/src/main.rs	2026-12-30 10:24:43.813773876 -0800
+@@ -112,6 +112,9 @@
+     println!("mring {:.15e} u {:.15e} r {:.15e} u1 {:.15e}", out.ring.0, out.ring.1, out.ring.2, out.ring.3);
+     if p.nr > 0 {
+         fs::write(format!("{}.rays", args[1]), &out.groups).expect("write rays");
++        if out.track.len() > 20 {
++            fs::write(format!("{}.track", args[1]), &out.track).expect("write track");
++        }
+         println!("hist {}", out.hist.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" "));
+     }
+ }
+diff -ru /home/nathan/Source/out-ringidea/nc/crate/src/rays.rs crate3/src/rays.rs
+--- /home/nathan/Source/out-ringidea/nc/crate/src/rays.rs	2026-12-29 20:32:27.990190065 -0800
++++ crate3/src/rays.rs	2026-12-30 10:24:43.812758352 -0800
+@@ -51,6 +51,10 @@
+     pub done: bool,
+     pub edge: bool,
+     pub steps: usize,
++    pub r0: f64,
++    pub psi: f64,
++    pub trk: Option<(usize, usize, usize)>,
++    pub hist: Vec<[f64; 3]>,
+ }
+ 
+ struct Pair<'a> {
+@@ -116,6 +120,15 @@
+                 ny[0] = b.u;
+             }
+             ray.steps += 1;
++            if ray.trk.is_some() {
++                let keep = match ray.hist.last() {
++                    None => true,
++                    Some(h) => (ny[3] - h[2]).abs() >= 0.01 || (ny[1].ln() - h[1].ln()).abs() >= 0.01,
++                };
++                if keep {
++                    ray.hist.push([ny[0], ny[1], ny[3]]);
++                }
++            }
+             let going_out = ny[1] > y[1];
+             if ny[1] >= ray.rexit && going_out {
+                 let f = ((ray.rexit - y[1]) / (ny[1] - y[1])).clamp(0.0, 1.0);
+@@ -146,7 +159,7 @@
+ 
+ /// a ray at angle psi from the outward direction at radius r on a slice with the local g
+ pub fn spawn(r: f64, psi: f64, g: f64, u: f64, rexit: f64, group: usize) -> Ray {
+-    Ray { u, r, p: -(1.0 - psi.cos()) / g.sqrt(), ang: 0.0, l: r * psi.sin(), rexit, group, done: false, edge: false, steps: 0 }
++    Ray { u, r, p: -(1.0 - psi.cos()) / g.sqrt(), ang: 0.0, l: r * psi.sin(), rexit, group, done: false, edge: false, steps: 0, r0: r, psi, trk: None, hist: Vec::new() }
+ }
+ 
+ /// 1 - g and the held-still ring indicator M = r a'/a of the static extension of the slice:
+diff -ru /home/nathan/Source/out-ringidea/nc/crate/src/run.rs crate3/src/run.rs
+--- /home/nathan/Source/out-ringidea/nc/crate/src/run.rs	2026-12-29 20:31:35.926134476 -0800
++++ crate3/src/run.rs	2026-12-30 10:24:43.813299860 -0800
+@@ -50,6 +50,7 @@
+     pub steps: usize,
+     pub regrids: usize,
+     pub dumps: Vec<(f64, String)>,
++    pub track: String,
+ }
+ 
+ fn cubic(t: &[f64; 4], f: &[f64; 4], x: f64) -> f64 {
+@@ -104,6 +105,14 @@
+ 
+ /// data: nodes r (r[0] = 0, increasing) and the field there
+ pub fn run(p: &Params, r0: Vec<f64>, phi0: Vec<f64>) -> Out {
++    let track: Vec<(usize, usize, usize)> = std::env::var("NC_TRACK")
++        .unwrap_or_default()
++        .split(',')
++        .filter_map(|t| {
++            let v: Vec<usize> = t.split(':').filter_map(|x| x.parse().ok()).collect();
++            if v.len() == 3 { Some((v[0], v[1], v[2])) } else { None }
++        })
++        .collect();
+     let sch = Scheme::new(p.n, p.eps, p.dp);
+     let mut st = State { u: 0.0, r: r0, phi: phi0 };
+     let mut wk = Work::default();
+@@ -222,7 +231,11 @@
+                     let (g0, _, _) = cur.at(r0);
+                     for k in 0..p.npsi {
+                         let psi = std::f64::consts::PI * (k as f64 + 0.5) / p.npsi as f64;
+-                        rays.push(spawn(r0, psi, g0, u, p.kexit * s, gi));
++                        let mut ry = spawn(r0, psi, g0, u, p.kexit * s, gi);
++                        if track.contains(&(gi, j, k)) {
++                            ry.trk = Some((gi, j, k));
++                        }
++                        rays.push(ry);
+                     }
+                 }
+             }
+@@ -305,8 +318,8 @@
+         }
+     }
+     let mut hist = [0usize; 6];
+-    let mut groups = String::from("group,u0,s0,max_angle,r0_over_s,alive,count_gt_2pi\n");
+-    let mut gmax = vec![(0.0f64, 0.0f64, 0usize, 0usize); gstat.len()];
++    let mut groups = String::from("group,u0,s0,max_angle,r0_over_s,alive,count_gt_2pi,start_over_s,psi_over_pi\n");
++    let mut gmax = vec![(0.0f64, 0.0f64, 0usize, 0usize, 0.0f64, 0.0f64); gstat.len()];
+     for ry in &rays {
+         for (k, th) in [1.0f64, 2.0, 3.0, 4.0, 6.0, 8.0].iter().enumerate() {
+             if ry.ang >= th * std::f64::consts::PI {
+@@ -317,6 +330,8 @@
+         if ry.ang > e.0 {
+             e.0 = ry.ang;
+             e.1 = ry.r;
++            e.4 = ry.r0;
++            e.5 = ry.psi;
+         }
+         if !ry.done {
+             e.2 += 1;
+@@ -326,7 +341,15 @@
+         }
+     }
+     for (i, (u0, s0)) in gstat.iter().enumerate() {
+-        writeln!(groups, "{},{:.10e},{:.10e},{:.10e},{:.6e},{},{}", i, u0, s0, gmax[i].0, gmax[i].1 / s0, gmax[i].2, gmax[i].3).unwrap();
++        writeln!(groups, "{},{:.10e},{:.10e},{:.10e},{:.6e},{},{},{:.6e},{:.6e}", i, u0, s0, gmax[i].0, gmax[i].1 / s0, gmax[i].2, gmax[i].3, gmax[i].4 / s0, gmax[i].5 / std::f64::consts::PI).unwrap();
+     }
+-    Out { ring: (mring, uring, rring, u1), groups, hist, rows, zeros, verdict, mbh, u: st.u, steps, regrids, dumps }
++    let mut tr = String::from("group,j,k,u,r,ang\n");
++    for ry in &rays {
++        if let Some((g, j, k)) = ry.trk {
++            for h in &ry.hist {
++                writeln!(tr, "{},{},{},{:.12e},{:.12e},{:.10e}", g, j, k, h[0], h[1], h[2]).unwrap();
++            }
++        }
++    }
++    Out { ring: (mring, uring, rring, u1), groups, hist, rows, zeros, verdict, mbh, u: st.u, steps, regrids, dumps, track: tr }
+ }

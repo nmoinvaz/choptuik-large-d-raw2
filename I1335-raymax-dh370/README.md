@@ -8,3 +8,7 @@ Code and note: `solver/newmath/turns_collapse.py`, `notes/LIGHT_TURNS_COLLAPSE.m
 code repository.
 
 Folders: `bg/` samples of the stored states (npz), `r1/`... one folder per round of runs, logs next to their outputs.
+
+Step 2 (2026-12-30): `s2/` the collapse cases (logs, .rays files, done.txt), `c1/` the dropped-term control, `d1/` a dense-sampling run
+(960 directions, 0.05 per group), `m1/` `m2/` the start set of the collapse program counted inside solution 1, `nc/` the diffs of the
+null-cone crate (`raymax_crate2.diff` start columns, `raymax_crate3.diff` start columns and ray tracking) and the sha256 of the binaries.
