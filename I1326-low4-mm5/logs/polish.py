@@ -9,7 +9,7 @@ out = "/Users/nathan/Source/out-low4/s4walk"
 M = int(M)
 d = f"{out}/{name}"
 os.makedirs(d, exist_ok=True)
-kw = dict(out=out, exe="/Users/nathan/Source/out-low4/rtf.sh", threads=int(threads), iter="10", noise="1e-12,1e-19", tol="1e-8")
+kw = dict(out=out, exe="/Users/nathan/Source/out-low4/rtf.sh", threads=int(threads), iter=os.environ.get("ITER", "10"), noise=os.environ.get("NOISE", "1e-12,1e-19"), tol="1e-8")
 if kind == "nodes": kw.update(kc=str(max(140, 5 * M // 2)), ks="280", tau_c="1e-8")
 start = f"{d}/start_{D}.rts"
 regrid(kw, src, start, M, nodes)

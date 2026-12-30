@@ -1,3 +1,31 @@
 /Users/nathan/Source/out-low4/rtf.sh newton /Users/nathan/Source/out-low4/s4walk/fine128b/start_4.5.rts /Users/nathan/Source/out-low4/s4walk/fine128b/4.5.rts.new --kc=256 --ks=240 --weak=288 --fast=1 --iter=10 --noise=1e-12,1e-19 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
   and --full=1: the last noise stage always factors J exactly
   start Delta 12.88941293846053570709119900
+  jacobian 0: strong 8e-8 4e-14 9e-20 2e-25 7e-30; Delta 12.88941293906170251233328213; 41 s, the factors at 22 s
+  jacobian 1: factors 23.3 s, subspaces 11.6 s, the small matrix 97.0 s
+  jacobian 1: 254 weak of sigma 1.5e-14 up, next 5.4e-3, f64 factors; Delta 12.88941293906170251233328213; 173 s, the factors at 64 s
+    the lowest: 1.513e-14 2.190e-12 3.249e-12 4.433e-12 6.126e-12 8.221e-12 1.180e-11 1.860e-11 4.612e-11 1.281e-10 2.384e-10 3.180e-10 4.052e-10 5.016e-10 6.745e-10 1.284e-9
+    noise 1e-12: strong 1e-8 6e-14 2e-21 2e-26 2e-29; C 2.9e-9; weak step 2.9e-8, Delta 12.88941293846053389617581393 -2.1e-11 +- 9.5e-7; 176 s
+  jacobian 2: 254 weak of sigma 8.4e-16 up, next 5.4e-3, exact factors; Delta 12.88941293844002678760339699; 549 s, the factors at 424 s
+    the lowest: 8.408e-16 2.203e-12 3.254e-12 4.609e-12 6.164e-12 8.220e-12 1.180e-11 2.010e-11 4.984e-11 1.318e-10 2.305e-10 3.054e-10 3.867e-10 4.856e-10 6.335e-10 1.171e-9
+    noise 1e-19: strong 2e-16 2e-29; C 1.4e-12; weak step 4.5e-7, Delta 12.88941293844002679791216692 -5.9e-10 +- 2.1e-10; 550 s
+    noise 1e-19: strong 1e-15 3e-24 5e-29; C 2.8e-11; weak step 2.6e-11, Delta 12.88941293784781217736236637 +1.3e-12 +- 2.1e-10; 552 s
+SOLVED (Delta's error by the rows 2.1e-10; the equations alone +1.3e-12 +- 2.7e-8, the constraint alone +6.1e-10 +- 9.7e-7) D 4.5 Delta 12.88941293784915429233213608 M 128; constraint 2.8e-11, top quarter of harmonics 4.9e-10, series ends: centre 6.2e-78, light cone 2.4e-80; constraint at x 0.048
+      554.69 real      2018.49 user         3.78 sys
+          4293705728  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              292910  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              314291  involuntary context switches
+      26115182249021  instructions retired
+       7514632219883  cycles elapsed
+          2632142664  peak memory footprint

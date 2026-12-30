@@ -90,3 +90,16 @@ M 96 solves of D 6, 5.39, 5.28, 5.18, 5.08, 5: 15 to 30 min each on 2 threads wi
 - Scored 21:41: D 4.6 on 96 12.5175965963 and other nodes 12.5175965927, both within 4e-9 (yes). 
 - D 4.5 polished on 96 (written 21:41): 12.88945 +- 3e-5 with rows below 3e-7 after one or two solves, 10 to 20 min each.
 - 22:04: stopped the chain and its D 4.5 solve on 128 from the unpolished state (wandering in the exact stage). D 4.5 on 128 from the once-polished 96 state, 4 threads: converges in 10 to 30 min, Delta 12.88941 +- 1e-5, rows below 3e-7.
+- Scored 22:14: D 4.5 on 128 took 9 min, Delta 12.889412938 (forecast 12.88941 +- 1e-5: inside), rows 2.7e-8.
+- 22:14, chain2 (walk with exact factors on 96, then 128): each of D 4.4, 4.3, 4.25 takes 30 to 45 min; Delta at 4.4 = 13.28 +- 0.03, at 4.25 = 13.90 +- 0.1. D 4.5 on other nodes within 1e-6 of 12.889412938 in 10 min.
+- 22:28: chain2's D 4.4 solve with noise 1e-12,1e-19 was refused after 627 s (first stage held to a step of 1e-6 and stalled at 3e-5). I stopped the halved step it began. chain3 adds a 1e-16 stage and starts 4.4 from the refused state: 4.4 on 96 in 15 to 25 min, Delta 13.278 +- 0.01; on 128 in 10 more min, agreeing within 1e-6.
+- Scored 22:44: D 4.4 on 96 solved at 13.2771266 (forecast 13.278 +- 0.01: inside) but with rows 2.9e-4, so it does not count; 16 min. 
+- 22:44: 128 from it with the 1e-16 stage added, 5 threads: rows below 3e-7 is uncertain; if not, a second solve. 10 to 25 min.
+- Scored 22:54: D 4.4 on 128 13.277126554, rows 4.6e-8, 9 min (yes, no second solve needed).
+- 22:54, chain4 (4.3, 4.2, 4.1, 4): 25 to 35 min a point, D 4 reached by 01:10 if none is refused. Delta: 4.3 13.69 +- 0.02, 4.2 14.12 +- 0.05, 4 15.0 +- 0.2. D 4.4 on other nodes within 1e-6, 20 min.
+
+## 2026-12-30 23:33 UTC: other nodes at D 4.2
+
+Forecast: about 25 minutes, one thread, value within 1e-6 of the 128 one.
+
+Scored 23:33: D 4.4 on other nodes 13.277126555348, 1.1e-9 from the 128 value (yes), 25 min (forecast 20). D 4.3 13.681786 (forecast 13.69 +- 0.02: inside). D 4.2 on 96 14.104606 (forecast 14.12 +- 0.05: inside).

@@ -1,0 +1,29 @@
+/Users/nathan/Source/out-low4/rtf.sh newton /Users/nathan/Source/out-low4/s4walk/M96/pre_4.449438.rts /Users/nathan/Source/out-low4/s4walk/M96/4.449438.rts.new --kc=192 --ks=240 --weak=224 --fast=1 --iter=10 --noise=1e-12,1e-19 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  and --full=1: the last noise stage always factors J exactly
+  start Delta 13.08337951832745173900217417
+  jacobian 0: strong 4e-4 4e-8 2e-11 2e-14 2e-17 3e-20 2e-23 4e-26 4e-29; Delta 13.08339097428275281641644817; 25 s, the factors at 13 s
+  jacobian 1: factors 12.2 s, subspaces 6.5 s, the small matrix 45.6 s
+  jacobian 1: 189 weak of sigma 3.8e-13 up, next 1.5e-3, f64 factors; Delta 13.08339097428275281641644817; 90 s, the factors at 37 s
+    the lowest: 3.755e-13 8.200e-12 1.825e-11 2.912e-11 4.733e-11 7.441e-11 1.496e-10 2.406e-10 3.847e-10 5.919e-10 8.575e-10 1.110e-9 1.365e-9 1.881e-9 3.101e-9 2.299e-8
+    noise 1e-12: strong 4e-5 3e-6 3e-6; C 6.8e-5; weak step 1.9e-4, Delta 13.08338546139864615661985271 -2.1e-5 +- 1.1e-6; 90 s
+    noise 1e-12: strong 2e-7 2e-7; C 3.2e-8; weak step 5.0e-5, Delta 13.08336494202174842503091462 +8.8e-6 +- 1.1e-6; 91 s
+    noise 1e-12: strong 2e-7 1e-7; C 2.8e-8; weak step 2.4e-5, Delta 13.08337369770168765260972232 +4.3e-6 +- 1.1e-6; 91 s
+time: command terminated abnormally
+      180.27 real       519.65 user         1.13 sys
+          1200521216  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               84456  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               76197  involuntary context switches
+       6907856719590  instructions retired
+       1922097157658  cycles elapsed
+           699090264  peak memory footprint
