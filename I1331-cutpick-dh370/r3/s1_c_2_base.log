@@ -1,0 +1,18 @@
+  round: width 4.00e-07 [13:34:52 UTC]
+  round: width 8.00e-08 [13:42:32 UTC]
+  round: width 1.60e-08 [13:49:26 UTC]
+  round: width 3.20e-09 [13:58:28 UTC]
+  round: width 6.40e-10 [14:07:06 UTC]
+  round: width 1.28e-10 [14:15:10 UTC]
+  round: width 2.56e-11 [14:23:39 UTC]
+  round: width 5.12e-12 [14:32:17 UTC]
+  round: width 1.02e-12 [14:40:49 UTC]
+  round: width 2.05e-13 [14:48:50 UTC]
+  round: width 4.10e-14 [14:57:10 UTC]
+  round: width 8.19e-15 [15:05:41 UTC]
+  round: width 1.64e-15 [15:13:53 UTC]
+  round: width 3.28e-16 [15:22:24 UTC]
+  round: width 6.55e-17 [15:30:23 UTC]
+fix J 80 c 0.25 d 0.05 floor 1: p -1.010210144255999999999999999999999999999999999999999999961e-09 width 6.6e-17 [8149 s]
+  lo fade, 8 peaks, b - w(1) >= 0.000 | echo 2.3892 2.3892 2.3892 2.3891 2.3888 2.3852 2.6789 | peaks 0.05451 0.05450 0.05450 0.05431 0.05221 0.04648 0.04237 0.01235
+  hi steps, 7 peaks, b - w(1) >= 0.000 | echo 2.3892 2.3892 2.3892 2.3891 2.3888 2.3852 | peaks 0.05451 0.05450 0.05450 0.05431 0.05221 0.04648 0.04237
