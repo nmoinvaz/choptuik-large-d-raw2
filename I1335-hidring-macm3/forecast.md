@@ -89,3 +89,9 @@ Times were not recorded per item, so only results are scored unless a time is gi
 | lower pairs: D and turns of the three | D met for all; turns of solution 3 third missed (3.298 against 3.40) |
 | small-x pair forecast time of 20 min | missed: longer |
 | solution 1 net to x = 0.005: only the two rays | met |
+
+## Singular point at three D (2026-12-30 04:44 UTC, before the run)
+Seen on the existing 192-harmonic, 160-node samples: at tau = 0.4 T the point nearest the real axis is at 0.0635-0.0246i,
+0.0660-0.0264i, 0.0711-0.0301i for D 3.475, 3.5, 3.55.
+Forecast: at D 3.475 and 3.5 it keeps its place to 5e-4 with 256 harmonics, 240 nodes and the narrower window. 15 min.
+Score: met. At tau = 0.4 T it moves by at most 1e-4 between samplings. At 0.48 T it moves by up to 1.6e-3 (D 3.55).
