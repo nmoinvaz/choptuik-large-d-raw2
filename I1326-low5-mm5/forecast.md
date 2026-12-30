@@ -29,3 +29,12 @@
 
 ## Walk with step goals of 1e-6 (written 2026-12-30 18:42 UTC)
 - D 6.5 solves in under 20 min, Delta's rows error below 3e-7; then 6.9, 6.35, 6.15, 6 at 10 to 25 min each.
+
+## Threads over the budget of 5 (noted 19:34 UTC)
+- About 18:03 to 18:12 and 18:44 to 19:33 UTC: 8 threads (two walks of 3 and a 64-point or 6.25 solve of 2). The older walk had not been ended. Ended with its solve; before any new run, list the running solves.
+
+## Walk to D 6 with a last noise level of 1e-22 (written 2026-12-30 19:41 UTC)
+- D 6 from six states (7 to 6.25) solves or is refused within 30 min; solving, its rows error is below 3e-7 and it agrees with 64 points to 1e-6.
+
+## 2026-12-30 20:23 128 points at D 6.25 (second number of harmonics)
+Start the 96-point state, goals 1e-4, noise to 1e-22. Forecast: under 25 min, peak under 6 GB, Delta within 1e-7 of 9.818630875217, rows below 3e-7.

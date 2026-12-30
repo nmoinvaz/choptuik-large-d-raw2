@@ -1,0 +1,20 @@
+/Users/nathan/Source/out-low5/rtc.sh regrid /Users/nathan/Source/out-low5/walk/M96/6.25.rts /Users/nathan/Source/out-low5/walk/coarse64/start_6.25.rts --M=64 --nodes=0.07,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9
+  M 64, nodes [0.07, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+        0.29 real         0.44 user         0.00 sys
+            36438016  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2433  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  71  involuntary context switches
+          6688310294  instructions retired
+          1760833181  cycles elapsed
+            34292240  peak memory footprint
