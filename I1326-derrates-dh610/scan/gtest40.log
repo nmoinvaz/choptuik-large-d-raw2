@@ -1,0 +1,10 @@
+  D 100 to 1e+09:  31 points, largest miss 1.3e-20, largest spread 9.3e-44
+  D 20 to 100:  59 points, largest miss 1.5e-13, largest spread 1.8e-20
+  D 10 to 20:  10 points, largest miss 3.9e-14, largest spread 8.6e-13
+  D 6 to 10:  16 points, largest miss 2.0e-09, largest spread 2.7e-08
+  D 5 to 6:   4 points, largest miss 6.8e-08, largest spread 7.7e-07
+  D 4 to 5:   4 points, largest miss 5.3e-06, largest spread 5.0e-05
+  D 3.5 to 4:   3 points, largest miss 9.7e-05, largest spread 8.5e-04
+  D 3.3 to 3.5:   6 points, largest miss 4.3e-04, largest spread 3.7e-03
+  D 3 to 3.3:  46 points, largest miss 1.5e-02, largest spread 2.8e-01
+PASS: every stored point at D >= 10 is within 1e-9

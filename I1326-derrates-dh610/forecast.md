@@ -29,3 +29,8 @@ the meetings of solutions 2-10 in notes/DOTS_MOVE.md (D 19.235, 25.707, 32.276, 
 solution-8 value lies near 60.1, not quoted). The meeting strength k/(D - 2) approaches 0.1378 from below. Both give
 D = 81.8 for solution 11, with a range of 81.3 to 82.4 (the range of the step 7.2 to 7.7 and of the strength 0.1376 to 0.1380).
 The derived chain of solutions 2-9 will be scored against this only as a trend; solution 11 itself is not derived.
+
+## Score of the first solution 6 and 7 meetings (2026-12-30 14:25 UTC, before the M 31 rerun)
+Written before the second truncation of solution 6 (M 31, J 110) is read. Expectation: the series of solutions 6 and 7 lose digits
+earlier than those of solutions 2-4 (the ratios of successive coefficients are steady to order about 20 for 6, 15 for 7, not to 50),
+and the second truncation of solution 6 agrees with M 21 to 1e-8 or better up to order 20, and no further than order 35.

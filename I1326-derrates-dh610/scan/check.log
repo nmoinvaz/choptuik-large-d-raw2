@@ -1,0 +1,38 @@
+M 17 J 60 a 0.07438 G 28 unknowns 2196, matrix and factors 0.5 s
+A_0 built, n 2196  [1 s]
+rate near (2+0j): lam_0 2.0000000000+0.0000000000j, float64 residual 3.9e-13  [3 s]
+rate near (1+0j): lam_0 1.0000000000+0.0000000000j, float64 residual 4.0e-13  [4 s]
+rate near 0j: lam_0 -0.0000000000-0.0000000000j, float64 residual 3.6e-13  [6 s]
+   full residual 2.5e-58
+rate 0 order   0: lam_j +2.000000000000e+00+1.252647123292e-60j  passes 4, last step 4.1e-55 of 6.6e-15  [6 s]
+   full residual 2.3e-58
+rate 1 order   0: lam_j +1.000000000000e+00+9.228846124317e-60j  passes 4, last step 1.6e-56 of 3.7e-15  [7 s]
+   full residual 2.0e-58
+rate 2 order   0: lam_j -1.527116041315e-21+1.434799889376e-60j  passes 4, last step 1.9e-55 of 3.7e-15  [7 s]
+order   0: w_j +3.822135904959e+00  ratio +0.0000  passes 8, last step 1.3e-50 of 1.7e-01  [7 s]
+   full residual 1.2e-55
+rate 0 order   1: lam_j +3.032452167564e+00-7.892908205723e-58j  passes 5, last step 1.9e-52 of 4.1e+02  [9 s]
+   full residual 1.1e-55
+rate 1 order   1: lam_j +4.662919052311e-20+4.122346111078e-57j  passes 5, last step 7.2e-54 of 4.0e+02  [9 s]
+   full residual 9.6e-56
+rate 2 order   1: lam_j -3.529955345983e-19-5.995241109958e-57j  passes 5, last step 1.3e-52 of 3.8e+02  [10 s]
+order   1: w_j -2.412306260192e+01  ratio -6.3114  passes 9, last step 1.4e-49 of 3.2e+02  [10 s]
+   full residual 4.1e-53
+rate 0 order   2: lam_j -3.438129952889e+01+6.111900095439e-56j  passes 5, last step 3.6e-50 of 8.6e+04  [12 s]
+   full residual 3.4e-53
+rate 1 order   2: lam_j +1.058393805230e-18-4.941593484229e-55j  passes 5, last step 1.7e-51 of 8.3e+04  [12 s]
+   full residual 2.2e-53
+rate 2 order   2: lam_j -1.510484740480e-17+1.652167674526e-55j  passes 5, last step 1.4e-50 of 7.5e+04  [13 s]
+order   2: w_j +2.665703078354e+02  ratio -11.0504  passes 9, last step 3.2e-48 of 3.1e+04  [13 s]
+rate 0 order   3: lam_j +5.258292321799e+02-3.140760153447e-53j  passes 5, last step 3.3e-48 of 1.2e+07  [15 s]
+rate 1 order   3: lam_j -6.597373528647e-18-3.451689874749e-53j  passes 5, last step 1.2e-49 of 1.1e+07  [16 s]
+rate 2 order   3: lam_j +1.472578238197e-16+1.115622745771e-52j  passes 5, last step 1.0e-48 of 9.9e+06  [16 s]
+order   3: w_j -3.332079531118e+03  ratio -12.4998  passes 9, last step 5.9e-48 of 2.1e+06  [16 s]
+rate 0 order   4: lam_j -8.166727909913e+03+2.242223869915e-52j  passes 5, last step 2.7e-46 of 1.3e+09  [18 s]
+rate 1 order   4: lam_j +6.695352534198e-15+2.426862539936e-51j  passes 5, last step 9.2e-48 of 1.2e+09  [19 s]
+rate 2 order   4: lam_j -8.983408044716e-14+4.173746999812e-51j  passes 5, last step 4.9e-47 of 9.9e+08  [20 s]
+order   4: w_j +4.501940441471e+04  ratio -13.5109  passes 9, last step 3.4e-46 of 1.0e+08  [20 s]
+  lam = 1: largest |lam_j| / |front lam_j|, j = 1..4: 8.2e-19 ok
+  lam = 0: largest |lam_j| / |front lam_j|, j = 1..4: 1.1e-17 ok
+  front a1 3.0324522 against dot_slope.csv 3.032452: miss 1.7e-07 ok
+PASS
