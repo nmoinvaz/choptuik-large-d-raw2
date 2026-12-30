@@ -12,13 +12,12 @@ The tables are `solver/newmath/ring_map_*.csv` there, and the note is `notes/RIN
 - `rt/`: samples of those states, made by `light_rays_higher.py sample` and `ring_map.py window`.
 - the other folders and `*.log`: logs, run scripts and output tables, by run.
 - `forecast.md`: forecasts written before the runs, with their scores at the end.
-- `in/`: three short scripts of the first unchecked calculation of the complex ring. They were not run here.
 - `omitted_samples.txt`: size and path of the sample caches left out (about 1.4 GB). `ring_map.py sample`, `window` and
   `interp`, and the commands that call them, make them again from the stored states. They are on the machine's disk.
 
 ## States used that are already stored
 
-| file here before copying | raw repository | path there |
+| file used (path in the run folder) | raw repository | path there |
 |---|---|---|
 | pairs/rts/s1_low.rts | second | I1328-rt-low-grids/win2/states_M256/D3.000009748481_M256.rts |
 | pairs/rts/s3_3.01.rts | first | I1326-lowd-mm5/rt/rtwalk/s3/M192/3.01.rts |
