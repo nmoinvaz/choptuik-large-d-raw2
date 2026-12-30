@@ -1,0 +1,1 @@
+Terminated                 nice -n 10 /home/nathan/Source/venv-1326k/bin/python pull_average.py harmonics $sd/n$k.txt --J=$J --M=$M --H=${HLIST:-all,12,8,4,2,0} --csv=$out/n${k}_J${J}M${M}.csv > $out/n${k}_J${J}M${M}.log 2>&1 < /dev/null
