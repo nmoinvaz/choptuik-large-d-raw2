@@ -7,6 +7,7 @@ Code: branch wip/i1326-low4 of choptuik-large-d (solver/rt/log_to_rt.py, rt_low.
 - `solves/`: the first solves at D 5 to 6, one `.rts` state and one `.log` each.
 - `s4walk/`: the walk (rt_low.py): `M<M>/<D>.rts` and `.log`, the second settings in `nodes<M>/`, one line a solve in `walk.jsonl`.
 - `controls/`: the converter unmutated and with its four mutations `r2_*.log` (exit 0, then 1 each), and a solve started 1e-4 off (`kick_5.5`).
+- `probe/`: predictor orders and noise settings tried at D 4.9: scripts and logs.
 - `roundtrip_s3/`: solution 3 at D 10 through the same map and back to its period.
 
 `solves/step2.py` writes `solves/step2.txt`, the periods against the stored log-grid ones.

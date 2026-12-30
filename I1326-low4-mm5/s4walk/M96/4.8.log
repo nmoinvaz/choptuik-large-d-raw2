@@ -1,0 +1,26 @@
+/Users/nathan/Source/out-low4/rtm.sh newton /Users/nathan/Source/out-low4/s4walk/M96/pre_4.8.rts /Users/nathan/Source/out-low4/s4walk/M96/4.8.rts.new --kc=192 --ks=240 --weak=224 --fast=1 --iter=8 --noise=1e-12,1e-19,1e-26 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  start Delta 11.81782370764925079769242519
+  jacobian 0: strong 2e-3 2e-4 2e-4; Delta 11.81792564246072676266556889; 21 s, the factors at 11 s
+  jacobian 1: factors 11.3 s, subspaces 5.8 s, the small matrix 16.8 s
+  jacobian 1: 188 weak of sigma 2.8e-11 up, next 4.2e-3, f64 factors; Delta 11.81792564246072676266556889; 55 s, the factors at 32 s
+    the lowest: 2.832e-11 3.480e-10 8.416e-10 1.484e-9 3.277e-9 6.946e-9 1.129e-8 2.471e-8 5.804e-8 1.093e-7 1.872e-7 2.807e-7 3.714e-7 5.306e-7 8.466e-7 2.100e-6
+    noise 1e-12: strong 3e-4 7e-5 7e-5; C 3.2e-4; weak step 5.5e-2, Delta 11.81793944173515020719123013 -4.8e-3 +- 3.5e-7; 56 s
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 3 (NaN)
+       57.26 real       161.48 user         0.38 sys
+           763658240  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               57648  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               13472  involuntary context switches
+       2347453429076  instructions retired
+        645729737494  cycles elapsed
+           694862976  peak memory footprint

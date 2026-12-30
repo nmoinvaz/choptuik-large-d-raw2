@@ -1,0 +1,18 @@
+/Users/nathan/Source/out-low4/rtl10 newton /Users/nathan/Source/out-low4/s4walk/nodes96/start_5.5.rts /Users/nathan/Source/out-low4/s4walk/nodes96/5.5.rts.new --kc=240 --ks=280 --weak=224 --fast=1 --iter=8 --noise=1e-12,1e-19,1e-26 --tau_c=1e-8 --pass=1e-4 --tol=1e-8
+  start Delta 9.74078094271028341357998780
+  jacobian 0: strong 3e-20 4e-30; Delta 9.74078094271028341357973974; 58 s, the factors at 29 s
+  jacobian 1: factors 28.2 s, subspaces 17.4 s, the small matrix 104.8 s
+  jacobian 1: 190 weak of sigma 1.5e-21 up, next 2.3e-3, f64 factors; Delta 9.74078094271028341357973974; 209 s, the factors at 86 s
+    the lowest: 1.490e-21 2.272e-15 4.709e-15 8.537e-15 1.319e-14 2.073e-14 3.728e-14 7.612e-14 2.550e-13 3.885e-13 4.919e-13 5.963e-13 7.007e-13 8.264e-13 1.016e-12 1.834e-12
+    noise 1e-12: strong 3e-20 1e-29; C 1.4e-11; weak step 5.7e-9, Delta 9.74078094271028341357881195 -7.1e-15 +- 1.1e-6; 210 s
+    noise 1e-19: strong 2e-16 1e-24 1e-29; C 4.9e-12; weak step 1.7e-9, Delta 9.74078094271027629698649577 +4.0e-10 +- 2.6e-7; 211 s
+    noise 1e-19: strong 3e-16 7e-25 4e-29; C 5.0e-12; weak step 2.0e-9, Delta 9.74078094310961326903547875 -4.6e-10 +- 2.6e-7; 213 s
+  jacobian 2: factors 27.9 s, subspaces 7.8 s, the small matrix 101.8 s
+  jacobian 2: 190 weak of sigma 2.7e-22 up, next 2.3e-3, f64 factors; Delta 9.74078094310961326903547875; 351 s, the factors at 241 s
+    the lowest: 2.677e-22 2.267e-15 4.680e-15 7.809e-15 1.300e-14 1.915e-14 3.361e-14 7.550e-14 2.232e-13 3.952e-13 4.965e-13 6.016e-13 7.032e-13 8.287e-13 1.043e-12 2.593e-12
+    noise 1e-19: strong 3e-25 9e-30; C 5.0e-12; weak step 2.7e-9, Delta 9.74078094310961326903547875 -4.7e-10 +- 4.5e-7; 352 s
+    noise 1e-19: strong 8e-19 4e-27 1e-29; C 5.0e-12; weak step 2.5e-11, Delta 9.74078094264388894050221850 -6.2e-13 +- 4.5e-7; 353 s
+  jacobian 3: 190 weak of sigma 2.3e-22 up, next 2.3e-3, exact factors; Delta 9.74078094264326501215328079; 778 s, the factors at 618 s
+    the lowest: 2.275e-22 2.268e-15 4.704e-15 7.818e-15 1.303e-14 1.916e-14 3.362e-14 7.579e-14 2.226e-13 3.947e-13 4.952e-13 5.996e-13 7.026e-13 8.289e-13 1.039e-12 2.591e-12
+    noise 1e-26: strong 4e-20 5e-30; C 5.0e-12; weak step 6.6e-9, Delta 9.74078094264326501214944525 +1.4e-10 +- 4.7e-10; 779 s
+SOLVED (Delta's error by the rows 4.7e-10; the equations alone +9.0e-11 +- 3.3e-7, the constraint alone +6.7e-11 +- 1.1e-6) D 5.5 Delta 9.74078094278164047610551968 M 96; constraint 1.4e-11, top quarter of harmonics 8.0e-10, series ends: centre 4.7e-112, light cone 2.4e-146; constraint at x 0.05
