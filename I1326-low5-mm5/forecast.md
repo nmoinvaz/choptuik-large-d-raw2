@@ -42,3 +42,9 @@ Start the 96-point state, goals 1e-4, noise to 1e-22. Forecast: under 25 min, pe
 ## 2026-12-30 20:44 walk at 128 points, D 6
 The 96-point solve at D 6 was refused (top quarter of the harmonics 1.4e-6). Start: order 6 in 1/D from the 96-point states regridded.
 Forecast: solved within 45 min with 3 threads, Delta 10.46623 +- 1e-5, rows below 3e-7, top below 1e-7.
+
+## 2026-12-30 20:46 128 points at D 6.25 again, last noise 1e-26
+With 1e-22 the error by the rows was 9.9e-7, the prior's width: Delta not determined. Start the 128-point state.
+Forecast: 20 to 30 min on 2 threads, error by the rows below 1e-8, Delta within 1e-8 of 9.818630875217.
+Walk at D 6 restarted with 1e-26 (same forecast, 60 min).
+Threads over the budget again: about 25 s at 20:47 UTC, 8 threads, because a kill by name matched more processes than its limit and ended none.

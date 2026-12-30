@@ -1,0 +1,7 @@
+  also: --full=1 --curve=1e-14 --accept=1e-7 --pass=1e-4 --tol=1e-4
+  start Delta 9.81863087536483396889109242
+  jacobian 0: strong 2e-17 1e-26 5e-30; Delta 9.81863087536483396897526326; 83 s, the factors at 49 s
+  jacobian 1: factors 46.5 s, subspaces 20.6 s, the small matrix 366.2 s
+  jacobian 1: 255 weak of sigma 1.4e-24 up, next 1.1e-2, f64 factors; Delta 9.81863087536483396897526326; 517 s, the factors at 129 s
+    the lowest: 1.355e-24 5.114e-20 9.723e-20 1.659e-19 2.472e-19 3.635e-19 6.170e-19 1.180e-18 1.947e-18 3.423e-18 5.270e-18 7.745e-18 1.114e-17 1.432e-17 1.952e-17 7.962e-15
+    noise 1e-19: strong 2e-18 3e-27 1e-29; C 1.5e-13; weak step 1.1e-9, Delta 9.81863087536483396923498928 -2.0e-10 +- 8.6e-7; 519 s
