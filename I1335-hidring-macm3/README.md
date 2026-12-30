@@ -7,8 +7,10 @@ The tables are `solver/newmath/ring_map_*.csv` there, and the note is `notes/RIN
 
 ## Contents
 
-- `states/`: solution states that are in neither raw repository (`.rts` of the second gauge, and the sample state at
-  D = 3.1 that `ring_map.py low --extra=` reads).
+- `states/rt/`: every `.rts` state (second gauge) that `ring_map.py complex`, `above` and `lower` read, under the names
+  they look for. Pass it as `--rt=`. Some are copies of files stored elsewhere (table below).
+- `states/in/`: the sample state at D = 3.1. Pass it as `--extra=` to `ring_map.py low`.
+- `states/` other: states used by single runs that are in neither raw repository.
 - `rt/`: samples of those states, made by `light_rays_higher.py sample` and `ring_map.py window`.
 - the other folders and `*.log`: logs, run scripts and output tables, by run.
 - `forecast.md`: forecasts written before the runs, with their scores at the end.
