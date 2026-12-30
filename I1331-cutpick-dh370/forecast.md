@@ -114,3 +114,5 @@ All of these end at the step cap (90000 or 150000), not by physics.
 Forecast: p tuned in s2_b (hi end), s2_c (lo end), s2_a (lo end), up to 60 crossings, 20 to 35 min each in parallel. Echo 2.9026 holds for at least 5
 half echoes in each (the other modes grow by 13 per half echo only after the 2.9026 modes saturate?) and then the run leaves 2.9026: 50 %. It leaves
 for echo 2.39 with peak .0545 for two half echoes in at least one: 10 %. It runs to the end of the cone (u*) still on 2.9026 with 8 or more half echoes: 25 %.
+
+Score (22:55 UTC): r20 ends: s2_b fade at 6 peaks (peaks .0767 .0752 .0697 .0662 .0399 0), s2_c fade at 6 (.0342 then 0), s2_a collapse at 5. Echo 2.9026 held 3 half echoes (4 peaks), not 5: the 50 % case "leaves 2.9026" held in kind but at 4, not 5 or more. Echo 2.39 with peak .0545: none (10 % case did not occur). Run to the end on 2.9026 with 8 or more: no (25 % case did not occur). Each run took 5 to 14 min, not 20 to 35, since the runs ended by fade or collapse before the cap.

@@ -10,3 +10,8 @@ go s2_b_hi s2_b_2.txt -7.104e-10 r5/cone_s2_b_2.txt &
 go s2_c_lo s2_c_2.txt 3.28128e-9 r5/cone_s2_c_2.txt &
 go s2_a_lo s2_a_2.txt 7.507481344e-6 r5/cone_s2_a_2.txt &
 wait
+# table format of one_strength_table.py: one line per run, written as the lower end, tag long
+for f in a b c; do
+  src=$(ls $R/s2_${f}_lo.log $R/s2_${f}_hi.log 2>/dev/null | head -1)
+  { echo "fix J 80 c 0.25 d 0.05 floor 1: one run at the tuned p of r9, step cap 900000 (long_ends.sh)"; sed 's/^/  lo /' $src; } > $R/s2_${f}_2_long.log
+done
