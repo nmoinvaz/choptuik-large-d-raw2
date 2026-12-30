@@ -38,3 +38,7 @@
 
 ## 2026-12-30 20:23 128 points at D 6.25 (second number of harmonics)
 Start the 96-point state, goals 1e-4, noise to 1e-22. Forecast: under 25 min, peak under 6 GB, Delta within 1e-7 of 9.818630875217, rows below 3e-7.
+
+## 2026-12-30 20:44 walk at 128 points, D 6
+The 96-point solve at D 6 was refused (top quarter of the harmonics 1.4e-6). Start: order 6 in 1/D from the 96-point states regridded.
+Forecast: solved within 45 min with 3 threads, Delta 10.46623 +- 1e-5, rows below 3e-7, top below 1e-7.
