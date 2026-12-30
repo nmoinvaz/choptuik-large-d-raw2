@@ -1,0 +1,108 @@
+first 0.05 {'tt': '1.1e+01', 'tr': '7.5e+00', 'rr': '4.0e+01', 'W': '1.2e+02', 'trace': '6.0e-01', 'tth': '3.3e-01', 'rth': '8.7e-01', 'tl': '5.3e-15'}
+first 0.2 {'tt': '6.3e-01', 'tr': '3.2e-02', 'rr': '8.7e+00', 'W': '9.9e-02', 'trace': '3.1e-01', 'tth': '9.5e-04', 'rth': '9.2e-03', 'tl': '5.8e-15'}
+first 0.4 {'tt': '2.7e-01', 'tr': '9.0e-03', 'rr': '8.5e-01', 'W': '1.1e-02', 'trace': '1.5e-01', 'tth': '1.1e-03', 'rth': '1.6e-03', 'tl': '4.3e-15'}
+first 0.55 {'tt': '1.8e-01', 'tr': '3.2e-03', 'rr': '3.3e-01', 'W': '4.0e-03', 'trace': '1.2e-01', 'tth': '8.8e-04', 'rth': '7.1e-04', 'tl': '5.0e-15'}
+first 0.7 {'tt': '1.1e-01', 'tr': '2.9e-03', 'rr': '1.8e-01', 'W': '1.8e-03', 'trace': '1.0e-01', 'tth': '7.7e-04', 'rth': '1.9e-04', 'tl': '5.3e-15'}
+first 0.84 {'tt': '1.0e-01', 'tr': '1.7e-03', 'rr': '1.1e-01', 'W': '8.9e-04', 'trace': '9.6e-02', 'tth': '6.6e-04', 'rth': '3.2e-04', 'tl': '4.0e-15'}
+x 0.05
+  tt     resid low 1.58e-01 all 4.12e+00
+  tr     resid low 5.27e-02 all 3.13e+00
+  rr     resid low 3.78e-01 all 4.08e+01
+  W      resid low 7.25e-01 all 2.67e+01
+  trace  resid low 1.54e-03 all 7.46e-02
+  tth    resid low 6.56e-04 all 2.24e-02
+  rth    resid low 2.17e-03 all 2.92e-01
+  tl     resid low 2.32e-04 all 2.67e-04
+  src tt     6.20e+00
+  src tr     1.09e+01
+  src rr     1.70e+01
+  src W      9.20e+01
+  src trace  8.37e-02
+  src tth    1.99e-01
+  src rth    3.12e-01
+  src tl     3.89e-02
+x 0.2
+  tt     resid low 5.25e-02 all 2.37e-01
+  tr     resid low 2.45e-02 all 1.71e-01
+  rr     resid low 1.08e-01 all 2.57e+00
+  W      resid low 2.81e-01 all 1.96e+00
+  trace  resid low 1.98e-03 all 9.99e-02
+  tth    resid low 4.07e-03 all 4.07e-03
+  rth    resid low 3.04e-03 all 2.52e-02
+  tl     resid low 1.55e-03 all 1.55e-03
+  src tt     4.68e+00
+  src tr     2.11e+00
+  src rr     5.27e+00
+  src W      1.16e+01
+  src trace  3.43e-01
+  src tth    2.22e-01
+  src rth    1.95e-01
+  src tl     8.99e-02
+x 0.4
+  tt     resid low 2.16e-02 all 9.85e-02
+  tr     resid low 9.55e-03 all 6.56e-02
+  rr     resid low 1.83e-02 all 2.63e-01
+  W      resid low 2.15e-02 all 1.84e-01
+  trace  resid low 2.97e-03 all 5.25e-02
+  tth    resid low 2.26e-03 all 2.26e-03
+  rth    resid low 8.43e-04 all 2.30e-03
+  tl     resid low 1.25e-03 all 1.25e-03
+  src tt     9.81e-01
+  src tr     4.93e-01
+  src rr     4.79e-01
+  src W      1.18e+00
+  src trace  1.57e-01
+  src tth    7.72e-02
+  src rth    5.42e-02
+  src tl     4.35e-02
+x 0.55
+  tt     resid low 1.35e-02 all 6.55e-02
+  tr     resid low 7.70e-03 all 3.11e-02
+  rr     resid low 1.03e-02 all 1.15e-01
+  W      resid low 9.18e-03 all 5.90e-02
+  trace  resid low 3.76e-03 all 4.52e-02
+  tth    resid low 1.49e-03 all 1.49e-03
+  rth    resid low 7.82e-04 all 7.82e-04
+  tl     resid low 9.27e-04 all 9.27e-04
+  src tt     4.94e-01
+  src tr     3.15e-01
+  src rr     2.60e-01
+  src W      4.48e-01
+  src trace  1.02e-01
+  src tth    4.83e-02
+  src rth    3.54e-02
+  src tl     2.99e-02
+x 0.7
+  tt     resid low 1.01e-02 all 4.27e-02
+  tr     resid low 5.59e-03 all 2.49e-02
+  rr     resid low 5.54e-03 all 5.84e-02
+  W      resid low 4.53e-03 all 2.00e-02
+  trace  resid low 3.80e-03 all 3.87e-02
+  tth    resid low 1.07e-03 all 1.10e-03
+  rth    resid low 6.25e-04 all 6.25e-04
+  tl     resid low 7.31e-04 all 7.31e-04
+  src tt     3.09e-01
+  src tr     2.03e-01
+  src rr     1.61e-01
+  src W      2.18e-01
+  src trace  7.18e-02
+  src tth    3.42e-02
+  src rth    2.51e-02
+  src tl     2.29e-02
+x 0.84
+  tt     resid low 8.14e-03 all 3.12e-02
+  tr     resid low 4.19e-03 all 1.46e-02
+  rr     resid low 4.46e-03 all 3.61e-02
+  W      resid low 2.64e-03 all 6.55e-03
+  trace  resid low 3.50e-03 all 3.56e-02
+  tth    resid low 8.34e-04 all 8.34e-04
+  rth    resid low 5.07e-04 all 5.07e-04
+  tl     resid low 6.13e-04 all 6.13e-04
+  src tt     2.22e-01
+  src tr     1.52e-01
+  src rr     1.14e-01
+  src W      1.29e-01
+  src trace  5.78e-02
+  src tth    2.67e-02
+  src rth    1.92e-02
+  src tl     1.90e-02
