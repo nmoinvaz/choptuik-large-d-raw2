@@ -1,0 +1,181 @@
+J of the ring at D 3.46221: [[3.069370 0.329183] [-17.400029 -1.540312]]  trace 1.529058 det 1.000000
+null vector e = (1, -7.717029); V = 2.540312 (x - x_c) + 0.329183 (y - y_c); z*' = (5.750102, -38.916499); dP/dD = (0.911548, 1.191885); V . dP/dD = 2.707965
+delayed-kick share of f in the first step: 0.33662
+  D 3.46276: f(x_0) 0.001444  ray first step 0.000521 (0.3608 f)  first order 0.000501 (0.3471 f)  V.dP/dD (D-D_0) 0.001489
+  D 3.46301: f(x_0) 0.002134  ray first step 0.000758 (0.3553 f)  first order 0.000729 (0.3418 f)  V.dP/dD (D-D_0) 0.002166
+  D 3.46401: f(x_0) 0.004889  ray first step 0.001706 (0.3488 f)  first order 0.001641 (0.3356 f)  V.dP/dD (D-D_0) 0.004874
+  D 3.46455: f(x_0) 0.006387  ray first step 0.002221 (0.3477 f)  first order 0.002136 (0.3345 f)  V.dP/dD (D-D_0) 0.006347
+  D 3.46689: f(x_0) 0.012833  ray first step 0.004442 (0.3461 f)  first order 0.004273 (0.3330 f)  V.dP/dD (D-D_0) 0.012694
+  D 3.47500: f(x_0) 0.035034  ray first step 0.012120 (0.3460 f)  first order 0.011661 (0.3329 f)  V.dP/dD (D-D_0) 0.034643
+  D 3.50000: f(x_0) 0.102581  ray first step 0.035749 (0.3485 f)  first order 0.034450 (0.3358 f)  V.dP/dD (D-D_0) 0.102342
+  D 3.55000: f(x_0) 0.233484  ray first step 0.082377 (0.3528 f)  first order 0.080028 (0.3428 f)  V.dP/dD (D-D_0) 0.237740
+  D 3.60000: f(x_0) 0.358796  ray first step 0.127502 (0.3554 f)  first order 0.125605 (0.3501 f)  V.dP/dD (D-D_0) 0.373138
+D_end 3.462678; quad normal form a 2.7828 b 45.859; first-order first step share of f at the first D above: see `frame`
+D 3.46276  ray 8.0000  old 7.7669  half 8.2738  first-order start 8.4457  cubic+first 8.4834   miss of old +2.9 %
+     [S1,S2,H]  S1   +6.3  S2   +2.1  H   +0.5  rest   -6.0  (% of the ray's count)
+     [S1,H,S2]  S1   +6.3  H   +0.5  S2   +2.2  rest   -6.0  (% of the ray's count)
+     [H,S1,S2]  H   +1.3  S1   +5.5  S2   +2.2  rest   -6.0  (% of the ray's count)
+D 3.46301  ray 6.3511  old 6.0992  half 6.6608  first-order start 6.9646  cubic+first 6.9279   miss of old +4.0 %
+     [S1,S2,H]  S1   +8.8  S2   +4.8  H   -0.6  rest   -9.1  (% of the ray's count)
+     [S1,H,S2]  S1   +8.8  H   -0.3  S2   +4.5  rest   -9.1  (% of the ray's count)
+     [H,S1,S2]  H   -0.2  S1   +8.7  S2   +4.5  rest   -9.1  (% of the ray's count)
+D 3.46401  ray 4.4033  old 4.0894  half 4.5628  first-order start 4.8562  cubic+first 4.7760   miss of old +7.1 %
+     [S1,S2,H]  S1  +10.8  S2   +6.7  H   -1.8  rest   -8.5  (% of the ray's count)
+     [S1,H,S2]  S1  +10.8  H   -1.3  S2   +6.1  rest   -8.5  (% of the ray's count)
+     [H,S1,S2]  H   -0.5  S1  +10.0  S2   +6.1  rest   -8.5  (% of the ray's count)
+D 3.46455  ray 4.0501  old 3.5945  half 4.1099  first-order start 4.2395  cubic+first 4.1889   miss of old +11.2 %
+     [S1,S2,H]  S1  +12.7  S2   +3.2  H   -1.2  rest   -3.4  (% of the ray's count)
+     [S1,H,S2]  S1  +12.7  H   -0.7  S2   +2.6  rest   -3.4  (% of the ray's count)
+     [H,S1,S2]  H   -1.2  S1  +13.3  S2   +2.6  rest   -3.4  (% of the ray's count)
+D 3.46690  ray 3.0633  old 2.6183  half 3.1063  first-order start 3.2398  cubic+first 3.1929   miss of old +14.5 %
+     [S1,S2,H]  S1  +15.9  S2   +4.4  H   -1.5  rest   -4.2  (% of the ray's count)
+     [S1,H,S2]  S1  +15.9  H   -0.8  S2   +3.6  rest   -4.2  (% of the ray's count)
+     [H,S1,S2]  H   -1.3  S1  +16.4  S2   +3.6  rest   -4.2  (% of the ray's count)
+D 3.47500  ray 2.0608  old 1.5740  half 2.0732  first-order start 2.1995  cubic+first 2.1651   miss of old +23.6 %
+     [S1,S2,H]  S1  +24.2  S2   +6.1  H   -1.7  rest   -5.1  (% of the ray's count)
+     [S1,H,S2]  S1  +24.2  H   -0.7  S2   +5.1  rest   -5.1  (% of the ray's count)
+     [H,S1,S2]  H   -0.5  S1  +24.0  S2   +5.1  rest   -5.1  (% of the ray's count)
+D 3.50000  ray 1.2288  old 0.9285  half 1.1851  first-order start 1.3910  cubic+first 1.3631   miss of old +24.4 %
+     [S1,S2,H]  S1  +20.9  S2  +16.8  H   -2.3  rest  -10.9  (% of the ray's count)
+     [S1,H,S2]  S1  +20.9  H   -0.2  S2  +14.7  rest  -10.9  (% of the ray's count)
+     [H,S1,S2]  H   +3.8  S1  +16.9  S2  +14.7  rest  -10.9  (% of the ray's count)
+D 3.55000  ray 1.0000  old 0.3962  half 0.7925  first-order start 1.0383  cubic+first 1.0319   miss of old +60.4 %
+     [S1,S2,H]  S1  +39.6  S2  +24.6  H   -0.6  rest   -3.2  (% of the ray's count)
+     [S1,H,S2]  S1  +39.6  H   +6.4  S2  +17.5  rest   -3.2  (% of the ray's count)
+     [H,S1,S2]  H   +3.2  S1  +42.8  S2  +17.5  rest   -3.2  (% of the ray's count)
+D 3.60000  ray 0.7843  old 0.2503  half 0.5007  first-order start 0.7961  cubic+first 0.7961   miss of old +68.1 %
+     [S1,S2,H]  S1  +31.9  S2  +37.7  H   +0.0  rest   -1.5  (% of the ray's count)
+     [S1,H,S2]  S1  +31.9  H   +7.2  S2  +30.4  rest   -1.5  (% of the ray's count)
+     [H,S1,S2]  H   +3.6  S1  +35.5  S2  +30.4  rest   -1.5  (% of the ray's count)
+  D 3.4628  D_minus_end 7.9462e-05  ray_low 8  ray_high 8.9781  map 8  old_quad 7.7663  first_cubic 8.4829  half_quad 8.2735
+  D 3.4628  D_minus_end 0.0001  ray_low nan  ray_high nan  map 7.9025  old_quad 7.4674  first_cubic 8.2416  half_quad 8.1174
+  D 3.4629  D_minus_end 0.00019194  ray_low nan  ray_high nan  map 7.0894  old_quad 6.9274  first_cubic 7.5089  half_quad 7.3254
+  D 3.463  D_minus_end 0.00032946  ray_low 6.3511  ray_high 6.3511  map 6.3511  old_quad 6.0991  first_cubic 6.9276  half_quad 6.6606
+  D 3.463  D_minus_end 0.0003684  ray_low nan  ray_high nan  map 6.2012  old_quad 6.0286  first_cubic 6.6314  half_quad 6.4377
+  D 3.4634  D_minus_end 0.00070711  ray_low nan  ray_high nan  map 5.2747  old_quad 5.0472  first_cubic 5.656  half_quad 5.4682
+  D 3.464  D_minus_end 0.0013295  ray_low 4.4033  ray_high 4.4033  map 4.4033  old_quad 4.0894  first_cubic 4.7759  half_quad 4.5628
+  D 3.464  D_minus_end 0.0013572  ray_low nan  ray_high nan  map 4.3684  old_quad 4.075  first_cubic 4.7245  half_quad 4.5225
+  D 3.4646  D_minus_end 0.0018732  ray_low 4.0501  ray_high 4.0501  map 4.0501  old_quad 3.5947  first_cubic 4.189  half_quad 4.11
+  D 3.4653  D_minus_end 0.002605  ray_low nan  ray_high nan  map 3.5937  old_quad 3.1574  first_cubic 3.9687  half_quad 3.7065
+  D 3.4669  D_minus_end 0.004217  ray_low 3.0633  ray_high 3.0633  map 3.0633  old_quad 2.6184  first_cubic 3.193  half_quad 3.1064
+  D 3.4677  D_minus_end 0.005  ray_low nan  ray_high nan  map 3  old_quad 2.381  first_cubic 3.0778  half_quad 3.0218
+D_end 3.462678
+slope ray_low      at the five ray D: all -0.239  windows median -0.250 range -0.320 to -0.212
+slope ray_high     at the five ray D: all -0.266  windows median -0.263 range -0.320 to -0.253
+slope map          at the five ray D: all -0.239  windows median -0.250 range -0.320 to -0.212
+slope old_quad     at the five ray D: all -0.271  windows median -0.285 range -0.387 to -0.227
+slope half_quad    at the five ray D: all -0.246  windows median -0.261 range -0.335 to -0.211
+slope first_cubic  at the five ray D: all -0.246  windows median -0.264 range -0.346 to -0.204
+slope map          at all 12 D: all -0.247  windows median -0.262 range -0.343 to -0.143
+slope old_quad     at all 12 D: all -0.284  windows median -0.300 range -0.423 to -0.126
+slope half_quad    at all 12 D: all -0.252  windows median -0.268 range -0.347 to -0.142
+slope first_cubic  at all 12 D: all -0.248  windows median -0.261 range -0.403 to -0.139
+solution 1 D 3.46850: ray 2.7940  forecast 2.7940 (-0.00 %, bar 5 %)   unscored: old -21.2 %, half -0.2 %, first order +8.0 %
+ok   solution 1 D 3.46850 within 5 %: -0.00 %
+solution 1 D 3.48300: ray 1.7191  forecast 1.7189 (-0.01 %, bar 10 %)   unscored: old -32.1 %, half -4.5 %, first order +14.0 %
+ok   solution 1 D 3.48300 within 10 %: -0.01 %
+solution 1 D 3.49000: ray 1.4287  forecast 1.4286 (-0.01 %, bar 10 %)   unscored: old -26.1 %, half -4.2 %, first order +13.2 %
+ok   solution 1 D 3.49000 within 10 %: -0.01 %
+all checks pass
+solution 1 D 3.46850: ray 2.7940  forecast 2.7940 (-0.00 %, bar 5 %)   unscored: old -21.2 %, half -0.2 %, first order +8.0 %
+ok   solution 1 D 3.46850 within 5 %: -0.00 %
+solution 1 D 3.48300: ray 1.7191  forecast 1.7189 (-0.01 %, bar 10 %)   unscored: old -32.1 %, half -4.5 %, first order +14.0 %
+ok   solution 1 D 3.48300 within 10 %: -0.01 %
+solution 1 D 3.49000: ray 1.4287  forecast 1.4286 (-0.01 %, bar 10 %)   unscored: old -26.1 %, half -4.2 %, first order +13.2 %
+ok   solution 1 D 3.49000 within 10 %: -0.01 %
+all checks pass
+solution 1 D 3.46850: ray 2.7940  forecast 2.7940 (-0.00 %, bar 5 %)   unscored: old -21.2 %, half -0.2 %, first order +8.0 %
+ok   solution 1 D 3.46850 within 5 %: -0.00 %
+solution 1 D 3.48300: ray 1.7191  forecast 1.7189 (-0.01 %, bar 10 %)   unscored: old -32.1 %, half -4.5 %, first order +14.0 %
+ok   solution 1 D 3.48300 within 10 %: -0.01 %
+solution 1 D 3.49000: ray 1.4287  forecast 1.4286 (-0.01 %, bar 10 %)   unscored: old -26.1 %, half -4.2 %, first order +13.2 %
+ok   solution 1 D 3.49000 within 10 %: -0.01 %
+all checks pass
+solution 2 D 3.74525: ray 2.0093  forecast 2.0093 (-0.00 %, bar 5 %)   unscored: old -36.6 %, half -0.4 %, first order +4.2 %
+ok   solution 2 D 3.74525 within 5 %: -0.00 %
+solution 2 D 3.75000: ray 1.3472  forecast 1.3471 (-0.01 %, bar 5 %)   unscored: old -25.9 %, half -5.6 %, first order +14.8 %
+ok   solution 2 D 3.75000 within 5 %: -0.01 %
+all checks pass
+solution 2 D 3.74525: ray 2.0093  forecast 2.0093 (-0.00 %, bar 5 %)   unscored: old -36.6 %, half -0.4 %, first order +4.2 %
+ok   solution 2 D 3.74525 within 5 %: -0.00 %
+solution 2 D 3.75000: ray 1.3472  forecast 1.3471 (-0.01 %, bar 5 %)   unscored: old -25.9 %, half -5.6 %, first order +14.8 %
+ok   solution 2 D 3.75000 within 5 %: -0.01 %
+all checks pass
+solution 2 D 3.74525: ray 2.0093  forecast 2.0093 (-0.00 %, bar 5 %)   unscored: old -36.6 %, half -0.4 %, first order +4.2 %
+ok   solution 2 D 3.74525 within 5 %: -0.00 %
+solution 2 D 3.75000: ray 1.3472  forecast 1.3471 (-0.01 %, bar 5 %)   unscored: old -25.9 %, half -5.6 %, first order +14.8 %
+ok   solution 2 D 3.75000 within 5 %: -0.01 %
+all checks pass
+9 ring pairs, D 3.39971 to 3.46221; worst |det - 1| 0.0e+00
+  D3.39970703125_nq160  D 3.399707  turns 1.04978 1.07066  trace -1.9558 +9.5870
+  D3.41220703125_nq160  D 3.412207  turns 1.03644 1.05091  trace -1.7498 +8.5399
+  D3.42470703125_nq160  D 3.424707  turns 1.02326 1.03238  trace -1.4423 +7.4537
+  D3.43720703125_nq160  D 3.437207  turns 1.01018 1.01503  trace -0.9882 +6.2803
+  D3.445_nq160  D 3.445000  turns 1.00205 1.00479  trace -0.5878 +5.4602
+  D3.44970703125_nq160  D 3.449707  turns 0.99713 0.99883  trace -0.2738 +4.9032
+  D3.45751953125_nq160  D 3.457520  turns 0.98891 0.98933  trace +0.4922 +3.7507
+  D3.45986328125_nq160  D 3.459863  turns 0.98642 0.98659  trace +0.8643 +3.2666
+  D3.46220703125_nq160  D 3.462207  turns 0.98390 0.98391  trace +1.5291 +2.4918
+Delta(D): 12 values, fit residual 4.1e-05
+merger from the traces and the angle difference: {'tr_diff': 3.4627, 'tr_sum': 3.46269, 'angle': 3.46268}
+D_end 3.46268 (3.462678); P [21.30763941  8.83359451  3.50904678], E1 [97.02783688 84.07804127 23.15241799], Q [30.86635757  3.35679135 22.66066221]; 9 pairs used
+formula's ends D_zero (distance from D_end in brackets) for l = (8, 16, 32, 64, 128)
+  L = half  3.52791 (0.06523)  3.50701 (0.04433)  3.49255 (0.02987)  3.48266 (0.01998)  3.47596 (0.01328)
+  L = l     3.52912 (0.06645)  3.50741 (0.04473)  3.49268 (0.03000)  3.48270 (0.02003)  3.47597 (0.01329)
+  L = sqrt  3.52793 (0.06525)  3.50701 (0.04433)  3.49255 (0.02987)  3.48266 (0.01998)  3.47596 (0.01328)
+  L = half  ends against the table, relative to D_end: +0.116  +0.064  +0.038  +0.023  +0.016
+  L = l     ends against the table, relative to D_end: +0.137  +0.073  +0.042  +0.025  +0.017
+  L = sqrt  ends against the table, relative to D_end: +0.116  +0.064  +0.038  +0.023  +0.016
+l  D  N  table_re  formula_re  difference
+   8 3.475000   400 +0.27269 +0.37430 +0.10161
+   8 3.500000   400 +0.12745 +0.18498 +0.05753
+   8 3.521937   400 -0.00494 +0.03914 +0.04408
+   8 3.521118   400 +0.00005 +0.04451 +0.04446
+   8 3.475000   800 +0.27270 +0.37430 +0.10160
+   8 3.500000   800 +0.12745 +0.18498 +0.05753
+   8 3.521935   800 -0.00494 +0.03915 +0.04409
+   8 3.521117   800 +0.00005 +0.04452 +0.04447
+  16 3.475000   800 +0.29147 +0.35247 +0.06099
+  16 3.500000   800 +0.04552 +0.07680 +0.03128
+  16 3.504627   800 -0.00288 +0.02620 +0.02908
+  16 3.504352   800 +0.00002 +0.02922 +0.02920
+  16 3.475000  1600 +0.29150 +0.35247 +0.06097
+  16 3.500000  1600 +0.04554 +0.07680 +0.03127
+  16 3.504629  1600 -0.00288 +0.02618 +0.02906
+  16 3.504353  1600 +0.00002 +0.02921 +0.02919
+  32 3.475000  1600 +0.27476 +0.30880 +0.03405
+  32 3.500000  1600 -0.15658 -0.13955 +0.01703
+  32 3.490925  1600 +0.00959 +0.02968 +0.02009
+  32 3.491448  1600 +0.00026 +0.02014 +0.01989
+  32 3.475000  3200 +0.27478 +0.30880 +0.03402
+  32 3.500000  3200 -0.15656 -0.13955 +0.01702
+  32 3.490926  3200 +0.00959 +0.02966 +0.02007
+  32 3.491450  3200 +0.00026 +0.02011 +0.01985
+  64 3.475000  3200 +0.20306 +0.22147 +0.01842
+  64 3.500000  3200 -0.58292 -0.57224 +0.01068
+  64 3.481459  3200 +0.02231 +0.03609 +0.01377
+  64 3.482142  3200 +0.00212 +0.01562 +0.01350
+  64 3.482214  3200 -0.00001 +0.01346 +0.01347
+  64 3.475000  6400 +0.20308 +0.22147 +0.01839
+  64 3.500000  6400 -0.58291 -0.57224 +0.01066
+  64 3.481459  6400 +0.02232 +0.03609 +0.01377
+  64 3.482143  6400 +0.00212 +0.01559 +0.01347
+  64 3.482215  6400 -0.00001 +0.01343 +0.01344
+ 128 3.475000  6400 +0.03642 +0.04681 +0.01039
+ 128 3.500000  6400 -1.44717 -1.43764 +0.00953
+ 128 3.475614  6400 +0.00675 +0.01689 +0.01014
+ 128 3.475727  6400 +0.00123 +0.01134 +0.01012
+ 128 3.475752  6400 -0.00000 +0.01011 +0.01012
+ 128 3.475000  9600 +0.03648 +0.04681 +0.01033
+ 128 3.500000  9600 -1.44714 -1.43764 +0.00950
+ 128 3.475615  9600 +0.00676 +0.01685 +0.01008
+ 128 3.475728  9600 +0.00123 +0.01130 +0.01006
+ 128 3.475753  9600 -0.00000 +0.01007 +0.01007
+   8 3.521127   400 +0.00000 +0.04446 +0.04445
+  16 3.504354   800 -0.00001 +0.02919 +0.02920
+  32 3.491463  1600 -0.00002 +0.01987 +0.01989
+  64 3.482214  3200 -0.00010 +0.01346 +0.01355
+ 128 3.475752  6400 -0.00008 +0.01011 +0.01019
+local exponent d ln eps / d ln L between neighbouring l, formula: [-0.569 -0.576 -0.583 -0.591]  table: [-0.498 -0.54  -0.562 -0.581]
+bar (a), ends within 10 % (15 % at l = 8): met 8:+0.116 16:+0.064 32:+0.038 64:+0.023 128:+0.016
+bar (b), |Re lambda difference| < 0.03 at D - D_end <= 0.05, largest per l: 8:0.1016* 16:0.0610* 32:0.0340* 64:0.0184 128:0.0104 (* misses)

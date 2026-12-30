@@ -1,0 +1,27 @@
+ok   D_end of the rule: 3.4625040 against the planted 3.4625000
+ok   cubic coefficient of f at D_end (relative 1 %): 190.00 against 190.00
+  D - D_end 0.0001: planted 5.4591  extrapolated map 5.4591  leapfrog 6.0450   first step planted 0.001948 chain 0.001945
+ok   first step within 5 % of the planted one at D - D_end 0.0001: 0.001945 against 0.001948
+ok   extrapolated map count to 1e-6 at D - D_end 0.0001: 5.459126 against 5.459126
+ok   f of the chain within 2 % of the planted f at q = 0.02, D - D_end 0.0001: 0.00392 against 0.00392
+ok   f of the chain within 2 % of the planted f at q = 0.05, D - D_end 0.0001: 0.08034 against 0.08034
+  D - D_end 0.0005: planted 5.0024  extrapolated map 5.0024  leapfrog 5.1871   first step planted 0.002319 chain 0.002316
+ok   first step within 5 % of the planted one at D - D_end 0.0005: 0.002316 against 0.002319
+ok   extrapolated map count to 1e-6 at D - D_end 0.0005: 5.002436 against 5.002436
+ok   f of the chain within 2 % of the planted f at q = 0.02, D - D_end 0.0005: 0.00504 against 0.00504
+ok   f of the chain within 2 % of the planted f at q = 0.05, D - D_end 0.0005: 0.08149 against 0.08149
+  D - D_end 0.0020: planted 3.6734  extrapolated map 3.6734  leapfrog 4.0454   first step planted 0.003711 chain 0.003705
+ok   first step within 5 % of the planted one at D - D_end 0.002: 0.003705 against 0.003711
+ok   extrapolated map count to 1e-6 at D - D_end 0.002: 3.673440 against 3.673440
+ok   f of the chain within 2 % of the planted f at q = 0.02, D - D_end 0.002: 0.00926 against 0.00926
+ok   f of the chain within 2 % of the planted f at q = 0.05, D - D_end 0.002: 0.08578 against 0.08578
+  D - D_end 0.0060: planted 2.5708  extrapolated map 2.5708  leapfrog 3.0073   first step planted 0.007422 chain 0.007410
+ok   first step within 5 % of the planted one at D - D_end 0.006: 0.007410 against 0.007422
+ok   extrapolated map count to 1e-6 at D - D_end 0.006: 2.570817 against 2.570817
+ok   f of the chain within 2 % of the planted f at q = 0.02, D - D_end 0.006: 0.02051 against 0.02051
+ok   f of the chain within 2 % of the planted f at q = 0.05, D - D_end 0.006: 0.09721 against 0.09721
+  start with V = 0.004 (not at rest), D - D_end 0.0005: planted 4.0758  extrapolated map 4.0758
+ok   extrapolated map count to 1e-6 from a start with V = 0.004 at D - D_end 0.0005: 4.075765 against 4.075765
+  start with V = 0.004 (not at rest), D - D_end 0.0020: planted 3.1935  extrapolated map 3.1935
+ok   extrapolated map count to 1e-6 from a start with V = 0.004 at D - D_end 0.002: 3.193509 against 3.193509
+all checks pass
