@@ -1,0 +1,7 @@
+test function: m_0 = 0.25 + 0.08 cos(theta), n = 2, omega = 1.5
+orders 0 to 40 at 220 and 320 bits
+max constraint 3.05e-04, max E3 residual 6.61e-63 (relative to (k + 2) times the largest coefficient up to order k + 1)
+mean exponent: equation against formula 0.00e+00, equation against the one used 0.00e+00, structure defect 2.04e-28
+root test (220 bits): k=10 0.128147, k=20 0.124291, k=30 0.122459, k=40 0.121377 ; precisions differ by 0.0e+00 at k >= 20
+FAIL: constraint
+exit 1

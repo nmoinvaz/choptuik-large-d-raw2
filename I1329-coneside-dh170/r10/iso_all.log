@@ -1,0 +1,12 @@
+  series and tangents 156 s
+  c: carried to xm, 3470 evaluations, 170 s
+  k: carried to xm, 2366 evaluations, 177 s
+series against the state: center at x = 0.006: 1.50e-06; cone at x = 0.80: 7.33e-08
+H  2  unknowns  15  square J smallest 4.254e-03  bordered smallest: rows to H 4.254e-03, to 2H 8.843e-03, to 3H 1.081e-02  (unbordered, 3H: 1.081e-02)  largest 1.519e+01  cos(null, shift) 0.7320  |J z|/|z| (all rows) 1.06e-01  a-row on null 2.10e-03  rows weighted (1+h)^1, ^2, 3H rows: 5.195e-02 2.475e-01
+H  4  unknowns  27  square J smallest 1.743e-03  bordered smallest: rows to H 1.743e-03, to 2H 4.530e-03, to 3H 4.674e-03  (unbordered, 3H: 4.218e-03)  largest 1.898e+01  cos(null, shift) 0.8796  |J z|/|z| (all rows) 5.39e-02  a-row on null 5.99e-04  rows weighted (1+h)^1, ^2, 3H rows: 1.935e-02 1.063e-01
+H  6  unknowns  39  square J smallest 7.982e-04  bordered smallest: rows to H 7.982e-04, to 2H 3.152e-03, to 3H 3.241e-03  (unbordered, 3H: 3.241e-03)  largest 2.425e+01  cos(null, shift) 0.7014  |J z|/|z| (all rows) 3.06e-02  a-row on null 1.31e-04  rows weighted (1+h)^1, ^2, 3H rows: 1.520e-02 5.052e-02
+H  8  unknowns  51  square J smallest 4.337e-04  bordered smallest: rows to H 4.337e-04, to 2H 2.291e-03, to 3H 2.324e-03  (unbordered, 3H: 2.324e-03)  largest 2.796e+01  cos(null, shift) 0.5447  |J z|/|z| (all rows) 1.95e-02  a-row on null 1.20e-04  rows weighted (1+h)^1, ^2, 3H rows: 1.015e-02 4.813e-02
+H 10  unknowns  63  square J smallest 2.225e-04  bordered smallest: rows to H 2.225e-04, to 2H 1.680e-03, to 3H 1.690e-03  (unbordered, 3H: 1.690e-03)  largest 3.054e+01  cos(null, shift) 0.4167  |J z|/|z| (all rows) 1.31e-02  a-row on null 6.62e-05  rows weighted (1+h)^1, ^2, 3H rows: 8.470e-03 4.341e-02
+H 12  unknowns  75  square J smallest 1.003e-04  bordered smallest: rows to H 1.003e-04, to 2H 1.263e-03, to 3H 1.277e-03  (unbordered, 3H: 1.277e-03)  largest 3.231e+01  cos(null, shift) 0.2987  |J z|/|z| (all rows) 9.25e-03  a-row on null 4.39e-05  rows weighted (1+h)^1, ^2, 3H rows: 7.820e-03 3.761e-02
+H 14  unknowns  87  square J smallest 4.219e-05  bordered smallest: rows to H 4.217e-05, to 2H 1.055e-03, to 3H 1.062e-03  (unbordered, 3H: 1.062e-03)  largest 3.350e+01  cos(null, shift) 0.1980  |J z|/|z| (all rows) 6.79e-03  a-row on null 2.77e-05  rows weighted (1+h)^1, ^2, 3H rows: 7.500e-03 3.385e-02
+exit 0

@@ -1,0 +1,18 @@
+solution 1, D = 4 (d4.npz): series from m_0 of the state, Hs = 35, N = 383, K = 45
+x = 0.9: relative max diff p m a c  7.93e-03  2.27e-04  4.66e-05  6.43e-06
+x = 0.8: relative max diff p m a c  9.60e-03  5.50e-04  1.23e-04  3.38e-05
+x = 0.7: relative max diff p m a c  1.22e-02  1.05e-03  2.52e-04  1.04e-04
+the state's own error (state carried 0.9 to 0.8 to 0.7 by the equations, against the state): 2.23e-10; bar = max(1e-8, that) = 1.00e-08
+a follows from p, m, c at x = 0.40 if <A> is not zero: <A> = 1.6407, range of A [0.7896, 2.1798]
+mean exponents k = 0..5: -0.3861, 0.2277, 0.8416, 1.4554, 2.0693, 2.6831 ; gamma mean 0.38614
+solution 1 series: constraint, E3 and exponents
+orders 0 to 44 at 220 and 320 bits
+max constraint 1.34e-03, max E3 residual 3.88e-03 (relative to (k + 2) times the largest coefficient up to order k + 1)
+mean exponent: equation against formula 0.00e+00, equation against the one used 5.52e-01, structure defect 2.31e-61
+root test (220 bits): k=10 1.115639, k=20 0.799250, k=30 0.770137, k=44 0.802027 ; precisions differ by 0.0e+00 at k >= 20
+FAIL: constraint
+FAIL: E3 residual
+FAIL: exponent used
+exit 1
+FAIL: series against the state at x = 0.9: 7.93e-03 above the bar 1.00e-08
+exit 1

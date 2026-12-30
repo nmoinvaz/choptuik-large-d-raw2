@@ -1,0 +1,9 @@
+  series and tangents 37 s
+  c: carried to xm, 3374 evaluations, 50 s
+  k: carried to xm, 1238 evaluations, 54 s
+series against the state: center at x = 0.006: 1.50e-06; cone at x = 0.80: 7.33e-08
+H  3  unknowns  11  square J smallest 3.217e-03  bordered smallest: rows to H 0.000e+00, to 2H 3.999e-03, to 3H 4.215e-03  (unbordered, 3H: 4.215e-03)  largest 9.786e+00  cos(null, shift) 0.7424  |J z|/|z| (all rows) 6.26e-02  a-row on null 1.07e-03  rows weighted (1+h)^1, ^2, 3H rows: 1.565e-02 8.757e-02
+H  5  unknowns  17  square J smallest 1.366e-03  bordered smallest: rows to H 0.000e+00, to 2H 3.503e-03, to 3H 3.554e-03  (unbordered, 3H: 3.554e-03)  largest 9.905e+00  cos(null, shift) 0.5477  |J z|/|z| (all rows) 3.78e-02  a-row on null 1.87e-04  rows weighted (1+h)^1, ^2, 3H rows: 1.168e-02 6.779e-02
+FAIL: bordered matrix singular
+FAIL: no phase condition: the border row is zero
+exit 1

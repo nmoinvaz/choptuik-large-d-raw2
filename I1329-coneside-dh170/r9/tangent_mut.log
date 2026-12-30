@@ -1,0 +1,5 @@
+c side, column (0, 0, 1): linearized transport against the finite difference, relative max diff p m a c  4.24e-02  3.72e-02  4.35e-02  3.98e-02
+k side, column (2, 0, 1): linearized transport against the finite difference, relative max diff p m a c  2.90e-02  7.89e-03  1.08e-02  1.13e-02
+FAIL: c side tangent differs from the finite difference by 4.4e-02
+FAIL: k side tangent differs from the finite difference by 2.9e-02
+exit 1
