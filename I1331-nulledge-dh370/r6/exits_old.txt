@@ -1,0 +1,13 @@
+near_null.py eqs 0
+near_null.py eqs --mutate=ricci 1
+near_null.py eqs --mutate=dr 1
+near_null.py eqs --mutate=gr 1
+near_null.py eqs --mutate=wave 1
+near_null.py selftest 0
+near_null.py selftest --mutate=period 1
+near_null.py selftest --mutate=order 1
+near_null.py selftest --mutate=count 1
+near_null.py selftest --mutate=gamma 1
+plot_near_null.py --check  0
+plot_near_null.py --check --mutate=drop 1
+plot_near_null.py --check --mutate=swap 1

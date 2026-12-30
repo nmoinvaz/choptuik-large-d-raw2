@@ -1,0 +1,32 @@
+## 6. Solution 2: bump a and bump b
+
+One parameter, p in units of S. Scans at two grids and two continuations; the black-hole side near p = 0 was refined
+with N = 640 runs.
+
+| solution | bump | continuation | N | runs | black holes | dispersed | neither | changes of outcome |
+|---|---|---|---|---|---|---|---|---|
+| 2 | a | 1 | 320 | 57 | 57 | 0 | 0 | 0 |
+| 2 | a | 1 | 640 | 21 | 21 | 0 | 0 | 0 |
+| 2 | a | 2 | 320 | 45 | 45 | 0 | 0 | 0 |
+| 2 | a | 2 | 640 | 21 | 21 | 0 | 0 | 0 |
+| 2 | b | 1 | 320 | 61 | 51 | 0 | 10 | 0 |
+| 2 | b | 1 | 640 | 21 | 21 | 0 | 0 | 0 |
+| 2 | b | 2 | 320 | 61 | 51 | 0 | 10 | 0 |
+| 2 | b | 2 | 640 | 21 | 21 | 0 | 0 | 0 |
+
+Runs count the scan and the refining runs. A change is a neighbor pair of different outcomes among the runs ordered by
+p.
+
+- **No scan has a dispersed run.** Bump a on [−2, 2] (N = 320), [−0.2, 0.2], [−0.06, 0.06] and, at N = 640, [−0.06,
+  0.02]: all black holes. Bump b on [−3, 3] (N = 320) and [−0.2, 0.2], N = 640 on [−0.1, 0.1]: black holes, apart from
+  10 runs of the wide scan that end non-finite or at zero scale (neither outcome).
+- **No sequence of periods.** The runs that ended as black holes near p = 0 have zeros that begin like solution 2's, but
+  their periods do not follow with solution 1's; `summary` finds no run with the sequence 2, 1, 1 (`sequence_ok`) in
+  any scan.
+- **The black hole time varies smoothly.** At bump a, N = 640, the central time of the black hole rises from u = 0.581
+  at p = −0.06 to 0.587 at p = 0.02, with no jump. The N = 320 scans include a pilot of 13 runs made before the cut rule
+  (all black holes).
+
+With these bumps the strength that would split collapse from dispersal lies beyond the ranges scanned, or does not exist
+for the family. The overlap of a bump with the three growing modes is small (section 7).
+

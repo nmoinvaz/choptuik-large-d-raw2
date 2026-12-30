@@ -1,0 +1,26 @@
+T1 s=+1: sides below and above                                 ok
+T1 s=+1: edge at p* to 1e-9                                    ok
+T2 s=+1: edge with transient and noise to 1e-6                 ok
+T1 s=-1: sides below and above                                 ok
+T1 s=-1: edge at p* to 1e-9                                    ok
+T2 s=-1: edge with transient and noise to 1e-6                 ok
+    T3 edges: 5, with the same departure swing on both sides (a zero of the increment; the others are a change of swing): 0
+T3: three modes give at least two edges (5)                    ok
+T3: each edge flips the side the planted increments give       ok
+T4: a series cut after the departure gives the same side       ok
+T5: too few swings gives no side                               ok
+T5: no plateau gives no side                                   ok
+T5: a flat series gives no side                                ok
+    fade with a flat bottom: side None, why no_plateau
+T7: a fall to a flat bottom is no echo and no side             ok
+T7: the same fall after an echo of 0.05 is a fade              ok
+    steady drift 1.045 per swing: side None, why none
+T6: a steady drift of 4.5 % per swing is no echo and no side   ok
+T6: the same drift downward is no side (4.5 %)                 ok
+    steady drift 1.055 per swing: side collapse, why None
+T6: a steady drift of 5.5 % per swing is no echo and no side   FAILED
+T6: the same drift downward is no side (5.5 %)                 FAILED
+    steady drift 1.500 per swing: side None, why no_plateau
+T6: a steady drift of 50.0 % per swing is no echo and no side  ok
+T6: the same drift downward is no side (50.0 %)                ok
+CHECK FAILED

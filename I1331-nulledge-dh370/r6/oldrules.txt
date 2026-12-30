@@ -1,0 +1,18 @@
+| outcome | rule |
+|---|---|
+| black hole | max(1 − g) ≥ 0.9; a state that is not finite, or whose edge is lost after 1 − g rose to 0.5, is a black hole |
+| dispersed | $`M(u) = \max_r r\lvert\phi_r\rvert`$ below a fraction of its running maximum |
+| neither | `undecided_nan` (not finite with no rise), `undecided_scale` (scale below the grid), `zeros` (p = −1, zero field) |
+
+Δ of a solution is $`2\ln(\text{interval}_k/\text{interval}_{k+1})`$ for consecutive intervals between zeros of
+$`\phi_r(0)`$. A pair is labeled solution 2 or 1 when Δ is within 0.5 % of 2.90256 or 2.38919 (`label_periods`).
+
+**The dispersal fraction was 0.1 in every scan and tune.** The check `near_null.py dispcheck` reruns a strength at
+another fraction. At 0.001, several runs that were dispersed at 0.1 are black holes that form later (for example the
+scale family on solution 2 at p = −0.65, N = 640, u = 0.859; on solution 1 at p = −6×10⁻⁴). So the tunes at p* =
+−5.126×10⁻⁴ (scale family, solution 1, N = 640), 0.19112 (bump a, solution 1, N = 640) and −0.60739 (scale family,
+solution 2, N = 640) had found the edge of a lull, not of an outcome. From then on the fraction is 0.001, every run
+dispersed at 0.1 was redone (54 scan runs), and the tunes were redone. The old tunes are kept in the raw folder
+(`tunes_r0/`). The table and the picture use, for each (family, grid, p), the run at 0.001 when it exists; a dispersal
+at 0.1 that was not redone is left out. A black hole at 0.1 is one at 0.001 too, so the scans of solution 2's bump
+families, which hold no dispersed run, are unaffected.

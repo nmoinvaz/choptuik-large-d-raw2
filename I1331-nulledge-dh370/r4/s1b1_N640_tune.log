@@ -1,0 +1,13 @@
+1.0000000000000001e-05 fade  j=4 peaks 5 zeros 5 u=0.743297
+0.0001 fade  j=3 peaks 6 zeros 6 u=0.747464
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/nulledge/solver/matter/near_null_edge.py", line 417, in <module>
+    cmds[args[0]](args[1:])
+    ~~~~~~~~~~~~~^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/nulledge/solver/matter/near_null_edge.py", line 179, in tune_main
+    r = nn.ksect(lambda p: SHORT.get(f(p)["side"]), lo, hi, procs, tol, 60,
+                 log=lambda a, b: print("bracket %.17g %.17g" % (a, b), flush=True))
+  File "/home/nathan/Worktrees/choptuik-large-d/nulledge/solver/matter/near_null.py", line 453, in ksect
+    assert flo != fhi and flo in ("bh", "dis") and fhi in ("bh", "dis"), (flo, fhi)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('dis', 'dis')

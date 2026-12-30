@@ -139,3 +139,71 @@ ratios are 0.9985 and 0.952 for the fade side at the edge: a change-of-swing edg
   Predicted two edges: right. Cause of the difference to continuation 1 (3 peaks everywhere, in the s2:a:1 scans at N 320 and 640) not known:
   to report (the note says the continuation does not matter, but it compares 1 and 2 only).
 - Tune A at N 640, 2 procs, tol 1e-9: forecast 35 min. Tune B follows after the gauss10 scan ends. Result: p_A near -0.0410 to 4 digits.
+
+## Score of the second gauss10 scan (04:08 UTC, stopped after 2 of 9 points)
+- p 0.8403 and 0.8403375: no plateau in 46 and 47 peaks (peaks 0.046, 0.035, 0.007, then 1e-4 and below): a plain fade that never holds an
+  echo. Each run cost 8 min through the stages 12 to 48. Forecast of a change of side in 25 min: missed. The first task's p* 0.84045 lies
+  past 0.8403375 at the 1e-4 level; the rule needs the plateau, so only runs within about 1e-5 of the tuned value can be decided.
+- Next: 4 runs at 6 points 0.8404..0.8405 at N 320 with the stage cap, 2 procs, forecast 20 min.
+
+## Score of tune A (04:18 UTC) and forecast of tune B
+- Tune A N 640: edge -0.040953817597396101 .. -0.040953817581909052 (width 1.5e-11), 30 min (forecast 35). Right.
+- Tune B (s2:a:0, N 640, -0.002..0, tol 1e-9, 2 procs), forecast 35 min, result near -0.0005 to -0.001 (fade j 3 below, collapse j 4 above).
+
+## Score of the third gauss10 scan (04:29 UTC, stopped, 0 records in 25 min) and forecast of the fourth
+- p 0.8404..0.8405 (6 points): each run past stage 32 after 7 min, none decided: the field of a Gaussian settles into an echo only for
+  the swings that the offset p - p* leaves free (1e-4 offset gives 2 to 3 swings of growth before the departure), too few for a plateau.
+  Forecast 20 min missed. The tune of the first task (Section 4 (b)) put p* at 0.84045093 (N 320) and 0.84045102 (N 640).
+- Fourth scan: gauss10 N 320, p 0.84045073..0.84045113 (5 points, offset 2e-7), 2 procs. Forecast 30 min (a fade run at stage 48 takes 12 min);
+  expect a change of side between 0.84045083 and 0.84045103.
+
+## Cause test of the early end for solution 2 (04:32 UTC)
+- Fourth gauss10 scan stopped at once and moved after the test (no records lost: nothing had finished). Reason: solution 2 grows 3500 per
+  swing in its fastest mode, so a seed of 1e-4 from the node spacing of the base cone (4000 nodes over R1 for continuation 0, over 1.2 R1
+  for continuation 1) decides the third swing; this would explain why continuation 0 and 1 give different outcomes at the same p.
+- Test: base cones of solution 2 with 16000 nodes (continuations 0 and 1, 3 min each), then s2:a:0 and s2:a:1 at p = -0.04 and -0.001, N 640.
+  Forecast: with K 16000 the peaks P3 of the two continuations move by more than 10 % (the seed moves), or they agree with each other (the
+  seed was the spacing). If P3 at K 16000 equals that at K 4000 within 2 %, the spacing is not the cause.
+
+## Score of the K 16000 test (04:36 UTC) and forecast of the cut test
+- K 16000: s2:a:0 at p = -0.04 and -0.001, N 640: 4 peaks, fade j 3 (u 0.5956 and 0.6031, K 4000: 0.5947 and about 0.602), the same
+  outcome as at K 4000; s2:a:1 stays at 3 peaks (too_few, u 0.5894 and 0.5918). The seed of the base cone's spacing (data change 8e-8 S)
+  is not the cause. Forecast "P3 moves by more than 10 % or agrees": missed on both counts (it did not move).
+  The base cones differ inside R1 by 1e-7 S between continuations 0 and 1, and the S of the two differs by 3.6e-5 (the max sits at the edge).
+- Cut test (r6/trunc.py): s2:a:1 data cut at X R1, X = 0.7, 0.85, 1.0, 1.1, 1.2, 1.5, p = -0.04, N 640, 2 procs beside tune B. 2 min per run, 8 min total.
+  Prediction if only the data inside the ingoing ray mattered: the same peaks for all X. If the end of the data seeds the swing: X = 1.0 gives
+  4 peaks (as continuation 0) and X >= 1.1 gives 3.
+
+## Score of the cut test (04:47 UTC)
+- s2:a:1 at p = -0.04, N 640, data cut at X R1: X = 1.0, 1.1, 1.2, 1.5 all give the same 3 peaks [0.0775, 0.0759, 0.890] and a black hole
+  (X >= 1.1 are bit-identical, u = 0.58309); X = 0.85 and 0.7 (inside the ingoing ray, the data are then wrong) fade early. So the data
+  beyond R1 do not matter, as the note says, but the s2:a:0 result (4+ peaks) is not the s2:a:1 data cut at R1 (3 peaks):
+  the two base cones differ by 1e-7 of S inside R1. A seed of 1e-7 is enough to change the outcome at swing 3, which is what growth 52 x 380 x 3500 predicts.
+  Forecast "X = 1.0 gives 4 peaks": missed (3 peaks).
+- N 320 scan of s2:a:0, 29 points, -0.046..0.01, 2 procs, forecast 40 min (N 640 took 50 min on 2 procs), expected edges A near -0.041 and B near -0.0005.
+- N 320 scan of s2:a:0 finished 04:55 (faster than forecast, 6 min): 19 fade, 3 collapse, 7 too_few; edges A in -0.042..-0.04 and B in -0.004..-0.002,
+  the same two as at N 640. Tunes of A then B at N 320, tol 1e-9, 2 procs, forecast 20 min each; A near -0.041, B near -0.0005..-0.003.
+- Tune B of s2:a:0 at N 640 finished 04:59: bracket -0.00046151124424894817 .. -0.00046151124405775004 (width 2e-13 in the last, non-monotone pairs
+  down at 1e-10 as in the fixed-bump tunes). Periods at the edge [2.902, 2.90-2.906]: solution 2 twice and then no solution 1.
+  F 1.03 puts B at -4.4e-4..-2.2e-4, F 1.10 at -1.3e-3..-6.7e-4, F 1.25 at -8e-3..-4e-3: B is a threshold edge like A, not a zero. Forecast
+  (result near -0.0005..-0.001, ~35 min): the value held, the time was 41 min.
+- s2:b:0 N 320 scan, 41 points -0.3..0.3 (the first task's b scan covered +-3 with a step of 0.15 and 0 changes of outcome), 2 procs, forecast 10 min, expected 0..2 edges.
+- s2:b:0 N 320 coarse scan (-0.3..0.3, 41 points, finished 05:00, 1 min): 40 of 41 runs end with 1-3 peaks (black hole in the first swings, u 0.17..0.49);
+  only p = 0 reaches 4 peaks (u 0.599). Bump b is stronger than a at equal p. Fine scan -0.015..0.015, 41 points, forecast 6 min, expected 0..2 edges between 4 peaks.
+- N 320 tunes of s2:a:0 (finished 05:15, 17 min): A = -0.04090177906..-0.04090177905 (N 640: -0.0409538176), B = -0.003928611007 (N 640: -0.000461511244). A moves by 0.13 %
+  between grids, B by a factor 8.5. Forecast A near -0.041 held; B "-0.0005..-0.003" held at both ends.
+- s2:b:0 at N 320, p log-spaced (finished 05:18): p -1e-4..-1e-6 too_few (2-3 peaks), -1e-7..1e-7 collapse (j 3, 4 peaks), 1e-6 fade j 3 (4 peaks),
+  1e-5 no_plateau (6 peaks). So there is an edge for bump b between 1e-7 and 1e-6 (the first task's scan of bump b used steps of 0.15 and could not see it).
+  Tune at N 320, tol 1e-13, 2 procs, forecast 15 min; then N 640 on the same bracket, forecast 40 min.
+- s2:b:0 at N 640 (05:23): p = -1e-7 and 0 collapse (j 3 and j 4), p = 1e-7 and 1e-6 fade (j 3); the edge lies in 0..1e-7 (N 320: about 9.1e-7, ratio > 9).
+  Tune N 640 on 0..1e-7, tol 1e-14, 2 procs, forecast 40 min, result in 0..1e-7.
+- Tune of s2:b:0 at N 320 finished 05:32 (13 min): edge 9.11294010e-7 (bracket 4e-16). N 640 bracket now 8.9e-8..1e-7 (ratio about 10, not 4).
+- Control with bump b on solution 1: FIXED:s1:b:1:0.1 (scale q tuned), N 320 scan q -0.02..0.02, 41 points, 2 procs, forecast 15 min,
+  expected one or two edges (the scale family on solution 1 is a growing mode direction, so one edge near q = 0 + a shift from the bump).
+- FIXED:s1:b:1:0.1 N 320, q -0.02..0.02 (05:32): 41 of 41 black holes after one swing: bump b at p0 = 0.1 collapses at once, and q within 0.02 cannot undo it, so this is not the
+  control the task asks for. Replaced by the one-parameter bump b on solution 1 (s1:b:1) at p = +-1e-8..1e-4, N 320, 2 procs, forecast 8 min, expected an edge below 1e-5 as on solution 2.
+- s1:b:1 N 320 (05:35): |p| <= 1e-5 collapse j 4 (4 peaks, u 0.7389, the base cone's own end), p = -1e-4 collapse j 3, p = +1e-4 fade j 3 (6 peaks). One edge in 1e-5..1e-4 for a
+  sign of p; the first task found none in [-1.5, 1.5] (step 0.15). Tune at N 320 then N 640, tol 1e-12, 2 procs, forecast 15 + 40 min, expected edge near 3e-5 with two periods of solution 1.
+s1:b:1 N640 first tune (1e-5..1e-4) crashed: both ends fade (edge below 1e-5 as N^-2 predicts ~5e-6); run at 0 and 3e-6 collapse; retune 3e-6..1e-5 started 05:57, forecast edge ~5e-6, 2 periods near 2.389, ~25 min
+gauss10 N320 narrow run at p 0.84045093 and 0.84045083 (old-rule tune p* 0.84045093), started 06:02; forecast: ~16 min, plateau 0.054 and 2 periods near 2.389 at the p*, a fade without plateau at the other (a run of 8 min earlier)
+gauss10 N320: 0.84045093 fade j5 (10 peaks), 0.84045103 collapse j4 -> bracket; tune started 06:11 tol 1e-10, forecast edge within 3e-8 of 0.8404510 (old-rule p* 0.84045093 differs by the rule), 25 min, periods 2.380 2.393 like the old tune
