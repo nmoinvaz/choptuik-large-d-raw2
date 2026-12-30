@@ -12,3 +12,7 @@ Folders: `bg/` samples of the stored states (npz), `r1/`... one folder per round
 Step 2 (2026-12-30): `s2/` the collapse cases (logs, .rays files, done.txt), `c1/` the dropped-term control, `d1/` a dense-sampling run
 (960 directions, 0.05 per group), `m1/` `m2/` the start set of the collapse program counted inside solution 1, `nc/` the diffs of the
 null-cone crate (`raymax_crate2.diff` start columns, `raymax_crate3.diff` start columns and ray tracking) and the sha256 of the binaries.
+
+Step 2/3 (2026-12-30 to 31): `n4/` reruns of the ring fraction for gauss D 3.475, 3.55 and 3.7, `m3/` the matched start set at 24 and 96
+phases (`matched_<D>.csv/.log`), `d4/` the D 4 anchor cases of the brief, `rawpush.sh` the script that copies these folders here.
+The bisection scan files (`s2/work_*/d_*.csv`, `d_*.txt`) are not kept; each case's p* and p_ring are in its log under `s2/logs/`.

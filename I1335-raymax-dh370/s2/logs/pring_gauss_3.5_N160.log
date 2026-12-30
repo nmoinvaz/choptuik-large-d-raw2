@@ -1,10 +1,22 @@
-Traceback (most recent call last):
-  File "/home/nathan/Worktrees/choptuik-large-d/raymax/solver/newmath/ring_threshold.py", line 648, in <module>
-    cmds[ARGS[0]]()
-    ~~~~~~~~~~~~~^^
-  File "/home/nathan/Worktrees/choptuik-large-d/raymax/solver/newmath/ring_threshold.py", line 440, in cmd_pring
-    lo, hi = bisect_pring(fam, n, N, float(KW["lo"]), float(KW["hi"]), float(KW.get("tol", 1e-10)), KW["log"], KW.get("extra", "").split())
-             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/nathan/Worktrees/choptuik-large-d/raymax/solver/newmath/ring_threshold.py", line 421, in bisect_pring
-    raise RuntimeError("bracket does not hold")
-RuntimeError: bracket does not hold
+p_ring in (0.72122053079307, 1.42244106158614)
+p_ring in (1.0718307961896, 1.42244106158614)
+p_ring in (1.0718307961896, 1.24713592888787)
+p_ring in (1.15948336253874, 1.24713592888787)
+p_ring in (1.15948336253874, 1.20330964571331)
+p_ring in (1.15948336253874, 1.18139650412602)
+p_ring in (1.17043993333238, 1.18139650412602)
+p_ring in (1.17043993333238, 1.1759182187292)
+p_ring in (1.17317907603079, 1.1759182187292)
+p_ring in (1.17454864738, 1.1759182187292)
+p_ring in (1.17454864738, 1.1752334330546)
+p_ring in (1.17454864738, 1.1748910402173)
+p_ring in (1.17454864738, 1.17471984379865)
+p_ring in (1.17454864738, 1.17463424558932)
+p_ring in (1.17459144648466, 1.17463424558932)
+p_ring in (1.17459144648466, 1.17461284603699)
+p_ring in (1.17459144648466, 1.17460214626082)
+p_ring in (1.17459144648466, 1.17459679637274)
+p_ring in (1.17459144648466, 1.1745941214287)
+p_ring in (1.17459144648466, 1.17459278395668)
+p_ring in (1.17459211522067, 1.17459278395668)
+pring gauss n=1.5 N=160: 1.17459211522067 1.17459278395668
