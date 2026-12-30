@@ -84,3 +84,14 @@ Forecast of the joint delta: 1e-7. Result: 3e-11 to 4e-11 (see r7/delta_*.json).
 Forecast of the time per pass: 90 to 150 s. Result: about 100 s. Right.
 Claim 2 after the fix: closes, rho 1.1e-3 (before: 1.55e-3), a unchanged [-19.8301, -19.8282], b moved from [-19.96, -19.89] to [-40.75, -40.63]; a/b > 0 either way.
 Claim 5, stable ring (r7/twist_stable.json, order 24, 128 steps, 137 s): rotation number [0.17887441, 0.17887587], twist Im d [-262.744, -261.446], Re d contains 0 (+-0.66). No forecast for claim 5 was written before the run: the plan note's rotation number 0.1786 was a rough estimate from the float trace, and is not scored.
+
+## Float64 orbit check of the twist (r7/twist_float), written at 07:04 UTC, after the launch at 06:56
+
+No forecast was written before the launch. Written now, before the result is read: 800 iterates of 3 orbits at 1.5 s per RK4 map is about 1 h per process,
+so the runs end near 08:00 UTC. The Richardson slope should be near Im d = −262 (enclosure [−262.744, −261.446]) if the certificate and the float map agree;
+a slope off by more than a few percent is a discrepancy to report. Not scored as a forecast of the launch.
+
+Result at 07:19 UTC: both runs ended after about 23 min, not 1 h (the time estimate was wrong by a factor of 2.6). Slopes per |w|^2, amplitude 2e-3, 4e-3, 8e-3:
+start offset +: −259.8, −260.6, −270.5, Richardson −259.6. Start offset flipped (`--mutate=sign`): −265.8, −263.9, −270.1, Richardson −266.4.
+The certified Im d is in [−262.744, −261.446]. The two float estimates lie either side of it, 1.2% below and 1.4% above its ends' range, and differ from each other by 2.6%.
+So the estimate agrees to about 2%, which is the scatter between the two starts (iterates, RK4 error 3e-11 per map and the amplitude convention); it is numerical evidence, not a tight check.
