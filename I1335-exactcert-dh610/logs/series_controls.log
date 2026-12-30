@@ -1,0 +1,57 @@
+== none
+python-flint 0.9.0, FLINT 3.6.0, prec 256
+D 4 n 60 K 24 w 0.015107: operators 0.0 s, sweep 4.1 s, enclosure 2.4 s
+  r_q             2.661e+03
+  r_W             1.825e+03
+  rt_q            2.661e+03
+  Taylor x(w) against the float64 flow (Lawson-RK4, 400 steps): 1.670e-12
+  float64 residual sampled at tau = 0, w/2, w: 1.084e-11
+  eps_r = ||r||_q + ||r||_W = 4.486e+03
+  degree 60 against 90: l1 distance of x(w) 5.703e-10, residual bounds times w 6.776e+01
+PASS series
+exit 0
+== coef
+python-flint 0.9.0, FLINT 3.6.0, prec 256
+D 4 n 60 K 24 w 0.015107: operators 0.0 s, sweep 4.1 s, enclosure 2.4 s
+  r_q             2.661e+03
+  r_W             1.825e+03
+  rt_q            2.661e+03
+  Taylor x(w) against the float64 flow (Lawson-RK4, 400 steps): 3.585e-07
+  float64 residual sampled at tau = 0, w/2, w: 2.339e-05
+  eps_r = ||r||_q + ||r||_W = 4.486e+03
+FAIL residual_sample: float64 residual 2.339e-05 above the order-K residual term 1.533e-19 (+1e-9)
+exit 1
+== tail
+python-flint 0.9.0, FLINT 3.6.0, prec 256
+D 4 n 60 K 24 w 0.015107: operators 0.0 s, sweep 4.1 s, enclosure 2.3 s
+  r_q             1.533e-19
+  r_W             9.660e-21
+  rt_q            0.000e+00
+  Taylor x(w) against the float64 flow (Lawson-RK4, 400 steps): 1.670e-12
+  float64 residual sampled at tau = 0, w/2, w: 1.084e-11
+  eps_r = ||r||_q + ||r||_W = 1.630e-19
+  degree 60 against 90: l1 distance of x(w) 5.703e-10, residual bounds times w 3.780e-20
+PASS series
+exit 0
+== none
+  eps_r = ||r||_q + ||r||_W = 4.486e+03
+  degree 60 against 90: l1 distance of x(w) 5.703e-10, residual bounds times w 6.776e+01
+PASS series
+exit 0
+== tail
+  eps_r = ||r||_q + ||r||_W = 1.630e-19
+  degree 60 against 90: l1 distance of x(w) 5.703e-10, residual bounds times w 3.780e-20
+FAIL higher_degree: distance 5.703e-10 above 10 w (eps_n + eps_n2) = 3.780e-19
+exit 1
+== otherD
+python-flint 0.9.0, FLINT 3.6.0, prec 256
+FAIL state_of_another_D: orb4_n80.npz has D 4.0 but --D 3.46
+exit 1
+== none
+  degree 60 against 90: l1 distance of x(w) 5.703e-10, residual bounds times w 6.776e+01
+PASS series
+exit 0
+== coef
+  eps_r = ||r||_q + ||r||_W = 4.486e+03
+FAIL residual_sample: float64 residual 2.339e-05 above the order-K residual term 1.533e-19 (+7.2e-11)
+exit 1

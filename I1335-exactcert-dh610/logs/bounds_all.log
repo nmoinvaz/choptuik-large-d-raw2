@@ -1,0 +1,15 @@
+ok   B1_a_norm: largest sample/bound 1.000000 (sup|A_p f| / (sup|f|/(p+1)), 5 k, 7 exponents, 41 functions each; f = 1 gives 1)
+ok   B5_profile_A: largest sample/bound 0.999984 (p_{A_p f}(xi) / (xi^-(p+1) int_0^xi t^p p_f), 241 shells)
+     B6 m = 0.111005, 1/m = 9.0086
+ok   B6_divs: largest sample/bound 0.941739 (sup_{xi dE}|f/s| / (p_f(xi)/(xi m)), f(0) = 0)
+ok   B3_coeff: largest sample/bound 0.574150 (|f_m| / (2 exp(-m eta_a) sup_{E_a}|f|))
+ok   B3_l1: largest sample/bound 0.013513 (||f||_{l1,eta*} / (C*_a sup_{E_a}|f|), C*_a = 201.8384 (closed-form bound 401.0008))
+ok   B4c_volterra: largest sample/bound 0.906614 (||y - y~|| / (||res|| (1 + l||c|| G_a^l/(j+1))), 18 planted cases; largest ||y-y~||/||res|| = 1.117)
+ok   B4b_riccati: largest sample/bound 0.470580 (||chat - y|| / (2A), 4 planted cases, all 4AB < 1: 0.0035, 0.006, 0.0026, 0.0091)
+     D 4.0: hat identities max 5.53e-13; section 5.1 vs exact Jacobian rel 4.88e-13; exact Jacobian vs central differences (h 1e-5) rel 8.43e-09
+     D 3.46: hat identities max 3.80e-13; section 5.1 vs exact Jacobian rel 6.32e-13; exact Jacobian vs central differences (h 1e-5) rel 1.55e-07
+     D 3.2: hat identities max 5.72e-13; section 5.1 vs exact Jacobian rel 3.81e-13; exact Jacobian vs central differences (h 1e-5) rel 3.17e-08
+ok   S2_hat_identities: largest sample/bound 0.005720 (max over D 4, 3.46, 3.2 of the 6 residuals / 1e-10)
+ok   S51_linearization: largest sample/bound 0.000632 (section 5.1 against cone_core's exact Jacobian, relative difference / 1e-9)
+ok   S51_jacobian_fd: largest sample/bound 0.155009 (cone_core's exact Jacobian against central differences, relative difference / 1e-6)
+PASS

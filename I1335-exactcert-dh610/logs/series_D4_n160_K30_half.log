@@ -1,0 +1,17 @@
+python-flint 0.9.0, FLINT 3.6.0, prec 256
+D 4 n 160 K 30 w 0.007554: operators 0.7 s, sweep 49.8 s, enclosure 12.0 s
+  riccati_defect  1.441e-29
+  riccati_cond    1.691e-24
+  e_chat          1.229e-26
+  e_chi           2.903e-22
+  e_beta          1.369e-20
+  e_Z             8.036e-19
+  e_M             3.707e-19
+  e_w             5.605e-22
+  r_q             2.446e-17
+  r_W             1.656e-17
+  rt_q            2.446e-17
+  residual terms by order (q): 5.5e-30 1.2e-28 8.7e-28 2.0e-27 2.9e-27 1.7e-27 8.8e-28 3.3e-28 7.5e-29 2.4e-29 4.3e-30 7.3e-31 1.3e-31 1.5e-32 2.1e-33 2.3e-34 2.2e-35 2.7e-36 2.2e-37 1.9e-38 1.6e-39 1.1e-40 9.3e-42 6.9e-43 4.5e-44 3.7e-45 3.1e-46 3.7e-47 5.8e-48 8.5e-49 8.2e-36
+  Taylor x(w) against the float64 flow (Lawson-RK4, 400 steps): 1.942e-12
+  eps_r = ||r||_q + ||r||_W = 4.103e-17
+PASS series
