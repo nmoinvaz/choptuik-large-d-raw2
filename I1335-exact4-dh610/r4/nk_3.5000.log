@@ -1,0 +1,27 @@
+/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/rt_nk_test.py:219: DeprecationWarning: `block_diag` is switching to the sparse array interface.
+
+        For the case where input arrays are numpy arrays, this function is
+        switching to returning a sparse array instead of sparse matrix.
+        Recover the sparse matrix return value by making one input a sparse matrix.
+        For example, block_diag([coo_matrix(A), B]).
+        Avoid this message for sparse array output using block_diag([coo_array(A), B]).
+        For more information, see the spmatrix to sparray migration guide
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+
+        This function will be changed no earlier than v1.20.
+        
+  else:
+D 3.5  grid 24x81  L 6889  kappa (0.2, 0.2)  Jacobian in coefficients 16s
+  2081 products B(e_a, e_b) in 5s
+  K  6 Nb  10 |B|   711  Z 1.310e+02 (leak 1.310e+02, tail 1.296e+02 = block rows 1.17e+02, tail rows 1.34e+01)  Y 7.012e+00 (|F| 1.497e+01)  C 2.717e+02  r_- none  99s (X 2s)
+  K  6 Nb  20 |B|  1176  Z 4.973e+01 (leak 3.622e+01, tail 4.973e+01 = block rows 4.55e+01, tail rows 8.12e+00)  Y 1.060e+00 (|F| 6.290e+00)  C 4.905e+02  r_- none  102s (X 3s)
+  K  6 Nb  30 |B|  1641  Z 1.933e+01 (leak 1.576e+01, tail 1.933e+01 = block rows 1.45e+01, tail rows 6.18e+00)  Y 2.753e-01 (|F| 2.305e+00)  C 5.209e+02  r_- none  97s (X 6s)
+  K  6 Nb  40 |B|  2106  Z 9.741e+00 (leak 9.736e+00, tail 9.741e+00 = block rows 5.99e+00, tail rows 5.29e+00)  Y 1.435e-01 (|F| 1.124e+00)  C 5.382e+02  r_- none  107s (X 8s)
+  K  6 Nb  50 |B|  2571  Z 6.761e+00 (leak 6.761e+00, tail 6.656e+00 = block rows 3.35e+00, tail rows 4.90e+00)  Y 1.199e-01 (|F| 8.320e-01)  C 5.405e+02  r_- none  107s (X 13s)
+  K  6 Nb  60 |B|  3036  Z 5.347e+00 (leak 4.760e+00, tail 5.347e+00 = block rows 2.50e+00, tail rows 4.77e+00)  Y 1.156e-01 (|F| 7.655e-01)  C 5.410e+02  r_- none  107s (X 17s)
+  K  6 Nb  70 |B|  3501  Z 5.354e+00 (leak 3.554e+00, tail 5.354e+00 = block rows 2.50e+00, tail rows 4.75e+00)  Y 1.149e-01 (|F| 7.512e-01)  C 5.411e+02  r_- none  155s (X 24s)
+  K  2 Nb  60 |B|  1332  Z 4.032e+01 (leak 4.032e+01, tail 1.400e+01 = block rows 9.45e+00, tail rows 8.30e+00)  Y 2.894e+00 (|F| 6.960e+00)  C 4.101e+02  r_- none  127s (X 4s)
+  K  4 Nb  60 |B|  2184  Z 6.891e+00 (leak 6.103e+00, tail 6.891e+00 = block rows 3.20e+00, tail rows 6.07e+00)  Y 5.216e-01 (|F| 2.475e+00)  C 5.136e+02  r_- none  114s (X 10s)
+  K  8 Nb  60 |B|  3888  Z 5.666e+00 (leak 5.386e+00, tail 5.666e+00 = block rows 2.87e+00, tail rows 3.78e+00)  Y 2.847e-02 (|F| 2.258e-01)  C 5.487e+02  r_- none  136s (X 37s)
+  K 10 Nb  60 |B|  4740  Z 5.849e+00 (leak 5.603e+00, tail 5.849e+00 = block rows 3.29e+00, tail rows 3.38e+00)  Y 8.929e-03 (|F| 6.967e-02)  C 5.508e+02  r_- none  161s (X 53s)
+FAIL: Z = 5.849e+00 >= 1 at the block K 10 Nb 60 (leak 5.60e+00, tail 5.85e+00)

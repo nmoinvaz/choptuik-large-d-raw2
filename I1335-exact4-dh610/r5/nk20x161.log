@@ -1,0 +1,6 @@
+D 4.0  grid 20x161  L 11341  kappa (0.2, 0.2)  Jacobian in coefficients 42s
+  1281 products B(e_a, e_b) in 8s
+  K  8 Nb 100 |B|  6508  Z 3.509e+00 (leak 2.877e+00, tail 3.509e+00 = block rows 2.14e+00, tail rows 1.87e+00)  Y 3.543e-01 (|F| 2.218e+01)  C 3.313e+02  r_- none  397s (X 113s)
+  K  8 Nb 120 |B|  7718  Z 3.509e+00 (leak 2.877e+00, tail 3.509e+00 = block rows 2.14e+00, tail rows 1.87e+00)  Y 3.709e-01 (|F| 2.214e+01)  C 3.313e+02  r_- none  351s (X 129s)
+  K  8 Nb 140 |B|  8928  Z 3.514e+00 (leak 2.877e+00, tail 3.514e+00 = block rows 2.14e+00, tail rows 1.87e+00)  Y 3.785e-01 (|F| 2.453e+01)  C 3.314e+02  r_- none  375s (X 150s)
+FAIL: Z = 3.514e+00 >= 1 at the block K 8 Nb 140 (leak 2.88e+00, tail 3.51e+00)

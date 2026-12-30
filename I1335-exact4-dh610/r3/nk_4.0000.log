@@ -1,0 +1,15 @@
+/home/nathan/Worktrees/choptuik-large-d/exact4/solver/rt/rt_nk_test.py:218: DeprecationWarning: `block_diag` is switching to the sparse array interface.
+
+        For the case where input arrays are numpy arrays, this function is
+        switching to returning a sparse array instead of sparse matrix.
+        Recover the sparse matrix return value by making one input a sparse matrix.
+        For example, block_diag([coo_matrix(A), B]).
+        Avoid this message for sparse array output using block_diag([coo_array(A), B]).
+        For more information, see the spmatrix to sparray migration guide
+        https://docs.scipy.org/doc/scipy/reference/sparse.migration_to_sparray.html
+
+        This function will be changed no earlier than v1.20.
+        
+  return sps.block_diag(blocks, format="csr")
+D 4.0  grid 24x81  L 6889  kappa (0.2, 0.2)  Jacobian in coefficients 10s
+  K  6 Nb  60 |B|  2831  Z 2.105e+01 (leak 3.936e+00, tail 2.105e+01 = block rows 2.53e+00, tail rows 2.10e+01)  Y 1.658e-02 (|F| 1.116e-01)  C 4.181e+02  r_- none  1070s

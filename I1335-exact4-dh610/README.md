@@ -20,3 +20,12 @@ Commands, from the checkout's `solver/rt/` with `OPENBLAS_NUM_THREADS=1 OMP_NUM_
     cone_orbit.py --start orb4_n30.npz --n N [--D D] --sb 1.05 --h 0.003 --out w*_nN.npz
     cone_closing.py w*_n80.npz --h 0.003 --kmax 75 --k1 40,45,50,55,60,65,70 --lift 130 --csv close_n80.csv
     cone_closing.py w*_nN.npz --h 0.003 --kmax 20 --k1 10 --skip_S --lift 130 --lift_only --csv lift.csv
+- `r2/`: round 2. Fourier x Chebyshev (RT) states: `rt4_24x41/` (D 4), `walk24_D3.9 .. 3.4` (24x41 walked down in D),
+  `rt_D4.0000_24x81.npz`, `rt_D3.5000_24x81.npz`, the refine logs and the two diagnostic scripts.
+- `r3/`: round 3. **Void**: first 24x81 block ladder, whose K ladder had an artefact in the Nyquist columns. Kept for
+  the record; no number of the notes comes from it.
+- `r4/`: round 4. `rt_nk_test.py nk` runs on 24x81, D 4 and D 3.5 (`nk_*.log`, `nk_*.csv`), the kappa scan
+  (`nk_kappa_*`) and the mutation controls on real data (`mut_*.log`).
+- `r5/`: round 5. The 48x41, 48x81 and 20x161 grids: states, refine logs, `nk*.log`, `.err` (peak memory from
+  `/usr/bin/time`), `nk_*.csv`, the off-block profiles `prof_*.csv`, and `orb/` (cone_orbit.py restart and `--mutate=nojump`).
+- `forecast.md`: the forecast written before the block tests and its scoring.
