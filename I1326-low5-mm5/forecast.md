@@ -56,3 +56,12 @@ Score (21:28 UTC): failed. A restart at 1e-26 then 1e-30 left the solution (f64 
 
 ## Second setting at 96 points, D 7 to 6.25 (nodes kind, 2 threads)
 Forecast: 2 hours for the six, each within 1e-7 of the walk's Delta, rows under 3e-7.
+
+## D 6 on 128 points again, from the state the refused solve ended at (2026-12-30 22:01 UTC)
+The refused solve reused exact factors after a step of 3.8e-5. Forecast: new factors there converge it, 40 to 60 minutes on 3 threads,
+Delta within 1e-6 of 10.466230, rows under 3e-7.
+Score (22:22 UTC): met. Six of six, the largest difference 5.1e-8 (D 6.5), the longest 544 s.
+
+## Three more points at 96, D 6.9, 6.7, 6.35 (2026-12-30 22:22 UTC)
+The leave-one-out rule needs nine points. Forecast: under 1 hour for the three on 2 threads, each within 1e-6 of a polynomial in
+1/D through the six solved ones, rows under 3e-7.
