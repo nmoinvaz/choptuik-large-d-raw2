@@ -1,0 +1,22 @@
+  M 64, nodes [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+  M 64, nodes [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+  M 64, nodes [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+  M 64, nodes [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+  M 64, nodes [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+from  at/g/5_D5.031250000000006.rts at/g/5_D4.931250000000007.rts at/g/5_D5.131250000000006.rts at/g/5_D4.831250000000007.rts at/g/5_D5.2312500000000055.rts
+predict rc 0
+  M 64, nodes [0.08138859850646345, 0.18936491343226483, 0.2973412283580662, 0.40531754328386765, 0.513293858209669, 0.6212701731354703, 0.7292464880612716, 0.8372228029870731]
+  Newton |F| 1.3e-6 4.0e-13 3.3e-15 2.1e-18 2.3e-20 1.6e-23 3.2e-25 2.5e-28; Tol; 1 f64 Jacobians, 6 updates; 4033 unknowns, 166.7 s
+SOLVED D 5 Delta 5.91816590881943329765340245 M 64; constraint 2.0e-12, top quarter of harmonics 1.3e-10, series ends: centre 1.0e-47, light cone 2.9e-50; constraint at x 0.8372228029870731
+M 64 rc 0 09:52:43
+  M 96, nodes [0.05425906539062886, 0.17386232308035937, 0.2934655807700898, 0.4130688384598204, 0.5326720961495508, 0.6522753538392813, 0.7718786115290117, 0.8914818692187423]
+  Newton |F| 1.3e-6 4.0e-13 3.3e-15 2.1e-18 2.3e-20 1.6e-23 3.2e-25 2.5e-28; Tol; 1 f64 Jacobians, 6 updates; 4033 unknowns, 465.1 s
+SOLVED D 5 Delta 5.91816590881943329765340245 M 64; constraint 2.0e-12, top quarter of harmonics 1.3e-10, series ends: centre 1.0e-47, light cone 2.9e-50; constraint at x 0.8372228029870731
+M 64 rc 0 09:58:06
+  M 96, nodes [0.05425906539062886, 0.17386232308035937, 0.2934655807700898, 0.4130688384598204, 0.5326720961495508, 0.6522753538392813, 0.7718786115290117, 0.8914818692187423]
+  Newton |F| 1.1e-11 3.8e-22 1.7e-28; Tol; 1 f64 Jacobians, 1 updates; 6049 unknowns, 677.5 s
+SOLVED D 5 Delta 5.91816590881943329765340126 M 96; constraint 1.8e-18, top quarter of harmonics 2.3e-15, series ends: centre 2.7e-50, light cone 1.8e-50; constraint at x 0.8914818692187423
+M 96 rc 0 10:04:08
+  Newton |F| 1.1e-11 3.8e-22 1.7e-28; Tol; 1 f64 Jacobians, 1 updates; 6049 unknowns, 1209.7 s
+SOLVED D 5 Delta 5.91816590881943329765340126 M 96; constraint 1.8e-18, top quarter of harmonics 2.3e-15, series ends: centre 2.7e-50, light cone 1.8e-50; constraint at x 0.8914818692187423
+M 96 rc 0 10:18:29

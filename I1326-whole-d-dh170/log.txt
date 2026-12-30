@@ -1,0 +1,39 @@
+== regrid out-modesD4/states/s2_d4p13_M48.rts s0_M64.rts --M=64 09:26:08
+  M 64, nodes [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+rc 0
+== newton s0_M64.rts s_M64.rts 09:26:08
+  Newton |F| 4.2e-8 4.6e-17 4.5e-25 5.0e-30; Tol; 1 f64 Jacobians, 2 updates; 4033 unknowns, 35.4 s
+SOLVED D 4.1312500000000085 Delta 7.42431744288493193744496787 M 64; constraint 1.0e-9, top quarter of harmonics 4.9e-9, series ends: centre 3.4e-37, light cone 2.3e-41; constraint at x 0.7
+rc 0
+== walk walk4 s_M64.rts --to=4 --step=0.03125 --max_step=0.0625 --Ms=64,96 09:26:45
+[    0 s] D 4.1 M 64 kc 80 ks 80
+  Newton |F| 3.9e-2 3.6e-2 2.0e-2; Slow { cut: 1.8067574742915813 }; 2 f64 Jacobians, 0 updates; 4033 unknowns, 82.2 s
+[   83 s] D 4.115625 M 64 kc 80 ks 80
+  Newton |F| 2.0e-2 1.9e-3 1.1e-3 4.4e-4 5.9e-5 2.0e-5 1.5e-6 7.7e-7 2.9e-11 8.4e-15 5.4e-19 3.0e-23 2.6e-27 3.8e-30; Tol; 3 f64 Jacobians, 9 updates; 4033 unknowns, 134.9 s
+  theta_0 7.0e-1
+  prediction off by 2.7e-2; constraint 1.2e-9, top quarter of harmonics 5.3e-9, series ends: centre 3.9e-37, light cone 2.7e-41; constraint at x 0.7
+  the states moved to M 96, nodes [0.06327199005883168, 0.1790125657479038, 0.29475314143697595, 0.4104937171260481, 0.5262342928151202, 0.6419748685041924, 0.7577154441932644, 0.8734560198823367]
+[  220 s] D 4.115625 M 96 kc 80 ks 80
+  Newton |F| 7.9e-10 1.3e-18 6.8e-26 3.3e-30; Tol; 1 f64 Jacobians, 2 updates; 6049 unknowns, 164.7 s
+  theta_0 6.9e-7
+  prediction off by 2.7e-2; constraint 3.7e-15, top quarter of harmonics 8.6e-13, series ends: centre 1.1e-52, light cone 3.4e-53; constraint at x 0.7577154441932644
+[  388 s] SOLVED D 4.115625 Delta 7.45632284901025331826144330 next step 0.015625
+[  388 s] D 4.1 M 96 kc 80 ks 80
+  Newton |F| 1.4e-3 4.8e-7 6.9e-8 8.8e-9 1.8e-9 2.8e-10 3.9e-11 2.2e-12 3.7e-13 6.3e-14 1.1e-14 1.0e-15 9.9e-17 1.1e-17 1.8e-18 7.4e-20 2.4e-21 1.7e-22 9.6e-24 3.6e-25 1.9e-26 2.9e-28; Tol; 1 f64 Jacobians, 20 updates; 6049 unknowns, 177.0 s
+  theta_0 3.2e-1
+  prediction off by 6.6e-4; constraint 5.1e-15, top quarter of harmonics 9.7e-13, series ends: centre 9.1e-53, light cone 2.1e-53; constraint at x 0.7577154441932644
+[  568 s] SOLVED D 4.1 Delta 7.48844189479042413457098165 next step 0.015625
+[  568 s] D 4.084375 M 96 kc 80 ks 80
+  Newton |F| 6.5e-5 7.8e-10 7.9e-12 7.1e-14 4.5e-16 4.1e-18 8.3e-21 3.8e-23 2.1e-25 2.7e-27 4.2e-29; Tol; 1 f64 Jacobians, 8 updates; 6049 unknowns, 180.8 s
+  theta_0 2.4e-2
+  prediction off by 3.4e-5; constraint 6.8e-15, top quarter of harmonics 1.1e-12, series ends: centre 1.2e-52, light cone 1.2e-53; constraint at x 0.6419748685041924
+walk stopped at p = 4.084375: the top quarter of harmonics is 1.1e-12 at M 96: 2 points, 1 steps refused
+rc 1
+== walk walk6 s_M64.rts --to=6 --step=0.0625 --max_step=0.25 --Ms=64,96 09:39:18
+[    0 s] D 4.19375 M 64 kc 80 ks 80
+  Newton |F| 8.2e-2 2.1e-2 1.8e-2; Slow { cut: 1.1624668317655809 }; 2 f64 Jacobians, 0 updates; 4033 unknowns, 104.3 s
+[  105 s] D 4.1625 M 64 kc 80 ks 80
+  Newton |F| 4.1e-2 3.6e-2 3.2e-2; Slow { cut: 1.106284740040561 }; 2 f64 Jacobians, 0 updates; 4033 unknowns, 134.3 s
+[  240 s] D 4.146875 M 64 kc 80 ks 80
+  Newton |F| 2.0e-2 1.0e-2 2.6e-3; Slow { cut: 3.882923960404499 }; 2 f64 Jacobians, 0 updates; 4033 unknowns, 223.8 s
+[  465 s] D 4.1390625 M 64 kc 80 ks 80

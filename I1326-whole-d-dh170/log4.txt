@@ -1,0 +1,5 @@
+== walk walk4b walk4/D4.115625.rts walk4/D4.1.rts --to=4 --step=0.015625 --max_step=0.0625 --Ms=96,128 --top=1e-9 09:41:41
+rtshoot: M = 128 is not compiled (cargo features large-sizes and all-sizes)
+rc 2
+== walk walk4b walk4/D4.115625.rts walk4/D4.1.rts --to=4 --step=0.015625 --max_step=0.0625 --Ms=96 --top=1e-9 09:42:10
+[    0 s] D 4.084375 M 96 kc 80 ks 80
