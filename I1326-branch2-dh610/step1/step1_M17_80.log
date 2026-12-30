@@ -1,0 +1,22 @@
+17 80 0.1 30 -0.0449 -20.271714922048996 6.307675296208441 6.3076753151655085 6.307675296208445 3.0e-20 9 3.8e-14 1.5e+33 1 150s
+17 80 0.1 30 -0.0399 -23.06265664160401 5.700193297269301 5.700193297269739 5.7001932972693 6.7e-25 4 6.1e-16 1.5e+30 1 61s
+17 80 0.1 30 -0.0299 -31.44481605351171 4.934576360904822 4.9345763609048205 4.934576360904817 1.1e-32 3 1.5e-15 2.2e+26 1 55s
+17 80 0.1 30 -0.0199 -48.25125628140703 4.44390809434396 4.443908094343967 4.443908094344001 1.4e-46 3 4.1e-15 7.5e+27 1 65s
+17 80 0.1 30 -0.0099 -99.010101010101 4.090817677792539 4.09081767779256 4.090817677792624 5.1e-61 2 5.7e-16 7.4e+31 1 31s
+17 80 0.1 30 -0.0049 -202.08163265306123 3.947159182540528 3.947159182540466 3.9471591825402843 5.9e-61 2 9.7e-15 1.7e+06 1 32s
+17 80 0.1 30 0.005 202.0 3.707794613753337 3.7077946137530926 3.707794613752201 6.4e-61 2 1.1e-14 4.0e+05 1 32s
+17 80 0.1 30 0.01 102.0 3.6046246176784855 3.604624617678377 3.604624617677829 8.0e-61 3 5.4e-15 2.2e+12 1 47s
+17 80 0.1 30 0.02 52.0 3.425265162728302 3.425265162729045 3.4252651627311885 2.2e-53 3 6.3e-15 1.4e+21 1 50s
+17 80 0.1 30 0.03 35.333333333333336 3.2740439016202494 3.274043901621112 3.274043901623958 6.5e-45 5 3.5e-15 1.9e+26 1 77s
+/home/nathan/Worktrees/choptuik-large-d/branch2/solver/inner_conv/conv_v.py:71: RuntimeWarning: invalid value encountered in multiply
+  if k: g, dg = mul(uE, duE, v, X, dX, v, v, k, 1); h = h + e1 * g; dh = dh + e1 * dg if T else None      # uE_0 = 0; X = Q/2 - E below k
+/home/nathan/Worktrees/choptuik-large-d/branch2/solver/inner_conv/conv_v.py:73: RuntimeWarning: invalid value encountered in multiply
+  f = 1 / (1 + 2 * e1 * (1 + k)); put(E, dE, k, v, h * f, dh * f if T else None); put(X, dX, k, v, q - h * f, dq - dh * f if T else None); cum = cum + E[k]
+/home/nathan/Worktrees/choptuik-large-d/branch2/solver/inner_conv/conv_v.py:50: RuntimeWarning: overflow encountered in matmul
+  d = tb.transpose(1, 0, 2).reshape(len(rows), -1) @ dA[la[0]:la[0] + m].reshape(-1, n) + ta.transpose(1, 0, 2).reshape(len(rows), -1) @ dB[lb[-1]:lb[-1] + m].reshape(-1, n)
+/home/nathan/Worktrees/choptuik-large-d/branch2/solver/inner_conv/conv_v.py:50: RuntimeWarning: invalid value encountered in matmul
+  d = tb.transpose(1, 0, 2).reshape(len(rows), -1) @ dA[la[0]:la[0] + m].reshape(-1, n) + ta.transpose(1, 0, 2).reshape(len(rows), -1) @ dB[lb[-1]:lb[-1] + m].reshape(-1, n)
+/home/nathan/Worktrees/choptuik-large-d/branch2/solver/inner_conv/conv_v.py:50: RuntimeWarning: invalid value encountered in add
+  d = tb.transpose(1, 0, 2).reshape(len(rows), -1) @ dA[la[0]:la[0] + m].reshape(-1, n) + ta.transpose(1, 0, 2).reshape(len(rows), -1) @ dB[lb[-1]:lb[-1] + m].reshape(-1, n)
+17 80 0.1 30 0.04 27.0 3.1443263455048465 3.144327813700599 3.14432781369865 2.8e-39 0 nan 8.1e+29 0 99s
+17 80 0.1 30 0.05 22.0 163.95101869526258 3.031566600320671 3.0315122556768794 2.3e-35 15 1.7e-07 1.7e+35 0 210s
