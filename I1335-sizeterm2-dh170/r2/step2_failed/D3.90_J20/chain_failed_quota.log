@@ -1,0 +1,25 @@
+mode (0.05027560827303502+0.8075783474998208j) 107.3
+orders 315.3
+Exception ignored while finalizing file <_io.BufferedWriter name='./st20.pkl'>:
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1226, in orders
+    pickle.dump({k: v for k, v in o.__dict__.items() if isinstance(k, tuple) and k[0] == "static"}, open(f, "wb"))
+OSError: [Errno 122] Disk quota exceeded
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1404, in <module>
+    run_chain(args[1], out=kw["out"], **run)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1357, in run_chain
+    ch.orders()
+    ~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1226, in orders
+    pickle.dump({k: v for k, v in o.__dict__.items() if isinstance(k, tuple) and k[0] == "static"}, open(f, "wb"))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded
+when serializing tuple item 1
+when serializing numpy.ndarray reconstructor arguments
+when serializing numpy.ndarray object
+when serializing dict item 'al_01'
+when serializing tuple item 0
+when serializing dict item ('c', 63)
+when serializing dict item ('static', 2)

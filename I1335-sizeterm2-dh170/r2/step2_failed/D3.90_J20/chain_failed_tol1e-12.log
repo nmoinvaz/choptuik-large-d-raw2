@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1401, in <module>
+    run = dict(J=int(kw.get("J", 12)), ku=int(kw.get("ku", 36)), guess=complex(kw.get("guess", "-0.0174+0.5374j")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1354, in run_chain
+    def run_chain(state, J, ku, guess, work, procs, out, log=print, ncirc=72):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1182, in __init__
+    c.t0 = time.time()
+          ~~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 77, in __init__
+    assert ok, "no eigenvalue"
+           ^^
+AssertionError: no eigenvalue

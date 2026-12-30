@@ -1,0 +1,25 @@
+mode (0.0018777901831279256+0.6148091032865046j) 78.2
+Exception ignored while finalizing file <_io.BufferedWriter name='./o20.pkl'>:
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1214, in orders
+    pickle.dump((o.res,), open(f, "wb"))
+OSError: [Errno 122] Disk quota exceeded
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1404, in <module>
+    run_chain(args[1], out=kw["out"], **run)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1357, in run_chain
+    ch.orders()
+    ~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1214, in orders
+    pickle.dump((o.res,), open(f, "wb"))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded
+when serializing tuple item 1
+when serializing numpy.ndarray reconstructor arguments
+when serializing numpy.ndarray object
+when serializing dict item 'tt'
+when serializing dict item 0
+when serializing dict item (1, 1)
+when serializing dict item ('n', 1)
+when serializing tuple item 0

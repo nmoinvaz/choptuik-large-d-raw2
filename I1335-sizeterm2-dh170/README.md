@@ -20,3 +20,12 @@ the order 3 controls, the period data, the amplitude conversion). `shift_diag/`:
 nu = 0 against d phi0 / d tau (cone side agrees with a constant ratio, centre side does not; the period shift stays
 unvalidated). `J24_unresolved/`: J = 24 fails the order 2 check at ku 36 and 44, M96 and M128, ncirc 72 and 144 alike;
 the outputs are void and the cause is not found.
+
+`D3.95_J20/`: state d39c_D3.9500_M96.npz, ku 36, 3 processes, default `--tol`. The order 2 check passes (l = 2, 4 at 1e-4,
+l = 0 at 6e-2 or better).
+`step2_failed/`: D 3.97 (state d39b_D3.9700_M64.npz) and D 3.90 (d39c_D3.9000_M96.npz), both `--tol=1e-10`, J 20, ku 36. The
+order 2 check fails after the l = 0 solutions are added (l = 0 (1, 1) ratio 20 to 190 at both, l = 0 (2, 0) 0.07 to 1 at
+D 3.97), so their c is void. The files are named `failed_*.json` so that `size_term_table.py` does not read them.
+`step2_failed/D3.97_J20/l0diag.py`: the linear solve of the l = 0 (1, 1) system is exact (residual 9e-13, cond 1.6e8) and its
+solution is large (|u| 1404 against |rhs| 1.15, the period-shift term over delta 0.0038); the cause of the failed check is not
+found. `chain_failed_quota.log` are the first launches, killed by a full disk (the scratch folder hit its 12.8 GB quota).
