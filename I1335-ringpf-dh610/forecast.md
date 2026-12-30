@@ -76,3 +76,11 @@ Claim 2 (r6/family_o32.json, order 32, 64 steps, iters 0 from the r5 chord centr
 
 The first family run (r5, Lagrange weights at a ball) did not close: rho 2.1. Cause: the cubic weights have no cancellation
 over a D ball (J radius 0.012 at rD = 1e-9, against 1.6e-5 after the fix), so the family field is now built from divided differences.
+
+## Claim 4 scores and the a_xxx defect (06:38 UTC)
+
+`field_derivs` had a wrong sign in a_xxx until 06:27. Claim 1 does not use it (K = 1). The claim 2 run and every perturbed run (K = 2) used it, so all were redone in r7 with the fixed code.
+Forecast of the joint delta: 1e-7. Result: 3e-11 to 4e-11 (see r7/delta_*.json). A miss of three orders: the worst-case sup-norm amplification of the field norm into the ring is about 1500 to 3300 per unit delta and the Krawczyk radius needs r above that, with rho about 7e5 r.
+Forecast of the time per pass: 90 to 150 s. Result: about 100 s. Right.
+Claim 2 after the fix: closes, rho 1.1e-3 (before: 1.55e-3), a unchanged [-19.8301, -19.8282], b moved from [-19.96, -19.89] to [-40.75, -40.63]; a/b > 0 either way.
+Claim 5, stable ring (r7/twist_stable.json, order 24, 128 steps, 137 s): rotation number [0.17887441, 0.17887587], twist Im d [-262.744, -261.446], Re d contains 0 (+-0.66). No forecast for claim 5 was written before the run: the plan note's rotation number 0.1786 was a rough estimate from the float trace, and is not scored.

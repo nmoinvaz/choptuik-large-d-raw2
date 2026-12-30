@@ -1,0 +1,36 @@
+{
+ "sample": "D3.45986328125_nq160.npz",
+ "order": 24,
+ "nsteps": 128,
+ "prec": 160,
+ "r": 2e-10,
+ "seconds": 231,
+ "closes": true,
+ "rho_upper": 0.00012769485329044983,
+ "trace": [
+  "0.86431908",
+  "0.86433550"
+ ],
+ "det": [
+  "0.99996686",
+  "1.0000332"
+ ],
+ "rotation_number": [
+  "0.17887441",
+  "0.17887587"
+ ],
+ "decay_re": [
+  "44.3133",
+  "45.6230"
+ ],
+ "twist_im": [
+  "-139.739",
+  "-138.442"
+ ],
+ "rotation_away_from_resonances": true,
+ "twist_nonzero": true,
+ "area_preserved": false,
+ "mutate": "T",
+ "python_flint": "0.9.0",
+ "flint_lib": "3.6.0"
+}
