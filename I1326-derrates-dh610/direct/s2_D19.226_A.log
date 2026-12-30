@@ -8,7 +8,7 @@ s2_D19.226_M33_J200_a0.08: D 19.226, omega 2.6749656445, rho_v 1.0015, s 0.85, b
     +1.0000000 -0.0000000i
     -0.0000000 -0.0000000i
 known modes ok
-	Command being timed: "nice -n 10 /home/nathan/Source/venv-1326n/bin/python -B mode_finite.py spectrum r5/s2_D19.226_M33_J200_a0.08.txt --J=100 --M=33 --s=0.85 --out=r6 --tag=A --nocheck"
+	Command being timed: "nice -n 10 ~/Source/venv-1326n/bin/python -B mode_finite.py spectrum r5/s2_D19.226_M33_J200_a0.08.txt --J=100 --M=33 --s=0.85 --out=r6 --tag=A --nocheck"
 	User time (seconds): 2207.34
 	System time (seconds): 3.89
 	Percent of CPU this job got: 170%
