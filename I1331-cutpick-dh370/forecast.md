@@ -116,3 +116,12 @@ half echoes in each (the other modes grow by 13 per half echo only after the 2.9
 for echo 2.39 with peak .0545 for two half echoes in at least one: 10 %. It runs to the end of the cone (u*) still on 2.9026 with 8 or more half echoes: 25 %.
 
 Score (22:55 UTC): r20 ends: s2_b fade at 6 peaks (peaks .0767 .0752 .0697 .0662 .0399 0), s2_c fade at 6 (.0342 then 0), s2_a collapse at 5. Echo 2.9026 held 3 half echoes (4 peaks), not 5: the 50 % case "leaves 2.9026" held in kind but at 4, not 5 or more. Echo 2.39 with peak .0545: none (10 % case did not occur). Run to the end on 2.9026 with 8 or more: no (25 % case did not occur). Each run took 5 to 14 min, not 20 to 35, since the runs ended by fade or collapse before the cap.
+
+## 23:06 UTC 2026-12-30: round 2, t5's time-shift conjecture and in-flight aim
+
+Test 1 (p = 0, solution 1 data, u* moved by 1e-4, 1e-5, 1e-6 on a periodic cone template; f64 J 80, then double-double): the peak at which |peak/.0545 - 1| first exceeds 4 % moves by 1.9 +- 0.5 half echoes per decade. Forecast: conjecture holds 45 %. The solution inside does not depend on a characteristic edge, so the edge only acts through resolution and the polynomial's global coupling; I expect a weaker dependence than 1.9 per decade (0.5 to 1.5) in 35 %, none in 20 %.
+Test 2 (in-flight aim, d .05 vs .1, p = 0): the first four crossings agree to 1e-9 or better (the old cones: not measured at d .1): 60 %.
+Item 1 (planted case with in-flight aim, dd, tuned vs untuned): at least 5 half echoes gained: 25 %. Time per dd bisection about 45 min with 4 workers.
+
+### Score, 23:21 UTC 2026-12-30 (r21 float64, r22 double-double)
+Test 1: the forecast gave 45 % to the conjecture holding. It did not: the 4 % point moves 0.5-0.6 (float64), -0.05 (dd, +) and 2.3 (dd, -) over two decades, against 3.9. Closest to "none" (20 %). Stopped there, as the task says. Test 2 and items 1-4 not run.

@@ -1,0 +1,8 @@
+   shift   4 % at half echo   change per decade (want 1.93 +- 0.5)
+   1e-06               4.09    
+   1e-05               3.21   +0.89 FAIL
+   1e-04               2.32   +0.89 FAIL
+  -1e-06               4.09    
+  -1e-05               3.21   +0.89 FAIL
+  -1e-04               2.32   +0.89 FAIL
+FAIL 4 of 4 steps outside the bar

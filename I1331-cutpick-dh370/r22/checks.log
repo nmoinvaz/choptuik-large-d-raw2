@@ -1,0 +1,5 @@
+check --mutate=floor rc 1
+check --mutate=drop rc 1
+check --mutate=noise rc 1
+drift --selftest rc 0
+drift --selftest --mutate=growth rc 1
