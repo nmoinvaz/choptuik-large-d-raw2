@@ -19,3 +19,13 @@
 ## D 6.4205 and 6.7947 with --tol=1e-4 (written 2026-12-30 17:53 UTC)
 - Both end SOLVED at Jacobian 2 (the first exact one), in 8 to 15 min each.
 - Delta within 3e-9 of the start, constraint below 1e-8.
+
+## Interpolated walk points D 6.5, 6.9, 6.35 and the solve at D 6.25 (written 2026-12-30 18:04 UTC)
+- 6.5 and 6.9 solve at Jacobian 2 or 3, 5 to 12 min each; 6.35 too (short extrapolation from 6.4205 side).
+- 6.25 from its log-grid state solves in under 20 min, Delta within 1e-6 of 9.818630875883 (stored).
+
+## 64 points at D 7, default nodes and tolerances (written 2026-12-30 18:22 UTC)
+- Solves in under 8 min; Delta within 1e-6 of the 96-point value, top quarter of the harmonics above 1e-7.
+
+## Walk with step goals of 1e-6 (written 2026-12-30 18:42 UTC)
+- D 6.5 solves in under 20 min, Delta's rows error below 3e-7; then 6.9, 6.35, 6.15, 6 at 10 to 25 min each.

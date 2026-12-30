@@ -1,0 +1,30 @@
+./rtl10 newton r8/start_6.4205.rts r8/6.4205.rts --kc=192 --ks=320 --weak=224 --fast=1 --iter=10 --noise=1e-12,1e-19,1e-26 --tau_c=1e-9 --pass=1e-4 --tol=1e-8 --accept=1e-7 --full=1 --curve=1e-14 --iter=16 --tol=1e-4
+  start Delta 9.41886808878097730838888591
+  jacobian 0: strong 2e-8 9e-12 1e-15 1e-19 2e-23 2e-27 3e-30; Delta 9.41886808871524244562317796; 29 s, the factors at 16 s
+  jacobian 1: factors 16.3 s, subspaces 6.7 s, the small matrix 78.7 s
+  jacobian 1: 190 weak of sigma 6.4e-19 up, next 1.2e-2, f64 factors; Delta 9.41886808871524244562317796; 131 s, the factors at 46 s
+    the lowest: 6.424e-19 1.683e-17 3.878e-17 9.040e-17 2.581e-16 7.680e-16 2.111e-15 1.185e-14 4.985e-14 7.697e-14 1.030e-13 1.328e-13 1.782e-13 2.390e-13 3.824e-13 3.724e-12
+    noise 1e-12: strong 1e-8 6e-11 3e-11; C 5.0e-10; weak step 1.1e-7, Delta 9.41886808873942970973356975 +6.0e-12 +- 1.2e-6; 132 s
+    noise 1e-19: strong 3e-11 2e-11; C 1.2e-11; weak step 1.9e-7, Delta 9.41886808874546999187774930 +1.8e-9 +- 1.9e-7; 133 s
+  jacobian 2: 190 weak of sigma 1.7e-20 up, next 7.7e-3, exact factors; Delta 9.41886809053556358221449943; 355 s, the factors at 292 s
+    the lowest: 1.741e-20 3.673e-19 1.907e-18 4.019e-18 1.200e-17 2.477e-17 6.645e-17 2.544e-16 1.810e-15 2.526e-15 3.215e-15 4.060e-15 5.241e-15 7.099e-15 1.202e-14 1.212e-12
+    noise 1e-26: strong 8e-11 2e-11 1e-11; C 2.2e-11; weak step 2.8e-6, Delta 9.41886809053556366791029115 -1.4e-9 +- 2.3e-10; 356 s
+SOLVED (Delta's error by the rows 2.3e-10; the equations alone -3.0e-9 +- 3.1e-10, the constraint alone -1.8e-9 +- 1.2e-6) D 6.4205 Delta 9.41886808912139478387701859 M 96; constraint 1.2e-9, top quarter of harmonics 8.9e-9, series ends: centre 3.1e-65, light cone 3.7e-105; constraint at x 0.28
+      357.40 real      1003.42 user         2.10 sys
+          2548023296  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              173157  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              144914  involuntary context switches
+      13306406799735  instructions retired
+       3752916058921  cycles elapsed
+          1425050024  peak memory footprint

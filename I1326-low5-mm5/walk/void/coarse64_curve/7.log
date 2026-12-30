@@ -1,0 +1,10 @@
+/Users/nathan/Source/out-low5/rtc.sh newton /Users/nathan/Source/out-low5/walk/coarse64/start_7.rts /Users/nathan/Source/out-low5/walk/coarse64/7.rts.new --kc=128 --ks=320 --weak=160 --fast=1 --iter=16 --noise=1e-12,1e-19,1e-26 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  start Delta 8.27828618402367078516507989
+  jacobian 0: strong 8e-8 5e-13 3e-17 2e-21 9e-26 5e-30; Delta 8.27828618409041328396116441; 13 s, the factors at 8 s
+  jacobian 1: factors 7.7 s, subspaces 3.1 s, the small matrix 25.0 s
+  jacobian 1: 126 weak of sigma 4.9e-16 up, next 2.1e-3, f64 factors; Delta 8.27828618409041328396116441; 49 s, the factors at 21 s
+    the lowest: 4.910e-16 1.733e-15 2.368e-15 3.239e-15 4.705e-15 8.347e-15 2.069e-14 7.413e-14 9.331e-13 1.471e-12 1.792e-12 2.194e-12 2.667e-12 3.714e-12 6.025e-12 3.281e-11
+    noise 1e-12: strong 4e-8 4e-11 4e-12 5e-13 5e-14 5e-15 6e-16 6e-17 6e-18 7e-19 8e-20 8e-21; C 4.4e-8; weak step 8.0e-5, Delta 8.27828618402351815134060729 -2.9e-9 +- 1.4e-6; 51 s
+    noise 1e-19: strong 4e-9 1e-8; C 5.2e-9; weak step 2.0e-3, Delta 8.27828618109869259588627248 -7.8e-6 +- 7.3e-8; 51 s
+    noise 1e-19: strong 2e-6 1e-3 half 3e-4; C 2.8e-7; weak step 8.9e0, Delta 8.27827842453028287156304361 -3.4e-1 +- 7.3e-8; 52 s
+NOT SOLVED D 7 Delta 8.27827842453028287156304361 M 64; constraint 2.8e-7, top quarter of harmonics 4.3e-5, series ends: centre 5.6e-38, light cone 3.7e-91; constraint at x 0.385

@@ -1,0 +1,16 @@
+/Users/nathan/Source/out-low5/rtc.sh newton /Users/nathan/Source/out-low5/walk/M96/pre_6.334103.rts /Users/nathan/Source/out-low5/walk/M96/6.334103.rts.new --kc=192 --ks=320 --weak=224 --fast=1 --iter=16 --noise=1e-12,1e-19,1e-26 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  start Delta 9.61746577320353495034400513
+  jacobian 0: strong 1e-4 4e-4; Delta 9.61747805689831919748375612; 28 s, the factors at 17 s
+  jacobian 1: factors 17.3 s, subspaces 6.9 s, the small matrix 27.5 s
+  jacobian 1: 188 weak of sigma 4.1e-10 up, next 1.0e-2, f64 factors; Delta 9.61747805689831919748375612; 80 s, the factors at 45 s
+    the lowest: 4.080e-10 1.276e-9 2.286e-9 3.113e-9 4.563e-9 8.720e-9 2.089e-8 7.797e-8 6.816e-7 9.964e-7 1.133e-6 1.294e-6 1.612e-6 2.284e-6 3.447e-6 7.779e-6
+    noise 1e-12: strong 9e-6 3e-7 2e-7 9e-8; C 4.1e-6; weak step 3.4e-4, Delta 9.61747511751048146581287658 +1.8e-5 +- 2.2e-7; 81 s
+    noise 1e-12: strong 7e-7 2e-8 1e-7; C 4.1e-8; weak step 4.5e-4, Delta 9.61749354682943002327368309 -1.9e-6 +- 2.2e-7; 82 s
+  jacobian 2: factors 19.7 s, subspaces 3.6 s, the small matrix 41.6 s
+  jacobian 2: 188 weak of sigma 2.1e-13 up, next 7.0e-3, f64 factors; Delta 9.61749354682943002327368309; 147 s, the factors at 102 s
+    the lowest: 2.133e-13 1.948e-12 3.581e-12 7.069e-12 3.748e-11 8.727e-11 2.477e-10 9.568e-10 5.980e-9 1.287e-8 1.647e-8 2.132e-8 2.809e-8 3.567e-8 5.530e-8 1.270e-7
+    noise 1e-12: strong 2e-7 5e-8 3e-8; C 5.0e-8; weak step 2.0e-4, Delta 9.61749354619042186026984476 -2.4e-5 +- 8.2e-7; 148 s
+    noise 1e-12: strong 9e-8 7e-8; C 1.3e-8; weak step 5.3e-5, Delta 9.61746907305631647302510827 -4.2e-6 +- 8.2e-7; 149 s
+    noise 1e-19: strong 7e-8 3e-8 2e-8; C 1.2e-8; weak step 3.5e-2, Delta 9.61746490900768864214192787 +4.1e-5 +- 1.8e-10; 150 s
+    noise 1e-19: strong 1e-5 3e-5; C 2.5e-5; weak step 3.2e3, Delta 9.61750548464153766593763156 +4.7e0 +- 1.8e-10; 151 s
+NOT SOLVED D 6.334103 Delta 9.61750548464153766593763156 M 96; constraint 2.5e-5, top quarter of harmonics 7.5e-5, series ends: centre 3.5e-16, light cone 1.5e-31; constraint at x 0.042
