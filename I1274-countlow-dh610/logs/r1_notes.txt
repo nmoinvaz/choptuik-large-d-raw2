@@ -1,0 +1,10 @@
+start 16:30 two D4 M16 boxes (1 thread, quick build)
+17:17 start release build (jobs 1, fat LTO)
+17:19 s1 D3.5 M24 box 1.1-2.5 started
+18:17 s1 D3.8 M24 ring 64 pts started
+19:41 s1 D3.8 M24 Beyn 32 pts 12 cols started; ring (64 pts) count 2, 1:20:44, ratio 9.6e-7
+20:35 s2 D8 M24 box 0.04..2.5 stopped after 4 h 10 min (stored: 245 values; 190-270 s per value would end after the cap); logs/r1_box_s2_d8_m24.log void
+20:36 s2 D3.73 M32 rate searches from 0.6553 and 1.0359 started (state r2/s2_D3.73_M32n.rts, constraint 6.6e-4)
+21:34 s1 D3.8 M24 Beyn: zeros 0.1700141 (gauge mu), 0.769362 (growing, by products); 0.1084 spurious (|Mv|/|M||v| 2.3e-2); 32 points INCOMPLETE; refine started
+21:33 s2 D3.73 M32 Beyn 1.1,0,1.0,0.12,32,12 started; rate searches gave 0.7404 (real, from 1.0359, 31 min) and a complex 0.189-0.287i (from 0.6553, 54 min), not a clean count
+21:45 s3 D6 M32 Beyn 1.0,0,0.92,0.12,32,12 started (state constraint 9.4e-6; D5 M32 solved 3.4e-4)

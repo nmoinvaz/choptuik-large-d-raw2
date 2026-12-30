@@ -27,3 +27,21 @@ T1  Pilot measured: solution 1, D 4, M 16: box 1.1..2.5 42 values 2711 s (65 s p
 T2  A value costs about (M/16)^3 times that: M 24 at 190 s, M 32 at 450 s, M 48 at 1500 s, per value on one thread.
     A box of 100 values: M 24 5 h, M 32 12 h. So M 32 boxes are out of reach for more than one or two cases in the cap.
 T3  The release build (fat LTO) is no more than 30% faster than the quick one: 60%.
+
+Scores (2026-12-30 20:36 UTC):
+T2  D 3.5, M 24, solution 1, box 1.1..2.5: 42 values in 11233 s = 267 s per value, against a forecast of 190 s: 40% more.
+    The cost per value goes as (M/16)^3.5 here, not ^3. So an M 24 box of 100 values is 7.4 h, an M 32 value about 650 s.
+    The load was 4 other jobs of this session on a machine at load 25.
+T3  Release build 6.4% faster: forecast held.
+
+Forecasts written 2026-12-30 20:36 UTC, before the solution 2 and 3 runs:
+T4  Solution 2, D 3.73, M 32 (state constraint 6.6e-4): each of the rates 0.655, 1.036 comes out of `--rates` in 5 to 8
+    values of about 650 s, so 55 to 90 min each: 60%.
+T5  Both rates move by less than 15% from their D 4.13125 values (0.6553, 1.0359): 75%.
+T6  The solution 1 box 0.05..1.1 at D 3.5, M 24 ends at 77 values x 267 s = 5.7 h from 17:50, about 23:30 UTC: 60% within 1 h.
+T7  The D 3.8 Beyn run (32 points, 12 columns, M 24) ends by 21:30 UTC: 50%.
+T8  Solution 2, D 3.73, M 32, Beyn ellipse about 1.1 (a 1.0, b 0.12, 32 points, 12 columns) takes 3.6 h (400 s per point, from
+    150 s per point at M 24): 55% within 1 h of that. Written 21:33 UTC.
+T9  The ellipse holds 3 real growing rates and the gauge pair; 12 columns are enough there: 55%.
+T10 Solution 3, D 6, M 32, Beyn ellipse about 1.0 (a 0.92, b 0.12, 32 points, 12 columns), written 21:45 UTC: 3.6 h like T8;
+    the zeros inside are the gauge mu, 5 growing real ones (sigma 0.38 .. 1.65 from F1176's lambda), and no complex growing pair: 50%.

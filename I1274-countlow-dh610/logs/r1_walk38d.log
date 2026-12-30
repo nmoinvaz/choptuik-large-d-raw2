@@ -1,0 +1,16 @@
+[    0 s] D 3.949951171875 M 32 kc 80 ks 80
+  Newton |F| 3.0e-2 9.6e-4 6.6e-5 4.8e-6 2.9e-7 4.5e-8 2.0e-9 4.0e-10 9.9e-12 1.2e-12 8.3e-14 5.4e-15 3.1e-16 3.1e-17 2.9e-18 1.4e-19 1.1e-20 6.8e-22 5.0e-23 3.9e-24 2.1e-25 1.7e-26 1.7e-27 3.2e-28; Tol; 1 f64 Jacobians, 21 updates; 2017 unknowns, 23.3 s
+  theta_0 5.9e-2
+  prediction off by 4.6e-2; constraint 1.6e-8, top quarter of harmonics 7.8e-8, series ends: centre 5.7e-51, light cone 9.1e-42; constraint at x 0.4
+[   24 s] SOLVED D 3.949951171875 Delta 3.45255884754264860006888909 next step 0.10009765625
+[   24 s] D 3.849853515625 M 32 kc 80 ks 80
+  Newton |F| 1.2e-2 8.4e-5 1.6e-6 1.6e-8 2.6e-10 6.0e-12 1.7e-13 4.7e-15 1.0e-16 3.7e-18 6.1e-20 2.2e-21 4.7e-23 9.5e-25 1.1e-26 2.6e-28; Tol; 1 f64 Jacobians, 14 updates; 2017 unknowns, 21.1 s
+  theta_0 2.5e-2
+  prediction off by 1.3e-2; constraint 2.6e-8, top quarter of harmonics 1.1e-7, series ends: centre 4.8e-50, light cone 7.3e-41; constraint at x 0.4
+[   46 s] SOLVED D 3.849853515625 Delta 3.46303928547320022931349389 next step 0.10009765625
+[   46 s] D 3.8 M 32 kc 80 ks 80
+  Newton |F| 1.4e-3 8.2e-7 2.0e-9 1.2e-12 3.5e-15 7.6e-18 2.0e-20 6.8e-23 2.4e-25 6.4e-28 1.7e-30; Tol; 1 f64 Jacobians, 8 updates; 2017 unknowns, 24.7 s
+  theta_0 2.9e-3
+  prediction off by 1.5e-3; constraint 3.3e-8, top quarter of harmonics 1.2e-7, series ends: centre 1.5e-49, light cone 2.3e-40; constraint at x 0.4
+[   71 s] SOLVED D 3.8 Delta 3.46589606153138546728355818 next step 0.10009765625
+walk reached: 3 points, 0 steps refused
