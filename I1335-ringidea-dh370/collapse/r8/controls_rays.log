@@ -1,0 +1,14 @@
+== rays 
+pass Schwarzschild n=2 psi=2.3: swept angle against the exact integral: 4.681936059 vs 4.68193620939455
+pass Schwarzschild n=3 psi=1.8: swept angle against the exact integral: 1.982762904 vs 1.982762932130296
+pass Schwarzschild n=3 psi=2.1: swept angle against the exact integral: 2.456899888 vs 2.456900034288026
+pass Schwarzschild n=3 psi=2.4: swept angle against the exact integral: 3.603306198 vs 3.603306318420138
+all checks passed
+exit 0
+== rays --mutate=n
+FAIL Schwarzschild n=2 psi=2.3: swept angle against the exact integral: 4.681936059 vs 2.9868130428307227
+FAIL Schwarzschild n=3 psi=1.8: swept angle against the exact integral: 1.982762904 vs 1.8470926068779698
+FAIL Schwarzschild n=3 psi=2.1: swept angle against the exact integral: 2.456899888 vs 2.2230973912636345
+FAIL Schwarzschild n=3 psi=2.4: swept angle against the exact integral: 3.603306198 vs 2.847304493793606
+CHECK FAILED: Schwarzschild n=2 psi=1.7: swept angle against the exact integral, Schwarzschild n=2 psi=2: swept angle against the exact integral, Schwarzschild n=2 psi=2.3: swept angle against the exact integral, Schwarzschild n=3 psi=1.8: 
+exit 1

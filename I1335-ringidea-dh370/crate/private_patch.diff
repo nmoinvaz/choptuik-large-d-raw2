@@ -1,0 +1,176 @@
+Only in /home/nathan/Source/out-ringidea/nc/crate/src: bin
+diff -ru /home/nathan/Worktrees/choptuik-large-d/nullcone/solver/matter/null_collapse/src/lib.rs /home/nathan/Source/out-ringidea/nc/crate/src/lib.rs
+--- /home/nathan/Worktrees/choptuik-large-d/nullcone/solver/matter/null_collapse/src/lib.rs	2026-12-29 12:33:20.618759034 -0800
++++ /home/nathan/Source/out-ringidea/nc/crate/src/lib.rs	2026-12-29 20:31:35.925652426 -0800
+@@ -17,4 +17,5 @@
+ 
+ pub mod cone;
+ pub mod gauss;
++pub mod rays;
+ pub mod run;
+diff -ru /home/nathan/Worktrees/choptuik-large-d/nullcone/solver/matter/null_collapse/src/main.rs /home/nathan/Source/out-ringidea/nc/crate/src/main.rs
+--- /home/nathan/Worktrees/choptuik-large-d/nullcone/solver/matter/null_collapse/src/main.rs	2026-12-29 11:00:15.316371450 -0800
++++ /home/nathan/Source/out-ringidea/nc/crate/src/main.rs	2026-12-29 20:31:35.926582783 -0800
+@@ -59,6 +59,12 @@
+         dp: 6,
+         rcut,
+         dump: Vec::new(),
++        nr: 0,
++        npsi: 120,
++        kexit: 30.0,
++        dspawn: 0.25,
++        cstep: 0.02,
++        stopm: 0.0,
+     };
+     let mut i = 2;
+     while i < args.len() {
+@@ -80,6 +86,12 @@
+             "--trig" => p.trig = x,
+             "--dp" => p.dp = x as usize,
+             "--dump" => p.dump.push(x),
++            "--nr" => p.nr = x as usize,
++            "--npsi" => p.npsi = x as usize,
++            "--kexit" => p.kexit = x,
++            "--dspawn" => p.dspawn = x,
++            "--cstep" => p.cstep = x,
++            "--stopm" => p.stopm = x,
+             _ => usage(),
+         }
+         i += 2;
+@@ -97,4 +109,9 @@
+     println!("mbh {:.15e}", out.mbh);
+     println!("steps {} regrids {}", out.steps, out.regrids);
+     println!("zeros {}", zs.join(" "));
++    println!("mring {:.15e} u {:.15e} r {:.15e} u1 {:.15e}", out.ring.0, out.ring.1, out.ring.2, out.ring.3);
++    if p.nr > 0 {
++        fs::write(format!("{}.rays", args[1]), &out.groups).expect("write rays");
++        println!("hist {}", out.hist.iter().map(|x| x.to_string()).collect::<Vec<_>>().join(" "));
++    }
+ }
+Only in /home/nathan/Source/out-ringidea/nc/crate/src: rays.rs
+diff -ru /home/nathan/Worktrees/choptuik-large-d/nullcone/solver/matter/null_collapse/src/run.rs /home/nathan/Source/out-ringidea/nc/crate/src/run.rs
+--- /home/nathan/Worktrees/choptuik-large-d/nullcone/solver/matter/null_collapse/src/run.rs	2026-12-29 11:36:24.449798320 -0800
++++ /home/nathan/Source/out-ringidea/nc/crate/src/run.rs	2026-12-29 20:31:35.926134476 -0800
+@@ -1,4 +1,5 @@
+ use crate::cone::{interp8, phir_nodes, Scheme, State, Work};
++use crate::rays::{advance, ring_indicator, spawn, Ray, Slice};
+ use std::fmt::Write as _;
+ 
+ pub struct Params {
+@@ -27,9 +28,20 @@
+     pub rcut: f64,
+     /// write the fields at the first step at or after each of these u
+     pub dump: Vec<f64>,
++    /// rays: 0 off; radii per spawn, directions per radius, exit radius in feature scales, spawn every dspawn in ln(scale)
++    pub nr: usize,
++    pub npsi: usize,
++    pub kexit: f64,
++    pub dspawn: f64,
++    pub cstep: f64,
++    /// stop when the ring indicator reaches this (0 off)
++    pub stopm: f64,
+ }
+ 
+ pub struct Out {
++    pub ring: (f64, f64, f64, f64),
++    pub groups: String,
++    pub hist: [usize; 6],
+     pub rows: String,
+     pub zeros: Vec<f64>,
+     pub verdict: &'static str,
+@@ -111,6 +123,11 @@
+     let mut dumps = Vec::new();
+     let mut dpend: Vec<f64> = p.dump.clone();
+     dpend.reverse();
++    let (mut mring, mut uring, mut rring, mut u1) = (0.0f64, f64::NAN, f64::NAN, f64::NAN);
++    let mut rays: Vec<Ray> = Vec::new();
++    let mut gstat: Vec<(f64, f64)> = Vec::new();
++    let mut prev_slice: Option<Slice> = None;
++    let mut last_ln = f64::INFINITY;
+     loop {
+         let mut changed = false;
+         while st.r.len() > 9 && st.r[1] < 0.5 * (st.r[2] - st.r[1]) {
+@@ -176,6 +193,41 @@
+             }
+         }
+         let u = st.u - dt;
++        for i in 1..rs.len() {
++            let mi = ring_indicator(p.n, rs[i], a.g[i], a.phir[i]);
++            if mi > mring {
++                mring = mi;
++                uring = u;
++                rring = rs[i];
++            }
++            if mi >= 1.0 && u1.is_nan() {
++                u1 = u;
++            }
++        }
++        if p.nr > 0 {
++            let cur = Slice { u, r: rs.clone(), g: a.g.clone(), phir: a.phir.clone(), delta: a.delta.clone() };
++            if let Some(pv) = &prev_slice {
++                advance(&mut rays, pv, &cur, p.n, p.cstep);
++            }
++            let s = feature_scale(&rs, &st_phi_start, p.theta);
++            if s.ln() <= last_ln - p.dspawn {
++                last_ln = s.ln();
++                let gi = gstat.len();
++                gstat.push((u, s));
++                for j in 0..p.nr {
++                    let r0 = s * 0.1 * (30.0f64).powf((j as f64 + 0.5) / p.nr as f64);
++                    if r0 >= *rs.last().unwrap() * 0.5 {
++                        continue;
++                    }
++                    let (g0, _, _) = cur.at(r0);
++                    for k in 0..p.npsi {
++                        let psi = std::f64::consts::PI * (k as f64 + 0.5) / p.npsi as f64;
++                        rays.push(spawn(r0, psi, g0, u, p.kexit * s, gi));
++                    }
++                }
++            }
++            prev_slice = Some(cur);
++        }
+         let omg = a.g.iter().map(|g| 1.0 - g).fold(f64::NEG_INFINITY, f64::max);
+         let m = (1..rs.len()).map(|i| rs[i] * a.phir[i].abs()).fold(0.0, f64::max);
+         mmax = mmax.max(m);
+@@ -223,6 +275,10 @@
+             break;
+         }
+         ohist.push(omg);
++        if p.stopm > 0.0 && mring >= p.stopm {
++            verdict = "ringed";
++            break;
++        }
+         if omg >= p.bh {
+             verdict = "black_hole";
+             break;
+@@ -248,5 +304,29 @@
+             break;
+         }
+     }
+-    Out { rows, zeros, verdict, mbh, u: st.u, steps, regrids, dumps }
++    let mut hist = [0usize; 6];
++    let mut groups = String::from("group,u0,s0,max_angle,r0_over_s,alive,count_gt_2pi\n");
++    let mut gmax = vec![(0.0f64, 0.0f64, 0usize, 0usize); gstat.len()];
++    for ry in &rays {
++        for (k, th) in [1.0f64, 2.0, 3.0, 4.0, 6.0, 8.0].iter().enumerate() {
++            if ry.ang >= th * std::f64::consts::PI {
++                hist[k] += 1;
++            }
++        }
++        let e = &mut gmax[ry.group];
++        if ry.ang > e.0 {
++            e.0 = ry.ang;
++            e.1 = ry.r;
++        }
++        if !ry.done {
++            e.2 += 1;
++        }
++        if ry.ang >= 2.0 * std::f64::consts::PI {
++            e.3 += 1;
++        }
++    }
++    for (i, (u0, s0)) in gstat.iter().enumerate() {
++        writeln!(groups, "{},{:.10e},{:.10e},{:.10e},{:.6e},{},{}", i, u0, s0, gmax[i].0, gmax[i].1 / s0, gmax[i].2, gmax[i].3).unwrap();
++    }
++    Out { ring: (mring, uring, rring, u1), groups, hist, rows, zeros, verdict, mbh, u: st.u, steps, regrids, dumps }
+ }

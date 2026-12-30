@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/ringidea/solver/newmath/ring_threshold.py", line 648, in <module>
+    cmds[ARGS[0]]()
+    ~~~~~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/ringidea/solver/newmath/ring_threshold.py", line 440, in cmd_pring
+    lo, hi = bisect_pring(fam, n, N, float(KW["lo"]), float(KW["hi"]), float(KW.get("tol", 1e-10)), KW["log"], KW.get("extra", "").split())
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/ringidea/solver/newmath/ring_threshold.py", line 420, in bisect_pring
+    if ring_state(run_case(family, n, lo, N, ex, log=log)) or not ring_state(run_case(family, n, hi, N, ex, log=log)):
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/ringidea/solver/newmath/ring_threshold.py", line 374, in run_case
+    raise RuntimeError("run failed: %s %s" % (res.stdout[-300:], res.stderr[-300:]))
+RuntimeError: run failed:  usage: null_collapse DATA.txt OUT.csv [--cfl X] [--umax X] [--nzero K] [--grid N] [--every K]
+       [--bh X] [--disp X] [--rmin X] [--maxsteps K] [--eps X] [--dp P] [--adapt N] [--theta X] [--trig X]
+DATA.txt: lines '# n 10' (key value), then rows 'r phi' with r increasing and r[0] = 0
+

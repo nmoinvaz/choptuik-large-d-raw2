@@ -1,0 +1,30 @@
+== hod
+pass closed form at D = 20: 0.0277574872169
+pass closed form at D = 40: 0.0131556754933
+pass closed form at D = 67.7422: 0.00760503167534
+all checks passed
+exit 0
+== hod --mutate=n
+FAIL closed form at D = 20: 0.029387755102
+FAIL closed form at D = 40: 0.0135111111111
+FAIL closed form at D = 67.7422: 0.00772248446079
+CHECK FAILED: D = 4 gives 6/25, C_max = 2 (n + 1) / (2 n + 1)^2 for all n, r C'_c at D = 4 is 1 - 4 C_c (the ring condition 4 C + r C' = 1), r^2 C''_c at D = 4 is 20 C_c - 5 (Hod's eq. 16), closed form at D = 3, closed f
+exit 1
+== static
+pass alpha = 1 + x has no ring (x alpha_x / alpha < 1)
+pass alpha = 1 + x^3 has its ring at 2^(-1/3): [np.float64(0.7937005259840997)]
+pass shift s = 1 puts the rings at the extrema of V = alpha^2/x^2 - a^2: [np.float64(0.7937005259840997)] against [np.float64(0.7935962677469606)]
+all checks passed
+exit 0
+== static --mutate=exp
+pass alpha = 1 + x has no ring (x alpha_x / alpha < 1)
+pass alpha = 1 + x^3 has its ring at 2^(-1/3): [np.float64(0.7937005259840997)]
+pass shift s = 1 puts the rings at the extrema of V = alpha^2/x^2 - a^2: [np.float64(0.7937005259840997)] against [np.float64(0.7935962677469606)]
+CHECK FAILED: Schwarzschild D = 4: one ring at r_ph = ((D - 1) mu / 2)^(1/(D - 3)), Schwarzschild D = 4: indicator is 1 at the formula, to 1e-10, Schwarzschild D = 5: one ring at r_ph = ((D - 1) mu / 2)^(1/(D - 3)), Schw
+exit 1
+== static --mutate=noring
+FAIL alpha = 1 + x has no ring (x alpha_x / alpha < 1)
+pass alpha = 1 + x^3 has its ring at 2^(-1/3): [np.float64(0.7937005259840997)]
+pass shift s = 1 puts the rings at the extrema of V = alpha^2/x^2 - a^2: [np.float64(0.7937005259840997)] against [np.float64(0.7935962677469606)]
+CHECK FAILED: alpha = 1 + x has no ring (x alpha_x / alpha < 1)
+exit 1

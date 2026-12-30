@@ -1,0 +1,7 @@
+pass gauss n=1.4 k=7: the run disperses: dispersed
+k 7 p 1.50021192883621 u 2.7738 maxang/pi 6.4606 groups 28 alive 0 hist [9052, 1131, 243, 60, 4, 0] (416 s)
+pass gauss n=1.4 k=8: the run disperses: dispersed
+k 8 p 1.5002120638553 u 2.7506 maxang/pi 6.5293 groups 29 alive 0 hist [10176, 1506, 330, 97, 4, 0] (520 s)
+FAIL gauss n=1.4 k=9: the run disperses: black_hole
+k 9 p 1.50021207735721 u 2.5783 maxang/pi 6.5366 groups 23 alive 458 hist [9937, 1535, 281, 95, 4, 0] (184 s)
+CHECK FAILED: gauss n=1.4 k=9: the run disperses
