@@ -1,0 +1,10 @@
+~/Source/out-rt3low/rtl10 newton ~/Source/out-rt3fine/s3/fine96/start_4.45.rts ~/Source/out-rt3fine/s3/fine96/4.45.rts.new --kc=192 --ks=240 --weak=224 --fast=1 --iter=8 --noise=1e-12,1e-19,1e-26 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  start Delta 9.92971890020871712719401646
+  jacobian 0: strong 1e-6 1e-12 5e-19 1e-24 1e-29; Delta 9.92971889899939342958676876; 31 s, the factors at 16 s
+  jacobian 1: factors 15.8 s, subspaces 8.5 s, the small matrix 32.3 s
+  jacobian 1: 190 weak of sigma 9.6e-11 up, next 1.1e-2, f64 factors; Delta 9.92971889899939342958676876; 88 s, the factors at 47 s
+    the lowest: 9.587e-11 9.514e-10 1.246e-9 1.633e-9 2.080e-9 2.587e-9 3.517e-9 5.341e-9 1.737e-8 3.887e-8 7.177e-8 1.090e-7 1.506e-7 1.989e-7 2.811e-7 5.624e-7
+    noise 1e-12: strong 4e-8 1e-15 6e-23 4e-30; C 1.4e-8; weak step 7.2e-8, Delta 9.92971890020879574212848467 +5.7e-9 +- 7.3e-8; 89 s
+    noise 1e-19: strong 5e-16 2e-22 7e-30; C 7.4e-12; weak step 2.0e-7, Delta 9.92971890595783698573253213 +5.7e-12 +- 1.3e-10; 90 s
+    noise 1e-26: strong 4e-16 1e-23 1e-29; C 8.3e-11; weak step 2.3e-12, Delta 9.92971890596357532501099884 -3.9e-13 +- 1.3e-10; 92 s
+SOLVED (Delta's error by the rows 1.3e-10; the equations alone -3.9e-13 +- 1.3e-10, the constraint alone -5.8e-9 +- 1.1e-6) D 4.45 Delta 9.92971890596318834389012921 M 96; constraint 8.3e-11, top quarter of harmonics 8.8e-10, series ends: centre 1.7e-104, light cone 1.6e-121; constraint at x 0.23
