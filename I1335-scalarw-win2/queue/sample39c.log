@@ -1,0 +1,9 @@
+03:26 3.9500_M96 exit 0
+03:26 3.9000_M96 exit 0
+03:27 3.8500_M96 exit 0
+sampling done
+[     4 s]   [FAIL] d39c_D3.8500_M96_nq400.npz: background equations tt 4.6e-06 tr 8.2e-17 rr 1.4e-05 thth 4.5e-17 F 1.1e-16 W 3.2e-06 (bar 1e-5), half-period defect 7.6e-15
+[     4 s]   [ok] d39c_D3.9000_M96_nq400.npz: background equations tt 3.2e-06 tr 9.3e-17 rr 9.3e-06 thth 4.4e-17 F 1.0e-16 W 2.3e-06 (bar 1e-5), half-period defect 8.5e-15
+[     5 s]   [ok] d39c_D3.9500_M96_nq400.npz: background equations tt 2.2e-06 tr 8.8e-17 rr 6.4e-06 thth 4.4e-17 F 9.7e-17 W 2.0e-06 (bar 1e-5), half-period defect 3.8e-15
+[     5 s] 1 FAILED
+bg exit 1

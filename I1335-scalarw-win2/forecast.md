@@ -51,3 +51,24 @@ My call: the parabola, each within 0.003 (D 3.95 and 3.90) and 0.004 (3.85); cro
 background equations are solved to 1e-6 or better.
 
 ## 2026-12-30 02:52 UTC: the states d39b (D 3.95, 3.9, 3.85, M 64 and 48) are here; the forecast of 02:41 stands.  M 64 is set m1, M 48 set m2, both on 400 nodes.
+
+## 2026-12-30 03:43 UTC: second session takes over; forecast for what is still running or queued
+Written after seeing the M 96 iteration rate at D 3.95 (+0.01520), before its constraint sizes and before D 3.9 and 3.85 with M 96.
+M 96 gives the M 64 rates to 1e-4 at D 3.9 and 3.85; its constraint residual at D 3.95 and 3.9 is below 1e-4.
+The ten parts the queue still lacks (l = 3 at D 6 and 5, l = 4, l = 8, l = 2 at D 3.4) are done by 05:30 UTC.
+l = 2 at D 3.4 grows with Re lambda between 0.5 and 0.6; l = 4 at D 3.7 is between -0.35 and -0.25.
+
+## 2026-12-30 03:59 UTC: scored the forecasts of l = 2 at D = 3.95, 3.90, 3.85
+Measured with M = 96 (r4, r6): +0.01520, +0.05027, +0.08808.  Forecast +0.0146, +0.0496, +0.0877: each within 0.0008 (inside the 0.003 and 0.004 given).
+M = 64 gives the same rates.  Constraint residual with M = 96: 4.4e-6, 6.4e-6, 1.2e-5 (forecast below 1e-4 at 3.95 and 3.90: met).  With M = 64 at D = 3.85
+it is 1.2e-3, over the bar.  The premise "background equations solved to 1e-6" held for no walked state (6.4e-6, 9.3e-6, 1.4e-5 with M = 96).
+
+## 2026-12-30 04:57 UTC: l = 8 on a finer grid from the start (dxi 0.01, x_min as before, one level: --refine=0)
+Why: at D = 3.55 the leading mode that nearly keeps the constraints (-0.086) breaks them by 2.6e-2 at dxi 0.02 and 6.9e-3 at dxi 0.015: the spacing, not x_min,
+sets it, and the queue's rule would end near 1.5e-3, over the bar, after more than an hour.  The bar does not move.
+Forecast: 30 to 45 min a case.  D = 3.55: -0.086, kept (residual below 1e-3).  D = 3.5: +0.20 +- 0.08, kept.  D = 3.6: between -0.45 and -0.25, kept.
+
+## 2026-12-30 06:25 UTC: scored l = 8 on the grid of spacing 0.01
+D = 3.5: +0.2010, kept (forecast +0.20 +- 0.08, kept: met).  D = 3.55: -0.0862 but M_r = 1.1e-3, over the bar (forecast kept: missed).
+D = 3.6: -0.378, M_r 8.9e-3, dropped (forecast -0.45..-0.25, kept: rate met, kept missed).
+D = 3.55 again at spacing 0.0085, --checks=0 --refine=0.  Forecast: 20 to 30 min, rate -0.0862, M_r about 4e-4, kept.

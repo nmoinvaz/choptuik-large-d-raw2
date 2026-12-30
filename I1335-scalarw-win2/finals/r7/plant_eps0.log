@@ -1,0 +1,12 @@
+[     8 s]   [ok] flat rate -3, exact solution 1: M_t 8.6e-09 M_r 5.3e-04 E_tr 9.6e-08 G_tt 1.1e-08 -> kept (must be kept)
+[    10 s]   [ok] flat rate -3, exact solution 2: M_t 0.0e+00 M_r 0.0e+00 E_tr 0.0e+00 G_tt 0.0e+00 -> kept (must be kept)
+[    10 s]   flat rate -3: 3 solutions of the reduced equations, 2 of the stored ones, 1 that break a constraint
+[    11 s]   [ok] flat rate -3, planted violation 1: M_t 1.0e+00 M_r 3.5e-03 E_tr 1.0e+00 G_tt 1.1e-08 -> dropped (must be dropped)
+[    15 s]   [ok] flat rate -4, exact solution 1: M_t 8.4e-08 M_r 9.7e-08 E_tr 2.3e-05 G_tt 1.1e-05 -> kept (must be kept)
+[    17 s]   [ok] flat rate -4, exact solution 2: M_t 0.0e+00 M_r 0.0e+00 E_tr 0.0e+00 G_tt 0.0e+00 -> kept (must be kept)
+[    17 s]   flat rate -4: 4 solutions of the reduced equations, 2 of the stored ones, 2 that break a constraint
+[    18 s]   [ok] flat rate -4, planted violation 1: M_t 3.6e-01 M_r 1.0e+00 E_tr 3.6e-01 G_tt 5.6e-01 -> dropped (must be dropped)
+[    20 s]   [ok] flat rate -4, planted violation 2: M_t 1.0e+00 M_r 1.0e+00 E_tr 1.0e+00 G_tt 3.5e-02 -> dropped (must be dropped)
+[   263 s]   [ok] mode -0.01739 0.5374i: M_t 2.5e-06 M_r 3.2e-06 E_tr 2.4e-06 G_tt 1.0e-06 -> kept (must be kept)
+[   270 s]   [FAIL] the same with 0 added to K: M_t 2.5e-06 M_r 3.2e-06 E_tr 2.4e-06 G_tt 1.0e-06 -> kept (must be dropped)
+[   270 s] 1 FAILED

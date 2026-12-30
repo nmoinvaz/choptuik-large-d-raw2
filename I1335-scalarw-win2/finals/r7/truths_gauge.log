@@ -1,0 +1,10 @@
+[     0 s]   [ok] D 6 l 2: -0.41236 2.0878i, grid -0.41249 2.0878i, difference +1.3e-04 -5.0e-06 (bars 0.005 0.005); M_t 4.4e-05 M_r 1.0e-04, kept
+[     0 s]   [ok] D 6 l 2: -0.51188 2.0878i, grid -0.51209 2.0878i, difference +2.1e-04 -5.0e-06 (bars 0.005 0.005); M_t 2.4e-04 M_r 4.2e-05, kept
+[     0 s]   [ok] D 5 l 2: -0.36973 1.1405i, grid -0.36975 1.1406i, difference +1.8e-05 -5.6e-05 (bars 0.005 0.005); M_t 2.4e-06 M_r 3.6e-06, kept
+[     0 s]   [ok] D 4 l 2: -0.01739 0.5374i, published -0.02030 0.5470i, difference +2.9e-03 -9.6e-03 (bars 0.02 0.05); M_t 2.5e-06 M_r 3.2e-06, kept
+[     0 s]   [ok] D 5 l 3: -1.13397 0.5364i, grid -1.13330 0.5366i, difference -6.7e-04 -2.1e-04 (bars 0.01 0.01); M_t 4.9e-04 M_r 7.7e-04, kept
+[     0 s]   [ok] D 4 l 3: -0.48105 0.7023i, published -0.47900 0.7290i, difference -2.0e-03 -2.7e-02 (bars 0.03 0.05); M_t 1.1e-04 M_r 1.9e-04, kept
+[     0 s]   [FAIL] D 5 l 1: full system 0.72156+0.00000j, gauge equation 0.94079+0.00000j, difference 2.2e-01 (bar 1e-3)
+[     0 s]   [FAIL] D 5 l 1: full system 0.41321+1.31009j, gauge equation -0.01734+0.00000j, difference 1.4e+00 (bar 1e-3)
+[     0 s]   [FAIL] D 5 l 1: full system -0.32653+0.00000j, gauge equation -0.01734+0.00000j, difference 3.1e-01 (bar 1e-3)
+[     0 s] 3 FAILED (9 compared)

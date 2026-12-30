@@ -1,0 +1,5 @@
+plant exit 0 (expected 0) 267 s | scalar_waves.py plant BG/d4hm_D4.0000_M96_nq400.npz 2 | [   267 s] PASS
+plant_eps0 exit 1 (expected 1) 271 s | scalar_waves.py plant BG/d4hm_D4.0000_M96_nq400.npz 2 --eps=0 | [   270 s] 1 FAILED
+l1 exit 0 (expected 0) 424 s | scalar_waves.py rates BG/lift1231_D5.0000_M96_nq160.npz 1 --checks=0 --csv=scalar_waves_l1.csv | [   423 s]   -1.46068 0.0000i res 3.8e-03  M_t 2.4e-03 M_r 3.5e-03 E_tr 1.8e-02 G_tt 6.6e-04
+rates_D6_ends exit 0 (expected 0) 2366 s | scalar_waves.py rates BG/lift1231_D6.0000_M96_nq160.npz 2 --checks=0 --refine=0 --mutate=ends --iters=20 --csv=scalar_waves_control.csv | [  2364 s]   -1.17604 0.0000i res 2.3e-02  M_t 4.2e-01 M_r 1.7e-01 E_tr 1.3e-01 G_tt 8.8e-02
+finals done

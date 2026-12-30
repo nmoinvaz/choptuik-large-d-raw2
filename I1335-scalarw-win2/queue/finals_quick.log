@@ -1,0 +1,21 @@
+eqs exit 0 (expected 0) 14 s | scalar_waves.py eqs | PASS
+eqs_chat exit 1 (expected 1) 13 s | scalar_waves.py eqs --mutate=chat | 8 FAILED
+eqs_coupling exit 1 (expected 1) 16 s | scalar_waves.py eqs --mutate=coupling | 4 FAILED
+eqs_nodamp exit 1 (expected 1) 15 s | scalar_waves.py eqs --mutate=nodamp | 3 FAILED
+bg exit 0 (expected 0) 9 s | scalar_waves.py bg BG/highm15_D3.7000_M160_nq240.npz BG/highm15_D3.7000_M192_nq240.npz BG/d4hm_D4.0000_M96_nq400.npz BG/lift1231_D3.4000_M192_nq560.npz BG/lift1231_D3.4000_M256_nq560.npz BG/lift1231_D3.5000_M192_nq400.npz BG/lift1231_D3.5000_M256_nq400.npz BG/lift1231_D3.5500_M192_nq400.npz BG/lift1231_D3.5500_M256_nq400.npz BG/lift1231_D3.6000_M160_nq400.npz BG/lift1231_D3.8000_M128_nq400.npz BG/lowDmac15_D3.6500_M128_nq400.npz BG/lowDvh_D3.6000_M128_nq400.npz BG/d4hm_p1_D4.0000_M128_nq240.npz BG/lift1231_D3.8000_M160_nq240.npz BG/lift1231_D5.0000_M128_nq240.npz BG/lift1231_D5.0000_M96_nq160.npz BG/lift1231_D6.0000_M96_nq160.npz | [     8 s] PASS
+bg_D3.65_M96 exit 1 (expected 1) 5 s | scalar_waves.py bg BG/lowDhm_D3.6500_M96_nq400.npz | [     4 s] 1 FAILED
+bg_norm exit 1 (expected 1) 5 s | scalar_waves.py bg BG/d4hm_D4.0000_M96_nq400.npz --mutate=norm | [     4 s] 1 FAILED
+mms exit 0 (expected 0) 6 s | scalar_waves.py mms | [     5 s] PASS
+mms_chat exit 1 (expected 1) 8 s | scalar_waves.py mms --mutate=chat | [     7 s] FAILED
+flat exit 0 (expected 0) 134 s | scalar_waves.py flat --dxi=0.02 | [   134 s] PASS (48 solutions)
+flat_chat exit 1 (expected 1) 52 s | scalar_waves.py flat --dxi=0.02 --n=2 --mutate=chat | [    52 s] 8 FAILED (16 solutions)
+flat_angular exit 1 (expected 1) 45 s | scalar_waves.py flat --dxi=0.02 --n=2 --mutate=angular | [    44 s] 8 FAILED (16 solutions)
+flat_nodamp exit 1 (expected 1) 49 s | scalar_waves.py flat --dxi=0.02 --n=2 --mutate=nodamp | [    48 s] 6 FAILED (16 solutions)
+plant_chat exit 1 (expected 1) 23 s | scalar_waves.py plant --mutate=chat | [    22 s] 2 FAILED
+gauge exit 0 (expected 0) 59 s | scalar_waves.py gauge BG/lift1231_D5.0000_M96_nq160.npz --csv=scalar_waves_gauge.csv | [    58 s]   gauge D 5.000: -1.39189 0.0000i  res 1.7e-04
+gauge_wrong exit 0 (expected 0) 90 s | scalar_waves.py gauge BG/lift1231_D5.0000_M96_nq160.npz --mutate=gauge --csv=scalar_waves_gauge_control.csv | [    90 s]   gauge D 5.000: -1.07569 0.0000i  res 1.8e-03
+bg_walk_D3.9_3.95 exit 0 (expected 0) 5 s | scalar_waves.py bg BG/d39c_D3.9000_M96_nq400.npz BG/d39c_D3.9500_M96_nq400.npz | [     5 s] PASS
+bg_walk_D3.85_M96 exit 1 (expected 1) 5 s | scalar_waves.py bg BG/d39c_D3.8500_M96_nq400.npz | [     4 s] 1 FAILED
+bg_walk_M48 exit 1 (expected 1) 6 s | scalar_waves.py bg BG/d39b_D3.8500_M48_nq400.npz BG/d39b_D3.9000_M48_nq400.npz BG/d39b_D3.9500_M48_nq400.npz | [     5 s] 3 FAILED
+bg_walk_M64 exit 1 (expected 1) 5 s | scalar_waves.py bg BG/d39b_D3.8500_M64_nq400.npz BG/d39b_D3.9000_M64_nq400.npz BG/d39b_D3.9500_M64_nq400.npz | [     5 s] 3 FAILED
+finals done

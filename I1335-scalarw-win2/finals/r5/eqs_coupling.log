@@ -1,0 +1,16 @@
+  [ok] equation of W: the only second derivatives are -W_tt / alpha^2 + W_rr / a^2 
+  [ok] equation of Q: the only second derivatives are -Q_tt / alpha^2 + Q_rr / a^2 
+  [ok] equation of K: the only second derivatives are -K_tt / alpha^2 + K_rr / a^2 
+  [ok] equation of chi: the only second derivatives are -chi_tt / alpha^2 + chi_rr / a^2 
+  [ok] flat space: W and chi couple to nothing, Q and K only to W 
+  [ok] flat space, static W = r^s: s = l + 2 or s = -l - q + 2 ((-l + s - 2)*(l + q + s - 2))
+  [ok] flat space, static Q = r^s: s = l + 1 or s = -l - q + 1 ((-l + s - 1)*(l + q + s - 1))
+  [ok] flat space, static K = r^s: s = l + 0 or s = -l - q ((-l + s)*(l + q + s))
+  [ok] flat space, static chi = r^s: s = l + 0 or s = -l - q ((-l + s)*(l + q + s))
+  [FAIL] equation of W: coefficients x derivatives = stored operator minus nabla_(m M_n) on explicit functions (n = 7/5, l = 3) (relative difference 9.4e-01)
+  [FAIL] equation of Q: coefficients x derivatives = stored operator minus nabla_(m M_n) on explicit functions (n = 7/5, l = 3) (relative difference 1.1e+00)
+  [FAIL] equation of K: coefficients x derivatives = stored operator minus nabla_(m M_n) on explicit functions (n = 7/5, l = 3) (relative difference 9.0e-01)
+  [FAIL] equation of chi: coefficients x derivatives = stored operator minus nabla_(m M_n) on explicit functions (n = 7/5, l = 3) (relative difference 7.6e-01)
+  [ok] flat space: M_t and M_r obey their own equations when the four reduced equations hold (residual / M: 0.0e+00, 0.0e+00)
+  [ok] alpha^2 = 1 / a^2 = 1 - mu / r^q, mu = 1/3, q = 5/2: M_t and M_r obey their own equations when the four reduced equations hold (residual / M: 6.4e-172, 1.5e-173)
+4 FAILED

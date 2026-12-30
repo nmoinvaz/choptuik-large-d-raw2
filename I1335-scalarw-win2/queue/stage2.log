@@ -1,0 +1,102 @@
+Waiting for a line matching 'worker done' in D:/choptuik-scworker_c1.log has a line matching 'worker done', after 2h01m at 03:04 UTC
+  worker done
+Waiting for a line matching 'worker done' in worker_c2.log
+worker_c2.log has a line matching 'worker done', after 0ms at 03:04 UTC
+  worker done
+Waiting for a line matching 'worker done' in worker_c3.log
+worker_c3.log has a line matching 'worker done', after 0ms at 03:04 UTC
+  worker done
+Waiting for a line matching 'worker done' in worker_c4.log
+worker_c4.log has a line matching 'worker done', after 21m34s at 03:26 UTC
+  worker done
+Waiting for a line matching 'worker done' in worker_c5.log
+worker_c5.log has a line matching 'worker done', after 0ms at 03:26 UTC
+  worker done
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c1.log
+D:/choptuik-scalarw-out/worker_c1.log has a line matching 'worker done', after 0ms at 03:26 UTC
+  worker done
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c2.log
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c3.log
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c5.log
+D:/choptuik-scalarw-out/worker_c3.log has a line matching 'worker done', after 0ms at 03:26 UTC
+  worker done
+D:/choptuik-scalarw-out/worker_c2.log has a line matching 'worker done', after 0ms at 03:26 UTC
+  worker done
+D:/choptuik-scalarw-out/worker_c5.log has a line matching 'worker done', after 0ms at 03:26 UTC
+  worker done
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c4.log
+D:/choptuik-scalarw-out/worker_c4.log has a line matching 'worker done', after 0ms at 03:26 UTC
+  worker done
+Waiting for a line matching '3.9500_M48 exit' in D:/choptuik-scalarw-out/sample39.logWaiting for a line matching '3.9500_M64 exit' in D:/choptuik-scalarw-out/sample39.log
+Waiting for a line matching '3.9000_M48 exit' in D:/choptuik-scalarw-out/sample39.log
+
+Waiting for a line matching '3.9000_M64 exit' in D:/choptuik-scalarw-out/sample39.logWaiting for a line matching 'sampling done' in D:/choptuik-scalarw-out/sample39.log
+
+D:/choptuik-scalarw-out/sample39.log has a line matching 'sampling done', after 0ms at 03:26 UTC
+  sampling done
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.9000_M64 exit', after 0ms at 03:26 UTC
+  02:52 3.9000_M64 exit 0
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.9500_M48 exit', after 0ms at 03:26 UTC
+  02:53 3.9500_M48 exit 0
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.9500_M64 exit', after 0ms at 03:26 UTC
+  02:52 3.9500_M64 exit 0
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.9000_M48 exit', after 0ms at 03:26 UTC
+  02:53 3.9000_M48 exit 0
+Waiting for a line matching '3.8500_M48 exit' in D:/choptuik-scalarw-out/sample39.logWaiting for 
+a line matching '3.8500_M64 exit' in D:/choptuik-scalarw-out/sample39.log
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.8500_M48 exit', after 0ms at 03:26 UTC
+  02:53 3.8500_M48 exit 0
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.8500_M64 exit', after 0ms at 03:26 UTC
+  02:53 3.8500_M64 exit 0
+03:26 m1_l2_D3.95 exit 1 in 0 s
+03:26 m1_l2_D3.9 exit 1 in 1 s
+03:26 m1_l2_D3.85 exit 1 in 1 s
+eqs exit 0 (expected 0) 14 s | scalar_waves.py eqs | PASS
+eqs_chat exit 1 (expected 1) 14 s | scalar_waves.py eqs --mutate=chat | 8 FAILED
+eqs_nodamp exit 1 (expected 1) 16 s | scalar_waves.py eqs --mutate=nodamp | 3 FAILED
+eqs_coupling exit 1 (expected 1) 16 s | scalar_waves.py eqs --mutate=coupling | 4 FAILED
+bg_D3.65_M96 exit 1 (expected 1) 5 s | scalar_waves.py bg BG/lowDhm_D3.6500_M96_nq400.npz | [     4 s] 1 FAILED
+bg_norm exit 1 (expected 1) 5 s | scalar_waves.py bg BG/d4hm_D4.0000_M96_nq400.npz --mutate=norm | [     4 s] 1 FAILED
+mms exit 0 (expected 0) 6 s | scalar_waves.py mms | [     5 s] PASS
+bg exit 0 (expected 0) 11 s | scalar_waves.py bg BG/highm15_D3.7000_M160_nq240.npz BG/highm15_D3.7000_M192_nq240.npz BG/d4hm_D4.0000_M96_nq400.npz BG/lift1231_D3.4000_M192_nq560.npz BG/lift1231_D3.4000_M256_nq560.npz BG/lift1231_D3.5000_M192_nq400.npz BG/lift1231_D3.5000_M256_nq400.npz BG/lift1231_D3.5500_M192_nq400.npz BG/lift1231_D3.5500_M256_nq400.npz BG/lift1231_D3.6000_M160_nq400.npz BG/lift1231_D3.8000_M128_nq400.npz BG/lowDmac15_D3.6500_M128_nq400.npz BG/lowDvh_D3.6000_M128_nq400.npz BG/d4hm_p1_D4.0000_M128_nq240.npz BG/lift1231_D3.8000_M160_nq240.npz BG/lift1231_D5.0000_M128_nq240.npz BG/lift1231_D5.0000_M96_nq160.npz BG/lift1231_D6.0000_M96_nq160.npz | [    10 s] PASS
+mms_chat exit 1 (expected 1) 8 s | scalar_waves.py mms --mutate=chat | [     7 s] FAILED
+flat_angular exit 1 (expected 1) 46 s | scalar_waves.py flat --dxi=0.02 --n=2 --mutate=angular | [    45 s] 8 FAILED (16 solutions)
+flat_chat exit 1 (expected 1) 52 s | scalar_waves.py flat --dxi=0.02 --n=2 --mutate=chat | [    51 s] 8 FAILED (16 solutions)
+flat_nodamp exit 1 (expected 1) 49 s | scalar_waves.py flat --dxi=0.02 --n=2 --mutate=nodamp | [    48 s] 6 FAILED (16 solutions)
+plant_chat exit 1 (expected 1) 23 s | scalar_waves.py plant --mutate=chat | [    22 s] 2 FAILED
+Waiting for a line matching '3.9500_M64 exit' in D:/choptuik-scalarw-out/sample39.log
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.9500_M64 exit', after 0ms at 03:27 UTC
+  02:52 3.9500_M64 exit 0
+ matching 'worker done', after 32m52s at 03:26 UTC
+  worker done
+rates_D4 exit 0 (expected 0) 930 s | scalar_waves.py rates BG/d4hm_D4.0000_M96_nq400.npz 2 --csv=planted_D4.csv | [   929 s]   check xmin: +0.81012 0.705i  -0.01739 0.537i  -0.74678 1.708i  -1.01635 0.467i
+Waiting for a line matching '3.9500_M64 exit' in D:/choptuik-scalarw-out/sample39.log
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.9500_M64 exit', after 0ms at 03:37 UTC
+  02:52 3.9500_M64 exit 0
+rates_D5 exit 0 (expected 0) 1452 s | scalar_waves.py rates BG/lift1231_D5.0000_M96_nq160.npz 2 --csv=planted_D5.csv | [  1451 s]   check xmin: -0.31153 1.531i  -0.36973 1.141i  -1.08508 0.170i  -1.78423 0.000i
+Waiting for a line matching '3.9000_M64 exit' in D:/choptuik-scalarw-out/sample39.log
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.9000_M64 exit', after 0ms at 03:40 UTC
+  02:52 3.9000_M64 exit 0
+rates_D6 exit 0 (expected 0) 1773 s | scalar_waves.py rates BG/lift1231_D6.0000_M96_nq160.npz 2 --csv=planted_D6.csv | [  1772 s]   check xmin: -0.41236 2.088i  -0.51188 2.088i  -0.81480 0.801i  -0.98472 1.041i
+Waiting for a line matching '3.8500_M64 exit' in D:/choptuik-scalarw-out/sample39.log
+D:/choptuik-scalarw-out/sample39.log has a line matching '3.8500_M64 exit', after 0ms at 03:45 UTC
+  02:53 3.8500_M64 exit 0
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c1.log
+D:/choptuik-scalarw-out/worker_c1.log has a line matching 'worker done', after 0ms at 03:45 UTC
+  worker done
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c2.log
+D:/choptuik-scalarw-out/worker_c2.log has a line matching 'worker done', after 0ms at 03:45 UTC
+  worker done
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c3.log
+D:/choptuik-scalarw-out/worker_c3.log has a line matching 'worker done', after 0ms at 03:45 UTC
+  worker done
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c4.log
+D:/choptuik-scalarw-out/worker_c4.log has a line matching 'worker done', after 0ms at 03:45 UTC
+  worker done
+Waiting for a line matching 'worker done' in D:/choptuik-scalarw-out/worker_c5.log
+D:/choptuik-scalarw-out/worker_c5.log has a line matching 'worker done', after 0ms at 03:45 UTC
+  worker done
+run again: [('m1', 6.0, 3), ('m1', 5.0, 3), ('m1', 4.0, 4), ('m1', 3.7, 4), ('m1', 3.7, 8), ('m1', 3.6, 8), ('m1', 3.55, 8), ('m1', 3.5, 8), ('m1', 3.4, 2), ('m1', 5.0, 4)]
+03:53 m1_l2_D3.95 exit 0 in 958 s
+03:55 m1_l2_D3.9 exit 0 in 870 s
+05:22 m1_l2_D3.85 exit 0 in 8053 s
