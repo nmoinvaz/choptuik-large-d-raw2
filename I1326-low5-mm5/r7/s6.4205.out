@@ -1,0 +1,3 @@
+./solve.sh: line 9:   890 Terminated: 15          nice -n 10 /usr/bin/time -l ./rtl10 newton "$START" "$dir/$NAME.rts" --kc=$((2 * M)) --ks=320 --weak=$((2 * M + 32)) $FAST --iter=10 --noise=1e-12,1e-19 --tau_c=1e-9 --pass=1e-4 --tol=1e-8 --accept=1e-7 --full=1 "$@" > "$dir/$NAME.log" 2>&1
+6.4205 exit 143 17:53
+          2819801088  maximum resident set size

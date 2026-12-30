@@ -1,0 +1,34 @@
+  start Delta 9.41886808878097730838888591
+  jacobian 0: strong 2e-8 9e-12 1e-15 1e-19 2e-23 2e-27 3e-30; Delta 9.41886808871524244562317796; 30 s, the factors at 17 s
+  jacobian 1: factors 15.3 s, subspaces 6.5 s, the small matrix 73.6 s
+  jacobian 1: 190 weak of sigma 6.4e-19 up, next 1.2e-2, f64 factors; Delta 9.41886808871524244562317796; 125 s, the factors at 45 s
+    the lowest: 6.424e-19 1.683e-17 3.878e-17 9.040e-17 2.581e-16 7.680e-16 2.111e-15 1.185e-14 4.985e-14 7.697e-14 1.030e-13 1.328e-13 1.782e-13 2.390e-13 3.824e-13 3.724e-12
+    noise 1e-12: strong 1e-8 6e-11 3e-11; C 5.0e-10; weak step 1.1e-7, Delta 9.41886808873942970973356975 +6.0e-12 +- 1.2e-6; 126 s
+    noise 1e-19: strong 3e-11 2e-11; C 1.2e-11; weak step 1.9e-7, Delta 9.41886808874546999187774930 +1.8e-9 +- 1.9e-7; 127 s
+  jacobian 2: 190 weak of sigma 1.7e-20 up, next 7.7e-3, exact factors; Delta 9.41886809053556358221449943; 346 s, the factors at 283 s
+    the lowest: 1.741e-20 3.673e-19 1.907e-18 4.019e-18 1.200e-17 2.477e-17 6.645e-17 2.544e-16 1.810e-15 2.526e-15 3.215e-15 4.060e-15 5.241e-15 7.099e-15 1.202e-14 1.212e-12
+    noise 1e-26: strong 8e-11 2e-11 1e-11; C 2.2e-11; weak step 2.8e-6, Delta 9.41886809053556366791029115 -1.4e-9 +- 2.3e-10; 346 s
+    noise 1e-26: strong 1e-11 8e-12; C 1.2e-9; weak step 1.3e-5, Delta 9.41886808912139478914570001 +8.5e-10 +- 2.3e-10; 347 s
+  jacobian 3: 190 weak of sigma 1.4e-21 up, next 2.2e-3, exact factors; Delta 9.41886808912139478914570001; 560 s, the factors at 501 s
+    the lowest: 1.412e-21 1.969e-19 3.533e-19 5.736e-19 1.275e-18 2.081e-18 4.556e-18 1.113e-17 5.805e-17 1.689e-16 2.086e-16 2.687e-16 3.798e-16 5.700e-16 1.140e-15 3.452e-13
+    noise 1e-26: strong 3e-11 9e-12 7e-12; C 1.2e-9; weak step 1.1e-6, Delta 9.41886808912139404059080782 +1.1e-9 +- 3.1e-10; 561 s
+    noise 1e-26: strong 7e-12 7e-12; C 1.3e-9; weak step 1.1e-5, Delta 9.41886809017195084506785530 -1.5e-10 +- 3.1e-10; 561 s
+time: command terminated abnormally
+      609.07 real      1725.73 user         3.04 sys
+          2819801088  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              265920  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              230820  involuntary context switches
+      23804998971820  instructions retired
+       6509952980540  cycles elapsed
+          1476168176  peak memory footprint
