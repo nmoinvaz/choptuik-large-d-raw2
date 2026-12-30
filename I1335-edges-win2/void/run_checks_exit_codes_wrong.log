@@ -1,0 +1,26 @@
+19:05 check 
+  [ok] D 3.7 l 2: a rate counts at the start, from three starts: start +0.220276 +1.485445i -> +0.220291 +1.485434i; +0.220291 +1.485434i; +0.220291 +1.485434i
+  [ok] and it is the first program's rate to 5e-4: difference 1.9e-05
+  [ok] and the equations not imposed hold to cone_match's bar, 1e-2: largest residual 1.6e-03
+  [ok] the second center form gives the same rate to 2e-5: difference 2.5e-06; its largest residual 2.9e-01
+  [ok] a start where no rate is known does not count: start +1.60 +0.30i -> +1.159155 +0.000000i; +1.159155 -0.000000i; +1.159155 +0.000000i
+all controls pass
+19:13 check  exit 0
+19:13 check --mutate=coupling
+  [FAIL] D 3.7 l 2: a rate counts at the start, from three starts: start +0.220276 +1.485445i -> -0.929192 +1.636097i; -0.929192 +1.636097i; -0.929192 +1.636097i
+  [FAIL] and it is the first program's rate to 5e-4: difference 1.2e+00
+  [FAIL] and the equations not imposed hold to cone_match's bar, 1e-2: largest residual 5.1e-03
+FAIL: D 3.7 l 2: a rate counts at the start, from three starts; and it is the first program's rate to 5e-4; and the equations not imposed hold to cone_match's bar, 1e-2
+19:17 check --mutate=coupling exit 0
+19:17 check --mutate=cone
+  [FAIL] D 3.7 l 2: a rate counts at the start, from three starts: start +0.220276 +1.485445i -> +0.271894 +1.455384i; +0.150070 +1.357656i; +0.271894 +1.455384i
+  [FAIL] and it is the first program's rate to 5e-4: difference 6.0e-02
+  [FAIL] and the equations not imposed hold to cone_match's bar, 1e-2: largest residual 5.0e-03
+FAIL: D 3.7 l 2: a rate counts at the start, from three starts; and it is the first program's rate to 5e-4; and the equations not imposed hold to cone_match's bar, 1e-2
+19:19 check --mutate=cone exit 0
+19:19 check --mutate=start
+  [FAIL] D 3.7 l 2: a rate counts at the start, from three starts: start +1.600000 +0.300000i -> +1.159155 +0.000000i; +1.159155 -0.000000i; +1.159155 +0.000000i
+  [FAIL] and it is the first program's rate to 5e-4: difference 1.8e+00
+  [FAIL] and the equations not imposed hold to cone_match's bar, 1e-2: largest residual 1.0e+00
+FAIL: D 3.7 l 2: a rate counts at the start, from three starts; and it is the first program's rate to 5e-4; and the equations not imposed hold to cone_match's bar, 1e-2
+19:23 check --mutate=start exit 0

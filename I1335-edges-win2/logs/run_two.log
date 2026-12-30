@@ -1,0 +1,50 @@
+1/11 l 2 D 3.96 M 48 : done, 1498 s, peak 1701 MB
+2/11 l 2 D 3.96 M 64 : done, 1607 s, peak 1700 MB
+3/11 l 2 D 3.97 M 48 : done, 1782 s, peak 1724 MB
+4/11 l 2 D 3.97 M 64 : done, 1630 s, peak 1702 MB
+5/11 l 2 D 3.98 M 64 : done, 1398 s, peak 1710 MB
+6/11 l 2 D 3.98 M 48 : done, 1718 s, peak 1699 MB
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "D:\choptuik-edges\solver\newmath\round_edges.py", line 466, in run_job
+    found = chain(g, job["chain"][:1], light=True)
+  File "D:\choptuik-edges\solver\newmath\round_edges.py", line 458, in chain
+    return solve_chain(bg, job["l"], value, Js, cfl=job["cfl"], form=form, light=light, **job["change"])
+  File "D:\choptuik-edges\solver\newmath\round_edges.py", line 303, in solve_chain
+    p.build()
+    ~~~~~~~^^
+  File "D:\choptuik-edges\solver\newmath\cone_match.py", line 281, in build
+    p.gc, p.gs = p.grid_centre(), p.grid_cone()
+                 ~~~~~~~~~~~~~^^
+  File "D:\choptuik-edges\solver\newmath\round_edges.py", line 159, in grid_centre
+    x *= np.exp(min(25 * p.h, p.step(x) / x))
+                              ~~~~~~^^^
+  File "D:\choptuik-edges\solver\newmath\round_edges.py", line 154, in step
+    return p.cfl * p.bg.gap(x) / (p.om * (2 * p.J + 1))
+                   ~~~~~~~~^^^
+  File "D:\choptuik-edges\solver\newmath\round_edges.py", line 52, in gap
+    vals = s.fields(xs)
+  File "D:\choptuik-edges\solver\newmath\cone_match_bg.py", line 195, in fields
+    for x, y in s.at_points(mid).items():
+                ~~~~~~~~~~~^^^^^
+  File "D:\choptuik-edges\solver\newmath\cone_match_bg.py", line 164, in at_points
+    j = max(i for i, v in enumerate(s.nodes) if v <= t + 1e-14)
+ValueError: max() iterable argument is empty
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\choptuik-edges\solver\newmath\round_edges.py", line 629, in <module>
+    if args and args[0] == "first":
+                 ^^^^^^^^^^^^^^^^^^
+  File "D:\choptuik-edges\solver\newmath\round_edges.py", line 495, in run
+    if int(c[2]) not in only:
+    
+  File "C:\Users\nathan\AppData\Local\Programs\Python\Python314\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+ValueError: max() iterable argument is empty
