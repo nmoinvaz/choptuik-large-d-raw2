@@ -34,3 +34,14 @@ The derived chain of solutions 2-9 will be scored against this only as a trend; 
 Written before the second truncation of solution 6 (M 31, J 110) is read. Expectation: the series of solutions 6 and 7 lose digits
 earlier than those of solutions 2-4 (the ratios of successive coefficients are steady to order about 20 for 6, 15 for 7, not to 50),
 and the second truncation of solution 6 agrees with M 21 to 1e-8 or better up to order 20, and no further than order 35.
+
+## Score (2026-12-30, after the final tables; numbers from notes/DERIVED_RATES.md)
+
+- Front's n_s within 2% of -18.29: held (-18.2912 from 80 orders, 0.01%).
+- Two truncations agree to 1e-12 up to order 40: missed (1e-10 at orders 10 to 30).
+- Gamma miss below 1e-9 for D >= 20, 1e-7 at D 10, 1e-5 at D 4, 1e-3 at D 3.5: held (1.5e-13 at D 20 to 100, the stored floor; 1.4e-16 at D 10 to 20; 1.2e-7 at D 4 to 5; 7.7e-6 at D 3.5 to 4). Not useful below D 3.3: held.
+- (swing)^2 smooth where the swing is not, zero within 0.2 of the solved meeting: held for the smoothness (the swing's polynomial is 0.9 to 2.1 low, sq's within 0.9); missed for 0.2 (misses 0.24 to 0.88 for the one- and two-row interpolants of sq).
+- Meeting misses, relative, 1e-3 growing to 1e-2 for solutions 2 to 5: missed. Actual 3.2e-4, 3.7e-4, 4.2e-4 (M 31), 1.5e-4.
+- Solutions 10 and 11 cannot be derived (no states). Solution 11's forecast D 81.8 (81.3 to 82.4) stays unscored; its solved rows were not read.
+- Curves approach one curve with a spread falling like 1/k and a zero at 0.138 within 3%: held for the zero (Aitken 0.1385), missed for the spread (exponent 1.1 to 1.6 at s <= 0.10).
+- Solutions 6 to 9: the first M 21 runs scattered (31 to 54 for solution 6); the M 31 runs of 6 and 7 give 45.8849 and 53.1339 against drawn 45.88 and 52.93. Solutions 8 and 9 at M 25 give no stable meeting.
