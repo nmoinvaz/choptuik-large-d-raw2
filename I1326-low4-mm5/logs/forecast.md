@@ -54,3 +54,39 @@ M 96 solves of D 6, 5.39, 5.28, 5.18, 5.08, 5: 15 to 30 min each on 2 threads wi
 
 ## D 4.6 again, order 5 (written 16:58, before it starts)
 - Cause found (probe/top.py): the order-8 start carries 1e-7 in harmonics 72 to 96, from the states regridded from 96 and the extrapolation's weights (sum 835); order 5 (sum 42) starts with 2e-9. Forecast: D 4.6 solves in 20 to 45 min, top quarter under 1e-9, Delta 12.51752 +- 2e-5.
+
+## Scaled control with a near start (written 16:59, before it starts)
+- D 5.5 on 96 harmonics, the start scaled by 1.00000001, 1 thread. Forecast: counted (exit 0) within 40 min; with --mutate=ref: exit 1.
+- 17:02: the order-8 walk had not been ended when the order-5 one started, so 8 threads ran for about 4 minutes (limit 5). Ended then.
+
+## Walk in smaller steps (written 17:06)
+- D 4.649 from 4.7 at order 5 diverged in two steps (start constraint 6.5e-5). Steps of 0.025 to 0.05 from 4.675, order 5, 4 threads. Forecast: each point solves in 10 to 20 min; D 4 reached by 22:00 to 23:00 UTC; Delta(4) = 14.8 (14.2 to 16).
+
+## Walk with a tapered predictor (written 17:53)
+- Order 8 with taper 32, steps of 0.05 from 4.65 to 4, 4 threads. Forecast: a point in 8 to 15 min with a top quarter under 1e-8 at D 4; D 4 by 21:00 to 22:00 UTC.
+- Scored 17:53, near-start control: the start scaled by 1.00000001 counts (+5.1e-8 from the stored period, exit 0); with --mutate=ref it fails (exit 1). As forecast.
+- Scored: "D 4.6 again, order 5" failed (refused); the walk in smaller steps at order 5 gave no point by 17:51 and was ended.
+
+## D 4.65 again (written 18:34)
+- The walk's D 4.65 (12.3373372711) is 1.4e-5 from the order 6 to 8 extrapolation of the points above (12.337323 to .337325), and its exact stage moved Delta 1.5e-5. Forecast: a solve from an order 6 start on other nodes gives 12.337323 +- 3e-6, in 20 to 40 min.
+- Scored 19:29: failed. The exact last stage left the second stage's 12.3373286 with a step of 1e-2; ended at 12.337341, not converged.
+- D 4.65, noise 1e-12,1e-16 with f64 factors only, same start. Forecast: converges in 15 to 30 min to 12.337326 +- 5e-6 with rows below 3e-7.
+
+## D 4.65 to 4 on 96 and 128 harmonics (written 19:42)
+- Scored: D 4.65 f64-only converged at 12.3373217 (rows 9.4e-7), inside the forecast 12.337326 +- 5e-6; rows not below 3e-7.
+- Forecast: walk on 96, the same points again on 128, 2 threads each. D 4.65 = 12.337323 +- 3e-6 on both; D 4 near 15.2 (+- 0.3) by 23:00 UTC; M 96 and 128 agree to 1e-6 down to D 4.2.
+
+## D 4.5, 4.25, 4, polished states fed back (written 20:28)
+- Scored: the 96 solve at D 4.65 did not converge in 42 min (exact stage wandering 12.33733 to .33736). D 4.65 is left out.
+- Forecast: with polished inputs D 4.5 converges on 96 in 8 to 20 min, on 128 in 10 min more; D 4 by 23:30 UTC; Delta(4) 15.2 +- 0.3.
+
+## Steps of 0.1 from 4.7 (written 20:31)
+- Scored: D 4.5 from 4.7 was refused in 64 s (start |F| 8e-3).
+- Start |F| by order 6: 4e-4 at 4.8, 1e-3 at 4.6, 8e-3 at 4.5 (probe/p45). Forecast: D 4.6 converges with f64 factors in 8 to 15 min at Delta 12.51755 +- 1e-4; steps of 0.1 hold to about D 4.3 and halve below; D 4 by 00:00 UTC, about one chance in two.
+- Scored 20:43: D 4.6 converged on 96 in 10 min at 12.5175939 (inside the forecast 12.51755 +- 1e-4). The steps after it failed: the f64-only state's noise (top 2e-6) is amplified by the predictor. Every point is now solved again on 128 and handed back; D 4.6 on 128 is forecast at 12.517594 +- 1e-5 in 10 to 15 min.
+- Scored 21:13: D 4.6 on 128 took 29 min (forecast 10 to 15), Delta 12.5175966 (inside), but equations alone -2.3e-5. Second solve from that state: forecast consistent to 1e-7 at 12.517590 +- 1e-5 in 15 to 25 min. D 4.5 on 96 from the polished 4.6: converges, Delta 12.8891 +- 5e-4.
+- Scored 21:27: D 4.6 second solve 12.5175965923, rows 3e-8, constraint 8e-12 in 12 min (forecast consistent to 1e-7: yes). D 4.5 on 96: 12.889458 (forecast 12.8891 +- 5e-4: inside). D 4 is not expected inside the cap now; forecast lowest counting point 4.5, lowest solved 4.3 or 4.4.
+- D 4.6 on 96 harmonics and on other nodes: forecast both within 1e-6 of 12.51759659, 10 to 15 min each.
+- Scored 21:41: D 4.6 on 96 12.5175965963 and other nodes 12.5175965927, both within 4e-9 (yes). 
+- D 4.5 polished on 96 (written 21:41): 12.88945 +- 3e-5 with rows below 3e-7 after one or two solves, 10 to 20 min each.
+- 22:04: stopped the chain and its D 4.5 solve on 128 from the unpolished state (wandering in the exact stage). D 4.5 on 128 from the once-polished 96 state, 4 threads: converges in 10 to 30 min, Delta 12.88941 +- 1e-5, rows below 3e-7.

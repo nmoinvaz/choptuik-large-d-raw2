@@ -1,0 +1,65 @@
+/Users/nathan/Source/out-low4/rtf.sh newton /Users/nathan/Source/out-low4/s4walk/M96/pre_4.65.rts /Users/nathan/Source/out-low4/s4walk/M96/4.65.rts.new --kc=192 --ks=240 --weak=224 --fast=1 --iter=16 --noise=1e-12,1e-19 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  and --full=1: the last noise stage always factors J exactly
+  start Delta 12.33732203185413763565377546
+  jacobian 0: strong 2e-4 3e-8 4e-11 2e-13 5e-15 2e-17 3e-20 7e-23 3e-24 1e-26 3e-29; Delta 12.33732528568770835050648451; 36 s, the factors at 18 s
+  jacobian 1: factors 18.9 s, subspaces 9.9 s, the small matrix 69.4 s
+  jacobian 1: 190 weak of sigma 5.1e-14 up, next 4.8e-3, f64 factors; Delta 12.33732528568770835050648451; 135 s, the factors at 55 s
+    the lowest: 5.066e-14 2.326e-12 4.932e-12 7.795e-12 1.155e-11 1.935e-11 3.204e-11 6.280e-11 1.135e-10 1.925e-10 2.900e-10 4.054e-10 5.888e-10 8.103e-10 1.336e-9 7.134e-9
+    noise 1e-12: strong 1e-5 1e-8 1e-11 2e-14 7e-17 1e-19 2e-22 5e-25 1e-27; C 1.4e-5; weak step 6.8e-5, Delta 12.33732793467660685312168381 +7.2e-6 +- 1.1e-6; 137 s
+    noise 1e-12: strong 3e-9 8e-13 5e-15 4e-18 9e-21 1e-23 2e-26 4e-29; C 1.6e-9; weak step 9.5e-6, Delta 12.33733509961829277722867877 +3.4e-7 +- 1.1e-6; 140 s
+    noise 1e-12: strong 5e-11 7e-13 5e-16 1e-18 2e-21 3e-24 4e-27 2e-29; C 1.1e-9; weak step 4.5e-6, Delta 12.33733543811391615093840690 +1.9e-7 +- 1.1e-6; 142 s
+  jacobian 2: 190 weak of sigma 2.7e-13 up, next 4.8e-3, exact factors; Delta 12.33733563253846890271730151; 408 s, the factors at 321 s
+    the lowest: 2.737e-13 2.397e-12 3.512e-12 4.765e-12 6.320e-12 8.223e-12 1.110e-11 1.728e-11 4.684e-11 1.224e-10 1.945e-10 2.448e-10 3.038e-10 3.990e-10 5.681e-10 1.305e-9
+    noise 1e-19: strong 2e-11 5e-18 7e-27 1e-28; C 8.4e-10; weak step 1.1e-3, Delta 12.33733563253502885639154885 +2.5e-5 +- 3.0e-9; 409 s
+    noise 1e-19: strong 1e-9 2e-10 2e-12 4e-14 7e-16 4e-18 2e-19 7e-22 5e-23 5e-25 7e-27 2e-28; C 1.3e-6; weak step 5.0e-3, Delta 12.33736063651251886185490717 +1.8e-4 +- 3.0e-9; 412 s
+  jacobian 3: 190 weak of sigma 7.1e-17 up, next 4.8e-3, exact factors; Delta 12.33736063651251886185490717; 677 s, the factors at 594 s
+    the lowest: 7.118e-17 1.838e-12 2.829e-12 4.179e-12 5.515e-12 7.529e-12 1.008e-11 1.531e-11 5.948e-11 1.315e-10 1.955e-10 2.464e-10 3.210e-10 4.519e-10 7.075e-10 5.841e-9
+    noise 1e-19: strong 3e-10 6e-17 1e-24 4e-29; C 1.3e-6; weak step 4.5e-3, Delta 12.33736063651235950079210703 -4.0e-4 +- 1.6e-7; 678 s
+    noise 1e-19: strong 4e-8 5e-9 1e-10 2e-10; C 9.0e-7; weak step 2.4e-1, Delta 12.33696447625729496931992062 +2.7e-2 +- 1.6e-7; 679 s
+  jacobian 4: 190 weak of sigma 3.3e-13 up, next 4.8e-3, exact factors; Delta 12.33696447625729496931992062; 947 s, the factors at 864 s
+    the lowest: 3.273e-13 2.423e-12 3.265e-12 4.600e-12 7.419e-12 9.367e-12 1.218e-11 1.665e-11 5.820e-11 1.302e-10 1.965e-10 2.538e-10 3.233e-10 4.490e-10 6.868e-10 4.426e-9
+    noise 1e-19: strong 2e-10 1e-16 2e-23 3e-29; C 9.0e-7; weak step 4.7e-4, Delta 12.33696447626195971051469980 +1.2e-6 +- 1.4e-9; 948 s
+    noise 1e-19: strong 9e-10 8e-13 5e-16 1e-18 1e-21 1e-24 3e-27 1e-29; C 1.7e-6; weak step 8.3e-4, Delta 12.33696562858089754745699840 -4.3e-6 +- 1.4e-9; 950 s
+  jacobian 5: 190 weak of sigma 3.0e-17 up, next 4.8e-3, exact factors; Delta 12.33696562858089754745699840; 1214 s, the factors at 1135 s
+    the lowest: 2.974e-17 1.895e-12 3.112e-12 4.380e-12 5.873e-12 7.810e-12 1.045e-11 1.554e-11 5.770e-11 1.313e-10 2.007e-10 2.503e-10 3.147e-10 4.344e-10 6.705e-10 6.189e-9
+    noise 1e-19: strong 1e-11 6e-20 2e-28; C 1.7e-6; weak step 3.3e-3, Delta 12.33696562858090404168674260 +2.2e-4 +- 2.5e-7; 1215 s
+    noise 1e-19: strong 3e-8 1e-9 2e-10 2e-11 5e-12 1e-13 9e-14; C 5.7e-7; weak step 1.4e-3, Delta 12.33718434613926465309859995 +1.6e-4 +- 2.5e-7; 1217 s
+  jacobian 6: 190 weak of sigma 4.8e-14 up, next 4.8e-3, exact factors; Delta 12.33734526984183387933996452; 1483 s, the factors at 1401 s
+    the lowest: 4.812e-14 1.885e-11 3.075e-11 4.775e-11 9.570e-11 1.294e-10 1.990e-10 4.308e-10 9.432e-10 1.487e-9 2.488e-9 3.767e-9 5.136e-9 6.774e-9 1.025e-8 4.288e-8
+    noise 1e-19: strong 1e-8 4e-12 3e-17 4e-22 4e-27 1e-29; C 3.5e-7; weak step 3.4e-5, Delta 12.33734527063943698987188744 -6.2e-8 +- 1.9e-10; 1484 s
+    noise 1e-19: strong 2e-11 2e-15 2e-19 3e-23 2e-27 2e-29; C 2.5e-7; weak step 1.3e-4, Delta 12.33734520830244728631736214 -1.7e-7 +- 1.9e-10; 1486 s
+  jacobian 7: 190 weak of sigma 5.5e-18 up, next 4.8e-3, exact factors; Delta 12.33734520830244728631736214; 1752 s, the factors at 1670 s
+    the lowest: 5.472e-18 1.992e-12 3.113e-12 4.494e-12 5.907e-12 7.522e-12 1.039e-11 1.600e-11 4.633e-11 1.301e-10 1.956e-10 2.474e-10 3.165e-10 4.168e-10 6.236e-10 2.943e-9
+    noise 1e-19: strong 3e-12 4e-21 3e-29; C 2.5e-7; weak step 6.4e-4, Delta 12.33734520830244803135937050 +2.6e-5 +- 9.2e-8; 1752 s
+    noise 1e-19: strong 4e-10 2e-13 1e-16 1e-19 1e-22 5e-26 2e-28; C 8.1e-8; weak step 3.1e-4, Delta 12.33737115648867435995448632 -2.5e-5 +- 9.2e-8; 1754 s
+  jacobian 8: 190 weak of sigma 7.3e-13 up, next 4.8e-3, exact factors; Delta 12.33734602260538159945339335; 2020 s, the factors at 1937 s
+    the lowest: 7.300e-13 6.435e-12 9.219e-12 1.187e-11 2.142e-11 2.933e-11 4.527e-11 7.882e-11 1.276e-10 1.950e-10 2.710e-10 3.708e-10 5.926e-10 7.935e-10 1.097e-9 3.540e-9
+    noise 1e-19: strong 3e-10 2e-14 4e-21 3e-26 1e-29; C 4.5e-8; weak step 1.7e-5, Delta 12.33734602258678642910203788 +5.4e-8 +- 2.7e-10; 2021 s
+    noise 1e-19: strong 3e-12 9e-17 2e-21 8e-26 2e-29; C 1.0e-7; weak step 2.3e-5, Delta 12.33734607623990992181099631 +1.5e-8 +- 2.7e-10; 2022 s
+  jacobian 9: 190 weak of sigma 9.2e-20 up, next 4.8e-3, exact factors; Delta 12.33734607623990992181099631; 2267 s, the factors at 2187 s
+    the lowest: 9.228e-20 2.084e-12 3.268e-12 4.496e-12 6.192e-12 8.234e-12 1.109e-11 1.650e-11 4.407e-11 1.301e-10 1.944e-10 2.471e-10 3.168e-10 4.158e-10 6.069e-10 1.825e-9
+    noise 1e-19: strong 1e-12 7e-22 1e-29; C 1.0e-7; weak step 2.2e-4, Delta 12.33734607623990983371692929 -1.5e-5 +- 7.6e-8; 2268 s
+    noise 1e-19: strong 1e-10 1e-11 5e-14 9e-16 8e-18 4e-20 9e-22 3e-25 8e-26 3e-28; C 1.6e-8; weak step 7.1e-5, Delta 12.33733138484399271208549164 +3.9e-6 +- 7.6e-8; 2270 s
+  jacobian 10: 190 weak of sigma 2.1e-14 up, next 4.8e-3, exact factors; Delta 12.33733529722311224566025567; 2521 s, the factors at 2439 s
+    the lowest: 2.061e-14 1.941e-12 3.061e-12 4.245e-12 7.381e-12 1.161e-11 1.562e-11 2.420e-11 4.830e-11 1.169e-10 1.977e-10 2.554e-10 3.331e-10 4.469e-10 6.141e-10 1.566e-9
+    noise 1e-19: strong 8e-11 6e-16 5e-24 3e-29; C 1.3e-8; weak step 4.2e-6, Delta 12.33733529722000739866384900 +4.5e-8 +- 7.2e-10; 2522 s
+    noise 1e-19: strong 7e-12 3e-16 3e-20 6e-25 9e-29; C 3.3e-8; weak step 2.3e-5, Delta 12.33733534206690958042074699 +1.8e-7 +- 7.2e-10; 2523 s
+time: command terminated abnormally
+     2727.00 real      5249.37 user         7.59 sys
+          2637791232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              863701  page reclaims
+                  68  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              413955  involuntary context switches
+      74831286016528  instructions retired
+      19763407800201  cycles elapsed
+          1554122960  peak memory footprint

@@ -1,0 +1,9 @@
+== s/start_5.rts
+FAIL: s/start_5.rts is refused: constraint 2.2e-06, the limit is 1e-06
+exit 1
+== s/start_5.rts --mutate=nobar
+s/start_5.rts counts: constraint 2.2e-06
+exit 0
+== s/5.5.rts
+s/5.5.rts counts: constraint 1.3e-11
+exit 0

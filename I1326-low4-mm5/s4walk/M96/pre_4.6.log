@@ -1,1 +1,19 @@
-/Users/nathan/Source/out-low4/rtf.sh predict /Users/nathan/Source/out-low4/s4walk/M96/pre_4.6.rts /Users/nathan/Source/out-low4/s4walk/M96/4.7.rts /Users/nathan/Source/out-low4/s4walk/M96/4.8.rts /Users/nathan/Source/out-low4/s4walk/M96/4.9.rts /Users/nathan/Source/out-low4/s4walk/M96/5.rts /Users/nathan/Source/out-low4/s4walk/M96/5.08.rts /Users/nathan/Source/out-low4/s4walk/M96/5.18.rts /Users/nathan/Source/out-low4/s4walk/M96/5.28.rts /Users/nathan/Source/out-low4/s4walk/M96/5.3.rts --to=4.6 --by=1/D
+/Users/nathan/Source/out-low4/rtw.sh predict /Users/nathan/Source/out-low4/s4walk/M96/pre_4.6.rts /Users/nathan/Source/out-low4/s4walk/M96/4.7.rts /Users/nathan/Source/out-low4/s4walk/M96/4.8.rts /Users/nathan/Source/out-low4/s4walk/M96/4.9.rts /Users/nathan/Source/out-low4/s4walk/M96/5.rts /Users/nathan/Source/out-low4/s4walk/M96/5.08.rts /Users/nathan/Source/out-low4/s4walk/M96/5.18.rts --to=4.6 --by=1/D --taper=32
+        0.84 real         0.95 user         0.00 sys
+            13991936  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                1056  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 142  involuntary context switches
+          9590661808  instructions retired
+          3585726356  cycles elapsed
+            11944512  peak memory footprint

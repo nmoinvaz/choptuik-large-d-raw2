@@ -1,0 +1,21 @@
+/Users/nathan/Source/out-low4/rtw.sh newton /Users/nathan/Source/out-low4/s4walk/M96/pre_4.572973.rts /Users/nathan/Source/out-low4/s4walk/M96/4.572973.rts.new --kc=192 --ks=240 --weak=224 --fast=1 --iter=12 --noise=1e-12,1e-16 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  start Delta 12.61662575766666992059752117
+time: command terminated abnormally
+       22.51 real        80.96 user         0.25 sys
+           548585472  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               35144  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               17918  involuntary context switches
+        834272837024  instructions retired
+        308742489158  cycles elapsed
+           545244120  peak memory footprint

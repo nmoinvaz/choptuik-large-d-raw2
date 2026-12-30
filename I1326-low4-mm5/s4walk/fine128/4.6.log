@@ -1,0 +1,47 @@
+/Users/nathan/Source/out-low4/rtf.sh newton /Users/nathan/Source/out-low4/s4walk/fine128/start_4.6.rts /Users/nathan/Source/out-low4/s4walk/fine128/4.6.rts.new --kc=256 --ks=240 --weak=288 --fast=1 --iter=10 --noise=1e-12,1e-19 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  and --full=1: the last noise stage always factors J exactly
+  start Delta 12.51759393770464449152763624
+  jacobian 0: strong 1e-6 2e-11 5e-16 1e-20 4e-25 1e-29; Delta 12.51759394053841610140459033; 43 s, the factors at 22 s
+  jacobian 1: factors 25.5 s, subspaces 10.4 s, the small matrix 92.5 s
+  jacobian 1: 254 weak of sigma 7.0e-14 up, next 4.5e-3, f64 factors; Delta 12.51759394053841610140459033; 171 s, the factors at 68 s
+    the lowest: 6.961e-14 9.505e-13 1.410e-12 2.063e-12 3.084e-12 4.253e-12 5.922e-12 1.022e-11 2.296e-11 7.192e-11 1.236e-10 1.655e-10 2.206e-10 3.006e-10 4.195e-10 8.475e-10
+    noise 1e-12: strong 1e-7 5e-12 5e-18 1e-22 1e-28; C 2.9e-7; weak step 9.2e-5, Delta 12.51759393761398471150672987 -4.6e-7 +- 9.7e-7; 174 s
+    noise 1e-12: strong 1e-11 4e-14 4e-18 1e-20 2e-24 3e-27 3e-29; C 7.6e-10; weak step 1.8e-6, Delta 12.51759347606856620834133811 -3.0e-8 +- 9.7e-7; 177 s
+  jacobian 2: 254 weak of sigma 6.8e-15 up, next 4.5e-3, exact factors; Delta 12.51759344566135244933749136; 559 s, the factors at 440 s
+    the lowest: 6.774e-15 9.864e-13 1.469e-12 2.129e-12 3.097e-12 4.253e-12 6.226e-12 1.024e-11 2.386e-11 7.041e-11 1.220e-10 1.657e-10 2.204e-10 2.929e-10 4.285e-10 8.087e-10
+    noise 1e-19: strong 3e-12 3e-21 7e-29; C 7.8e-10; weak step 3.0e-3, Delta 12.51759344566143453402212996 +7.0e-6 +- 2.4e-8; 560 s
+    noise 1e-19: strong 9e-9 2e-11 3e-14 2e-15 5e-18 2e-19 7e-22 2e-23 9e-26 2e-27 7e-29; C 6.5e-8; weak step 2.5e-4, Delta 12.51760048271611375846727887 -1.4e-5 +- 2.4e-8; 564 s
+    noise 1e-19: strong 2e-9 1e-11 1e-14 1e-15 4e-18 2e-19 7e-22 2e-23 1e-25 2e-27 1e-28; C 1.4e-8; weak step 1.2e-4, Delta 12.51758697424740151940724215 +8.9e-6 +- 2.4e-8; 568 s
+  jacobian 3: 254 weak of sigma 3.4e-14 up, next 4.5e-3, exact factors; Delta 12.51759585999006044519588583; 959 s, the factors at 832 s
+    the lowest: 3.393e-14 1.036e-12 1.491e-12 2.249e-12 3.262e-12 4.609e-12 6.349e-12 1.052e-11 2.323e-11 7.202e-11 1.234e-10 1.635e-10 2.195e-10 2.933e-10 4.075e-10 7.938e-10
+    noise 1e-19: strong 1e-9 3e-17 5e-25 2e-29; C 6.9e-9; weak step 1.9e-6, Delta 12.51759585984804863836726930 +2.0e-7 +- 3.1e-9; 961 s
+    noise 1e-19: strong 1e-13 6e-19 4e-24 1e-29; C 7.3e-9; weak step 9.9e-7, Delta 12.51759605527337829354926812 +3.4e-8 +- 3.1e-9; 963 s
+  jacobian 4: 254 weak of sigma 1.9e-18 up, next 4.5e-3, exact factors; Delta 12.51759605527337829354926812; 1337 s, the factors at 1223 s
+    the lowest: 1.909e-18 9.727e-13 1.439e-12 2.053e-12 3.081e-12 4.436e-12 6.246e-12 1.014e-11 2.280e-11 7.012e-11 1.215e-10 1.660e-10 2.194e-10 2.931e-10 4.085e-10 8.375e-10
+    noise 1e-19: strong 2e-16 3e-29; C 7.3e-9; weak step 1.3e-5, Delta 12.51759605527337829354630858 +9.7e-7 +- 3.8e-8; 1338 s
+    noise 1e-19: strong 7e-13 3e-17 7e-22 2e-26 6e-30; C 1.9e-9; weak step 4.8e-6, Delta 12.51759702422888431030164709 -4.7e-7 +- 3.8e-8; 1339 s
+  jacobian 5: 254 weak of sigma 7.6e-15 up, next 4.5e-3, exact factors; Delta 12.51759655702935589277747023; 1708 s, the factors at 1596 s
+    the lowest: 7.587e-15 9.914e-13 1.449e-12 2.149e-12 3.102e-12 4.436e-12 6.247e-12 1.030e-11 2.296e-11 7.085e-11 1.218e-10 1.631e-10 2.170e-10 2.878e-10 4.056e-10 7.906e-10
+    noise 1e-19: strong 7e-14 1e-21 9e-29; C 1.5e-9; weak step 5.0e-6, Delta 12.51759655702937806587385069 +6.1e-9 +- 1.1e-8; 1710 s
+    noise 1e-19: strong 2e-14 2e-18 4e-24 5e-28; C 7.9e-10; weak step 6.1e-7, Delta 12.51759656313996865631272069 +2.1e-8 +- 1.1e-8; 1711 s
+    noise 1e-19: strong 6e-15 3e-19 4e-25 5e-29; C 8.0e-10; weak step 5.3e-8, Delta 12.51759658406882595562801746 +3.3e-10 +- 1.1e-8; 1713 s
+    noise 1e-19: strong 4e-16 3e-20 4e-26 8e-29; C 8.0e-10; weak step 2.0e-10, Delta 12.51759658439822840262709585 +8.8e-12 +- 1.1e-8; 1715 s
+SOLVED (Delta's error by the rows 1.1e-8; the equations alone -2.3e-5 +- 4.5e-7, the constraint alone -2.6e-6 +- 9.7e-7) D 4.6 Delta 12.51759658440707131387667242 M 128; constraint 8.0e-10, top quarter of harmonics 3.2e-9, series ends: centre 1.5e-53, light cone 3.6e-58; constraint at x 0.048
+     1717.53 real      6228.69 user        10.12 sys
+          4299866112  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              692727  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              874184  involuntary context switches
+      82059292982055  instructions retired
+      23140895982913  cycles elapsed
+          2430078792  peak memory footprint

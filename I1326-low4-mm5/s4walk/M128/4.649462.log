@@ -1,0 +1,28 @@
+/Users/nathan/Source/out-low4/rtf.sh newton /Users/nathan/Source/out-low4/s4walk/M128/pre_4.649462.rts /Users/nathan/Source/out-low4/s4walk/M128/4.649462.rts.new --kc=256 --ks=240 --weak=288 --fast=1 --iter=16 --noise=1e-12,1e-19 --tau_c=1e-9 --pass=1e-4 --tol=1e-8
+  and --full=1: the last noise stage always factors J exactly
+  start Delta 12.33928146629135320699381880
+  jacobian 0: strong 4e-4 6e-7 3e-9 2e-10 2e-12 8e-14 8e-16 3e-17 5e-19 2e-20 4e-22 1e-23; Delta 12.33928410472567462637927121; 59 s, the factors at 31 s
+  jacobian 1: factors 29.7 s, subspaces 14.1 s, the small matrix 130.3 s
+  jacobian 1: 252 weak of sigma 6.0e-15 up, next 4.0e-3, f64 factors; Delta 12.33928410472567462637927121; 233 s, the factors at 88 s
+    the lowest: 5.969e-15 9.899e-13 2.208e-12 3.655e-12 5.589e-12 9.020e-12 1.683e-11 2.952e-11 5.756e-11 1.065e-10 1.799e-10 2.924e-10 4.071e-10 6.064e-10 1.339e-9 1.533e-8
+    noise 1e-12: strong 3e-5 5e-6 3e-6; C 6.5e-5; weak step 3.2e-3, Delta 12.33928946221750065364523575 -3.0e-5 +- 9.7e-7; 235 s
+    noise 1e-12: strong 2e-3 5e15 half 7e9 half 1e4 half 3e-2; C 9.6e-4; weak step 1.6e2, Delta 12.33926000009340073652265269 +2.7e1 +- 9.7e-7; 237 s
+NOT SOLVED D 4.649462 Delta 12.33926000009340073652265269 M 128; constraint 9.6e-4, top quarter of harmonics 2.1e-5, series ends: centre 2.5e-2, light cone 1.8e-2; constraint at x 0.048
+      240.45 real       680.69 user         1.66 sys
+          1770438656  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              127331  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              101938  involuntary context switches
+       8442846052467  instructions retired
+       2515487863177  cycles elapsed
+          1084802704  peak memory footprint
