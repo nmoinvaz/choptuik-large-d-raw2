@@ -3,62 +3,62 @@ D 5.4 M 109 N 9x25+41 uend 1.2 u0 0.0022 bend n1: Delta 7.7007413949780  start o
   blocks, 1/condition (bound 1e-12): 0: 5e-08, 1: 4e-06, 2: 3e-07, 3: 9e-10, 4: 3e-14 -> 3e-10 with a shift of 8, 5: 2e-11, 6: 5e-12, 7: 2e-12, 8: 8e-12, 9: 3e-09 with a shift of 140
 D 5.3 M 109 N 9x25+41 uend 1.2 u0 0.0019 bend n1: Delta 7.8977653552768  start off by -3.7e-10    3 steps (1 LU), last 1e-11, residual 1e-19 (floor 4e-59)  tails N 4e-15 M 4e-09  cone 12.492 to 80.564  66 s, 5.5 GB  factors 8.9 s (LU 6.5), 2.99 GB and 0.24 of columns, 5 passes to 3e-29 in 26.6 s, small system 260 with condition 2e+16 (bound 3e+26), residual of the whole system 5e-29, the last of 1 sweeps changed the step by 4e-18, at the cone the last coefficients are 3e-23, 5.5e-09 of that value
 Traceback (most recent call last):
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_chain.py", line 513, in <module>
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_chain.py", line 513, in <module>
     if a[:1] == ["solve"]: first = a[1].split(","); sys.exit(lc.solve(a[2], a[3:], first if len(first) > 1 else first[0], kw.get("out"), kw))
                                                              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 667, in solve
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 667, in solve
     r = one(D, spec, first, out, kw, last)
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 642, in one
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 642, in one
     g.more = float(kw.get("gam", 1)); x = predict(g, path) if isinstance(path, list) else start(g, path); d0 = s.period(x); s.bends(g.gam)
                                                                                           ~~~~~^^^^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 510, in start
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 510, in start
     a, w, Y, Z = series(path); k = min(2 * s.K, Y.shape[1]); B = s.B[:, :k]; aa = float(a)
                  ~~~~~~^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 460, in series
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 460, in series
     with open(path) as f: h = f.readline().split(); v = np.array([parts(q) for q in f.read().split()])
                                                                   ~~~~~^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 454, in parts
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 454, in parts
     v = mp.mpf(q); h = float(v); return h, float(v - h)
-  File "/Users/nathan/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
+  File "~/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
     v._mpf_ = mpf_pos(cls.mpf_convert_arg(val, prec, rounding), prec, rounding)
                       ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 86, in mpf_convert_arg
+  File "~/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 86, in mpf_convert_arg
     if isinstance(x, basestring): return from_str(x, prec, rounding)
                                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1331, in from_str
+  File "~/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1331, in from_str
     man, exp = str_to_man_exp(x, base=10)
                ~~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/Users/nathan/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1294, in str_to_man_exp
+  File "~/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1294, in str_to_man_exp
     float(x)
     ~~~~~^^^
 ValueError: could not convert string to float: '{"d":'
 Traceback (most recent call last):
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_chain.py", line 513, in <module>
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_chain.py", line 513, in <module>
     if a[:1] == ["solve"]: first = a[1].split(","); sys.exit(lc.solve(a[2], a[3:], first if len(first) > 1 else first[0], kw.get("out"), kw))
                                                              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 667, in solve
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 667, in solve
     r = one(D, spec, first, out, kw, last)
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 642, in one
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 642, in one
     g.more = float(kw.get("gam", 1)); x = predict(g, path) if isinstance(path, list) else start(g, path); d0 = s.period(x); s.bends(g.gam)
                                                                                           ~~~~~^^^^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 510, in start
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 510, in start
     a, w, Y, Z = series(path); k = min(2 * s.K, Y.shape[1]); B = s.B[:, :k]; aa = float(a)
                  ~~~~~~^^^^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 460, in series
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 460, in series
     with open(path) as f: h = f.readline().split(); v = np.array([parts(q) for q in f.read().split()])
                                                                   ~~~~~^^^
-  File "/Users/nathan/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 454, in parts
+  File "~/Worktrees/choptuik-large-d/wholed3/solver/inner_conv/log_colloc.py", line 454, in parts
     v = mp.mpf(q); h = float(v); return h, float(v - h)
-  File "/Users/nathan/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
+  File "~/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
     v._mpf_ = mpf_pos(cls.mpf_convert_arg(val, prec, rounding), prec, rounding)
                       ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 86, in mpf_convert_arg
+  File "~/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 86, in mpf_convert_arg
     if isinstance(x, basestring): return from_str(x, prec, rounding)
                                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^
-  File "/Users/nathan/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1331, in from_str
+  File "~/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1331, in from_str
     man, exp = str_to_man_exp(x, base=10)
                ~~~~~~~~~~~~~~^^^^^^^^^^^^
-  File "/Users/nathan/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1294, in str_to_man_exp
+  File "~/Source/venv-1336dd/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1294, in str_to_man_exp
     float(x)
     ~~~~~^^^
 ValueError: could not convert string to float: '{"d":'
