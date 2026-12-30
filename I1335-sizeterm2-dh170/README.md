@@ -36,6 +36,10 @@ found. `chain_failed_quota.log` are the first launches, killed by a full disk (t
 is its first launch, killed by the full scratch disk.
 `controls_D3.99_J20/`: `size_match.py verify` at J 20 on the D 3.99 caches, once unmutated and once for each of
 `--mutate=notie|nothird|pole10|wrong_lambda|wrong_null|scale2`; `exits.log` has the exit codes, `run_ctl.sh` the commands.
+`controls_D3.95_J20/`: the unmutated verify and `--mutate=scale2` at D 3.95, J 20 (the first run, a and a/2 check not yet in the code).
+`controls_D3.95_J20b/`: verify with the a and a/2 check (a = 0.01 and 0.005): `none` exits 0 (lowest ratio 7.96), `drop11` and `drop20` exit 1.
+`a002_*` are the first try at a = 0.02, where `drop20` exited 0 (ratio 7.84); `a3try2.py` and its log give the ratios by x, a and dropped piece.
+`controls_D3.95_J20c/`: the other six mutations at D 3.95 (`notie`, `nothird`, `pole10`, `wrong_lambda`, `wrong_null`, `scale2`), all exit 1.
 `D3.95_J20/` and `D4_J22/` were rerun with the current period fit (the cone side only, x from 0.7); the chain JSON files
 made with the earlier fit over all x are in `superseded_period_fit/` (named `old_chain_*.json`, so `size_term_table.py`
 reads only the rerun ones in the other folders; c and lambda are the same to the last digits printed there).

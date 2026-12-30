@@ -1,0 +1,38 @@
+mode (0.015197867805833144+0.6680714616805413j) 54.5
+orders 54.6
+static 59.2
+solved 2 (2, 0) sing 1.010595137981298e-09 84.7
+solved 2 (1, 1) sing 1.3616891638070509e-09 84.7
+solved 4 (2, 0) sing 3.2878260547634136e-10 84.7
+solved 4 (1, 1) sing 1.2212346984919622e-09 84.7
+(0.2, (2, 0), 2) residual 6.980e-04 source 6.339e+00 ratio 1.10e-04
+(0.2, (2, 0), 4) residual 8.730e-04 source 1.158e+01 ratio 7.54e-05
+(0.2, (1, 1), 2) residual 3.987e-04 source 4.571e+00 ratio 8.72e-05
+(0.2, (1, 1), 4) residual 3.615e-04 source 9.307e+00 ratio 3.88e-05
+(0.4, (2, 0), 2) residual 1.562e-04 source 6.134e-01 ratio 2.55e-04
+(0.4, (2, 0), 4) residual 1.638e-04 source 1.208e+00 ratio 1.36e-04
+(0.4, (1, 1), 2) residual 7.488e-05 source 1.258e+00 ratio 5.95e-05
+(0.4, (1, 1), 4) residual 8.809e-05 source 2.510e+00 ratio 3.51e-05
+(0.55, (2, 0), 2) residual 7.765e-05 source 3.479e-01 ratio 2.23e-04
+(0.55, (2, 0), 4) residual 7.637e-05 source 6.719e-01 ratio 1.14e-04
+(0.55, (1, 1), 2) residual 3.808e-05 source 6.809e-01 ratio 5.59e-05
+(0.55, (1, 1), 4) residual 5.285e-05 source 1.333e+00 ratio 3.96e-05
+(0.84, (2, 0), 2) residual 3.479e-05 source 1.609e-01 ratio 2.16e-04
+(0.84, (2, 0), 4) residual 3.125e-05 source 3.053e-01 ratio 1.02e-04
+(0.84, (1, 1), 2) residual 2.007e-05 source 3.114e-01 ratio 6.45e-05
+(0.84, (1, 1), 4) residual 3.159e-05 source 5.966e-01 ratio 5.30e-05
+order 2 worst ratio 2.55e-04 (tol 5.0e-03)
+round 87.9
+round solved (2, 0) sing [2.91277329e-08 1.80247047e-08 1.69322057e-08] 103.4
+round solved (1, 1) sing [3.53792437e-08 4.51646481e-09 4.51642944e-09] 119.2
+a and a/2 (x 0.20, l 2) residual 1.378e-05 at a = 0.01, ratio 8.00
+a and a/2 (x 0.20, l 4) residual 1.951e-05 at a = 0.01, ratio 7.99
+a and a/2 (x 0.20, l 0) residual 3.221e-04 at a = 0.01, ratio 4.00
+a and a/2 (x 0.55, l 2) residual 3.308e-06 at a = 0.01, ratio 8.01
+a and a/2 (x 0.55, l 4) residual 5.849e-07 at a = 0.01, ratio 7.99
+a and a/2 (x 0.55, l 0) residual 4.887e-05 at a = 0.01, ratio 4.00
+a and a/2 (x 0.84, l 2) residual 1.810e-06 at a = 0.01, ratio 8.00
+a and a/2 (x 0.84, l 4) residual 2.706e-07 at a = 0.01, ratio 8.00
+a and a/2 (x 0.84, l 0) residual 2.257e-05 at a = 0.01, ratio 4.00
+a and a/2 lowest ratio 4.00 (a^3 gives 8, an uncancelled a^2 gives 4; minimum 7.0)
+FAIL: residual through order 2 falls only as a^2.00 from a to a/2, minimum ratio 7.0
