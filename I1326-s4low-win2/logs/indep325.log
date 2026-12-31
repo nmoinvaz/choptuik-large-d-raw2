@@ -16,3 +16,16 @@ segment 0.385 -> 0.49 in 13: last term 2.44e-150 ['1.13e-10', '1.69e-11', '2.41e
 segment 0.49 -> 0.595 in 17: last term 2.03e-157 ['5.80e-11', '1.28e-11', '1.24e-11', '1.65e-11', '1.44e-11', '1.98e-12', '2.11e-12'] E 1.93e-11
 segment 0.595 -> 0.705 in 24: last term 2.76e-160 ['3.35e-11', '1.51e-11', '1.30e-11', '2.67e-11', '2.10e-11', '8.61e-13', '1.18e-12'] E 1.67e-11
 segment 0.705 -> 0.81 in 35: last term 3.20e-162 ['3.46e-11', '1.88e-11', '1.54e-11', '4.20e-11', '3.39e-11', '2.76e-13', '6.58e-13'] E 2.15e-11
+segment 0.81 -> 0.92 in 86: last term 5.26e-168 ['2.14e-11', '1.83e-11', '1.72e-11', '1.03e-10', '9.48e-11', '1.82e-13', '5.03e-13'] E 1.80e-11
+node 0.04: |Om2#+| 2.22e-08  |Om2#-| 5.24e-08  |E tau-relation| 1.47e-08
+node 0.165: |Om2#+| 1.24e-09  |Om2#-| 3.18e-08  |E tau-relation| 6.53e-09
+node 0.28: |Om2#+| 9.28e-10  |Om2#-| 1.30e-08  |E tau-relation| 4.19e-09
+node 0.385: |Om2#+| 5.05e-10  |Om2#-| 7.36e-09  |E tau-relation| 1.83e-09
+node 0.49: |Om2#+| 4.58e-10  |Om2#-| 2.90e-09  |E tau-relation| 1.36e-09
+node 0.595: |Om2#+| 6.11e-10  |Om2#-| 1.51e-09  |E tau-relation| 1.15e-09
+node 0.705: |Om2#+| 7.20e-10  |Om2#-| 8.59e-10  |E tau-relation| 1.37e-09
+node 0.81: |Om2#+| 8.50e-10  |Om2#-| 1.21e-09  |E tau-relation| 2.10e-09
+node 0.92: |Om2#+| 1.11e-09  |Om2#-| 5.35e-10  |E tau-relation| 2.69e-09
+cone data: |mean(m2 - m3)| 4.16e-15  max |sharp^- at eps^0| 7.04e-10  min E over nodes 2.73e-01
+top-half harmonic amplitude (k >= 3M/8), centre: {'d2(0)': '5.8e-08', 'd3(0)': '5.9e-08', 'd4(0)': '7.8e-08'}  nodes max: 2.7e-08
+# exit 0 2026-12-31 17:07:57

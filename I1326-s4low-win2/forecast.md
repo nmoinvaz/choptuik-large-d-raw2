@@ -185,3 +185,15 @@ Scored 16:49: D 3.175 on 160 SOLVED in 1482 s on 3 threads (35-70 min: no, 25 mi
 
 ## 2026-12-31 16:49 UTC: D 3.15 predicted on 160, first stage 1e-10, 3 threads
 Forecast: SOLVED in 20 to 45 min, Delta 20.270 +- 0.005, constraint 2e-5 to 6e-5 (a base for 224, not a point).
+
+Scored 17:10: rt_indep.py of D 3.25 exit 0 in 80 min (80-130 min: yes); segments within 1.5e-8, constraints within 5.2e-8 (both within 5e-9: no).
+
+## 2026-12-31 17:10 UTC: rt_indep.py of D 3.2 on 192, 1 thread
+Forecast: 80 to 130 min, exit 0, segments within 5e-8, constraints within 2e-7.
+
+## 2026-12-31 17:28 UTC: D 3.15 again on 160 with --pass=1e-3 (first run left going: its weak step shrinks 0.97 a Jacobian), 2 threads
+Forecast: SOLVED in 30 to 60 min, Delta 20.2688 +- 1e-4, constraint 2e-5 to 6e-5.
+
+Scored 18:06: the first D 3.15 run on 160 stopped after 70 min: its 1e-10 stage shrank the weak step by 0.97 a Jacobian, 2.5e-4 where 1e-4 is needed (forecast of 20-45 min failed).
+
+Scored 18:23: rt_indep.py of D 3.2 exit 0; segments within 5.6e-8 and 1.2e-7 at the centre (5e-8: no), constraints within 4.1e-7 (2e-7: no).
