@@ -43,3 +43,8 @@ Predictor test on the solved D 3.6 (scripts/predict_test.py): max |dz| 1.40e-2 f
 
 ## 2026-12-31 09:10 UTC: D 3.5 on 128, predicted with order 8 in 1/D, 2 threads
 Forecast: SOLVED in 25 to 40 min, Delta 17.80 +- 0.02, constraint 3e-7 to 1e-6, top quarter 4e-7 to 7e-7.
+
+Scored 09:22: D 3.7 other nodes SOLVED in 1233 s (20-35 min: yes), agrees to 1e-13 (within 1e-9: yes), constraint 2.3e-9 (yes).
+
+## 2026-12-31 09:22 UTC: D 3.6 on 160, 3 threads
+Forecast: 20 to 30 min, within 2e-9 of 17.154602918965, constraint below 1e-8.
