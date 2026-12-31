@@ -78,3 +78,9 @@ M 96 gauge rate 0.2096417618829, 1.0e-10 from mu (forecast within 1e-7: right).
 v7 settled after three rounds on -0.083256+0.419480i (last step 1.5e-8), a decaying rate: Newton left the zero it was
 meant to follow. v8 starts at 0.072+0.457, the M 64 rate shifted as the 0.104 zero moved (-0.015+0.016i). Stopped at
 15:40 if not settled. Forecast: it drifts again, as likely as not.
+
+## 2026-12-31 14:46 UTC: box1 scored, and the fourth zero
+box1 (0.02..0.25) has winding 1, forecast 0: FAIL of the forecast. boxcheck.py fails it with the three known zeros
+(b1/boxcheck1.log, exit 1), so one zero is missing. From the box's sum it lies at 0.030705+0.208863i, to about 1e-3.
+v9: Beyn on circles of radius 0.006 (f4a) and 0.02 (f4b) there, M 64, 6 points, 2 columns, then 2 Newton steps.
+Forecast: both give one zero near that place by 15:21, and it breaks the constraint like 0.104 and 0.087.
