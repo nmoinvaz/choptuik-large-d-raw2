@@ -91,3 +91,8 @@ the third complex zero because the circle at 0.097+0.360 held none, and was wron
 Both circles give 0.030494+0.208989i (lambda 0.025527+0.174948i), 4e-7 apart, 2e-4 from the box's estimate: forecast right.
 v10: Newton on M 96 from a random vector at that rate, up to three rounds of 3 steps, about 25 min each, stopped at 16:30.
 Forecast: it settles within 0.03 of the M 64 rate and breaks the constraint. As for 0.087, it may not settle.
+
+## 2026-12-31 15:14 UTC: 0.087 on M 96 by a circle instead of Newton
+v8 round 2 jumped to -0.039+0.450 (residual 2.3e-5) as v7 did; round 3, from that vector, stopped (kill, rc 143).
+v11: Beyn on M 96, circle of radius 0.035 about 0.055+0.450, which holds the three round 1 places and the M 64 rate shifted
+as 0.104 was. 6 points, 2 columns. Forecast: 35 to 55 min, one zero inside within 0.03 of 0.072+0.457, constraint over 0.5.
