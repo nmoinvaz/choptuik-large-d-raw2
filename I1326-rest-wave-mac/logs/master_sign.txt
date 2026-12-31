@@ -1,0 +1,14 @@
+n 1.4 K 1.3: passes with 0.45205+1.73785j, master equation 3.52100-44.11554j; reflected 0.00000+1.49149j, 0.00000-44.24452j
+n 1.4 K 1.5: passes with 0.26730+0.97969j, master equation 3.98908-9.32732j; reflected 0.00000+0.17681j, 0.00000-10.09512j
+n 1.4 K 2: passes with -0.18717+0.98246j, master equation 1.39072-2.34049j; reflected 0.00000+0.01620j, 0.00000-2.53219j
+n 2 K 1.3: passes with 0.41368+1.06040j, master equation 4.02636-19.70681j; reflected 0.00000+0.54369j, -0.00000-20.08905j
+n 2 K 1.5: passes with 0.21386+0.98577j, master equation 3.76325-7.73850j; reflected 0.00001+0.13220j, -0.00000-8.54672j
+n 2 K 2: passes with -0.21225+0.97732j, master equation 1.24901-2.19054j; reflected 0.00000+0.01391j, 0.00000-2.31484j
+n 3 K 1.3: passes with 0.32608+0.97852j, master equation 4.14877-11.75868j; reflected 0.00002+0.25291j, 0.00000-12.42895j
+n 3 K 1.5: passes with 0.13086+0.99518j, master equation 3.32359-5.91610j; reflected 0.00004+0.08649j, 0.00000-6.71166j
+n 3 K 2: passes with -0.25087+0.96813j, master equation 1.03838-1.98420j; reflected -0.00002+0.01078j, 0.00000-2.00381j
+n 4 K 1.3: passes with 0.23500+0.98323j, master equation 3.85936-8.31552j; reflected 0.00011+0.14839j, 0.00000-9.11277j
+n 4 K 1.5: passes with 0.05638+1.00021j, master equation 2.87838-4.70388j; reflected 0.00018+0.05916j, 0.00000-5.42325j
+n 4 K 2: passes with -0.28617+0.95844j, master equation 0.85569-1.81994j; reflected -0.00019+0.00785j, 0.00000-1.74481j
+FAIL the master equation carries a wave through one reversal as the field equations do, worst miss 2.6e+01 (bar 1e-3)
+exit 1

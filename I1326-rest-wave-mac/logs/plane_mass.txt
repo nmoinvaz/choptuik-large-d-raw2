@@ -1,0 +1,6 @@
+solution 3 D 3.3: distance to the reversal lines less ln cosh chi(y), at three depths: 1.3112 1.0329 0.9711 0.9957 1.0053 1.0143
+solution 3 D 5: distance to the reversal lines less ln cosh chi(y), at three depths: 0.7429 0.7440 0.7376 0.7097 0.7157 0.6985
+solution 4 D 4.4: distance to the reversal lines less ln cosh chi(y), at three depths: 0.7368 0.7070 0.7013 0.6968 0.6979 0.7014
+PASS the distance is ln 2 = 0.693 more, as for the exact reversal, from D 3.5 up: 0.697 to 0.744 (bar 0.25)
+FAIL psi_TT - psi_XX = m^2 psi at 18 random points of the open rests: median miss 0.286 of the local size (bar 0.03), nine in ten below 0.391
+exit 1
