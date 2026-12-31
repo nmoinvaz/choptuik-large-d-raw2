@@ -1,0 +1,4 @@
+start 2026-12-31 20:53:18 waves_higher.py sample C:/Users/nathan/Source/out-waves4/st/s4_D4.1.rts --out=C:/Users/nathan/Source/out-waves4/bg --Nq=4800 --Nt=1536
+FAIL C:/Users/nathan/Source/out-waves4/bg\s4_D4.1_nq4800.npz D 4.1 M 128: Delta 14.547147685966, a in 1.000000..1.440829, c(0) 0.000966..0.120843, c(0) slicing against time map 2.1e-07 (bar 1e-04), between the x nodes 2.2e-05 (bar 1e-04), tau-series tail 1.4e-04 (bar 1e-04), series join 2.4e-13
+peak 1.00 GB, 2307 s
+exit 1 2026-12-31 21:31:45
