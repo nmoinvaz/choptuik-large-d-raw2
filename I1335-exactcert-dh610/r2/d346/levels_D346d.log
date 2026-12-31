@@ -1,0 +1,2 @@
+Terminated                 nice -n 10 $PY -u cone_cert_orbit.py run --state=$R/state_D346_L3.pkl --jac=$R/jac_D346_s.npz --n=224 --K=34 --prec=192 --iters=3 --procs=3 --tol=3e-31 --out=$R/state_D346_L3b.pkl > $R/L3b.log 2>&1
+level 3b failed

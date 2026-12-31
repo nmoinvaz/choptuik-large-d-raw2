@@ -1,0 +1,206 @@
+python-flint 0.9.0, FLINT 3.6.0, numpy 2.5.4, level (n 224, K 34, prec 192)
+    group  0 done   514.3 s (1/35, 536 s)
+    group  1 done   527.1 s (2/35, 546 s)
+    group  2 done   685.4 s (3/35, 708 s)
+    group  3 done   513.8 s (4/35, 1050 s)
+    group  4 done   693.6 s (5/35, 1240 s)
+    group  5 done   829.2 s (6/35, 1537 s)
+    group  6 done   556.7 s (7/35, 1607 s)
+    group  7 done   833.4 s (8/35, 2073 s)
+    group  9 done   628.9 s (9/35, 2236 s)
+    group  8 done   825.5 s (10/35, 2362 s)
+    group 10 done   890.9 s (11/35, 2964 s)
+    group 11 done   877.6 s (12/35, 3113 s)
+    group 12 done   887.9 s (13/35, 3250 s)
+    group 14 done   673.0 s (14/35, 3786 s)
+    group 13 done   845.4 s (15/35, 3810 s)
+    group 15 done   695.2 s (16/35, 3946 s)
+    group 16 done   655.5 s (17/35, 4442 s)
+    group 17 done   800.2 s (18/35, 4610 s)
+    group 18 done   671.5 s (19/35, 4617 s)
+    group 20 done   447.6 s (20/35, 5057 s)
+    group 19 done   618.2 s (21/35, 5060 s)
+    group 21 done   636.6 s (22/35, 5254 s)
+    group 23 done   421.4 s (23/35, 5481 s)
+    group 22 done   527.0 s (24/35, 5584 s)
+    group 24 done   481.0 s (25/35, 5735 s)
+    group 25 done   558.6 s (26/35, 6040 s)
+    group 26 done   492.5 s (27/35, 6077 s)
+    group 27 done   501.0 s (28/35, 6236 s)
+    group 28 done   536.4 s (29/35, 6576 s)
+    group 29 done   532.5 s (30/35, 6609 s)
+    group 30 done   441.9 s (31/35, 6678 s)
+    group 31 done   351.6 s (32/35, 6928 s)
+    group 32 done   372.4 s (33/35, 6982 s)
+    group 33 done   385.8 s (34/35, 7064 s)
+    group 34 done   739.1 s (35/35, 7667 s)
+  iteration 0: pass 7667 s, max|R| 3.458e-17, T 1.06732218107779263502513242059481821484
+  step: dT -3.357e-19
+    group  0 done   602.5 s (1/35, 620 s)
+    group  1 done   847.9 s (2/35, 878 s)
+    group  2 done   995.7 s (3/35, 1026 s)
+    group  3 done   776.9 s (4/35, 1397 s)
+    group  4 done   907.3 s (5/35, 1785 s)
+    group  5 done   896.4 s (6/35, 1922 s)
+    group  6 done   860.9 s (7/35, 2258 s)
+    group  7 done   840.9 s (8/35, 2626 s)
+    group  8 done   828.9 s (9/35, 2751 s)
+    group  9 done   761.1 s (10/35, 3019 s)
+    group 10 done   602.0 s (11/35, 3228 s)
+    group 11 done   736.6 s (12/35, 3488 s)
+    group 12 done   650.9 s (13/35, 3670 s)
+    group 13 done   713.3 s (14/35, 3942 s)
+    group 14 done   540.6 s (15/35, 4028 s)
+    group 15 done   509.2 s (16/35, 4179 s)
+    group 16 done   348.9 s (17/35, 4290 s)
+    group 17 done   322.9 s (18/35, 4351 s)
+    group 18 done   288.5 s (19/35, 4468 s)
+    group 19 done   291.8 s (20/35, 4582 s)
+    group 20 done   295.1 s (21/35, 4646 s)
+    group 21 done   311.6 s (22/35, 4779 s)
+    group 22 done   395.5 s (23/35, 4978 s)
+    group 23 done   487.0 s (24/35, 5133 s)
+    group 24 done   716.6 s (25/35, 5496 s)
+    group 25 done   837.3 s (26/35, 5815 s)
+    group 26 done   792.2 s (27/35, 5926 s)
+    group 27 done   757.5 s (28/35, 6253 s)
+    group 29 done   666.2 s (29/35, 6592 s)
+    group 28 done   781.3 s (30/35, 6596 s)
+    group 30 done   625.8 s (31/35, 6879 s)
+    group 31 done   942.5 s (32/35, 7534 s)
+    group 32 done   944.4 s (33/35, 7541 s)
+    group 33 done   929.8 s (34/35, 7809 s)
+    group 34 done   773.0 s (35/35, 8307 s)
+  iteration 1: pass 8307 s, max|R| 1.605e-25, T 1.06732218107779263468945642662544804056
+  step: dT 2.826e-29
+    group  0 done   770.8 s (1/35, 796 s)
+    group  1 done   778.5 s (2/35, 801 s)
+    group  2 done   854.6 s (3/35, 877 s)
+Process SpawnPoolWorker-7:
+Traceback (most recent call last):
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-8:
+Traceback (most recent call last):
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-9:
+Traceback (most recent call last):
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 211, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 442, in _send_bytes
+    self._send(header)
+    ~~~~~~~~~~^^^^^^^^
+  File "/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/connection.py", line 405, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-g1wimrrx', '/mp-fmr9lhzy', '/mp-pj446rgu', '/mp-bb5_lhdc', '/mp-xlz6at3x', '/mp-39h6gerk'}
+  warnings.warn(

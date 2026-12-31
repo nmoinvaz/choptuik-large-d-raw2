@@ -17,3 +17,10 @@ Inputs: the stored orbit files `orb4_n80.npz` (D 4) and `wD3.46_n80.npz` (D 3.46
 | `logs/series_controls.log` | the controls of the window code, with exit codes |
 | `logs/window_controls.log` | the controls of the slice code, with exit codes |
 | `logs/forecast.md` | predictions and their scores |
+
+## r2: the second part (closing test in hours)
+
+Logs of the candidate levels (L1 to L7), the closing, delta and close JSON, the control logs, the states and chord
+monodromies, and the D 3.46 logs and states. Omitted: the 70 window files per set (win_*.pkl, about 330 to 490 MB per set)
+and the per-window linear-pass files (lin_NN.npz, 10 to 15 MB each, 70 per set), which the commands in
+proof/EXISTENCE_CONE.md section 9 regenerate.
