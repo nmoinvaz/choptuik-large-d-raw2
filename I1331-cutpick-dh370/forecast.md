@@ -125,3 +125,40 @@ Item 1 (planted case with in-flight aim, dd, tuned vs untuned): at least 5 half 
 
 ### Score, 23:21 UTC 2026-12-30 (r21 float64, r22 double-double)
 Test 1: the forecast gave 45 % to the conjecture holding. It did not: the 4 % point moves 0.5-0.6 (float64), -0.05 (dd, +) and 2.3 (dd, -) over two decades, against 3.9. Closest to "none" (20 %). Stopped there, as the task says. Test 2 and items 1-4 not run.
+
+## 23:24 UTC 2026-12-30: round 3, causes of the common drift at peaks 5 to 7 (.0535, .0467, .0446) at the tuned strength (cone2, p 5.12987305574399...e-9, dd)
+Cap 02:20 UTC. Each run once, J 80 c .25 d .05 as r4 unless named; a run holds within 2 % if its peaks 5 to 7 stay in .0534 to .0556.
+- (a) J 80: reproduces r4's peaks .0545 .0545 .0545 .0545 .0535 .0467 .0446 to 4 digits: 95 %.
+- (b) J 120: removes the drift (holds within 2 % at least 2 half echoes longer than (a)): 30 %. Leaves earlier by the growing mode if p* moved: 40 %.
+- (c) c halved: removes the drift: 20 %.
+- (d) d = .1: removes the drift: 5 %. The interior does not depend on the edge, so it should reproduce (a) to 3 digits: 50 %.
+- (e) --aim=1: removes the drift: 15 %.
+- (f) --aim=1, d = .1: removes the drift: 15 %.
+Any one of the six holds 2 half echoes longer than (a): 45 %. None of the four is the cause: 55 %.
+
+### 00:06 UTC: scores of the six runs (r31) and the two extras
+Scores: (a) reproduced r4 to 4 digits (95 % forecast: right). (b) J 120 did not remove the drift (30 %: wrong side). (c) c halved gave the same peaks and echoes as (a) to 4 digits (20 %: wrong side). (d) d = .1 made it earlier and ended in collapse (5 %: right). (e) and (f) made it earlier from peak 2 (15 % each: right). The first aim of --aim=1 is made from crossings 1 and 2 and moves u* by 8.6e-3 because crossing 1 is the start-up swing.
+Probes (r32): the peak of 1 - g over x <= 1/m is cut at the edge's neighbor; max over all x gives .05450 .05451 .05451 .05451 .05456 .05002 .04744 for (a), and the max over x <= .5/m is .017, so the peak sits at the cone, near x = 1/m, not at the center.
+Extras, one line each, launched when the four probe runs finish:
+- (g) d = .025 (all else as (a), --probe=1): the drift sets in later than in (a), holds within 2 % 2 half echoes longer by the all-x peak: 45 %.
+- (h) d = .0125: as (g): 40 %; if the drift is an edge effect, (h) is at least as good as (g): 60 %.
+- (i) --aim=1 --aimfrom=3: the early drop of (e) is gone and (i) matches (a) to 3 digits through peak 4: 60 %.
+
+### 00:45 UTC: scores of the extras (r33) and the next four single runs (r34)
+Scores: (g) d .025 and (h) d .0125 did not hold longer than (a) by the 2 % bar (45 % and 40 %: wrong). (i) --aim=1 --aimfrom=3 matched (a) in peaks 1 to 4 to 4 digits and gave no fade at peaks 5 to 7 (.0546 .0557 .0943, collapse): 60 % right on the first part. The aimfrom=2 of the six runs was an off-by-one of mine: t5 said "after the second crossing" and I aimed at the second, from the start-up swing. (i) is the (e) of the task, and (f') below the corrected (f).
+Next, single runs at 2.38919 echo, one line each (not a bisection; p values chosen to place p* of the aimed edge):
+- (f') --aim=1 --aimfrom=3 --d=.1 at the tuned p: matches (i) to 3 digits through peak 4, ends in collapse: 55 %.
+- (j) (i) at p = 0: stays within 2 % at least to peak 6: 40 %.
+- (k) (i) at p = 2.5e-9: ends in collapse before peak 8: 70 %.
+- (l) (i) at p = -2.5e-9: ends in fade, peaks 5 to 7 below .0535: 55 %.
+
+### 00:56 UTC: scores of r34 and the tuning of the aimed edge
+Scores: (f') collapse, peaks .05451 .05450 .05447 .05247 .08412 .41167, not matching (i): d = .1 still drifts earlier (55 %: wrong). (k) collapse before peak 8 (70 %: right). (l) fade, but the peaks 5 to 7 are .05446 .05392 .04767, not below .0535 (55 %: wrong in detail). (j) p = 0 holds .0545 for 6 peaks, 7th .05439, 8th .05298, fade: 40 % for "within 2 % to peak 6": right, and it holds 8.
+Reading: with the edge aimed in flight from the third crossing the strengths -2.5e-9 and +2.5e-9 end on opposite sides, p = 0 fades after 8 half echoes, so p* of the aimed edge is within about 3e-11 above 0, not at 5.13e-9. Item 2's letter (tuned (a) vs a variant holding 2 more half echoes) is not met by a single run, but the aimed edge without tuning already holds 8 against (a)'s 5, so I tune it, time-boxed to 02:05 UTC, from the bracket 0 to 1e-9.
+Forecast: p* in (0, 3e-10): 80 %. After 5 rounds (width 1.6e-13) the tuned run holds 2 half echoes longer than p = 0 (to peak 10): 55 %. The bar of 5 more than untuned needs width about 8e-17, 8 more rounds: not reached by the cap: 85 %.
+
+### 01:57 UTC: the tuned aimed edge, stopped at width 1.28e-14 (5 rounds, 02:05 cap near)
+Bracket from r35 (lo 6.4256e-12 fade, hi = lo + 1.28e-14 collapse) run in full, one run each (r36). Forecast: lo holds 8 half echoes (inner cut) and ends by fade: 60 %; hi holds 8 and ends by collapse: 60 %; the tuned pair holds 3 or more half echoes longer than (a), so item 2's bar of 5 more half echoes than untuned (untuned holds 5, with 7 at p = 0): not met: 85 %.
+
+### 02:10 UTC: scores of r36
+Scores: lo ends by fade holding 7 inner peaks (60 % for 8: wrong by one); hi ends "past u*" at 10 peaks, not by collapse (60 %: wrong); the pair holds 0 half echoes longer than p = 0, the bar is not met (85 %: right). Both ends equal p = 0 to four digits.
