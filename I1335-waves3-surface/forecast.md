@@ -89,3 +89,19 @@ F13 scores so far (12:25 UTC): D 4.0 l 32 passed (+0.24582 + 0.1398i, 63 min). D
 F14 (written 2026-12-31 12:25 UTC, before the runs). ring_waves.py, damping 100, solution 3, l 32.
 - D 4.1: growth -0.29 +- 0.03, so the onset by a parabola through 4.0, 4.05, 4.1 moves under 0.002 from the straight line's 4.0453; 45 to 70 min.
 - D 4.05, grid 0.0089, half time step and half inner edge: each moves the growth by less than 0.003; 50 to 100 min.
+
+F15 (written 2026-12-31 13:19 UTC, before the run). wave_second.py, D 4.05, l 32, degree 256, 6400 steps: growth within 0.001 of -0.0259, imaginary part within 0.002 of 0.135; 45 to 75 min.
+
+F16 (written 2026-12-31 13:38 UTC, before the run; after F13's solution 2 run at l 64 came in at -0.0787, outside its 0.004). ring_waves.py, damping 100, solution 2, D 3.83125, l 32, grid 0.006: within 0.003 of the main grid's damping 5 value +0.0484; 55 to 80 min.
+
+## Scores at 2026-12-31 14:37 UTC
+
+F2 passed: solution 2 at degrees 96 and 128; solution 3 at 128 and 192 (96 fails).
+F7 ends passed: l = 16 4.1566 to 4.1568 by both programs at damping 100; l = 32 4.0446 to 4.0453. The second program passes its own test at l = 32 at D 4.0 and not at D 4.05. Times missed (second program about 1.5 h a run at 6400 steps, 3.2 h at 12800).
+F9 missed for dxi 0.005 at damping 5 (+0.0226, above +0.02). Damping 100 at 0.0075 passed. D 4.22 negative (read at damping 100 only).
+F10 passed.
+F11 missed: Im 0.106 at dxi 0.006, damping 5; real parts 0.04 apart there. 6400 steps moved the second program by 0.011.
+F12: 12800 steps passed (4.8e-4). Within 5e-3 of ring_waves.py at 0.006: passed at damping 100, missed at damping 5, which the forecast meant. Degree 384 within 1e-3: missed at D 4.05 (1.6e-3). Time missed.
+F13: D 4.0 and 4.05 at 0.0089 passed; solution 2 at l 64 missed (-0.0787, 0.008 from -0.0703).
+F14: D 4.1 rate missed (-0.3257). Onset passed (4.0453 +- 0.0002, the interpolation's spread). Half step passed (1.1e-4). Half edge not run.
+F16 missed: +0.0522, 0.0038 from +0.0484 (and 0.0006 from the 0.75 grid's damping 5 value).

@@ -1,0 +1,27 @@
+solution 2 l  2: growth ends at D 4.6066 +- 0.0009 (spread of the interpolation), +0.8654 from the ring end
+solution 2 l  4: growth ends at D 4.1901 +- 0.0006 (spread of the interpolation), +0.4489 from the ring end
+solution 2 l  8: growth ends at D 3.9972 +- 0.0001 (spread of the interpolation), +0.2560 from the ring end
+solution 2 l 16: growth ends at D 3.8951 +- 0.0003 (spread of the interpolation), +0.1539 from the ring end
+solution 2 l 32: growth ends at D 3.8364 +- 0.0005 (spread of the interpolation), +0.0952 from the ring end
+solution 2 l 64: growth ends at D 3.8009 +- 0.0001 (spread of the interpolation), +0.0597 from the ring end
+solution 3 l 16: growth ends at D 4.1562 +- 0.0001 (spread of the interpolation), +0.2858 from the ring end
+solution 3 l 32: growth ends at D 4.0446 +- 0.0001 (spread of the interpolation), +0.1742 from the ring end
+solution 1 power, p = 1 through l = (16, 32, 64): D_inf 3.4756 (+0.0129 from the ring end), p 1.000
+solution 1 power, p = 0.5 through l = (16, 32, 64): D_inf 3.4598 (-0.0029 from the ring end), p 0.500
+solution 1 1 / ln L through l = (16, 32, 64): D_inf 3.4376 (-0.0251 from the ring end)
+solution 1 power, p fitted through l = (8, 16, 32): D_inf 3.4506 (-0.0121 from the ring end), p 0.400
+solution 1 power, p fitted through l = (4, 8, 16): D_inf 3.3767 (-0.0860 from the ring end), p 0.182
+solution 1 power, p fitted through l = (16, 32, 64): D_inf 3.4593 (-0.0034 from the ring end), p 0.491
+solution 1 power, p fitted through l = (32, 64, 128): D_inf 3.4609 (-0.0018 from the ring end), p 0.524
+solution 1 power, p = 1 through l = (8, 16, 32): D_inf 3.4827 (+0.0200 from the ring end), p 1.000
+solution 1 power, p = 0.5 through l = (8, 16, 32): D_inf 3.4614 (-0.0013 from the ring end), p 0.500
+solution 1 1 / ln L through l = (8, 16, 32): D_inf 3.4467 (-0.0160 from the ring end)
+solution 2 power, p = 1 through l = (16, 32, 64): D_inf 3.7706 (+0.0294 from the ring end), p 1.000
+solution 2 power, p = 0.5 through l = (16, 32, 64): D_inf 3.7031 (-0.0381 from the ring end), p 0.500
+solution 2 1 / ln L through l = (16, 32, 64): D_inf 3.6067 (-0.1345 from the ring end)
+solution 2 power, p fitted through l = (8, 16, 32): D_inf 3.7604 (+0.0192 from the ring end), p 0.841
+solution 2 power, p fitted through l = (4, 8, 16): D_inf 3.7905 (+0.0493 from the ring end), p 1.015
+solution 2 power, p fitted through l = (16, 32, 64): D_inf 3.7480 (+0.0068 from the ring end), p 0.748
+solution 2 power, p = 1 through l = (8, 16, 32): D_inf 3.7823 (+0.0411 from the ring end), p 1.000
+solution 2 power, p = 0.5 through l = (8, 16, 32): D_inf 3.6657 (-0.0755 from the ring end), p 0.500
+solution 2 1 / ln L through l = (8, 16, 32): D_inf 3.5820 (-0.1592 from the ring end)
