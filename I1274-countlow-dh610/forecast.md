@@ -75,3 +75,19 @@ Scores at 02:41 UTC:
 T14a D 3.8 Beyn about 0.1273 + 0.492i: 55 min against about 45 (+22%); one zero 0.127023 + 0.489141i (shift to the sample 9e-9), 1 of 4 kept sv.
 T12 refine of the 4 D 3.73 solution 2 vectors: 59 min, against 100 (-41%). Rates 0.2208011 (gauge), 0.7403598, 1.1751796, 1.9524021 (physical).
     Echo of the state: Delta against RT M 96 within 1.1e-8.
+
+Scores at 03:17 UTC (end of the runs):
+F1  Held where counted: one growing zero at D 4, 3.8, 3.5 and 3.003 by winding, and in the stored rows at 29 D down to 3.0000097.
+F2  Not tested (the strip below sigma 0.05 was not run).
+F3  Held for growing zeros: none at Im 1/2 at D 3.8 or D 3.5. The other-parity boxes hold one violating zero each (D 3.8: 0.127023 + 0.489141i,
+    D 3.5: 0.250452 + 0.514883i), where the forecast said only poles and violating zeros: also held.
+F4  Solution 2 has 3 growing real zeros at D 3.73125 (Beyn, M 32). The other D were not run.
+F5  Solution 3: 5 stored at D 4 (M 64). D 6, 5, 3.5 and lower were not run to a count.
+F6  Not as forecast: the D 3.5 box 0.05..1.1 closes (3 zeros) at M 24 only. No box ran at a second M.
+F7  Failed for solution 1: the rate is 1.98 at D 3.00036 and 2.55 at D 3.0000097, over 1.7. Held for solution 2 at D 3.73125 (1.952 < 2.1) and for
+    solution 3 at D 4 (2.787 < 3.2).
+T4  Replaced by the Beyn ellipse (T8); the --rates search wandered at D 3.73.
+T7  The D 3.8 Beyn at M 24 ended after 21:30 (forecast 50% by 21:30): not held; it was INCOMPLETE, and the 64-point ring (1 h 21 min) gave the count.
+T10 The D 6 solution 3 ellipse was stopped at 03:43 (5 h 55 min, forecast 3.6 h), its columns not ended: failed.
+T14 The two Beyn runs gave vectors whose kinds are gauge, physical and violating as forecast; the D 3.5 ellipse (1 h 10) also returned a
+    spurious zero at 0.064 (singular values fell 4x only).

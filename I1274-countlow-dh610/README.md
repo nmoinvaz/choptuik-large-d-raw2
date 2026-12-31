@@ -15,4 +15,4 @@ Notes on the files:
 - `states/s1_D3.5_M24_vec_re2.txt` is `s1_D3.5_M24_vec_re.txt` (made by `rt_shoot_modes.py zeros`) with its first record, a spurious
   zero at 0.064 (shift to the sample 6.2e-2), cut out before the refine.
 - `logs/r1_control_notsettled.log`: `--scan=0.5,0.9,2 --coarse=4,1e-2` on the D 4 M 16 state, exit 1 with NOT SETTLED.
-- `r2_beyn_s3_d6_m32.log` is the D 6 solution 3 ellipse, still running when this was pushed.
+- `r2_beyn_s3_d6_m32.log` is the D 6 solution 3 ellipse, stopped at 03:43 UTC before its columns ended.
