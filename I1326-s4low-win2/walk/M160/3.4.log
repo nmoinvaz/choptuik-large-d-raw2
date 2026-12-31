@@ -13,3 +13,9 @@ C:\Users\nathan\Source\out-s4low\bin\rtshoot.exe newton C:/Users/nathan/Source/o
     the lowest: 1.662e-11 6.896e-10 2.502e-9 5.828e-9 1.109e-8 1.675e-8 2.503e-8 3.494e-8 4.631e-8 5.832e-8 7.149e-8 8.814e-8 1.290e-7 1.866e-7 2.722e-7 6.690e-7
     noise 1e-16: strong 3e-13 1e-23 8e-29; C 3.8e-9; weak step 2.5e-3, Delta 18.45526872632940196364091595 +2.3e-8 +- 8.4e-11; 364 s
     noise 1e-16: strong 9e-8 4e-12 6e-16 7e-20 5e-24 5e-28; C 6.9e-8; weak step 2.5e-7, Delta 18.45526874932283931681228373 +1.0e-9 +- 8.4e-11; 370 s
+  jacobian 3: 318 weak of sigma 1.7e-11 up, next 3.9e-3, exact factors; Delta 18.45526875035912352235766522; 1313 s, the factors at 1057 s
+    the lowest: 1.731e-11 6.896e-10 2.503e-9 5.828e-9 1.109e-8 1.675e-8 2.503e-8 3.494e-8 4.631e-8 5.832e-8 7.149e-8 8.814e-8 1.290e-7 1.866e-7 2.722e-7 6.690e-7
+    noise 1e-19: strong 1e-11 3e-23 1e-28; C 5.6e-8; weak step 1.2e-6, Delta 18.45526875035902713490200167 -1.4e-10 +- 8.0e-11; 1316 s
+    noise 1e-19: strong 3e-15 1e-21 6e-29; C 1.6e-7; weak step 2.0e-8, Delta 18.45526875022073118668093110 +2.2e-10 +- 8.0e-11; 1318 s
+    noise 1e-19: strong 2e-16 4e-24 1e-28; C 1.6e-7; weak step 1.4e-14, Delta 18.45526875044493144223418525 +7.5e-17 +- 8.0e-11; 1321 s
+SOLVED (Delta's error by the rows 8.0e-11; the equations alone -1.6e-12 +- 8.2e-11, the constraint alone +2.2e-5 +- 6.0e-7) D 3.4 Delta 18.45526875044493151698238140 M 160; constraint 1.6e-7, top quarter of harmonics 3.7e-8, series ends: centre 3.8e-69, light cone 1.3e-61; constraint at x 0.165

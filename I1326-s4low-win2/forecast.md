@@ -87,3 +87,5 @@ Scored 10:46: D 3.5 other nodes SOLVED in 1920 s (30-40 min: yes), agrees to 2.2
 ## 2026-12-31 10:46 UTC: start-dependence control, D 3.6 on 160 from its own predicted start (states at D 3.7 and above), 2 threads
 The chain's D 3.6 on 160 started from its 128 solution, so their agreement could be the solve keeping near its start.
 Forecast: SOLVED in 35 to 55 min, within 1e-9 of 17.154602918957.
+
+Scored 10:56: the start-dependence control did not run as written: --old lost its second folder to Git Bash, the start came through D 3.8 to 4.3 (a step of 0.2) and diverged. Rerun with both folders, same forecast.
