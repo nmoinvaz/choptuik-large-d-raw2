@@ -45,3 +45,33 @@ T8  Solution 2, D 3.73, M 32, Beyn ellipse about 1.1 (a 1.0, b 0.12, 32 points, 
 T9  The ellipse holds 3 real growing rates and the gauge pair; 12 columns are enough there: 55%.
 T10 Solution 3, D 6, M 32, Beyn ellipse about 1.0 (a 0.92, b 0.12, 32 points, 12 columns), written 21:45 UTC: 3.6 h like T8;
     the zeros inside are the gauge mu, 5 growing real ones (sigma 0.38 .. 1.65 from F1176's lambda), and no complex growing pair: 50%.
+T11 Solution 1, D 3.8, M 24, box 0.05..2.5 + (0.3..0.7)i, the other parity (frequency 1/2 of the echo), written 21:50 UTC:
+    about 60 values of 150 s = 2.5 h, so it ends about 00:20 UTC; it counts 0 growing zeros less the poles on Im 1/2 (F3, 85%).
+
+Scores and forecasts at 23:30 UTC:
+F6/F1  D 3.5, M 24, solution 1, box 0.05..1.1: 3 zeros less poles (101 values, 20403 s = 202 s per value, ratio 2.0e-6), where D 4 at M 16
+    gave 2. The third zero is at Im 1/2 (the box's sum has Im 0.516). Forecast F1 (one growing mode) is untested until its kind is known.
+T6  The box ended 23:27 UTC, 101 values rather than 77, against a forecast of 23:30 within 1 h: held, by luck (fewer s per value, more values).
+T11a A Beyn ellipse about 0.31 + 0.5i (a = b = 0.2, 24 points, 6 columns) at D 3.5, M 24 finds that third zero; it takes 24 x 200 s = 1.3 h
+    (ends 00:50 UTC) and it is a constraint-violating zero (like solution 2's 0.3039 + 0.5i): 70%.
+
+Scores at 01:08 UTC:
+T8  Solution 2, D 3.73, M 32 Beyn: 3 h 02 min, against a forecast of 3.6 h: faster by 16%.
+T9  Zeros found (by products M v, |M v| / |M' v| 5e-8 at most 3e-7): the gauge mu 0.220801, and real 0.740360, 1.175180,
+    1.952402: three growing, real. The singular values did not fall cleanly (11 kept of 12), so the list is not shown complete.
+T5  The rates moved from D 4.13125 (0.6553, 1.0359, 1.6845) to 0.7404, 1.1752, 1.9524: +13%, +13%, +16%: not below 15% for the third.
+    Forecast T5 failed on the third rate (16%).
+T12 refine of those 4 vectors at M 32 (written 01:08): about 25 min per vector, 100 min in all: 50%.
+
+Written 01:45 UTC:
+Scores T11  D 3.8 box 0.3..0.7 Im: ended 01:44 (forecast 00:20; 68 values at 205 s, 3.9 h not 2.5 h): 84 min late. Winding 0 with 1 pole
+    (0.0782 + i/2) means one zero, at about 0.1273 + 0.4920i (sum 0.0491 - 0.0080i plus the pole): not "no zero". F3 is untested until its kind is known.
+T11a held in kind: the D 3.5 zero 0.250452 + 0.514883i has constraint 1.1: it violates it (forecast 70%); the ellipse took 1 h 40, 30 min over.
+T13 D 3.5 M 24 real rates by --rates (25 min): 0.1702842 (the gauge mu) and 0.8448797 (lambda 3.1019); the box counted 3: gauge, growing, one violating.
+T14 Beyn at D 3.5 about 0.5 (a 0.45, b 0.12, 24 points, 8 columns), about 80 min; and at D 3.8 about 0.1273 + 0.492i (a = b = 0.03, 16 points,
+    4 columns), about 45 min: both give vectors whose kinds are gauge, physical, violating: 70%.
+
+Scores at 02:41 UTC:
+T14a D 3.8 Beyn about 0.1273 + 0.492i: 55 min against about 45 (+22%); one zero 0.127023 + 0.489141i (shift to the sample 9e-9), 1 of 4 kept sv.
+T12 refine of the 4 D 3.73 solution 2 vectors: 59 min, against 100 (-41%). Rates 0.2208011 (gauge), 0.7403598, 1.1751796, 1.9524021 (physical).
+    Echo of the state: Delta against RT M 96 within 1.1e-8.

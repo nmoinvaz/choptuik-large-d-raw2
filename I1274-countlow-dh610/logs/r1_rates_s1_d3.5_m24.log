@@ -1,0 +1,26 @@
+modes: D 3.5 M 24 mu 0.1702842399697983 Delta 3.42279093307217826717205570
+  from 0.1703: rate 0.1702842400407072 -0.0000000000000000i, lambda 0.625178374016367 -0.000000000000000i, 1/lambda 1.599543492804536, det 2.5e-15; 639 s
+  from 0.845: rate 0.8448797424095882 -0.0000000000000000i, lambda 3.101875684283668 -0.000000000000000i, 1/lambda 0.322385582719101, det 4.4e-14; 863 s
+	Command being timed: "/home/nathan/Source/out-countlow/target/quick/rtshoot modes r1/s1_D3.5_M24n.rts --rates=0.1703,0.845"
+	User time (seconds): 1491.52
+	System time (seconds): 1.00
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 25:02.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 135840
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 368287
+	Voluntary context switches: 15766
+	Involuntary context switches: 21770
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

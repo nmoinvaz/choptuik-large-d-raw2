@@ -1,0 +1,28 @@
+modes: D 3.5 M 24 mu 0.1702842399697983 Delta 3.42279093307217826717205570
+  vector 0: rate 0.1702842400407072 +0.0000000000000000i, lambda 0.625178374016367 +0.000000000000000i, 1/lambda 1.599543492804536, last step 2.5e-18, |M v| / |M| |v| 6.1e-17; 414 s
+    by segment: 5.9e-17 6.1e-17 4.7e-17 2.5e-17 2.5e-17 2.0e-17 1.1e-17 8.9e-18 4.2e-17
+  vector 1: rate 0.8448797424095882 +0.0000000000000000i, lambda 3.101875684283668 +0.000000000000000i, 1/lambda 0.322385582719101, last step 4.4e-17, |M v| / |M| |v| 3.4e-17; 513 s
+    by segment: 3.1e-17 2.5e-17 2.0e-17 1.7e-17 2.4e-17 1.6e-17 1.9e-17 3.4e-17 1.9e-17
+	Command being timed: "/home/nathan/Source/out-countlow/target/quick/rtshoot modes r1/s1_D3.5_M24n.rts --vectors=r1/s1_D3.5_M24_vec_re2.txt --refine=2 --out=r1/s1_D3.5_M24_ref_re.txt"
+	User time (seconds): 920.57
+	System time (seconds): 0.82
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 15:27.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 94292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 284772
+	Voluntary context switches: 7650
+	Involuntary context switches: 9813
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

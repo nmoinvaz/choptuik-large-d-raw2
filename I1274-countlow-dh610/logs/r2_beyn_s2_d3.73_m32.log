@@ -1,2 +1,43 @@
 modes: D 3.731250000000008 M 32 mu 0.2208011083737570 Delta 8.26299904476585658291649621
   plans: order 60 at 1e-38, 14 steps; the coarser, order 50 at 1e-34, 14 steps
+  at 2.095184726672197 +0.011762056839547272i ln|det| 1304.881923896 arg 2.516075825
+  at 2.056940335732209 +0.03483416127053548i ln|det| 1276.276427380 arg 1.000843114
+  at 1.981921264348355 +0.056567608419119716i ln|det| 1220.147249212 arg -0.989928509
+  at 1.873010453362737 +0.07612719409963746i ln|det| 1140.031212105 arg 2.193674799
+  at 1.7343932841636456 +0.09276125440352843i ln|det| 1038.190777179 arg 2.271343542
+  at 1.571396736825998 +0.10583055172180258i ln|det| 918.106981383 arg -0.508937090
+  at 1.3902846772544624 +0.11483284028786507i ln|det| 784.486270673 arg 0.038906462
+  at 1.198017140329561 +0.11942216720066362i ln|det| 642.562662397 arg -2.023119240
+  at 1.0019828596704394 +0.11942216720066362i ln|det| 499.181568637 arg -0.831957371
+  at 0.8097153227455379 +0.11483284028786507i ln|det| 358.564204785 arg 2.885852041
+  at 0.6286032631740024 +0.1058305517218026i ln|det| 226.895145330 arg -2.238065058
+  at 0.4656067158363547 +0.09276125440352845i ln|det| 108.756522652 arg 1.385059684
+  at 0.3269895466372631 +0.07612719409963746i ln|det| 7.842622956 arg 2.229938355
+  at 0.21807873565164515 +0.056567608419119744i ln|det| -71.632301447 arg 1.572505639
+  at 0.14305966426779126 +0.034834161270535485i ln|det| -125.258276994 arg -0.466353962
+  at 0.10481527332780327 +0.011762056839547298i ln|det| -152.496348442 arg 2.094782325
+  16 values, 4683 s, ratio to a coarser plan within 2.4e-6 of 1
+  ellipse about 1.1 +0i, half-axes 1, 0.12: 32 points, 12 columns; 10935 s
+	Command being timed: "/home/nathan/Source/out-countlow/target/quick/rtshoot modes r2/s2_D3.73_M32n.rts --beyn=1.1,0,1.0,0.12,32,12 --out=r2/s2_D3.73_M32_beyn.cols"
+	User time (seconds): 10871.53
+	System time (seconds): 4.82
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:02:15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 188476
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2132112
+	Voluntary context switches: 13
+	Involuntary context switches: 40168
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

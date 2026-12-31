@@ -1,0 +1,9 @@
+modes: D 4 M 16 mu 0.1683070789157706 Delta 3.44545228733307912732057227
+  plans: order 60 at 1e-38, 8 steps; the coarser, order 4 at 1e-2, 11 steps
+  scan 0.5 ln|det| 204.715892708 sign -
+  scan 0.9 ln|det| 397.974176855 sign +
+  2 values, 41.9 s, ratio to a coarser plan within 1.0e0 of 1: NOT SETTLED, take a smaller --plan_tol
+
+real	0m41.980s
+user	0m41.611s
+sys	0m0.141s
