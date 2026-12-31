@@ -163,3 +163,5 @@ Scored 15:05: D 3.25 other nodes on 192 SOLVED in 3441 s (45-70 min: yes), 6e-13
 
 ## 2026-12-31 15:05 UTC: D 3.45 on other nodes, 160, 2 threads
 Forecast: 30 to 40 min, within 1e-9 of 18.1136190621529, constraint about 3e-7.
+
+Scored 15:33: D 3.225 on 160 SOLVED in 2036 s (40-80 min: no, 34 min), 19.7222537629122 (19.72 +- 0.01: yes), constraint 1.8e-6 (6e-6 to 1.5e-5: no, lower).
