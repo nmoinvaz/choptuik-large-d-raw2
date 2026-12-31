@@ -1,0 +1,30 @@
+ln(D-2)      deg 1: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.215; n misses at 3.2, 3.3, 3.5: -0.055 -0.008 +0.007
+(D-3)^0.5    deg 1: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.220; n misses at 3.2, 3.3, 3.5: +0.080 +0.051 +0.012
+1/(D-2)      deg 1: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.225; n misses at 3.2, 3.3, 3.5: +0.180 +0.119 +0.024
+D            deg 1: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.245; n misses at 3.2, 3.3, 3.5: -0.245 -0.117 -0.010
+D            deg 2: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.424; n misses at 3.2, 3.3, 3.5: -0.424 -0.224 -0.028
+ln(D-2)      deg 2: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.540; n misses at 3.2, 3.3, 3.5: -0.539 -0.277 -0.033
+ln(D-3)      deg 1: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.554; n misses at 3.2, 3.3, 3.5: +0.554 +0.266 +0.037
+(D-3)^0.5    deg 2: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.716; n misses at 3.2, 3.3, 3.5: -0.575 -0.286 -0.033
+1/(D-2)      deg 2: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 0.929; n misses at 3.2, 3.3, 3.5: -0.861 -0.413 -0.043
+1/(D-3)^0.5  deg 1: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 1.255; n misses at 3.2, 3.3, 3.5: +1.255 +0.544 +0.063
+ln(D-3)      deg 2: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 1.606; n misses at 3.2, 3.3, 3.5: -1.313 -0.530 -0.046
+1/(D-3)^0.5  deg 2: worst miss on solution 3 (n, delta_2, delta_3 at D 3.2 to 3.5) 3.716; n misses at 3.2, 3.3, 3.5: -3.716 -1.160 -0.073
+--- solution 4 by the best form, ln(D-2) degree 1
+  D 3.6: n 1.838  n-m-delta -0.008 -0.741 -1.499
+  D 3.5: n 2.154  n-m-delta +0.301 -0.435 -1.199
+  D 3.4: n 2.491  n-m-delta +0.631 -0.107 -0.879
+  D 3.3: n 2.853  n-m-delta +0.986 +0.245 -0.534
+  D 3.2: n 3.245  n-m-delta +1.370 +0.625 -0.163
+  pair m=1: n - m = delta at D 3.597
+  pair m=2: n - m = delta at D 3.369
+  pair m=3: n - m = delta at D 3.159
+--- solution 4 by the second form, (D-3)^0.5 degree 1
+  D 3.6: n 1.838  n-m-delta -0.009 -0.741 -1.499
+  D 3.5: n 2.161  n-m-delta +0.307 -0.428 -1.193
+  D 3.4: n 2.517  n-m-delta +0.657 -0.082 -0.854
+  D 3.3: n 2.922  n-m-delta +1.053 +0.311 -0.470
+  D 3.2: n 3.402  n-m-delta +1.524 +0.777 -0.013
+  pair m=1: n - m = delta at D 3.597
+  pair m=2: n - m = delta at D 3.378
+  pair m=3: n - m = delta at D 3.197

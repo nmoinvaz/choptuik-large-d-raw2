@@ -119,3 +119,18 @@ Solutions 2 and 3 (ends known: 3.0482, and 3.0188 with 3.0060 below):
 
 Scores of the two run forecasts: normal ended 08:35 (forecast 08:15), all checks passed (the failure it allowed for did not happen). resonant ended 09:13
 (forecast 08:45), table the same byte for byte.
+
+## Solution 4 below D 3.9, from its states (written 2026-12-31 09:19 UTC, before any search below D 3.8; replaces the extrapolated one)
+
+States at D 3.6, 3.7 (raw2 I1326-s4low-win2) and 3.8, 3.9. Below 3.6 the averaged n and the shifts are extrapolated, linearly in ln(D - 2), a form
+chosen because it did best on solution 3 from its states at 3.6 and 3.7 (worst miss 0.22, on n 0.06 at D 3.2): r16/s4_fore.txt, r16/s4_extrap.txt.
+The next orders of the drive do not converge at full strength, so the second column adds instead the amount by which the leading formula came out low
+on solutions 2 and 3 (0.048, 0.036, 0.044; mean 0.043). The guesses 3.58, 3.36, 3.21 given to me are listed to be scored beside it.
+
+| further pair | ends at D, leading drive | ends at D, predicted | the other guess |
+|---|---|---|---|
+| m = 1 | 3.597 (read from states) | 3.64 | 3.58 |
+| m = 2 | 3.37 (extrapolated) | 3.41 | 3.36 |
+| m = 3 | 3.16 to 3.20 (extrapolated) | 3.22 | 3.21 |
+
+Number of pairs, counting the last one (ends 3.927, already found): 3.8: 1. 3.6: 2. 3.5: 2. 3.4: 3 (by 0.01 only). 3.3: 3. 3.2: 4 (by 0.02 only).
