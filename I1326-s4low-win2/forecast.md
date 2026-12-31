@@ -32,3 +32,8 @@ Scored: D 3.7 on 128 SOLVED in 1527 s (20-35 min: yes), 16.567638548623 (16.59 +
 ## 2026-12-31 08:38 UTC: D 3.7 on 160 (3 threads) and D 3.6 on 128 (2 threads)
 Forecast: D 3.7 on 160 in 18 to 30 min, within 5e-10 of the 128 value, constraint below 1e-8. D 3.6 on 128 in 20 to 40 min,
 Delta 17.18 +- 0.02, constraint 1e-6 to 3e-6, top quarter 2e-7 to 4e-7.
+
+Scored 09:02: D 3.7 on 160 SOLVED in 1385 s (18-30 min: yes), 16.567638548537, 8.6e-11 from 128 (within 5e-10: yes), constraint 1.9e-9 (below 1e-8: yes).
+
+## 2026-12-31 09:02 UTC: D 3.7 on other nodes, 160 harmonics, 3 threads
+Forecast: SOLVED in 20 to 35 min, within 1e-9 of 16.567638548537, constraint below 1e-8.
