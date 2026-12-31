@@ -1,0 +1,9 @@
+lambda (0.004469659364554655+0.5389856100936675j)
+('mode', 'G') residual 1.94e-03 against 2.55e-01
+('mode', 'T') residual 4.12e-03 against 2.55e-01
+((2, 0), 'G') residual 1.29e+00 against 2.08e-02
+((2, 0), 'T') residual 2.85e+00 against 8.59e-02
+((1, 1), 'G') residual 1.08e+00 against 7.28e-02
+((1, 1), 'T') residual 2.26e+00 against 7.77e-02
+FAIL: the order 2 solution breaks the constraint rows (worst ratio 6.2e+01)
+exit 1

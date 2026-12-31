@@ -1,0 +1,9 @@
+mode (-0.01738753362573675+0.5374021533741754j) 157.9
+orders 158.1
+static 168.3
+round 170.6
+J 24  nodes 512  circle 72
+source on nodes, max |bn| at x: 0.0002:1.076e-07 0.00483:7.488e-03 0.084:5.799e+00 0.212:6.264e+00 0.34:1.256e+00 0.468:6.489e-01 0.596:4.097e-01 0.724:2.909e-01
+source on circle: max |bc| 2.384e+00  min over ring points of max|bc_j| 1.260e-01
+|Zc[:, -1]| 1.6568e+03  |Zs[:, -1]| 2.3910e-01  |rhs| 1.6568e+03
+cone series of the particular solution, |yp_k| for k = 0, 2, 4, ...: 4.63e-03 7.59e-01 5.91e+02 2.39e+05 2.52e+07 9.99e+08 1.84e+10 1.82e+11 1.12e+12 1.94e+13

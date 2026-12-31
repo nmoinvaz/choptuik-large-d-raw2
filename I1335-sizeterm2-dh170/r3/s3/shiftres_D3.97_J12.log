@@ -1,0 +1,36 @@
+mode (0.002255508319733367+0.61489288973096j) 60.5
+orders 60.7
+static 68.3
+round 69.4
+round solved (2, 0) sing [6.32764936e-05 2.26567997e-06 5.28913504e-07] 93.4
+round solved (1, 1) sing [3.93284790e-05 1.08025328e-06 1.07445954e-06] 111.2
+delta 0.004511016639466734 shift scale 3.4039728474298916 misfit cone 0.248732429545805 all 0.6001899645698958
+solution u (nu = delta)      x 0.20 residual 1.977e+01  largest node value of y 7.503e+02  residual per unit 2.635e-02
+solution u (nu = delta)      x 0.40 residual 5.566e+00  largest node value of y 4.203e+02  residual per unit 1.324e-02
+solution u (nu = delta)      x 0.55 residual 3.003e+00  largest node value of y 3.924e+02  residual per unit 7.653e-03
+solution u (nu = delta)      x 0.84 residual 1.335e+00  largest node value of y 4.214e+02  residual per unit 3.169e-03
+shift direction w (nu = 0)   x 0.20 residual 3.176e+00  largest node value of y 2.180e+00  residual per unit 1.457e+00
+shift direction w (nu = 0)   x 0.40 residual 9.043e-01  largest node value of y 1.223e+00  residual per unit 7.396e-01
+shift direction w (nu = 0)   x 0.55 residual 4.951e-01  largest node value of y 1.142e+00  residual per unit 4.335e-01
+shift direction w (nu = 0)   x 0.84 residual 2.292e-01  largest node value of y 1.226e+00  residual per unit 1.869e-01
+== by row (rho 0.005), l = 0 (1, 1), residual of each row name; the source of the row is the value of the residual of w at nu = 0
+x 0.20 row tt     residual of u 7.762e+00   residual of w (= source) 3.176e+00
+x 0.20 row tr     residual of u 3.366e+00   residual of w (= source) 8.195e-01
+x 0.20 row rr     residual of u 1.977e+01   residual of w (= source) 2.477e+00
+x 0.20 row W      residual of u 2.527e-04   residual of w (= source) 6.138e-01
+x 0.20 row trace  residual of u 1.019e-05   residual of w (= source) 3.168e-01
+x 0.40 row tt     residual of u 3.160e+00   residual of w (= source) 9.043e-01
+x 0.40 row tr     residual of u 7.030e-01   residual of w (= source) 3.094e-01
+x 0.40 row rr     residual of u 5.566e+00   residual of w (= source) 4.406e-01
+x 0.40 row W      residual of u 1.133e-04   residual of w (= source) 1.633e-01
+x 0.40 row trace  residual of u 1.091e-05   residual of w (= source) 1.673e-01
+x 0.55 row tt     residual of u 2.080e+00   residual of w (= source) 4.951e-01
+x 0.55 row tr     residual of u 3.382e-01   residual of w (= source) 2.388e-01
+x 0.55 row rr     residual of u 3.003e+00   residual of w (= source) 2.296e-01
+x 0.55 row W      residual of u 9.768e-05   residual of w (= source) 6.507e-02
+x 0.55 row trace  residual of u 6.860e-06   residual of w (= source) 1.197e-01
+x 0.84 row tt     residual of u 1.202e+00   residual of w (= source) 2.292e-01
+x 0.84 row tr     residual of u 1.284e-01   residual of w (= source) 1.307e-01
+x 0.84 row rr     residual of u 1.335e+00   residual of w (= source) 1.023e-01
+x 0.84 row W      residual of u 7.191e-05   residual of w (= source) 1.889e-02
+x 0.84 row trace  residual of u 2.472e-06   residual of w (= source) 7.915e-02

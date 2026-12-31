@@ -1,0 +1,14 @@
+== plumbing /home/nathan/Worktrees/choptuik-large-d/sizeterm2/hp/data/lowD_states/d4hm_D4.0000_M96.npz --J=4 --N=24
+plumbing: rows of the collocation matrix against rows_of 5.7e-14
+PASS
+exit 0
+== plumbing /home/nathan/Worktrees/choptuik-large-d/sizeterm2/hp/data/lowD_states/d4hm_D4.0000_M96.npz --J=4 --N=24 --mutate=scramble
+plumbing: rows of the collocation matrix against rows_of 5.1e+00
+FAIL: collocation rows and stored rows disagree
+exit 1
+== constraints /home/nathan/Worktrees/choptuik-large-d/sizeterm2/hp/data/lowD_states/d4hm_D4.0000_M96.npz --J=6 --N=48 --b=0.01 --mutate=notie
+((2, 0), 'T') residual 4.25e-01 against 8.59e-02
+((1, 1), 'G') residual 8.52e-01 against 6.10e-02
+((1, 1), 'T') residual 1.76e+00 against 7.77e-02
+FAIL: the order 2 solution breaks the constraint rows (worst ratio 2.3e+01)
+exit 1

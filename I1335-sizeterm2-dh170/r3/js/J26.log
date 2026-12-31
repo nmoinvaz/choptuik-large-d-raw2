@@ -1,0 +1,12 @@
+mode (-0.017387609511223326+0.5374021228354108j) 141.0
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1482, in <module>
+    run_chain(args[1], out=kw["out"], **run)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1431, in run_chain
+    ch.orders()
+    ~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sizeterm2/solver/newmath/size_match.py", line 1255, in orders
+    pickle.dump((o.res,), open(f, "wb"))
+                          ~~~~^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-1000/-home-nathan-Source-choptuik-large-d/4c86f39c-6852-471e-92e6-9410db7353d8/scratchpad/js26/o26.pkl'

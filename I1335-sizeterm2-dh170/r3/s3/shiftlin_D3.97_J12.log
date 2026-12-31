@@ -1,0 +1,28 @@
+mode (0.002255508319733367+0.61489288973096j) 60.4
+orders 60.6
+static 68.8
+round 69.9
+round solved (2, 0) sing [6.32764936e-05 2.26567997e-06 5.28913504e-07] 92.4
+round solved (1, 1) sing [3.93284790e-05 1.08025328e-06 1.07445954e-06] 114.7
+delta 0.004511016639466734 shift scale 3.4039728474298916 misfit cone 0.248732429545805 all 0.6001899645698958
+== linear part only (no first order mode in the sums): residual of u and of w alone, by row
+x 0.20 row tt     L u 7.770e+00   L w 2.869e-02   (|u|/|w| 481.9)
+x 0.20 row tr     L u 3.370e+00   L w 1.235e-02   (|u|/|w| 481.9)
+x 0.20 row rr     L u 1.977e+01   L w 6.996e-02   (|u|/|w| 481.9)
+x 0.20 row W      L u 6.138e-01   L w 1.075e-09   (|u|/|w| 481.9)
+x 0.20 row trace  L u 3.167e-01   L w 5.538e-11   (|u|/|w| 481.9)
+x 0.40 row tt     L u 3.161e+00   L w 1.168e-02   (|u|/|w| 481.9)
+x 0.40 row tr     L u 7.034e-01   L w 2.599e-03   (|u|/|w| 481.9)
+x 0.40 row rr     L u 5.566e+00   L w 2.026e-02   (|u|/|w| 481.9)
+x 0.40 row W      L u 1.633e-01   L w 2.399e-10   (|u|/|w| 481.9)
+x 0.40 row trace  L u 1.673e-01   L w 3.437e-11   (|u|/|w| 481.9)
+x 0.55 row tt     L u 2.080e+00   L w 7.705e-03   (|u|/|w| 481.9)
+x 0.55 row tr     L u 3.382e-01   L w 1.253e-03   (|u|/|w| 481.9)
+x 0.55 row rr     L u 3.003e+00   L w 1.101e-02   (|u|/|w| 481.9)
+x 0.55 row W      L u 6.504e-02   L w 1.381e-10   (|u|/|w| 481.9)
+x 0.55 row trace  L u 1.197e-01   L w 2.674e-11   (|u|/|w| 481.9)
+x 0.84 row tt     L u 1.202e+00   L w 4.464e-03   (|u|/|w| 481.9)
+x 0.84 row tr     L u 1.286e-01   L w 4.769e-04   (|u|/|w| 481.9)
+x 0.84 row rr     L u 1.335e+00   L w 4.946e-03   (|u|/|w| 481.9)
+x 0.84 row W      L u 1.887e-02   L w 6.202e-11   (|u|/|w| 481.9)
+x 0.84 row trace  L u 7.916e-02   L w 1.954e-11   (|u|/|w| 481.9)

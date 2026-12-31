@@ -1,0 +1,12 @@
+mode (-0.01738620380988239+0.5374026631585628j) 78.3
+orders 78.5
+static 84.4
+round 85.9
+J 20  nodes 512  circle 72
+source on nodes, max |bn| at x: 0.0002:2.728e-07 0.00483:5.593e-02 0.084:5.799e+00 0.212:6.264e+00 0.34:1.256e+00 0.468:6.489e-01 0.596:4.097e-01 0.724:2.909e-01
+source on circle: max |bc| 4.071e+00  min over ring points of max|bc_j| 1.260e-01
+|Zc| 1.0130e+00
+block H0  |v| 9.310e-01  harmonics m (|v_m|): -4:2.3e-02 -2:4.4e-02 0:9.3e-01 2:4.4e-02 4:2.3e-02
+block H2  |v| 2.237e-01  harmonics m (|v_m|): 0:2.2e-01
+block chi |v| 1.853e-01  harmonics m (|v_m|): -1:1.3e-01 1:1.3e-01
+block z   |v| 2.742e-01  harmonics m (|v_m|): -3:2.3e-02 -1:1.9e-01 1:1.9e-01 3:2.3e-02

@@ -43,3 +43,24 @@ is its first launch, killed by the full scratch disk.
 `D3.95_J20/` and `D4_J22/` were rerun with the current period fit (the cone side only, x from 0.7); the chain JSON files
 made with the earlier fit over all x are in `superseded_period_fit/` (named `old_chain_*.json`, so `size_term_table.py`
 reads only the rerun ones in the other folders; c and lambda are the same to the last digits printed there).
+
+## r3: second round (collocation cross-check, the J sweep at D 4, the l = 0 (1, 1) failure at D 3.97)
+
+Code: branch `wip/i1335-sizeterm2`, `solver/newmath/size_colloc.py` (collocation chain), `size_match.py` (`check_order2` with
+`by_row`, `lin_only`, `raw`; `DERIV_EXACT`). `drivers/` has the scripts as run; `forecast.md` the forecasts written before
+the runs.
+
+- `cc/`: the collocation tests. `constraints.log` (the order-2 solutions against the constraint rows), `ctl.sh` and `ctl.log`
+  (`plumbing`, `plumbing --mutate=scramble`, `constraints --mutate=notie`; the last exits 1 as the unmutated run does, so it
+  does not discriminate).
+- `jt/`: J = 6 and 8 at D 4 (state d4hm_D4.0000_M96.npz).
+- `js/`: the sweep at D 4, ku 36, 3 processes per chain, one `J<J>.log` and `chain_D4_J<J>.json` each; `lane.sh` runs a
+  lane, `lanes.log` has the exit codes. A chain that did not finish has only its log.
+- `s3/`: D 3.97, J 12: `derivtest` (stencil width and exact derivatives), `shiftres` (residual of the l = 0 (1, 1)
+  solution by row), `shiftlin` (linear part only), `nullmix` (near-null cluster), `shiftfit`.
+- `rho/`: the order-3 sums at Cauchy radii 0.01 and 0.005 against the chain's 0.02 (D 4, J 20).
+- `l0n/`: the l = 0 (1, 1) failure at J = 24 and the J = 18 outlier at D 4. `l0noise` (noise in the right side), `l0src` (centre and
+  cone leg parts of the right side; J 18, 20, 24), `l0cut` (source interpolation width and cuts), `l0blk` (end value by block and
+  harmonic), `svdcut` (the l = 0 solutions with the smallest singular directions dropped; residual ratios), `svdc3` (the pieces of c
+  with them dropped, `_k0` is the control).
+- `js/jtable.md` is the J table at D 4 (`drivers/jtable.py`); `forecast.md` has the forecasts written before the runs and their scoring.

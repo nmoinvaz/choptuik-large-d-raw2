@@ -1,0 +1,8 @@
+0 (0.004490649004599117+0.5389744779741438j) 0.0025371393677207027
+3 (0.004469659364744764+0.5389856100926708j) 1.6561737996878284e-13
+lam (0.004469659364744764+0.5389856100926708j)
+l4 (2, 0) y 1654.7159778855832 yx 149324.68302913985 yxx 521648.0938808934
+Traceback (most recent call last):
+  File "/home/nathan/Source/out-sizeterm2/cc/dbg.py", line 35, in <module>
+                    ~~~~~~^^^
+IndexError: index 50 is out of bounds for axis 0 with size 48

@@ -1,0 +1,15 @@
+mode (-0.01738620380988239+0.5374026631585628j) 56.5
+orders 56.6
+static 61.2
+round 62.1
+J 20  nodes 512  circle 72
+source on nodes, max |bn| at x: 0.0002:2.728e-07 0.00483:5.593e-02 0.084:5.799e+00 0.212:6.264e+00 0.34:1.256e+00 0.468:6.489e-01 0.596:4.097e-01 0.724:2.909e-01
+source on circle: max |bc| 4.071e+00  min over ring points of max|bc_j| 1.260e-01
+width 6: |Zc| 1.0130e+00
+width 8: |Zc| 1.0130e+00
+width 12: |Zc| 1.0130e+00
+width 16: |Zc| 1.0130e+00
+sources below x 0.001 set to 0: |Zc| 1.0130e+00
+sources below x 0.01 set to 0: |Zc| 1.0130e+00
+sources below x 0.05 set to 0: |Zc| 9.8183e-01
+all sources 0 (control): |Zc| 0.0000e+00
