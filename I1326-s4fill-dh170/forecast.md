@@ -36,3 +36,10 @@ The next runs take the variant with the smallest max|F| (drive.py --auto=1). For
 
 The first known-case attempt from the six solved states alone did not converge (start max|F| 6.8e-6, NOT SOLVED at 21:26 UTC), so the pass above uses
 nine states, mapped log-grid ones included, chosen by the smallest max|F| of `rtshoot resid` (no answer used).
+
+## Revised forecast (23:35 UTC)
+
+Another job on this machine (`out-ring4`, 4 logical CPUs) and the desktop indexer share the cores, so a solve takes 75 to 100 min, not 60.
+Solution 4 points 5.7 and 6.1 SOLVED by 00:45 UTC (periods within 2e-6 of the polynomial through their neighbors).
+By the 05:29 UTC cap I expect 6 to 8 more solution 4 points beyond 5.7 and 6.1 (6.2, 6.35, 6.5, 6.65, 6.8, 7 first); stage 4 and 5 will not be reached in full.
+A point whose best start has max|F| above 1.5e-6 is not started; it waits for its neighbors.
