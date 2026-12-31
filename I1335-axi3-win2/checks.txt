@@ -22,3 +22,5 @@ exit 0 | python3 axi_lowD.py known data/axi_eps0.01_D3.8_profile.csv  | ok   tau
 exit 1 | python3 axi_lowD.py known data/axi_eps0.01_D3.8_profile.csv --mutate=rate | FAIL tau 1 to 9.75: kappa -0.0757 (linear 0.1289) omega 0.9548 (linear 1.1187), residual 0.433 FAIL tau 2 to 9.75: kappa +0.1812 (linear 0.1289) omega 1.2056 (linear 1.1187), residual 0.075 
 exit 1 | python3 axi_lowD.py growth ... D3.5_nl3_per60 --check | FAIL kappa within 0.02 of the linear value: 0 fits with residual <= 0.03 ok   stored table 
 exit 1 | python3 axi_lowD.py growth ... D3.5_nl3_per60 --check --mutate=rate | FAIL kappa within 0.02 of the linear value: 0 fits with residual <= 0.03 FAIL stored table 
+exit 0 | python3 axi_lowD.py compare data/axi_lowD_D3.4_nl13_per80_profile.csv data/axi_lowD_D3.4_nl3_per60_bh99_profile.csv data/axi_lowD_D3.4_nl13_nl3.csv --factor 1 --to 7.48 --align --check | ok   stored table
+exit 0 | python3 axi_lowD.py compare data/axi_lowD_D3.4_nl13_per80_profile.csv data/axi_lowD_D3.4_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.4_nl13_compare.csv --factor 10 --to 7.48 --align --check | ok   stored table
