@@ -13,3 +13,8 @@ so where points were added (`x1/`, made by `pts.sh`). `v1/` holds the vectors at
 and the determinants on the line Im 0.5 (`axis.sh`), `v2/` a lift to M 96 that was refused (the nodes differ), `v3/`
 the Newton steps at M 96 from random vectors (`m96.sh`, `rand.py`), `v4/` vectors at rates below 0.45 (`vq.sh`,
 `vec.sh`), and `b1/` the counts on two rectangles there (`box.sh`).
+
+`v5/`, `v6/` and `v7/` are further Newton runs on M 96 from random vectors, three steps to a round (`m96q.sh`): rates 0.104
+and the gauge rate in `v5/`, 0.087 in `v6/` (its third round was stopped after the second left the start) and `v7/`.
+`boxcheck.py` applies the table's rule to a rectangle that holds the gauge rate, which `check` cannot take at M 64 (its
+rate is 3.2e-6 from mu there, the bar 1e-6); `k/boxcheck_*.log` are its controls.
