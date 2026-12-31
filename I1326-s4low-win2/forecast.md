@@ -115,3 +115,19 @@ Scored 12:22: D 3.4 other nodes SOLVED in 1827 s (30-40 min: yes), agrees to 8.4
 
 ## 2026-12-31 12:22 UTC: independent check rt_indep.py of D 3.4 on 192, 1 process
 Forecast: about as long as D 3.8 on 160 times 1.4; segments within 1e-7, constraints within 1e-7; exit 0.
+
+Scored 12:36: D 3.3 on 160 SOLVED in 3740 s on 2 threads (30-45 min: no, 62 min), 19.1688910596674 (19.19 +- 0.03: yes), constraint 1.7e-6 (5e-7 to 3e-6: yes).
+
+## 2026-12-31 12:36 UTC: D 3.3 on 192 (3 threads) and D 3.25 predicted on 192 (2 threads)
+Forecast: D 3.3 on 192 in 40 to 60 min, within 1e-8 of 19.16889106, constraint 3e-8 to 1e-7. D 3.25 on 192 in 80 to 130 min,
+Delta 19.55 +- 0.03, constraint 1e-7 to 6e-7.
+
+Scored 12:54: D 3.25 predicted on 192 diverged on the first stage's second step (weak step 2.4e-2, then 9e0; forecast failed). Cause taken: the start is too far for the first stage.
+
+## 2026-12-31 12:54 UTC: D 3.25 on 160 again, one change: noise stages 1e-10, 1e-12, 1e-16, 1e-19, 3 threads
+Forecast: SOLVED in 40 to 70 min, Delta 19.54 +- 0.01, constraint 3e-6 to 1e-5 (over the limit: a raise to 192 follows).
+
+Scored 13:14: D 3.3 on 192 SOLVED in 2286 s on 3 threads (40-60 min: yes, 38 min), 19.1688910599368, 2.7e-10 from 160 (within 1e-8: yes), constraint 3.3e-8 (3e-8 to 1e-7: yes).
+
+## 2026-12-31 13:14 UTC: D 3.3 on other nodes, 192, 2 threads
+Forecast: 45 to 70 min, within 1e-8 of 19.1688910599368, constraint 3e-8 to 1e-7.
