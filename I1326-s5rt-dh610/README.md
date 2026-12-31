@@ -1,4 +1,4 @@
-# I1326-s5low-rt-dh610: solution 5 carried from D 6 to D 5 and D 4 in the shooting form
+# I1326-s5rt-dh610: solution 5 carried from D 6 to D 5 and D 4 in the shooting form
 
 Machine: dh610-fedora (Fedora, 20 cores shared). Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1326
 Branch of the code repository: wip/i1326-s5low.

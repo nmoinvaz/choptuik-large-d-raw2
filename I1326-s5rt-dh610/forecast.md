@@ -34,3 +34,19 @@ The size on the cone from the solved period meets the formula to 6e-4 or better 
 
 **Time.** One point on 128 harmonics takes about 85 minutes on 3 threads for the two runs (notes, section 10), on a loaded machine
 up to 150. At 6 threads in two lanes the walk reaches D 5 in about 12 hours and does not reach D 4 in 20 hours (two in three).
+
+## D 6 reproduction (written 2026-12-31 13:10 UTC)
+
+Start: rtshoot predict from the six stored 96-to-128 states (6.125 to 6.7), order 6 by 1/D. Its residual is 2.8e-5, constraint 1.1e-5.
+Solved with scripts/solve.sh on 3 threads (run a: noise 1e-12 to 1e-19, run b: 1e-19 and 1e-22).
+
+- Time: run a 60 to 120 min and run b 35 to 70 min on this loaded machine (mm5 took 51 and 33 min). Peak memory 4 to 5 GB.
+- Result: Delta within 1e-8 of 10.465991947073 (two in three); rows error 1e-7 or below. The weak directions are held near the start,
+  and the start differs from the stored one, so a miss of 1e-7 is possible (one in three).
+
+## D 6 with fast settings (written 2026-12-31 13:58 UTC)
+
+scripts/fast.sh on 5 threads from the same start: f64 factors, noise 1e-12,1e-16,1e-19, the last stage exact.
+- Time: 25 to 50 min (t5's logs: 22 min at D 3.4 on 160 harmonics, 2.5 min at D 4.6 on 128 with fewer stages).
+- Result: Delta within 1e-8 of 10.465991947073 with probability one in two; rows error below 3e-7 (two in three).
+  The 1e-19 stage may leave Delta undetermined (the note), in which case a 1e-22 stage follows.
