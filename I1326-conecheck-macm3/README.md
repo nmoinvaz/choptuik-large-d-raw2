@@ -1,7 +1,14 @@
-# I1326-conecheck-macm3: stored periods of solutions 4, 6 and 8 re-solved with 90 points at the light cone
+# I1326-conecheck-macm3: stored periods of solutions 4, 6 and 8 re-solved with more points at the light cone
 
-Machine: macm3
+Machine: macbook-air-m3
 Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1326
 
-`forecast.md` was written before any solve. `tool/run.sh` runs the solves (`solver/inner_conv/log_chain.py solve
-... --exact` of the code repository), one at a time; `r1/` holds their records, logs and states.
+`forecast.md` was written before any solve.  The solves are `solver/inner_conv/log_chain.py solve ... --exact` of the
+code repository.
+
+- `tool/run.sh`, `r1/`: the known case (solution 6 at D 8 with 84 cone points).  Only that solve counts in `r1/`
+  (`r1/VOID.md`).
+- `tool/sched.py`, `r2/`: the control and the rows, 90 to 110 cone points, up to three solves at once.
+- `tool/gate.py`: the pass test of the known case and of the control.
+- `tool/table.py`: the table of stored and new periods.
+- `tool/rule.py`: the cone points needed, from the records of this repository.
