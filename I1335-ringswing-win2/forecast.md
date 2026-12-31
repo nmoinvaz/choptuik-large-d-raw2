@@ -169,3 +169,19 @@ The extrapolation of solution 4 to D 3.5 (n 2.154 to 2.161, n - 2 - delta -0.435
 
 The pair ends at D 3.386926 (rotation number 2.00000), 0.013 below the lowest state (3.4). Predicted 3.41 (miss -0.023); the other guess 3.36 (+0.027);
 the leading drive alone 3.37. Forecast of three pairs at D 3.4 (by 0.01): FAILED, there are two (the last one and m = 1). m = 3 has no states yet.
+
+## Light in the static solution and turns against the wait (2026-12-31 11:51 UTC, before any state is read for it)
+
+Seen already, so not forecasts: stored stable-ring turns of the last pair at D 3.2 are 1.32, 3.32, 5.57 (solutions 1 to 3); waits
+2.17 and 4.88 (solutions 2, 3).
+
+1. On paper: the ray flow x' = x + y/W, y' = W/x - Q_x/(2W) rests at every x when Q = C x^2/(1 - x^2). So light circles at every
+   radius of a static patch, at sqrt(C) radians per unit of ln r, trace exactly 2. No stable or unstable ring comes from the patch,
+   and C (the lapse against the similarity time) is not fixed by the static solution.
+2. In a solution with a long wait the states will show such a patch only roughly: C(x) = Q (1 - x^2)/x^2 along the ring's track
+   during the wait will not be constant to better than 10 %.
+3. Turns against wait, turns = rate x wait + constant at one D: the slopes (2-1), (3-2), (4-3) agree within 25 % and not within 5 %.
+4. Solution 4, last pair, D 3.6: stable ring 3.59 turns, unstable 3.67 (from the line through solutions 2 and 3).
+   D 3.4: stable ring turns(3) + [turns(3) - turns(2)] x (6.92 - 4.56)/(4.56 - 2.13) = 3.516 + 1.43 x 0.97 = 4.90.
+5. The ring pairs at low D do not follow from the turns: they follow from the librations n of the averaged ring, and a static
+   patch gives no libration at all. So n comes from the flips and the departures from the static profile.
