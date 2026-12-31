@@ -141,3 +141,9 @@ Scored 00:50: the 144 run stopped at once, M = 144 is not compiled in rtl10 (16 
 Forecast: 8 minutes, within 1e-9 of 16.017825619. The point stays out of the table, since its 96 value is 1.2e-6 off.
 
 Scored 00:58: D 3.8 on other nodes agrees to 2.9e-11 (yes), 8 min. Computing ends here.
+
+## 2026-12-31 01:00 UTC: other nodes at D 5.3 on 96 harmonics, 5 threads
+
+D 5.3 is the one point of the table with no second value. Forecast: 5 to 15 minutes, within 1e-7 of 10.281216740, peak below 3 GB.
+
+Scored 01:05: D 5.3 on other nodes 10.281216740788, 5.8e-10 from the first (yes), 5 min, rows 1e-6.
