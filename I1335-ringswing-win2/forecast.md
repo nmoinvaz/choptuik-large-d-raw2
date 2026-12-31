@@ -201,3 +201,24 @@ the rays' coordinate half period; the areal radius drops by Delta/2 everywhere. 
 
 For a later test: solution 5 at D 3.4, stable ray, about 6.2 turns per half echo (fit 0.558 x wait + 1.017 with a wait extrapolated
 by 2.36 from solution 4's).
+
+## Solution 4, the further pair m = 3, on the new states (written 2026-12-31 16:25 UTC, states copied, nothing computed on them)
+
+States: raw2 I1326-s4low-win2/walk M192/3.2, 3.25, 3.3 and M160/3.225 (the other-node check of 3.2 still runs).
+
+| forecast of the end of m = 3 | D |
+|---|---|
+| mine, pushed 09:19 UTC (leading drive plus 0.043) | 3.22 |
+| the other, given to me before that | 3.21 |
+
+What the full metric must then show at each state, fixed before any search:
+
+| D | pair m = 3 if the end is 3.22 | if it is 3.21 |
+|---|---|---|
+| 3.3 | none | none |
+| 3.25 | none | none |
+| 3.225 | none | none |
+| 3.2 | one | one |
+
+The leading drive alone gave 3.16 to 3.20; with the shift of m = 2 (-0.023) the end would be near 3.20, and at that the pair is marginal at 3.2.
+Score: the end within 0.03 of 3.22.
