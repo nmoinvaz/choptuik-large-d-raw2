@@ -9,7 +9,8 @@ shift 5
 export RAYON_NUM_THREADS=$threads VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 ulimit -t $((threads * 14400))
 exe=/Users/nathan/Source/out-s5walk/bin/rtl10
-common=(--kc=256 --ks=320 --weak=288 --tau_c=1e-9 --curve=1e-14)
+# the 255th singular value moves between 1e-3 and 9e-3, so the cut lies above it and the one after (1e-2)
+common=(--kc=256 --ks=320 --weak=288 --tau_c=1e-9 --curve=1e-14 --cut=1.5e-2)
 run() {
     local to=$1 from=$2 log=$3
     shift 3

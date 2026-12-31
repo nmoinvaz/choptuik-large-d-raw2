@@ -8,10 +8,10 @@ mkdir -p "$dst/probe"
 cp "$out/in/raw_README.md" "$dst/README.md"
 cp "$out/forecast.md" "$out"/*.sh "$out"/*.py "$dst/"
 cp "$out"/probe/*.py "$out"/probe/*.txt "$dst/probe/"
-for d in exact fast walk walk/M128 walk/nodes128 walk/M192 walk/nodes192 nodes m192 controls; do
+for d in exact fast meet r2 r3 walk walk/M128 walk/nodes128 walk/M192 walk/nodes192 nodes m192 controls; do
     [ -d "$out/$d" ] || continue
     mkdir -p "$dst/$d"
-    for f in "$out/$d"/*.rts "$out/$d"/*.log "$out/$d"/*.jsonl "$out/$d"/*.out; do
+    for f in "$out/$d"/*.rts "$out/$d"/*.log "$out/$d"/*.jsonl "$out/$d"/*.out "$out/$d"/*.txt; do
         [ -f "$f" ] && cp "$f" "$dst/$d/"
     done
 done

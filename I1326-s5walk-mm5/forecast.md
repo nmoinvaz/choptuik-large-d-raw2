@@ -55,3 +55,10 @@ now ends with exact factors at noise 1e-22, 1e-24, 1e-26 and tolerance 1e-9 (`po
 - `meet/5.875_a`: from the fast state, noise 1e-19, 1e-22, then the end stages. Forecast: 40 to 90 minutes.
 - The fast D 5.875 stage ended at 16:48, after 1546 s, with stage 1e-15 kept (Delta 10.81806081, error by the rows 6.1e-8): its
   steps at 1e-17 did not fall below 1e-9, and sigma fell from 1e-12 to 1e-21 along the way.
+
+## 2026-12-31 18:02 UTC: the cut raised to 1.5e-2 (folder r2)
+
+- Cause of the stalls in `meet`: the 255th singular value moves between 1e-3 and 9e-3, across the default cut.
+  Every Jacobian with 255 weak directions gave quadratic strong steps, those with 254 stalled.
+- Forecast: each Jacobian now counts the same number of weak directions (256) and its strong steps go below 1e-20.
+  D 6 reaches the stage 1e-26 within 60 minutes, Delta within 3e-5 of 10.46599195. D 5.875 mid stage within 45 minutes.
