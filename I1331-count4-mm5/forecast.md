@@ -70,3 +70,6 @@ M 96 for the gauge rate is queued: within 1e-7 of mu.
 0.104 converged at 0.088941+0.348868i after three rounds, 0.023 from M 64: outside the 0.005 forecast.
 0.087 jumped to -0.026+0.429 in round 2 (residual 2e-5). Its third round is stopped and started again from a random
 vector at the first round's rate, 0.0458+0.4355 (v7). 35 to 100 min.
+
+## 2026-12-31 13:26 UTC: score of the gauge forecast
+M 96 gauge rate 0.2096417618829, 1.0e-10 from mu (forecast within 1e-7: right).
