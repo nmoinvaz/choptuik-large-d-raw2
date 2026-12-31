@@ -4,3 +4,7 @@ Delta = 2K from the paper's K: 1.601782837686176749431716539e+01  solver's 4 pi 
 Delta = 2K from the cone data omega_3^-(t, 1): 1.601782837686176749434092025e+01  minus the centre's: 2.38e-20
 centre series at xi = 0.048 vs state, per field ['w', 's2', 'd2', 's3', 'd3', 's4', 'd4'] ['9.60e-07', '1.41e-06', '7.49e-07', '2.87e-06', '7.76e-07', '2.19e-06', '1.39e-06']
 max |d3(t,0) - d2(t,0)| = 1.04e-10
+last series terms: centre at 0.048 order 300 1.21e-80 ; cone at 0.91 order 300 3.11e-87
+cone series at xi = 0.91 vs state ['2.08e-06', '3.36e-06', '2.98e-06', '2.04e-06', '1.97e-06', '2.86e-06', '2.41e-06']
+cone series at xi = 0.8 vs state ['3.81e+17', '3.09e+17', '2.89e+17', '2.11e+17', '1.95e+17', '3.40e+16', '3.67e+16']
+segment 0.048 -> 0.165 in 9: last term 6.97e-94 ['1.91e-06', '2.62e-06', '1.61e-06', '2.86e-06', '1.09e-06', '1.16e-06', '4.81e-06'] E 3.44e-07

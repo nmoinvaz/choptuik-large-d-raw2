@@ -37,3 +37,9 @@ Scored 09:02: D 3.7 on 160 SOLVED in 1385 s (18-30 min: yes), 16.567638548537, 8
 
 ## 2026-12-31 09:02 UTC: D 3.7 on other nodes, 160 harmonics, 3 threads
 Forecast: SOLVED in 20 to 35 min, within 1e-9 of 16.567638548537, constraint below 1e-8.
+
+Scored 09:10: D 3.6 on 128 SOLVED in 1881 s (20-40 min: yes), 17.1546029189645 (17.18 +- 0.02: no, 5e-3 below), constraint 4.0e-7 (1e-6 to 3e-6: no, lower), top 2.9e-7 (yes).
+Predictor test on the solved D 3.6 (scripts/predict_test.py): max |dz| 1.40e-2 for order 6 in 1/D, 1.04e-2 for order 8, 1.66e-2 for order 6 in sqrt(D-3).
+
+## 2026-12-31 09:10 UTC: D 3.5 on 128, predicted with order 8 in 1/D, 2 threads
+Forecast: SOLVED in 25 to 40 min, Delta 17.80 +- 0.02, constraint 3e-7 to 1e-6, top quarter 4e-7 to 7e-7.
