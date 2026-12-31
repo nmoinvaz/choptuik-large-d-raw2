@@ -1,0 +1,6 @@
+  start Delta 2.67502370635579220341972717
+  jacobian 0: strong 1e-1 9e70 half 6e66 half 7e62 half 8e58 half 3e55 half 9e51 half 3e48; Delta 2.67502084699677602814635541; 58 s, the factors at 43 s
+  jacobian 1: factors 42.3 s, subspaces 8.7 s, the small matrix 4.3 s
+  jacobian 1: 39 weak of sigma 7.0e-22 up, next 1.0e-3, f64 factors; Delta 2.67502084699677602814635541; 114 s, the factors at 101 s
+    the lowest: 7.028e-22 2.683e-5 5.633e-5 1.105e-4 1.611e-4 2.081e-4 2.537e-4 3.533e-4 4.555e-4 5.114e-4 6.072e-4 7.078e-4 8.235e-4
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 32 (NaN)
