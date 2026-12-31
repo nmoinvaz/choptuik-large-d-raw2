@@ -3,7 +3,7 @@ sys.path.insert(0, 'D:/choptuik-ringswing/solver/newmath')
 import ring_resonance as R
 
 BG = 'D:/choptuik-ringswing-out/bg/low'
-for k, D in ((2, 3.02), (2, 3.045), (2, 3.0975), (3, 3.01), (3, 3.02), (3, 3.05)):
+for k, D in [(int(a), float(b)) for a, b in (v.split(':') for v in sys.argv[1:])]:
     sol = R.Solution(k, BG)
     mu, G = sol.at(D)
     st = R.center(R.Ham(mu, G, 'mean'))

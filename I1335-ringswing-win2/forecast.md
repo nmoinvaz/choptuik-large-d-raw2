@@ -140,3 +140,14 @@ Number of pairs, counting the last one (ends 3.927, already found): 3.8: 1. 3.6:
 The pair ends at D 3.6496 on the full equations (rotation number 1.0000): r16/s4_m1.log. Predicted 3.64 (miss -0.010); the other guess 3.58 (-0.070);
 the leading drive alone 3.597. Both its rings were followed down to D 3.6 (traces -5.68 and +21.65): r16/s4_m1_rings.log. So two pairs at D 3.6, as
 forecast. m = 2 and m = 3 need states below 3.6.
+
+## Solution 1: a second pair of light rings near D = 3 (written 2026-12-31 09:31 UTC, before any search on solution 1 below D 3.0475)
+
+Input: the averaged ring of 16 stored states from D 3.0000057 to 3.0475 (r16/s1_counts.log): n (mean of the Hamiltonian) is 3.72 at 3.0000057, 2.02 at
+3.00085, 1.69 at 3.005, 1.56 at 3.01, 1.41 at 3.022, 1.24 at 3.0475. It is above 1 at every one. The rule used is not "n above 1": on solutions 2 and
+3 full pulsing lowers the ring's rotation number well below n, and the extra pair exists only while the full number stays above the whole number.
+
+* Solution 1 has a second pair, its unstable ray with rotation number exactly 1, from an upper end between D 3.015 and 3.030 (central value 3.022,
+  where n - 1 = delta) downward. It is there at D 3.01 and 3.005.
+* It is not there at D 3.035 and above (at 3.0475 only two rings are on record).
+* Below D 3.001 the formula also allows a pair with the whole number 2 (n - 2 above delta_2 is not computed here): low confidence, no forecast.
