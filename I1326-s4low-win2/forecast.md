@@ -175,3 +175,8 @@ Forecast: each solve in 50 to 90 min, both at 19.906983 +- 2e-6 and within 1e-8 
 The independent check in 80 to 130 min, exit 0, segments and constraints within 5e-9.
 
 Scored 16:24: D 3.2 on 192 SOLVED in 2124 s on 3 threads (50-90 min: no, 35 min), 19.9069829771016 (19.906983 +- 2e-6: yes), constraint 2.9e-7 (3e-7 to 8e-7: no, just under).
+
+## 2026-12-31 16:24 UTC: beyond the task's D 3.2, for the largest period: D 3.175 predicted on 160 (half step), first stage 1e-10, 3 threads
+Forecast: SOLVED in 35 to 70 min, Delta 20.09 +- 0.01, constraint 3e-6 to 8e-6 (a base for D 3.15, not a point).
+
+Scored 16:44: D 3.2 other nodes on 192 SOLVED in 3362 s (50-90 min: yes), 1.5e-11 from the main 192 solve (within 1e-8: yes), constraint 6.6e-7 (3e-7 to 8e-7: yes).
