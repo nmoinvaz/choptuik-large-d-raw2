@@ -180,3 +180,8 @@ Scored 16:24: D 3.2 on 192 SOLVED in 2124 s on 3 threads (50-90 min: no, 35 min)
 Forecast: SOLVED in 35 to 70 min, Delta 20.09 +- 0.01, constraint 3e-6 to 8e-6 (a base for D 3.15, not a point).
 
 Scored 16:44: D 3.2 other nodes on 192 SOLVED in 3362 s (50-90 min: yes), 1.5e-11 from the main 192 solve (within 1e-8: yes), constraint 6.6e-7 (3e-7 to 8e-7: yes).
+
+Scored 16:49: D 3.175 on 160 SOLVED in 1482 s on 3 threads (35-70 min: no, 25 min), 20.0898546180844 (20.09 +- 0.01: yes), constraint 1.0e-5 (3e-6 to 8e-6: no, higher).
+
+## 2026-12-31 16:49 UTC: D 3.15 predicted on 160, first stage 1e-10, 3 threads
+Forecast: SOLVED in 20 to 45 min, Delta 20.270 +- 0.005, constraint 2e-5 to 6e-5 (a base for 224, not a point).

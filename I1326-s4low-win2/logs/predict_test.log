@@ -1,0 +1,24 @@
+== target 3.5
+1/D  order 6: max |dz| 2.33e-02  rms 3.17e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1
+1/D  order 7: max |dz| 2.01e-02  rms 2.48e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2
+1/D  order 8: max |dz| 1.85e-02  rms 2.23e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2, 4.3
+1/D  order 9: max |dz| 1.94e-02  rms 2.28e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2, 4.3, 4.4
+1/D  order 10: max |dz| 1.98e-02  rms 2.61e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2, 4.3, 4.4, 4.5
+eps  order 6: max |dz| 2.93e-02  rms 4.05e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1
+eps  order 7: max |dz| 2.51e-02  rms 3.41e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2
+eps  order 8: max |dz| 2.62e-02  rms 3.21e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2, 4.3
+eps  order 9: max |dz| 2.83e-02  rms 3.33e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2, 4.3, 4.4
+eps  order 10: max |dz| 3.05e-02  rms 3.87e-03  through 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2, 4.3, 4.4, 4.5
+exit 0
+== target 3.3
+1/D  order 6: max |dz| 7.40e-03  rms 9.73e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7
+1/D  order 7: max |dz| 4.14e-03  rms 5.63e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7, 3.8
+1/D  order 8: max |dz| 2.48e-03  rms 3.71e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7, 3.8, 3.9
+1/D  order 9: max |dz| 2.44e-03  rms 2.83e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7, 3.8, 3.9, 4
+1/D  order 10: max |dz| 2.27e-03  rms 2.48e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7, 3.8, 3.9, 4, 4.1
+eps  order 6: max |dz| 5.61e-03  rms 6.51e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7
+eps  order 7: max |dz| 4.62e-03  rms 5.33e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7, 3.8
+eps  order 8: max |dz| 4.91e-03  rms 4.95e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7, 3.8, 3.9
+eps  order 9: max |dz| 4.74e-03  rms 5.06e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7, 3.8, 3.9, 4
+eps  order 10: max |dz| 5.79e-03  rms 5.56e-04  through 3.35, 3.4, 3.45, 3.5, 3.6, 3.7, 3.8, 3.9, 4, 4.1
+exit 0
