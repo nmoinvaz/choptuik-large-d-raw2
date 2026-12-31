@@ -114,7 +114,7 @@ Solutions 2 and 3 (ends known: 3.0482, and 3.0188 with 3.0060 below):
   3 for solution 3. If it is another number, or not whole, the rule that these are the next resonances is wrong.
 * n of the averaged ring (mean of the Hamiltonian) at the known end is above 2 (solution 2) and 3 (solution 3), by delta of order 0.3 or less,
   delta from harmonic 2 and 3.
-* The predicted end n - m = delta falls within 0.03 of the true one for both. For solution 3, t5's offset of 0.015 is reduced but perhaps not removed.
+* The predicted end n - m = delta falls within 0.03 of the true one for both. For solution 3, the offset of 0.015 that the extrapolation showed is reduced but perhaps not removed.
 * Solution 3 at D 3.0060: n - 3 does not fall below 0 there; the lower end comes from delta growing toward D = 3 faster than n. Low confidence.
 
 Scores of the two run forecasts: normal ended 08:35 (forecast 08:15), all checks passed (the failure it allowed for did not happen). resonant ended 09:13
