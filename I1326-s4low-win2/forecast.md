@@ -25,3 +25,10 @@ Scored 08:13: controls. Scale 1.05 not counted, exit 1. Scale 1.00000001 counted
 
 ## 2026-12-31 08:13 UTC: D 3.7 on 128 harmonics, predicted, 2 threads (beside D 3.8 on 4)
 Forecast: SOLVED in 20 to 35 minutes, Delta 16.59 +- 0.02 (shifted spacing), constraint 4e-7 to 2e-6, top quarter 1e-7 to 3e-7.
+
+Scored 08:38: D 3.8 on 160 SOLVED in 1100 s (forecast 15-25 min: yes), 16.0178256187315, 3.1e-11 from 128 (forecast within 1e-7: yes).
+Scored: D 3.7 on 128 SOLVED in 1527 s (20-35 min: yes), 16.567638548623 (16.59 +- 0.02: no, 2e-3 below), constraint 3.8e-7 (4e-7 to 2e-6: no, just below), top 1.4e-7 (1e-7 to 3e-7: yes).
+
+## 2026-12-31 08:38 UTC: D 3.7 on 160 (3 threads) and D 3.6 on 128 (2 threads)
+Forecast: D 3.7 on 160 in 18 to 30 min, within 5e-10 of the 128 value, constraint below 1e-8. D 3.6 on 128 in 20 to 40 min,
+Delta 17.18 +- 0.02, constraint 1e-6 to 3e-6, top quarter 2e-7 to 4e-7.
