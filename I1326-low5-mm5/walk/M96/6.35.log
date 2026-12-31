@@ -1,0 +1,27 @@
+./rtl10 newton r29/start_6.35.rts r29/6.35.rts --kc=192 --ks=320 --weak=224 --tau_c=1e-9 --pass=1e-6 --tol=1e-6 --full=1 --iter=20 --noise=1e-19,1e-22,1e-24 --curve=1e-14
+  start Delta 9.58022971469692089129983431
+  jacobian 0: 190 weak of sigma 3.1e-17 up, next 1.2e-2, exact factors; Delta 9.58022971469692089129983431; 313 s, the factors at 195 s
+    the lowest: 3.115e-17 1.825e-16 2.985e-16 3.816e-16 5.194e-16 9.788e-16 2.594e-15 9.321e-15 6.155e-14 8.795e-14 1.078e-13 1.290e-13 1.583e-13 2.293e-13 3.530e-13 2.023e-12
+    noise 1e-19: strong 9e-11 2e-11 1e-11; C 2.9e-11; weak step 1.0e-7, Delta 9.58022971469692231491307167 +1.4e-10 +- 2.4e-7; 314 s
+    noise 1e-22: strong 1e-11 8e-12; C 1.1e-11; weak step 5.4e-7, Delta 9.58022971483628409871721733 -1.7e-11 +- 4.1e-10; 314 s
+    noise 1e-24: strong 7e-12 5e-12; C 1.3e-10; weak step 1.6e-6, Delta 9.58022971481892321401563911 -5.7e-9 +- 2.1e-10; 315 s
+    noise 1e-24: strong 1e-11 9e-12; C 1.2e-9; weak step 3.4e-7, Delta 9.58022970913211167198937232 +7.8e-9 +- 2.1e-10; 316 s
+SOLVED (Delta's error by the rows 2.1e-10; the equations alone +9.0e-9 +- 2.4e-10, the constraint alone +5.6e-9 +- 1.1e-6) D 6.35 Delta 9.58022971688612739913893324 M 96; constraint 6.3e-10, top quarter of harmonics 8.6e-9, series ends: centre 1.0e-59, light cone 2.2e-102; constraint at x 0.28
+      317.47 real       617.65 user         0.84 sys
+          2184544256  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              136862  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+               48700  involuntary context switches
+       8318147732456  instructions retired
+       2349709125315  cycles elapsed
+          2149042336  peak memory footprint

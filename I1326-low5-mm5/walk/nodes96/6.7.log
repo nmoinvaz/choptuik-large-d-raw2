@@ -1,0 +1,31 @@
+./rtl10 newton walk/nodes96/start_6.7.rts walk/nodes96/6.7.rts --kc=240 --ks=280 --weak=224 --iter=16 --noise=1e-19,1e-22,1e-24 --tau_c=1e-8 --pass=1e-6 --tol=1e-6 --full=1 --curve=1e-14
+  start Delta 8.82999573055160403249753429
+  jacobian 0: 191 weak of sigma 1.8e-21 up, next 1.1e-2, exact factors; Delta 8.82999573055160403249753429; 430 s, the factors at 254 s
+    the lowest: 1.808e-21 1.545e-19 2.985e-19 5.828e-19 1.003e-18 1.951e-18 5.415e-18 2.621e-17 1.386e-16 1.830e-16 2.195e-16 2.529e-16 3.285e-16 4.477e-16 8.021e-16 2.191e-13
+    noise 1e-19: strong 2e-13 1e-22 8e-30; C 4.0e-10; weak step 2.8e-7, Delta 8.82999573055160054321916441 -9.2e-11 +- 1.1e-6; 431 s
+    noise 1e-22: strong 5e-15 5e-19 6e-23 6e-27 5e-30; C 6.0e-11; weak step 2.8e-7, Delta 8.82999573045918494219899630 +1.8e-10 +- 1.3e-7; 433 s
+    noise 1e-24: strong 3e-15 5e-19 7e-23 1e-26 5e-30; C 1.3e-10; weak step 3.8e-6, Delta 8.82999573063672097654824766 +2.4e-10 +- 3.2e-9; 435 s
+    noise 1e-24: strong 2e-13 2e-19 3e-23 6e-27 4e-30; C 1.0e-9; weak step 2.1e-6, Delta 8.82999573087893425808398475 -4.2e-11 +- 3.2e-9; 437 s
+  jacobian 1: 191 weak of sigma 1.1e-22 up, next 1.1e-2, exact factors; Delta 8.82999573087893425808398475; 771 s, the factors at 657 s
+    the lowest: 1.062e-22 1.255e-20 3.474e-20 5.855e-20 8.358e-20 1.206e-19 2.139e-19 5.445e-19 2.547e-18 4.171e-18 5.803e-18 8.253e-18 1.318e-17 2.210e-17 8.019e-17 1.626e-13
+    noise 1e-24: strong 1e-15 5e-24 8e-30; C 1.0e-9; weak step 3.9e-6, Delta 8.82999573087893425839582014 +2.9e-9 +- 1.0e-6; 772 s
+    noise 1e-24: strong 1e-13 1e-20 6e-26 4e-30; C 1.7e-10; weak step 4.6e-7, Delta 8.82999573375199681200204122 +2.0e-8 +- 1.0e-6; 774 s
+SOLVED (Delta's error by the rows 1.0e-6; the equations alone -1.7e-9 +- 1.3e-6, the constraint alone -3.3e-9 +- 1.1e-6) D 6.7 Delta 8.82999575363304180806935111 M 96; constraint 2.6e-10, top quarter of harmonics 3.0e-9, series ends: centre 3.5e-58, light cone 6.8e-97; constraint at x 0.24
+      776.43 real      1450.79 user         2.19 sys
+          2795290624  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              261933  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              269183  involuntary context switches
+      16343393005307  instructions retired
+       5036662858115  cycles elapsed
+          2601191944  peak memory footprint

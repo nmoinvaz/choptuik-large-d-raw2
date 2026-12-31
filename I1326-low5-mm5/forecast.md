@@ -106,3 +106,11 @@ Forecast: the first weak step is under 0.01 and it solves with rows under 3e-7 i
 Score: with --curve=1e-8 to the end, the weak steps at 1e-19 did not reach the goal of 1e-9 (failed, stopped).
 Phase 1 ends at noise 1e-19 with tolerance 1e-6 (--curve=1e-8), phase 2 goes on to 1e-22 and 1e-24 (--curve=1e-14).
 Forecast: each point passes with rows under 3e-7, under 35 minutes a point.
+
+## D 6 from 6.125, 6.25, 6.35, 6.5, 6.6, 6.7; second settings of D 6.35, 6.7, 6.125 (2026-12-31 01:13 UTC)
+Score of the two-phase runs: D 6.35, 6.125, 6.7 all passed, rows 2e-8 or less, in under 35 minutes each: held.
+Forecast: D 6 passes, under 45 minutes on 3 threads; its echo is 10.4663 to within 2e-4. Each second setting is within
+1e-7 of its first, under 15 minutes each on 2 threads.
+
+## D 6.9 again from 6.5 to 7.5 (2026-12-31 01:52 UTC)
+Forecast: passes with rows under 3e-7 and top under 1e-8, its echo within 1e-7 of 8.453778214, under 35 minutes.

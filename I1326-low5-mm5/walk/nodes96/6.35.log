@@ -1,0 +1,26 @@
+./rtl10 newton walk/nodes96/start_6.35.rts walk/nodes96/6.35.rts --kc=240 --ks=280 --weak=224 --iter=16 --noise=1e-19,1e-22,1e-24 --tau_c=1e-8 --pass=1e-6 --tol=1e-6 --full=1 --curve=1e-14
+  start Delta 9.58022971688612739913893324
+  jacobian 0: 190 weak of sigma 6.5e-18 up, next 4.0e-3, exact factors; Delta 9.58022971688612739913893324; 437 s, the factors at 255 s
+    the lowest: 6.492e-18 2.246e-17 3.340e-17 4.455e-17 5.805e-17 1.060e-16 2.978e-16 9.878e-16 6.506e-15 9.081e-15 1.097e-14 1.362e-14 1.701e-14 2.414e-14 3.790e-14 2.446e-13
+    noise 1e-19: strong 1e-11 1e-13 1e-14 9e-16 7e-17 6e-18 4e-19 3e-20 3e-21 2e-22 2e-23 1e-24; C 5.7e-10; weak step 1.6e-7, Delta 9.58022971688612806414587778 -6.7e-10 +- 9.0e-7; 442 s
+    noise 1e-22: strong 5e-12 3e-12; C 7.9e-11; weak step 2.3e-7, Delta 9.58022971621895107878494012 +1.5e-11 +- 3.8e-9; 443 s
+    noise 1e-24: strong 9e-13 5e-13; C 1.6e-10; weak step 2.4e-7, Delta 9.58022971623414667872333732 +8.4e-10 +- 5.8e-10; 443 s
+SOLVED (Delta's error by the rows 5.8e-10; the equations alone +8.8e-10 +- 6.0e-10, the constraint alone -2.1e-10 +- 1.1e-6) D 6.35 Delta 9.58022971707632176722097573 M 96; constraint 5.2e-10, top quarter of harmonics 7.0e-9, series ends: centre 3.6e-57, light cone 6.7e-97; constraint at x 0.24
+      445.98 real       820.32 user         1.43 sys
+          2635808768  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              161303  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              203984  involuntary context switches
+       8740398085279  instructions retired
+       2780022037662  cycles elapsed
+          2578319856  peak memory footprint
