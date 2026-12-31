@@ -65,3 +65,8 @@ rectangle 0.02..0.25 cannot go into rt_boxes.csv; boxcheck.py applies the table'
 14 boxes already in the table and fails there with a zero left out or counted twice (k/boxcheck_*.log, exit 0, 1, 1).
 Forecast: rectangle 0.02..0.25 gives winding 0 (mu, 0.104, 0.087 less 3 poles), rectangle 0.25..0.49 winding -2.
 M 96 for the gauge rate is queued: within 1e-7 of mu.
+
+## 2026-12-31 12:58 UTC: the M 96 runs below rate 0.45 so far
+0.104 converged at 0.088941+0.348868i after three rounds, 0.023 from M 64: outside the 0.005 forecast.
+0.087 jumped to -0.026+0.429 in round 2 (residual 2e-5). Its third round is stopped and started again from a random
+vector at the first round's rate, 0.0458+0.4355 (v7). 35 to 100 min.
