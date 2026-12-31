@@ -100,3 +100,13 @@ Scored 11:33: D 3.35 on 160 SOLVED in 2184 s on 2 threads (25-45 min: yes), 18.8
 
 ## 2026-12-31 11:33 UTC: D 3.3 on 160, order 8 in 1/D, 2 threads
 Forecast: 30 to 45 min, Delta 19.19 +- 0.03, constraint 5e-7 to 3e-6.
+
+Scored 11:50: the start-dependence control (rerun) SOLVED in 3226 s on 2 threads (35-55 min: yes, at the edge), 17.1546029189597, 3e-12 from the chain's 17.1546029189566 (within 1e-9: yes).
+
+## 2026-12-31 11:50 UTC: D 3.4 on other nodes, 160, 2 threads
+Forecast: 30 to 40 min, within 1e-8 of 18.4552687504, constraint about 2e-7.
+
+Scored 11:53: D 3.4 on 192 SOLVED in 3383 s on 2 threads (40-70 min: yes), 18.4552687503602, 8.5e-11 from 160 (within 1e-8: yes), constraint 5.2e-9 (below 1e-8: yes).
+
+## 2026-12-31 11:53 UTC: D 3.35 on other nodes, 160, 2 threads
+Forecast: 30 to 45 min, within 1e-8 of 18.8074426811, constraint about 4e-7.
