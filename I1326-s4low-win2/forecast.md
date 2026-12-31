@@ -146,3 +146,5 @@ Scored 14:08: D 3.3 other nodes on 192 SOLVED in 3208 s on 2 threads (45-70 min:
 
 ## 2026-12-31 14:08 UTC: D 3.25 on other nodes, 192, from its 160 state, 2 threads
 Forecast: 45 to 70 min, within 1e-9 of the 192 solve's value, constraint 2e-7 to 5e-7.
+
+Scored 14:27: D 3.25 on 192 SOLVED in 3215 s on 2 threads (45-70 min: yes), 19.5370563059145, 7.2e-9 from 160 (within 1e-7: yes), constraint 7.3e-8 (1e-7 to 3e-7: no, lower).

@@ -6,3 +6,8 @@ C:\Users\nathan\Source\out-s4low\bin\rtshoot.exe newton C:/Users/nathan/Source/o
     the lowest: 5.843e-12 2.496e-10 9.814e-10 2.276e-9 5.670e-9 1.305e-8 2.241e-8 3.082e-8 4.325e-8 6.473e-8 1.113e-7 1.866e-7 2.991e-7 4.529e-7 6.181e-7 1.135e-6
     noise 1e-12: strong 3e-7 8e-15 1e-21 4e-29; C 5.5e-7; weak step 1.2e-5, Delta 19.53705631311356847232460962 -6.8e-9 +- 7.8e-9; 732 s
     noise 1e-16: strong 2e-13 2e-20 6e-27 8e-29; C 1.7e-9; weak step 1.0e-5, Delta 19.53705630629453703397270327 -3.8e-10 +- 7.1e-11; 738 s
+  jacobian 2: 382 weak of sigma 5.9e-12 up, next 3.5e-3, exact factors; Delta 19.53705630591589144083478199; 3198 s, the factors at 2573 s
+    the lowest: 5.880e-12 2.496e-10 9.814e-10 2.276e-9 5.670e-9 1.305e-8 2.241e-8 3.082e-8 4.325e-8 6.473e-8 1.113e-7 1.866e-7 2.991e-7 4.529e-7 6.181e-7 1.135e-6
+    noise 1e-19: strong 2e-13 5e-28; C 4.5e-8; weak step 7.7e-7, Delta 19.53705630591589004247895109 -4.9e-12 +- 6.9e-11; 3201 s
+    noise 1e-19: strong 2e-16 1e-23 8e-29; C 7.3e-8; weak step 1.1e-9, Delta 19.53705630591097246597901017 +3.5e-12 +- 6.9e-11; 3206 s
+SOLVED (Delta's error by the rows 6.9e-11; the equations alone +3.5e-12 +- 7.0e-11, the constraint alone +6.1e-9 +- 2.0e-7) D 3.25 Delta 19.53705630591452151561113262 M 192; constraint 7.3e-8, top quarter of harmonics 1.1e-8, series ends: centre 3.7e-97, light cone 5.0e-65; constraint at x 0.04

@@ -1,0 +1,8 @@
+C:\Users\nathan\Source\out-s4low\bin\rtshoot.exe newton C:/Users/nathan/Source/out-s4low/walk/nodes192/start_3.25.rts C:/Users/nathan/Source/out-s4low/walk/nodes192/3.25.rts.new --kc=480 --ks=280 --weak=416 --fast=1 --iter=16 --noise=1e-12,1e-16,1e-19 --tau_c=1e-8 --pass=1e-4 --tol=1e-8 --full=1
+  start Delta 19.53705631311897413273892187
+  jacobian 0: strong 2e-6 2e-12 2e-19 1e-24 6e-29; Delta 19.53705630988550250406161762; 302 s, the factors at 204 s
+  jacobian 1: factors 204.5 s, subspaces 59.0 s, the small matrix 256.5 s
+  jacobian 1: 382 weak of sigma 3.8e-12 up, next 3.4e-3, f64 factors; Delta 19.53705630988550250406161762; 825 s, the factors at 507 s
+    the lowest: 3.757e-12 1.741e-10 6.508e-10 1.742e-9 4.437e-9 9.679e-9 1.540e-8 2.146e-8 2.944e-8 4.155e-8 7.818e-8 1.376e-7 2.238e-7 3.354e-7 4.549e-7 8.270e-7
+    noise 1e-12: strong 2e-7 2e-14 3e-22 6e-29; C 8.2e-7; weak step 6.5e-6, Delta 19.53705631310933859190815194 -6.6e-9 +- 9.7e-9; 833 s
+    noise 1e-16: strong 4e-14 7e-21 1e-27 9e-29; C 2.2e-9; weak step 5.5e-6, Delta 19.53705630648642848649320803 -5.7e-10 +- 8.6e-11; 841 s
