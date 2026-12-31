@@ -1,0 +1,22 @@
+# Forecasts, each written before its run
+
+## 2026-12-31 07:30 UTC: period and time for D 3.8 to 3.2 (before any solve)
+
+Periods: hp/data/spacing_s4_forecast.csv. "even" = 2 Delta_3 - Delta_2; "shifted" adds solution 4's miss of it, carried on from D 4 and 3.9.
+Times are for one point with its second values on 6 threads, scaled as M^3 from the earlier walk's 500 s a solve on 128, times 1.5 for this machine.
+
+| D | even | shifted | harmonics (main, second, other nodes) | hours |
+|---|---|---|---|---|
+| 3.8 | 15.992 | 16.028 | 160, 128 stored, 128 stored | 0.5 |
+| 3.7 | 16.573 | 16.598 | 160, 128, 160 | 1.2 |
+| 3.6 | 17.200 | 17.213 | 160, 128, 160 | 1.2 |
+| 3.5 | 17.871 | 17.873 | 192, 160, 160 | 2.0 |
+| 3.4 | 18.587 | 18.578 | 192, 160, 192 | 2.2 |
+| 3.3 | 19.343 | 19.323 | 224, 192, 192 | 3.0 |
+| 3.2 | 20.123 | 20.092 | 224, 192, 224 | 3.5 |
+
+Result forecast: D 3.8 counts (160 against 128 within 1e-7). The walk reaches D 3.5 inside the 20 hours; D 3.2 is about an even chance.
+
+## 2026-12-31 08:03 UTC: D 3.8 on 160 harmonics from the stored 128 state, 4 threads
+Forecast: SOLVED in 15 to 25 minutes, peak below 8 GB, Delta within 1e-7 of 16.017825619.
+Scored before: D 4 control 15.0115190524 (6e-10 from the known value), 736 s on 4 threads.
