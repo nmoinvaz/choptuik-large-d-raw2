@@ -2,3 +2,8 @@
 begin 2026-12-31 16:22:03
   start Delta 10.81806022218161813197673459
   jacobian 0: strong 2e-5 2e-6 7e-6; Delta 10.81806134778481078451029955; 32 s, the factors at 20 s
+  jacobian 1: factors 21.9 s, subspaces 7.6 s, the small matrix 46.4 s
+  jacobian 1: 252 weak of sigma 2.5e-12 up, next 7.7e-3, f64 factors; Delta 10.81806134778481078451029955; 109 s, the factors at 54 s
+    the lowest: 2.526e-12 1.269e-11 3.116e-11 4.707e-11 7.584e-11 1.579e-10 3.879e-10 1.665e-9 1.414e-8 2.361e-8 2.923e-8 3.375e-8 4.211e-8 6.153e-8 8.737e-8 2.017e-7
+    noise 1e-12: strong 5e-6 1e-7 8e-8; C 2.8e-6; weak step 3.9e-4, Delta 10.81806267856198322977504769 -2.7e-5 +- 7.6e-7; 110 s
+    noise 1e-12: strong 8e-8 5e-8; C 3.9e-8; weak step 1.7e-4, Delta 10.81803557829174375343476762 -1.7e-5 +- 7.6e-7; 111 s
