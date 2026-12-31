@@ -73,3 +73,8 @@ vector at the first round's rate, 0.0458+0.4355 (v7). 35 to 100 min.
 
 ## 2026-12-31 13:26 UTC: score of the gauge forecast
 M 96 gauge rate 0.2096417618829, 1.0e-10 from mu (forecast within 1e-7: right).
+
+## 2026-12-31 14:21 UTC: one more start for 0.087 on M 96
+v7 settled after three rounds on -0.083256+0.419480i (last step 1.5e-8), a decaying rate: Newton left the zero it was
+meant to follow. v8 starts at 0.072+0.457, the M 64 rate shifted as the 0.104 zero moved (-0.015+0.016i). Stopped at
+15:40 if not settled. Forecast: it drifts again, as likely as not.
