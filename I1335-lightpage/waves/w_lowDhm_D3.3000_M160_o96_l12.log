@@ -1,0 +1,18 @@
+[     0 s] D 3.300 l 12: N 312 h 0.0200 x_min 0.0020 steps/half echo 827 (implicit) T 1.6336 nk 193
+[     2 s]   iter 1: +2.53788+0.000i  +2.34758+0.000i  +2.17024+1.430i  +2.17024-1.430i
+[     3 s]   iter 2: +0.49700+1.923i  +0.25925+0.863i  +0.25925-0.863i  +0.14710+0.000i
+[     3 s]   iter 3: +1.20091+1.923i  +0.64462+1.923i  +0.49866+1.715i  +0.49866-1.715i
+[     4 s]   iter 4: +0.61358+1.708i  +0.61358-1.708i  +0.54486+0.132i  +0.54486-0.132i
+[     5 s]   iter 5: +0.60755+1.696i  +0.60755-1.696i  +0.54078+1.794i  +0.54078-1.794i
+[     5 s]   iter 6: +0.60563+1.697i  +0.60563-1.697i  +0.54271+1.792i  +0.54271-1.792i
+[     6 s]   iter 7: +0.60553+1.697i  +0.60553-1.697i  +0.54281+1.792i  +0.54281-1.792i
+[     6 s]   iter 8: +0.60553+1.697i  +0.60553-1.697i  +0.54282+1.792i  +0.54282-1.792i
+D 3.300000 l 12: rate +0.605534 +1.697206i, half period 1.633606, factor 2.6891, the state comes back within 9.6e-06
+  xi 0.25: mean size 0.9956, turns per half period +1.2034
+  xi 0.30: mean size 0.6712, turns per half period +1.2034
+  xi 0.35: mean size 0.4202, turns per half period +1.2868
+  xi 0.40: mean size 0.2956, turns per half period +1.2868
+  xi 0.45: mean size 0.1599, turns per half period +1.3701
+  xi 0.60: mean size 0.0633, turns per half period +1.3701
+  xi 0.90: mean size 0.0220, turns per half period +1.3701
+  largest at xi 0.255; half of it from 0.190 to 0.315
