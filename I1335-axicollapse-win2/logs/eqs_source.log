@@ -1,0 +1,22 @@
+1. n = 2 against the source terms printed in arXiv:2404.15105
+ok   gam: (ln G)_x = S_G 
+ok   b: (R^4 e^{2Sf} b_x / G)_x = S_b 
+ok   R: (R Xi R)_x = S_R 
+FAIL f: (R Xi f)_x = S_f - (Xi R) f_x (21 terms left)
+ok   psi: (R Xi psi)_x = S_psi - (Xi R) psi_x 
+2. l = 0 for every n against the round program (w = B, delta = -gam, phi = sqrt(8 pi / (2 n)) psi)
+ok   delta_r = -2 r phi_r^2 
+ok   g_r = (n-1)(1-g)/r - 2 r g phi_r^2 
+ok   2 Xphi_r + n Xphi / r = n w phi_r / r 
+3. the warped product against the Ricci tensor with explicit sphere angles
+ok   n = 3: R_rr (difference 0.0e+00)
+ok   n = 3: R_ry (difference 5.2e-172)
+ok   n = 3: R_yy (difference 8.1e-174)
+ok   n = 3: R_fib (difference 1.3e-172)
+4. regular form of the sources
+ok   gam: no u or second radial derivative 
+ok   b: no u or second radial derivative 
+ok   B: no u or second radial derivative 
+ok   f: no u or second radial derivative 
+ok   psi: no u or second radial derivative 
+FAIL: f: (R Xi f)_x = S_f - (Xi R) f_x

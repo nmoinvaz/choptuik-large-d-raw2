@@ -1,0 +1,32 @@
+ok   D 4 manufactured psi: errors 1.1e-06 7.5e-08 5.1e-09, order 3.86
+ok   D 4 manufactured f: errors 1.2e-06 7.8e-08 4.9e-09, order 4.00
+ok   D 4 manufactured gam: errors 1.2e-07 6.1e-09 4.2e-10, order 3.85
+ok   D 4 manufactured b: errors 1.2e-05 1.4e-07 3.1e-08
+ok   D 4 manufactured B: errors 2.7e-05 9.8e-08 6.1e-08
+ok   D 4 spectral convergence in l: each degree divides the error by 11 9 9 12
+ok   D 4 flat wave l=0: relative error 1.9e-04 1.0e-05, order 4.25, other degrees 3.0e-15
+ok   D 4 flat wave l=2: relative error 2.1e-04 1.0e-05, order 4.37, other degrees 1.1e-15
+ok   D 4 flat wave l=4: relative error 1.1e-04 6.6e-06, order 4.12, other degrees 6.0e-15
+ok   D 4 f wave l=2 to u = 6: nr 100 and 200 differ by 2.0e-03
+ok   D 4 f wave l=4 to u = 6: nr 100 and 200 differ by 1.2e-03
+ok   D 4 psi wave l=2 to u = 6: nr 100 and 200 differ by 1.5e-03
+ok   D 4 psi wave l=4 to u = 6: nr 100 and 200 differ by 6.9e-04
+ok   D 4 f wave l=8 to u = 6: nr 100 and 200 differ by 5.2e-04
+ok   D 4 psi wave l=8 to u = 6: nr 100 and 200 differ by 6.7e-04
+ok   D 3.8 manufactured psi: errors 1.1e-06 7.3e-08 5.1e-09, order 3.83
+ok   D 3.8 manufactured f: errors 1.1e-06 7.3e-08 4.6e-09, order 3.99
+ok   D 3.8 manufactured gam: errors 1.1e-07 6.5e-09 4.3e-10, order 3.91
+ok   D 3.8 manufactured b: errors 8.5e-06 1.3e-07 3.3e-08
+ok   D 3.8 manufactured B: errors 1.8e-05 7.1e-08 6.2e-08
+ok   D 3.8 spectral convergence in l: each degree divides the error by 12 9 10 12
+ok   D 3.8 flat wave l=0: relative error 1.8e-04 9.3e-06, order 4.27, other degrees 5.5e-15
+ok   D 3.8 flat wave l=2: relative error 2.0e-04 9.8e-06, order 4.39, other degrees 1.2e-15
+ok   D 3.8 flat wave l=4: relative error 1.2e-04 6.7e-06, order 4.14, other degrees 6.1e-15
+ok   D 3.8 f wave l=2 to u = 6: nr 100 and 200 differ by 3.2e-03
+ok   D 3.8 f wave l=4 to u = 6: nr 100 and 200 differ by 9.7e-04
+ok   D 3.8 psi wave l=2 to u = 6: nr 100 and 200 differ by 2.0e-03
+ok   D 3.8 psi wave l=4 to u = 6: nr 100 and 200 differ by 6.3e-04
+ok   D 3.8 f wave l=8 to u = 6: nr 100 and 200 differ by 4.8e-04
+ok   D 3.8 psi wave l=8 to u = 6: nr 100 and 200 differ by 5.6e-04
+FAIL D 4 round data stay round: dispersed, largest coefficient of l >= 2: 6.0e-08
+FAIL: D 4 round data stay round

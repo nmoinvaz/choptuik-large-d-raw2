@@ -1,0 +1,32 @@
+FAIL D 4 manufactured psi: errors 7.9e-03 1.4e-02 1.2e-02, order 0.29
+FAIL D 4 manufactured f: errors 3.7e-03 1.8e-02 2.1e-02, order -0.27
+FAIL D 4 manufactured gam: errors 6.6e-04 2.4e-03 1.1e-03, order 1.14
+FAIL D 4 manufactured b: errors 1.3e-02 2.4e-01 2.8e-01
+FAIL D 4 manufactured B: errors 2.1e-02 1.1e-01 3.3e-01
+FAIL D 4 spectral convergence in l: each degree divides the error by 1 1 1 1
+ok   D 4 flat wave l=0: relative error 1.9e-04 1.0e-05, order 4.25, other degrees 3.0e-15
+ok   D 4 flat wave l=2: relative error 2.1e-04 1.0e-05, order 4.37, other degrees 1.1e-15
+ok   D 4 flat wave l=4: relative error 1.1e-04 6.6e-06, order 4.12, other degrees 6.0e-15
+ok   D 4 f wave l=2 to u = 6: nr 100 and 200 differ by 2.0e-03
+ok   D 4 f wave l=4 to u = 6: nr 100 and 200 differ by 1.2e-03
+ok   D 4 psi wave l=2 to u = 6: nr 100 and 200 differ by 1.5e-03
+ok   D 4 psi wave l=4 to u = 6: nr 100 and 200 differ by 6.9e-04
+ok   D 4 f wave l=8 to u = 6: nr 100 and 200 differ by 5.2e-04
+ok   D 4 psi wave l=8 to u = 6: nr 100 and 200 differ by 6.7e-04
+FAIL D 3.8 manufactured psi: errors 8.8e-03 2.8e-02 nan, order nan
+FAIL D 3.8 manufactured f: errors 6.2e-03 6.4e-02 nan, order nan
+FAIL D 3.8 manufactured gam: errors 7.2e-04 1.0e-02 nan, order nan
+FAIL D 3.8 manufactured b: errors 2.2e-02 9.0e-01 nan
+FAIL D 3.8 manufactured B: errors 3.0e-02 4.4e-01 nan
+FAIL D 3.8 spectral convergence in l: each degree divides the error by nan nan nan nan
+ok   D 3.8 flat wave l=0: relative error 1.8e-04 9.3e-06, order 4.27, other degrees 5.5e-15
+ok   D 3.8 flat wave l=2: relative error 2.0e-04 9.8e-06, order 4.39, other degrees 1.2e-15
+ok   D 3.8 flat wave l=4: relative error 1.2e-04 6.7e-06, order 4.14, other degrees 6.1e-15
+ok   D 3.8 f wave l=2 to u = 6: nr 100 and 200 differ by 3.2e-03
+ok   D 3.8 f wave l=4 to u = 6: nr 100 and 200 differ by 9.7e-04
+ok   D 3.8 psi wave l=2 to u = 6: nr 100 and 200 differ by 2.0e-03
+ok   D 3.8 psi wave l=4 to u = 6: nr 100 and 200 differ by 6.3e-04
+ok   D 3.8 f wave l=8 to u = 6: nr 100 and 200 differ by 4.8e-04
+ok   D 3.8 psi wave l=8 to u = 6: nr 100 and 200 differ by 5.6e-04
+ok   D 4 round data stay round: dispersed, largest coefficient of l >= 2: 3.5e-16
+FAIL: D 4 manufactured psi; D 4 manufactured f; D 4 manufactured gam; D 4 manufactured b; D 4 manufactured B; D 4 spectral convergence in l; D 3.8 manufactured psi; D 3.8 manufactured f; D 3.8 manufactured gam; D 3.8 manufactured b; D 3.8 manufactured B; D 3.8 spectral convergence in l
