@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""next.py D POOL OUT.rts [--top=6e-5]: the start at D from the states in POOL, by 1/D through the 4 to 8 nearest, the order
-with the smallest residual. Writes OUT.rts and prints each order's residual. Exit 3 if the best is above --top."""
+"""next.py D POOL OUT.rts [--top=6e-5] [--order=n]: the start at D from the states in POOL, by 1/D through the 4 to 8 nearest
+(or the n nearest), the order with the smallest residual. Writes OUT.rts and prints each order's residual. Exit 3 if the best is
+above --top."""
 import glob
 import os
 import re
@@ -23,7 +24,8 @@ D, pool, out = args
 Ds = lambda p: float(open(p).read(200).split("\n")[1].split()[1])
 states = sorted(glob.glob(pool + "/*.rts"), key=lambda p: abs(Ds(p) - float(D)))
 found = []
-for order in range(4, min(len(states), 8) + 1):
+only = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--order=")), 0)
+for order in [only] if only else range(4, min(len(states), 8) + 1):
     start = f"{out}.{order}"
     if run("predict", start, *states[:order], f"--to={D}", "--by=1/D")[0]:
         continue

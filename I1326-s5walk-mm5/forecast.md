@@ -70,3 +70,25 @@ now ends with exact factors at noise 1e-22, 1e-24, 1e-26 and tolerance 1e-9 (`po
   Score of 18:02: the strong steps yes, the stage 1e-26 no.
 - Forecast for `6_k10` (`--kick=1e-4`, 8 Jacobians): Delta comes back into 10.4659918..10.4659921 within 50 minutes.
 - `r3/5.875_a` (cut 2.8e-2, 4 sweeps) still stalls at its first Jacobian; a direction across the cut is not the whole cause.
+
+## 2026-12-31 18:57 UTC: the walk down for starts (down/, not counted points)
+
+- New order of work: fast starts from D 5.75 to 4.6, then proper solves where the lowest singular value is above 1e-16.
+- D 6 and 5.875 are used as they stand. The start moved by 1e-4 at D 6 (`r2/6_k10`) threw the weak step to 1.9e-2.
+- Forecast: D 5.75, 5.6, 5.45, 5.3, 5.15, 5, 4.85, 4.7, 4.6 each solve with steps below 1e-6 on 128 harmonics, about
+  15 min each on 12 threads, done by 21:30 UTC. Delta by rule 2 of the period forecast within 0.05.
+- Forecast: the lowest singular value passes 1e-16 between D 4.85 and 4.6 (solution 4 passed it near D 4.6).
+
+## 2026-12-31 18:58 UTC: down2/, D 5.875 solved again from the D 6 to 6.6 states, prior 1e-6
+
+- The first round stopped at D 5.75: the D 5.875 state of fast/ had drifted in the weak directions.
+- Forecast: D 5.875 solves below 1e-6 within 15 min, and the D 5.75 start through it then has max|F| below 6e-4.
+
+## 2026-12-31 19:30 UTC: score of 18:58
+
+- D 5.875 from the smooth start: stage 1e-19 passed at 12 min (weak step 6.8e-7), Delta 10.81802688, constraint 9.1e-10,
+  error by the rows 1.2e-8. The stage 1e-22 only chattered, so the run took 30 min, not 15. The D 5.75 start through it
+  has max|F| 1.1e-4: that part held.
+- This Delta is 3.4e-5 below the one of fast/ (10.81806081). The two starts differed by the same, so at D 5.875 the
+  period still follows its start.
+- From D 5.75 on the last stage ends at its first exact step (--tol=1e-4): it is there for the lowest singular value.
