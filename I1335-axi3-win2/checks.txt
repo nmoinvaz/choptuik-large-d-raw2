@@ -1,0 +1,24 @@
+exit 0 | python3 axi_lowD.py selftest | ok   planted two modes: kappa +0.4425 omega 1.1779, residual 1.0e-02
+exit 1 | python3 axi_lowD.py selftest --mutate=nan | ok   planted two modes: kappa +0.4425 omega 1.1779, residual 1.0e-02
+exit 1 | python3 axi_lowD.py selftest --mutate=order | ok   planted two modes: kappa +0.4425 omega 1.1779, residual 1.0e-02
+exit 1 | python3 axi_lowD.py selftest --mutate=sign | FAIL planted two modes: kappa +0.4447 omega 1.3179, residual 3.2e-01
+exit 0 | python3 axi_lowD.py echo data/axi_lowD_echo.csv 3.5=data/axi_round_D3.5_extrema.csv 3.4=data/axi_round_D3.4_extrema.csv --check | ok   stored table
+exit 1 | python3 axi_lowD.py echo data/axi_lowD_echo.csv 3.5=data/axi_round_D3.5_extrema.csv 3.4=data/axi_round_D3.4_extrema.csv --check --mutate=drop | FAIL stored table
+exit 0 | python3 axi_lowD.py echo data/axi_lowD_echo_per80.csv 3.5=data/axi_round_D3.5_per80_extrema.csv 3.4=data/axi_round_D3.4_per80_extrema.csv --check | ok   stored table
+exit 0 | python3 axi_lowD.py compare data/axi_lowD_D3.5_nl3_per60_profile.csv data/axi_lowD_D3.5_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.5_compare.csv --factor 10 --to 10.84 --check | ok   stored table
+exit 0 | python3 axi_lowD.py compare data/axi_lowD_D3.5_nl9_per60_profile.csv data/axi_lowD_D3.5_nl3_per60_profile.csv data/axi_lowD_D3.5_nl9_compare.csv --factor 1 --to 9.13 --align --check | ok   stored table
+exit 1 | python3 axi_lowD.py compare data/axi_lowD_D3.5_nl13_per80_profile.csv data/axi_lowD_D3.5_nl3_per60_profile.csv data/axi_lowD_D3.5_nl13_compare.csv --factor 1 --to 7.39 --align --check | ok   stored table
+exit 0 | python3 axi_lowD.py compare data/axi_lowD_D3.4_nl3_per60_bh99_profile.csv data/axi_lowD_D3.4_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.4_compare.csv --factor 10 --to 9.16 --align --check | ok   stored table
+exit 0 | python3 axi_lowD.py compare data/axi_lowD_D3.4_nl9_per60_profile.csv data/axi_lowD_D3.4_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.4_nl9_compare.csv --factor 10 --to 9.14 --align --check | ok   stored table
+exit 0 | python3 axi_lowD.py compare data/axi_lowD_D3.4_nl9_per60_profile.csv data/axi_lowD_D3.4_nl3_per60_bh99_profile.csv data/axi_lowD_D3.4_nl9_nl3.csv --factor 1 --to 9.14 --align --check | ok   stored table
+exit 1 | python3 axi_lowD.py compare data/axi_lowD_D3.4_nl9_per60_profile.csv data/axi_lowD_D3.4_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.4_nl9_compare.csv --factor 10 --to 9.14 --align --check --mutate=factor | FAIL stored table
+exit 0 | python3 axi_lowD.py shares C:/Users/nathan/Source/axi3-runs/growth2_D3.4_nl9_per60/snap.bin 5.460453294 data/axi_lowD_D3.4_shares_nl9.csv --taus 5,6,7,8,8.8 --check | ok   stored table
+exit 1 | python3 axi_lowD.py shares C:/Users/nathan/Source/axi3-runs/growth2_D3.4_nl9_per60/snap.bin 5.460453294 data/axi_lowD_D3.4_shares_nl9.csv --taus 5,6,7,8,8.8 --check --mutate=swap | FAIL stored table
+exit 0 | python3 axi_lowD.py shares C:/Users/nathan/Source/axi3-runs/growth_D3.5_nl9_per60/snap.bin 5.484211193 data/axi_lowD_D3.5_shares_nl9.csv --taus 5,6,7,8,9 --check | ok   stored table
+exit 0 | python3 axi_lowD.py picture C:/Users/nathan/Source/axi3-runs/growth_D3.4_nl3_per60_bh99/snap.bin 5.4604439553966095 data/axi_lowD_D3.4_picture.svg data/axi_lowD_D3.4_picture.csv --D 3.4 --taus 6,7,8,8.8,10 --check | ok   stored table
+exit 1 | python3 axi_lowD.py picture C:/Users/nathan/Source/axi3-runs/growth_D3.4_nl3_per60_bh99/snap.bin 5.4604439553966095 data/axi_lowD_D3.4_picture.svg data/axi_lowD_D3.4_picture.csv --D 3.4 --taus 6,7,8,8.8,10 --check --mutate=degree | FAIL stored table
+exit 0 | python3 axi_lowD.py picture C:/Users/nathan/Source/axi3-runs/growth2_D3.4_nl9_per60/snap.bin 5.460453294 C:/Users/nathan/Source/axi3-runs/growth2_D3.4_nl9_per60/nl9.svg data/axi_lowD_D3.4_picture_nl9.csv --D 3.4 --taus 6,7,8,8.8 --check | ok   stored table
+exit 0 | python3 axi_lowD.py known data/axi_eps0.01_D3.8_profile.csv  | ok   tau 1 to 9.75: kappa +0.1287 (linear 0.1289) omega 1.1144 (linear 1.1187), residual 0.020 ok   tau 2 to 9.75: kappa +0.1298 (linear 0.1289) omega 1.1123 (linear 1.1187), residual 0.009 
+exit 1 | python3 axi_lowD.py known data/axi_eps0.01_D3.8_profile.csv --mutate=rate | FAIL tau 1 to 9.75: kappa -0.0757 (linear 0.1289) omega 0.9548 (linear 1.1187), residual 0.433 FAIL tau 2 to 9.75: kappa +0.1812 (linear 0.1289) omega 1.2056 (linear 1.1187), residual 0.075 
+exit 1 | python3 axi_lowD.py growth ... D3.5_nl3_per60 --check | FAIL kappa within 0.02 of the linear value: 0 fits with residual <= 0.03 ok   stored table 
+exit 1 | python3 axi_lowD.py growth ... D3.5_nl3_per60 --check --mutate=rate | FAIL kappa within 0.02 of the linear value: 0 fits with residual <= 0.03 FAIL stored table 

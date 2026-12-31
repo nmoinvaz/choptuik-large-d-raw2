@@ -1,0 +1,14 @@
+9230 rows
+p = 0.3556989769148964, u* 5.484211193, 7 extrema, the last at tau 9.13
+  tau  1: largest |f2| 2.386e-03  times e^(-kappa tau) 1.533e-03
+  tau  2: largest |f2| 3.897e-03  times e^(-kappa tau) 1.608e-03
+  tau  3: largest |f2| 7.664e-03  times e^(-kappa tau) 2.031e-03
+  tau  4: largest |f2| 9.537e-03  times e^(-kappa tau) 1.623e-03
+  tau  5: largest |f2| 1.483e-02  times e^(-kappa tau) 1.621e-03
+  tau  6: largest |f2| 2.381e-02  times e^(-kappa tau) 1.671e-03
+  tau  7: largest |f2| 4.652e-02  times e^(-kappa tau) 2.098e-03
+  tau  8: largest |f2| 6.337e-02  times e^(-kappa tau) 1.835e-03
+  tau  9: largest |f2| 8.291e-02  times e^(-kappa tau) 1.542e-03
+  fit tau 1 to 9.13: kappa +0.4491 (linear 0.4427) omega 1.1799 (linear 1.1778) residual 0.064
+  fit tau 2 to 9.13: kappa +0.4196 (linear 0.4427) omega 1.1837 (linear 1.1778) residual 0.046
+FAIL kappa within 0.02 of the linear value: 0 fits with residual <= 0.03

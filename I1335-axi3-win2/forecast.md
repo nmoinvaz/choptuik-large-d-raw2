@@ -27,3 +27,24 @@ eps^2 = 0.01. The runs so far followed the critical solution to tau 10.25 to 10.
 - A run that ends on a NaN (undecided_nan or black_hole_nan), at the edge or at the step limit is no side of a bracket.
 - A statement about what the distortion does is made only if 60 nodes with l to 16 and 80 nodes with l to 24 both show
   it.
+
+## Score (after the runs)
+
+E measured at l to 4 on 60 nodes, over x <= 1 (the growth tables).
+
+| D | E at tau 4 | 6 | 8 | 10 |
+| --- | --- | --- | --- | --- |
+| 3.6 | 0.0057 | 0.0085 | 0.015 | 0.049 |
+| 3.5 | 0.0095 | 0.024 | 0.065 | 0.104 |
+| 3.4 | 0.023 | 0.061 | 0.123 | not reached |
+
+Every value is within a factor 1.5 of the forecast.
+
+- D = 3.6 stays below E = 0.05 (80 %): missed by 0.0005 in the last bin, tau 11; the whole run reaches 0.088.
+- D = 3.5 passes 0.1 (55 %) and does not reach 0.2 (85 %): both right.
+- D = 3.4 passes 0.2 (55 %): 0.25 at l to 4; at l to 16 the closest run reaches 0.14 over x <= 1. Not shown.
+- Linear within 1.2 while E < 0.1 (75 %): right. Slower past 0.1 (60 %): wrong. Within 3 % of linear to 0.15 and 0.16.
+- Past 0.2 only disperses (70 %): right at l to 4. Two centers (8 %): none. Settles (5 %): no.
+- l = 2 wins: right. In f, l = 4 reaches two thirds of l = 2 at D = 3.4.
+- Round period within 0.01 at 60 nodes (70 %): right, within 0.0007.
+
