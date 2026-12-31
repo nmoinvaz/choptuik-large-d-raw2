@@ -218,3 +218,8 @@ three).
 Scores: run d SOLVED at 07:22 with 10.465991947073 and an error by the rows of 1.8x10^-9 (held). The control unscaled with a
 ladder ending at 10^-19 exits 0 (held). D 6's second setting ended NOT SOLVED at 10^-24 (failed).
 Forecast: one stage at 10^-22 from the point's state, 3 threads, SOLVED by 07:50 within 5x10^-7 of the point (two in three).
+
+## D 6 second setting again, from its own converged state (written 2026-12-31 07:44 UTC)
+Score: the second setting from the point's state was SOLVED at 07:43, 2.2x10^-9 from the point (held), with an error by the
+rows of 8.9x10^-7.
+Forecast: 5 threads, SOLVED by 07:58 within 10^-8 of the point, error by the rows under 3x10^-7 (one in two).

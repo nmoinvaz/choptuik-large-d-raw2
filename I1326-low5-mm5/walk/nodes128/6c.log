@@ -1,0 +1,24 @@
+./rtl10 newton walk/nodes128/6.rts walk/nodes128/6c.rts --kc=240 --ks=280 --weak=288 --iter=8 --noise=1e-22 --tau_c=1e-8 --pass=5e-6 --tol=5e-6 --full=1 --curve=1e-14
+  start Delta 10.46599194483325862440999868
+  jacobian 0: 255 weak of sigma 9.7e-18 up, next 8.9e-3, exact factors; Delta 10.46599194483325862440999868; 371 s, the factors at 220 s
+    the lowest: 9.685e-18 3.365e-17 5.659e-17 7.743e-17 1.011e-16 1.647e-16 4.200e-16 1.848e-15 1.417e-14 2.100e-14 2.690e-14 3.290e-14 4.096e-14 5.703e-14 9.522e-14 2.636e-13
+    noise 1e-22: strong 1e-13 2e-21 2e-28; C 7.6e-10; weak step 2.6e-6, Delta 10.46599194483325906738768858 +1.2e-11 +- 2.8e-9; 372 s
+SOLVED (Delta's error by the rows 2.8e-9; the equations alone -5.4e-9 +- 3.1e-8, the constraint alone -2.9e-11 +- 9.4e-7) D 6 Delta 10.46599194484479999164704602 M 128; constraint 1.5e-9, top quarter of harmonics 1.3e-8, series ends: centre 1.3e-24, light cone 8.8e-61; constraint at x 0.92
+      375.46 real      1721.25 user         2.66 sys
+          4523196416  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              277850  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              231216  involuntary context switches
+      22109226619252  instructions retired
+       6484097137070  cycles elapsed
+          4217737320  peak memory footprint
