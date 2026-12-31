@@ -2,7 +2,8 @@ import sys, numpy as np
 sys.path.insert(0, 'D:/choptuik-ringswing/solver/newmath')
 import ring_resonance as R
 
-BG = 'D:/choptuik-ringswing-out/bg/low'
+import os
+BG = os.environ.get('BG', 'D:/choptuik-ringswing-out/bg/low')
 for k, D in [(int(a), float(b)) for a, b in (v.split(':') for v in sys.argv[1:])]:
     sol = R.Solution(k, BG)
     mu, G = sol.at(D)

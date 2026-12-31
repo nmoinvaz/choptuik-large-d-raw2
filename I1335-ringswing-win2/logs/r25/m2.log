@@ -1,0 +1,8 @@
+PASS solution 4 m 2: the end reaches full pulsing: s 1.0000, D 3.386926
+PASS solution 4 m 2: the rotation number at the end is 2: D 3.386926, rotation 2.00000
+  solution 4 m 2: the pair ends at D 3.386926
+PASS solution 4 m 2: two rings just below the end: 2 at D 3.38493
+FAIL solution 4 m 2: ring 1 followed down to D 3.4: D 3.38493, trace +0.6134, rotation 2.2004
+FAIL solution 4 m 2: ring 2 followed down to D 3.4: D 3.38493, trace +3.4656, rotation 2.0000
+15 rows in D:/choptuik-ringswing-out/r25/ring_resonance_further_m2.csv
+FAILED: solution 4 m 2: ring 1 followed down to D 3.4, solution 4 m 2: ring 2 followed down to D 3.4

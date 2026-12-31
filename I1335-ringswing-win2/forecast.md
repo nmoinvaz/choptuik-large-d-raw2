@@ -151,3 +151,16 @@ Input: the averaged ring of 16 stored states from D 3.0000057 to 3.0475 (r16/s1_
   where n - 1 = delta) downward. It is there at D 3.01 and 3.005.
 * It is not there at D 3.035 and above (at 3.0475 only two rings are on record).
 * Below D 3.001 the formula also allows a pair with the whole number 2 (n - 2 above delta_2 is not computed here): low confidence, no forecast.
+
+### Scores, the extra pairs near D = 3 (2026-12-31 10:43 UTC)
+
+| forecast | outcome |
+|---|---|
+| rotation numbers 2 (solution 2) and 3 (solution 3) where the rays meet | held: 2.00000 and 3.00000, both ends of solution 3 |
+| n - m at the known end is delta of order 0.3 or less | FAILED: 0.46 and 0.73 (delta 0.40 and 0.49) |
+| the predicted end n - m = delta within 0.03 of the true one | solution 2 held (+0.011); solution 3 FAILED, narrowly (+0.0301) |
+| solution 3 at 3.0060: n - 3 does not fall below 0 | held (n 4.07 there) |
+| solution 1 has a second pair, whole number 1, upper end 3.015 to 3.030 (central 3.022) | held, at the top of the range: 3.029643 |
+| it is there at D 3.01 and 3.005, not at 3.035 and above | held: found down to 3.00175; none at 3.0475; the end is below 3.035 |
+
+The extrapolation of solution 4 to D 3.5 (n 2.154 to 2.161, n - 2 - delta -0.435 to -0.428) against the state that came later: 2.1585 and -0.446.
