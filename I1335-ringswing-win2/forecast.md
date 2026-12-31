@@ -67,3 +67,41 @@ Prediction:
 
 What I expect of that number, apart from the rule: the same rule misses the last ends of solutions 1, 2, 3 by -0.0001, +0.003, +0.044, growing with the
 solution, so the true end of solution 4 is likely lower than 4.04, between 3.9 and 4.0.
+
+## Long runs still going (written 2026-12-31 07:57 UTC, while they run; no time forecast was written before the earlier ones)
+
+* normal (documented single command, started 07:57): done by 08:15, the same numbers as the split runs r11, exit 1 possible from the checks of the
+  highest weight at s 0.01 for one pair.
+* resonant (reproduction, started about 07:55): done by 08:45, table the same byte for byte.
+
+## Scores of the forecasts above (the runs are done)
+
+| forecast | outcome |
+|---|---|
+| square-root half of the step 2 bar fails, quarter power | held: powers 0.252 to 0.258 |
+| within 0.05 at the last stored D fails | held: 0.17 to 0.37 above |
+| the four numbers are exactly 0, 1, 1, 2, from above | held |
+| resonant drive wins at small s with power 2/3, last pairs move like s^2 | held: 0.660 to 0.662 and 2.000 to 2.001 |
+| leading drive within a factor 2, within 20 % at no more than two of three | held: +21 to +32 %, within 20 % at none |
+| averaging at second or fourth order does not bring the misses below 0.05 | held: smallest miss 0.34 |
+| proper average has larger misses, about 0.36, 0.55, 0.3 | held: 0.376, 0.558, 0.359 |
+| solution 4 has one pair at D 3.9 and none at 4.1 | held as far as tested |
+| solution 4 has a pair at D 4.0; last end 4.04 | FAILED: the pair ends at 3.927 |
+| true end of solution 4's last pair between 3.9 and 4.0 (the aside) | held |
+
+## Solution 4 below D 3.9: first prediction, by extrapolation (written 2026-12-31 08:12 UTC, before any search below D 3.8)
+
+At this time raw2 I1326-s4low-win2 holds no state below D 3.9 (only the D 4 control), so the averaged ring cannot be read there. n of solution 4 is
+extrapolated from its states at 3.8 and 3.9 (n = 1.255, 0.955) with the run of n for solutions 2 and 3 (ring_resonance_curve.csv): about 1.9 at D 3.6,
+2.6 at 3.4, 3.4 at 3.2. The end of pair m is where n = m + delta, with delta taken as about 0.7, 0.55, 0.36 for m = 1, 2, 3 (the leading formula at D 3.8
+gives 0.87 for m = 1 and has run 20 to 30 % high). Its other parts I have not extrapolated. I have not read that folder's own prediction.
+
+| pair | ends at D |
+|---|---|
+| whole number 1 | 3.65 |
+| whole number 2 | 3.42 |
+| whole number 3 | 3.21 |
+| last (found already, not a prediction) | 3.927 |
+
+So the number of pairs is 1 at D 3.8, 2 at 3.6 and 3.5, 3 at 3.4 and 3.3, 4 at 3.2 (that one by a margin of 0.01 only, so not to be relied on).
+Each D is good to perhaps 0.05: a judgment, not a computed bar.
