@@ -20,3 +20,8 @@ Result forecast: D 3.8 counts (160 against 128 within 1e-7). The walk reaches D 
 ## 2026-12-31 08:03 UTC: D 3.8 on 160 harmonics from the stored 128 state, 4 threads
 Forecast: SOLVED in 15 to 25 minutes, peak below 8 GB, Delta within 1e-7 of 16.017825619.
 Scored before: D 4 control 15.0115190524 (6e-10 from the known value), 736 s on 4 threads.
+
+Scored 08:13: controls. Scale 1.05 not counted, exit 1. Scale 1.00000001 counted, +5.1e-8, exit 0; with --mutate=ref exit 1. Large constraint refused, exit 1; with --mutate=nobar exit 0.
+
+## 2026-12-31 08:13 UTC: D 3.7 on 128 harmonics, predicted, 2 threads (beside D 3.8 on 4)
+Forecast: SOLVED in 20 to 35 minutes, Delta 16.59 +- 0.02 (shifted spacing), constraint 4e-7 to 2e-6, top quarter 1e-7 to 3e-7.
