@@ -33,3 +33,18 @@ check at 96 points), so each ellipse's points now come from its distance to the 
 
 431 values, 3.7 h: all pieces counted by 07:30 on 2026-12-31. Vectors, kinds, M 96 and the files: done by 10:00.
 Expected: no zero beyond the table's in P1 to P4 of the growing kind; 0 to 4 zeros that break the constraint in low and P1.
+
+## F3, written 2026-12-31 09:40 UTC: the two new zeros on M 96
+Start: the M 64 vectors lifted to the M 96 state, two Newton steps each, one process at a time (memory).
+Time: 45 min each, both by 11:30 UTC; peak memory 5.5 GB.
+Result: each rate stays within 0.001 of its M 64 value. 0.4506+0.1013i keeps a constraint over 0.5 (violates).
+0.7692+0.5i keeps a constraint over half its M 64 value of 0.33 (violates); the seven real ones have 1e-3 at M 64.
+Changed 09:41 UTC: the lift refused the M 96 state, whose nodes differ. Each run starts instead from a
+random vector at the M 64 rate, three Newton steps. A run that ends more than 0.01 from that rate found another zero.
+
+## F4, written 2026-12-31 10:18 UTC: the rates below 0.49
+The low ellipse does not close and cannot go into the table: shifted copies of complex zeros fall inside it, which the
+table's check does not count. Instead two rectangles, re 0.02 to 0.25 and 0.25 to 0.49, im -0.02 to 0.52.
+Time: 4 h each, side by side, done 14:30 UTC.
+Zeros expected: box 1 holds mu and three complex pairs' upper zeros (near 0.086+0.441i, 0.097+0.360i, 0.099+0.326i),
+box 2 holds 0.4506+0.1013i only. Each of the three breaks the constraint. Poles: box 1 has 3, box 2 has 3.
