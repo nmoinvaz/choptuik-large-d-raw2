@@ -1,0 +1,42 @@
+# Forecast, written 2026-12-31 18:59 UTC, before any solve
+
+"Moves" = the new period minus the stored one, at the same M with at least 90 points on the light cone's piece.
+p is from log_chain.py exponent on each row's state. Cone = points on the cone's piece of the stored row or of the
+state it comes from ("all" = a single piece over the whole radius).
+
+| solution | D | M | cone | p | moves > 1e-8 | > 1e-7 | > 1e-6 | why |
+|---|---|---|---|---|---|---|---|---|
+| 6 | 8.25 | 137 | 47 | 13.8 | yes | yes | no | stored step in points 4.6e-7 |
+| 6 | 8.5 | 129 | 48 | 14.0 | yes | no | no | step in points 6.1e-8 |
+| 6 | 8.8 | 113 | 44 | 14.2 | no | no | no | step in points 5.6e-10 |
+| 6 | 9.1 | 105 | 43 | 14.4 | yes | no | no | step in points 1.5e-8 |
+| 6 | 9.7 | 89 | 39 | 14.8 | no | no | no | no step stored; cone above the walk's rule |
+| 6 | 10.5 | 81 | 37 | 15.4 | no | no | no | no step stored; cone above the walk's rule |
+| 6 | 11 | 81 | 64 | 15.8 | no | no | no | step in points 6e-10 |
+| 4 | 5.62 | 109 | 41 | 7.4 | yes | no | no | long period, no step stored |
+| 4 | 5.75 | 109 | 41 | 7.6 | yes | no | no | long period, no step stored |
+| 4 | 6.6 | 81 | 38 | 8.4 | no | no | no | step in points 2.7e-9 |
+| 4 | 7 | 81 | all, 164 | 8.7 | yes | yes | no | step in points 1.6e-7 |
+| 4 | 7.5 | 73 | all, 148 | 9.1 | no | no | no | step in points 2.4e-9 |
+| 4 | 8 | 65 | all, 124 | 9.5 | no | no | no | step in points 9.7e-9, close to 1e-8 |
+| 4 | 8.5 | 65 | all, 116 | 9.9 | no | no | no | step in points 5.7e-9 |
+| 4 | 10 | 57 | all, 96 | 11.0 | no | no | no | step in points 2e-12 |
+| 4 | 12 | 57 | all, 84 | 12.3 | no | no | no | step in points 3e-10 |
+| 8 | 15.5 | 113 | 77 | 22.8 | no | no | no | not blind: the 100-point state given with it is 4.8e-10 away |
+| 8 | 16.2 | 105 | 71 | 23.3 | no | no | no | as D 15.5 |
+
+Tail ratio after: below 1 with 90 points in all rows; solution 8 at D 15.5 (ratio 10 at 77 points) is the doubtful one.
+
+## Known case and control (solution 6, D 8, M 161, pieces 3x29, 3x28, 3x27 and the cone's, cut 0.4)
+
+| run | start | cone | forecast period | minus stored 7.927955356294 | seconds | peak GB |
+|---|---|---|---|---|---|---|
+| known case | r6 state, 1.6e-8 off | 84 | 7.9279553590 | +2.7e-9, passes | 2000 | 16 |
+| control | 55-point state, 1.5e-6 off | 60 | not within 1e-8 | above 1e-7 | 3600 | 13 |
+
+The 84-point value is what the run on the other machine gave (I1326-lowd28/win2/c8.jsonl), so the known case is a
+repeat, not a blind test.
+
+## All rows
+
+54 solves (base, M + 8, 10 % more points inside), about 8 h after the two runs above, peak under 16 GB.
