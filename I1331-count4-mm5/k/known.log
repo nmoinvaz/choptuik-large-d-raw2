@@ -1,0 +1,13 @@
+k_L --count=3 rc 0: 406 points about 0.375: 3 zeros less poles (3.000000 turns), at most 0.89 rad between two points, ratio to a coarser plan 5.5e-12: ok
+k_M --count=3 rc 0: 64 points about 1.165: 3 zeros less poles (3.000000 turns), at most 1.05 rad between two points, ratio to a coarser plan 0.0e0: ok
+k_C --count=1 rc 0: 80 points about 2.2: 1 zeros less poles (1.000000 turns), at most 0.35 rad between two points, ratio to a coarser plan 0.0e0: ok
+k_L --count=2 rc 1: 406 points about 0.375: 3 zeros less poles (3.000000 turns), at most 0.89 rad between two points, ratio to a coarser plan 5.5e-12: FAILED
+k_L --count=4 rc 1: 406 points about 0.375: 3 zeros less poles (3.000000 turns), at most 0.89 rad between two points, ratio to a coarser plan 5.5e-12: FAILED
+k_M --count=2 rc 1: 64 points about 1.165: 3 zeros less poles (3.000000 turns), at most 1.05 rad between two points, ratio to a coarser plan 0.0e0: FAILED
+k_C --count=0 rc 1: 80 points about 2.2: 1 zeros less poles (1.000000 turns), at most 0.35 rad between two points, ratio to a coarser plan 0.0e0: FAILED
+k_L --mutate=zero rc 0: 406 points about 0.375: 4 zeros less poles (4.000000 turns), at most 0.93 rad between two points, ratio to a coarser plan 5.5e-12: ok
+k_M --mutate=zero rc 0: 64 points about 1.165: 4 zeros less poles (4.000000 turns), at most 1.18 rad between two points, ratio to a coarser plan 0.0e0: ok
+k_C --mutate=zero rc 0: 80 points about 2.2: 2 zeros less poles (2.000000 turns), at most 0.33 rad between two points, ratio to a coarser plan 0.0e0: ok
+k_L --count=3 --mutate=zero rc 1: 406 points about 0.375: 4 zeros less poles (4.000000 turns), at most 0.93 rad between two points, ratio to a coarser plan 5.5e-12: FAILED
+k_M --count=3 --mutate=zero rc 1: 64 points about 1.165: 4 zeros less poles (4.000000 turns), at most 1.18 rad between two points, ratio to a coarser plan 0.0e0: FAILED
+k_C --count=1 --mutate=zero rc 1: 80 points about 2.2: 2 zeros less poles (2.000000 turns), at most 0.33 rad between two points, ratio to a coarser plan 0.0e0: FAILED
