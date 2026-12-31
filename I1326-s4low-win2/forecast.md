@@ -54,3 +54,9 @@ Predictor test on D 3.5: max |dz| 1.85e-2 for order 8 in 1/D, 2.62e-2 for order 
 
 ## 2026-12-31 09:35 UTC: D 3.4 on 128, order 8 in 1/D, 2 threads
 Forecast: 22 to 40 min, Delta 18.45 +- 0.02, constraint 5e-6 to 5e-5, top quarter 8e-7 to 1.5e-6.
+
+Scored 09:43: D 3.6 on 160 SOLVED in 1228 s (20-30 min: yes), 17.1546029189566, 7.9e-12 from 128 (within 2e-9: yes), constraint 1.3e-8 (below 1e-8: no).
+
+## 2026-12-31 09:43 UTC: D 3.6 other nodes and D 3.5 on 160, 2 threads each
+Forecast: D 3.6 nodes in 25 to 35 min, within 1e-9, constraint about 1.5e-8. D 3.5 on 160 in 25 to 35 min, within 1e-8 of the
+128 value, constraint 5e-8 to 5e-7.
