@@ -129,3 +129,19 @@ echo 10.4659678976 is within 5e-7 of 10.4659679 (held); 45 minutes, not under 35
 Forecast: D 6 at 1e-24 passes within 15 minutes (rows under 3e-7, last step moving the echo under 3e-7), echo
 10.465968 +- 5e-7. D 5.75 from four states passes within 40 minutes more, echo 11.20 +- 0.02. D 7.5's second setting
 passes within 15 minutes, within 1e-7 of 7.508786834095.
+
+## D 6 on 128 points (2026-12-31 02:55 UTC)
+Scores: D 6 at 1e-24 on 96 points from the zeroed start diverged (failed). D 5.75 from four states diverged at the
+first Jacobian (failed). D 7.5's second setting passed, +6.2e-10 (held).
+Forecast: D 6 on 128 points ends SOLVED at 1e-19 within 45 minutes on 3 threads, top under 1e-8, echo within 1e-6 of
+10.4659679, peak memory under 5.5 GB.
+
+## The walk on 128 points from D 6 to 5 (2026-12-31 03:08 UTC)
+Score of D 6 on 128 points: SOLVED at 1e-19 in 13 minutes, top 1.5e-9, echo 10.465967873, peak 3.9 GB (all held).
+Forecast: each step of 0.125 ends SOLVED at 1e-19 within 25 minutes with a top under 1e-7, to D 5.5 at least; D 5 reached
+by 07:00 UTC with chance one in two. D 6 passes at 1e-24 within 25 minutes, echo 10.4659679 +- 3e-7.
+
+## The walk by residual-chosen steps (written 2026-12-31 03:18 UTC)
+Scored: "each step of 0.125 SOLVED at 1e-19" failed at its first step (D 5.875: start residual 1e-4, diverged; walk/void/a_5.875_step0125.log).
+Forecast: steps of 0.0625 from D 6 solve, each in 15 min or less; D 5.75 is reached by 04:30 and D 5.5 by 05:45.
+D 5 by 07:00: chance one in four.

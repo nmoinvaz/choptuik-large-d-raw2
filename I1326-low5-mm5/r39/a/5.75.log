@@ -1,0 +1,25 @@
+  start Delta 11.19261247399266740729839779
+  jacobian 0: strong 6e-3 1e-3 1e21 half 1e11 half 8e1 half 5e-2; Delta 11.19290158500573450444675634; 23 s, the factors at 13 s
+  jacobian 1: factors 13.4 s, subspaces 5.7 s, the small matrix 3.4 s
+  jacobian 1: 173 weak of sigma 9.5e-9 up, next 1.0e-3, f64 factors; Delta 11.19290158500573450444675634; 46 s, the factors at 37 s
+    the lowest: 9.487e-9 1.512e-7 6.684e-7 9.250e-7 1.406e-6 2.334e-6 4.055e-6 9.748e-6 3.097e-5 1.370e-4 2.239e-4 2.663e-4 3.022e-4 3.718e-4 5.055e-4 6.985e-4
+    noise 1e-12: strong 4e-2 2e40 half 4e28 half 4e17 half 1e7 half 4e-2 2e42 half 2e31 half 5e21; C 4.9e-3; weak step 2.3e25, Delta 11.19578807696230074187962537 -4.1e21 +- 1.4e-9; 48 s
+NOT SOLVED D 5.75 Delta 11.19578807696230074187962537 M 96; constraint 4.9e-3, top quarter of harmonics 1.6e-3, series ends: centre 1.7e-17, light cone 3.4e20; constraint at x 0.28
+       49.96 real       134.97 user         0.34 sys
+           634880000  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               42455  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               35240  involuntary context switches
+       1851333006188  instructions retired
+        550822391904  cycles elapsed
+           576586736  peak memory footprint

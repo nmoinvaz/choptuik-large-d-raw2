@@ -1,12 +1,16 @@
-./rtl10 newton walk/nodes96/start_6.9.rts walk/nodes96/6.9.rts --kc=240 --ks=280 --weak=224 --iter=16 --noise=1e-19,1e-22,1e-24 --tau_c=1e-8 --pass=1e-6 --tol=1e-6 --full=1 --curve=1e-14
+./rtl10 newton walk/nodes96/start_6.9.rts walk/nodes96/6.9.rts --kc=240 --ks=280 --weak=224 --iter=6 --noise=1e-24 --tau_c=1e-8 --pass=3e-5 --tol=3e-5 --full=1 --curve=1e-14
   start Delta 8.45377821361848751295901518
+  jacobian 0: 190 weak of sigma 7.5e-19 up, next 1.1e-3, exact factors; Delta 8.45377821361848751295901518; 332 s, the factors at 197 s
+    the lowest: 7.488e-19 7.644e-18 1.193e-17 1.575e-17 2.395e-17 4.910e-17 1.395e-16 7.874e-16 4.764e-15 6.447e-15 7.461e-15 9.267e-15 1.205e-14 1.716e-14 2.651e-14 3.139e-13
+    noise 1e-24: strong 3e-11 7e-12 3e-12; C 2.9e-8; weak step 6.6e-5, Delta 8.45377821361852982671452634 +8.7e-9 +- 9.7e-10; 332 s
+    noise 1e-24: strong 9e-12 4e-12 2e-12; C 3.0e-8; weak step 3.3e-4, Delta 8.45377822236350870338392256 -3.9e-9 +- 9.7e-10; 333 s
 time: command terminated abnormally
-        7.05 real        12.89 user         0.02 sys
-           162365440  maximum resident set size
+      495.71 real       973.18 user         1.04 sys
+          2639233024  maximum resident set size
                    0  average shared memory size
                    0  average unshared data size
                    0  average unshared stack size
-               10120  page reclaims
+              162076  page reclaims
                    0  page faults
                    0  swaps
                    0  block input operations
@@ -15,7 +19,7 @@ time: command terminated abnormally
                    0  messages received
                    0  signals received
                    0  voluntary context switches
-                 935  involuntary context switches
-        271473971529  instructions retired
-         55641946841  cycles elapsed
-           159695496  peak memory footprint
+               67941  involuntary context switches
+      14020835756273  instructions retired
+       3680315739636  cycles elapsed
+          2633091568  peak memory footprint
