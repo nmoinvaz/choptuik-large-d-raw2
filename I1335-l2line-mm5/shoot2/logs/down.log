@@ -1,0 +1,13 @@
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+D 19.019201 om 2.943964 pair: -0.441112551 +0.537535512i change 3.8e-08 step 2e-08 dip 1.8e+04 res 2.9e-03 32 s
+D 18.175192 om 2.915450 pair: -0.604601976 +0.553672985i change 1.2e-01 step 1e-02 dip 1.0e+00 res 4.5e-03 63 s VOID
+D 17.018024 om 2.873122 pair: -0.593102067 +0.552508296i change 1.2e-01 step 1e-02 dip 1.0e+00 res 3.8e-03 69 s VOID
+D 16.760000 om 2.863125 pair: -0.590881831 +0.551194861i change 1.2e-01 step 1e-02 dip 1.0e+00 res 3.9e-03 68 s VOID
+D 15.000000 om 2.788687 pair: -0.551377579 +0.542876695i change 7.7e-02 step 8e-03 dip 1.0e+00 res 3.8e-03 88 s VOID
+D 14.000000 om 2.740823 pair: -0.547711710 +0.539617053i change 7.6e-02 step 8e-03 dip 1.0e+00 res 5.1e-03 84 s VOID
+D 13.000000 om 2.688138 pair: -0.545102546 +0.538867005i change 7.1e-02 step 7e-03 dip 1.0e+00 res 5.1e-03 71 s VOID

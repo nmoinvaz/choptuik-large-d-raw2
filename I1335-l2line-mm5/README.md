@@ -8,3 +8,5 @@ Mac mini M5 Pro. https://github.com/nmoinvaz/choptuik-large-d/issues/1335
   per D, `shoot.jsonl`, and the chains' logs.
 - `grid/`: rates from the grid program (grid_mp.py) at several resolutions.
 - `states/`: states re-noded to the grid program's nodes (hp/relayout.py --nodes).
+
+shoot2/: also VOID from its second D on (the root search did not reach its zero; fixed in the script). shoot3/: the next round.

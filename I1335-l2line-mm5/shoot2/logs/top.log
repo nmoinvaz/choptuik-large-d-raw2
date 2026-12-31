@@ -1,0 +1,10 @@
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+D 29.051805 om 3.181715 pair: -0.466427018 +0.208764037i change 2.1e-05 step 2e-07 dip 6.9e+01 res 1.3e-03 39 s
+D 30.068824 om 3.198742 pair: -0.468600528 +0.170565650i change 7.9e-06 step 2e-07 dip 3.3e+01 res 1.2e-03 44 s
+D 31.034001 om 3.214075 pair: -0.470560672 +0.127829211i change 5.6e-06 step 1e-06 dip 7.1e+00 res 1.2e-03 68 s
+D 32.021319 om 3.228990 pair: -0.472302629 +0.065280156i change 3.3e-04 step 5e-06 dip 4.3e+01 res 1.2e-03 72 s
