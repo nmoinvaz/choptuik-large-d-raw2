@@ -103,3 +103,6 @@ v12: Beyn on M 96, circle of radius 0.035 about 0.005+0.225, which holds that pl
 The v11 circle takes 2.4 GB, so both fit (6.7 GB with v10). Forecast: done by 16:25, one zero within 0.03 of 0.005+0.225,
 constraint over 0.5.
 15:55: v10 round 2 jumped to -0.081+0.273 (|Mv| 1.8e-5). Round 3 stopped (kill, rc 143).
+16:13 score. v10: missed: round 1 ended 0.045 from the M 64 place and not settled, round 2 jumped.
+v11: time right (53 min), result wrong: no zero inside the circle. v12: time right (done 16:13), result wrong: no zero
+inside the circle, though it holds v10 round 1's place.

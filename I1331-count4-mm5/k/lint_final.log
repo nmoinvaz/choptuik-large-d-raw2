@@ -1,0 +1,10 @@
+1  wrap_prose.py --since fa15585ff :: 1 of 420 files gained prose lines over 120 since fa15585ff
+1  wrap_prose.py --since origin/main :: 2 of 420 files gained prose lines over 120 since origin/main
+0  proof_status_lint.py :: proof_status_lint: 0 lines listed, 59 results in the reference
+1  check_links.py :: 3562 links checked, 0 broken (40 in quoted proposal text, also resolved from the root); 3 split table rows
+0  make_doc_index.py write :: wrote notes/README.md (224 notes) and SOFTWARE.md's folder list
+0  make_doc_index.py check :: check: pass
+0  check_csv_makers.py :: 1192 tracked CSVs: 1089 named by a script, 178 covered by the registry (76 by both), 157 registry rows
+0  check_terms.py :: 44 texts, 41 words: PASS
+0  solver/proof/check_la_sites.py :: check_la_sites: 401 files (373 under solver/proof, 28 outside it), 3262 sites, 3262 exempt (132 in the 30 files of the c
+0  solver/rt/rt_shoot_modes.py check :: ok
