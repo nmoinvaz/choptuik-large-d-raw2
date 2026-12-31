@@ -115,3 +115,29 @@ Scored 00:14: D 4 on other nodes 15.011519051875, 1.5e-11 from the first (yes), 
 ## 2026-12-31 00:14 UTC: D 3.9, beyond what is required
 
 Forecast: 15 to 20 minutes for 96 then 128 harmonics. Delta 15.50 +- 0.05. The 96 value will differ from the 128 one by more than 1e-6, so the point will need 144 harmonics and other nodes to count, done by 01:00.
+
+Scored 00:26: D 3.9 on 128 15.500544719 (forecast 15.50 +- 0.05: inside), 12 min. The 96 value differs by 3.4e-7, not by more than 1e-6 as forecast (no). No 144 harmonics needed.
+
+## 2026-12-31 00:26 UTC: other nodes at D 3.9
+
+Forecast: 7 to 10 minutes, within 1e-9 of the first setting.
+
+Scored 00:34: D 3.9 on other nodes agrees to 3.1e-11 (yes), 7 min.
+
+## 2026-12-31 00:34 UTC: D 3.8
+
+Forecast: 96 then 128 in 15 minutes. Delta 16.00 +- 0.05. The 96 value within 3e-6 of the 128 one; above 1e-6 it needs 144 harmonics to count.
+
+Scored 00:49: D 3.8 on 128 16.017825619 (forecast 16.00 +- 0.05: inside), 96 differs by 1.2e-6 (forecast within 3e-6: yes).
+
+## 2026-12-31 00:49 UTC: D 3.8 on 144 harmonics, then other nodes on 128
+
+Forecast: 144 in 11 to 14 minutes, peak below 6 GB, within 1e-8 of the 128 value. Other nodes 8 minutes. Done by 01:15.
+
+Scored 00:50: the 144 run stopped at once, M = 144 is not compiled in rtl10 (16 to 128 in steps, then 192, 256). 192 would peak near 10 GB, the whole budget: not run.
+
+## 2026-12-31 00:50 UTC: other nodes at D 3.8
+
+Forecast: 8 minutes, within 1e-9 of 16.017825619. The point stays out of the table, since its 96 value is 1.2e-6 off.
+
+Scored 00:58: D 3.8 on other nodes agrees to 2.9e-11 (yes), 8 min. Computing ends here.

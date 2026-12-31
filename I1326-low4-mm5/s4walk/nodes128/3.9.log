@@ -1,0 +1,32 @@
+/Users/nathan/Source/out-low4/rtf.sh newton /Users/nathan/Source/out-low4/s4walk/nodes128/start_3.9.rts /Users/nathan/Source/out-low4/s4walk/nodes128/3.9.rts.new --kc=320 --ks=280 --weak=288 --fast=1 --iter=16 --noise=1e-12,1e-16,1e-19 --tau_c=1e-8 --pass=1e-4 --tol=1e-8
+  and --full=1: the last noise stage always factors J exactly
+  start Delta 15.50054471939712806270775423
+  jacobian 0: strong 1e-15 2e-27 2e-29; Delta 15.50054471939712805307548703; 34 s, the factors at 18 s
+  jacobian 1: factors 16.4 s, subspaces 9.1 s, the small matrix 55.3 s
+  jacobian 1: 254 weak of sigma 6.3e-13 up, next 8.8e-3, f64 factors; Delta 15.50054471939712805307548703; 115 s, the factors at 50 s
+    the lowest: 6.329e-13 1.027e-10 1.463e-10 1.856e-10 2.469e-10 3.914e-10 5.960e-10 8.280e-10 1.308e-9 2.406e-9 3.769e-9 5.677e-9 7.914e-9 1.095e-8 1.482e-8 2.500e-8
+    noise 1e-12: strong 1e-15 2e-26 5e-29; C 6.6e-8; weak step 3.0e-6, Delta 15.50054471939712835494620950 -8.7e-11 +- 1.7e-7; 116 s
+    noise 1e-16: strong 4e-14 1e-20 4e-28; C 1.8e-9; weak step 2.4e-6, Delta 15.50054471930971399789740114 +4.0e-10 +- 1.1e-9; 118 s
+  jacobian 2: 254 weak of sigma 6.2e-13 up, next 8.8e-3, exact factors; Delta 15.50054471970877660457299625; 413 s, the factors at 302 s
+    the lowest: 6.158e-13 1.027e-10 1.463e-10 1.857e-10 2.470e-10 3.915e-10 5.961e-10 8.281e-10 1.308e-9 2.407e-9 3.769e-9 5.677e-9 7.915e-9 1.095e-8 1.482e-8 2.501e-8
+    noise 1e-19: strong 4e-14 2e-28; C 1.0e-8; weak step 1.4e-6, Delta 15.50054471970878250385260626 -4.4e-10 +- 1.0e-10; 414 s
+    noise 1e-19: strong 6e-15 5e-22 3e-29; C 7.0e-8; weak step 2.2e-9, Delta 15.50054471926908042864383547 +9.7e-11 +- 1.0e-10; 415 s
+SOLVED (Delta's error by the rows 1.0e-10; the equations alone +9.8e-11 +- 1.0e-10, the constraint alone +1.2e-10 +- 8.9e-7) D 3.9 Delta 15.50054471936617505678894962 M 128; constraint 7.0e-8, top quarter of harmonics 3.1e-8, series ends: centre 8.5e-104, light cone 2.2e-119; constraint at x 0.14
+      418.03 real      1858.54 user         3.37 sys
+          5205327872  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              348916  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              198830  involuntary context switches
+      25855233341969  instructions retired
+       7229564120288  cycles elapsed
+          3034927736  peak memory footprint
