@@ -89,3 +89,14 @@ The chain's D 3.6 on 160 started from its 128 solution, so their agreement could
 Forecast: SOLVED in 35 to 55 min, within 1e-9 of 17.154602918957.
 
 Scored 10:56: the start-dependence control did not run as written: --old lost its second folder to Git Bash, the start came through D 3.8 to 4.3 (a step of 0.2) and diverged. Rerun with both folders, same forecast.
+
+Scored 10:56: D 3.4 on 160 SOLVED in 1327 s (20-30 min: yes), 18.4552687504449 (18.4553 +- 3e-4: yes), constraint 1.6e-7 (1e-6 to 3e-6: no, lower).
+
+## 2026-12-31 10:56 UTC: D 3.4 on 192 (2 threads) and D 3.35 on 160 (2 threads)
+Forecast: D 3.4 on 192 in 40 to 70 min, within 1e-8 of the 160 value, constraint below 1e-8. D 3.35 on 160 in 25 to 45 min,
+Delta 18.82 +- 0.02, constraint 3e-7 to 1e-6.
+
+Scored 11:33: D 3.35 on 160 SOLVED in 2184 s on 2 threads (25-45 min: yes), 18.8074426810750 (18.82 +- 0.02: yes), constraint 4.1e-7 (yes).
+
+## 2026-12-31 11:33 UTC: D 3.3 on 160, order 8 in 1/D, 2 threads
+Forecast: 30 to 45 min, Delta 19.19 +- 0.03, constraint 5e-7 to 3e-6.
