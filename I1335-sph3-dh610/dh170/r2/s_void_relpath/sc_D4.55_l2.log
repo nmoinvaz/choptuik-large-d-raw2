@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/sph3/solver/newmath/nonspherical_second.py", line 468, in <module>
+    run_scalar_waves([v for v in sys.argv[1:] if v != "sw" and not v.startswith(("--xcone", "--wrongl"))])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sph3/solver/newmath/nonspherical_second.py", line 461, in run_scalar_waves
+    exec(compile(new, path, "exec"), {"__name__": "__main__", "__file__": path})
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/sph3/solver/newmath/scalar_waves.py", line 1250, in <module>
+    rows = run(ARGS[1], int(ARGS[2]), checks=kw.get("checks", "1") == "1")
+  File "/home/nathan/Worktrees/choptuik-large-d/sph3/solver/newmath/scalar_waves.py", line 1019, in run
+    bg = Bg(path); xmin, dxi, order, cfl, diss, B, seed = options(bg, l)
+  File "/home/nathan/Worktrees/choptuik-large-d/sph3/solver/newmath/scalar_waves.py", line 220, in __init__
+    s.path = path; z = np.load(path); F = z["F"]; s.om, s.n = float(z["om"]), float(z["n"]); s.D = s.n + 2; s.Delta = 2 * np.pi / s.om; s.T = np.pi / s.om
+                       ~~~~~~~^^^^^^
+  File "/home/nathan/Source/venv-1326s5/lib64/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'bg/D4.55/f96_4.55_nq2400.npz'
+exit 1
