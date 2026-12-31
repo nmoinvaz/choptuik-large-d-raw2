@@ -1,0 +1,24 @@
+  start Delta 9.58022955175054186385916145
+  jacobian 0: 191 weak of sigma 2.4e-15 up, next 1.2e-2, exact factors; Delta 9.58022955175054186385916145; 317 s, the factors at 201 s
+    the lowest: 2.375e-15 6.427e-14 2.362e-13 6.896e-13 1.976e-12 5.914e-12 2.222e-11 7.921e-11 1.680e-10 2.844e-10 4.993e-10 8.562e-10 1.605e-9 3.106e-9 5.155e-9 1.260e-8
+    noise 1e-19: strong 2e-6 2e-12 4e-17 2e-20 5e-24 2e-27 6e-30; C 7.0e-8; weak step 4.9e-4, Delta 9.58022971413874201821481029 -7.1e-8 +- 3.2e-10; 319 s
+    noise 1e-19: strong 9e-8 1e-9 1e-11 1e-13 6e-16 3e-18 1e-19 2e-21 2e-23 2e-25 8e-28; C 1.9e-7; weak step 4.8e1, Delta 9.58022963404240469977277406 +5.9e-4 +- 3.2e-10; 322 s
+NOT SOLVED D 6.35 Delta 9.58022963404240469977277406 M 96; constraint 1.9e-7, top quarter of harmonics 2.4e-6, series ends: centre 5.9e-37, light cone 3.1e-62; constraint at x 0.915
+      324.21 real       632.56 user         0.80 sys
+          2184232960  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              135089  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               44272  involuntary context switches
+       9448787146171  instructions retired
+       2493371968482  cycles elapsed
+          2148124808  peak memory footprint

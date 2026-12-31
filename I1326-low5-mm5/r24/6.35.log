@@ -1,0 +1,28 @@
+  start Delta 9.58022955175054186385916145
+  jacobian 0: 191 weak of sigma 2.4e-15 up, next 1.2e-2, exact factors; Delta 9.58022955175054186385916145; 330 s, the factors at 211 s
+    the lowest: 2.375e-15 6.427e-14 2.362e-13 6.896e-13 1.976e-12 5.914e-12 2.222e-11 7.921e-11 1.680e-10 2.844e-10 4.993e-10 8.562e-10 1.605e-9 3.106e-9 5.155e-9 1.260e-8
+    noise 1e-12: strong 2e-6 2e-12 4e-17 2e-20 5e-24 2e-27 6e-30; C 7.0e-8; weak step 1.9e-6, Delta 9.58022971413874201821481029 -3.1e-9 +- 1.1e-6; 332 s
+    noise 1e-12: strong 4e-13 4e-17 6e-20 6e-24 1e-26 4e-30; C 6.2e-12; weak step 1.8e-7, Delta 9.58022971103542217265281572 -1.7e-8 +- 1.1e-6; 334 s
+    noise 1e-15: strong 3e-14 9e-19 1e-21 1e-25 2e-28; C 7.7e-12; weak step 7.2e-8, Delta 9.58022969376903407741362537 +9.2e-10 +- 1.5e-8; 335 s
+    noise 1e-17: strong 3e-14 8e-18 1e-20 1e-24 2e-27 5e-30; C 1.1e-11; weak step 6.5e-7, Delta 9.58022969468664948272400937 +2.4e-10 +- 9.9e-10; 337 s
+    noise 1e-19: strong 3e-11 4e-15 2e-17 1e-21 3e-24 3e-28; C 1.0e-10; weak step 4.6e-3, Delta 9.58022969491858660277823973 +1.4e-6 +- 3.2e-10; 339 s
+    noise 1e-19: strong 3e-5 1e-7 1e-8 7e-9; C 8.3e-6; weak step 6.6e3, Delta 9.58023406391164977477282822 +5.2e-1 +- 3.2e-10; 340 s
+NOT SOLVED D 6.35 Delta 9.58023406391164977477282822 M 96; constraint 8.3e-6, top quarter of harmonics 2.5e-5, series ends: centre 1.1e-22, light cone 1.2e-44; constraint at x 0.915
+      341.89 real       666.12 user         0.85 sys
+          2187755520  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              133980  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               47666  involuntary context switches
+       9582175346251  instructions retired
+       2556905361495  cycles elapsed
+          2181712032  peak memory footprint

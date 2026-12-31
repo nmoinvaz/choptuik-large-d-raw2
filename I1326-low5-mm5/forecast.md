@@ -81,3 +81,28 @@ Forecast: under 30 minutes on 2 threads, Delta within 1e-6 of the stored 7.50878
 
 ## D 6.35 and D 6.7 on 96 points from predictions by the clean states, exact factors, noise 1e-19,1e-22,1e-24 (2026-12-30 23:41 UTC)
 Forecast: under 40 minutes for both on 2 threads. D 6.35 solves with rows under 3e-7; D 6.7 too, though the last try failed.
+
+## D 6.35 and D 6.7 predicted from the converted log states (2026-12-30 23:51 UTC)
+Score of the run from solved states: D 6.35 diverged in 6 minutes; D 6.7 stopped. Forecast now: the predicted D 6.35
+starts with a first weak step under 1e-3 and solves; both done in under 40 minutes on 2 threads.
+
+## D 6.35 and D 6.7 again, noise from 1e-12 (2026-12-30 23:57 UTC)
+Score: the run from noise 1e-19 had a first step of 4.9e-4 as forecast, then diverged, so the forecast failed.
+Forecast: both solve with rows under 3e-7, in under 60 minutes on 2 threads.
+
+## Thread budget breach (2026-12-30 23:57 UTC)
+About 20 s at 7 threads near 23:57: a kill of the D 6.7 solve failed (it was given two process ids), and the next
+chain started beside it. Ended by its own id.
+
+## D 6.35 and D 6.7 again, noise from 1e-12 and --curve=1e-8 (2026-12-31 00:03 UTC)
+Score: with --curve=1e-14 D 6.35 got to 1e-15 on one Jacobian and diverged at 1e-19 (failed). D 6.7 stopped.
+Forecast: with new Jacobians between stages both solve with rows under 3e-7, under 90 minutes on 2 threads.
+
+## D 6.125 predicted from the log states, noise from 1e-12, --curve=1e-8 (2026-12-31 00:04 UTC)
+Score of the exact-factor ladder from the walk state: not finished after 45 minutes, stopped (failed).
+Forecast: the first weak step is under 0.01 and it solves with rows under 3e-7 in under 60 minutes on 3 threads.
+
+## D 6.35, 6.125, 6.7 in two phases (2026-12-31 00:34 UTC)
+Score: with --curve=1e-8 to the end, the weak steps at 1e-19 did not reach the goal of 1e-9 (failed, stopped).
+Phase 1 ends at noise 1e-19 with tolerance 1e-6 (--curve=1e-8), phase 2 goes on to 1e-22 and 1e-24 (--curve=1e-14).
+Forecast: each point passes with rows under 3e-7, under 35 minutes a point.

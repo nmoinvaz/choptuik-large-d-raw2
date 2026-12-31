@@ -5,7 +5,7 @@ R=/Users/nathan/Worktrees/choptuik-large-d-raw2/low5
 F=$R/I1326-low5-mm5
 cd /Users/nathan/Source/out-low5
 mkdir -p $F
-cp conv.sh solve.sh rtm.sh rtf.sh drive.sh raw.sh forecast.md adopt.py compare.py roundtrip.txt $F/
+cp conv.sh solve.sh rtm.sh rtf.sh rtc.sh rtc2.sh drive.sh drive2sh.sh chain.sh raw.sh forecast.md adopt.py adopt2.py adopt128.py compare.py roundtrip.txt $F/
 cp fc/fc.py fc/fc.txt $F/
 for d in r[0-9]* walk; do [ -d $d ] || continue; mkdir -p $F/$d; (cd $d && find . -type f ! -name '*.new' | cpio -pdm $F/$d 2>/dev/null); done
 (cd in && shasum -a 256 *.npz) > $F/inputs.sha256
