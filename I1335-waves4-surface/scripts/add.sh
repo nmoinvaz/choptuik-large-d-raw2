@@ -1,8 +1,8 @@
 # . add.sh, then: addrw PRIORITY SAMPLE L DXI TAG [ring_waves options]   queue one ring_waves.py rates run; its csv is rw/<sample>_l<L>_<TAG>.csv
 O=C:/Users/nathan/Source/out-waves4
-add(){ n=$1; shift; echo "sh $O/job.sh $n $*" > $O/queue/$n; }
+add(){ n=$1; shift; echo "sh $O/job.sh $n $*" > $O/queue2/$n; }
 addrw(){ p=$1; bg=$2; l=$3; dxi=$4; tag=$5; shift 5; b=$(basename $bg .npz); add ${p}_${b}_l${l}_$tag ring_waves.py rates $bg $l --cfl=0.2 --dxi=$dxi --nochecks --diss=100 --csv=$O/rw/${b}_l${l}_$tag.csv "$@"; }
-work(){ for i in $(seq $1); do nohup sh $O/worker.sh > $O/logs/worker.$(date +%s).$i.log 2>&1 < /dev/null & done; }
+work(){ for i in $(seq $1); do nohup sh $O/worker2.sh > $O/logs/worker.$(date +%s).$i.log 2>&1 < /dev/null & done; }
 addspec () 
 { 
     p=$1;
