@@ -58,3 +58,10 @@ The 0.451 run landed at 0.448774+0.099657i, 0.0025 from M 64, not within 1e-6: f
 the constraint (1.0). Zeros that break the constraint move with M.
 M 96 for the three below 0.45: 35 to 70 min each, two side by side, all done 13:40. Forecast: each within 0.005 of its
 M 64 rate with constraint above 0.5.
+
+## 2026-12-31 11:45 UTC: the gauge rate, and how the low rectangles are recorded
+The gauge zero came out at 0.2096449648 at M 64, 3.2e-6 from mu. check allows 1e-6, so it gets no table row and the
+rectangle 0.02..0.25 cannot go into rt_boxes.csv; boxcheck.py applies the table's rule to it instead. It passes on the
+14 boxes already in the table and fails there with a zero left out or counted twice (k/boxcheck_*.log, exit 0, 1, 1).
+Forecast: rectangle 0.02..0.25 gives winding 0 (mu, 0.104, 0.087 less 3 poles), rectangle 0.25..0.49 winding -2.
+M 96 for the gauge rate is queued: within 1e-7 of mu.
