@@ -1,0 +1,11 @@
+r 16 x 0.95: mean step of N = r^2 x^2/2: 0.9845; of r sqrt(r^2 - 4 nu)/2: 1.0347
+r 16 x 0.9: mean step of N = r^2 x^2/2: 0.9378; of r sqrt(r^2 - 4 nu)/2: 1.0413
+r 16 x 0.8: mean step of N = r^2 x^2/2: 0.7981; of r sqrt(r^2 - 4 nu)/2: 0.9994
+r 32 x 0.95: mean step of N = r^2 x^2/2: 0.9710; of r sqrt(r^2 - 4 nu)/2: 1.0223
+r 32 x 0.9: mean step of N = r^2 x^2/2: 0.8846; of r sqrt(r^2 - 4 nu)/2: 0.9824
+r 32 x 0.8: mean step of N = r^2 x^2/2: 0.8123; of r sqrt(r^2 - 4 nu)/2: 1.0150
+r 64 x 0.95: mean step of N = r^2 x^2/2: 0.9456; of r sqrt(r^2 - 4 nu)/2: 0.9953
+r 64 x 0.9: mean step of N = r^2 x^2/2: 0.9203; of r sqrt(r^2 - 4 nu)/2: 1.0226
+r 64 x 0.8: mean step of N = r^2 x^2/2: 0.7937; of r sqrt(r^2 - 4 nu)/2: 0.9922
+PASS
+exit 0

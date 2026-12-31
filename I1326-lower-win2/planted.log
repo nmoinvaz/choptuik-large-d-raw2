@@ -1,0 +1,8 @@
+r 12 x 0.97752: zero 3.1659699 -> 3.1649694, move in N +0.001024, G +0.000555, ratio +1.85
+r 12 x 0.94912: zero 6.9581494 -> 6.9540099, move in N +0.004374, G +0.003218, ratio +1.36
+r 24 x 0.98041: zero 11.0622442 -> 11.0616736, move in N +0.000582, G +0.000416, ratio +1.40
+r 24 x 0.95031: zero 27.2043983 -> 27.1991078, move in N +0.005582, G +0.003052, ratio +1.83
+r 48 x 0.98025: zero 44.6124985 -> 44.6119314, move in N +0.000579, G +0.000423, ratio +1.37
+r 48 x 0.95029: zero 108.8511252 -> 108.8442915, move in N +0.007211, G +0.003056, ratio +2.36
+PASS: the move has the sign of G, and at x = 0.95 it does NOT tend to G
+exit 0
