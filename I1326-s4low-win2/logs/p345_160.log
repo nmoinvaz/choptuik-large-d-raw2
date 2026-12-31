@@ -1,2 +1,4 @@
 # 2026-12-31 10:14:10 UTC, 4 threads: /c/Users/nathan/Source/venv-i1239/Scripts/python.exe solver/rt/rt_s4_low.py predict /c/Users/nathan/Source/out-s4low/walk 3.45 --M=160 --old=/c/Users/nathan/Source/out-s4low/in/I1326-low4-mm5/s4walk --order=8 --by=1/D --iter=24 --threads=4 --exe=/c/Users/nathan/Source/out-s4low/bin/rtshoot.exe
 D 3.45 M 160: start through D 3.5, 3.6, 3.7, 3.8, 3.9, 4, 4.1, 4.2 in 1/D
+D 3.45 predict M 160: Delta 18.1136190621529  from the start -3.5e-05  rows 8e-11  constraint 2.1e-07  top 2.4e-08  ends 1e-60  1195 s
+# exit 0 2026-12-31 10:34:06

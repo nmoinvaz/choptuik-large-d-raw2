@@ -76,3 +76,8 @@ Scored 10:14: D 3.6 other nodes SOLVED in 1863 s (25-35 min: yes), agrees to 1.4
 
 ## 2026-12-31 10:14 UTC: D 3.5 on other nodes, 160, 2 threads
 Forecast: 30 to 40 min, within 1e-9 of 17.7829836249367, constraint about 1.4e-7.
+
+Scored 10:34: D 3.45 on 160 SOLVED in 1195 s (15-30 min: yes), 18.1136190621529 (18.11 +- 0.02: yes), constraint 2.1e-7 (2e-7 to 6e-7: yes).
+
+## 2026-12-31 10:34 UTC: D 3.4 predicted on 160 again, now through D 3.45, order 8, 4 threads
+Forecast: SOLVED in 20 to 30 min, Delta 18.4553 +- 3e-4, constraint 1e-6 to 3e-6 (over the limit, so 192 follows).
