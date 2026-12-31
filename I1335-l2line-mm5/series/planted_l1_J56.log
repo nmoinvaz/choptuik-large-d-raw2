@@ -1,0 +1,27 @@
+M 21 J 56 a 0.07438 G 34 unknowns 2508, matrix and factors 0.5 s
+order   0: w_j +3.822135904958e+00  ratio +0.0000  passes 16, last step 8.2e-127 of 1.4e-01  [1 s]
+order   1: w_j -2.412306260201e+01  ratio -6.3114  passes 17, last step 3.4e-125 of 3.2e+02  [3 s]
+order   2: w_j +2.665703078381e+02  ratio -11.0504  passes 17, last step 1.8e-123 of 3.2e+04  [4 s]
+order   3: w_j -3.332079530449e+03  ratio -12.4998  passes 16, last step 9.2e-116 of 2.5e+06  [5 s]
+order   4: w_j +4.501940442754e+04  ratio -13.5109  passes 16, last step 9.5e-115 of 1.3e+08  [6 s]
+order   5: w_j -6.400552578235e+05  ratio -14.2173  passes 16, last step 5.6e-114 of 5.1e+09  [7 s]
+order   6: w_j +9.437809706817e+06  ratio -14.7453  passes 16, last step 3.9e-111 of 1.8e+11  [8 s]
+model built [54 s], row orders {'rth': 1, 'tth': 0, 'tr': 0, 'W': 0, 'Gtt': -1, 'rr': 0, 'thth': 0}
+4845 unknowns; float64 operator against the exact action: rel 2.5e-15 [57 s]
+  near +1: +1.0000000000 +0.0000000000i unused equations Gtt 1.9e-10 rr 9.6e-12 thth 4.7e-03
+  near +1: +0.0000000000 +0.0000000000i unused equations Gtt 3.2e-10 rr 2.0e-11 thth 4.0e-03
+  near +1: -1.0000000000 +0.0000000000i unused equations Gtt 4.0e-03 rr 8.8e-05 thth 3.3e-03
+  near +1: -1.0000000000 +0.0000000000i unused equations Gtt 1.0e+00 rr 1.5e-01 thth 9.9e-01
+  near +1: -1.0000000000 +0.0000000000i unused equations Gtt 8.7e-06 rr 2.2e-07 thth 4.2e-03
+  near +1: -2.2700579910 +0.4063269275i unused equations Gtt 3.1e-10 rr 2.1e-11 thth 1.0e-02
+l=1 +1 order  0: rate_k +1.000000000000e+00 ratio +0.0000 passes 3 step 1.5e-41 of 2.0e+00 [1 s]
+l=1 +1 order  1: rate_k +3.186296784936e-14 ratio +0.0000 passes 4 step 1.3e-38 of 2.6e+02 [2 s]
+l=1 +1 order  2: rate_k +1.143681170050e-11 ratio +358.9374 passes 4 step 2.2e-36 of 2.1e+04 [2 s]
+l=1 +1 order  3: rate_k +3.960531830686e-10 ratio +34.6297 passes 4 step 1.5e-34 of 5.6e+06 [2 s]
+l=1 +1 order  4: rate_k -3.614934349746e-08 ratio -91.2740 passes 4 step 1.3e-31 of 5.8e+08 [2 s]
+  near +0: +0.0000000000 +0.0000000000i unused equations Gtt 3.2e-10 rr 2.0e-11 thth 4.0e-03
+  near +0: -1.0000000000 +0.0000000000i unused equations Gtt 4.1e-07 rr 1.0e-08 thth 4.2e-03
+  near +0: -1.0000000000 +0.0000000000i unused equations Gtt 2.9e-02 rr 7.3e-04 thth 8.1e-03
+  near +0: +1.0000000000 +0.0000000000i unused equations Gtt 1.9e-10 rr 9.6e-12 thth 4.7e-03
+  near +0: -1.0000000000 +0.0000000000i unused equations Gtt 7.5e-04 rr 1.7e-05 thth 4.5e-03
+  near +0: -2.2700579912 +0.4063269277i unused equations Gtt 3.1e-10 rr 2.1e-11 thth 1.0e-02

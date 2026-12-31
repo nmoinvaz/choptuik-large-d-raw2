@@ -1,0 +1,64 @@
+M 15 J 40 a 0.07438 G 25 unknowns 1312, matrix and factors 0.1 s
+order   0: w_j +3.822135904928e+00  ratio +0.0000  passes 14, last step 1.5e-99 of 3.5e-01  [0 s]
+order   1: w_j -2.412306260248e+01  ratio -6.3114  passes 15, last step 3.9e-99 of 3.2e+02  [1 s]
+order   2: w_j +2.665703082030e+02  ratio -11.0504  passes 15, last step 7.9e-98 of 2.8e+04  [1 s]
+order   3: w_j -3.332079512348e+03  ratio -12.4998  passes 15, last step 6.4e-97 of 1.7e+06  [2 s]
+order   4: w_j +4.501940402591e+04  ratio -13.5109  passes 15, last step 1.5e-96 of 8.5e+07  [2 s]
+order   5: w_j -6.400552920534e+05  ratio -14.2173  passes 14, last step 6.9e-88 of 3.0e+09  [3 s]
+order   6: w_j +9.437809812572e+06  ratio -14.7453  passes 15, last step 6.0e-93 of 1.2e+11  [3 s]
+order   7: w_j -1.430133186547e+08  ratio -15.1532  passes 14, last step 2.4e-84 of 5.1e+12  [4 s]
+order   8: w_j +2.213439888601e+09  ratio -15.4772  passes 14, last step 6.5e-83 of 2.2e+14  [4 s]
+order   9: w_j -3.484033579728e+10  ratio -15.7404  passes 14, last step 1.2e-81 of 8.8e+15  [5 s]
+order  10: w_j +5.559955573463e+11  ratio -15.9584  passes 14, last step 1.3e-80 of 3.1e+17  [5 s]
+order  11: w_j -8.974883517311e+12  ratio -16.1420  passes 14, last step 3.0e-80 of 1.1e+19  [6 s]
+order  12: w_j +1.462786307263e+14  ratio -16.2987  passes 14, last step 2.2e-77 of 5.8e+20  [6 s]
+order  13: w_j -2.404034317375e+15  ratio -16.4346  passes 14, last step 5.1e-77 of 5.1e+22  [7 s]
+order  14: w_j +3.978988901088e+16  ratio -16.5513  passes 14, last step 1.6e-75 of 4.0e+24  [7 s]
+order  15: w_j -6.628099054796e+17  ratio -16.6577  passes 14, last step 3.2e-74 of 3.5e+26  [8 s]
+order  16: w_j +1.110206252396e+19  ratio -16.7500  passes 14, last step 4.9e-73 of 2.3e+28  [9 s]
+model built [124 s], row orders {'rth': 1, 'tth': 0, 'tr': 0, 'W': 0, 'Gtt': -1, 'rr': 0, 'thth': 0}
+2501 unknowns; float64 operator against the exact action: rel 1.2e-15 [124 s]
+  near +1: +0.9999999999 +0.0000000000i unused equations Gtt 7.5e-08 rr 6.8e-09 thth 7.0e-03
+  near +1: -0.0000000010 +0.0000000000i unused equations Gtt 1.1e-07 rr 9.7e-09 thth 5.2e-03
+  near +1: -1.0000000000 +0.0000000000i unused equations Gtt 1.0e+00 rr 1.0e+00 thth 1.0e+00
+  near +1: -1.0000000006 +0.0000000000i unused equations Gtt 1.1e-06 rr 3.7e-08 thth 6.9e-03
+  near +1: -1.0000000354 +0.0000000000i unused equations Gtt 1.2e-07 rr 1.2e-08 thth 5.4e-03
+  near +1: -2.2700581358 +0.4063264675i unused equations Gtt 1.2e-07 rr 1.4e-08 thth 1.2e-02
+l=1 +1 order  0: rate_k +9.999999999368e-01 ratio +0.0000 passes 3 step 2.3e-41 of 2.0e+00 [1 s]
+l=1 +1 order  1: rate_k -3.518800073058e-09 ratio -0.0000 passes 4 step 1.5e-39 of 1.9e+02 [1 s]
+l=1 +1 order  2: rate_k +4.972256390343e-07 ratio -141.3055 passes 4 step 3.0e-37 of 9.4e+03 [1 s]
+l=1 +1 order  3: rate_k +3.237296740972e-05 ratio +65.1072 passes 4 step 1.0e-35 of 2.2e+06 [1 s]
+l=1 +1 order  4: rate_k -3.207869273921e-04 ratio -9.9091 passes 4 step 2.6e-33 of 1.3e+08 [1 s]
+l=1 +1 order  5: rate_k -4.509440589427e-02 ratio +140.5743 passes 4 step 1.5e-31 of 3.1e+10 [1 s]
+l=1 +1 order  6: rate_k +3.346349328259e-02 ratio -0.7421 passes 4 step 4.9e-29 of 2.0e+12 [1 s]
+l=1 +1 order  7: rate_k +3.143244051518e+01 ratio +939.3054 passes 4 step 3.8e-27 of 4.6e+14 [1 s]
+l=1 +1 order  8: rate_k -6.083844450082e+01 ratio -1.9355 passes 4 step 2.4e-25 of 3.3e+16 [1 s]
+l=1 +1 order  9: rate_k -1.488970580630e+04 ratio +244.7417 passes 4 step 5.7e-23 of 7.0e+18 [1 s]
+l=1 +1 order 10: rate_k +9.150933366277e+04 ratio -6.1458 passes 4 step 1.2e-20 of 6.0e+20 [1 s]
+l=1 +1 order 11: rate_k +6.568776400028e+06 ratio +71.7826 passes 4 step 3.3e-19 of 1.1e+23 [2 s]
+l=1 +1 order 12: rate_k +1.618018281275e+08 ratio +24.6320 passes 4 step 1.6e-16 of 1.1e+25 [2 s]
+l=1 +1 order 13: rate_k +1.285962343176e+10 ratio +79.4776 passes 4 step 3.8e-15 of 1.7e+27 [2 s]
+l=1 +1 order 14: rate_k +5.268143711574e+11 ratio +40.9665 passes 4 step 2.0e-12 of 1.8e+29 [2 s]
+  near +0: -0.0000000010 +0.0000000000i unused equations Gtt 1.1e-07 rr 9.7e-09 thth 5.2e-03
+  near +0: +0.9999999999 +0.0000000000i unused equations Gtt 7.5e-08 rr 6.8e-09 thth 7.0e-03
+  near +0: -1.0000000000 +0.0000000000i unused equations Gtt 1.0e+00 rr 1.0e+00 thth 1.0e+00
+  near +0: -1.0000000006 +0.0000000000i unused equations Gtt 1.9e-07 rr 6.6e-09 thth 6.9e-03
+  near +0: -1.0000000354 +0.0000000000i unused equations Gtt 1.2e-07 rr 1.2e-08 thth 5.4e-03
+  near +0: -2.2700581360 +0.4063264672i unused equations Gtt 1.2e-07 rr 1.4e-08 thth 1.2e-02
+l=1 +0 order  0: rate_k -9.720072328854e-10 ratio +0.0000 passes 3 step 3.5e-41 of 1.0e+00 [1 s]
+l=1 +0 order  1: rate_k -1.486567807471e-07 ratio +152.9379 passes 4 step 2.2e-38 of 1.9e+02 [1 s]
+l=1 +0 order  2: rate_k +2.771276661364e+00 ratio -18642114.0525 passes 4 step 3.0e-35 of 1.4e+04 [1 s]
+l=1 +0 order  3: rate_k -1.728795339222e+02 ratio -62.3826 passes 4 step 1.1e-33 of 1.9e+06 [1 s]
+l=1 +0 order  4: rate_k +2.594562366435e+03 ratio -15.0079 passes 4 step 4.7e-31 of 1.8e+08 [1 s]
+l=1 +0 order  5: rate_k +4.720415826113e+04 ratio +18.1935 passes 4 step 4.5e-30 of 2.5e+10 [1 s]
+l=1 +0 order  6: rate_k -3.867984416315e+06 ratio -81.9416 passes 4 step 8.5e-27 of 2.4e+12 [1 s]
+l=1 +0 order  7: rate_k +1.352378782071e+08 ratio -34.9634 passes 4 step 3.3e-26 of 3.2e+14 [1 s]
+l=1 +0 order  8: rate_k -3.562739008522e+09 ratio -26.3442 passes 4 step 2.4e-23 of 3.0e+16 [1 s]
+l=1 +0 order  9: rate_k +8.085056794207e+10 ratio -22.6934 passes 4 step 6.5e-22 of 4.2e+18 [1 s]
+l=1 +0 order 10: rate_k -1.707923402441e+12 ratio -21.1244 passes 4 step 1.3e-18 of 4.0e+20 [1 s]
+l=1 +0 order 11: rate_k +3.586195574773e+13 ratio -20.9974 passes 4 step 1.1e-17 of 5.5e+22 [1 s]
+l=1 +0 order 12: rate_k -7.855518799844e+14 ratio -21.9049 passes 4 step 2.2e-14 of 5.1e+24 [2 s]
+l=1 +0 order 13: rate_k +1.815977953732e+16 ratio -23.1172 passes 4 step 7.1e-14 of 7.2e+26 [2 s]
+l=1 +0 order 14: rate_k -4.336637519549e+17 ratio -23.8805 passes 4 step 1.6e-10 of 6.7e+28 [2 s]
+planted pair (rates 1 and 0 at every D): largest error of sum and product, order k over 30^k: 6.4e-03
+the planted pair is missed

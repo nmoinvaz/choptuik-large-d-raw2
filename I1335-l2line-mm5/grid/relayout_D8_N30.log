@@ -1,0 +1,25 @@
+D 8.0: 11 nodes, M 96 -> 13 nodes [0.02997291733941887, 0.08989739490376827, 0.14975691168867233, 0.20950519146769617, 0.269091490398818, 0.32845878489363634, 0.38754194157253646, 0.44626587469511586, 0.5045437047484753, 0.5622749423662289, 0.6193437344928359, 0.6756172246060922, 0.7309440955277394], M 48, kc 80, ks 400, kfreeze None; start |F| 2.32e-10
+  dn 0 [all]: |F| 2.32e-10 -> 2.11e-17 lam 1 Delta 2.711790054444401 t 59s
+  dn 1 [all]: |F| 2.11e-17: no decrease
+  dn 2 [full]: |F| 2.11e-17 -> 1.48e-21 lam 1 Delta 2.711790054444401 t 143s
+  dn 3: |F| 1.48e-21 converged, Delta 2.711790054444401
+|F| 1.48e-21 after 4 steps; Delta 2.7117900544444011 here, 2.7117900544444011 in the first layout, difference +0.00e+00; saved /Users/nathan/Worktrees/choptuik-large-d-raw2/l2line/I1335-l2line-mm5/grid/D8_N30.npz
+      170.61 real       170.12 user         0.23 sys
+           459669504  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               48860  page reclaims
+                   8  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+               22822  involuntary context switches
+       1998507638601  instructions retired
+        582744532666  cycles elapsed
+           424117304  peak memory footprint
+exit 0

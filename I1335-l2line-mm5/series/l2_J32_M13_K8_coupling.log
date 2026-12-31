@@ -1,0 +1,21 @@
+M 13 J 32 a 0.07438 G 22 unknowns 924, matrix and factors 0.1 s
+order   0: w_j +3.822135905563e+00  ratio +0.0000  passes 15, last step 9.8e-103 of 4.8e-01  [0 s]
+order   1: w_j -2.412306273111e+01  ratio -6.3114  passes 16, last step 2.3e-101 of 3.2e+02  [1 s]
+order   2: w_j +2.665702929908e+02  ratio -11.0504  passes 15, last step 4.3e-93 of 2.5e+04  [1 s]
+order   3: w_j -3.332079648269e+03  ratio -12.4998  passes 15, last step 5.5e-92 of 1.4e+06  [1 s]
+order   4: w_j +4.501942561522e+04  ratio -13.5109  passes 15, last step 7.9e-91 of 5.8e+07  [2 s]
+order   5: w_j -6.400553022182e+05  ratio -14.2173  passes 15, last step 1.2e-89 of 2.2e+09  [2 s]
+order   6: w_j +9.437742399772e+06  ratio -14.7452  passes 15, last step 1.7e-88 of 7.8e+10  [2 s]
+order   7: w_j -1.430175554425e+08  ratio -15.1538  passes 15, last step 2.7e-87 of 2.7e+12  [2 s]
+order   8: w_j +2.213246229447e+09  ratio -15.4753  passes 15, last step 4.7e-86 of 9.0e+13  [3 s]
+order   9: w_j -3.484560889023e+10  ratio -15.7441  passes 15, last step 7.8e-85 of 3.3e+15  [3 s]
+order  10: w_j +5.560798868203e+11  ratio -15.9584  passes 15, last step 1.4e-83 of 1.2e+17  [4 s]
+model built [41 s], row orders {'rth': 1, 'tth': 0, 'tr': 0, 'W': 0, 'Gtt': -1, 'rr': 0, 'thth': 0}
+1749 unknowns; float64 operator against the exact action: rel 7.2e-16 [41 s]
+  near +0: -1.9999999996 +0.0000000000i unused equations Gtt 1.0e+00 rr 1.0e+00 thth 1.0e+00
+  near +0: -2.0000000000 +0.0000000000i unused equations Gtt 1.0e+00 rr 1.0e+00 thth 1.0e+00
+  near +0: -2.0391314175 +0.0000000000i unused equations Gtt 1.6e-01 rr 1.6e-02 thth 2.6e-02
+  near +0: -2.9999999462 +0.0000000000i unused equations Gtt 2.1e-01 rr 1.9e-02 thth 6.0e-02
+  near +0: -3.0106686615 +0.0000000000i unused equations Gtt 2.1e-01 rr 1.8e-02 thth 6.0e-02
+  near +0: -3.3957478823 +1.8383714982i unused equations Gtt 1.5e-01 rr 1.1e-02 thth 2.9e-02
+no physical real rate near 0.0

@@ -1,0 +1,23 @@
+M 15 J 40 a 0.07438 G 25 unknowns 1312, matrix and factors 0.1 s
+order   0: w_j +3.822135904928e+00  ratio +0.0000  passes 17, last step 1.5e-123 of 3.5e-01  [1 s]
+order   1: w_j -2.412306260248e+01  ratio -6.3114  passes 18, last step 6.8e-123 of 3.2e+02  [1 s]
+order   2: w_j +2.665703082030e+02  ratio -11.0504  passes 18, last step 4.4e-122 of 2.8e+04  [2 s]
+order   3: w_j -3.332079512348e+03  ratio -12.4998  passes 18, last step 3.1e-120 of 1.7e+06  [2 s]
+order   4: w_j +4.501940402591e+04  ratio -13.5109  passes 18, last step 2.1e-119 of 8.5e+07  [3 s]
+order   5: w_j -6.400552920534e+05  ratio -14.2173  passes 18, last step 3.4e-118 of 3.0e+09  [4 s]
+order   6: w_j +9.437809812572e+06  ratio -14.7453  passes 18, last step 6.7e-116 of 1.2e+11  [4 s]
+model built [29 s], row orders {'rth': 1, 'tth': 0, 'tr': 0, 'W': 0, 'Gtt': -1, 'rr': 0, 'thth': 0}
+2501 unknowns; float64 operator against the exact action: rel 1.2e-15 [30 s]
+  near +1: +0.9999999999 +0.0000000000i unused equations Gtt 7.5e-08 rr 6.8e-09 thth 7.0e-03
+  near +1: -0.0000000010 +0.0000000000i unused equations Gtt 1.1e-07 rr 9.7e-09 thth 5.2e-03
+  near +1: -1.0000000000 +0.0000000000i unused equations Gtt 1.0e+00 rr 1.0e+00 thth 1.0e+00
+  near +1: -1.0000000006 +0.0000000000i unused equations Gtt 7.9e-07 rr 2.7e-08 thth 6.9e-03
+  near +1: -1.0000000354 +0.0000000000i unused equations Gtt 1.2e-07 rr 1.2e-08 thth 5.4e-03
+  near +1: -2.2700581358 +0.4063264675i unused equations Gtt 1.2e-07 rr 1.4e-08 thth 1.2e-02
+l=1 +1 order  0: rate_k +9.999999999368e-01 ratio +0.0000 passes 3 step 3.3e-41 of 2.0e+00 [1 s]
+l=1 +1 order  1: rate_k -3.518800073058e-09 ratio -0.0000 passes 4 step 1.4e-39 of 1.9e+02 [1 s]
+l=1 +1 order  2: rate_k +1.451182576888e-04 ratio -41240.8363 passes 4 step 2.9e-37 of 9.4e+03 [1 s]
+l=1 +1 order  3: rate_k -3.342271406932e-04 ratio -2.3031 passes 4 step 1.4e-35 of 2.2e+06 [1 s]
+l=1 +1 order  4: rate_k -3.319718795847e-02 ratio +99.3252 passes 4 step 3.1e-33 of 1.3e+08 [1 s]
+translation (rate 1 at every D): largest error, order k over 30^k: 1.6e-07
+the translation is missed

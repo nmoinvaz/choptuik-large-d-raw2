@@ -1,0 +1,59 @@
+I1335-mm5/in/bg/lift1231_D6.0000_M96_nq160.npz -0.5117,2.0878 16 hi
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 866, in <module>
+    main(sys.argv[1:])
+    ~~~~^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 861, in main
+    bad = shoot(args[1:], kw["raw"], guess, kw.get("name", "pair"), kw.get("mutate"), int(kw.get("J", 0)))
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 159, in shoot
+    bg, radius, nodes = background(path)
+                        ~~~~~~~~~~^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 85, in background
+    M = int(json.loads(str(np.load(path)["meta"]))["M"])
+                           ~~~~~~~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 243, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive") from None
+KeyError: 'meta is not a file in the archive'
+exit 1
+I1335-mm5/in/bg/lift1231_D6.0000_M96_nq160.npz -0.4123,2.0878 16 lo
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 866, in <module>
+    main(sys.argv[1:])
+    ~~~~^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 861, in main
+    bad = shoot(args[1:], kw["raw"], guess, kw.get("name", "pair"), kw.get("mutate"), int(kw.get("J", 0)))
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 159, in shoot
+    bg, radius, nodes = background(path)
+                        ~~~~~~~~~~^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 85, in background
+    M = int(json.loads(str(np.load(path)["meta"]))["M"])
+                           ~~~~~~~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 243, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive") from None
+KeyError: 'meta is not a file in the archive'
+exit 1
+I1335-mm5/in/bg/lift1231_D5.0000_M96_nq160.npz -0.3697,1.1405 16 pair
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 866, in <module>
+    main(sys.argv[1:])
+    ~~~~^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 861, in main
+    bad = shoot(args[1:], kw["raw"], guess, kw.get("name", "pair"), kw.get("mutate"), int(kw.get("J", 0)))
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 159, in shoot
+    bg, radius, nodes = background(path)
+                        ~~~~~~~~~~^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 85, in background
+    M = int(json.loads(str(np.load(path)["meta"]))["M"])
+                           ~~~~~~~~~~~~~^^^^^^^^
+  File "/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 243, in __getitem__
+    raise KeyError(f"{key} is not a file in the archive") from None
+KeyError: 'meta is not a file in the archive'
+exit 1
+I1332-horizon/st/lift1231_D4.7500_M128.npz -0.29,1.0 16 pair
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+D 4.750000 om 1.914924 pair: -0.316855414 +0.822645365i change 1.9e-07 step 2e-09 dip 3.2e+06 res 5.0e-04 137 s

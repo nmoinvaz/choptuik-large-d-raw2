@@ -1,0 +1,12 @@
+I1335-mm5/in/bg/lift1231_D3.5000_M192_nq240.npz 0.4427,1.1778 20 pair
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 866, in <module>
+    main(sys.argv[1:])
+    ~~~~^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 861, in main
+    bad = shoot(args[1:], kw["raw"], guess, kw.get("name", "pair"), kw.get("mutate"), int(kw.get("J", 0)))
+  File "/Users/nathan/Worktrees/choptuik-large-d/l2line/solver/newmath/l2_line.py", line 159, in shoot
+    bg, radius, nodes = background(path)
+                        ~~~~~~~~~~^^^^^^
+TypeError: background() missing 1 required positional argument: 'K'
+exit 1

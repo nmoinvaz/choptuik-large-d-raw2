@@ -1,0 +1,9 @@
+start /Users/nathan/Source/out-l2line/st/lift1231_D4.2500_M96.npz (D 4.25, M 96); predictor through 1 point(s) to D 4.125: Delta 3.398272852767
+D 4.125 M 96: L 4609, steps 262, start |F| 4.7e-02
+D 4.125 M 96: Newton call 1 of at most 14
+  newton 0: |F| 4.75e-02: no decrease along the f64-Jacobian step; retrying with the exact Jacobian
+  newton 0: |F| 4.75e-02 |dz| 2.01e+00 lam 0.00195 dDelta -5.80e-05 Delta 3.398214834202457 piv 1.4e-03..1.1e+01  t 286.2s
+D 4.125 M 96: Newton call 2 of at most 14
+  newton 0: |F| 4.74e-02: no decrease along the f64-Jacobian step; retrying with the exact Jacobian
+  newton 0: |F| 4.74e-02: no decrease along the Newton step, giving up
+D 4.125 M 96: NOT converged, |F| 4.7e-02 after 2 iterations (569s); stopping
