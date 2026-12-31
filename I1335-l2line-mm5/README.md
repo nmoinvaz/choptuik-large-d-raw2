@@ -9,4 +9,6 @@ Mac mini M5 Pro. https://github.com/nmoinvaz/choptuik-large-d/issues/1335
 - `grid/`: rates from the grid program (grid_mp.py) at several resolutions.
 - `states/`: states re-noded to the grid program's nodes (hp/relayout.py --nodes).
 
-shoot2/: also VOID from its second D on (the root search did not reach its zero; fixed in the script). shoot3/: the next round.
+shoot2/: also VOID from its second D on (the root search did not reach its zero; fixed in the script). shoot3/ is the good round.
+- `shoot3/`: third round, l2_line.py 3477e12a0 (det M's exponential factor divided out). D 8.25 to 34 give rates; D 35 and up are
+  marked void in `shoot.jsonl` (no signal in float64).
