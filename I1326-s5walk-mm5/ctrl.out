@@ -1,0 +1,8 @@
+mix: t 0.014180, period 9.031752039 -> 9.034752000, largest change 1.1e-03 -> starts/d2.rts
+NEWT DONE d1_40
+NEWT DONE d2_40
+d1_40: D 6.6 period 9.0317520387324 Refused; |F| 2.7e-10 2.7e-10; |dz| -; constraint 3.7e-10; 95 s
+FAIL d1_40: period minus known +9.00e-08, |F| 2.7e-10 -> 2.7e-10
+d2_40: D 6.6 period 9.0347520000000 Refused; |F| 2.1e-3 2.1e-3; |dz| -; constraint 9.6e-5; 99 s
+FAIL d2_40: period minus known +3.00e-03, |F| 2.1e-3 -> 2.1e-3
+CTRL DONE 1

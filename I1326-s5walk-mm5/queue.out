@@ -1,0 +1,13 @@
+Waiting for a line matching 'NEWT DONE 5.45h40' in /Users/nathan/Source/out-s5walk/newt.out
+/Users/nathan/Source/out-s5walk/newt.out has a line matching 'NEWT DONE 5.45h40', after 56s at 22:43 UTC
+  NEWT DONE 5.45h40
+mix: t 0.009545, period 9.818630875 -> 9.821630875, largest change 1.2e-03 -> starts/a2.rts
+mix: t 0.004284, period 10.465991947 -> 10.467500000, largest change 6.4e-04 -> starts/c2.rts
+mix: t 0.227075, period 12.142553419 -> 12.180000000, largest change 2.2e-02 -> starts/b2.rts
+NEWT DONE a1_40
+NEWT DONE a2_40
+FAIL a1_40: no result in newt/a1_40.log
+FAIL a2_40: no result in newt/a2_40.log
+FAIL a1_40: no result in newt/a1_40.log
+FAIL a2_40: no result in newt/a2_40.log
+QUEUE STOP: neither start reaches the known period at D 6.25

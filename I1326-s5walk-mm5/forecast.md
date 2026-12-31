@@ -136,3 +136,10 @@ Forecast: converges quadratically to |F| below 1e-22 within 5 steps (~100 s each
 ## 22:41 UTC: newt/5.45 scored: WRONG. Refused at step 1 (|F| 4.7e-8), no step taken.
 ## newt/5.45h40: the same with 40 harmonics
 Forecast: converges, |F| below 1e-20 within 6 steps (~100 s each), Delta 12.14255 +- 1e-4.
+
+## 22:42 UTC: the queue (queue.sh): 40 and 48 harmonics at D 6.25, 6, 5.45, two starts each
+Forecast: D 6.25 reaches 9.81863086 from both starts to 1e-7; D 6 gives 10.46599 +- 1e-5 from both; 5.45 gives one period from both, 12.1426 +- 1e-3. About 10 min a run, all by 00:45.
+
+## 22:47 UTC: D 6.25 refused from both starts (verdict.py, exit 1). The same at D 6.6 (ctrl.sh)
+Forecast: refused again at step 1 (50%), about 4 min.
+Scored 22:51 UTC: D 6.25 and 6.6 refused from both starts, 5.45 too. The queue stopped. The "about 10 min a run" forecast was 5x high (2 min, refused).
