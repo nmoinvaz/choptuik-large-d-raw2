@@ -2,6 +2,9 @@
 
 Mac mini M5 Pro. https://github.com/nmoinvaz/choptuik-large-d/issues/1335
 
-- `shoot/`: rates and eigenvectors from the shooting program (solver/newmath/l2_line.py), one npz per D and a jsonl.
+- `shoot/`: first round, VOID from D 16 up: at l2_line.py 537628cc3 those rows return the starting guess (M has two more small
+  singular values at every rate). Rows at D 8.25 to 12 agree with the second round.
+- `shoot2/`: rates and eigenvectors from the shooting program (solver/newmath/l2_line.py 012080f58: a zero of det M), one npz
+  per D, `shoot.jsonl`, and the chains' logs.
 - `grid/`: rates from the grid program (grid_mp.py) at several resolutions.
 - `states/`: states re-noded to the grid program's nodes (hp/relayout.py --nodes).
