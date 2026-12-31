@@ -96,7 +96,7 @@ Far = Im of the far turning point's integrals (G is not 1 there), over 2 pi. The
 
 ## I. The next order of the closed profile, 2026-12-31 08:01 UTC
 
-Question: does the closed-form c0 with its next order bring the averaged tones to within a mean miss of 0.2 of the averaged equation on the stored center (solutions 6, 10, 15)? Now about 0.9 to 0.7 (t5's figures, to be recomputed).
+Question: does the closed-form c0 with its next order bring the averaged tones to within a mean miss of 0.2 of the averaged equation on the stored center (solutions 6, 10, 15)? Now about 0.9 to 0.7 (figures sent with the request, to be recomputed).
 
 Method: the exact D = infinity recursion from closed-form data y(0, theta) (the pendulum, nothing fitted), at S fixed: (a) "all": at the solution's own omega;
 (b) "next": closed + c2/omega^2, c2 read by Richardson from echo frequencies 40 and 80.
@@ -111,7 +111,7 @@ Method: the exact D = infinity recursion from closed-form data y(0, theta) (the 
 Seen: the 1/omega^2 term from pendulum data matches (stored c0 - closed) omega^2 to about 0.02 in v^2 to v^10 and diverges from v^11 on. It does not exist at the far turning point
 (Re S < 0), so the count's integral cannot take it; the averaged eigenvalue solver can take its cut Taylor series. Cut fixed now, from c2 alone: j <= 10 (its smallest term is at j = 11).
 
-1. Closed series: mean miss against the averaged equation 0.7 to 0.9 at solutions 6, 10, 15 (control, t5's figures).
+1. Closed series: mean miss against the averaged equation 0.7 to 0.9 at solutions 6, 10, 15 (control, figures sent with the request).
 2. Closed + pendulum c2 cut at 10: mean miss below 0.2 at 6 (p = 0.5), at 10 (p = 0.4), at 15 (p = 0.3): the tones may need the terms past v^10.
 3. The stored c0's own difference cut at 10 does about as well as 2; cut at 40 it is under 0.1.
 
