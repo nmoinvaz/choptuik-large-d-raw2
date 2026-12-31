@@ -1,0 +1,18 @@
+ok   n = 2: every component of Ric - 2 n dphi dphi vanishes
+ok   n = 3: every component of Ric - 2 n dphi dphi vanishes
+ok   n = 4: every component of Ric - 2 n dphi dphi vanishes
+ok   any n: both constraints, the sphere equation and the wave equation
+ok   any n: on the null ray, dg/dtau = (1 - g^2)(s + g)
+FAIL any n: q = -(2 s + (s^2 + 1) g)/(s^2 + 1 + 2 s g)
+ok   any n: y = n (s + g)^2/(s^2 + 1 + 2 s g) - (n - 1) and 2m/r^(n-1) = 1/n - (n-1)/n (1 - g^2)/(s + g)^2
+FAIL field equations give dy/dtau = (n-1+y)(y - g^2) and dq/dtau = (n/2) g + q (y + n/2 - 1)
+FAIL the constraint is carried by the flow
+FAIL (a, p) = (-1, -s) and (1, s), the static solution and its reverse, rest for every s
+FAIL on p = s a: (p - s a)' = (s/n)(s^2 - n - 1)(a^2 - 1), one sign inside |a| < 1
+FAIL eigenvalues at the static solution: lam^2 - lam - 2 (s^2 - 1)/n = 0, one positive for s > 1
+FAIL n 1.2: p at a = 0 for s/sqrt(n+1) = 0.9: leaves |a| < 1 0.99: +0.000427 1: -0.0413 1.01: -0.0806 1.1: -0.366 2: -2.05 5: -6.66 20: -29.2
+FAIL n 2: p at a = 0 for s/sqrt(n+1) = 0.9: +0.524 0.99: +0.000408 1: -0.0399 1.01: -0.0785 1.1: -0.376 2: -2.3 5: -7.68 20: -34
+FAIL n 3: p at a = 0 for s/sqrt(n+1) = 0.9: +0.482 0.99: +0.000419 1: -0.0412 1.01: -0.0814 1.1: -0.4 2: -2.59 5: -8.8 20: -39.2
+FAIL n 6: p at a = 0 for s/sqrt(n+1) = 0.9: +0.515 0.99: +0.000485 1: -0.0479 1.01: -0.0951 1.1: -0.482 2: -3.33 5: -11.5 20: -51.7
+FAIL n 20: p at a = 0 for s/sqrt(n+1) = 0.9: +0.766 0.99: +0.000756 1: -0.0749 1.01: -0.149 1.1: -0.771 2: -5.62 5: -19.8 20: -89.4
+11 failed

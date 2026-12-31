@@ -1,0 +1,10 @@
+ok   D 3.2: planted curve comes back, w - formula -3.9e-09, curve 1.5e-09 (bar 1e-5)
+ok   D 3.2: s = sqrt(n), sqrt(n + 2) miss it by 8.81e-02 or more, reversed by 2.38e-01 (bar 1e-2)
+ok   D 4: planted curve comes back, w - formula -1.7e-13, curve 2.8e-11 (bar 1e-5)
+ok   D 4: s = sqrt(n), sqrt(n + 2) miss it by 6.71e-02 or more, reversed by 2.06e-01 (bar 1e-2)
+ok   D 8: planted curve comes back, w - formula -8.9e-16, curve 2.5e-08 (bar 1e-5)
+ok   D 8: s = sqrt(n), sqrt(n + 2) miss it by 3.07e-02 or more, reversed by 1.37e-01 (bar 1e-2)
+ok   D 4: planted fields come back off the cone, misses 4.3e-05 and 4.0e-05 (bar 1e-3)
+ok   D 8: planted fields come back off the cone, misses 2.2e-05 and 6.7e-06 (bar 1e-3)
+ok   planted waits and curves give the rate 2(s - 1) back, off by 1.1e-16 (bar 1e-9)
+FAIL planted geometric sequence: limit +1.0e-02 +- 6.7e-05, ratio 0.150

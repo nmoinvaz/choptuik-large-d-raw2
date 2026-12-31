@@ -1,0 +1,39 @@
+D 3.05: fewer than two consecutive solutions (have [3])
+D 3.1: fewer than two consecutive solutions (have [3])
+D 3.15: fewer than two consecutive solutions (have [3])
+D 3.2: solutions [2, 3]  miss -1.52e+00 -1.45e+00  limit -1.45e+00 +- 6.7e-02  curve 1.42e-01 1.49e-01  limit +1.49e-01 +- 7.8e-03  FAIL
+D 3.3: solutions [2, 3]  miss -1.19e+00 -1.14e+00  limit -1.14e+00 +- 4.7e-02  curve 1.47e-01 1.38e-01  limit +1.38e-01 +- 9.1e-03  FAIL
+D 3.4: solutions [2, 3, 4]  miss -9.78e-01 -9.43e-01 -9.43e-01  limit -9.43e-01 +- 3.3e-05  curve 1.46e-01 1.28e-01 1.29e-01  limit +1.29e-01 +- 1.4e-03  FAIL
+D 3.5: solutions [2, 3, 4]  miss -8.26e-01 -8.02e-01 -8.02e-01  limit -8.02e-01 +- 3.5e-06  curve 1.42e-01 1.20e-01 1.22e-01  limit +1.22e-01 +- 2.3e-03  FAIL
+D 3.6: solutions [2, 3, 4]  miss -7.17e-01 -6.96e-01 -6.95e-01  limit -6.95e-01 +- 2.6e-05  curve 1.35e-01 1.13e-01 1.16e-01  limit +1.16e-01 +- 2.6e-03  FAIL
+D 3.7: solutions [2, 3, 4]  miss -6.29e-01 -6.14e-01 -6.12e-01  limit -6.12e-01 +- 9.4e-05  curve 1.28e-01 1.07e-01 1.10e-01  limit +1.10e-01 +- 2.6e-03  FAIL
+D 3.8: solutions [2, 3, 4]  miss -5.59e-01 -5.47e-01 -5.46e-01  limit -5.46e-01 +- 2.0e-04  curve 1.21e-01 1.02e-01 1.04e-01  limit +1.04e-01 +- 2.2e-03  FAIL
+D 4: solutions [2, 3, 4]  miss -4.58e-01 -4.47e-01 -4.46e-01  limit -4.45e-01 +- 3.2e-04  curve 1.05e-01 9.42e-02 9.52e-02  limit +9.52e-02 +- 1.0e-03  FAIL
+D 4.2: solutions [2, 3, 4]  miss -3.87e-01 -3.76e-01 -3.74e-01  limit -3.74e-01 +- 3.0e-04  curve 1.02e-01 8.81e-02 8.77e-02  limit +8.77e-02 +- 9.5e-06  FAIL
+D 4.5: solutions [2, 3, 4]  miss -3.11e-01 -3.00e-01 -2.99e-01  limit -2.98e-01 +- 2.1e-04  curve 9.02e-02 8.07e-02 7.90e-02  limit +7.86e-02 +- 3.9e-04  FAIL
+D 4.8: solutions [2, 3, 4]  miss -2.56e-01 -2.47e-01 -2.46e-01  limit -2.46e-01 +- 9.3e-05  curve 8.04e-02 7.40e-02 7.20e-02  limit +7.11e-02 +- 8.9e-04  FAIL
+D 5: solutions [2, 3, 4]  miss -2.26e-01 -2.19e-01 -2.19e-01  limit -2.19e-01 +- 7.0e-06  curve 7.41e-02 6.96e-02 6.80e-02  limit +6.71e-02 +- 8.7e-04  FAIL
+D 5.3: solutions [2, 3, 4]  miss -1.88e-01 -1.85e-01 -1.86e-01  limit -1.86e-01 +- 1.2e-03  curve 6.50e-02 6.29e-02 6.24e-02  limit +6.22e-02 +- 2.0e-04  FAIL
+D 5.5: solutions [2, 3, 4]  miss -1.66e-01 -1.65e-01 -1.68e-01  limit -1.68e-01 +- 2.3e-03  curve 5.92e-02 5.86e-02 5.88e-02  limit +5.88e-02 +- 2.2e-04  FAIL
+D 6: solutions [3, 4, 5]  miss -1.25e-01 -1.30e-01 -1.33e-01  limit -1.37e-01 +- 4.4e-03  curve 4.81e-02 5.01e-02 5.11e-02  limit +5.19e-02 +- 8.3e-04  FAIL
+D 6.5: solutions [3, 4, 5]  miss -9.15e-02 -9.96e-02 -1.05e-01  limit -1.14e-01 +- 9.0e-03  curve 3.85e-02 4.21e-02 4.40e-02  limit +4.65e-02 +- 2.5e-03  FAIL
+D 7: solutions [3, 4, 5]  miss -6.35e-02 -7.43e-02 -8.13e-02  limit -9.51e-02 +- 1.4e-02  curve 2.97e-02 3.46e-02 3.76e-02  limit +4.19e-02 +- 4.4e-03  FAIL
+D 7.5: solutions [3, 4, 5]  miss -3.92e-02 -5.22e-02 -6.12e-02  limit -8.07e-02 +- 2.0e-02  curve 2.38e-02 2.77e-02 3.15e-02  limit +2.21e-01 +- 1.9e-01  FAIL
+D 8: solutions [4, 5, 6]  miss -3.29e-02 -4.34e-02 -5.09e-02  limit -6.89e-02 +- 1.8e-02  curve 2.13e-02 2.59e-02 2.89e-02  limit +3.44e-02 +- 5.5e-03  FAIL
+D 9: solutions [4, 5, 6]  miss +3.05e-04 -1.31e-02 -2.28e-02  limit -4.96e-02 +- 2.7e-02  curve 1.88e-02 1.57e-02 1.98e-02  limit +1.98e-02 +- 4.1e-03  FAIL
+D 10: solutions [4, 5, 6]  miss +2.81e-02 +1.24e-02 +6.98e-04  limit -3.42e-02 +- 3.5e-02  curve 2.65e-02 1.53e-02 1.17e-02  limit +9.99e-03 +- 1.7e-03  FAIL
+D 11: solutions [4, 5, 6]  miss +5.19e-02 +3.44e-02 +2.10e-02  limit -2.10e-02 +- 4.2e-02  curve 3.48e-02 2.14e-02 1.37e-02  limit +3.65e-03 +- 1.0e-02  pass
+D 12: solutions [4, 5, 6]  miss +7.29e-02 +5.37e-02 +3.90e-02  limit -1.03e-02 +- 4.9e-02  curve 4.33e-02 2.79e-02 1.88e-02  limit +5.33e-03 +- 1.3e-02  pass
+D 14: solutions [5, 6, 7]  miss +8.64e-02 +6.95e-02 +5.59e-02  limit +2.52e-03 +- 5.3e-02  curve 4.18e-02 2.99e-02 2.20e-02  limit +6.45e-03 +- 1.6e-02  pass
+D 16: solutions [3, 4, 5]  miss +1.69e-01 +1.37e-01 +1.13e-01  limit +3.89e-02 +- 7.5e-02  curve 1.13e-01 7.80e-02 5.62e-02  limit +2.00e-02 +- 3.6e-02  pass
+D 19: solutions [7, 8, 9]  miss +1.09e-01 +9.54e-02 +8.37e-02  limit +2.10e-02 +- 6.3e-02  curve 4.76e-02 3.82e-02 3.16e-02  limit +1.55e-02 +- 1.6e-02  pass
+D 23: solutions [8, 9, 10]  miss +1.25e-01 +1.12e-01 +1.01e-01  limit +3.23e-02 +- 6.9e-02  curve 5.89e-02 5.00e-02 4.29e-02  limit +1.28e-02 +- 3.0e-02  pass
+D 28: solutions [9, 10, 11]  miss +1.41e-01 +1.29e-01 +1.18e-01  limit +4.29e-02 +- 7.5e-02  curve 7.38e-02 6.45e-02 5.67e-02  limit +1.84e-02 +- 3.8e-02  pass
+D 34: solutions [9, 10, 11]  miss +1.68e-01 +1.55e-01 +1.43e-01  limit +5.91e-02 +- 8.4e-02  curve 1.03e-01 9.08e-02 8.06e-02  limit +3.65e-02 +- 4.4e-02  pass
+D 46: solutions [9, 10, 11]  miss +2.09e-01 +1.94e-01 +1.81e-01  limit +8.29e-02 +- 9.8e-02  curve 1.59e-01 1.43e-01 1.29e-01  limit +4.88e-02 +- 8.0e-02  pass
+D 55: solutions [9, 10, 11]  miss +2.31e-01 +2.16e-01 +2.03e-01  limit +9.95e-02 +- 1.0e-01  curve 1.97e-01 1.79e-01 1.63e-01  limit +6.29e-02 +- 1.0e-01  pass
+D 64: solutions [9, 10, 11]  miss +2.50e-01 +2.34e-01 +2.20e-01  limit +1.13e-01 +- 1.1e-01  curve 2.31e-01 2.12e-01 1.95e-01  limit +6.50e-02 +- 1.3e-01  FAIL
+D 74: solutions [9, 10, 11]  miss +2.67e-01 +2.51e-01 +2.37e-01  limit +1.25e-01 +- 1.1e-01  curve 2.66e-01 2.45e-01 2.27e-01  limit +9.55e-02 +- 1.3e-01  FAIL
+D 79: solutions [9, 10, 11]  miss +2.74e-01 +2.58e-01 +2.44e-01  limit +1.29e-01 +- 1.2e-01  curve 2.82e-01 2.61e-01 2.43e-01  limit +9.41e-02 +- 1.5e-01  FAIL
+D 96: solutions [9, 10, 11]  miss +2.96e-01 +2.79e-01 +2.64e-01  limit +1.44e-01 +- 1.2e-01  curve 3.30e-01 3.09e-01 2.89e-01  limit +1.15e-01 +- 1.7e-01  FAIL
+D 3.2 to 8: 0 of 19 pass; fail at [3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 4.0, 4.2, 4.5, 4.8, 5.0, 5.3, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]

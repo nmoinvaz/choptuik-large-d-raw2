@@ -1,0 +1,14 @@
+/Users/nathan/Source/out-flip/raw3/r2/I1326-quiet-mm5 4
+/Users/nathan/Source/out-flip/raw3/r2/I1326-low4-mm5 25
+/Users/nathan/Source/out-flip/raw3/r2/I1326-s4low-win2 31
+/Users/nathan/Source/out-flip/raw3/r2/I1326-low5-mm5 42
+/Users/nathan/Source/out-flip/raw3/r2/I1326-third96-mm5 70
+/Users/nathan/Source/out-flip/raw3/r1/I1326-lowd-mm5 121
+/Users/nathan/Source/out-flip/raw3/r2/I1326-whole-d-dh170 124
+D 3.5: solution 3: wait 4.3969, abs(g) 0.9942, center 0.0369 (ray 0.0369); solution 4: wait 6.6471, abs(g) 0.9977, center 0.0039 (ray 0.0039)
+D 4: solution 2: wait 1.8857, abs(g) 0.9672, center 0.4552 (ray 0.4552); solution 3: wait 3.6756, abs(g) 0.9943, center 0.0760 (ray 0.0760); solution 4: wait 5.5226, abs(g) 0.9986, center 0.0120 (ray 0.0120)
+D 5: solution 2: wait 1.3160, abs(g) 0.9727, center 0.8046 (ray 0.8046); solution 3: wait 2.6337, abs(g) 0.9929, center 0.2154 (ray 0.2154); solution 4: wait 3.9436, abs(g) 0.9980, center 0.0581 (ray 0.0581)
+D 6: solution 2: wait 0.9401, abs(g) 0.9665, center 1.1718 (ray 1.1718); solution 3: wait 1.8888, abs(g) 0.9923, center 0.4538 (ray 0.4538); solution 4: wait 2.8364, abs(g) 0.9979, center 0.1759 (ray 0.1759); solution 5: wait 3.7900, abs(g) 0.9994, center 0.0678 (ray 0.0678)
+d ln(center)/d wait, lowest to highest solution, same t and ray, D 3.5 4 5 6: -0.999 -0.999 -1.000 -1.000 -1.000 -1.000 -1.000 -1.000
+cone abs(g) at mid-wait within 0.033 of 1; center against quiet_interval.center_rt: 7.1e-13
+falls with the wait

@@ -1,0 +1,29 @@
+limit_s_n exit 1: D 3.2 to 8: 0 of 19 pass; fail at [3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 4.0, 4.2, 4.5, 4.8, 5.0, 5.3, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]
+limit_s_n2 exit 1: D 3.2 to 8: 0 of 19 pass; fail at [3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 4.0, 4.2, 4.5, 4.8, 5.0, 5.3, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]
+limit_reverse exit 1: D 3.2 to 8: 0 of 19 pass; fail at [3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 4.0, 4.2, 4.5, 4.8, 5.0, 5.3, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]
+inside_s_n exit 1: 1138 rows
+inside_s_n2 exit 1: 1138 rows
+inside_swap exit 1: 1138 rows
+cone_eq exit 1: 124 states, largest residual 1.4e+00
+cone_s_n exit 1: 124 states, largest residual 1.0e-04
+counts_s_n exit 1: highest solution, D 3.5 to 6: |half period - wait - reversal| at most 1.2154; D 8: 0.0805
+collapse_planted exit 0: one curve
+collapse_planted_k exit 1: not one curve
+agree_M exit 1: 26 points also in solver/cauchy/data/cone_data.csv (hp's polar gauge): w differs by at most 1.0e-04
+center_planted exit 0: the center is a uniform collapse for most of the echo
+center_planted_off exit 1: the center is not a uniform collapse
+midwait_planted exit 1: falls with the wait
+midwait_shift exit 1: no exponential fall
+midwait_sign exit 1: no exponential fall
+plot_move exit 1: FAIL reversal.svg differs from the CSV's picture
+planted_s_n exit 1: ok   planted geometric sequence: limit -1.4e-20 +- 6.8e-05, ratio 0.150
+planted_offset exit 1: FAIL planted geometric sequence: limit +1.0e-02 +- 6.7e-05, ratio 0.150
+exact_s_n exit 1: 6 failed
+exact_law exit 1: 1 failed
+exact_coef exit 1: 11 failed
+family_s_n exit 1: 1 failed
+family_const exit 1: 7 failed
+family_frw exit 1: 1 failed
+family_brady exit 1: 2 failed
+family_horizon exit 1: 4 failed
+FAULTS-DONE
