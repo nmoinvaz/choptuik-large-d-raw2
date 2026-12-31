@@ -196,3 +196,18 @@ Forecast, s2_b aimed edge at p = -1e-3, -1e-5, -1e-7, +1e-7, +1e-5, +1e-3 (r44, 
 - Peaks 1 to 3 differ from p = 0 by more than 1 % at +-1e-3: 80 %; at +-1e-5: 35 %; at +-1e-7: 5 %.
 - At least one of the six ends in collapse: 55 %.
 - At least one holds 3 half echoes within 2 % of .0771: 25 %.
+
+### 03:44 UTC: round 4 part 2 (t5: final-outcome side, q auto, wide scan, bisection, ends read), cap 08:40 UTC
+Observed before this entry: s2_b p = -1e-3 collapses (peaks .09385 .40008), -1e-5 collapses, -1e-7 collapses (4 peaks, third .07589), +1e-3 fades (.07305 .06074 .00339), and p = 0 and +-1e-9 fade. So s2_b's p* lies in (-1e-7, -1e-9), with collapse on the negative side. Runs of r44 with aimfrom 3 measure q from the last three crossings already, so --q=auto changes a run only where the measured q leaves .15 to .40.
+Test of --q=auto on solution 1's data (r45), p = 0 and the lo end of r42 (3.7886796894208e-11): same peaks to 5 digits as r42 and the untuned run of r42, so 7 and 16 half echoes held: 90 %.
+Scan, aimed edge, final-outcome side, p = +-1e-7 .. +-1e-3 by decades (r46), s2_a and s2_c, plus s2_b's missing points:
+- s2_c changes outcome between +1e-9 and +1e-6 (its fifth peak rises with p, slope 7.5e5 per unit p, p* about +6e-8 by a linear read): 65 %; s2_c collapses at some negative p instead: 15 %; no change within 1e-3 either sign: 10 %.
+- s2_a (fifth peak flat to 4 digits at +-1e-9) changes outcome within |p| <= 1e-3: 85 %, and with |p| >= 1e-6: 75 %.
+- Each of the three families has exactly one change of outcome along the scan: 70 %.
+- No run ends in steps or past u*: 85 %.
+Bisection and ends (part b, c): width 1e-20 reached for each family; each tuned end shows at most one settling stage; at least one of the three families settles at .0545 within 2 % and period 2.3892 within 1 %: 70 %; all three: 55 %. Settled half echoes held per end: 6 to 12 (13.3 per half echo from a width ratio of 1e-12 gives 11 after the settling): 60 % within 6 to 12. A family that settles elsewhere (period away from both 2.3892 and 2.9026 by 3 % or more): 12 %.
+
+### 03:57 UTC: scores of r45, scan so far, forecast of the bisections (r47)
+r45 (--q=auto on solution 1's data): p = 0 holds 7 half echoes with peaks and 12 crossings equal to r34's run to 9 digits; the lo end of r42 holds 16 with the peaks of r42's lo end to 5 digits. The forecast (90 %) held. The measured q went outside .15 to .40 only at the last crossings of p = 0 (.466), after the run had left solution 1.
+Scan so far: s2_b collapses at p = -1e-7, -1e-5, -1e-3 and fades at -1e-9, 0, +1e-9, +1e-7, +1e-5, +1e-3, so p* in (-1e-7, -1e-9). s2_a and s2_c fade at 0 and +-1e-9 and collapse at +1e-5, +1e-4 (and +1e-3), so p* in (1e-9, 1e-5); s2_a fades at -1e-4 and -1e-3, s2_c ends past u* at -1e-4 and -1e-3 (side 0). Forecast: s2_c's change at positive p (65 %) held; s2_a's change was forecast within |p| <= 1e-3 with |p| >= 1e-6 (75 %): it is at 1e-5 or below (the 1e-6 and 1e-7 runs pending).
+Bisections, from the narrowest bracket of the scan to 1e-20 (4 processes in all): s2_b first with 2 processes, rounds of factor 3: 28 rounds of 3 to 6 min, done in 1.4 to 2.8 h: 70 %. No ZeroSide or BadEnds in s2_b: 75 %.
