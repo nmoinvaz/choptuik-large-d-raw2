@@ -1,0 +1,25 @@
+wrote /home/nathan/Source/out-sph2/r2/s2_D4.13_nt256.npz D 4.131250 nt 256 nodes 25 Delta 7.424317442885 {'c0_miss': '1.41e-07', 'p1_miss': '1.37e-06', 'mu': '2.02e-01', 'join': '4.08e-13'}
+  cx = c * (n - 1) * (a2 - 1) / x
+  ax = a * (p * p + m * m + (n - 1) * (1 - a2)) / (2 * x)
+  px = (-s.dt(p) + cx * p - c * p / x + pc) / (x - c)
+  mx = (-s.dt(m) - cx * m + c * m / x - pc) / (x + c)
+  a2 = a * a
+  ax = a * (p * p + m * m + (n - 1) * (1 - a2)) / (2 * x)
+  pc = n * c * (p + m) / (2 * x)
+  pc = n * c * (p + m) / (2 * x)
+  return ufunc(a, fct, axes=[(axis,), (), (axis,)], out=out)
+  r = np.fft.ifft(np.fft.fft(f, axis=-1) * s.ik, axis=-1)
+  mx = (-s.dt(m) - cx * m + c * m / x - pc) / (x + c)
+  px = (-s.dt(p) + cx * p - c * p / x + pc) / (x - c)
+  mx = (-s.dt(m) - cx * m + c * m / x - pc) / (x + c)
+  cx = c * (n - 1) * (a2 - 1) / x
+  pc = n * c * (p + m) / (2 * x)
+  px = (-s.dt(p) + cx * p - c * p / x + pc) / (x - c)
+  mx = (-s.dt(m) - cx * m + c * m / x - pc) / (x + c)
+   node errors 0.002:3.5e-04 0.003:4.2e-04 0.004:4.2e-04 0.006:5.9e-04 0.008:4.1e-04 0.01:1.9e-04 0.013:1.9e-04 0.016:1.3e-04 0.02:3.8e-05 0.025:2.3e-05 0.03:nan 0.04:nan 0.05:nan 0.07:nan 0.1:nan 0.14:nan 0.2:nan 0.3:nan 0.4:1.4e-09 0.5:1.8e-09 0.6:1.3e-09 0.7:1.4e-09 0.8:1.4e-09 0.9:1.2e+01
+FAIL the nodes against the equations integrated from the node below: largest relative difference 1.2e+01 at x 0.9 (bar 1e-03)
+ok   Background.check: momentum constraint 4.2e-05, phi_tr 5.8e-12 (bar 1e-03)
+
+real	0m23.679s
+user	0m23.331s
+sys	0m0.255s
