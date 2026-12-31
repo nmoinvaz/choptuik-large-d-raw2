@@ -223,3 +223,6 @@ Forecast: one stage at 10^-22 from the point's state, 3 threads, SOLVED by 07:50
 Score: the second setting from the point's state was SOLVED at 07:43, 2.2x10^-9 from the point (held), with an error by the
 rows of 8.9x10^-7.
 Forecast: 5 threads, SOLVED by 07:58 within 10^-8 of the point, error by the rows under 3x10^-7 (one in two).
+
+## Score of the second setting again (2026-12-31 07:50 UTC)
+SOLVED 07:49, 2.2x10^-9 from the point (forecast within 10^-8: held), error by the rows of the second setting 2.8x10^-9 (held).
