@@ -134,3 +134,9 @@ on solutions 2 and 3 (0.048, 0.036, 0.044; mean 0.043). The guesses 3.58, 3.36, 
 | m = 3 | 3.16 to 3.20 (extrapolated) | 3.22 | 3.21 |
 
 Number of pairs, counting the last one (ends 3.927, already found): 3.8: 1. 3.6: 2. 3.5: 2. 3.4: 3 (by 0.01 only). 3.3: 3. 3.2: 4 (by 0.02 only).
+
+### Score for m = 1 (2026-12-31 09:22 UTC)
+
+The pair ends at D 3.6496 on the full equations (rotation number 1.0000): r16/s4_m1.log. Predicted 3.64 (miss -0.010); the other guess 3.58 (-0.070);
+the leading drive alone 3.597. Both its rings were followed down to D 3.6 (traces -5.68 and +21.65): r16/s4_m1_rings.log. So two pairs at D 3.6, as
+forecast. m = 2 and m = 3 need states below 3.6.
