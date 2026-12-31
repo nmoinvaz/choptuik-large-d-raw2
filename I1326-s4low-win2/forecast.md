@@ -167,3 +167,9 @@ Forecast: 30 to 40 min, within 1e-9 of 18.1136190621529, constraint about 3e-7.
 Scored 15:33: D 3.225 on 160 SOLVED in 2036 s (40-80 min: no, 34 min), 19.7222537629122 (19.72 +- 0.01: yes), constraint 1.8e-6 (6e-6 to 1.5e-5: no, lower).
 
 Scored 15:43: D 3.45 other nodes SOLVED in 1775 s (30-40 min: yes), 1.1e-11 from 160 (within 1e-9: yes), constraint 2.9e-7 (about 3e-7: yes).
+
+Scored 15:48: D 3.2 on 160 with a 1e-10 first stage ran out of 30 Jacobians in the 1e-16 stage (7225 s; forecast of 45-80 min failed): Delta 19.9069829773 (19.92 +- 0.02: yes), constraint 1.4e-6, weak step 4.6e-5. State kept as walk/M160/3.2_unfinished.rts.
+
+## 2026-12-31 15:48 UTC: D 3.2 on 192 (3 threads) and on other nodes of 192 (2 threads), both from the unfinished 160 state; rt_indep.py of D 3.25 (1 thread)
+Forecast: each solve in 50 to 90 min, both at 19.906983 +- 2e-6 and within 1e-8 of each other, constraint 3e-7 to 8e-7.
+The independent check in 80 to 130 min, exit 0, segments and constraints within 5e-9.
