@@ -1,0 +1,15 @@
+C:\Users\nathan\Source\out-s4low\bin\rtshoot.exe newton C:/Users/nathan/Source/out-s4low/walk/M160/start_3.4.rts C:/Users/nathan/Source/out-s4low/walk/M160/3.4.rts.new --kc=328 --ks=240 --weak=352 --fast=1 --iter=24 --noise=1e-12,1e-16,1e-19 --tau_c=1e-9 --pass=1e-4 --tol=1e-8 --full=1
+  start Delta 18.45528479123474562791094045
+  jacobian 0: strong 6e-3 7e-6 3e-9 8e-12 4e-15 9e-18 4e-21 1e-23 5e-27 2e-29; Delta 18.45502407541856299561199634; 88 s, the factors at 50 s
+  jacobian 1: factors 51.4 s, subspaces 19.8 s, the small matrix 59.0 s
+  jacobian 1: 318 weak of sigma 3.6e-11 up, next 3.9e-3, f64 factors; Delta 18.45502407541856299561199634; 219 s, the factors at 139 s
+    the lowest: 3.611e-11 7.462e-10 2.582e-9 6.022e-9 1.121e-8 1.708e-8 2.516e-8 3.588e-8 4.679e-8 5.969e-8 7.248e-8 8.804e-8 1.297e-7 1.883e-7 2.839e-7 6.787e-7
+    noise 1e-12: strong 4e-4 1e-7 2e-10 1e-13 1e-16 2e-19 2e-22 3e-25 5e-28; C 7.2e-4; weak step 3.4e-3, Delta 18.45514255080848314512918787 +1.3e-4 +- 1.5e-8; 226 s
+    noise 1e-12: strong 2e-7 1e-10 1e-13 2e-16 3e-19 6e-22 1e-24 3e-27 9e-29; C 6.5e-8; weak step 7.4e-4, Delta 18.45526864122531774884909739 +3.1e-8 +- 1.5e-8; 233 s
+    noise 1e-12: strong 2e-7 1e-10 5e-14 1e-17 1e-20 2e-23 2e-26 8e-29; C 1.1e-8; weak step 6.0e-5, Delta 18.45526867207305599708120716 +5.4e-8 +- 1.5e-8; 239 s
+    noise 1e-16: strong 2e-9 5e-13 5e-16 3e-19 1e-21 7e-25 2e-27 3e-29; C 3.8e-9; weak step 3.1e-3, Delta 18.45526872632940282362851726 +1.2e-6 +- 8.8e-11; 245 s
+  jacobian 2: factors 49.0 s, subspaces 8.6 s, the small matrix 58.0 s
+  jacobian 2: 318 weak of sigma 1.7e-11 up, next 3.9e-3, f64 factors; Delta 18.45526872632940282362851726; 362 s, the factors at 294 s
+    the lowest: 1.662e-11 6.896e-10 2.502e-9 5.828e-9 1.109e-8 1.675e-8 2.503e-8 3.494e-8 4.631e-8 5.832e-8 7.149e-8 8.814e-8 1.290e-7 1.866e-7 2.722e-7 6.690e-7
+    noise 1e-16: strong 3e-13 1e-23 8e-29; C 3.8e-9; weak step 2.5e-3, Delta 18.45526872632940196364091595 +2.3e-8 +- 8.4e-11; 364 s
+    noise 1e-16: strong 9e-8 4e-12 6e-16 7e-20 5e-24 5e-28; C 6.9e-8; weak step 2.5e-7, Delta 18.45526874932283931681228373 +1.0e-9 +- 8.4e-11; 370 s
