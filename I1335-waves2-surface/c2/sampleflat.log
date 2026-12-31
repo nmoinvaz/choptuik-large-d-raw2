@@ -1,0 +1,3 @@
+C:\Users\nathan\Worktrees\choptuik-large-d\waves2\solver\newmath\waves_higher.py:366: RuntimeWarning: invalid value encountered in scalar divide
+  return float(F[:, -F.shape[1] // 8:].max() / F.max())
+FAIL ~/Source/out-waves2/c2\D3.531250000000008_flat_nq800.npz D 3.53125 M 64: Delta 2.909461836553, a in 1.000000..7.096581, c(0) 1.000000..1.000000, c(0) slicing against time map inf (bar 1e-04), between the x nodes inf (bar 1e-04), tau-series tail 2.3e-15 (bar 1e-04), series join 6.6e-13
