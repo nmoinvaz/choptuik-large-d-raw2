@@ -1,0 +1,28 @@
+  2second: order 2: n 1.3590 at x 0.20146 y -0.38491
+  2second: order 3: n 1.3032 at x 0.19819 y -0.41815
+  2second: order 4: n 1.2165 at x 0.20041 y -0.35144
+  2second: D 3.33829 n by order 1.3763 1.3590 1.3032 1.2165 (whole number 1)
+FAIL 2second the harmonics add up to the bracket: relative difference 2.0e+00 (bar 2e-3)
+    harmonic 1: bracket term alone moves n by -0.0174
+    harmonic 2: bracket term alone moves n by +0.0001
+    harmonic 3: bracket term alone moves n by -0.0000
+    harmonic 4: bracket term alone moves n by +0.0000
+  3third: order 2: n 2.3260 at x 0.13413 y -0.26511
+  3third: order 3: n 2.2917 at x 0.12148 y -0.31380
+  3third: order 4: n 1.8463 at x 0.12589 y -0.04345
+  3third: D 3.25372 n by order 2.3592 2.3260 2.2917 1.8463 (whole number 2)
+FAIL 3third the harmonics add up to the bracket: relative difference 2.0e+00 (bar 2e-3)
+    harmonic 1: bracket term alone moves n by -0.0277
+    harmonic 2: bracket term alone moves n by -0.0045
+    harmonic 3: bracket term alone moves n by +0.0003
+    harmonic 4: bracket term alone moves n by -0.0000
+  3second: order 2: n 1.5239 at x 0.16509 y -0.34107
+  3second: order 3: n 1.4087 at x 0.16087 y -0.39478
+  3second: order 4: n 1.2073 at x 0.16597 y -0.18468
+  3second: D 3.5052 n by order 1.5578 1.5239 1.4087 1.2073 (whole number 1)
+FAIL 3second the harmonics add up to the bracket: relative difference 2.0e+00 (bar 2e-3)
+    harmonic 1: bracket term alone moves n by -0.0325
+    harmonic 2: bracket term alone moves n by -0.0015
+    harmonic 3: bracket term alone moves n by +0.0003
+    harmonic 4: bracket term alone moves n by +0.0000
+FAILED: 2second the harmonics add up to the bracket, 3third the harmonics add up to the bracket, 3second the harmonics add up to the bracket

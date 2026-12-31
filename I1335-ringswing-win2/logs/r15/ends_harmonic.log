@@ -1,0 +1,31 @@
+FAIL 2second ham true end at s = 1: D_end(1) 3.469510 against 3.33829
+  2second ham: s 0.80436 D_end 3.4752372 x 0.21783 y -0.40580
+  2second ham: s 0.63606 D_end 3.4799766 x 0.22054 y -0.41918
+  2second ham: s 0.49304 D_end 3.4838712 x 0.22287 y -0.42964
+  2second ham: s 0.37325 D_end 3.4870412 x 0.22487 y -0.43775
+  2second ham: s 0.30000 D_end 3.4889387 x 0.22612 y -0.44241
+  2second ham: s 0.21539 D_end 3.4910924 x 0.22760 y -0.44748
+  2second ham: s 0.14840 D_end 3.4927691 x 0.22882 y -0.45123
+  2second ham: s 0.10000 D_end 3.4939659 x 0.22976 y -0.45376
+  2second ham: s 0.06124 D_end 3.4949175 x 0.23059 y -0.45562
+  2second ham: s 0.03406 D_end 3.4955835 x 0.23125 y -0.45679
+  2second ham: s 0.03000 D_end 3.4956833 x 0.23136 y -0.45695
+  2second ham: s 0.01395 D_end 3.4966432 x 0.23233 y -0.44072
+  2second ham: s 0.01248 D_end 3.4966184 x 0.23237 y -0.44139
+  2second ham: s 0.01061 D_end 3.4965872 x 0.23242 y -0.44233
+  2second ham: s 0.01000 D_end 3.4965772 x 0.23243 y -0.44265
+  2second ham: s 0.00702 D_end 3.4965296 x 0.23253 y -0.44449
+  2second ham: s 0.00393 D_end 3.4964838 x 0.23267 y -0.44703
+  2second ham: s 0.00300 D_end 3.4964711 x 0.23272 y -0.44806
+  2second ham: s 0.00100 D_end 3.4964478 x 0.23291 y -0.45135
+  2second ham: s 0.001 D_end 3.4964478 shift from s = 0 -3.179e-03 rotation 1.0000
+  2second ham: s 0.003 D_end 3.4964711 shift from s = 0 -3.155e-03 rotation 1.0000
+  2second ham: s 0.01 D_end 3.4965772 shift from s = 0 -3.049e-03 rotation 1.0000
+  2second ham: s 0.03 D_end 3.4956833 shift from s = 0 -3.943e-03 rotation 1.0000
+  2second ham: s 0.1 D_end 3.4939659 shift from s = 0 -5.660e-03 rotation 1.0000
+  2second ham: s 0.3 D_end 3.4889387 shift from s = 0 -1.069e-02 rotation 1.0000
+  2second ham: s 1 D_end 3.4695103 shift from s = 0 -3.012e-02 rotation 1.0000
+  2second ham: D_end(0) 3.4996264; power of s over 0.001 to 0.01: -0.018
+FAIL 2second ham the line reaches the averaged end: s -> 0 gives 3.496426, the averaged ring 3.499626
+FAIL 2second ham bar: power of s within 0.05 of 2/3: -0.018
+FAILED: 2second ham true end at s = 1, 2second ham the line reaches the averaged end, 2second ham bar: power of s within 0.05 of 2/3

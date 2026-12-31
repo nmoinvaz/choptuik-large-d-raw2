@@ -1,0 +1,29 @@
+PASS 2second inv2 true end at s = 1: D_end(1) 3.338275 against 3.33829
+  2second inv2: s 0.80436 D_end 3.3504413 x 0.23136 y -1.10459
+  2second inv2: s 0.63606 D_end 3.3640368 x 0.23372 y -1.09109
+  2second inv2: s 0.49304 D_end 3.3784981 x 0.23600 y -1.06431
+  2second inv2: s 0.37325 D_end 3.3932748 x 0.23805 y -1.02687
+  2second inv2: s 0.30000 D_end 3.4038595 x 0.23932 y -0.99472
+  2second inv2: s 0.21539 D_end 3.4180435 x 0.24076 y -0.94510
+  2second inv2: s 0.14840 D_end 3.4313526 x 0.24176 y -0.89151
+  2second inv2: s 0.10000 D_end 3.4427185 x 0.24230 y -0.83949
+  2second inv2: s 0.06124 D_end 3.4535783 x 0.24246 y -0.78273
+  2second inv2: s 0.03406 D_end 3.4629023 x 0.24221 y -0.72580
+  2second inv2: s 0.03000 D_end 3.4645056 x 0.24212 y -0.71491
+  2second inv2: s 0.01395 D_end 3.4718434 x 0.24142 y -0.65847
+  2second inv2: s 0.01000 D_end 3.4740639 x 0.24108 y -0.63824
+  2second inv2: s 0.00308 D_end 3.4789834 x 0.23993 y -0.58274
+  2second inv2: s 0.00300 D_end 3.4790528 x 0.23991 y -0.58178
+  2second inv2: s 0.00100 D_end 3.4811863 x 0.23903 y -0.54707
+  2second inv2: s 0.001 D_end 3.4811863 shift from s = 0 -2.003e-03 rotation 1.0000
+  2second inv2: s 0.003 D_end 3.4790528 shift from s = 0 -4.136e-03 rotation 1.0000
+  2second inv2: s 0.01 D_end 3.4740639 shift from s = 0 -9.125e-03 rotation 1.0000
+  2second inv2: s 0.03 D_end 3.4645056 shift from s = 0 -1.868e-02 rotation 1.0000
+  2second inv2: s 0.1 D_end 3.4427185 shift from s = 0 -4.047e-02 rotation 1.0000
+  2second inv2: s 0.3 D_end 3.4038595 shift from s = 0 -7.933e-02 rotation 1.0000
+  2second inv2: s 1 D_end 3.3382752 shift from s = 0 -1.449e-01 rotation 1.0000
+  2second inv2: D_end(0) 3.4831892; power of s over 0.001 to 0.01: 0.659
+PASS 2second inv2 the line reaches the averaged end: s -> 0 gives 3.483162, the averaged ring 3.483189
+PASS 2second inv2 bar: power of s within 0.05 of 2/3: 0.659
+8 rows in D:/choptuik-ringswing-out/r4/ends/ends_2second_inv2.csv
+all checks passed

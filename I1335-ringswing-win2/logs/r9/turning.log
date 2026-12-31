@@ -1,0 +1,180 @@
+    order 2 s 0.001: D_end 3.460437, |w| 0.0000
+    order 2 s 0.003: D_end 3.460437, |w| 0.0000
+    order 2 s 0.01: D_end 3.460437, |w| 0.0000
+    order 2 s 0.03: D_end 3.460439, |w| 0.0000
+    order 2 s 0.1: D_end 3.460458, |w| 0.0000
+    order 2 s 0.3: D_end 3.460625, |w| 0.0003
+    order 2 s 1: D_end 3.462521, |w| 0.0031
+  1last order 2 s 0.001: D_end 3.460437, minus the full equations +2.63e-10
+  1last order 2 s 0.003: D_end 3.460437, minus the full equations -9.83e-10
+  1last order 2 s 0.01: D_end 3.460437, minus the full equations -1.24e-08
+  1last order 2 s 0.03: D_end 3.460439, minus the full equations -1.10e-07
+  1last order 2 s 0.1: D_end 3.460458, minus the full equations -1.23e-06
+  1last order 2 s 0.3: D_end 3.460625, minus the full equations -1.14e-05
+  1last order 2 s 1: D_end 3.462521, minus the full equations -1.35e-04
+    order 3 s 0.001: D_end 3.460437, |w| 0.0000
+    order 3 s 0.003: D_end 3.460437, |w| 0.0000
+    order 3 s 0.01: D_end 3.460437, |w| 0.0000
+    order 3 s 0.03: D_end 3.460440, |w| 0.0000
+    order 3 s 0.1: D_end 3.460471, |w| 0.0000
+    order 3 s 0.3: D_end 3.460745, |w| 0.0002
+    order 3 s 1: D_end 3.463841, |w| 0.0020
+  1last order 3 s 0.001: D_end 3.460437, minus the full equations +1.60e-09
+  1last order 3 s 0.003: D_end 3.460437, minus the full equations +1.10e-08
+  1last order 3 s 0.01: D_end 3.460437, minus the full equations +1.21e-07
+  1last order 3 s 0.03: D_end 3.460440, minus the full equations +1.09e-06
+  1last order 3 s 0.1: D_end 3.460471, minus the full equations +1.21e-05
+  1last order 3 s 0.3: D_end 3.460745, minus the full equations +1.09e-04
+  1last order 3 s 1: D_end 3.463841, minus the full equations +1.19e-03
+  2second s 0.001: D_end 3.497812, leading formula 3.497792; n - m exact 0.00405 leading 0.00409 (+1.1 %); merged ring at |w| 0.0321, leading 0.0320
+  2second s 0.003: D_end 3.495867, leading formula 3.495809; n - m exact 0.00839 leading 0.00851 (+1.5 %); merged ring at |w| 0.0464, leading 0.0462
+  2second s 0.01: D_end 3.491289, leading formula 3.491095; n - m exact 0.01860 leading 0.01903 (+2.3 %); merged ring at |w| 0.0697, leading 0.0696
+  2second s 0.03: D_end 3.482417, leading formula 3.481815; n - m exact 0.03842 leading 0.03976 (+3.5 %); merged ring at |w| 0.1011, leading 0.1018
+  2second s 0.1: D_end 3.461685, leading formula 3.459470; n - m exact 0.08493 leading 0.08979 (+5.7 %); merged ring at |w| 0.1521, leading 0.1570
+  2second s 0.3: D_end 3.422201, leading formula 3.413844; n - m exact 0.17482 leading 0.19264 (+10.2 %); merged ring at |w| 0.2183, leading 0.2405
+  2second s 1: D_end 3.338275, leading formula 3.289197; n - m exact 0.37632 leading 0.47093 (+25.1 %); merged ring at |w| 0.3002, leading 0.4060
+    order 2 s 0.001: D_end 3.497809, |w| 0.0319
+    order 2 s 0.003: D_end 3.495854, |w| 0.0460
+    order 2 s 0.01: D_end 3.491225, |w| 0.0688
+    order 2 s 0.03: D_end 3.482127, |w| 0.0992
+    order 2 s 0.1: D_end 3.460029, |w| 0.1482
+    order 2 s 0.3: D_end 3.412693, |w| 0.2126
+    order 2 s 1: D_end 3.159356, |w| 0.3224
+  2second order 2 s 0.001: D_end 3.497809, minus the full equations -2.85e-06
+  2second order 2 s 0.003: D_end 3.495854, minus the full equations -1.27e-05
+  2second order 2 s 0.01: D_end 3.491225, minus the full equations -6.37e-05
+  2second order 2 s 0.03: D_end 3.482127, minus the full equations -2.90e-04
+  2second order 2 s 0.1: D_end 3.460029, minus the full equations -1.66e-03
+  2second order 2 s 0.3: D_end 3.412693, minus the full equations -9.51e-03
+  2second order 2 s 1: D_end 3.159356, minus the full equations -1.79e-01
+    order 3 s 0.001: D_end 3.497814, |w| 0.0320
+    order 3 s 0.003: D_end 3.495877, |w| 0.0464
+    order 3 s 0.01: D_end 3.491342, |w| 0.0703
+    order 3 s 0.03: D_end 3.482675, |w| 0.1045
+    order 3 s 0.1: D_end 3.463502, |w| 0.1735
+    order 3: the fold is lost above s = 0.138
+  2second order 3 s 0.001: D_end 3.497814, minus the full equations +2.26e-06
+  2second order 3 s 0.003: D_end 3.495877, minus the full equations +9.77e-06
+  2second order 3 s 0.01: D_end 3.491342, minus the full equations +5.27e-05
+  2second order 3 s 0.03: D_end 3.482675, minus the full equations +2.58e-04
+  2second order 3 s 0.1: D_end 3.463502, minus the full equations +1.82e-03
+    order 2 s 0.001: D_end 3.737607, |w| 0.0000
+    order 2 s 0.003: D_end 3.737607, |w| 0.0000
+    order 2 s 0.01: D_end 3.737607, |w| 0.0000
+    order 2 s 0.03: D_end 3.737612, |w| 0.0000
+    order 2 s 0.1: D_end 3.737669, |w| 0.0001
+    order 2 s 0.3: D_end 3.738167, |w| 0.0007
+    order 2 s 1: D_end 3.743744, |w| 0.0079
+  2last order 2 s 0.001: D_end 3.737607, minus the full equations +3.01e-09
+  2last order 2 s 0.003: D_end 3.737607, minus the full equations +2.29e-08
+  2last order 2 s 0.01: D_end 3.737607, minus the full equations +2.54e-07
+  2last order 2 s 0.03: D_end 3.737612, minus the full equations +2.29e-06
+  2last order 2 s 0.1: D_end 3.737669, minus the full equations +2.55e-05
+  2last order 2 s 0.3: D_end 3.738167, minus the full equations +2.31e-04
+  2last order 2 s 1: D_end 3.743744, minus the full equations +2.52e-03
+    order 3 s 0.001: D_end 3.737607, |w| 0.0000
+    order 3 s 0.003: D_end 3.737607, |w| 0.0000
+    order 3 s 0.01: D_end 3.737608, |w| 0.0000
+    order 3 s 0.03: D_end 3.737620, |w| 0.0000
+    order 3 s 0.1: D_end 3.737754, |w| 0.0000
+    order 3 s 0.3: D_end 3.738928, |w| 0.0003
+    order 3 s 1: D_end 3.751776, |w| 0.0026
+  2last order 3 s 0.001: D_end 3.737607, minus the full equations +1.15e-08
+  2last order 3 s 0.003: D_end 3.737607, minus the full equations +9.90e-08
+  2last order 3 s 0.01: D_end 3.737608, minus the full equations +1.10e-06
+  2last order 3 s 0.03: D_end 3.737620, minus the full equations +9.90e-06
+  2last order 3 s 0.1: D_end 3.737754, minus the full equations +1.10e-04
+  2last order 3 s 0.3: D_end 3.738928, minus the full equations +9.92e-04
+  2last order 3 s 1: D_end 3.751776, minus the full equations +1.06e-02
+  3third s 0.001: D_end 3.354993, leading formula 3.354978; n - m exact 0.00408 leading 0.00413 (+1.2 %); merged ring at |w| 0.0337, leading 0.0336
+  3third s 0.003: D_end 3.353648, leading formula 3.353601; n - m exact 0.00846 leading 0.00861 (+1.8 %); merged ring at |w| 0.0487, leading 0.0485
+  3third s 0.01: D_end 3.350499, leading formula 3.350327; n - m exact 0.01873 leading 0.01928 (+3.0 %); merged ring at |w| 0.0731, leading 0.0727
+  3third s 0.03: D_end 3.344472, leading formula 3.343888; n - m exact 0.03851 leading 0.04040 (+4.9 %); merged ring at |w| 0.1062, leading 0.1057
+  3third s 0.1: D_end 3.330818, leading formula 3.328432; n - m exact 0.08395 leading 0.09167 (+9.2 %); merged ring at |w| 0.1597, leading 0.1606
+  3third s 0.3: D_end 3.306363, leading formula 3.297293; n - m exact 0.16765 leading 0.19679 (+17.4 %); merged ring at |w| 0.2282, leading 0.2389
+  3third s 1: D_end 3.253769, leading formula 3.216734; n - m exact 0.35901 leading 0.47312 (+31.8 %); merged ring at |w| 0.3192, leading 0.3824
+    order 2 s 0.001: D_end 3.354991, |w| 0.0335
+    order 2 s 0.003: D_end 3.353639, |w| 0.0482
+    order 2 s 0.01: D_end 3.350450, |w| 0.0719
+    order 2 s 0.03: D_end 3.344245, |w| 0.1030
+    order 2 s 0.1: D_end 3.329666, |w| 0.1513
+    order 2 s 0.3: D_end 3.302083, |w| 0.2100
+    order 2 s 1: D_end 3.252832, |w| 0.2859
+  3third order 2 s 0.001: D_end 3.354991, minus the full equations -2.01e-06
+  3third order 2 s 0.003: D_end 3.353639, minus the full equations -9.24e-06
+  3third order 2 s 0.01: D_end 3.350450, minus the full equations -4.95e-05
+  3third order 2 s 0.03: D_end 3.344245, minus the full equations -2.27e-04
+  3third order 2 s 0.1: D_end 3.329666, minus the full equations -1.15e-03
+  3third order 2 s 0.3: D_end 3.302083, minus the full equations -4.28e-03
+  3third order 2 s 1: D_end 3.252832, minus the full equations -9.37e-04
+    order 3 s 0.001: D_end 3.354994, |w| 0.0336
+    order 3 s 0.003: D_end 3.353652, |w| 0.0486
+    order 3 s 0.01: D_end 3.350522, |w| 0.0731
+    order 3 s 0.03: D_end 3.344605, |w| 0.1068
+    order 3 s 0.1: D_end 3.331904, |w| 0.1660
+    order 3: the fold is lost above s = 0.205
+  3third order 3 s 0.001: D_end 3.354994, minus the full equations +8.11e-07
+  3third order 3 s 0.003: D_end 3.353652, minus the full equations +3.83e-06
+  3third order 3 s 0.01: D_end 3.350522, minus the full equations +2.29e-05
+  3third order 3 s 0.03: D_end 3.344605, minus the full equations +1.33e-04
+  3third order 3 s 0.1: D_end 3.331904, minus the full equations +1.09e-03
+  3second s 0.001: D_end 3.716949, leading formula 3.716928; n - m exact 0.00702 leading 0.00707 (+0.8 %); merged ring at |w| 0.0304, leading 0.0304
+  3second s 0.003: D_end 3.714064, leading formula 3.714006; n - m exact 0.01452 leading 0.01467 (+1.0 %); merged ring at |w| 0.0439, leading 0.0440
+  3second s 0.01: D_end 3.707282, leading formula 3.707112; n - m exact 0.03209 leading 0.03253 (+1.4 %); merged ring at |w| 0.0658, leading 0.0663
+  3second s 0.03: D_end 3.694189, leading formula 3.693743; n - m exact 0.06581 leading 0.06698 (+1.8 %); merged ring at |w| 0.0949, leading 0.0973
+  3second s 0.1: D_end 3.663948, leading formula 3.662526; n - m exact 0.14307 leading 0.14680 (+2.6 %); merged ring at |w| 0.1398, leading 0.1510
+  3second s 0.3: D_end 3.608394, leading formula 3.602516; n - m exact 0.28491 leading 0.30028 (+5.4 %); merged ring at |w| 0.1876, leading 0.2318
+  3second s 1: D_end 3.505212, leading formula 3.460731; n - m exact 0.55776 leading 0.67343 (+20.7 %); merged ring at |w| 0.1886, leading 0.3839
+    order 2 s 0.001: D_end 3.716945, |w| 0.0302
+    order 2 s 0.003: D_end 3.714045, |w| 0.0436
+    order 2 s 0.01: D_end 3.707184, |w| 0.0650
+    order 2 s 0.03: D_end 3.693737, |w| 0.0936
+    order 2 s 0.1: D_end 3.661361, |w| 0.1386
+    order 2 s 0.3: D_end 3.594159, |w| 0.1958
+    order 2 s 1: D_end 3.369446, |w| 0.2823
+  3second order 2 s 0.001: D_end 3.716945, minus the full equations -4.46e-06
+  3second order 2 s 0.003: D_end 3.714045, minus the full equations -1.94e-05
+  3second order 2 s 0.01: D_end 3.707184, minus the full equations -9.87e-05
+  3second order 2 s 0.03: D_end 3.693737, minus the full equations -4.52e-04
+  3second order 2 s 0.1: D_end 3.661361, minus the full equations -2.59e-03
+  3second order 2 s 0.3: D_end 3.594159, minus the full equations -1.42e-02
+  3second order 2 s 1: D_end 3.369446, minus the full equations -1.36e-01
+    order 3 s 0.001: D_end 3.716956, |w| 0.0305
+    order 3 s 0.003: D_end 3.714097, |w| 0.0443
+    order 3 s 0.01: D_end 3.707452, |w| 0.0676
+    order 3 s 0.03: D_end 3.695015, |w| 0.1026
+    order 3: the fold is lost above s = 0.0727
+  3second order 3 s 0.001: D_end 3.716956, minus the full equations +7.30e-06
+  3second order 3 s 0.003: D_end 3.714097, minus the full equations +3.23e-05
+  3second order 3 s 0.01: D_end 3.707452, minus the full equations +1.70e-04
+  3second order 3 s 0.03: D_end 3.695015, minus the full equations +8.26e-04
+    order 2 s 0.001: D_end 3.898401, |w| 0.0000
+    order 2 s 0.003: D_end 3.898401, |w| 0.0000
+    order 2 s 0.01: D_end 3.898403, |w| 0.0000
+    order 2 s 0.03: D_end 3.898416, |w| 0.0000
+    order 2 s 0.1: D_end 3.898564, |w| 0.0002
+    order 2 s 0.3: D_end 3.899868, |w| 0.0022
+    order 2 s 1: D_end 3.914154, |w| 0.0245
+  3last order 2 s 0.001: D_end 3.898401, minus the full equations +4.82e-08
+  3last order 2 s 0.003: D_end 3.898401, minus the full equations +4.30e-07
+  3last order 2 s 0.01: D_end 3.898403, minus the full equations +4.78e-06
+  3last order 2 s 0.03: D_end 3.898416, minus the full equations +4.31e-05
+  3last order 2 s 0.1: D_end 3.898564, minus the full equations +4.82e-04
+  3last order 2 s 0.3: D_end 3.899868, minus the full equations +4.37e-03
+  3last order 2 s 1: D_end 3.914154, minus the full equations +4.37e-02
+    order 3 s 0.001: D_end 3.898401, |w| 0.0000
+    order 3 s 0.003: D_end 3.898401, |w| 0.0000
+    order 3 s 0.01: D_end 3.898404, |w| 0.0000
+    order 3 s 0.03: D_end 3.898429, |w| 0.0000
+    order 3 s 0.1: D_end 3.898711, |w| 0.0001
+    order 3 s 0.3: D_end 3.901201, |w| 0.0009
+    order 3 s 1: D_end 3.928443, |w| 0.0081
+  3last order 3 s 0.001: D_end 3.898401, minus the full equations +6.28e-08
+  3last order 3 s 0.003: D_end 3.898401, minus the full equations +5.62e-07
+  3last order 3 s 0.01: D_end 3.898404, minus the full equations +6.24e-06
+  3last order 3 s 0.03: D_end 3.898429, minus the full equations +5.63e-05
+  3last order 3 s 0.1: D_end 3.898711, minus the full equations +6.29e-04
+  3last order 3 s 0.3: D_end 3.901201, minus the full equations +5.70e-03
+  3last order 3 s 1: D_end 3.928443, minus the full equations +5.79e-02
+84 rows in D:/choptuik-ringswing-out/r9/ring_resonance_turning.csv
+all checks passed

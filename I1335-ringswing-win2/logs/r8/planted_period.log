@@ -1,0 +1,12 @@
+FAIL rotation number om 2.3 eps 0.2: 2.51717631 against 2.28885438
+FAIL rotation number om 1.2 eps 0.15: 1.30335046 against 1.18373972
+FAIL rotation number om 0.2 eps 0.1: 0.24164426 against 0.21715729
+  series to order 1: 0.0500000000 exact 0.0571682035 miss 7.17e-03
+  series to order 2: 0.0564000000 exact 0.0571682035 miss 7.68e-04
+  series to order 3: 0.0570400000 exact 0.0571682035 miss 1.28e-04
+  series to order 4: 0.0571449600 exact 0.0571682035 miss 2.32e-05
+  series to order 5: 0.0571636480 exact 0.0571682035 miss 4.56e-06
+  series to order 6: 0.0571672699 exact 0.0571682035 miss 9.34e-07
+PASS series against the exact frequency: misses 7.2e-03 7.7e-04 1.3e-04 ... 9.3e-07
+PASS normal form kappa against orbit periods: periods 0.45385, normal form 0.45385
+FAILED: rotation number om 2.3 eps 0.2, rotation number om 1.2 eps 0.15, rotation number om 0.2 eps 0.1

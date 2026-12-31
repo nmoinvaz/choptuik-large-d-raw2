@@ -1,0 +1,34 @@
+  2second s 0.001: D_end 3.497812, leading formula 3.497792; n - m exact 0.00405 leading 0.00409 (+1.1 %); merged ring at |w| 0.0321, leading 0.0320
+  2second s 0.003: D_end 3.495867, leading formula 3.495809; n - m exact 0.00839 leading 0.00851 (+1.5 %); merged ring at |w| 0.0464, leading 0.0462
+  2second s 0.01: D_end 3.491289, leading formula 3.491095; n - m exact 0.01860 leading 0.01903 (+2.3 %); merged ring at |w| 0.0697, leading 0.0696
+  2second s 0.03: D_end 3.482417, leading formula 3.481815; n - m exact 0.03842 leading 0.03976 (+3.5 %); merged ring at |w| 0.1011, leading 0.1018
+  2second s 0.1: D_end 3.461685, leading formula 3.459470; n - m exact 0.08493 leading 0.08979 (+5.7 %); merged ring at |w| 0.1521, leading 0.1570
+  2second s 0.3: D_end 3.422201, leading formula 3.413844; n - m exact 0.17482 leading 0.19264 (+10.2 %); merged ring at |w| 0.2183, leading 0.2405
+  2second s 1: D_end 3.338275, leading formula 3.289197; n - m exact 0.37632 leading 0.47093 (+25.1 %); merged ring at |w| 0.3002, leading 0.4060
+    order 2 s 0.001: D_end 3.497809, |w| 0.0319
+    order 2 s 0.003: D_end 3.495854, |w| 0.0460
+    order 2 s 0.01: D_end 3.491225, |w| 0.0688
+    order 2 s 0.03: D_end 3.482127, |w| 0.0992
+    order 2 s 0.1: D_end 3.460029, |w| 0.1482
+    order 2 s 0.3: D_end 3.412693, |w| 0.2126
+    order 2 s 1: D_end 3.159356, |w| 0.3224
+  2second order 2 s 0.001: D_end 3.497809, minus the full equations -2.85e-06
+  2second order 2 s 0.003: D_end 3.495854, minus the full equations -1.27e-05
+  2second order 2 s 0.01: D_end 3.491225, minus the full equations -6.37e-05
+  2second order 2 s 0.03: D_end 3.482127, minus the full equations -2.90e-04
+  2second order 2 s 0.1: D_end 3.460029, minus the full equations -1.66e-03
+  2second order 2 s 0.3: D_end 3.412693, minus the full equations -9.51e-03
+  2second order 2 s 1: D_end 3.159356, minus the full equations -1.79e-01
+    order 3 s 0.001: D_end 3.497814, |w| 0.0320
+    order 3 s 0.003: D_end 3.495877, |w| 0.0464
+    order 3 s 0.01: D_end 3.491342, |w| 0.0703
+    order 3 s 0.03: D_end 3.482675, |w| 0.1045
+    order 3 s 0.1: D_end 3.463502, |w| 0.1735
+    order 3: the fold is lost above s = 0.138
+  2second order 3 s 0.001: D_end 3.497814, minus the full equations +2.26e-06
+  2second order 3 s 0.003: D_end 3.495877, minus the full equations +9.77e-06
+  2second order 3 s 0.01: D_end 3.491342, minus the full equations +5.27e-05
+  2second order 3 s 0.03: D_end 3.482675, minus the full equations +2.58e-04
+  2second order 3 s 0.1: D_end 3.463502, minus the full equations +1.82e-03
+14 rows in D:/choptuik-ringswing-out/r5/resonant_2second.csv
+all checks passed

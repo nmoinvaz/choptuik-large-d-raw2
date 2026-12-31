@@ -105,3 +105,17 @@ gives 0.87 for m = 1 and has run 20 to 30 % high). Its other parts I have not ex
 
 So the number of pairs is 1 at D 3.8, 2 at 3.6 and 3.5, 3 at 3.4 and 3.3, 4 at 3.2 (that one by a margin of 0.01 only, so not to be relied on).
 Each D is good to perhaps 0.05: a judgment, not a computed bar.
+
+## Test of the extra pairs just above D = 3 (written 2026-12-31 09:10 UTC, states fetched and sampled, nothing computed on them)
+
+Solutions 2 and 3 (ends known: 3.0482, and 3.0188 with 3.0060 below):
+
+* Sharpest test: the rotation number of the extra pair's rings, on the full equations, is a whole number where they meet: 2 for solution 2 and
+  3 for solution 3. If it is another number, or not whole, the rule that these are the next resonances is wrong.
+* n of the averaged ring (mean of the Hamiltonian) at the known end is above 2 (solution 2) and 3 (solution 3), by delta of order 0.3 or less,
+  delta from harmonic 2 and 3.
+* The predicted end n - m = delta falls within 0.03 of the true one for both. For solution 3, t5's offset of 0.015 is reduced but perhaps not removed.
+* Solution 3 at D 3.0060: n - 3 does not fall below 0 there; the lower end comes from delta growing toward D = 3 faster than n. Low confidence.
+
+Scores of the two run forecasts: normal ended 08:35 (forecast 08:15), all checks passed (the failure it allowed for did not happen). resonant ended 09:13
+(forecast 08:45), table the same byte for byte.

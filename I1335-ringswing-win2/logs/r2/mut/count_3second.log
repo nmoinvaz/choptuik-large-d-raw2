@@ -1,0 +1,36 @@
+PASS 3second end: D_end 3.505212 against the stored 3.5052 (bar 2e-4)
+  3second D 3.5052089 unstable x 0.163362 turns 2.96767 trace -2.5478 rotation 1.50000 max step 0.26
+  3second D 3.5052019 unstable x 0.163360 turns 2.96769 trace -2.54817 rotation 1.50000 max step 0.26
+  3second D 3.5051819 unstable x 0.163354 turns 2.96775 trace -2.54921 rotation 1.50000 max step 0.26
+  3second D 3.5051119 unstable x 0.163334 turns 2.96794 trace -2.55283 rotation 1.50000 max step 0.26
+  3second D 3.5049119 unstable x 0.163276 turns 2.96850 trace -2.56305 rotation 1.50000 max step 0.26
+  3second D 3.5042119 unstable x 0.163076 turns 2.97045 trace -2.59715 rotation 1.50000 max step 0.27
+  3second D 3.5022119 unstable x 0.162538 turns 2.97603 trace -2.68153 rotation 1.50000 max step 0.27
+  3second D 3.5000000 unstable x 0.161990 turns 2.98220 trace -2.75493 rotation 1.50000 max step 0.27
+  3second D 3.4952119 unstable x 0.160955 turns 2.99560 trace -2.85582 rotation 1.50000 max step 0.27
+  3second D 3.450000 fewer turns: not found
+  3second D 3.400000 fewer turns: not found
+  3second D 3.350000 fewer turns: not found
+  3second D 3.300000 fewer turns: not found
+  3second D 3.260000 fewer turns: not found
+  3second D 3.220000 fewer turns: not found
+  3second D 3.200000 fewer turns: not found
+  3second D 3.5052089 unstable x 0.163362 turns 2.96767 trace -2.5478 rotation 1.50000 max step 0.26
+  3second D 3.5052019 unstable x 0.163360 turns 2.96769 trace -2.54817 rotation 1.50000 max step 0.26
+  3second D 3.5051819 unstable x 0.163354 turns 2.96775 trace -2.54921 rotation 1.50000 max step 0.26
+  3second D 3.5051119 unstable x 0.163334 turns 2.96794 trace -2.55283 rotation 1.50000 max step 0.26
+  3second D 3.5049119 unstable x 0.191084 turns 2.97375 trace +11.7412 rotation 1.00000 max step 0.26
+  3second D 3.5042119 unstable x 0.191366 turns 2.97601 trace +11.9819 rotation 1.00000 max step 0.26
+  3second D 3.5022119 unstable x 0.192147 turns 2.98250 trace +12.6617 rotation 1.00000 max step 0.26
+  3second D 3.5000000 unstable x 0.192969 turns 2.98974 trace +13.4018 rotation 1.00000 max step 0.26
+  3second D 3.4952119 unstable x 0.194627 turns 3.00567 trace +14.9754 rotation 1.00000 max step 0.27
+  3second D 3.450000 more turns: not found
+  3second D 3.400000 more turns: not found
+  3second D 3.350000 more turns: not found
+  3second D 3.300000 more turns: not found
+  3second D 3.260000 more turns: not found
+  3second D 3.220000 more turns: not found
+  3second D 3.200000 more turns: not found
+PASS 3second ring with trace above 2 has the whole number 1: [1.0] at 5 D from 3.4952 to 3.5049
+FAIL 3second stable ring tends to 1: too few D next to the end
+FAILED: 3second stable ring tends to 1

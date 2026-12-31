@@ -1,0 +1,27 @@
+PASS 3second ham true end at s = 1: D_end(1) 3.505212 against 3.5052
+  3second ham: s 0.80436 D_end 3.5258796 x 0.17975 y -0.76105
+  3second ham: s 0.63606 D_end 3.5479074 x 0.18328 y -0.77965
+  3second ham: s 0.49304 D_end 3.5704497 x 0.18689 y -0.78402
+  3second ham: s 0.37325 D_end 3.5927646 x 0.19034 y -0.77611
+  3second ham: s 0.30000 D_end 3.6083940 x 0.19262 y -0.76393
+  3second ham: s 0.21539 D_end 3.6289634 x 0.19538 y -0.73976
+  3second ham: s 0.14840 D_end 3.6479433 x 0.19757 y -0.70895
+  3second ham: s 0.10000 D_end 3.6639485 x 0.19909 y -0.67585
+  3second ham: s 0.06124 D_end 3.6790900 x 0.20013 y -0.63711
+  3second ham: s 0.03406 D_end 3.6919823 x 0.20058 y -0.59619
+  3second ham: s 0.03000 D_end 3.6941893 x 0.20060 y -0.58817
+  3second ham: s 0.01395 D_end 3.7042511 x 0.20041 y -0.54572
+  3second ham: s 0.01000 D_end 3.7072823 x 0.20021 y -0.53020
+  3second ham: s 0.00308 D_end 3.7139703 x 0.19936 y -0.48685
+  3second ham: s 0.00300 D_end 3.7140643 x 0.19934 y -0.48609
+  3second ham: s 0.00100 D_end 3.7169490 x 0.19857 y -0.45848
+  3second ham: s 0.001 D_end 3.7169490 shift from s = 0 -2.693e-03 rotation 1.0000
+  3second ham: s 0.003 D_end 3.7140643 shift from s = 0 -5.577e-03 rotation 1.0000
+  3second ham: s 0.01 D_end 3.7072823 shift from s = 0 -1.236e-02 rotation 1.0000
+  3second ham: s 0.03 D_end 3.6941893 shift from s = 0 -2.545e-02 rotation 1.0000
+  3second ham: s 0.1 D_end 3.6639485 shift from s = 0 -5.569e-02 rotation 1.0000
+  3second ham: s 0.3 D_end 3.6083940 shift from s = 0 -1.112e-01 rotation 1.0000
+  3second ham: s 1 D_end 3.5052119 shift from s = 0 -2.144e-01 rotation 1.0000
+  3second ham: D_end(0) 3.7196416; power of s over 0.001 to 0.01: 0.662
+8 rows in r3/ends_3second_ham.csv
+all checks passed

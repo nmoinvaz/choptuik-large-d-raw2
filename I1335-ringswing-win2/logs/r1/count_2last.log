@@ -1,0 +1,43 @@
+PASS 2last end: D_end 3.741222 against the stored 3.7412 (bar 2e-4)
+  2last D 3.7412195 stable   x 0.305288 turns 1.51134 trace +1.92755 rotation 0.04297 max step 0.02
+  2last D 3.7412195 unstable x 0.305942 turns 1.51134 trace +2.07296 rotation 0.00000 max step 0.02
+  2last D 3.7412125 stable   x 0.305018 turns 1.51135 trace +1.8681 rotation 0.05812 max step 0.02
+  2last D 3.7412125 unstable x 0.306212 turns 1.51135 trace +2.13359 rotation 0.00000 max step 0.02
+  2last D 3.7411925 stable   x 0.304580 turns 1.51138 trace +1.77261 rotation 0.07663 max step 0.02
+  2last D 3.7411925 unstable x 0.306647 turns 1.51138 trace +2.23246 rotation 0.00000 max step 0.02
+  2last D 3.7411225 stable   x 0.303723 turns 1.51148 trace +1.58864 rotation 0.10391 max step 0.02
+  2last D 3.7411225 unstable x 0.307497 turns 1.51148 trace +2.42825 rotation 0.00000 max step 0.02
+  2last D 3.7409225 stable   x 0.302332 turns 1.51177 trace +1.2981 rotation 0.13758 max step 0.02
+  2last D 3.7409225 unstable x 0.308869 turns 1.51177 trace +2.75257 rotation 0.00000 max step 0.02
+  2last D 3.7402225 stable   x 0.299600 turns 1.51277 trace +0.756068 rotation 0.18830 max step 0.02
+  2last D 3.7402225 unstable x 0.311532 turns 1.51280 trace +3.41307 rotation 0.00000 max step 0.02
+  2last D 3.7382225 stable   x 0.295136 turns 1.51563 trace -0.0502023 rotation 0.25400 max step 0.02
+  2last D 3.7382225 unstable x 0.315795 turns 1.51577 trace +4.55956 rotation 0.00000 max step 0.02
+  2last D 3.7353000 stable   x 0.290814 turns 1.51977 trace -0.741234 rotation 0.31043 max step 0.02
+  2last D 3.7353000 unstable x 0.319824 turns 1.52018 trace +5.75239 rotation 0.00000 max step 0.02
+  2last D 3.7312500 stable   x 0.286308 turns 1.52549 trace -1.37144 rotation 0.37026 max step 0.02
+  2last D 3.7312500 unstable x 0.323920 turns 1.52639 trace +7.08713 rotation 0.00000 max step 0.02
+  2last D 3.7312225 stable   x 0.286281 turns 1.52553 trace -1.37497 rotation 0.37064 max step 0.02
+  2last D 3.7312225 unstable x 0.323945 turns 1.52643 trace +7.09549 rotation 0.00000 max step 0.02
+  2last D 3.5312500 unstable x 0.216562 turns 1.84885 trace -5.6357 rotation 0.50000 max step 0.02
+  2last D 3.5312500 unstable x 0.374801 turns 1.95969 trace +64.6629 rotation 0.00000 max step 0.02
+  2last D 3.4312500 unstable x 0.203509 turns 2.08696 trace -11.2823 rotation 0.50000 max step 0.03
+  2last D 3.4312500 unstable x 0.381497 turns 2.30929 trace +135.515 rotation 0.00000 max step 0.03
+  2last D 3.3812500 unstable x 0.198968 turns 2.24410 trace -16.3368 rotation 0.50000 max step 0.04
+  2last D 3.3812500 unstable x 0.382955 turns 2.54135 trace +204.221 rotation 0.00000 max step 0.04
+  2last D 3.3562500 unstable x 0.197039 turns 2.33623 trace -19.7509 rotation 0.50000 max step 0.05
+  2last D 3.3562500 unstable x 0.383311 turns 2.67757 trace +254.873 rotation 0.00000 max step 0.05
+  2last D 3.3437500 unstable x 0.196146 turns 2.38641 trace -21.7526 rotation 0.50000 max step 0.05
+  2last D 3.3437500 unstable x 0.383407 turns 2.75181 trace +286.169 rotation 0.00000 max step 0.05
+  2last D 3.3375000 unstable x 0.195717 turns 2.41264 trace -22.8395 rotation 0.50000 max step 0.05
+  2last D 3.3375000 unstable x 0.383435 turns 2.79064 trace +303.651 rotation 0.00000 max step 0.05
+  2last D 3.3343750 unstable x 0.195506 turns 2.42605 trace -23.4062 rotation 0.50000 max step 0.06
+  2last D 3.3343750 unstable x 0.383445 turns 2.81050 trace +312.903 rotation 0.00000 max step 0.06
+  2last D 3.2975000 unstable x 0.193198 turns 2.60145 trace -31.5098 rotation 0.50000 max step 0.07
+  2last D 3.2975000 unstable x 0.383342 turns 3.07056 trace +455.043 rotation 0.00000 max step 0.07
+  2last D 3.197500 ray 0: not found
+  2last D 3.197500 ray 1: not found
+PASS 2last unstable ring has the whole number 0: [0.0] at 18 D
+PASS 2last stable ring tends to 0: n - 0 = +0.0430 at D_end - 3.0e-06; power of D_end - D 0.254
+36 rows in r1/count_2last.csv
+all checks passed

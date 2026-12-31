@@ -1,0 +1,479 @@
+PASS 1last mean true end at s = 1: D_end(1) 3.462656 against 3.46268
+  1last mean: s 0.80436 D_end 3.4616242 x 0.37240 y -0.92241
+  1last mean: s 0.63606 D_end 3.4609140 x 0.37457 y -0.93844
+  1last mean: s 0.49304 D_end 3.4604405 x 0.37646 y -0.95197
+  1last mean: s 0.37325 D_end 3.4601362 x 0.37807 y -0.96321
+  1last mean: s 0.30000 D_end 3.4599918 x 0.37906 y -0.97002
+  1last mean: s 0.21539 D_end 3.4598641 x 0.38022 y -0.97784
+  1last mean: s 0.14840 D_end 3.4597929 x 0.38114 y -0.98399
+  1last mean: s 0.10000 D_end 3.4597578 x 0.38181 y -0.98840
+  1last mean: s 0.06124 D_end 3.4597396 x 0.38235 y -0.99191
+  1last mean: s 0.03406 D_end 3.4597320 x 0.38273 y -0.99437
+  1last mean: s 0.03000 D_end 3.4597313 x 0.38279 y -0.99473
+  1last mean: s 0.01395 D_end 3.4597292 x 0.38301 y -0.99618
+  1last mean: s 0.01000 D_end 3.4597290 x 0.38307 y -0.99653
+  1last mean: s 0.00308 D_end 3.4597287 x 0.38317 y -0.99716
+  1last mean: s 0.00300 D_end 3.4597287 x 0.38317 y -0.99716
+  1last mean: s 0.00100 D_end 3.4597287 x 0.38320 y -0.99734
+  1last mean: s 0.001 D_end 3.4597287 shift from s = 0 +2.910e-09 rotation 0.0000
+  1last mean: s 0.003 D_end 3.4597287 shift from s = 0 +2.620e-08 rotation 0.0000
+  1last mean: s 0.01 D_end 3.4597290 shift from s = 0 +2.911e-07 rotation 0.0000
+  1last mean: s 0.03 D_end 3.4597313 shift from s = 0 +2.621e-06 rotation 0.0000
+  1last mean: s 0.1 D_end 3.4597578 shift from s = 0 +2.915e-05 rotation 0.0000
+  1last mean: s 0.3 D_end 3.4599918 shift from s = 0 +2.631e-04 rotation 0.0000
+  1last mean: s 1 D_end 3.4626556 shift from s = 0 +2.927e-03 rotation 0.0000
+  1last mean: D_end(0) 3.4597287; power of s over 0.001 to 0.01: 2.000
+PASS 1last mean the line reaches the averaged end: s -> 0 gives 3.459729, the averaged ring 3.459729
+PASS 1last inv2 true end at s = 1: D_end(1) 3.462656 against 3.46268
+  1last inv2: s 0.80436 D_end 3.4618498 x 0.37321 y -0.92591
+  1last inv2: s 0.63606 D_end 3.4613496 x 0.37612 y -0.94487
+  1last inv2: s 0.49304 D_end 3.4610672 x 0.37865 y -0.96077
+  1last inv2: s 0.37325 D_end 3.4609325 x 0.38081 y -0.97389
+  1last inv2: s 0.30000 D_end 3.4608961 x 0.38215 y -0.98181
+  1last inv2: s 0.21539 D_end 3.4608975 x 0.38370 y -0.99085
+  1last inv2: s 0.14840 D_end 3.4609316 x 0.38495 y -0.99791
+  1last inv2: s 0.10000 D_end 3.4609744 x 0.38585 y -1.00296
+  1last inv2: s 0.06124 D_end 3.4610196 x 0.38657 y -1.00697
+  1last inv2: s 0.03406 D_end 3.4610571 x 0.38708 y -1.00976
+  1last inv2: s 0.03000 D_end 3.4610631 x 0.38716 y -1.01017
+  1last inv2: s 0.01395 D_end 3.4610879 x 0.38746 y -1.01181
+  1last inv2: s 0.01000 D_end 3.4610942 x 0.38754 y -1.01221
+  1last inv2: s 0.00308 D_end 3.4611056 x 0.38767 y -1.01292
+  1last inv2: s 0.00300 D_end 3.4611058 x 0.38767 y -1.01293
+  1last inv2: s 0.00100 D_end 3.4611091 x 0.38771 y -1.01313
+  1last inv2: s 0.001 D_end 3.4611091 shift from s = 0 -1.684e-06 rotation 0.0000
+  1last inv2: s 0.003 D_end 3.4611058 shift from s = 0 -5.032e-06 rotation 0.0000
+  1last inv2: s 0.01 D_end 3.4610942 shift from s = 0 -1.655e-05 rotation 0.0000
+  1last inv2: s 0.03 D_end 3.4610631 shift from s = 0 -4.771e-05 rotation 0.0000
+  1last inv2: s 0.1 D_end 3.4609744 shift from s = 0 -1.364e-04 rotation 0.0000
+  1last inv2: s 0.3 D_end 3.4608961 shift from s = 0 -2.147e-04 rotation 0.0000
+  1last inv2: s 1 D_end 3.4626556 shift from s = 0 +1.545e-03 rotation 0.0000
+  1last inv2: D_end(0) 3.4611108; power of s over 0.001 to 0.01: 0.992
+PASS 1last inv2 the line reaches the averaged end: s -> 0 gives 3.461111, the averaged ring 3.461111
+PASS 1last ham true end at s = 1: D_end(1) 3.462656 against 3.46268
+  1last ham: s 0.80436 D_end 3.4618737 x 0.37239 y -0.92031
+  1last ham: s 0.63606 D_end 3.4613356 x 0.37455 y -0.93485
+  1last ham: s 0.49304 D_end 3.4609768 x 0.37643 y -0.94733
+  1last ham: s 0.37325 D_end 3.4607461 x 0.37802 y -0.95786
+  1last ham: s 0.30000 D_end 3.4606366 x 0.37901 y -0.96432
+  1last ham: s 0.21539 D_end 3.4605397 x 0.38016 y -0.97181
+  1last ham: s 0.14840 D_end 3.4604856 x 0.38108 y -0.97774
+  1last ham: s 0.10000 D_end 3.4604589 x 0.38175 y -0.98203
+  1last ham: s 0.06124 D_end 3.4604451 x 0.38229 y -0.98547
+  1last ham: s 0.03406 D_end 3.4604393 x 0.38267 y -0.98788
+  1last ham: s 0.03000 D_end 3.4604388 x 0.38273 y -0.98824
+  1last ham: s 0.01395 D_end 3.4604372 x 0.38295 y -0.98967
+  1last ham: s 0.01000 D_end 3.4604370 x 0.38300 y -0.99002
+  1last ham: s 0.00308 D_end 3.4604368 x 0.38310 y -0.99063
+  1last ham: s 0.00300 D_end 3.4604368 x 0.38310 y -0.99064
+  1last ham: s 0.00100 D_end 3.4604368 x 0.38313 y -0.99082
+  1last ham: s 0.001 D_end 3.4604368 shift from s = 0 +2.215e-09 rotation 0.0000
+  1last ham: s 0.003 D_end 3.4604368 shift from s = 0 +1.994e-08 rotation 0.0000
+  1last ham: s 0.01 D_end 3.4604370 shift from s = 0 +2.216e-07 rotation 0.0000
+  1last ham: s 0.03 D_end 3.4604388 shift from s = 0 +1.994e-06 rotation 0.0000
+  1last ham: s 0.1 D_end 3.4604589 shift from s = 0 +2.217e-05 rotation 0.0000
+  1last ham: s 0.3 D_end 3.4606366 shift from s = 0 +1.998e-04 rotation 0.0000
+  1last ham: s 1 D_end 3.4626556 shift from s = 0 +2.219e-03 rotation 0.0000
+  1last ham: D_end(0) 3.4604368; power of s over 0.001 to 0.01: 2.000
+PASS 1last ham the line reaches the averaged end: s -> 0 gives 3.460437, the averaged ring 3.460437
+PASS 2second mean true end at s = 1: D_end(1) 3.338275 against 3.33829
+  2second mean: s 0.80436 D_end 3.3548462 x 0.22982 y -1.08665
+  2second mean: s 0.63606 D_end 3.3722112 x 0.23103 y -1.05871
+  2second mean: s 0.49304 D_end 3.3895621 x 0.23248 y -1.02239
+  2second mean: s 0.37325 D_end 3.4063292 x 0.23397 y -0.98013
+  2second mean: s 0.30000 D_end 3.4178527 x 0.23496 y -0.94695
+  2second mean: s 0.21539 D_end 3.4327736 x 0.23614 y -0.89845
+  2second mean: s 0.14840 D_end 3.4463251 x 0.23702 y -0.84801
+  2second mean: s 0.10000 D_end 3.4576128 x 0.23754 y -0.79999
+  2second mean: s 0.06124 D_end 3.4681893 x 0.23777 y -0.74805
+  2second mean: s 0.03406 D_end 3.4771269 x 0.23766 y -0.69606
+  2second mean: s 0.03000 D_end 3.4786513 x 0.23760 y -0.68610
+  2second mean: s 0.01395 D_end 3.4855826 x 0.23708 y -0.63441
+  2second mean: s 0.01000 D_end 3.4876652 x 0.23682 y -0.61583
+  2second mean: s 0.00308 D_end 3.4922525 x 0.23590 y -0.56466
+  2second mean: s 0.00300 D_end 3.4923169 x 0.23588 y -0.56377
+  2second mean: s 0.00100 D_end 3.4942927 x 0.23516 y -0.53164
+  2second mean: s 0.001 D_end 3.4942927 shift from s = 0 -1.844e-03 rotation 1.0000
+  2second mean: s 0.003 D_end 3.4923169 shift from s = 0 -3.819e-03 rotation 1.0000
+  2second mean: s 0.01 D_end 3.4876652 shift from s = 0 -8.471e-03 rotation 1.0000
+  2second mean: s 0.03 D_end 3.4786513 shift from s = 0 -1.749e-02 rotation 1.0000
+  2second mean: s 0.1 D_end 3.4576128 shift from s = 0 -3.852e-02 rotation 1.0000
+  2second mean: s 0.3 D_end 3.4178527 shift from s = 0 -7.828e-02 rotation 1.0000
+  2second mean: s 1 D_end 3.3382752 shift from s = 0 -1.579e-01 rotation 1.0000
+  2second mean: D_end(0) 3.4961363; power of s over 0.001 to 0.01: 0.662
+PASS 2second mean the line reaches the averaged end: s -> 0 gives 3.496122, the averaged ring 3.496136
+PASS 2second mean bar: power of s within 0.05 of 2/3: 0.662
+PASS 2second inv2 true end at s = 1: D_end(1) 3.338275 against 3.33829
+  2second inv2: s 0.80436 D_end 3.3504413 x 0.23136 y -1.10459
+  2second inv2: s 0.63606 D_end 3.3640368 x 0.23372 y -1.09109
+  2second inv2: s 0.49304 D_end 3.3784981 x 0.23600 y -1.06431
+  2second inv2: s 0.37325 D_end 3.3932748 x 0.23805 y -1.02687
+  2second inv2: s 0.30000 D_end 3.4038595 x 0.23932 y -0.99472
+  2second inv2: s 0.21539 D_end 3.4180435 x 0.24076 y -0.94510
+  2second inv2: s 0.14840 D_end 3.4313526 x 0.24176 y -0.89151
+  2second inv2: s 0.10000 D_end 3.4427185 x 0.24230 y -0.83949
+  2second inv2: s 0.06124 D_end 3.4535783 x 0.24246 y -0.78273
+  2second inv2: s 0.03406 D_end 3.4629023 x 0.24221 y -0.72580
+  2second inv2: s 0.03000 D_end 3.4645056 x 0.24212 y -0.71491
+  2second inv2: s 0.01395 D_end 3.4718434 x 0.24142 y -0.65847
+  2second inv2: s 0.01000 D_end 3.4740639 x 0.24108 y -0.63824
+  2second inv2: s 0.00308 D_end 3.4789834 x 0.23993 y -0.58274
+  2second inv2: s 0.00300 D_end 3.4790528 x 0.23991 y -0.58178
+  2second inv2: s 0.00100 D_end 3.4811863 x 0.23903 y -0.54707
+  2second inv2: s 0.001 D_end 3.4811863 shift from s = 0 -2.003e-03 rotation 1.0000
+  2second inv2: s 0.003 D_end 3.4790528 shift from s = 0 -4.136e-03 rotation 1.0000
+  2second inv2: s 0.01 D_end 3.4740639 shift from s = 0 -9.125e-03 rotation 1.0000
+  2second inv2: s 0.03 D_end 3.4645056 shift from s = 0 -1.868e-02 rotation 1.0000
+  2second inv2: s 0.1 D_end 3.4427185 shift from s = 0 -4.047e-02 rotation 1.0000
+  2second inv2: s 0.3 D_end 3.4038595 shift from s = 0 -7.933e-02 rotation 1.0000
+  2second inv2: s 1 D_end 3.3382752 shift from s = 0 -1.449e-01 rotation 1.0000
+  2second inv2: D_end(0) 3.4831892; power of s over 0.001 to 0.01: 0.659
+PASS 2second inv2 the line reaches the averaged end: s -> 0 gives 3.483162, the averaged ring 3.483189
+PASS 2second inv2 bar: power of s within 0.05 of 2/3: 0.659
+PASS 2second ham true end at s = 1: D_end(1) 3.338275 against 3.33829
+  2second ham: s 0.80436 D_end 3.3569084 x 0.23014 y -1.07740
+  2second ham: s 0.63606 D_end 3.3755200 x 0.23158 y -1.04522
+  2second ham: s 0.49304 D_end 3.3935447 x 0.23317 y -1.00746
+  2second ham: s 0.37325 D_end 3.4106109 x 0.23471 y -0.96527
+  2second ham: s 0.30000 D_end 3.4222013 x 0.23571 y -0.93264
+  2second ham: s 0.21539 D_end 3.4370904 x 0.23688 y -0.88526
+  2second ham: s 0.14840 D_end 3.4505305 x 0.23773 y -0.83610
+  2second ham: s 0.10000 D_end 3.4616847 x 0.23822 y -0.78931
+  2second ham: s 0.06124 D_end 3.4721137 x 0.23842 y -0.73863
+  2second ham: s 0.03406 D_end 3.4809161 x 0.23827 y -0.68783
+  2second ham: s 0.03000 D_end 3.4824168 x 0.23821 y -0.67809
+  2second ham: s 0.01395 D_end 3.4892392 x 0.23768 y -0.62748
+  2second ham: s 0.01000 D_end 3.4912889 x 0.23741 y -0.60927
+  2second ham: s 0.00308 D_end 3.4958034 x 0.23647 y -0.55906
+  2second ham: s 0.00300 D_end 3.4958670 x 0.23645 y -0.55818
+  2second ham: s 0.00100 D_end 3.4978115 x 0.23572 y -0.52662
+  2second ham: s 0.001 D_end 3.4978115 shift from s = 0 -1.815e-03 rotation 1.0000
+  2second ham: s 0.003 D_end 3.4958670 shift from s = 0 -3.759e-03 rotation 1.0000
+  2second ham: s 0.01 D_end 3.4912889 shift from s = 0 -8.338e-03 rotation 1.0000
+  2second ham: s 0.03 D_end 3.4824168 shift from s = 0 -1.721e-02 rotation 1.0000
+  2second ham: s 0.1 D_end 3.4616847 shift from s = 0 -3.794e-02 rotation 1.0000
+  2second ham: s 0.3 D_end 3.4222013 shift from s = 0 -7.743e-02 rotation 1.0000
+  2second ham: s 1 D_end 3.3382752 shift from s = 0 -1.614e-01 rotation 1.0000
+  2second ham: D_end(0) 3.4996264; power of s over 0.001 to 0.01: 0.662
+PASS 2second ham the line reaches the averaged end: s -> 0 gives 3.499612, the averaged ring 3.499626
+PASS 2second ham bar: power of s within 0.05 of 2/3: 0.662
+PASS 2last mean true end at s = 1: D_end(1) 3.741222 against 3.7412
+  2last mean: s 0.80436 D_end 3.7395834 x 0.31078 y -0.71152
+  2last mean: s 0.63606 D_end 3.7384632 x 0.31546 y -0.74276
+  2last mean: s 0.49304 D_end 3.7377210 x 0.31961 y -0.76983
+  2last mean: s 0.37325 D_end 3.7372465 x 0.32319 y -0.79273
+  2last mean: s 0.30000 D_end 3.7370220 x 0.32542 y -0.80678
+  2last mean: s 0.21539 D_end 3.7368242 x 0.32803 y -0.82301
+  2last mean: s 0.14840 D_end 3.7367141 x 0.33012 y -0.83582
+  2last mean: s 0.10000 D_end 3.7366600 x 0.33164 y -0.84504
+  2last mean: s 0.06124 D_end 3.7366319 x 0.33287 y -0.85240
+  2last mean: s 0.03406 D_end 3.7366203 x 0.33373 y -0.85754
+  2last mean: s 0.03000 D_end 3.7366191 x 0.33386 y -0.85830
+  2last mean: s 0.01395 D_end 3.7366160 x 0.33436 y -0.86133
+  2last mean: s 0.01000 D_end 3.7366156 x 0.33449 y -0.86208
+  2last mean: s 0.00308 D_end 3.7366152 x 0.33471 y -0.86338
+  2last mean: s 0.00300 D_end 3.7366152 x 0.33471 y -0.86339
+  2last mean: s 0.00100 D_end 3.7366151 x 0.33478 y -0.86377
+  2last mean: s 0.001 D_end 3.7366151 shift from s = 0 +4.467e-09 rotation 0.0000
+  2last mean: s 0.003 D_end 3.7366152 shift from s = 0 +4.022e-08 rotation 0.0000
+  2last mean: s 0.01 D_end 3.7366156 shift from s = 0 +4.470e-07 rotation 0.0000
+  2last mean: s 0.03 D_end 3.7366191 shift from s = 0 +4.027e-06 rotation 0.0000
+  2last mean: s 0.1 D_end 3.7366600 shift from s = 0 +4.487e-05 rotation 0.0000
+  2last mean: s 0.3 D_end 3.7370220 shift from s = 0 +4.069e-04 rotation 0.0000
+  2last mean: s 1 D_end 3.7412225 shift from s = 0 +4.607e-03 rotation 0.0000
+  2last mean: D_end(0) 3.7366151; power of s over 0.001 to 0.01: 2.000
+PASS 2last mean the line reaches the averaged end: s -> 0 gives 3.736615, the averaged ring 3.736615
+PASS 2last inv2 true end at s = 1: D_end(1) 3.741222 against 3.7412
+  2last inv2: s 0.80436 D_end 3.7394714 x 0.31127 y -0.71394
+  2last inv2: s 0.63606 D_end 3.7382979 x 0.31646 y -0.74725
+  2last inv2: s 0.49304 D_end 3.7375385 x 0.32108 y -0.77598
+  2last inv2: s 0.37325 D_end 3.7370662 x 0.32509 y -0.80015
+  2last inv2: s 0.30000 D_end 3.7368490 x 0.32759 y -0.81491
+  2last inv2: s 0.21539 D_end 3.7366637 x 0.33052 y -0.83186
+  2last inv2: s 0.14840 D_end 3.7365656 x 0.33287 y -0.84519
+  2last inv2: s 0.10000 D_end 3.7365207 x 0.33458 y -0.85474
+  2last inv2: s 0.06124 D_end 3.7365001 x 0.33596 y -0.86233
+  2last inv2: s 0.03406 D_end 3.7364936 x 0.33692 y -0.86763
+  2last inv2: s 0.03000 D_end 3.7364932 x 0.33707 y -0.86841
+  2last inv2: s 0.01395 D_end 3.7364930 x 0.33764 y -0.87152
+  2last inv2: s 0.01000 D_end 3.7364933 x 0.33778 y -0.87229
+  2last inv2: s 0.00308 D_end 3.7364942 x 0.33803 y -0.87362
+  2last inv2: s 0.00300 D_end 3.7364942 x 0.33803 y -0.87364
+  2last inv2: s 0.00100 D_end 3.7364945 x 0.33810 y -0.87403
+  2last inv2: s 0.001 D_end 3.7364945 shift from s = 0 -1.750e-07 rotation 0.0000
+  2last inv2: s 0.003 D_end 3.7364942 shift from s = 0 -4.992e-07 rotation 0.0000
+  2last inv2: s 0.01 D_end 3.7364933 shift from s = 0 -1.361e-06 rotation 0.0000
+  2last inv2: s 0.03 D_end 3.7364932 shift from s = 0 -1.475e-06 rotation 0.0000
+  2last inv2: s 0.1 D_end 3.7365207 shift from s = 0 +2.599e-05 rotation 0.0000
+  2last inv2: s 0.3 D_end 3.7368490 shift from s = 0 +3.543e-04 rotation 0.0000
+  2last inv2: s 1 D_end 3.7412225 shift from s = 0 +4.728e-03 rotation 0.0000
+  2last inv2: D_end(0) 3.7364947; power of s over 0.001 to 0.01: 0.890
+PASS 2last inv2 the line reaches the averaged end: s -> 0 gives 3.736495, the averaged ring 3.736495
+PASS 2last ham true end at s = 1: D_end(1) 3.741222 against 3.7412
+  2last ham: s 0.80436 D_end 3.7399478 x 0.31080 y -0.71001
+  2last ham: s 0.63606 D_end 3.7390740 x 0.31550 y -0.74007
+  2last ham: s 0.49304 D_end 3.7384911 x 0.31965 y -0.76625
+  2last ham: s 0.37325 D_end 3.7381152 x 0.32323 y -0.78850
+  2last ham: s 0.30000 D_end 3.7379360 x 0.32546 y -0.80220
+  2last ham: s 0.21539 D_end 3.7377769 x 0.32807 y -0.81807
+  2last ham: s 0.14840 D_end 3.7376877 x 0.33015 y -0.83063
+  2last ham: s 0.10000 D_end 3.7376435 x 0.33167 y -0.83970
+  2last ham: s 0.06124 D_end 3.7376205 x 0.33289 y -0.84694
+  2last ham: s 0.03406 D_end 3.7376109 x 0.33375 y -0.85201
+  2last ham: s 0.03000 D_end 3.7376100 x 0.33388 y -0.85277
+  2last ham: s 0.01395 D_end 3.7376074 x 0.33439 y -0.85576
+  2last ham: s 0.01000 D_end 3.7376070 x 0.33451 y -0.85649
+  2last ham: s 0.00308 D_end 3.7376067 x 0.33473 y -0.85778
+  2last ham: s 0.00300 D_end 3.7376067 x 0.33473 y -0.85779
+  2last ham: s 0.00100 D_end 3.7376066 x 0.33480 y -0.85817
+  2last ham: s 0.001 D_end 3.7376066 shift from s = 0 +3.701e-09 rotation 0.0000
+  2last ham: s 0.003 D_end 3.7376067 shift from s = 0 +3.332e-08 rotation 0.0000
+  2last ham: s 0.01 D_end 3.7376070 shift from s = 0 +3.701e-07 rotation 0.0000
+  2last ham: s 0.03 D_end 3.7376100 shift from s = 0 +3.329e-06 rotation 0.0000
+  2last ham: s 0.1 D_end 3.7376435 shift from s = 0 +3.688e-05 rotation 0.0000
+  2last ham: s 0.3 D_end 3.7379360 shift from s = 0 +3.294e-04 rotation 0.0000
+  2last ham: s 1 D_end 3.7412225 shift from s = 0 +3.616e-03 rotation 0.0000
+  2last ham: D_end(0) 3.7376066; power of s over 0.001 to 0.01: 2.000
+PASS 2last ham the line reaches the averaged end: s -> 0 gives 3.737607, the averaged ring 3.737607
+PASS 3third mean true end at s = 1: D_end(1) 3.253769 against 3.25372
+  3third mean: s 0.80436 D_end 3.2636571 x 0.13558 y -0.88304
+  3third mean: s 0.63606 D_end 3.2732588 x 0.13815 y -0.86349
+  3third mean: s 0.49304 D_end 3.2826912 x 0.14027 y -0.83453
+  3third mean: s 0.37325 D_end 3.2919543 x 0.14205 y -0.79760
+  3third mean: s 0.30000 D_end 3.2984934 x 0.14316 y -0.76687
+  3third mean: s 0.21539 D_end 3.3072326 x 0.14446 y -0.71993
+  3third mean: s 0.14840 D_end 3.3154718 x 0.14547 y -0.66916
+  3third mean: s 0.10000 D_end 3.3225697 x 0.14613 y -0.61951
+  3third mean: s 0.06124 D_end 3.3294179 x 0.14653 y -0.56487
+  3third mean: s 0.03406 D_end 3.3353508 x 0.14663 y -0.50973
+  3third mean: s 0.03000 D_end 3.3363755 x 0.14661 y -0.49916
+  3third mean: s 0.01395 D_end 3.3410794 x 0.14636 y -0.44436
+  3third mean: s 0.01000 D_end 3.3425062 x 0.14620 y -0.42475
+  3third mean: s 0.00308 D_end 3.3456682 x 0.14563 y -0.37107
+  3third mean: s 0.00300 D_end 3.3457128 x 0.14562 y -0.37014
+  3third mean: s 0.00100 D_end 3.3470822 x 0.14517 y -0.33673
+  3third mean: s 0.001 D_end 3.3470822 shift from s = 0 -1.281e-03 rotation 2.0000
+  3third mean: s 0.003 D_end 3.3457128 shift from s = 0 -2.650e-03 rotation 2.0000
+  3third mean: s 0.01 D_end 3.3425062 shift from s = 0 -5.857e-03 rotation 2.0000
+  3third mean: s 0.03 D_end 3.3363755 shift from s = 0 -1.199e-02 rotation 2.0000
+  3third mean: s 0.1 D_end 3.3225697 shift from s = 0 -2.579e-02 rotation 2.0000
+  3third mean: s 0.3 D_end 3.2984934 shift from s = 0 -4.987e-02 rotation 2.0000
+  3third mean: s 1 D_end 3.2537693 shift from s = 0 -9.459e-02 rotation 2.0000
+  3third mean: D_end(0) 3.3483631; power of s over 0.001 to 0.01: 0.660
+PASS 3third mean the line reaches the averaged end: s -> 0 gives 3.348350, the averaged ring 3.348363
+PASS 3third mean bar: power of s within 0.05 of 2/3: 0.660
+PASS 3third inv2 true end at s = 1: D_end(1) 3.253769 against 3.25372
+  3third inv2: s 0.80436 D_end 3.2550040 x 0.13644 y -0.90421
+  3third inv2: s 0.63606 D_end 3.2570494 x 0.13966 y -0.90411
+  3third inv2: s 0.49304 D_end 3.2600641 x 0.14230 y -0.89149
+  3third inv2: s 0.37325 D_end 3.2640089 x 0.14449 y -0.86654
+  3third inv2: s 0.30000 D_end 3.2673549 x 0.14583 y -0.84142
+  3third inv2: s 0.21539 D_end 3.2725112 x 0.14738 y -0.79802
+  3third inv2: s 0.14840 D_end 3.2780545 x 0.14859 y -0.74636
+  3third inv2: s 0.10000 D_end 3.2833405 x 0.14940 y -0.69257
+  3third inv2: s 0.06124 D_end 3.2888817 x 0.14993 y -0.63081
+  3third inv2: s 0.03406 D_end 3.2940369 x 0.15010 y -0.56666
+  3third inv2: s 0.03000 D_end 3.2949618 x 0.15009 y -0.55421
+  3third inv2: s 0.01395 D_end 3.2993455 x 0.14986 y -0.48923
+  3third inv2: s 0.01000 D_end 3.3007231 x 0.14970 y -0.46584
+  3third inv2: s 0.00308 D_end 3.3038684 x 0.14909 y -0.40168
+  3third inv2: s 0.00300 D_end 3.3039138 x 0.14908 y -0.40057
+  3third inv2: s 0.00100 D_end 3.3053248 x 0.14859 y -0.36065
+  3third inv2: s 0.001 D_end 3.3053248 shift from s = 0 -1.361e-03 rotation 2.0000
+  3third inv2: s 0.003 D_end 3.3039138 shift from s = 0 -2.772e-03 rotation 2.0000
+  3third inv2: s 0.01 D_end 3.3007231 shift from s = 0 -5.963e-03 rotation 2.0000
+  3third inv2: s 0.03 D_end 3.2949618 shift from s = 0 -1.172e-02 rotation 2.0000
+  3third inv2: s 0.1 D_end 3.2833405 shift from s = 0 -2.335e-02 rotation 2.0000
+  3third inv2: s 0.3 D_end 3.2673549 shift from s = 0 -3.933e-02 rotation 2.0000
+  3third inv2: s 1 D_end 3.2537693 shift from s = 0 -5.292e-02 rotation 2.0000
+  3third inv2: D_end(0) 3.3066859; power of s over 0.001 to 0.01: 0.641
+PASS 3third inv2 the line reaches the averaged end: s -> 0 gives 3.306631, the averaged ring 3.306686
+PASS 3third inv2 bar: power of s within 0.05 of 2/3: 0.641
+PASS 3third ham true end at s = 1: D_end(1) 3.253769 against 3.25372
+  3third ham: s 0.80436 D_end 3.2667700 x 0.13570 y -0.87241
+  3third ham: s 0.63606 D_end 3.2785124 x 0.13842 y -0.84662
+  3third ham: s 0.49304 D_end 3.2893395 x 0.14068 y -0.81452
+  3third ham: s 0.37325 D_end 3.2994530 x 0.14256 y -0.77652
+  3third ham: s 0.30000 D_end 3.3063630 x 0.14372 y -0.74588
+  3third ham: s 0.21539 D_end 3.3153825 x 0.14507 y -0.69985
+  3third ham: s 0.14840 D_end 3.3237226 x 0.14611 y -0.65058
+  3third ham: s 0.10000 D_end 3.3308183 x 0.14680 y -0.60263
+  3third ham: s 0.06124 D_end 3.3376094 x 0.14723 y -0.54997
+  3third ham: s 0.03406 D_end 3.3434630 x 0.14735 y -0.49685
+  3third ham: s 0.03000 D_end 3.3444720 x 0.14733 y -0.48667
+  3third ham: s 0.01395 D_end 3.3490978 x 0.14711 y -0.43386
+  3third ham: s 0.01000 D_end 3.3504995 x 0.14697 y -0.41495
+  3third ham: s 0.00308 D_end 3.3536047 x 0.14642 y -0.36317
+  3third ham: s 0.00300 D_end 3.3536485 x 0.14641 y -0.36228
+  3third ham: s 0.00100 D_end 3.3549931 x 0.14597 y -0.33003
+  3third ham: s 0.001 D_end 3.3549931 shift from s = 0 -1.258e-03 rotation 2.0000
+  3third ham: s 0.003 D_end 3.3536485 shift from s = 0 -2.603e-03 rotation 2.0000
+  3third ham: s 0.01 D_end 3.3504995 shift from s = 0 -5.752e-03 rotation 2.0000
+  3third ham: s 0.03 D_end 3.3444720 shift from s = 0 -1.178e-02 rotation 2.0000
+  3third ham: s 0.1 D_end 3.3308183 shift from s = 0 -2.543e-02 rotation 2.0000
+  3third ham: s 0.3 D_end 3.3063630 shift from s = 0 -4.989e-02 rotation 2.0000
+  3third ham: s 1 D_end 3.2537693 shift from s = 0 -1.025e-01 rotation 2.0000
+  3third ham: D_end(0) 3.3562511; power of s over 0.001 to 0.01: 0.660
+PASS 3third ham the line reaches the averaged end: s -> 0 gives 3.356238, the averaged ring 3.356251
+PASS 3third ham bar: power of s within 0.05 of 2/3: 0.660
+PASS 3second mean true end at s = 1: D_end(1) 3.505212 against 3.5052
+  3second mean: s 0.80436 D_end 3.5239242 x 0.17936 y -0.76695
+  3second mean: s 0.63606 D_end 3.5445950 x 0.18263 y -0.78904
+  3second mean: s 0.49304 D_end 3.5662627 x 0.18608 y -0.79529
+  3second mean: s 0.37325 D_end 3.5880619 x 0.18945 y -0.78822
+  3second mean: s 0.30000 D_end 3.6034801 x 0.19171 y -0.77620
+  3second mean: s 0.21539 D_end 3.6239094 x 0.19447 y -0.75183
+  3second mean: s 0.14840 D_end 3.6428639 x 0.19669 y -0.72048
+  3second mean: s 0.10000 D_end 3.6589037 x 0.19824 y -0.68670
+  3second mean: s 0.06124 D_end 3.6741120 x 0.19932 y -0.64712
+  3second mean: s 0.03406 D_end 3.6870796 x 0.19982 y -0.60530
+  3second mean: s 0.03000 D_end 3.6893007 x 0.19985 y -0.59710
+  3second mean: s 0.01395 D_end 3.6994304 x 0.19969 y -0.55374
+  3second mean: s 0.01000 D_end 3.7024829 x 0.19950 y -0.53789
+  3second mean: s 0.00308 D_end 3.7092183 x 0.19868 y -0.49365
+  3second mean: s 0.00300 D_end 3.7093130 x 0.19866 y -0.49288
+  3second mean: s 0.00100 D_end 3.7122183 x 0.19792 y -0.46472
+  3second mean: s 0.001 D_end 3.7122183 shift from s = 0 -2.712e-03 rotation 1.0000
+  3second mean: s 0.003 D_end 3.7093130 shift from s = 0 -5.617e-03 rotation 1.0000
+  3second mean: s 0.01 D_end 3.7024829 shift from s = 0 -1.245e-02 rotation 1.0000
+  3second mean: s 0.03 D_end 3.6893007 shift from s = 0 -2.563e-02 rotation 1.0000
+  3second mean: s 0.1 D_end 3.6589037 shift from s = 0 -5.603e-02 rotation 1.0000
+  3second mean: s 0.3 D_end 3.6034801 shift from s = 0 -1.114e-01 rotation 1.0000
+  3second mean: s 1 D_end 3.5052119 shift from s = 0 -2.097e-01 rotation 1.0000
+  3second mean: D_end(0) 3.7149298; power of s over 0.001 to 0.01: 0.662
+PASS 3second mean the line reaches the averaged end: s -> 0 gives 3.714908, the averaged ring 3.714930
+PASS 3second mean bar: power of s within 0.05 of 2/3: 0.662
+PASS 3second inv2 true end at s = 1: D_end(1) 3.505212 against 3.5052
+  3second inv2: s 0.80436 D_end 3.5183999 x 0.18020 y -0.77384
+  3second inv2: s 0.63606 D_end 3.5338071 x 0.18429 y -0.80502
+  3second inv2: s 0.49304 D_end 3.5508613 x 0.18851 y -0.81997
+  3second inv2: s 0.37325 D_end 3.5689015 x 0.19258 y -0.81964
+  3second inv2: s 0.30000 D_end 3.5821658 x 0.19530 y -0.81089
+  3second inv2: s 0.21539 D_end 3.6003509 x 0.19858 y -0.78876
+  3second inv2: s 0.14840 D_end 3.6178138 x 0.20121 y -0.75735
+  3second inv2: s 0.10000 D_end 3.6330160 x 0.20302 y -0.72193
+  3second inv2: s 0.06124 D_end 3.6477795 x 0.20425 y -0.67949
+  3second inv2: s 0.03406 D_end 3.6606348 x 0.20478 y -0.63418
+  3second inv2: s 0.03000 D_end 3.6628617 x 0.20480 y -0.62528
+  3second inv2: s 0.01395 D_end 3.6731148 x 0.20457 y -0.57819
+  3second inv2: s 0.01000 D_end 3.6762372 x 0.20434 y -0.56101
+  3second inv2: s 0.00308 D_end 3.6831881 x 0.20335 y -0.51315
+  3second inv2: s 0.00300 D_end 3.6832865 x 0.20333 y -0.51232
+  3second inv2: s 0.00100 D_end 3.6863161 x 0.20246 y -0.48197
+  3second inv2: s 0.001 D_end 3.6863161 shift from s = 0 -2.853e-03 rotation 1.0000
+  3second inv2: s 0.003 D_end 3.6832865 shift from s = 0 -5.883e-03 rotation 1.0000
+  3second inv2: s 0.01 D_end 3.6762372 shift from s = 0 -1.293e-02 rotation 1.0000
+  3second inv2: s 0.03 D_end 3.6628617 shift from s = 0 -2.631e-02 rotation 1.0000
+  3second inv2: s 0.1 D_end 3.6330160 shift from s = 0 -5.615e-02 rotation 1.0000
+  3second inv2: s 0.3 D_end 3.5821658 shift from s = 0 -1.070e-01 rotation 1.0000
+  3second inv2: s 1 D_end 3.5052119 shift from s = 0 -1.840e-01 rotation 1.0000
+  3second inv2: D_end(0) 3.6891693; power of s over 0.001 to 0.01: 0.656
+PASS 3second inv2 the line reaches the averaged end: s -> 0 gives 3.689121, the averaged ring 3.689169
+PASS 3second inv2 bar: power of s within 0.05 of 2/3: 0.656
+PASS 3second ham true end at s = 1: D_end(1) 3.505212 against 3.5052
+  3second ham: s 0.80436 D_end 3.5258796 x 0.17975 y -0.76105
+  3second ham: s 0.63606 D_end 3.5479074 x 0.18328 y -0.77965
+  3second ham: s 0.49304 D_end 3.5704497 x 0.18689 y -0.78402
+  3second ham: s 0.37325 D_end 3.5927646 x 0.19034 y -0.77611
+  3second ham: s 0.30000 D_end 3.6083940 x 0.19262 y -0.76393
+  3second ham: s 0.21539 D_end 3.6289634 x 0.19538 y -0.73976
+  3second ham: s 0.14840 D_end 3.6479433 x 0.19757 y -0.70895
+  3second ham: s 0.10000 D_end 3.6639485 x 0.19909 y -0.67585
+  3second ham: s 0.06124 D_end 3.6790900 x 0.20013 y -0.63711
+  3second ham: s 0.03406 D_end 3.6919823 x 0.20058 y -0.59619
+  3second ham: s 0.03000 D_end 3.6941893 x 0.20060 y -0.58817
+  3second ham: s 0.01395 D_end 3.7042511 x 0.20041 y -0.54572
+  3second ham: s 0.01000 D_end 3.7072823 x 0.20021 y -0.53020
+  3second ham: s 0.00308 D_end 3.7139703 x 0.19936 y -0.48685
+  3second ham: s 0.00300 D_end 3.7140643 x 0.19934 y -0.48609
+  3second ham: s 0.00100 D_end 3.7169490 x 0.19857 y -0.45848
+  3second ham: s 0.001 D_end 3.7169490 shift from s = 0 -2.693e-03 rotation 1.0000
+  3second ham: s 0.003 D_end 3.7140643 shift from s = 0 -5.577e-03 rotation 1.0000
+  3second ham: s 0.01 D_end 3.7072823 shift from s = 0 -1.236e-02 rotation 1.0000
+  3second ham: s 0.03 D_end 3.6941893 shift from s = 0 -2.545e-02 rotation 1.0000
+  3second ham: s 0.1 D_end 3.6639485 shift from s = 0 -5.569e-02 rotation 1.0000
+  3second ham: s 0.3 D_end 3.6083940 shift from s = 0 -1.112e-01 rotation 1.0000
+  3second ham: s 1 D_end 3.5052119 shift from s = 0 -2.144e-01 rotation 1.0000
+  3second ham: D_end(0) 3.7196416; power of s over 0.001 to 0.01: 0.662
+PASS 3second ham the line reaches the averaged end: s -> 0 gives 3.719620, the averaged ring 3.719642
+PASS 3second ham bar: power of s within 0.05 of 2/3: 0.662
+PASS 3last mean true end at s = 1: D_end(1) 3.870494 against 3.87042
+  3last mean: s 0.80436 D_end 3.8784613 x 0.22394 y -0.42626
+  3last mean: s 0.63606 D_end 3.8845994 x 0.23031 y -0.46923
+  3last mean: s 0.49304 D_end 3.8890183 x 0.23617 y -0.50810
+  3last mean: s 0.37325 D_end 3.8919966 x 0.24142 y -0.54248
+  3last mean: s 0.30000 D_end 3.8934454 x 0.24479 y -0.56431
+  3last mean: s 0.21539 D_end 3.8947395 x 0.24883 y -0.59020
+  3last mean: s 0.14840 D_end 3.8954647 x 0.25212 y -0.61109
+  3last mean: s 0.10000 D_end 3.8958214 x 0.25456 y -0.62634
+  3last mean: s 0.06124 D_end 3.8960059 x 0.25653 y -0.63861
+  3last mean: s 0.03406 D_end 3.8960820 x 0.25793 y -0.64722
+  3last mean: s 0.03000 D_end 3.8960896 x 0.25814 y -0.64851
+  3last mean: s 0.01395 D_end 3.8961102 x 0.25897 y -0.65359
+  3last mean: s 0.01000 D_end 3.8961129 x 0.25918 y -0.65484
+  3last mean: s 0.00308 D_end 3.8961156 x 0.25954 y -0.65703
+  3last mean: s 0.00300 D_end 3.8961156 x 0.25954 y -0.65706
+  3last mean: s 0.00100 D_end 3.8961158 x 0.25965 y -0.65769
+  3last mean: s 0.001 D_end 3.8961158 shift from s = 0 -2.906e-08 rotation 0.0000
+  3last mean: s 0.003 D_end 3.8961156 shift from s = 0 -2.617e-07 rotation 0.0000
+  3last mean: s 0.01 D_end 3.8961129 shift from s = 0 -2.911e-06 rotation 0.0000
+  3last mean: s 0.03 D_end 3.8960896 shift from s = 0 -2.627e-05 rotation 0.0000
+  3last mean: s 0.1 D_end 3.8958214 shift from s = 0 -2.945e-04 rotation 0.0000
+  3last mean: s 0.3 D_end 3.8934454 shift from s = 0 -2.670e-03 rotation 0.0000
+  3last mean: s 1 D_end 3.8704942 shift from s = 0 -2.562e-02 rotation 0.0000
+  3last mean: D_end(0) 3.8961158; power of s over 0.001 to 0.01: 2.001
+PASS 3last mean the line reaches the averaged end: s -> 0 gives 3.896116, the averaged ring 3.896116
+PASS 3last inv2 true end at s = 1: D_end(1) 3.870494 against 3.87042
+  3last inv2: s 0.80436 D_end 3.8734700 x 0.22413 y -0.42819
+  3last inv2: s 0.63606 D_end 3.8757845 x 0.23086 y -0.47340
+  3last inv2: s 0.49304 D_end 3.8772481 x 0.23721 y -0.51443
+  3last inv2: s 0.37325 D_end 3.8779001 x 0.24299 y -0.55074
+  3last inv2: s 0.30000 D_end 3.8779646 x 0.24675 y -0.57380
+  3last inv2: s 0.21539 D_end 3.8776690 x 0.25129 y -0.60115
+  3last inv2: s 0.14840 D_end 3.8771251 x 0.25503 y -0.62322
+  3last inv2: s 0.10000 D_end 3.8765504 x 0.25782 y -0.63933
+  3last inv2: s 0.06124 D_end 3.8759762 x 0.26009 y -0.65227
+  3last inv2: s 0.03406 D_end 3.8755121 x 0.26170 y -0.66135
+  3last inv2: s 0.03000 D_end 3.8754383 x 0.26194 y -0.66271
+  3last inv2: s 0.01395 D_end 3.8751356 x 0.26290 y -0.66807
+  3last inv2: s 0.01000 D_end 3.8750584 x 0.26314 y -0.66939
+  3last inv2: s 0.00308 D_end 3.8749203 x 0.26355 y -0.67170
+  3last inv2: s 0.00300 D_end 3.8749188 x 0.26356 y -0.67172
+  3last inv2: s 0.00100 D_end 3.8748783 x 0.26368 y -0.67239
+  3last inv2: s 0.001 D_end 3.8748783 shift from s = 0 +2.036e-05 rotation 0.0000
+  3last inv2: s 0.003 D_end 3.8749188 shift from s = 0 +6.087e-05 rotation 0.0000
+  3last inv2: s 0.01 D_end 3.8750584 shift from s = 0 +2.005e-04 rotation 0.0000
+  3last inv2: s 0.03 D_end 3.8754383 shift from s = 0 +5.804e-04 rotation 0.0000
+  3last inv2: s 0.1 D_end 3.8765504 shift from s = 0 +1.693e-03 rotation 0.0000
+  3last inv2: s 0.3 D_end 3.8779646 shift from s = 0 +3.107e-03 rotation 0.0000
+  3last inv2: s 1 D_end 3.8704942 shift from s = 0 -4.364e-03 rotation 0.0000
+  3last inv2: D_end(0) 3.8748579; power of s over 0.001 to 0.01: 0.993
+PASS 3last inv2 the line reaches the averaged end: s -> 0 gives 3.874858, the averaged ring 3.874858
+PASS 3last ham true end at s = 1: D_end(1) 3.870494 against 3.87042
+  3last ham: s 0.80436 D_end 3.8791484 x 0.22395 y -0.42455
+  3last ham: s 0.63606 D_end 3.8858457 x 0.23036 y -0.46589
+  3last ham: s 0.49304 D_end 3.8906717 x 0.23625 y -0.50332
+  3last ham: s 0.37325 D_end 3.8939215 x 0.24153 y -0.53656
+  3last ham: s 0.30000 D_end 3.8955001 x 0.24492 y -0.55772
+  3last ham: s 0.21539 D_end 3.8969079 x 0.24898 y -0.58290
+  3last ham: s 0.14840 D_end 3.8976954 x 0.25230 y -0.60328
+  3last ham: s 0.10000 D_end 3.8980822 x 0.25474 y -0.61819
+  3last ham: s 0.06124 D_end 3.8982820 x 0.25673 y -0.63019
+  3last ham: s 0.03406 D_end 3.8983643 x 0.25814 y -0.63863
+  3last ham: s 0.03000 D_end 3.8983725 x 0.25835 y -0.63989
+  3last ham: s 0.01395 D_end 3.8983948 x 0.25918 y -0.64488
+  3last ham: s 0.01000 D_end 3.8983978 x 0.25939 y -0.64610
+  3last ham: s 0.00308 D_end 3.8984006 x 0.25975 y -0.64825
+  3last ham: s 0.00300 D_end 3.8984006 x 0.25975 y -0.64828
+  3last ham: s 0.00100 D_end 3.8984009 x 0.25986 y -0.64890
+  3last ham: s 0.001 D_end 3.8984009 shift from s = 0 -3.140e-08 rotation 0.0000
+  3last ham: s 0.003 D_end 3.8984006 shift from s = 0 -2.827e-07 rotation 0.0000
+  3last ham: s 0.01 D_end 3.8983978 shift from s = 0 -3.145e-06 rotation 0.0000
+  3last ham: s 0.03 D_end 3.8983725 shift from s = 0 -2.840e-05 rotation 0.0000
+  3last ham: s 0.1 D_end 3.8980822 shift from s = 0 -3.187e-04 rotation 0.0000
+  3last ham: s 0.3 D_end 3.8955001 shift from s = 0 -2.901e-03 rotation 0.0000
+  3last ham: s 1 D_end 3.8704942 shift from s = 0 -2.791e-02 rotation 0.0000
+  3last ham: D_end(0) 3.8984009; power of s over 0.001 to 0.01: 2.001
+PASS 3last ham the line reaches the averaged end: s -> 0 gives 3.898401, the averaged ring 3.898401
+144 rows in D:/choptuik-ringswing-out/r9/ring_resonance_ends.csv
+all checks passed

@@ -1,0 +1,14 @@
+  2second s 0.001 weight 4: D_end 3.4977924, minus the full equations -1.913e-05, |w| 0.0320
+  2second s 0.001 weight 5: D_end 3.4977924, minus the full equations -1.913e-05, |w| 0.0320
+  2second s 0.001 weight 6: D_end 3.4977924, minus the full equations -1.912e-05, |w| 0.0320
+  2second s 0.001 weight 7: D_end 3.4977924, minus the full equations -1.908e-05, |w| 0.0320
+  2second s 0.001 weight 8: D_end 3.4977925, minus the full equations -1.906e-05, |w| 0.0320
+  2second s 0.01 weight 4: D_end 3.4910948, minus the full equations -1.941e-04, |w| 0.0696
+  2second s 0.01 weight 5: D_end 3.4910948, minus the full equations -1.941e-04, |w| 0.0696
+  2second s 0.01 weight 6: D_end 3.4910948, minus the full equations -1.940e-04, |w| 0.0695
+  2second s 0.01 weight 7: D_end 3.4910969, minus the full equations -1.920e-04, |w| 0.0695
+  2second s 0.01 weight 8: D_end 3.4910987, minus the full equations -1.901e-04, |w| 0.0695
+FAIL 2second s 0.001: the highest weight lands on the full equations: 1.9e-05 in D (bar 1e-06)
+FAIL 2second s 0.01: the highest weight lands on the full equations: 1.9e-04 in D (bar 1e-05)
+FAIL 2second s 0.001: every higher weight beats weight 4 fivefold: worst 1.9e-05 against 1.9e-05
+FAILED: 2second s 0.001: the highest weight lands on the full equations, 2second s 0.01: the highest weight lands on the full equations, 2second s 0.001: every higher weight beats weight 4 fivefold

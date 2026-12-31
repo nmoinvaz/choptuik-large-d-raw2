@@ -1,0 +1,29 @@
+  2second: order 2: n 1.3916 at x 0.19912 y -0.34894
+  2second: order 3: n 1.3394 at x 0.19565 y -0.38109
+  2second: order 4: n 1.4085 at x 0.19454 y -0.44038
+  2second: D 3.33829 n by order 1.3763 1.3916 1.3394 1.4085 (whole number 1)
+PASS 2second the harmonics add up to the bracket: relative difference 2.9e-10 (bar 2e-3)
+    harmonic 1: bracket term alone moves n by +0.0155
+    harmonic 2: bracket term alone moves n by -0.0001
+    harmonic 3: bracket term alone moves n by +0.0000
+    harmonic 4: bracket term alone moves n by -0.0000
+  3third: order 2: n 2.3831 at x 0.13221 y -0.19986
+  3third: order 3: n 2.3610 at x 0.11964 y -0.25766
+  3third: order 4: n 2.5752 at x 0.12170 y -0.46920
+  3third: D 3.25372 n by order 2.3592 2.3831 2.3610 2.5752 (whole number 2)
+PASS 3third the harmonics add up to the bracket: relative difference 5.3e-07 (bar 2e-3)
+    harmonic 1: bracket term alone moves n by +0.0208
+    harmonic 2: bracket term alone moves n by +0.0044
+    harmonic 3: bracket term alone moves n by -0.0003
+    harmonic 4: bracket term alone moves n by +0.0000
+  3second: order 2: n 1.5846 at x 0.16175 y -0.26732
+  3second: order 3: n 1.4774 at x 0.15688 y -0.31493
+  3second: order 4: n 1.6248 at x 0.15707 y -0.47282
+  3second: D 3.5052 n by order 1.5578 1.5846 1.4774 1.6248 (whole number 1)
+PASS 3second the harmonics add up to the bracket: relative difference 1.3e-07 (bar 2e-3)
+    harmonic 1: bracket term alone moves n by +0.0259
+    harmonic 2: bracket term alone moves n by +0.0015
+    harmonic 3: bracket term alone moves n by -0.0003
+    harmonic 4: bracket term alone moves n by -0.0000
+48 rows in r4/ring_resonance_average.csv
+all checks passed

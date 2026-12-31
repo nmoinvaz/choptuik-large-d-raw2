@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\choptuik-ringswing\solver\newmath\light_rays_higher.py", line 454, in <module>
+    {"inputs": cmd_inputs, "sample": cmd_sample, "rings": cmd_rings, "selftest": cmd_selftest, "merge": cmd_merge, "samplelog": cmd_samplelog, "polish": cmd_polish, "interp": cmd_interp, "mergeturns": cmd_mergeturns, "table": cmd_table}.get(ARGS[0], lambda: sys.exit(__doc__))()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\choptuik-ringswing\solver\newmath\light_rays_higher.py", line 321, in cmd_rings
+    found, miss, resid = found_rings(f, S, L, mult, int(KW.get("nsteps", 200))); name = os.path.basename(f)[:-4]; D = float(np.load(f)["n"]) + 2
+                         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\choptuik-ringswing\solver\newmath\light_rays_higher.py", line 331, in found_rings
+    z = np.load(f); b = (L.State if str(z["gauge"]) == "log" else S)(f); found = []
+  File "C:\Users\nathan\Source\venv-i1274\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:/Program Files/Git/bg/s4/s4_3.9_nq128.npz'

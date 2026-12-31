@@ -1,0 +1,9 @@
+\rt\rt_shoot_check.py", line 192, in unpack
+    h, z = read(path)
+           ~~~~^^^^^^
+  File "D:\choptuik-ringswing\solver\rt\rt_shoot.py", line 68, in read
+    with open(path) as f:
+         ~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:/choptuik-ringswing-out/in/none.rts'
+FAIL every state sampled: 1 states
+FAILED: every state sampled

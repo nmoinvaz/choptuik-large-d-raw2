@@ -1,0 +1,29 @@
+PASS 3second mean true end at s = 1: D_end(1) 3.505212 against 3.5052
+  3second mean: s 0.80436 D_end 3.5239242 x 0.17936 y -0.76695
+  3second mean: s 0.63606 D_end 3.5445950 x 0.18263 y -0.78904
+  3second mean: s 0.49304 D_end 3.5662627 x 0.18608 y -0.79529
+  3second mean: s 0.37325 D_end 3.5880619 x 0.18945 y -0.78822
+  3second mean: s 0.30000 D_end 3.6034801 x 0.19171 y -0.77620
+  3second mean: s 0.21539 D_end 3.6239094 x 0.19447 y -0.75183
+  3second mean: s 0.14840 D_end 3.6428639 x 0.19669 y -0.72048
+  3second mean: s 0.10000 D_end 3.6589037 x 0.19824 y -0.68670
+  3second mean: s 0.06124 D_end 3.6741120 x 0.19932 y -0.64712
+  3second mean: s 0.03406 D_end 3.6870796 x 0.19982 y -0.60530
+  3second mean: s 0.03000 D_end 3.6893007 x 0.19985 y -0.59710
+  3second mean: s 0.01395 D_end 3.6994304 x 0.19969 y -0.55374
+  3second mean: s 0.01000 D_end 3.7024829 x 0.19950 y -0.53789
+  3second mean: s 0.00308 D_end 3.7092183 x 0.19868 y -0.49365
+  3second mean: s 0.00300 D_end 3.7093130 x 0.19866 y -0.49288
+  3second mean: s 0.00100 D_end 3.7122183 x 0.19792 y -0.46472
+  3second mean: s 0.001 D_end 3.7122183 shift from s = 0 -2.712e-03 rotation 1.0000
+  3second mean: s 0.003 D_end 3.7093130 shift from s = 0 -5.617e-03 rotation 1.0000
+  3second mean: s 0.01 D_end 3.7024829 shift from s = 0 -1.245e-02 rotation 1.0000
+  3second mean: s 0.03 D_end 3.6893007 shift from s = 0 -2.563e-02 rotation 1.0000
+  3second mean: s 0.1 D_end 3.6589037 shift from s = 0 -5.603e-02 rotation 1.0000
+  3second mean: s 0.3 D_end 3.6034801 shift from s = 0 -1.114e-01 rotation 1.0000
+  3second mean: s 1 D_end 3.5052119 shift from s = 0 -2.097e-01 rotation 1.0000
+  3second mean: D_end(0) 3.7149298; power of s over 0.001 to 0.01: 0.662
+PASS 3second mean the line reaches the averaged end: s -> 0 gives 3.714908, the averaged ring 3.714930
+PASS 3second mean bar: power of s within 0.05 of 2/3: 0.662
+8 rows in D:/choptuik-ringswing-out/r4/ends/ends_3second_mean.csv
+all checks passed

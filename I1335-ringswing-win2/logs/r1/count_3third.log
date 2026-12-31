@@ -1,0 +1,25 @@
+PASS 3third end: D_end 3.253769 against the stored 3.25372 (bar 2e-4)
+  3third D 3.2537663 stable   x 0.132251 turns 3.29808 trace +1.97877 rotation 2.02321 max step 0.45
+  3third D 3.2537663 unstable x 0.132594 turns 3.29808 trace +2.02109 rotation 2.00000 max step 0.45
+  3third D 3.2537593 stable   x 0.132111 turns 3.29811 trace +1.96113 rotation 2.03143 max step 0.45
+  3third D 3.2537593 unstable x 0.132737 turns 3.29811 trace +2.0384 rotation 2.00000 max step 0.45
+  3third D 3.2537393 stable   x 0.131885 turns 3.29818 trace +1.93237 rotation 2.04151 max step 0.45
+  3third D 3.2537393 unstable x 0.132971 turns 3.29818 trace +2.06621 rotation 2.00000 max step 0.45
+  3third D 3.2536693 stable   x 0.131451 turns 3.29843 trace +1.8754 rotation 2.05647 max step 0.44
+  3third D 3.2536693 unstable x 0.133433 turns 3.29843 trace +2.11987 rotation 2.00000 max step 0.44
+  3third D 3.2534693 stable   x 0.130766 turns 3.29914 trace +1.78096 rotation 2.07519 max step 0.45
+  3third D 3.2534693 unstable x 0.134201 turns 3.29916 trace +2.20488 rotation 2.00000 max step 0.45
+  3third D 3.2527693 stable   x 0.129484 turns 3.30162 trace +1.58792 rotation 2.10401 max step 0.45
+  3third D 3.2527693 unstable x 0.135769 turns 3.30171 trace +2.36506 rotation 2.00000 max step 0.45
+  3third D 3.2507693 stable   x 0.127557 turns 3.30866 trace +1.24962 rotation 2.14259 max step 0.47
+  3third D 3.2507693 unstable x 0.138513 turns 3.30913 trace +2.61105 rotation 2.00000 max step 0.47
+  3third D 3.2437693 stable   x 0.124251 turns 3.33317 trace +0.490455 rotation 2.21057 max step 0.47
+  3third D 3.2437693 unstable x 0.144663 turns 3.33612 trace +3.06785 rotation 2.00000 max step 0.47
+  3third D 3.2200000 stable   x 0.119434 turns 3.41761 trace -1.13537 rotation 2.34608 max step 0.53
+  3third D 3.2200000 unstable x 0.158928 turns 3.43838 trace +4.0083 rotation 2.00000 max step 0.53
+  3third D 3.2000000 stable   x 0.117508 turns 3.49144 trace -1.88954 rotation 2.44686 max step 0.62
+  3third D 3.2000000 unstable x 0.168651 turns 3.53813 trace +4.75218 rotation 2.00000 max step 0.62
+PASS 3third unstable ring has the whole number 2: [2.0] at 10 D
+PASS 3third stable ring tends to 2: n - 2 = +0.0232 at D_end - 3.0e-06; power of D_end - D 0.258
+20 rows in r1/count_3third.csv
+all checks passed

@@ -1,0 +1,15 @@
+  s 0.0500: D_end 4.014814 x 0.20908 y -0.49120
+  s 0.1250: D_end 4.006307 x 0.20347 y -0.43972
+  s 0.2375: D_end 3.989652 x 0.19592 y -0.37148
+  s 0.3875: D_end 3.961679 x 0.18716 y -0.29654
+  s 0.5375: D_end 3.929836 x 0.17955 y -0.23619
+  s 0.6875: D_end 3.896888 x 0.17309 y -0.18817
+  s 0.8375: D_end 3.864826 x 0.16782 y -0.15148
+  s 0.9875: D_end 3.834758 x 0.16368 y -0.12517
+  s 1.0000: D_end 3.832359 x 0.16338 y -0.12341
+PASS solution 4 the fold reaches full pulsing: s 1.0000, D 3.832359
+  D 3.831859: x 0.164631 y -0.140757 turns 3.1806 trace +21.7052
+  D 3.831859: x 0.162155 y -0.106111 turns 3.1806 trace -16.5578
+PASS solution 4 both rings followed down to D 3.9: 2 of 2
+FAIL solution 4 light_rays_higher.py closes the same ray: distance inf, trace +nan against +21.7052
+FAILED: solution 4 light_rays_higher.py closes the same ray

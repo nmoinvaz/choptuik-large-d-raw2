@@ -1,0 +1,28 @@
+PASS 3last mean true end at s = 1: D_end(1) 3.870494 against 3.87042
+  3last mean: s 0.80436 D_end 3.8784613 x 0.22394 y -0.42626
+  3last mean: s 0.63606 D_end 3.8845994 x 0.23031 y -0.46923
+  3last mean: s 0.49304 D_end 3.8890183 x 0.23617 y -0.50810
+  3last mean: s 0.37325 D_end 3.8919966 x 0.24142 y -0.54248
+  3last mean: s 0.30000 D_end 3.8934454 x 0.24479 y -0.56431
+  3last mean: s 0.21539 D_end 3.8947395 x 0.24883 y -0.59020
+  3last mean: s 0.14840 D_end 3.8954647 x 0.25212 y -0.61109
+  3last mean: s 0.10000 D_end 3.8958214 x 0.25456 y -0.62634
+  3last mean: s 0.06124 D_end 3.8960059 x 0.25653 y -0.63861
+  3last mean: s 0.03406 D_end 3.8960820 x 0.25793 y -0.64722
+  3last mean: s 0.03000 D_end 3.8960896 x 0.25814 y -0.64851
+  3last mean: s 0.01395 D_end 3.8961102 x 0.25897 y -0.65359
+  3last mean: s 0.01000 D_end 3.8961129 x 0.25918 y -0.65484
+  3last mean: s 0.00308 D_end 3.8961156 x 0.25954 y -0.65703
+  3last mean: s 0.00300 D_end 3.8961156 x 0.25954 y -0.65706
+  3last mean: s 0.00100 D_end 3.8961158 x 0.25965 y -0.65769
+  3last mean: s 0.001 D_end 3.8961158 shift from s = 0 -2.906e-08 rotation 0.0000
+  3last mean: s 0.003 D_end 3.8961156 shift from s = 0 -2.617e-07 rotation 0.0000
+  3last mean: s 0.01 D_end 3.8961129 shift from s = 0 -2.911e-06 rotation 0.0000
+  3last mean: s 0.03 D_end 3.8960896 shift from s = 0 -2.627e-05 rotation 0.0000
+  3last mean: s 0.1 D_end 3.8958214 shift from s = 0 -2.945e-04 rotation 0.0000
+  3last mean: s 0.3 D_end 3.8934454 shift from s = 0 -2.670e-03 rotation 0.0000
+  3last mean: s 1 D_end 3.8704942 shift from s = 0 -2.562e-02 rotation 0.0000
+  3last mean: D_end(0) 3.8961158; power of s over 0.001 to 0.01: 2.001
+PASS 3last mean the line reaches the averaged end: s -> 0 gives 3.896116, the averaged ring 3.896116
+8 rows in D:/choptuik-ringswing-out/r4/ends/ends_3last_mean.csv
+all checks passed

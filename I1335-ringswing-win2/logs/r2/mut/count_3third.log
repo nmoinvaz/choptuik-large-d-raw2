@@ -1,0 +1,24 @@
+PASS 3third end: D_end 3.253769 against the stored 3.25372 (bar 2e-4)
+  3third D 3.2537663 unstable x 0.105583 turns 3.75430 trace -2.08746 rotation 2.50000 max step 0.61
+  3third D 3.2537593 unstable x 0.105584 turns 3.75433 trace -2.08743 rotation 2.50000 max step 0.60
+  3third D 3.2537393 unstable x 0.105584 turns 3.75441 trace -2.08737 rotation 2.50000 max step 0.60
+  3third D 3.2536693 unstable x 0.105585 turns 3.75468 trace -2.08713 rotation 2.50000 max step 0.60
+  3third D 3.2534693 unstable x 0.105589 turns 3.75546 trace -2.08642 rotation 2.50000 max step 0.57
+  3third D 3.2527693 unstable x 0.105601 turns 3.75821 trace -2.08361 rotation 2.50000 max step 0.59
+  3third D 3.2507693 unstable x 0.105641 turns 3.76607 trace -2.07266 rotation 2.50000 max step 0.57
+  3third D 3.2437693 unstable x 0.105825 turns 3.79387 trace -2.00346 rotation 2.50000 max step 0.59
+  3third D 3.220000 fewer turns: not found
+  3third D 3.200000 fewer turns: not found
+  3third D 3.2537663 unstable x 0.105583 turns 3.75430 trace -2.08746 rotation 2.50000 max step 0.61
+  3third D 3.2537593 unstable x 0.105584 turns 3.75433 trace -2.08743 rotation 2.50000 max step 0.60
+  3third D 3.2537393 unstable x 0.105584 turns 3.75441 trace -2.08737 rotation 2.50000 max step 0.60
+  3third D 3.2536693 unstable x 0.105585 turns 3.75468 trace -2.08713 rotation 2.50000 max step 0.60
+  3third D 3.2534693 unstable x 0.105589 turns 3.75546 trace -2.08642 rotation 2.50000 max step 0.57
+  3third D 3.2527693 unstable x 0.105601 turns 3.75821 trace -2.08361 rotation 2.50000 max step 0.59
+  3third D 3.2507693 unstable x 0.105641 turns 3.76607 trace -2.07266 rotation 2.50000 max step 0.57
+  3third D 3.243769 more turns: not found
+  3third D 3.220000 more turns: not found
+  3third D 3.200000 more turns: not found
+FAIL 3third ring with trace above 2 has the whole number 2: [] at 0 D from 0.0000 to 0.0000
+FAIL 3third stable ring tends to 2: too few D next to the end
+FAILED: 3third ring with trace above 2 has the whole number 2, 3third stable ring tends to 2

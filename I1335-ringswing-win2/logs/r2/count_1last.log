@@ -1,0 +1,39 @@
+PASS 1last end: D_end 3.462656 against the stored 3.46268 (bar 2e-4)
+  1last D 3.4626526 stable   x 0.369512 turns 0.98342 trace +1.9607 rotation 0.03160 max step 0.01
+  1last D 3.4626456 stable   x 0.369160 turns 0.98342 trace +1.92836 rotation 0.04273 max step 0.01
+  1last D 3.4626256 stable   x 0.368588 turns 0.98345 trace +1.87621 rotation 0.05629 max step 0.01
+  1last D 3.4625556 stable   x 0.367468 turns 0.98352 trace +1.77504 rotation 0.07621 max step 0.01
+  1last D 3.4623556 stable   x 0.365648 turns 0.98374 trace +1.61331 rotation 0.10064 max step 0.01
+  1last D 3.4616556 stable   x 0.362062 turns 0.98450 trace +1.30456 rotation 0.13691 max step 0.01
+  1last D 3.4599000 stable   x 0.356761 turns 0.98638 trace +0.871384 rotation 0.17825 max step 0.01
+  1last D 3.4598633 stable   x 0.356672 turns 0.98642 trace +0.864327 rotation 0.17888 max step 0.01
+  1last D 3.4596556 stable   x 0.356177 turns 0.98664 trace +0.825369 rotation 0.18230 max step 0.01
+  1last D 3.4575195 stable   x 0.351822 turns 0.98891 trace +0.492186 rotation 0.21043 max step 0.01
+  1last D 3.4526556 stable   x 0.344402 turns 0.99404 trace -0.0336347 rotation 0.25268 max step 0.01
+  1last D 3.4497070 stable   x 0.340739 turns 0.99713 trace -0.273778 rotation 0.27186 max step 0.02
+  1last D 3.4247070 stable   x 0.318544 turns 1.02326 trace -1.44235 rotation 0.37820 max step 0.02
+  1last D 3.3997070 stable   x 0.302494 turns 1.04978 trace -1.95576 rotation 0.46646 max step 0.02
+  1last D 3.3000000 stable   x 0.256322 turns 1.16598 trace -1.66844 rotation 0.59296 max step 0.04
+  1last D 3.2000000 stable   x 0.225230 turns 1.31738 trace -0.222898 rotation 0.73223 max step 0.07
+  1last D 3.4626526 unstable x 0.370365 turns 0.98342 trace +2.03944 rotation 0.00000 max step 0.01
+  1last D 3.4626456 unstable x 0.370716 turns 0.98342 trace +2.0721 rotation 0.00000 max step 0.01
+  1last D 3.4626256 unstable x 0.371284 turns 0.98345 trace +2.12518 rotation 0.00000 max step 0.01
+  1last D 3.4625556 unstable x 0.372390 turns 0.98352 trace +2.2296 rotation 0.00000 max step 0.01
+  1last D 3.4623556 unstable x 0.374172 turns 0.98375 trace +2.40063 rotation 0.00000 max step 0.01
+  1last D 3.4616556 unstable x 0.377624 turns 0.98454 trace +2.74204 rotation 0.00000 max step 0.01
+  1last D 3.4599000 unstable x 0.382586 turns 0.98655 trace +3.25783 rotation 0.00000 max step 0.01
+  1last D 3.4598633 unstable x 0.382668 turns 0.98659 trace +3.26662 rotation 0.00000 max step 0.01
+  1last D 3.4596556 unstable x 0.383122 turns 0.98683 trace +3.31542 rotation 0.00000 max step 0.01
+  1last D 3.4575195 unstable x 0.387064 turns 0.98933 trace +3.75069 rotation 0.00000 max step 0.01
+  1last D 3.4526556 unstable x 0.393533 turns 0.99519 trace +4.51469 rotation 0.00000 max step 0.01
+  1last D 3.4497070 unstable x 0.396615 turns 0.99883 trace +4.90316 rotation 0.00000 max step 0.01
+  1last D 3.4247070 unstable x 0.413723 turns 1.03238 trace +7.45366 rotation 0.00000 max step 0.02
+  1last D 3.3997070 unstable x 0.424389 turns 1.07066 trace +9.587 rotation 0.00000 max step 0.02
+  1last D 3.3000000 unstable x 0.445907 turns 1.28413 trace +18.7386 rotation 0.00000 max step 0.02
+  1last D 3.2000000 unstable x 0.448717 turns 1.67999 trace +34.8852 rotation 0.00000 max step 0.06
+PASS 1last ring with trace above 2 has the whole number 0: [0.0] at 16 D from 3.2000 to 3.4627
+PASS 1last stable ring tends to 0: limit of n - 0 as D -> D_end +7.1e-06 (bar 2e-3), from above; n - 0 = +0.0316 at D_end - 3.0e-06; power of D_end - D 0.252
+FAIL 1last bar: within 0.05 at the last stored D: n - 0 = +0.1789 at D 3.45986
+FAIL 1last bar: square root of the distance to the end: power 0.252
+32 rows in r2/count_1last.csv
+FAILED: 1last bar: within 0.05 at the last stored D, 1last bar: square root of the distance to the end

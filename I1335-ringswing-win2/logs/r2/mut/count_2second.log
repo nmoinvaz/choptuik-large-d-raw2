@@ -1,0 +1,30 @@
+PASS 2second end: D_end 3.338275 against the stored 3.33829 (bar 2e-4)
+  2second D 3.3382722 stable   x 0.199680 turns 2.38940 trace -1.42956 rotation 1.37674 max step 0.17
+  2second D 3.3382652 stable   x 0.199678 turns 2.38942 trace -1.42985 rotation 1.37677 max step 0.17
+  2second D 3.3382452 stable   x 0.199670 turns 2.38947 trace -1.43065 rotation 1.37686 max step 0.17
+  2second D 3.3381752 stable   x 0.199645 turns 2.38964 trace -1.43348 rotation 1.37718 max step 0.17
+  2second D 3.3379752 stable   x 0.199574 turns 2.39014 trace -1.4415 rotation 1.37810 max step 0.17
+  2second D 3.3372752 stable   x 0.199326 turns 2.39188 trace -1.46911 rotation 1.38130 max step 0.17
+  2second D 3.3352752 stable   x 0.198636 turns 2.39687 trace -1.54415 rotation 1.39039 max step 0.17
+  2second D 3.3344000 stable   x 0.198342 turns 2.39905 trace -1.57523 rotation 1.39434 max step 0.17
+  2second D 3.3343750 stable   x 0.198334 turns 2.39912 trace -1.5761 rotation 1.39445 max step 0.17
+  2second D 3.3282752 stable   x 0.196413 turns 2.41443 trace -1.7646 rotation 1.42200 max step 0.17
+  2second D 3.297500 fewer turns: not found
+  2second D 3.197500 fewer turns: not found
+  2second D 3.097500 fewer turns: not found
+  2second D 3.3382722 stable   x 0.199680 turns 2.38940 trace -1.42956 rotation 1.37674 max step 0.17
+  2second D 3.3382652 stable   x 0.199678 turns 2.38942 trace -1.42985 rotation 1.37677 max step 0.17
+  2second D 3.3382452 stable   x 0.199670 turns 2.38947 trace -1.43065 rotation 1.37686 max step 0.17
+  2second D 3.3381752 stable   x 0.199645 turns 2.38964 trace -1.43348 rotation 1.37718 max step 0.17
+  2second D 3.3379752 stable   x 0.199574 turns 2.39014 trace -1.4415 rotation 1.37810 max step 0.17
+  2second D 3.3372752 unstable x 0.258849 turns 2.40470 trace +6.08269 rotation 1.00000 max step 0.18
+  2second D 3.3352752 unstable x 0.259892 turns 2.41095 trace +6.23556 rotation 1.00000 max step 0.18
+  2second D 3.3344000 unstable x 0.260340 turns 2.41371 trace +6.30225 rotation 1.00000 max step 0.18
+  2second D 3.3343750 unstable x 0.260353 turns 2.41379 trace +6.30416 rotation 1.00000 max step 0.18
+  2second D 3.3282752 unstable x 0.263352 turns 2.43336 trace +6.76751 rotation 1.00000 max step 0.18
+  2second D 3.297500 more turns: not found
+  2second D 3.197500 more turns: not found
+  2second D 3.097500 more turns: not found
+PASS 2second ring with trace above 2 has the whole number 1: [1.0] at 5 D from 3.3283 to 3.3373
+FAIL 2second stable ring tends to 1: too few D next to the end
+FAILED: 2second stable ring tends to 1
