@@ -103,3 +103,15 @@ M 96 solves of D 6, 5.39, 5.28, 5.18, 5.08, 5: 15 to 30 min each on 2 threads wi
 Forecast: about 25 minutes, one thread, value within 1e-6 of the 128 one.
 
 Scored 23:33: D 4.4 on other nodes 13.277126555348, 1.1e-9 from the 128 value (yes), 25 min (forecast 20). D 4.3 13.681786 (forecast 13.69 +- 0.02: inside). D 4.2 on 96 14.104606 (forecast 14.12 +- 0.05: inside).
+
+Scored 00:06: D 4.1 14.547147686 and D 4 15.011519052 on 128 (forecasts: 14.8 for D 4 before the walk, range 14.2 to 16; 15.0 +- 0.2 at 22:54). D 4 was reached at 00:06, forecast 01:10.
+
+## 2026-12-31 00:06 UTC: other nodes at D 4 on 128 harmonics, 5 threads
+
+Forecast: 10 to 20 minutes, within 1e-7 of 15.011519052, peak below 5.5 GB.
+
+Scored 00:14: D 4 on other nodes 15.011519051875, 1.5e-11 from the first (yes), 7 min (forecast 10 to 20), peak 5.2 GB (yes).
+
+## 2026-12-31 00:14 UTC: D 3.9, beyond what is required
+
+Forecast: 15 to 20 minutes for 96 then 128 harmonics. Delta 15.50 +- 0.05. The 96 value will differ from the 128 one by more than 1e-6, so the point will need 144 harmonics and other nodes to count, done by 01:00.

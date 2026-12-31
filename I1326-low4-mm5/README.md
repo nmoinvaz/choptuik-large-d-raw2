@@ -5,7 +5,7 @@ Code: branch wip/i1326-low4 of choptuik-large-d (solver/rt/log_to_rt.py, rt_low.
 
 - `start/`: the log-grid states of solution 4 mapped to shooting states (log_to_rt.py, M 96), with the converter's output.
 - `solves/`: the first solves at D 5 to 6, one `.rts` state and one `.log` each.
-- `s4walk/`: the walk (rt_low.py): `M<M>/<D>.rts` and `.log`, the second settings in `nodes<M>/`, one line a solve in `walk.jsonl`.
+- `s4walk/`: the walk (rt_low.py): `M<M>/<D>.rts` and `.log`, the second settings in `nodes<M>/` (`nodes128/` at D 4), one line a solve in `walk.jsonl`.
 - `controls/`: the converter unmutated and with its four mutations `r2_*.log` (exit 0, then 1 each), and a solve started 1e-4 off (`kick_5.5`).
 - `probe/`: predictor orders and noise settings tried at D 4.9 and 4.6, a kick test, `top.py` (harmonics by band); scripts and logs.
 - `s4walk/coarse96/`: the walk's points on 96 harmonics with exact factors, D 4.6 and down.

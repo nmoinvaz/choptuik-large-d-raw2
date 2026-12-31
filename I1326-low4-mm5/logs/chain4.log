@@ -7,3 +7,9 @@ solution 4 D 4.2: Delta 14.1046063254655  M 96  miss -1.2e-06  rows 1e-07  const
 {'D': '4.2', 'M': 128, 'tag': '', 'Delta': '14.10460656694603866596047060', 'rows': 2.6e-09, 'constraint': 9.1e-10, 'top': 4.2e-09, 'seconds': 501.9}
   M 96, nodes [0.06, 0.17, 0.28, 0.385, 0.49, 0.595, 0.7, 0.8, 0.9]
 solution 4 D 4.1: Delta 14.5471480093132  M 96  miss -2.9e-05  rows 9e-07  constraint 1e-06  top 6e-07  492 s
+{'D': '4.1', 'M': 128, 'tag': '', 'Delta': '14.54714768596614054500273431', 'rows': 1.2e-10, 'constraint': 3.8e-09, 'top': 8.5e-09, 'seconds': 501.2}
+  M 96, nodes [0.06, 0.17, 0.28, 0.385, 0.49, 0.595, 0.7, 0.8, 0.9]
+solution 4 D 4: Delta 15.0115182750686  M 96  miss -3.1e-05  rows 6e-08  constraint 4e-06  top 1e-06  241 s
+{'D': '4', 'M': 128, 'tag': '', 'Delta': '15.01151905186072149554485976', 'rows': 3.3e-10, 'constraint': 2e-08, 'top': 1.7e-08, 'seconds': 497.5}
+  M 96, nodes [0.06, 0.17, 0.28, 0.385, 0.49, 0.595, 0.7, 0.8, 0.9]
+chain exit
