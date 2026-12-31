@@ -1,0 +1,11 @@
+leading constant n T_h / (2 P) = 0.3558
+onset 8 3.52113 0.058435 8 0.1167   3.52903 3.53065
+onset 16 3.50436 0.041665 16 0.1382   3.51044 3.51113
+onset 32 3.49146 0.028765 32 0.1573   3.49696 3.49725
+onset 64 3.48221 0.019515 64 0.1751   3.48747 3.48759
+onset 128 3.47575 0.013055 128 0.1913   3.48091 3.48097
+crossing 128-256 3.47500 0.012305 137.7 0.1882 348.4 349.6  
+crossing 16-32 3.50000 0.037305 18.7 0.1366 27.0 27.5  
+FAIL forecast end of growth within 10 % of eps at every stored onset with l >= 16: relative error of eps 8:+13.5% 16:+14.6% 32:+19.1% 64:+27.0% 128:+39.5%
+FAIL local exponent d ln eps / d ln l of the forecast ends within 0.03 of the stored ones: stored -0.542, forecast -0.468; -2/3 would hold L eps^(3/2) constant
+FAIL: forecast end of growth within 10 % of eps at every stored onset with l >= 16; local exponent d ln eps / d ln l of the forecast ends within 0.03 of the stored ones

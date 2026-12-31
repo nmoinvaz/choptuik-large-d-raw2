@@ -1,0 +1,36 @@
+[    17 s] D 3.45 M 192, l 6, J 12, dim 127
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:152: RuntimeWarning: overflow encountered in multiply
+  a2 = a * a
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:153: RuntimeWarning: overflow encountered in multiply
+  cx = c * (n - 1) * (a2 - 1) / x
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:154: RuntimeWarning: overflow encountered in multiply
+  ax = a * (p * p + m * m + (n - 1) * (1 - a2)) / (2 * x)
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:154: RuntimeWarning: invalid value encountered in add
+  ax = a * (p * p + m * m + (n - 1) * (1 - a2)) / (2 * x)
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:155: RuntimeWarning: overflow encountered in multiply
+  pc = n * c * (p + m) / (2 * x)
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:156: RuntimeWarning: overflow encountered in multiply
+  px = (-s.dt(p) + cx * p - c * p / x + pc) / (x - c)
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:156: RuntimeWarning: invalid value encountered in subtract
+  px = (-s.dt(p) + cx * p - c * p / x + pc) / (x - c)
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:157: RuntimeWarning: overflow encountered in multiply
+  mx = (-s.dt(m) - cx * m + c * m / x - pc) / (x + c)
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:157: RuntimeWarning: invalid value encountered in add
+  mx = (-s.dt(m) - cx * m + c * m / x - pc) / (x + c)
+/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match_bg.py:155: RuntimeWarning: invalid value encountered in add
+  pc = n * c * (p + m) / (2 * x)
+/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/fft/_pocketfft.py:101: RuntimeWarning: invalid value encountered in fft
+  return ufunc(a, fct, axes=[(axis,), (), (axis,)], out=out)
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match.py", line 668, in <module>
+    p.build()
+    ~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match.py", line 285, in build
+    p.precompute(p.points(p.gc, p.na))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match.py", line 194, in precompute
+    S = p.combine(p.samples(("E1", "E2", "G", "T", "W"), x, v, vx))
+  File "/home/nathan/Worktrees/choptuik-large-d/atend/solver/newmath/cone_match.py", line 164, in combine
+    assert np.abs(c).max() <= 1e-9 * size, ("C keeps", fd, np.abs(c).max() / size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('C keeps', ('K', (0, 2)), np.float64(nan))
