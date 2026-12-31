@@ -1,0 +1,34 @@
+  start Delta 8.87402502566307079747993780
+  jacobian 0: strong 8e-7 1e-10 3e-13 1e-16 1e-19 8e-22 3e-24 6e-27 2e-29; Delta 8.87401499883043832180857896; 518 s, the factors at 454 s
+  jacobian 1: factors 447.8 s, subspaces 21.2 s, the small matrix 1723.1 s
+  jacobian 1: 190 weak of sigma 1.5e-20 up, next 1.3e-2, f64 factors; Delta 8.87401499883043832180857896; 2710 s, the factors at 965 s
+    the lowest: 1.502e-20 1.189e-18 3.795e-18 8.255e-18 2.240e-17 9.205e-17 3.768e-16 2.093e-15 8.287e-15 1.521e-14 2.336e-14 3.494e-14 4.929e-14 6.539e-14 1.048e-13 1.056e-12
+    noise 1e-12: strong 9e-10 2e-11 9e-12; C 1.6e-10; weak step 4.8e-8, Delta 8.87401499877783386348371763 -1.6e-10 +- 1.2e-6; 2721 s
+    noise 1e-16: strong 9e-12 6e-12; C 2.7e-12; weak step 1.4e-8, Delta 8.87401499861519987138534695 +8.4e-12 +- 1.2e-6; 2728 s
+  jacobian 2: 190 weak of sigma 1.8e-20 up, next 1.3e-2, exact factors; Delta 8.87401499862363965219634964; 6560 s, the factors at 6284 s
+    the lowest: 1.832e-20 9.399e-20 2.021e-19 4.451e-19 1.119e-18 3.451e-18 1.064e-17 3.182e-17 2.635e-16 9.527e-16 1.396e-15 2.141e-15 3.387e-15 5.184e-15 9.341e-15 2.793e-13
+    noise 1e-19: strong 2e-11 5e-12 3e-12; C 3.1e-12; weak step 9.6e-9, Delta 8.87401499862363975977793983 +1.7e-10 +- 1.1e-6; 6570 s
+SOLVED (Delta's error by the rows 1.1e-6; the equations alone +1.2e-10 +- 1.4e-6, the constraint alone -8.4e-12 +- 1.2e-6) D 7.4 Delta 8.87401499879436800814163945 M 96; constraint 3.1e-12, top quarter of harmonics 1.1e-9, series ends: centre 1.8e-61, light cone 3.1e-100; constraint at x 0.042
+	Command being timed: "nice -n 10 /home/nathan/Worktrees/choptuik-large-d/s6low/solver/rt/shoot/target/release/rtshoot newton /home/nathan/Source/out-s6low/m1/start_7.4b.rts B/a/out.rts --kc=192 --ks=320 --weak=224 --tau_c=1e-9 --full=1 --fast=1 --iter=12 --noise=1e-12,1e-16,1e-19 --curve=1e-8 --pass=3e-5 --tol=3e-5"
+	User time (seconds): 19110.72
+	System time (seconds): 3.63
+	Percent of CPU this job got: 290%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:49:40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1782928
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1369941
+	Voluntary context switches: 10389
+	Involuntary context switches: 143855
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

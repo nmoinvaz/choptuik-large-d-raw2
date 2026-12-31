@@ -1,0 +1,28 @@
+/home/nathan/Source/out-s6low/in/s6states/I1326-low6-macm3/st/r6_D8_M161_N26+26+26+26+26+25+25+25+25+51_1.2_0.00563_n1.npz: D 8 grid 448 Delta 7.9279553719936; lam 0.20588383945081 mu 0.12988936432574; X 5.3497..11.8500; cone missed by 3.7e-14; 9 elements in x; 107 s
+  light-ray equations 1.4e-10 on the grid, 1.2e-10 between its angles; a against the radial equation 1.4e-14; 107 s
+  harmonics 0..10 on the line xi = 0.5 move by 9.4e-13 from 8 to 16 points of t per grid angle; 108 s
+  inversion 2.2e-12; Delta by RT's formula minus the state's +5.7e-11; ok; 118 s
+  start_8.rts: M 96, harmonics to 34 kept, floor of the rest 3.9e-10
+	Command being timed: "/home/nathan/Source/venv-1326k/bin/python /home/nathan/Worktrees/choptuik-large-d/s6low/solver/rt/log_to_rt.py /home/nathan/Source/out-s6low/in/s6states/I1326-low6-macm3/st/r6_D8_M161_N26+26+26+26+26+25+25+25+25+51_1.2_0.00563_n1.npz start_8.rts --M=96 --nodes=0.042,0.165,0.28,0.385,0.49,0.595,0.7,0.81,0.915"
+	User time (seconds): 111.48
+	System time (seconds): 6.28
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:58.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1334456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3986884
+	Voluntary context switches: 15
+	Involuntary context switches: 572
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
