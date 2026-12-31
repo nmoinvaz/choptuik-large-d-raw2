@@ -102,3 +102,4 @@ v10 round 1: -0.006693+0.233479i, last step 6.1e-7, |Mv| 5.3e-11: not settled by
 v12: Beyn on M 96, circle of radius 0.035 about 0.005+0.225, which holds that place and the M 64 rate. 6 points, 2 columns.
 The v11 circle takes 2.4 GB, so both fit (6.7 GB with v10). Forecast: done by 16:25, one zero within 0.03 of 0.005+0.225,
 constraint over 0.5.
+15:55: v10 round 2 jumped to -0.081+0.273 (|Mv| 1.8e-5). Round 3 stopped (kill, rc 143).

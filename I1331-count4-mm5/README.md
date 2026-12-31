@@ -18,3 +18,9 @@ the Newton steps at M 96 from random vectors (`m96.sh`, `rand.py`), `v4/` vector
 and the gauge rate in `v5/`, 0.087 in `v6/` (its third round was stopped after the second left the start) and `v7/`.
 `boxcheck.py` applies the table's rule to a rectangle that holds the gauge rate, which `check` cannot take at M 64 (its
 rate is 3.2e-6 from mu there, the bar 1e-6); `k/boxcheck_*.log` are its controls.
+
+`v8/` to `v12/` are the last tries at the two lowest zeros: more Newton runs on M 96 (`v8/`, `v10/`), a second search for
+the lowest zero on M 64 (`v9/`), and `--beyn` circles on M 96 (`v11/` at 0.087, `v12/` at 0.030); `peek.py` prints every
+estimate of a circle, inside it or not. No 96-point run settles on the zeros 0.030+0.209i or 0.087+0.441i.
+`knownrings.py` applies `check`'s ellipse rule to the known case; `k/` also holds the logs of `check`, its mutations and
+the lints.
