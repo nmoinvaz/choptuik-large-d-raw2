@@ -162,3 +162,17 @@ Bracket from r35 (lo 6.4256e-12 fade, hi = lo + 1.28e-14 collapse) run in full, 
 
 ### 02:10 UTC: scores of r36
 Scores: lo ends by fade holding 7 inner peaks (60 % for 8: wrong by one); hi ends "past u*" at 10 peaks, not by collapse (60 %: wrong); the pair holds 0 half echoes longer than p = 0, the bar is not met (85 %: right). Both ends equal p = 0 to four digits.
+
+## Round 4 (start 2026-12-31 02:15 UTC, cap 4 hours)
+### Step 1: single runs at p = 2.5e-11, 3.5e-11, 4.5e-11 (--aim=1 --aimfrom=3, J 80, c .25, d .05, floor 1, dd), r41
+- p = 2.5e-11: first peak to leave .0545 by more than 2 % is downward (fade): 65 %.
+- p = 3.5e-11: holds at least 8 half echoes: 55 %. Peaks 1 to 7 within 1 % of .0545: 80 %.
+- p = 4.5e-11: first peak to leave is upward (collapse): 65 %.
+- The three have the same first-deviation sign: 15 %.
+
+### 02:23 UTC: scores of step 1 (r41), forecast of step 3
+Scores of step 1: 2.5e-11 fade, first peak off the band is peak 9 (.04827, -11 %), 8 held (right). 4.5e-11 collapse, first peak off the band is peak 9 (.05886, +8 %), 8 held (right). 3.5e-11 holds 8 (peak 9 .05296, -2.8 %, fade; 8 or more: right, 55 %). The three signs differ (right, 85 %). p* is in (3.5e-11, 4.5e-11): peak 9 interpolates to 3.76e-11.
+Step 3, aimed edge, bracket 3.5e-11 / 4.5e-11 to width 1e-20, 4 runs per round (r42, one_strength.py fix --ref=.0545):
+- 13 rounds finish before 05:15 UTC: 55 %.
+- Both ends in full hold at least 15 half echoes (8 + 8 for the factor 1e9 / 13.3 steps), side -1 and +1: 60 %. Exactly 7 + 5 + 1 per factor 13.3 of the width is the bar: 7 + 5 + log(1e-11/1e-20)/log(13.3) = 15.5, so about 16 half echoes.
+- A run ends by u* or the step cap before its peaks leave (side 0) at some round: 25 %.
