@@ -1,7 +1,16 @@
 the line's first slope in 1/(D - 2) is -3.03250; -a1 = 0.47000  MISS
-D 8.0: grid Nx30 against shoot 1.5e-04, grid's two resolutions 1.6e-03  MISS
+D 8.0: grid Nx34 against shoot 3.1e-05, grid's two resolutions 1.4e-05  MISS
 D 12.0: grid Nx26 against shoot 5.2e-07, grid's two resolutions 3.8e-06
 D 20.0437: grid Nx26 against shoot 9.3e-08, grid's two resolutions 1.5e-06
 D 40.0201: grid Nx30 against series 1.7e-03, grid's two resolutions 3.4e-04  MISS
-/Users/nathan/Worktrees/choptuik-large-d-raw2/l2line/I1335-l2line-mm5/series/control_a1.csv: 81 rows, 2 grid point(s) over 1e-06
-2 grid point(s) miss; the line's slope misses a1
+D 32.021319: summed mean off shooting by 1.5e-04, estimates 1.3e-07 + 3.3e-04; square by 4.4e-05, estimates 6.1e-08 + 4.3e-05  MISS
+D 24.07972: summed mean off shooting by 3.3e-06, estimates 6.0e-06 + 6.8e-08; square by 1.1e-05, estimates 7.1e-06 + 5.0e-08  MISS
+D 20.043653: summed mean off shooting by 3.0e-05, estimates 4.6e-05 + 4.6e-08; square by 1.2e-04, estimates 7.1e-05 + 4.6e-08  MISS
+D 12.0: summed mean off shooting by 2.7e-03, estimates 2.2e-03 + 2.9e-08; square by 1.6e-02, estimates 9.1e-03 + 5.2e-08  MISS
+D 10.0: summed mean off shooting by 6.7e-03, estimates 6.1e-03 + 1.9e-08; square by 5.6e-02, estimates 3.5e-02 + 4.2e-08  MISS
+D 8.0: summed mean off shooting by 1.5e-02, estimates 1.7e-02 + 4.3e-05; square by 2.2e-01, estimates 1.2e-01 + 1.2e-04  MISS
+D 6.0: summed mean off shooting by 3.1e-03, estimates 3.0e-02 + 2.7e-08
+D 5.0: summed mean off shooting by 1.1e-01, estimates 4.8e-02 + 1.3e-08; square by 3.8e+00, estimates 6.9e-01 + 2.9e-08  MISS
+D 4.0: summed mean off shooting by 4.6e-01, estimates 8.4e-02 + 1.4e-06; square by 7.9e+00, estimates 2.2e+00 + 1.5e-06  MISS
+/Users/nathan/Worktrees/choptuik-large-d-raw2/l2line/I1335-l2line-mm5/series/control_a1.csv: 84 rows, 2 grid point(s) over 1e-06
+2 grid point(s) miss; the line's slope misses a1; 8 summed point(s) off the shooting row by more than the estimate
