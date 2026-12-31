@@ -1,0 +1,5 @@
+start 2026-12-31 05:28:58 residual C:/Users/nathan/Source/out-waves2-big/bg/s3p/s3_D4.1_nq2400.npz C:/Users/nathan/Source/out-waves3/p1/s3_D4.1_nq2400_l16_main.npz --out=C:/Users/nathan/Source/out-waves3/s1/residual_s3_nt3200.csv --degrees=96,128,192 --nt=3200
+FAIL s3_D4.1_nq2400 l 16 N 96: projection misses 9.5e-07 1.7e-06; after half an echo residual 3.66e-02 (bar 3e-02), fitted rate +0.179229 0.047527i against +0.179279 0.047289i (bar 5e-03)
+ok   s3_D4.1_nq2400 l 16 N 128: projection misses 1.6e-08 3.1e-08; after half an echo residual 2.71e-03 (bar 3e-02), fitted rate +0.179390 0.047551i against +0.179279 0.047289i (bar 5e-03)
+ok   s3_D4.1_nq2400 l 16 N 192: projection misses 7.4e-10 1.6e-10; after half an echo residual 2.65e-03 (bar 3e-02), fitted rate +0.179390 0.047551i against +0.179279 0.047289i (bar 5e-03)
+exit 1 2026-12-31 05:55:36

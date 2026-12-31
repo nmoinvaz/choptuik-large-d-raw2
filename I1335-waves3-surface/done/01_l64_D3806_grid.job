@@ -1,0 +1,2 @@
+wait-arriba log -p "^exit [0-9]" C:/Users/nathan/Source/out-waves3/logs/l64_D3806_main_b.log --existing --timeout 8h > /dev/null
+sh C:/Users/nathan/Source/out-waves3/job.sh l64_D3806_grid part C:/Users/nathan/Source/out-waves3/bg/s2_D3.806250000000008_solved_nq1600.npz 64 --part=grid --dir=C:/Users/nathan/Source/out-waves3/p1 --ntop=1 --iters=16
