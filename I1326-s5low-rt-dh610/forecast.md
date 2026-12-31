@@ -1,0 +1,36 @@
+# Forecasts (#1326, solution 5 from D 6 to 4)
+
+## Before the first solve (written 2026-12-31 12:55 UTC)
+
+Machine dh610-fedora. Nothing below D 6 has been solved.
+
+**Period.** J = (n/2)(Delta/(2w) - 1), n = D - 2, w = 2 arcoth sqrt(D - 1). J is taken from hp/data/solutions_all_D.csv by a degree 4
+polynomial in 1/(D - 2) through the five nearest stored rows (`fc/rules.py`). Two rules, `fc/forecast.py`:
+
+- Rule A: at each D the J of the solutions rises by a constant step, J5 = 2 J4 - J3. Its backtest on solution 4 from solutions 2 and 3
+  (`fc/rules2.py`): the miss of Delta is -0.0278 at D 6, -0.027 at 5.5, -0.005 at 5, -0.020 at 4.5, -0.058 at 4. It is the second difference
+  e4 = (J4 - J3) - (J3 - J2) itself. Over D 5.75 to 4 e4 is between +0.001 and +0.028, so rule A is expected to lie below the solution.
+- Rule B: A plus 0.75 e4. 0.75 is e5/e4 of the stored solution 5 at D 7, 6.5 and 6 (0.77, 0.73, 0.74). Its backtest is not available:
+  the ratio e4/e3 is not steady (2.8 at D 6). B is a guess on that ratio.
+- Coordinator's: Delta(4) = 18.81 +- 0.03.
+
+| D | rule A | rule B | field size on the cone, A | B |
+|---|---|---|---|---|
+| 5.75 | 11.1678 | 11.1902 | 2.4526 | 2.4582 |
+| 5.5 | 11.9691 | 11.9895 | 2.6423 | 2.6474 |
+| 5.25 | 12.8459 | 12.8590 | 2.8497 | 2.8529 |
+| 5 | 13.7976 | 13.8012 | 3.0745 | 3.0754 |
+| 4.75 | 14.8371 | 14.8385 | 3.3198 | 3.3201 |
+| 4.5 | 15.9875 | 16.0022 | 3.5908 | 3.5945 |
+| 4.25 | 17.2683 | 17.3055 | 3.8922 | 3.9015 |
+| 4 | 18.6981 | 18.7415 | 4.2279 | 4.2388 |
+
+The size is max |sqrt2 phi| on the cone from `reversal_chain.py`'s formula (size(0, Delta, D)) at the forecast period. The bar is 1e-3
+against the size of the state's own cone fields.
+
+Forecast: Delta(5) is within 0.03 of both A and B (two in three); Delta(4) is 18.70 to 18.80 (two in three), the coordinator's 18.81
+is not excluded. The area of the reversal at D 4 is w = 1.31696 within 1e-4 (the state's own: (1 - x) Delta / 2 with x the mean of g^2).
+The size on the cone from the solved period meets the formula to 6e-4 or better at D 5.3 to 4 (as the 20 states of solutions 3 and 4).
+
+**Time.** One point on 128 harmonics takes about 85 minutes on 3 threads for the two runs (notes, section 10), on a loaded machine
+up to 150. At 6 threads in two lanes the walk reaches D 5 in about 12 hours and does not reach D 4 in 20 hours (two in three).
