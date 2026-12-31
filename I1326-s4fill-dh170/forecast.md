@@ -11,3 +11,18 @@
 ## Stage 2: known case D 5.39 (written before the run)
 - Start predicted by order 6 in 1/D from the solved states 5.08, 5.18, 5.28, 5.3, 5.5, 6 (taper 32). Forecast: SOLVED, Delta 10.032947816 within 1e-6
   of the stored 10.03294781636, top quarter of harmonics below 1e-8, constraint below 1e-9, 45 to 90 min.
+
+## Stage 2 and 3, first wave (20:04 UTC): scored, void
+
+The wave ran 50 min on a binary built without `-C target-cpu=native` (no hardware FMA for the double-double kernel): jacobian 0 took 941 to 988 s
+against 56 s in the stored run of D 5.39 (`I1326-low4-mm5/s4walk/M96/5.39.log`), and no job reached jacobian 1. Stopped at 20:54 UTC; its files are in st/4/void_r0 and void_r1.
+Rebuilt native at 20:55 UTC into `target-native`. The forecast of 45 to 90 min per point is untested.
+
+## Wave 1 on the native build (21:09 UTC): scored
+
+The start of D 5.39 from the six solved states nearest in 1/D (5.08, 5.18, 5.28, 5.3, 5.5, 6.0) had max|F| 6.8e-6 and its Delta 1.9e-6 off the stored 10.03294781636;
+`rtshoot newton` took a weak step of 1.5e-3 in its first noise stage and ended NOT SOLVED (constraint 2.8e-1, 21:26 UTC). D 5.8 and D 5.9, started from
+two solved and four mapped or solved states, did the same (weak steps 4.6e-3 and 2.6e-2, then NaN pivots). D 5.6, whose start Delta was 6e-8 from the
+forecast, goes on. The stage 2 forecast (SOLVED in 45 to 90 min) missed. The scan of start variants (scan_start.py, max|F| by `rtshoot resid`, no use of the
+answer) at D 5.39: six or seven solved states give 3.2e-6 at best; adding the mapped 5.62 and 5.75 (eight states) gives 3.2e-7, Delta 1.1e-7 off.
+The next runs take the variant with the smallest max|F| (drive.py --auto=1). Forecast: D 5.39 SOLVED within 1e-6 of 10.03294781636, 30 to 60 min.

@@ -1,0 +1,8 @@
+/home/nathan/Source/out-s4fill/target-native/quick/rtshoot newton /home/nathan/Source/out-s4fill/st/4/pre_5.8.rts /home/nathan/Source/out-s4fill/st/4/5.8.rts.new --kc=192 --ks=240 --weak=224 --fast=1 --iter=16 --noise=1e-12,1e-19,1e-26 --tau_c=1e-9 --pass=1e-4 --tol=1e-8 --full=1
+  start Delta 9.00754656611492338790695895
+  jacobian 0: strong 6e-6 2e-9 8e-12 3e-14 1e-16 4e-19 2e-21 7e-24 3e-26 9e-29; Delta 9.00754644258230898675385075; 147 s, the factors at 90 s
+  jacobian 1: factors 91.2 s, subspaces 33.2 s, the small matrix 221.3 s
+  jacobian 1: 190 weak of sigma 4.5e-16 up, next 1.0e-2, f64 factors; Delta 9.00754644258230898675385075; 494 s, the factors at 239 s
+    the lowest: 4.459e-16 2.273e-14 5.041e-14 1.028e-13 2.119e-13 4.884e-13 1.427e-12 5.856e-12 1.883e-11 3.579e-11 5.521e-11 8.173e-11 1.267e-10 2.037e-10 3.432e-10 1.240e-9
+    noise 1e-12: strong 4e-7 2e-7 6e-8 3e-8; C 1.6e-7; weak step 4.6e-3, Delta 9.00754625927027255294797044 +3.4e-4 +- 1.2e-6; 497 s
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 6 (NaN)
