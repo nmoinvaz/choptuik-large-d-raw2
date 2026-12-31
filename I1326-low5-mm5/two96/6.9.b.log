@@ -1,0 +1,26 @@
+./rtl10 newton two96/6.9.a.rts two96/6.9.rts --kc=192 --ks=320 --weak=224 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=16 --noise=1e-19,1e-22,1e-24 --curve=1e-14
+  start Delta 8.45377602673786026719169487
+  jacobian 0: 191 weak of sigma 1.5e-21 up, next 1.3e-2, exact factors; Delta 8.45377602673786026719169487; 420 s, the factors at 264 s
+    the lowest: 1.496e-21 3.793e-20 5.738e-20 7.833e-20 1.027e-19 1.730e-19 2.430e-19 3.589e-19 1.229e-18 2.037e-18 3.309e-18 4.461e-18 6.833e-18 1.159e-17 9.414e-17 1.014e-13
+    noise 1e-19: strong 2e-15 2e-24 4e-30; C 4.5e-12; weak step 3.2e-8, Delta 8.45377602673786001495992316 -2.0e-12 +- 1.2e-6; 421 s
+    noise 1e-22: strong 4e-16 1e-20 4e-25 2e-29; C 2.3e-12; weak step 3.1e-8, Delta 8.45377602673584749223998356 +6.9e-10 +- 1.2e-6; 422 s
+    noise 1e-24: strong 2e-16 1e-20 4e-25 2e-29; C 2.1e-12; weak step 3.7e-7, Delta 8.45377602742837060354432570 +2.3e-10 +- 4.9e-7; 424 s
+SOLVED (Delta's error by the rows 4.9e-7; the equations alone -2.6e-9 +- 9.3e-7, the constraint alone -6.9e-10 +- 1.2e-6) D 6.9 Delta 8.45377602765904266803857390 M 96; constraint 5.8e-12, top quarter of harmonics 4.7e-9, series ends: centre 2.9e-63, light cone 1.9e-107; constraint at x 0.042
+      426.13 real       829.09 user         1.22 sys
+          2185592832  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              133834  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              110355  involuntary context switches
+       8621710453759  instructions retired
+       2628956278742  cycles elapsed
+          2123778184  peak memory footprint

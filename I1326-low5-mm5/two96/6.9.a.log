@@ -29,3 +29,31 @@
     the lowest: 2.058e-17 1.234e-16 1.987e-16 2.535e-16 3.768e-16 7.686e-16 2.150e-15 1.284e-14 7.385e-14 1.041e-13 1.221e-13 1.517e-13 1.893e-13 2.639e-13 4.372e-13 1.176e-12
     noise 1e-17: strong 1e-10 3e-11 1e-11; C 3.9e-11; weak step 4.7e-7, Delta 8.45377605273920008665071624 -2.4e-8 +- 1.2e-6; 2606 s
     noise 1e-17: strong 2e-11 1e-11; C 2.9e-11; weak step 2.6e-7, Delta 8.45377602912205420530831608 -1.4e-9 +- 1.2e-6; 2607 s
+  jacobian 6: 190 weak of sigma 1.1e-19 up, next 3.4e-3, exact factors; Delta 8.45377602912205420530831608; 2990 s, the factors at 2889 s
+    the lowest: 1.098e-19 1.228e-18 1.959e-18 2.722e-18 4.984e-18 1.130e-17 3.599e-17 1.712e-16 1.058e-15 1.367e-15 1.628e-15 1.893e-15 2.378e-15 3.267e-15 5.608e-15 5.080e-13
+    noise 1e-17: strong 3e-11 6e-12 3e-12 1e-12 6e-13 3e-13 1e-13 7e-14; C 2.7e-11; weak step 4.7e-7, Delta 8.45377602912205315670893538 -2.3e-9 +- 1.2e-6; 2994 s
+    noise 1e-17: strong 3e-12 2e-12; C 1.7e-11; weak step 1.0e-7, Delta 8.45377602682051326439148005 -5.6e-11 +- 1.2e-6; 2994 s
+    noise 1e-17: strong 3e-12 2e-12; C 1.2e-11; weak step 4.8e-8, Delta 8.45377602676410381170168811 -1.3e-11 +- 1.2e-6; 2995 s
+    noise 1e-19: strong 2e-12 1e-12; C 9.7e-12; weak step 2.3e-8, Delta 8.45377602675117082855852358 +9.2e-11 +- 1.2e-6; 2996 s
+  jacobian 7: 191 weak of sigma 1.3e-21 up, next 1.3e-2, exact factors; Delta 8.45377602675117082855852358; 3411 s, the factors at 3306 s
+    the lowest: 1.336e-21 5.761e-20 9.554e-20 1.610e-19 2.844e-19 4.357e-19 9.402e-19 2.940e-18 1.424e-17 1.982e-17 2.322e-17 3.145e-17 3.991e-17 5.823e-17 1.569e-16 2.084e-13
+    noise 1e-19: strong 7e-15 7e-23 6e-30; C 9.7e-12; weak step 9.8e-8, Delta 8.45377602675116987220783720 -1.3e-11 +- 1.2e-6; 3412 s
+SOLVED (Delta's error by the rows 1.2e-6; the equations alone +6.8e-9 +- 1.4e-6, the constraint alone -9.7e-12 +- 1.2e-6) D 6.9 Delta 8.45377602673786026719169487 M 96; constraint 4.5e-12, top quarter of harmonics 6.8e-9, series ends: centre 3.5e-62, light cone 3.7e-103; constraint at x 0.595
+     3414.52 real      6501.33 user        21.47 sys
+          2382872576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1267518  page reclaims
+                 166  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               24127  voluntary context switches
+             2891400  involuntary context switches
+      70317361997546  instructions retired
+      21167056987500  cycles elapsed
+          2201798912  peak memory footprint

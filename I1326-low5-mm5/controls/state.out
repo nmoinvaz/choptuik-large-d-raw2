@@ -1,0 +1,6 @@
+walk/M96/6.25.rts counts: constraint 1.4e-10
+rt_control.py state walk/M96/6.25.rts: exit 0
+FAIL: controls/6.25_scaled.rts is refused: constraint 4.7e-02, the limit is 1e-06
+rt_control.py state controls/6.25_scaled.rts: exit 1
+controls/6.25_scaled.rts counts: constraint 4.7e-02
+rt_control.py state controls/6.25_scaled.rts --mutate=nobar: exit 0

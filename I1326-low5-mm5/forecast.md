@@ -188,3 +188,19 @@ Run a with --curve=1e-6 asked for steps of 1e-8 at noise 1e-17 and floored at 1e
 10.465992044 (echo not determined at that noise). D 6.5 with 1e-7 went through run a on one J, to 9.243317229457 +- 2.5e-10,
 against 9.243318020 accepted and 9.2433171 from the fits.
 Forecast: D 6 run a done by 05:30, D 6 solved by 06:10 (two in three), within 5e-6 of 10.465993.
+
+## Control: D 6.25 scaled by 1.05 (written 2026-12-31 06:27 UTC)
+rt_control.py scaled on the 96-point state, f64 factors. Forecast: done by 06:45; not counted (no SOLVED, or another echo) with two
+in three.
+
+## Control: the same state unscaled (written 2026-12-31 06:29 UTC)
+The scaled start exits 2 without SOLVED. To see the check pass, the same command with --scale=1.0 and one stage at 1e-24.
+Forecast: done by 06:45; counted (two in three).
+
+## D 6 second setting (written 2026-12-31 06:33 UTC)
+Other nodes, orders and weight on 128 points, from run a's state, 2 threads. Forecast: done by 07:30, within 1e-7 of the first
+(two in three).
+
+## D 6 ending at 10^-22 (written 2026-12-31 06:38 UTC)
+Run b diverged at 10^-24, on a new J at sigma 10^-21. At noise 10^-22, before that, it had converged with an error by the rows of
+1.8x10^-9 at 10.465991947117. Run c repeats it and stops there. Forecast: SOLVED by 07:20, within 2x10^-7 of 10.465991947 (nine in ten).

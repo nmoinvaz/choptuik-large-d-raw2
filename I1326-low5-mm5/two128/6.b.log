@@ -1,7 +1,2 @@
-./rtl10 newton two128/6.a.rts two128/6.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=16 --noise=1e-19,1e-22,1e-24 --curve=1e-14
+./rtl10 newton two128/6.a.rts two128/6.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=16 --noise=1e-19,1e-22 --curve=1e-14
   start Delta 10.46599204386688387984047827
-  jacobian 0: 255 weak of sigma 4.3e-21 up, next 9.9e-3, exact factors; Delta 10.46599204386688387984047827; 699 s, the factors at 449 s
-    the lowest: 4.261e-21 2.794e-19 5.702e-19 9.991e-19 1.417e-18 2.088e-18 2.929e-18 5.303e-18 1.044e-17 1.960e-17 3.013e-17 3.779e-17 4.712e-17 6.420e-17 1.388e-16 8.894e-14
-    noise 1e-19: strong 5e-15 2e-22 1e-29; C 2.0e-11; weak step 2.5e-7, Delta 10.46599204386688404722036914 -1.0e-10 +- 9.9e-7; 700 s
-    noise 1e-22: strong 4e-15 1e-18 5e-22 2e-25 5e-29; C 1.7e-11; weak step 2.2e-5, Delta 10.46599204376331529590624160 +6.0e-8 +- 9.7e-7; 703 s
-    noise 1e-22: strong 3e-12 4e-14 4e-16 3e-18 3e-20 3e-22 3e-24 3e-26 3e-28; C 2.8e-10; weak step 1.3e-3, Delta 10.46599210334702809253279529 +2.4e-5 +- 9.7e-7; 708 s
