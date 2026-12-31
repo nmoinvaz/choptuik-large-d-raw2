@@ -33,3 +33,25 @@ exact stage: 15 to 30 minutes. Below D 5 the smallest singular values rise and t
 From an order-7 prediction in 1/D (start max|F| 3.3e-5, `probe/p5875.txt`), 6 threads for each setting.
 Forecast: the exact setting solves, Delta 10.8180 ± 3e-4; the fast setting has about an even chance, since the same
 step diverged before from a start of 8.4e-5. Peak 4 to 5 GB each, 30 to 60 minutes.
+
+## 2026-12-31 16:23 UTC: scores
+
+- The exact setting of D 5.875 from the predicted start did not solve (forecast: solves). Its first weak step was 6.7e-1:
+  with exact factors at the first Jacobian the whole step is taken from a state off the strong directions (`exact/5.875.a.log`).
+
+## 2026-12-31 16:30 UTC: does the period depend on the start?
+
+A stage that ends at noise 1e-19 does not resolve a direction of sigma 1e-14 (sigma × prior = 1e-19), so every point
+now ends with exact factors at noise 1e-22, 1e-24, 1e-26 and tolerance 1e-9 (`polish.sh`).
+- D 6, the stored state polished (`meet/6_a`): 6 threads, 20 to 45 minutes. Forecast: it moves from 10.46599194 by more
+  than 1e-6.
+- D 5.875, the fast solve polished: the same time. Forecast: Delta moves from 10.8180608 by 1e-7 to 1e-4.
+
+## 2026-12-31 16:48 UTC: the D 6 polish restarted, D 5.875 polished
+
+- `meet/6_a` with the ladder from noise 1e-19 and steps of 1e-9 at every stage stayed at 1e-19 for three Jacobians,
+  Delta +- 1e-6 throughout: forecast (moves by more than 1e-6) not scored. Restarted from the stored state at 1e-22,
+  1e-24, 1e-26 (`polish2.sh ... end`). Forecast: 15 to 60 minutes, Delta within 3e-5 of 10.46599195.
+- `meet/5.875_a`: from the fast state, noise 1e-19, 1e-22, then the end stages. Forecast: 40 to 90 minutes.
+- The fast D 5.875 stage ended at 16:48, after 1546 s, with stage 1e-15 kept (Delta 10.81806081, error by the rows 6.1e-8): its
+  steps at 1e-17 did not fall below 1e-9, and sigma fell from 1e-12 to 1e-21 along the way.
