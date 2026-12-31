@@ -1,0 +1,27 @@
+window 20 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 21 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 22 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 23 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 24 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 25 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 26 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 27 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 28 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 29 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 30 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 31 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 32 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 33 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 34 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 35 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 36 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 37 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 38 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+window 39 from /home/nathan/Source/out-exactcert/r2/d346/win_D346d (n 416, K 64)
+measured  S 5.26e+03 K2 42: 4 S^2 K2 eps = 4.648e+03 (fails), r = 2 S eps = 1.052e-02, r allowed up to 2.263e-06
+hernanz   S 7.84e+05 K2 2.5e+09: 4 S^2 K2 eps = 6.147e+15 (fails), r = 2 S eps = 1.568e+00, r allowed up to 2.551e-16
+degree (352, 54), eta* 0.215: node residual (weighted) 1.054e-14, window residual x w 3.062e-12, eps = 10 x max = 1.000e-06
+Cauchy distance of [-0.25, 1.05] to the ellipse d = 1.5081e-02; sup of j-th s-derivative of the correction <= j! r / d^j
+  measured: j=0: 1.05e-02, j=1: 6.98e-01, j=2: 9.25e+01, j=3: 1.84e+04
+  hernanz: j=0: 1.57e+00, j=1: 1.04e+02, j=2: 1.38e+04, j=3: 2.74e+06
+FAIL close: the closing test 4 S^2 K2 eps <= 1 fails for the measured constants

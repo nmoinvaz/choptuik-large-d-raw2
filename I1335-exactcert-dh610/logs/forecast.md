@@ -240,3 +240,69 @@ and 35 groups run in 4 waves: the pass ends about 13:30 UTC (2 h). The windows a
 1e-14 and 1e-10, as at D 4. Then the linear pass on win_D346b with 11 processes (70 x 400 s / 11 = 45 min, ends about 14:20), `closing`,
 and `cone_cert_close.py --sb=1.05 --S=5.26e3 --K2=42.0` (the measured constants at D 3.46, notes/EXISTENCE_LOW_D.md section 3).
 Prediction: the node residual weighted is about 1e-13 as at D 4, so 4 S^2 K2 eps = 4 x 2.8e7 x 42 x 2e-13 = 1e-3, passing.
+
+## 2026-12-31 12:40 UTC — D 3.46 (288, 44) windows scored; next (352, 54, 256)
+
+The (288, 44, 192) pass with windows ended 12:32 UTC: 4274 s on 11 processes (predicted 2 h; the load was 12). The enclosed window
+residual r_q + r_W is 1e-10 for windows 0 to 11, rises to 1e-1 at window 32 and falls to 1e-14 at window 69 (the middle of the
+half period; D 4 at the same level has 1.2e-10 at most). The closing test with the measured constants at D 3.46 (S 5.26e3, K2 42.0)
+fails on the window part: eps 1.5e-2 against an allowed 2.1e-10 (4 S^2 K2 eps = 7e7). The node residual is not the cause (1.05e-14).
+So the degree has to be raised, as at D 4 (where (288, 44) gave 1.2e-10 and (352, 54) 1.7e-16 at most).
+The linear pass on these windows (70 x 400 s / 11 = 45 min, ends about 13:20) gives mu_1, Z1 and the interpolation estimate at
+D 3.46 as numerical evidence; it depends on the orbit only through coefficient functions, which the next level changes by 1e-27.
+Next, after it ends (13:20): `run --state=state_D346_L5f.pkl --n=352 --K=54 --prec=256 --iters=0 --procs=11 --final=win_D346c`.
+Prediction: the cost is 2.3 x that of D 4's (288, 44) pass with windows in proc-seconds (D 4 L7 145000 against L6 64000), so
+4 waves of groups at about 3500 s on 11 processes, 3.9 h, ends about 17:20 UTC (cap 21:09). Peak memory about 1.5 GB per process.
+Prediction: the hardest window's r_q + r_W is between 1e-9 and 1e-6; the closing test passes (needs about 2e-10 / (10 x 0.015) = 1e-9)
+only at the low end of that range, so the outcome is open.
+
+## 2026-12-31 15:35 UTC — D 3.46 (352, 54) windows: the middle ones do not close; next a pass of the hard groups at a higher degree
+
+Read at 15:23 UTC from the 28 windows written: r_q + r_W is 1.9e-16 at window 0, 7e-10 at 20, 3.7e-8 at 24, 1.1e-6 at 32 (even
+windows; the odd ones are 20 to 100 times smaller). The closing test with the measured D 3.46 constants needs w (r of two windows)
+below about 2e-11, so about 1.4e-9: windows 24 to about 46 are 1e2 to 1e3 too large. The predicted range 1e-9 to 1e-6 held; the
+outcome is the high end. Fall from (288, 44): 3.6e5 at window 20, 1e5 at window 32.
+The pass in progress ends about 17:55 UTC (first prediction 17:20; 28 of 70 windows at 15:23, 11 processes).
+Plan: when it ends, `run --groups=LO:HI` over the groups whose window part is above 10% of the allowed, at (416, 60, 256) on 12
+processes, one group per process: cost per group (416/352)^2 x (60/54) = 1.55 x the (352, 54) group of about 55 min = 85 min, so one
+wave of up to 12 groups ends about 19:30. Then `cone_cert_close.py --R2 --win2` merges them. Prediction: the fall from (352, 54) to
+(416, 60) is between 1e3 and 1e5 (288 to 352 gave 1e5 for 64 degrees and 10 orders), so the hardest window drops to 1e-9 to 1e-11
+and the test passes with the measured constants with margin 1 to 100; it is not a prediction for any other constants.
+If the group count exceeds 12 the run takes two waves and ends 21:00, after the cap: then take the 12 worst groups only and say so.
+
+## 2026-12-31 16:25 UTC — D 3.46: probe of the worst group at (416, 64); batch plan
+
+At 16:24 UTC 22 of 35 groups of the (352, 54, 256) pass are done (group time 4555 s, 76 min under load, not 55 min); the last two groups
+start when wave 3 ends (about 17:15) and end about 18:30. Reading the 22 finished groups (windows 0 to 43): the ratio of
+10 w (r of its two windows) to the allowed 2.1e-10 is above 1 for groups 11 to 19 and 836 at group 16, 0.5 for group 10, 0.1 for 9 and 20.
+The later groups are not read yet; at (288, 44) windows 42 to 69 were 1e-8 and below, so at (352, 54) they are expected under 1e-13.
+The 12th process, free now, runs group 16 alone at (416, 64, 256) (`run --groups=16:17`, 1 process): cost (416/352)^2 x (64/54) = 1.65 x
+76 min = 125 min, ends about 18:30. Prediction: its r_q + r_W drops by 1e3 to 1e5 (needed: 836), so the group's ratio falls to 0.01 to 1.
+Batch, when wave 3 ends: groups 10 to 15 and 17 to 19 (9 groups) at (416, 64, 256) on 9 processes, one wave of 125 min, ends about 19:25
+UTC; the closing numbers and the report need until 20:30. If the probe's ratio is above 0.3 the batch is not enough and D 3.46 is
+reported as not closed at (352, 54), with the probe's gain stated.
+
+## 2026-12-31 17:25 UTC — D 3.46: batch of groups 10 to 19 started at (416, 64, 256)
+
+The (352, 54) pass has 33 of 35 groups done (the last two end about 18:40). Windows 44 to 65 read: r_q + r_W below 6.3e-14, so groups
+22 and up are not hard. Started at 17:23 UTC on 9 processes: groups 10 to 15 (6 processes) and 17 to 19 (3 processes); group 16 is the probe
+running since 16:25 on 1 process. Total with the two groups of the main pass: 12. Prediction: each ends 125 min after its start, the batch about
+19:30 UTC, the probe about 18:30; peak memory about 2 GB per process (24 GB). The closing test then runs with `--R2 --win2` on the merge.
+
+## 2026-12-31 19:40 UTC — scoring, second part
+
+| Item | Predicted | Measured |
+|---|---|---|
+| D 4 (352, 54, 256) pass, 7 processes | 2.5 to 3.5 h | 20726 s (5.8 h) |
+| D 4 linear pass, 7 processes | 1 h | 3587 s |
+| D 3.46 (288, 44) pass, no windows | 5.6 h | 8432 s (2.3 h) |
+| D 3.46 (288, 44) pass with windows | 2 h | 4274 s (1.2 h) |
+| D 3.46 linear pass, 11 processes | 45 min | 3821 s (64 min) |
+| D 3.46 (352, 54, 256) pass with windows, 11 processes | 4 to 5 h | 17398 s (4.8 h) |
+| D 3.46 group 16 at (416, 64), 1 process | 125 min | 8548 s (142 min) |
+| D 3.46 groups 10 to 15 / 17 to 19 at (416, 64), 6 / 3 processes | 125 min | 7295 s / 7283 s (122 / 121 min) |
+| gain in r_q + r_W from (352, 54) to (416, 64) | 1e3 to 1e5 | 7.7e4 (window 24), 2.7e4 (30), 4.5e5 (32) |
+| closing 4 S² K₂ ε after the merge | 0.01 to 1 | 0.142 |
+
+Peak memory: not logged; one `ps` sample showed 1.15 GB for a worker, 12 processes, 36 GB used on the machine (26 GB available) with the other sessions. The wall time of the
+second part was 15:09 on 30 December to 19:40 on 31 December; the compute of the D 3.46 hard groups ended 19:34.

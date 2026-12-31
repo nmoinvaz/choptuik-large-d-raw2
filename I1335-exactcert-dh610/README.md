@@ -24,3 +24,9 @@ Logs of the candidate levels (L1 to L7), the closing, delta and close JSON, the 
 monodromies, and the D 3.46 logs and states. Omitted: the 70 window files per set (win_*.pkl, about 330 to 490 MB per set)
 and the per-window linear-pass files (lin_NN.npz, 10 to 15 MB each, 70 per set), which the commands in
 proof/EXISTENCE_CONE.md section 9 regenerate.
+
+### r2, D 3.46 hard groups
+
+`r2/d346/part416/`: logs and residuals of the passes of groups 10 to 19 at (416, 64, 256) (`run --groups`), merged with the
+(352, 54) pass of `L6.log` by `close_D346e.json` (`lin/closing_D346e.log`). Omitted: their window files (win_D346c, 484 MB;
+win_D346d, 193 MB).
