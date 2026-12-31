@@ -1,0 +1,6 @@
+the start scaled by 1.0 counts: Delta 9.81863087528674453246694316, +7.0e-11 from 9.818630875217, constraint 9.0e-12
+control unscaled 1e-19: exit 0 07:20
+FAIL: the start scaled by 1.0 is not counted: Delta 9.81863087528674453246694316 is -1.0e-05 from 9.818640875217, constraint 9.0e-12
+control unscaled 1e-19 --mutate=ref: exit 1 07:29
+FAIL: the start scaled by 1.05 is not counted: the solve exits 2 without SOLVED
+control scaled 1e-19: exit 1 07:30

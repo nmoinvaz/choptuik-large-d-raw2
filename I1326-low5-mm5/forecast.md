@@ -204,3 +204,17 @@ Other nodes, orders and weight on 128 points, from run a's state, 2 threads. For
 ## D 6 ending at 10^-22 (written 2026-12-31 06:38 UTC)
 Run b diverged at 10^-24, on a new J at sigma 10^-21. At noise 10^-22, before that, it had converged with an error by the rows of
 1.8x10^-9 at 10.465991947117. Run c repeats it and stops there. Forecast: SOLVED by 07:20, within 2x10^-7 of 10.465991947 (nine in ten).
+
+## D 6 with --pass=5e-6 (written 2026-12-31 06:50 UTC)
+Run c stopped after one step at 10^-22, with an error by the rows of 9.7x10^-7: a pass of 3x10^-5 takes the first step there.
+Run d is run b's path with a pass of 5x10^-6. Forecast: done by 07:27, SOLVED within 2x10^-7 of 10.465991947 with an error by
+the rows below 10^-8 (nine in ten).
+
+## Control with a ladder ending at 10^-19 (written 2026-12-31 07:09 UTC)
+Unscaled, unscaled with --mutate=ref, and scaled by 1.05, same ladder, 2 threads. Forecast: done by 07:30; exits 0, 1 and 1 (two in
+three).
+
+## D 6 second setting from the point's state (written 2026-12-31 07:24 UTC)
+Scores: run d SOLVED at 07:22 with 10.465991947073 and an error by the rows of 1.8x10^-9 (held). The control unscaled with a
+ladder ending at 10^-19 exits 0 (held). D 6's second setting ended NOT SOLVED at 10^-24 (failed).
+Forecast: one stage at 10^-22 from the point's state, 3 threads, SOLVED by 07:50 within 5x10^-7 of the point (two in three).

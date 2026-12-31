@@ -1,18 +1,24 @@
-./rtl10 newton walk/M128/a/6.rts walk/M128/6.out.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=8 --noise=1e-22,1e-24 --curve=1e-14 --fast=1
-  start Delta 10.46596787290553587196297486
-  jacobian 0: strong 3e-13 6e-19 3e-24 2e-29; Delta 10.46596787290553072518289407; 95 s, the factors at 57 s
-  jacobian 1: factors 56.1 s, subspaces 22.5 s, the small matrix 314.2 s
-  jacobian 1: 254 weak of sigma 2.4e-21 up, next 4.0e-3, f64 factors; Delta 10.46596787290553072518289407; 488 s, the factors at 151 s
-    the lowest: 2.356e-21 3.520e-19 9.071e-19 1.608e-18 2.349e-18 3.428e-18 5.386e-18 1.136e-17 6.736e-17 1.110e-16 1.640e-16 2.577e-16 4.405e-16 7.446e-16 2.513e-15 1.012e-12
-    noise 1e-22: strong 3e-11 5e-12 2e-12 7e-13 3e-13 1e-13 4e-14 2e-14 7e-15 3e-15 1e-15 5e-16; C 2.9e-11; weak step 1.9e-4, Delta 10.46596787290556001046345786 +9.8e-6 +- 7.0e-7; 495 s
-    noise 1e-22: strong 1e-9 1e-8; C 4.5e-9; weak step 4.5e0, Delta 10.46597768667409999986708414 +5.8e-1 +- 7.0e-7; 496 s
-NOT SOLVED D 6 Delta 10.46597768667409999986708414 M 128; constraint 4.5e-9, top quarter of harmonics 4.9e-7, series ends: centre 1.1e-26, light cone 2.4e-39; constraint at x 0.915
-      499.34 real       977.58 user         2.43 sys
-          1895235584  maximum resident set size
+./rtl10 newton two128/6.a.rts two128/6.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=5e-6 --tol=5e-6 --full=1 --iter=16 --noise=1e-19,1e-22 --curve=1e-14
+  start Delta 10.46599204386688387984047827
+  jacobian 0: 255 weak of sigma 4.3e-21 up, next 9.9e-3, exact factors; Delta 10.46599204386688387984047827; 708 s, the factors at 451 s
+    the lowest: 4.261e-21 2.794e-19 5.702e-19 9.991e-19 1.417e-18 2.088e-18 2.929e-18 5.303e-18 1.044e-17 1.960e-17 3.013e-17 3.779e-17 4.712e-17 6.420e-17 1.388e-16 8.894e-14
+    noise 1e-19: strong 5e-15 2e-22 1e-29; C 2.0e-11; weak step 2.5e-7, Delta 10.46599204386688404722036914 -1.0e-10 +- 9.9e-7; 710 s
+    noise 1e-22: strong 4e-15 1e-18 5e-22 2e-25 5e-29; C 1.7e-11; weak step 2.2e-5, Delta 10.46599204376331529590624160 +6.0e-8 +- 9.7e-7; 713 s
+    noise 1e-22: strong 3e-12 4e-14 4e-16 3e-18 3e-20 3e-22 3e-24 3e-26 3e-28; C 2.8e-10; weak step 1.3e-3, Delta 10.46599210334702809253279529 +2.4e-5 +- 9.7e-7; 718 s
+  jacobian 1: 254 weak of sigma 9.1e-21 up, next 9.1e-3, exact factors; Delta 10.46599210334702809253279529; 1331 s, the factors at 1147 s
+    the lowest: 9.122e-21 4.930e-19 1.231e-18 2.173e-18 3.477e-18 6.626e-18 1.303e-17 3.447e-17 6.949e-16 1.071e-15 1.558e-15 2.393e-15 3.916e-15 6.087e-15 1.302e-14 1.159e-12
+    noise 1e-22: strong 1e-10 2e-11 1e-11 6e-12; C 2.9e-10; weak step 1.8e-5, Delta 10.46599210334682470588499661 -1.6e-7 +- 4.5e-7; 1334 s
+    noise 1e-22: strong 1e-11 7e-12; C 2.6e-10; weak step 1.3e-4, Delta 10.46599194711740464846535268 +2.3e-5 +- 4.5e-7; 1335 s
+  jacobian 2: 254 weak of sigma 4.0e-19 up, next 4.2e-3, exact factors; Delta 10.46599194711740464846535268; 1958 s, the factors at 1780 s
+    the lowest: 4.003e-19 1.490e-17 2.583e-17 3.604e-17 5.116e-17 8.661e-17 2.204e-16 1.143e-15 7.270e-15 1.049e-14 1.290e-14 1.590e-14 2.002e-14 2.830e-14 4.942e-14 6.967e-13
+    noise 1e-22: strong 2e-11 1e-12 3e-13 5e-14 9e-15 2e-15 3e-16 5e-17 1e-17 2e-18 3e-19 6e-20; C 2.6e-10; weak step 3.9e-6, Delta 10.46599194711740579996508829 -4.4e-11 +- 1.8e-9; 1964 s
+SOLVED (Delta's error by the rows 1.8e-9; the equations alone +4.7e-9 +- 6.6e-8, the constraint alone +9.7e-8 +- 9.9e-7) D 6 Delta 10.46599194707330118043714057 M 128; constraint 9.2e-10, top quarter of harmonics 1.5e-8, series ends: centre 9.6e-47, light cone 5.6e-63; constraint at x 0.7
+     1967.99 real      5508.31 user         8.00 sys
+          4212572160  maximum resident set size
                    0  average shared memory size
                    0  average unshared data size
                    0  average unshared stack size
-              137701  page reclaims
+              522969  page reclaims
                    0  page faults
                    0  swaps
                    0  block input operations
@@ -20,8 +26,49 @@ NOT SOLVED D 6 Delta 10.46597768667409999986708414 M 128; constraint 4.5e-9, top
                    0  messages sent
                    0  messages received
                    0  signals received
-                   0  voluntary context switches
-               82076  involuntary context switches
-      14439514623621  instructions retired
-       3682206944967  cycles elapsed
-           912787112  peak memory footprint
+                   1  voluntary context switches
+              702979  involuntary context switches
+      60043800163570  instructions retired
+      17371020568528  cycles elapsed
+          3492941208  peak memory footprint
+./rtl10 predict two128/start_6.rts walk/M128/from96/6.125.rts walk/M128/from96/6.25.rts walk/M128/from96/6.35.rts walk/M128/from96/6.4205.rts walk/M128/from96/6.6.rts walk/M128/from96/6.7947.rts --to=6 --by=1/D
+./rtl10 newton two128/start_6.rts two128/6.a.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=16 --noise=1e-12,1e-15,1e-17,1e-19 --curve=1e-7
+  start Delta 10.46599325851235973105589781
+  jacobian 0: 254 weak of sigma 1.0e-15 up, next 1.7e-3, exact factors; Delta 10.46599325851235973105589781; 750 s, the factors at 496 s
+    the lowest: 1.034e-15 3.813e-13 1.324e-12 3.698e-12 1.264e-11 3.736e-11 1.365e-10 6.058e-10 1.376e-9 2.597e-9 4.296e-9 8.156e-9 1.575e-8 2.907e-8 5.194e-8 1.285e-7
+    noise 1e-12: strong 2e-5 1e-7 1e-7; C 1.4e-6; weak step 8.5e-5, Delta 10.46599204392074787243585386 -2.9e-7 +- 4.7e-7; 752 s
+    noise 1e-12: strong 1e-10 1e-10; C 5.2e-10; weak step 4.3e-6, Delta 10.46599175153346904714395602 +3.6e-7 +- 4.7e-7; 754 s
+    noise 1e-15: strong 1e-10 1e-10; C 5.2e-10; weak step 3.9e-6, Delta 10.46599210897488615967879383 +3.4e-9 +- 1.5e-9; 755 s
+    noise 1e-17: strong 1e-10 1e-10; C 5.3e-10; weak step 2.5e-5, Delta 10.46599211232968729695204326 +3.3e-9 +- 3.9e-10; 757 s
+  jacobian 1: 254 weak of sigma 4.5e-21 up, next 5.1e-3, exact factors; Delta 10.46599211232968729695204326; 1580 s, the factors at 1386 s
+    the lowest: 4.494e-21 6.363e-19 1.240e-18 2.079e-18 2.956e-18 4.100e-18 6.584e-18 1.437e-17 1.731e-16 2.734e-16 3.704e-16 5.611e-16 8.419e-16 1.364e-15 3.119e-15 7.632e-13
+    noise 1e-17: strong 4e-11 7e-12 2e-12 9e-13 4e-13 1e-13 6e-14 2e-14 1e-14 4e-15 2e-15 7e-16; C 5.3e-10; weak step 8.1e-5, Delta 10.46599211232967887631944694 -6.8e-8 +- 9.9e-7; 1589 s
+    noise 1e-17: strong 3e-11 4e-12 2e-12; C 5.8e-11; weak step 2.7e-7, Delta 10.46599204426305704969201274 -1.4e-10 +- 9.9e-7; 1590 s
+    noise 1e-17: strong 3e-12 2e-12; C 3.9e-11; weak step 1.3e-7, Delta 10.46599204412415184239206363 -6.0e-11 +- 9.9e-7; 1592 s
+  jacobian 2: 254 weak of sigma 8.1e-18 up, next 1.6e-3, exact factors; Delta 10.46599204406373017624513877; 2317 s, the factors at 2113 s
+    the lowest: 8.087e-18 2.905e-17 5.131e-17 7.048e-17 9.631e-17 1.605e-16 3.976e-16 1.983e-15 1.365e-14 2.008e-14 2.513e-14 3.085e-14 3.979e-14 5.360e-14 8.997e-14 2.874e-13
+    noise 1e-17: strong 8e-12 7e-13 2e-13 3e-14 7e-15 2e-15 4e-16 8e-17 2e-17 4e-18 8e-19 2e-19; C 3.1e-11; weak step 4.5e-7, Delta 10.46599204406373544859446978 -1.4e-10 +- 9.9e-7; 2325 s
+    noise 1e-17: strong 1e-12 6e-13; C 1.6e-11; weak step 4.2e-8, Delta 10.46599204392655770149928616 -2.6e-12 +- 9.9e-7; 2326 s
+    noise 1e-19: strong 7e-13 4e-13; C 1.3e-11; weak step 1.7e-7, Delta 10.46599204392394662889852681 +2.2e-11 +- 5.8e-7; 2327 s
+  jacobian 3: 255 weak of sigma 2.4e-21 up, next 9.9e-3, exact factors; Delta 10.46599204392394662889852681; 3027 s, the factors at 2840 s
+    the lowest: 2.414e-21 2.449e-19 4.122e-19 6.575e-19 1.131e-18 1.871e-18 2.841e-18 5.149e-18 1.023e-17 1.724e-17 2.591e-17 3.540e-17 4.485e-17 6.598e-17 2.041e-16 1.715e-13
+    noise 1e-19: strong 1e-15 7e-24 1e-29; C 1.3e-11; weak step 5.2e-7, Delta 10.46599204392394673879930780 -5.7e-11 +- 9.9e-7; 3029 s
+SOLVED (Delta's error by the rows 9.9e-7; the equations alone -1.1e-7 +- 1.3e-6, the constraint alone -2.4e-12 +- 9.9e-7) D 6 Delta 10.46599204386688387984047827 M 128; constraint 2.0e-11, top quarter of harmonics 1.1e-9, series ends: centre 1.5e-54, light cone 1.3e-70; constraint at x 0.915
+     3032.80 real      8336.19 user        34.32 sys
+          3753459712  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2077375  page reclaims
+                 281  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               25215  voluntary context switches
+             4478763  involuntary context switches
+      89098147276155  instructions retired
+      26719906358303  cycles elapsed
+          3766505168  peak memory footprint

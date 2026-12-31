@@ -1,0 +1,9 @@
+--mutate=jump: exit 1; 0 points count, 10 fail
+--mutate=check: exit 1; 9 points count, 1 fail
+--mutate=end: exit 1; 9 points count, 1 fail
+--mutate=constraint: exit 1; 9 points count, 1 fail
+--mutate=second: exit 1; 9 points count, 1 fail
+--mutate=own: exit 1; IndexError: list index out of range
+--mutate=nodes: exit 1; 9 points count, 1 fail
+--mutate=orders: exit 1; 9 points count, 1 fail
+no mutation: exit 0; 10 points count, 0 fail
