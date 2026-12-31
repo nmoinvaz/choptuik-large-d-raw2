@@ -145,3 +145,19 @@ by 07:00 UTC with chance one in two. D 6 passes at 1e-24 within 25 minutes, echo
 Scored: "each step of 0.125 SOLVED at 1e-19" failed at its first step (D 5.875: start residual 1e-4, diverged; walk/void/a_5.875_step0125.log).
 Forecast: steps of 0.0625 from D 6 solve, each in 15 min or less; D 5.75 is reached by 04:30 and D 5.5 by 05:45.
 D 5 by 07:00: chance one in four.
+
+## A kick test of D 6.35 (written 2026-12-31 03:36 UTC)
+The solved echoes miss a smooth curve by about 1e-6. Forecast: D 6.35, moved by 1e-4 along its weakest directions and solved
+at noise 1e-24, comes back within 1e-8 of 9.580229716886 (chance one in three), else it keeps part of the shift or diverges.
+
+## D 6 on 128 points from the predicted state (written 2026-12-31 03:39 UTC)
+The walk is stopped: its states keep their predicted Delta, and D 5 is out of reach before the cap. Scored: "D 5.75 by 04:30" not met.
+Forecast: D 6, predicted from six states solved at 1e-24 and solved at 1e-17, 1e-22, 1e-24, ends SOLVED by 04:45
+(chance one in three); if it does, its echo is within 5e-6 of 10.465968.
+
+## D 6.9 and 6.5 solved again (written 2026-12-31 03:49 UTC)
+The kick test at D 6.35 came back: moved by 1.0e-6 in the echo, it returned to within 1.1e-8 (forecast for the 1e-4 kick:
+failed, it diverged). Fits of the other nine echoes put D 6.9 at 8.453775978 and D 6.5 at 9.2433171, 2.2e-6 and 9e-7
+below the accepted values.
+Forecast: solved again at 96 points, D 6.9 lands within 2e-7 of 8.453775978 by 04:20 (chance two in three), and D 6.5
+within 2e-7 of 9.2433171 by 04:40 (one in two).

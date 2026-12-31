@@ -1,0 +1,22 @@
+./rtl10 predict walk/M128/a/start_5.9375.rts walk/M128/a/6.rts walk/M128/from96/6.125.rts walk/M128/from96/6.25.rts walk/M128/from96/6.35.rts walk/M128/from96/6.5.rts walk/M128/from96/6.6.rts walk/M128/from96/6.7.rts  --to=5.9375 --by=1/D
+./rtl10 newton walk/M128/a/start_5.9375.rts walk/M128/a/5.9375.out.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=10 --noise=1e-12,1e-17 --curve=1e-8 --fast=1
+  start Delta 10.63957106612385006304364461
+time: command terminated abnormally
+       75.74 real       181.98 user         1.35 sys
+           787562496  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               49611  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              177771  involuntary context switches
+       1875534604397  instructions retired
+        677388550005  cycles elapsed
+           734151784  peak memory footprint

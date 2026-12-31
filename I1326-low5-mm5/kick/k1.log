@@ -1,0 +1,8 @@
+./rtl10 newton walk/M96/6.35.rts kick/k1.rts --kc=192 --ks=320 --weak=224 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=10 --noise=1e-24 --curve=1e-14 --fast=1 --kick=1e-4
+  start Delta 9.58022971688612739913893324
+  jacobian 0: factors 24.5 s, subspaces 16.6 s, the small matrix 121.8 s
+  jacobian 0: 190 weak of sigma 7.8e-18 up, next 7.9e-3, f64 factors; Delta 9.58022971688612739913893324; 163 s, the factors at 25 s
+    the lowest: 7.811e-18 4.231e-17 6.376e-17 8.228e-17 1.110e-16 1.987e-16 5.850e-16 2.099e-15 1.251e-14 1.751e-14 2.128e-14 2.634e-14 3.348e-14 4.702e-14 7.895e-14 4.502e-13
+  moved by 1e-4 along 93 directions of sigma up to 9.7e-15: Delta +1.0e-5
+    noise 1e-24: strong 2e-9 2e-9; C 2.4e-6; weak step 8.7e0, Delta 9.58024007162154636848389485 -2.2e-2 +- 2.3e-10; 164 s
+NOT SOLVED D 6.35 Delta 9.58024007162154636848389485 M 96; constraint 2.4e-6, top quarter of harmonics 1.1e-7, series ends: centre 1.1e-54, light cone 2.6e-75; constraint at x 0.28

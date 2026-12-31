@@ -1,0 +1,9 @@
+./rtl10 predict fine/a/start_6.rts walk/M128/from96/6.125.rts walk/M128/from96/6.25.rts walk/M128/from96/6.35.rts walk/M128/from96/6.5.rts walk/M128/from96/6.6.rts walk/M128/from96/6.7.rts  --to=6 --by=1/D
+./rtl10 newton fine/a/start_6.rts fine/a/6.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=12 --noise=1e-17,1e-22,1e-24 --curve=1e-14 --fast=1
+  start Delta 10.46596949097403926036586357
+  jacobian 0: strong 2e-5 2e-7 8e-9 4e-10 2e-11 1e-12 5e-14 3e-15 1e-16 7e-18 3e-19 2e-20; Delta 10.46596823011352628154584556; 126 s, the factors at 47 s
+  jacobian 1: factors 51.4 s, subspaces 18.4 s, the small matrix 233.9 s
+  jacobian 1: 252 weak of sigma 9.5e-16 up, next 9.4e-3, f64 factors; Delta 10.46596823011352628154584556; 430 s, the factors at 177 s
+    the lowest: 9.490e-16 3.229e-14 7.107e-14 1.426e-13 3.209e-13 8.712e-13 2.648e-12 9.494e-12 9.479e-11 1.495e-10 1.941e-10 2.612e-10 3.573e-10 5.164e-10 8.345e-10 1.932e-9
+    noise 1e-17: strong 5e-6 2e-8 1e-8 7e-9; C 1.5e-6; weak step 2.2e-4, Delta 10.46596705274809789954576930 +4.6e-6 +- 4.7e-8; 433 s
+    noise 1e-17: strong 3e-9 3e-9; C 2.8e-8; weak step 2.2e-4, Delta 10.46597164742653066583062473 -1.6e-6 +- 4.7e-8; 434 s

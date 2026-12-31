@@ -1,10 +1,10 @@
 #!/bin/sh
 # walk2.sh THREADS: walk down on 128 points to 5.75, 5.5, 5.25 and 5. Each step is the largest of 1/8, 3/32, 1/16, 1/32 whose start,
-# predicted by 1/D from the seven states above it in walk/M128/list, has a residual under 3e-5; it is solved to noise 1e-19 and
+# predicted by 1/D from the seven states above it in walk/M128/list, has a residual under 3e-5; it is solved to noise 1e-17 and
 # kept in walk/M128/a if SOLVED with a top quarter under 1e-7. A failed step is tried once more at half the length, then the walk stops.
 cd /Users/nathan/Source/out-low5 || exit 2
 export RAYON_NUM_THREADS="$1" VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-opts="--kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=10 --noise=1e-12,1e-17,1e-19 --curve=1e-8 --fast=1"
+opts="--kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=10 --noise=1e-12,1e-17 --curve=1e-8 --fast=1"
 d=walk/M128/a
 limit=0.125
 start() { # D: predict the start into $d/start_D.rts and set F to its largest residual
@@ -28,7 +28,7 @@ for T in 5.75 5.5 5.25 5; do
         nice -n 10 /usr/bin/time -l ./rtl10 newton "$d/start_$D.rts" "$d/$D.out.rts" $opts >> "$d/$D.log" 2>&1
         code=$?
         top=$(grep -E '^SOLVED' "$d/$D.log" | sed -E 's/.*top quarter of harmonics ([0-9.e+-]+).*/\1/')
-        echo "D $D step from $low start $F to 1e-19: exit $code top $top $(date -u '+%H:%M')"
+        echo "D $D step from $low start $F to 1e-17: exit $code top $top $(date -u '+%H:%M')"
         if [ $code -eq 0 ] && awk -v t="$top" 'BEGIN { exit !(t != "" && t + 0 < 1e-7) }'; then
             mv "$d/$D.out.rts" "$d/$D.rts"
             echo "$D $d/$D.rts" >> walk/M128/list

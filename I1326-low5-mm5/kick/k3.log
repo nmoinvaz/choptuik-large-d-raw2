@@ -1,0 +1,12 @@
+./rtl10 newton walk/M96/6.35.rts kick/k3.rts --kc=192 --ks=320 --weak=224 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=10 --noise=1e-19,1e-22,1e-24 --curve=1e-14 --fast=1 --kick=1e-5
+  start Delta 9.58022971688612739913893324
+  jacobian 0: factors 29.6 s, subspaces 19.2 s, the small matrix 187.3 s
+  jacobian 0: 190 weak of sigma 7.8e-18 up, next 7.9e-3, f64 factors; Delta 9.58022971688612739913893324; 237 s, the factors at 30 s
+    the lowest: 7.811e-18 4.231e-17 6.376e-17 8.228e-17 1.110e-16 1.987e-16 5.850e-16 2.099e-15 1.251e-14 1.751e-14 2.128e-14 2.634e-14 3.348e-14 4.702e-14 7.895e-14 4.502e-13
+  moved by 1e-5 along 93 directions of sigma up to 9.7e-15: Delta +1.0e-6
+    noise 1e-19: strong 2e-11 5e-11; C 2.4e-7; weak step 8.2e-6, Delta 9.58023075236030418862403927 -9.9e-7 +- 7.2e-7; 237 s
+    noise 1e-22: strong 7e-12 9e-12; C 9.9e-11; weak step 2.5e-5, Delta 9.58022976514612213288943520 +1.3e-8 +- 1.3e-9; 238 s
+  jacobian 1: 190 weak of sigma 1.7e-15 up, next 7.0e-3, exact factors; Delta 9.58022977794121218175374424; 644 s, the factors at 541 s
+    the lowest: 1.715e-15 5.663e-15 8.788e-15 1.117e-14 1.468e-14 2.330e-14 5.308e-14 2.256e-13 1.554e-12 2.251e-12 2.721e-12 3.341e-12 4.303e-12 5.999e-12 9.905e-12 2.337e-11
+    noise 1e-24: strong 5e-11 2e-11 1e-11; C 8.0e-9; weak step 1.3e-6, Delta 9.58022977794121488960823985 -7.2e-8 +- 1.4e-10; 645 s
+SOLVED (Delta's error by the rows 1.4e-10; the equations alone -7.8e-8 +- 1.5e-10, the constraint alone +2.6e-7 +- 1.1e-6) D 6.35 Delta 9.58022970579088536519398549 M 96; constraint 1.8e-8, top quarter of harmonics 2.2e-7, series ends: centre 1.1e-52, light cone 3.7e-86; constraint at x 0.28
