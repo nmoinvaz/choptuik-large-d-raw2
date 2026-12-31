@@ -136,3 +136,8 @@ Scored 13:25: D 3.25 on 160 with a first stage of 1e-10 SOLVED in 1820 s on 3 th
 
 ## 2026-12-31 13:25 UTC: D 3.25 on 192, 2 threads
 Forecast: 45 to 70 min, within 1e-7 of 19.537056313, constraint 1e-7 to 3e-7.
+
+Scored 13:47: rt_indep.py of D 3.4 exit 0; segments within 2.0e-10, constraints within 8.5e-10 (both within 1e-7: yes).
+
+## 2026-12-31 13:47 UTC: D 3.2 predicted on 160 with a first stage of 1e-10, 2 threads
+Forecast: SOLVED in 45 to 80 min, Delta 19.92 +- 0.02, constraint 8e-6 to 2e-5 (a raise to 192 follows).
