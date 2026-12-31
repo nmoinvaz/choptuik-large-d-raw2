@@ -78,3 +78,16 @@ Forecast, scored later:
   the first swing's value is passed at about 3 echoes. D 3.475 lies beyond double precision: forecast only.
 - p_ring / p*: gauss bump has a ring in the initial data above p about 1.15, so 1 - p_ring/p* is 5 to 20 % at D 3.5 to 3.8;
   shell below 1 %.
+
+## Scoring (written 2026-12-31 02:30 UTC, after the runs; numbers from solver/newmath/turns_collapse_*.csv)
+
+| Forecast | Outcome |
+|---|---|
+| Step 1 values in range | 8 of 9 in range; D 3.425 missed (the follow time limits it: 13.95 pi at 12 half echoes, 87.60 at 48) |
+| Collapse levels stay below step 1, 35 to 60 % at D 3.5, closer at 3.8 (60 to 80 %), no agreement within 5 % | Right: echoing part 36 to 59 % of step 1, any ray 37 to 75 % (bump 37 to 69 %, shell 56 to 75 %), rising with D; agree within 5 % in 0 of 14 (D 3.44 has no step 1 number) |
+| Matched starts give a number within 15 % of the collapse level | 9 of 12 cases: the echoing part is 80 to 98 % of the matched maximum; outside 15 % at D 3.7 (both families) and the shell at D 3.475 |
+| Finer sampling lifts the late maximum at D 3.5 to 4.5 to 6 pi | Wrong: dense run (57 groups) gave a collapse max of 3.18 pi |
+| Echoes shown at D 3.5 within double precision: 3 | Wrong: 2.05 at k 8 |
+| D 3.475 beyond double precision | Right (still rising at k 8) |
+| Bump p_ring/p* 5 to 20 % | Right: 10.7 to 19.1 % |
+| Shell p_ring/p* below 1 % | Wrong: 3.7 to 13 % at D 3.44 to 3.8; 0.49 % at D 4 only |

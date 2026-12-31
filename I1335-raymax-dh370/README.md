@@ -16,3 +16,10 @@ null-cone crate (`raymax_crate2.diff` start columns, `raymax_crate3.diff` start 
 Step 2/3 (2026-12-30 to 31): `n4/` reruns of the ring fraction for gauss D 3.475, 3.55 and 3.7, `m3/` the matched start set at 24 and 96
 phases (`matched_<D>.csv/.log`), `d4/` the D 4 anchor cases of the brief, `rawpush.sh` the script that copies these folders here.
 The bisection scan files (`s2/work_*/d_*.csv`, `d_*.txt`) are not kept; each case's p* and p_ring are in its log under `s2/logs/`.
+
+Step 2/3, last part (2026-12-31): `m4/` the matched start set at 96 phases (`matched_all96.csv`, the table quoted in the note), `ctl/` the
+controls (`ctl.sh` and `ctl.txt`, each with its `--mutate` run and exit code), `s2/work_*_N320` and `s2/logs/*_N320.*` the N 320 cases at
+D 3.5, 3.6 and 3.8, `s2/par38.sh` and `s2/par38/` the angle runs of the shell at D 3.8, N 320 run in parallel (the p* bisection of that case was
+stopped by hand at a relative bracket of 3.4e-9, see `s2/done.txt`), `nc/raymax_crate4.diff` the options added to the null-cone crate for N 320
+(`--nr`, `--npsi`, `--kexit`) relative to the crate of another task, `forecast.md` the forecasts and their scoring. `r1/` and `r2/` are void
+(a first version of the script); `r3/` is step 1.
