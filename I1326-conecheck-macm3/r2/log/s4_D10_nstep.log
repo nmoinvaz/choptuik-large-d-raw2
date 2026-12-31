@@ -1,0 +1,24 @@
+  blocks, 1/condition (bound 1e-12): 0: 9e-11, 1: 3e-08, 2: 1e-08 with a shift of 88
+  it 1: step 1.96e-11  dw +6.91e-16  damping 1  Delta 4.5889315183128  85.7 s  factors 13.4 s (LU 11.0), 1.18 GB and 0.04 of columns, 4 passes to 2e-33 in 15.2 s, small system 148 with condition 1e+16 (bound 7e+27), 148 weak columns in quad-double 5 passes to 6e-66 in 30 s, smallest singular value about 2e-26, residual of the whole system 1e-55, the last of 1 sweeps changed the step by 3e-40
+  it 2: step 3.13e-22  dw +1.64e-27  damping 1  Delta 4.5889315183128  14.3 s  old factors
+  it 3: step 2.24e-33  dw -1.26e-35  damping 1  Delta 4.5889315183128  15.7 s  old factors
+D 10 M 57 N 36+36+90 uend 1.3 u0 0.0413 bend n1: Delta 4.5889315183128  start off by +1.8e-15    3 steps (1 LU), last 2e-33, residual 4e-45 (floor 3e-58)  tails N 4e-20 M 4e-09  cone 0.907 to 1.993  131 s, 3.0 GB  factors 13.4 s (LU 11.0), 1.18 GB and 0.04 of columns, 4 passes to 2e-33 in 15.2 s, small system 148 with condition 1e+16 (bound 7e+27), 148 weak columns in quad-double 5 passes to 6e-66 in 30 s, smallest singular value about 2e-26, residual of the whole system 1e-55, the last of 1 sweeps changed the step by 3e-40, at the cone the last coefficients are 1e-63, 8.1e-38 of that value
+      133.87 real       159.13 user        20.00 sys
+          2962817024  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              545919  page reclaims
+                 906  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1455  voluntary context switches
+              460678  involuntary context switches
+       1439386031691  instructions retired
+        417788621784  cycles elapsed
+          3120565008  peak memory footprint
+rc 0

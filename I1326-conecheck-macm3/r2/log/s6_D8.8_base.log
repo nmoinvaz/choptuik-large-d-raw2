@@ -1,0 +1,28 @@
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 3e-08, 2: 8e-12, 3: 1e-14 -> 2e-12 with a shift of 8, 4: 2e-12, 5: 2e-12, 6: 3e-10 with a shift of 144
+  it 1: step 1.16e-09  dw +9.12e-12  damping 1  Delta 6.9654645513589  1011.5 s  factors 152.2 s (LU 130.4), 7.10 GB and 0.27 of columns, 10 passes to 7e-31 in 327.7 s, small system 268 with condition 4e+16 (bound 4e+27), 268 weak columns in quad-double 12 passes to 1e-59 in 355 s, smallest singular value about 2e-34, residual of the whole system 1e-52, the last of 1 sweeps changed the step by 3e-31
+  blocks, 1/condition (bound 1e-12): 0: 7e-11, 1: 3e-08, 2: 8e-12, 3: 1e-14 -> 2e-12 with a shift of 8, 4: 2e-12, 5: 2e-12, 6: 6e-10 with a shift of 144
+  it 2: step 7.15e-08  dw +1.92e-09  damping 1  Delta 6.9654645365282  767.1 s  factors 79.8 s (LU 70.1), 7.10 GB and 0.27 of columns, 9 passes to 7e-30 in 167.7 s, small system 268 with condition 3e+16 (bound 1e+27), 268 weak columns in quad-double 12 passes to 1e-62 in 312 s, smallest singular value about 1e-37, residual of the whole system 6e-46, the last of 1 sweeps changed the step by 4e-28
+  it 3: step 2.08e-14  dw +5.69e-16  damping 1  Delta 6.9654645365282  79.4 s  old factors
+  it 4: step 1.64e-17  dw +1.75e-18  damping 1  Delta 6.9654645365282  79.5 s  old factors
+  it 5: step 1.32e-23  dw -1.18e-24  damping 1  Delta 6.9654645365282  79.4 s  old factors
+  it 6: step 5.45e-27  dw -2.52e-28  damping 1  Delta 6.9654645365282  79.2 s  old factors
+D 8.8 M 113 N 28+28+28+28+27+27+110 uend 1.2 u0 0.00994 bend n1: Delta 6.9654645365282  start off by +1.5e-08    6 steps (2 LU), last 5e-27, residual 8e-33 (floor 4e-58)  tails N 8e-20 M 8e-12  cone 2.973 to 11.455  2141 s, 12.5 GB  factors 79.8 s (LU 70.1), 7.10 GB and 0.27 of columns, 9 passes to 7e-30 in 167.7 s, small system 268 with condition 3e+16 (bound 1e+27), 268 weak columns in quad-double 12 passes to 1e-62 in 312 s, smallest singular value about 1e-37, residual of the whole system 6e-46, the last of 1 sweeps changed the step by 4e-28, at the cone the last coefficients are 3e-64, 2.3e-27 of that value
+     2145.04 real      2451.99 user       348.96 sys
+         12488654848  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+           112666494  page reclaims
+                 510  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               35715  voluntary context switches
+             5503550  involuntary context switches
+      32057793645157  instructions retired
+       8913323922935  cycles elapsed
+         11983464168  peak memory footprint
+rc 0
