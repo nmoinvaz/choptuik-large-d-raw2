@@ -22,3 +22,30 @@ C:\Users\nathan\Source\out-s4low\bin\rtshoot.exe newton C:/Users/nathan/Source/o
     the lowest: 8.677e-12 5.771e-10 2.102e-9 4.667e-9 1.076e-8 2.351e-8 3.552e-8 5.025e-8 6.575e-8 8.454e-8 1.208e-7 1.975e-7 3.071e-7 4.476e-7 6.197e-7 1.307e-6
     noise 1e-12: strong 6e-8 7e-16 2e-23 2e-28; C 4.9e-8; weak step 2.7e-4, Delta 19.16889105158149081332934353 +1.8e-8 +- 8.6e-9; 1124 s
     noise 1e-12: strong 5e-8 6e-13 3e-18 3e-23 7e-28; C 4.2e-8; weak step 2.3e-4, Delta 19.16889107652048969696533661 +9.8e-9 +- 8.6e-9; 1130 s
+  jacobian 5: factors 93.7 s, subspaces 15.4 s, the small matrix 112.7 s
+  jacobian 5: 318 weak of sigma 9.6e-12 up, next 4.3e-3, f64 factors; Delta 19.16889107652048969696533661; 1353 s, the factors at 1224 s
+    the lowest: 9.591e-12 5.769e-10 2.100e-9 4.667e-9 1.076e-8 2.351e-8 3.552e-8 5.025e-8 6.575e-8 8.453e-8 1.208e-7 1.975e-7 3.071e-7 4.476e-7 6.197e-7 1.307e-6
+    noise 1e-12: strong 3e-16 4e-27 9e-29; C 4.2e-8; weak step 2.3e-4, Delta 19.16889107652048969873468901 +1.8e-8 +- 8.6e-9; 1357 s
+    noise 1e-12: strong 4e-8 4e-13 2e-18 1e-23 2e-28; C 3.6e-8; weak step 1.9e-4, Delta 19.16889109998595931335160288 +5.8e-9 +- 8.6e-9; 1362 s
+  jacobian 6: factors 104.9 s, subspaces 16.2 s, the small matrix 112.7 s
+  jacobian 6: 318 weak of sigma 1.0e-11 up, next 4.3e-3, f64 factors; Delta 19.16889109998595931335160288; 1598 s, the factors at 1467 s
+    the lowest: 9.956e-12 5.768e-10 2.099e-9 4.666e-9 1.076e-8 2.351e-8 3.552e-8 5.025e-8 6.575e-8 8.453e-8 1.208e-7 1.975e-7 3.071e-7 4.476e-7 6.197e-7 1.307e-6
+    noise 1e-12: strong 2e-16 2e-27 4e-29; C 3.6e-8; weak step 1.9e-4, Delta 19.16889109998595931410446425 +1.2e-8 +- 8.6e-9; 1601 s
+    noise 1e-12: strong 3e-8 3e-13 1e-18 6e-24 9e-29; C 3.1e-8; weak step 1.6e-4, Delta 19.16889111679600464093914549 +3.4e-9 +- 8.6e-9; 1607 s
+  jacobian 7: factors 102.9 s, subspaces 16.2 s, the small matrix 117.6 s
+  jacobian 7: 318 weak of sigma 1.0e-11 up, next 4.3e-3, f64 factors; Delta 19.16889111679600464093914549; 1846 s, the factors at 1710 s
+    the lowest: 1.023e-11 5.767e-10 2.098e-9 4.666e-9 1.076e-8 2.351e-8 3.552e-8 5.025e-8 6.575e-8 8.453e-8 1.208e-7 1.975e-7 3.071e-7 4.476e-7 6.197e-7 1.307e-6
+    noise 1e-12: strong 2e-16 3e-27 7e-29; C 3.1e-8; weak step 1.6e-4, Delta 19.16889111679600464152733521 +8.1e-9 +- 8.6e-9; 1849 s
+    noise 1e-12: strong 3e-8 2e-13 6e-19 3e-24 1e-28; C 2.9e-8; weak step 1.3e-4, Delta 19.16889112882298432034723868 +2.0e-9 +- 8.6e-9; 1855 s
+  jacobian 8: factors 112.6 s, subspaces 16.2 s, the small matrix 110.3 s
+  jacobian 8: 318 weak of sigma 1.0e-11 up, next 4.3e-3, f64 factors; Delta 19.16889112882298432034723868; 2096 s, the factors at 1968 s
+    the lowest: 1.043e-11 5.766e-10 2.098e-9 4.666e-9 1.076e-8 2.351e-8 3.552e-8 5.025e-8 6.575e-8 8.453e-8 1.208e-7 1.975e-7 3.071e-7 4.476e-7 6.197e-7 1.307e-6
+    noise 1e-12: strong 1e-16 8e-28; C 2.9e-8; weak step 1.3e-4, Delta 19.16889112882298432079856870 +5.7e-9 +- 8.6e-9; 2098 s
+    noise 1e-12: strong 2e-8 1e-13 3e-19 1e-24 4e-29; C 2.7e-8; weak step 1.1e-4, Delta 19.16889113778611918460116820 +1.2e-9 +- 8.6e-9; 2104 s
+  jacobian 9: factors 92.6 s, subspaces 15.5 s, the small matrix 109.5 s
+  jacobian 9: 318 weak of sigma 1.1e-11 up, next 4.3e-3, f64 factors; Delta 19.16889113778611918460116820; 2323 s, the factors at 2196 s
+    the lowest: 1.057e-11 5.765e-10 2.098e-9 4.666e-9 1.076e-8 2.351e-8 3.552e-8 5.025e-8 6.575e-8 8.453e-8 1.208e-7 1.975e-7 3.071e-7 4.476e-7 6.197e-7 1.307e-6
+    noise 1e-12: strong 1e-16 3e-27 4e-29; C 2.7e-8; weak step 1.1e-4, Delta 19.16889113778611918496843177 +4.0e-9 +- 8.6e-9; 2327 s
+    noise 1e-12: strong 2e-8 8e-14 2e-19 6e-25 6e-29; C 2.5e-8; weak step 9.2e-5, Delta 19.16889114449748322153417224 +6.8e-10 +- 8.6e-9; 2333 s
+    noise 1e-16: strong 2e-8 1e-13 5e-19 3e-24 4e-29; C 2.5e-8; weak step 8.0e-4, Delta 19.16889114739465152802344823 -9.8e-8 +- 7.9e-11; 2338 s
+    noise 1e-16: strong 8e-8 3e-12 1e-16 1e-21 1e-25 1e-28; C 1.4e-6; weak step 3.6e-7, Delta 19.16889105985291123995914232 +8.4e-11 +- 7.9e-11; 2345 s

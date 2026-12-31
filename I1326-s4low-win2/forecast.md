@@ -110,3 +110,8 @@ Scored 11:53: D 3.4 on 192 SOLVED in 3383 s on 2 threads (40-70 min: yes), 18.45
 
 ## 2026-12-31 11:53 UTC: D 3.35 on other nodes, 160, 2 threads
 Forecast: 30 to 45 min, within 1e-8 of 18.8074426811, constraint about 4e-7.
+
+Scored 12:22: D 3.4 other nodes SOLVED in 1827 s (30-40 min: yes), agrees to 8.4e-11 (yes), constraint 2.8e-7 (about 2e-7: yes).
+
+## 2026-12-31 12:22 UTC: independent check rt_indep.py of D 3.4 on 192, 1 process
+Forecast: about as long as D 3.8 on 160 times 1.4; segments within 1e-7, constraints within 1e-7; exit 0.
