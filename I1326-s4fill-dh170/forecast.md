@@ -26,3 +26,13 @@ two solved and four mapped or solved states, did the same (weak steps 4.6e-3 and
 forecast, goes on. The stage 2 forecast (SOLVED in 45 to 90 min) missed. The scan of start variants (scan_start.py, max|F| by `rtshoot resid`, no use of the
 answer) at D 5.39: six or seven solved states give 3.2e-6 at best; adding the mapped 5.62 and 5.75 (eight states) gives 3.2e-7, Delta 1.1e-7 off.
 The next runs take the variant with the smallest max|F| (drive.py --auto=1). Forecast: D 5.39 SOLVED within 1e-6 of 10.03294781636, 30 to 60 min.
+
+## Scored (D 5.6, D 5.39)
+
+| Point | Forecast | Result | Score |
+|---|---|---|---|
+| D 5.6 | period 9.48599971402, SOLVED in 60 min | SOLVED 22:14 UTC after 65 min, period 9.48599962224 (9.2e-8 from the forecast), constraint 7.5e-12, top quarter 4.2e-10 | period hit, time 5 min over |
+| D 5.39 (known case, `--auto=1`, 9 states with mapped 5.62 and 5.75) | SOLVED within 1e-6 of 10.03294781636, 30 to 60 min | SOLVED 22:44 UTC after 61 min, period 10.03294781639 (+2.7e-11 from the stored value), constraint 4.1e-11, top quarter 1.0e-9 | hit (1 min over on time) |
+
+The first known-case attempt from the six solved states alone did not converge (start max|F| 6.8e-6, NOT SOLVED at 21:26 UTC), so the pass above uses
+nine states, mapped log-grid ones included, chosen by the smallest max|F| of `rtshoot resid` (no answer used).
