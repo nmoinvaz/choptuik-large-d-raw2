@@ -1,0 +1,4 @@
+Waiting for a line matching 'queue done v4/queue.txt' in v4/status.txt
+v4/status.txt has a line matching 'queue done v4/queue.txt', after 15m34s at 11:44 UTC
+  queue done v4/queue.txt 2026-12-31 11:44:02
+./m96q.sh: line 10:  8537 Terminated: 15          /usr/bin/time -l -o $d/$t.$r.rtime nice -n 10 ./in/rtl10 modes in/s4_M96.rts --vectors=$d/$t.start --refine=3 --out=$d/$t.vec < /dev/null > $d/$t.$r.refine 2> $d/$t.$r.rerr
