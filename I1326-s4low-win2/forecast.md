@@ -71,3 +71,8 @@ The constraint on 160 is 1.9e-9, 1.3e-8, 1.2e-7 at D 3.7, 3.6, 3.5: about 9 time
 
 ## 2026-12-31 10:14 UTC: D 3.45 predicted on 160, order 8 in 1/D, a step of 0.05, 4 threads
 Forecast: SOLVED in 15 to 30 min, Delta 18.11 +- 0.02, constraint 2e-7 to 6e-7.
+
+Scored 10:14: D 3.6 other nodes SOLVED in 1863 s (25-35 min: yes), agrees to 1.4e-14 (yes), constraint 1.5e-8 (yes).
+
+## 2026-12-31 10:14 UTC: D 3.5 on other nodes, 160, 2 threads
+Forecast: 30 to 40 min, within 1e-9 of 17.7829836249367, constraint about 1.4e-7.
