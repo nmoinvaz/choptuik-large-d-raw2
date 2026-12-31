@@ -1,0 +1,12 @@
+flat: exit 0 :: ok   flat space: the most any of 4000 rays turns is 0.999959 pi (bar 1)
+flat --mutate=twice: exit 1 :: FAIL flat space: the most any of 4000 rays turns is 1.999917 pi (bar 1)
+echo D5: exit 0 :: ok   lift1231_D5.0000_M128_nq240: D 5 most turning 1.5934 pi (levels 1.580 1.589 1.593 1.593 1.593 1.593 1.593; quarter step 1.5899; random starts 1.5243; still inside after 8 half echoes: False)
+echo D5 --mutate=twice: exit 1 :: FAIL flat space: the most any of 4000 rays turns is 1.999917 pi (bar 1)
+halves: exit 0 :: ok   D 5: level 1.5928 pi (echo table 1.5974) after 7 half echoes = 3.5 echoes = 11.9 decades (gamma 0.41313, Delta 3.22170)
+halves --mutate=twice: exit 1 :: FAIL D 5: level 3.1857 pi (echo table 1.5974) after 7 half echoes = 3.5 echoes = 11.9 decades (gamma 0.41313, Delta 3.22170)
+compare: exit 0 :: ok   planted 3 % off agrees and 10 % off does not; 13 rows; agree within 5 %: 0
+compare --mutate=shift: exit 1 :: FAIL planted 3 % off agrees and 10 % off does not; 13 rows; agree within 5 %: 0
+echotable: exit 0 :: ok   D 5: bound 1.5974 pi (lift1231_D5.0000_M96_nq160), 1.5974 pi (lift1231_D5.0000_M128_nq240), gap +0.000 %
+echotable --mutate=shift: exit 1 :: FAIL D 3.475: bound 11.5242 pi (lowDmac15_D3.4750_M160_nq240), 11.7547 pi (lowDmac15_D3.4750_M160_nq400), gap +2.000 %
+replaysum: exit 0 :: ok   57 groups; collapse maximum 3.175 pi
+replaysum --mutate=shift: exit 1 :: FAIL 57 groups; collapse maximum 3.175 pi

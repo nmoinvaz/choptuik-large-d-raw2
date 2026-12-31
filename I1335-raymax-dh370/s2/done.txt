@@ -63,3 +63,39 @@ gauss_3.44_N160 pstar exit 0
 shell_3.44_N160 pring exit 0
 gauss_3.7_N160 pring2 exit 0
 shell_3.5_N320 bracket 0.3 0.45
+gauss_3.44_N160 angles exit 0
+shell_4_N160 verify dispersed black_hole 
+gauss_3.44_N160 pring exit 0
+shell_4_N160 angles exit 0
+shell_3.6_N320 bracket 0.3 0.45
+shell_4_N160 pring exit 0
+gauss_4_N160 verify dispersed black_hole 
+gauss_4_N160 angles exit 0
+gauss_4_N160 pring exit 0
+gauss_3.5_N320 pstar exit 0
+shell_3.5_N320 pstar exit 0
+shell_3.8_N320 bracket 0.3 0.45
+gauss_3.6_N320 pstar exit 0
+shell_3.6_N320 pstar exit 0
+gauss_3.8_N320 pstar exit 0
+shell_3.5_N320 angles exit 0
+gauss_3.5_N320 angles exit 0
+shell_3.5_N320 pring exit 0
+shell_3.6_N320 angles exit 0
+gauss_3.5_N320 pring exit 0
+gauss_3.6_N320 angles exit 0
+gauss_3.8_N320 angles exit 0
+shell_3.6_N320 pring exit 0
+gauss_3.6_N320 pring exit 0
+shell_3.8_N320 pstar stopped by hand at 0.330755649134517 0.330755650252104 (31 runs, rel width 3.4e-9)
+shell_3.8_N320 pstar exit 143
+shell_3.8_N320 par k=4 exit 0
+shell_3.8_N320 par k=5 exit 0
+gauss_3.8_N320 pring exit 0
+shell_3.8_N320 par k=6 exit 0
+shell_3.8_N320 par k=7 exit 0
+shell_3.8_N320 par k=3 exit 0
+shell_3.8_N320 par k=2 exit 0
+shell_3.8_N320 par k=8 exit 0
+shell_3.8_N320 par k=1 exit 0
+shell_3.8_N320 angles exit 0 (parallel, par38.sh)
