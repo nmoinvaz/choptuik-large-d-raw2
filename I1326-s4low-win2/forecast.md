@@ -148,3 +148,18 @@ Scored 14:08: D 3.3 other nodes on 192 SOLVED in 3208 s on 2 threads (45-70 min:
 Forecast: 45 to 70 min, within 1e-9 of the 192 solve's value, constraint 2e-7 to 5e-7.
 
 Scored 14:27: D 3.25 on 192 SOLVED in 3215 s on 2 threads (45-70 min: yes), 19.5370563059145, 7.2e-9 from 160 (within 1e-7: yes), constraint 7.3e-8 (1e-7 to 3e-7: no, lower).
+
+Note 14:37: D 3.2 on 160 with a 1e-10 first stage converges slowly (weak step shrinks 0.9 a Jacobian, 4.6e-4 after 47 min); left running.
+
+## 2026-12-31 14:37 UTC: D 3.2 predicted on 192, first stage 1e-11, 2 threads
+Forecast: SOLVED in 60 to 110 min, Delta 19.907 +- 0.001, constraint 2e-7 to 8e-7.
+
+Scored 14:56: D 3.2 on 192 with a 1e-11 first stage failed at the first weak step (4.6e0; forecast failed). 1e-10 is needed at this step.
+
+## 2026-12-31 14:56 UTC: D 3.225 predicted on 160, first stage 1e-10, 2 threads (a half step, closer to D 3.2)
+Forecast: SOLVED in 40 to 80 min, Delta 19.72 +- 0.01, constraint 6e-6 to 1.5e-5.
+
+Scored 15:05: D 3.25 other nodes on 192 SOLVED in 3441 s (45-70 min: yes), 6e-13 from the 192 solve (within 1e-9: yes), constraint 1.3e-7 (2e-7 to 5e-7: no, lower).
+
+## 2026-12-31 15:05 UTC: D 3.45 on other nodes, 160, 2 threads
+Forecast: 30 to 40 min, within 1e-9 of 18.1136190621529, constraint about 3e-7.

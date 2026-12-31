@@ -1,0 +1,8 @@
+C:\Users\nathan\Source\out-s4low\bin\rtshoot.exe newton C:/Users/nathan/Source/out-s4low/walk/M192/start_3.2.rts C:/Users/nathan/Source/out-s4low/walk/M192/3.2.rts.new --kc=392 --ks=240 --weak=416 --fast=1 --iter=30 --noise=1e-11,1e-12,1e-16,1e-19 --tau_c=1e-9 --pass=1e-4 --tol=1e-8 --full=1
+  start Delta 19.90708442928179544409401389
+  jacobian 0: strong 9e-2 4e-5 5e-7 8e-9 2e-10 7e-12 3e-13 1e-14 7e-16 3e-17 2e-18 6e-20; Delta 19.90239131454160863905623293; 283 s, the factors at 175 s
+  jacobian 1: factors 181.1 s, subspaces 57.8 s, the small matrix 165.1 s
+  jacobian 1: 379 weak of sigma 3.0e-12 up, next 1.2e-3, f64 factors; Delta 19.90239131454160863905623293; 690 s, the factors at 464 s
+    the lowest: 2.983e-12 1.132e-9 3.739e-9 8.687e-9 1.849e-8 3.379e-8 5.884e-8 1.012e-7 1.648e-7 2.460e-7 4.017e-7 6.409e-7 8.881e-7 1.209e-6 2.201e-6 8.122e-6
+    noise 1e-11: strong 1e-2 2e-4 9e-5; C 1.5e-2; weak step 4.6e0, Delta 19.90408000992372072070331108 +3.5e-3 +- 1.8e-8; 695 s
+NOT SOLVED D 3.2 Delta 19.90408000992372072070331108 M 192; constraint 1.5e-2, top quarter of harmonics 5.2e-5, series ends: centre 2.0e-4, light cone 7.0e-7; constraint at x 0.165
