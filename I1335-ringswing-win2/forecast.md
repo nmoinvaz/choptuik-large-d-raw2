@@ -164,3 +164,8 @@ Input: the averaged ring of 16 stored states from D 3.0000057 to 3.0475 (r16/s1_
 | it is there at D 3.01 and 3.005, not at 3.035 and above | held: found down to 3.00175; none at 3.0475; the end is below 3.035 |
 
 The extrapolation of solution 4 to D 3.5 (n 2.154 to 2.161, n - 2 - delta -0.435 to -0.428) against the state that came later: 2.1585 and -0.446.
+
+### Score for m = 2 (2026-12-31 11:17 UTC)
+
+The pair ends at D 3.386926 (rotation number 2.00000), 0.013 below the lowest state (3.4). Predicted 3.41 (miss -0.023); the other guess 3.36 (+0.027);
+the leading drive alone 3.37. Forecast of three pairs at D 3.4 (by 0.01): FAILED, there are two (the last one and m = 1). m = 3 has no states yet.
