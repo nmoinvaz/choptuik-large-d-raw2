@@ -77,3 +77,15 @@ D 4.05: second program, degree 320, 3200 steps: -0.028383 + 0.145853i; ring_wave
 Degree 320 at D 4.05: 3200 steps -0.028383 + 0.145853i, 6400 steps -0.025906 + 0.135129i. Forecast: 12800 steps move by under 1.5e-3 from 6400 (|dRe| + |dIm|) and end within 5e-3 of ring_waves.py at dxi 0.006.
 Degree 384 with 6400 steps is within 1e-3 of degree 320 with 6400. Time about 90 min per 12800 run.
 Score F11 so far: the grid 0.75 as fine gives Im 0.129 at D 4.05 (forecast 0.13 to 0.14: just under).
+
+F13 (written 2026-12-31 10:58 UTC, before the runs). ring_waves.py with damping 100.
+- D 4.0 l 32, grid 0.006: growth within 0.005 of +0.246 (second program, 320 and 6400 steps), imaginary part 0.13 to 0.145; 60 to 75 min.
+- D 4.0 and D 4.05 l 32, grid 0.0089: within 0.005 of the grid 0.006 values; 40 to 55 min each.
+- D 4.1 l 16, grid 0.005: within 0.004 of the grid 0.0075 value; 20 to 40 min.
+- solution 2, D 3.80625, l 64, main grid: growth within 0.004 of -0.0703 (the damping 5 value), so the onset moves under 0.0005; 90 to 120 min.
+
+F13 scores so far (12:25 UTC): D 4.0 l 32 passed (+0.24582 + 0.1398i, 63 min). D 4.1 l 16 passed (+0.18161, 0.00005 from grid 0.0075, 39 min).
+
+F14 (written 2026-12-31 12:25 UTC, before the runs). ring_waves.py, damping 100, solution 3, l 32.
+- D 4.1: growth -0.29 +- 0.03, so the onset by a parabola through 4.0, 4.05, 4.1 moves under 0.002 from the straight line's 4.0453; 45 to 70 min.
+- D 4.05, grid 0.0089, half time step and half inner edge: each moves the growth by less than 0.003; 50 to 100 min.
