@@ -197,3 +197,8 @@ Forecast: SOLVED in 30 to 60 min, Delta 20.2688 +- 1e-4, constraint 2e-5 to 6e-5
 Scored 18:06: the first D 3.15 run on 160 stopped after 70 min: its 1e-10 stage shrank the weak step by 0.97 a Jacobian, 2.5e-4 where 1e-4 is needed (forecast of 20-45 min failed).
 
 Scored 18:23: rt_indep.py of D 3.2 exit 0; segments within 5.6e-8 and 1.2e-7 at the centre (5e-8: no), constraints within 4.1e-7 (2e-7: no).
+
+Scored 18:25: D 3.15 on 160 with --pass=1e-3 SOLVED in 3380 s (30-60 min: yes), 20.2688436921352 (20.2688 +- 1e-4: yes), constraint 1.7e-5 (no, just under 2e-5).
+
+## 2026-12-31 18:25 UTC: D 3.15 on 224 (3 threads) and on other nodes of 224 (3 threads), from the 160 state, --pass=1e-3
+Forecast: each in 60 to 150 min, both at 20.268844 +- 1e-5 and within 1e-8 of each other, constraint 1e-7 to 9e-7.
