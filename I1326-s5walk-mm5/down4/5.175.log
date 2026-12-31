@@ -1,0 +1,27 @@
+/Users/nathan/Source/out-s5walk/bin/rtl10 newton /Users/nathan/Source/out-s5walk/down4/5.175.start.rts /Users/nathan/Source/out-s5walk/down4/5.175.rts.new --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --curve=1e-14 --cut=1.5e-2 --sweeps=4 --fast=1 --full=0 --accept=1e-6 --iter=10 --noise=1e-9,1e-12 --pass=3e-5 --tol=3e-5 --prior=1e-6
+begin 2026-12-31 20:55:22
+  start Delta 13.04566195909049291177585043
+  jacobian 0: strong 6e-4 7e-1 half 3e-4 1e15 half 6e7 half 2e1 half 3e-4 8e18 half 3e12 half 6e6; Delta 13.04566308732128132598384766; 25 s, the factors at 11 s
+  jacobian 1: factors 11.4 s, subspaces 8.0 s, the small matrix 2.6 s
+  jacobian 1: 134 weak of sigma 5.1e-6 up, next 1.5e-2, f64 factors; Delta 13.04566308732128132598384766; 47 s, the factors at 36 s
+    the lowest: 5.148e-6 4.299e-4 8.622e-4 1.491e-3 1.877e-3 2.245e-3 2.662e-3 3.347e-3 4.217e-3 5.460e-3 6.803e-3 8.294e-3 1.014e-2 1.170e-2 1.334e-2
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 18 (NaN)
+       49.76 real       481.75 user         5.65 sys
+          1424244736  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               92679  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              209292  involuntary context switches
+       5343411387640  instructions retired
+       1884975667296  cycles elapsed
+          1303906224  peak memory footprint
+end 2026-12-31 20:56:11

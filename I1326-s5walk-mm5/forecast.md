@@ -100,10 +100,20 @@ now ends with exact factors at noise 1e-22, 1e-24, 1e-26 and tolerance 1e-9 (`po
 - Forecast with --pass=3e-5: each point ends at the stage 1e-22 after one exact Jacobian, about 10 min each, D 4.6 by
   21:45 UTC.
 
-## 2026-12-31 20:30 UTC: the walk down from filtered states
+## 2026-12-31 20:22 UTC: the walk down from filtered states
 
 - Score of 20:09: D 5.6 did not solve. The start was rough: harmonics from 32 up (of 64) held 1.8e-4 at D 5.75, 4.7e-5
   at 5.875 and 7.5e-6 at 6, against 1e-7 or less in the states from 96 points. Each extrapolation multiplied them by 4
   to 6. With them cut (regrid to 64 points and back) the D 5.6 start has max\|F\| 6.2e-5 at order 8, before 2.9e-2.
 - Forecast: D 5.6 solves in 15 min, D 4.6 by 22:45 UTC. Harmonics from 32 up will be needed below about D 5; the cut
   then moves to 48.
+
+## 2026-12-31 20:41 UTC: walk without exact factors
+
+- D 5.6: solved in 2 min (stage 1e-12), Delta 11.65594032. D 5.525: 10 min to stage 1e-19, Delta 11.89733198, lowest
+  sigma by exact factors 3.2e-17.
+- Forecast: from D 5.45 the walk stops at noise 1e-12 with f64 factors, 3 min a point, D 4.6 by 21:25 UTC. Lowest sigma
+  by exact factors is then taken at chosen points.
+
+## 21:01 UTC: walk from cleaned states, exact factors to noise 1e-22 (down5/)
+D 5.45 by 21:25 UTC: Delta 12.14255 +- 1e-5, no bump back above the line exp(-d k) with d 0.45. d(D) x period: 5.45 to 5.55, so d(5) 0.40, d(4) 0.31.

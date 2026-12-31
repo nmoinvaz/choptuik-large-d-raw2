@@ -7,8 +7,11 @@ dst=$raw/I1326-s5walk-mm5
 mkdir -p "$dst/probe"
 cp "$out/in/raw_README.md" "$dst/README.md"
 cp "$out/forecast.md" "$out"/*.sh "$out"/*.py "$dst/"
-cp "$out"/probe/*.py "$out"/probe/*.txt "$dst/probe/"
-for d in exact fast meet r2 r3 down down2 walk walk/M128 walk/nodes128 walk/M192 walk/nodes192 nodes m192 controls; do
+cp "$out"/probe/*.py "$out"/probe/*.sh "$dst/probe/"
+for f in "$out"/*.out "$out"/probe/*.txt; do
+    [ -f "$f" ] && cp "$f" "$dst/"
+done
+for d in exact fast meet r2 r3 down down2 down3 down4 down4/void53 down5 m64 m96 test575 walkwalk/M128 walk/nodes128 walk/M192 walk/nodes192 nodes m192 controls; do
     [ -d "$out/$d" ] || continue
     mkdir -p "$dst/$d"
     for f in "$out/$d"/*.rts "$out/$d"/*.log "$out/$d"/*.jsonl "$out/$d"/*.out "$out/$d"/*.txt; do

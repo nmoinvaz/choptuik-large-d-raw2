@@ -1,0 +1,38 @@
+/Users/nathan/Source/out-s5walk/bin/rtl10 newton /Users/nathan/Source/out-s5walk/down4/5.3.start.rts /Users/nathan/Source/out-s5walk/down4/5.3.rts.new --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --curve=1e-14 --cut=1.5e-2 --sweeps=4 --fast=1 --full=0 --accept=1e-6 --iter=10 --noise=1e-9,1e-12 --pass=3e-5 --tol=3e-5 --prior=1e-6
+begin 2026-12-31 20:43:31
+  start Delta 12.63822155069969943941393820
+  jacobian 0: strong 4e-4 1e-4 6e-5 1e-5 4e-6 2e-6 8e-7 4e-7 2e-7 8e-8 4e-8 2e-8; Delta 12.63822164579819963813464906; 29 s, the factors at 12 s
+  jacobian 1: factors 13.3 s, subspaces 8.8 s, the small matrix 26.8 s
+  jacobian 1: 253 weak of sigma 5.4e-13 up, next 2.7e-2, f64 factors; Delta 12.63822164579819963813464906; 78 s, the factors at 42 s
+    the lowest: 5.436e-13 1.571e-11 3.386e-11 6.469e-11 1.367e-10 3.828e-10 1.041e-9 3.422e-9 1.256e-8 2.479e-8 3.806e-8 5.427e-8 8.882e-8 1.372e-7 2.104e-7 5.452e-7
+    noise 1e-9: strong 9e-5 5e-7 2e-7 1e-7; C 6.7e-5; weak step 1.6e-3, Delta 12.63822155154393523903655323 -6.7e-6 +- 9.7e-8; 79 s
+    noise 1e-9: strong 9e-6 8e-6; C 2.1e-5; weak step 2.7e-3, Delta 12.63821484496881908845218998 +1.1e-5 +- 9.7e-8; 80 s
+  jacobian 2: factors 13.2 s, subspaces 6.6 s, the small matrix 31.0 s
+  jacobian 2: 253 weak of sigma 5.0e-13 up, next 3.0e-2, f64 factors; Delta 12.63821484496881908845218998; 131 s, the factors at 93 s
+    the lowest: 4.966e-13 1.357e-11 2.439e-11 3.467e-11 2.121e-10 5.054e-10 1.080e-9 3.345e-9 1.495e-8 2.548e-8 4.226e-8 6.258e-8 8.467e-8 1.166e-7 1.715e-7 3.986e-7
+    noise 1e-9: strong 4e-6 7e-7 2e-7 8e-8 3e-8 1e-8 4e-9 2e-9 7e-10 3e-10 1e-10 4e-11; C 8.6e-6; weak step 2.0e-3, Delta 12.63821484633135733517755194 -5.0e-6 +- 9.7e-8; 136 s
+    noise 1e-9: strong 2e-5 2e-5; C 4.2e-5; weak step 9.5e-3, Delta 12.63820981340887696493619710 -5.9e-5 +- 9.7e-8; 137 s
+  jacobian 3: factors 12.8 s, subspaces 4.3 s, the small matrix 25.3 s
+  jacobian 3: 252 weak of sigma 2.2e-14 up, next 2.3e-2, f64 factors; Delta 12.63820981340887696493619710; 179 s, the factors at 149 s
+    the lowest: 2.226e-14 4.733e-11 1.275e-10 3.512e-10 9.845e-10 2.429e-9 6.694e-9 3.083e-8 6.152e-8 1.169e-7 1.768e-7 2.696e-7 4.375e-7 8.084e-7 1.832e-6 3.182e-5
+    noise 1e-9: strong 8e-6 2e-7 2e-7; C 2.4e-5; weak step 6.8e-3, Delta 12.63820981433058390901898460 -6.3e-5 +- 9.7e-8; 180 s
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 2 (NaN)
+      183.07 real      1743.55 user        16.99 sys
+          6633914368  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              704251  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              748774  involuntary context switches
+      18535430769841  instructions retired
+       6081098234960  cycles elapsed
+          6086055672  peak memory footprint
+end 2026-12-31 20:46:34

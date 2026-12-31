@@ -13,7 +13,7 @@ export RAYON_NUM_THREADS=$threads VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=
 ulimit -t $((threads * 14400))
 mkdir -p "$dir"
 opts=(--kc=256 --ks=320 --weak=288 --tau_c=1e-9 --curve=1e-14 --cut=1.5e-2 --sweeps=4 --fast=1 --full=1 --accept=1e-6 --iter=10
-    --noise=1e-12,1e-19,1e-22 --pass=3e-5 --tol=1e-4 --prior=1e-6)
+    --noise=1e-9,1e-12,1e-19,1e-22 --pass=3e-5 --tol=1e-4 --prior=1e-6)
 for D in "$@"; do
     start=$dir/$D.start.rts
     "$py" "$out/next.py" "$D" "$out/poolf" "$start" --top=1e9 || { echo "DOWN STOPS at D $D: start"; exit 1; }
