@@ -12,7 +12,7 @@ polynomial in 1/(D - 2) through the five nearest stored rows (`fc/rules.py`). Tw
   e4 = (J4 - J3) - (J3 - J2) itself. Over D 5.75 to 4 e4 is between +0.001 and +0.028, so rule A is expected to lie below the solution.
 - Rule B: A plus 0.75 e4. 0.75 is e5/e4 of the stored solution 5 at D 7, 6.5 and 6 (0.77, 0.73, 0.74). Its backtest is not available:
   the ratio e4/e3 is not steady (2.8 at D 6). B is a guess on that ratio.
-- Coordinator's: Delta(4) = 18.81 +- 0.03.
+- Given with the task: Delta(4) = 18.81 +- 0.03.
 
 | D | rule A | rule B | field size on the cone, A | B |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ polynomial in 1/(D - 2) through the five nearest stored rows (`fc/rules.py`). Tw
 The size is max |sqrt2 phi| on the cone from `reversal_chain.py`'s formula (size(0, Delta, D)) at the forecast period. The bar is 1e-3
 against the size of the state's own cone fields.
 
-Forecast: Delta(5) is within 0.03 of both A and B (two in three); Delta(4) is 18.70 to 18.80 (two in three), the coordinator's 18.81
+Forecast: Delta(5) is within 0.03 of both A and B (two in three); Delta(4) is 18.70 to 18.80 (two in three), the forecast given with the task's 18.81
 is not excluded. The area of the reversal at D 4 is w = 1.31696 within 1e-4 (the state's own: (1 - x) Delta / 2 with x the mean of g^2).
 The size on the cone from the solved period meets the formula to 6e-4 or better at D 5.3 to 4 (as the 20 states of solutions 3 and 4).
 
