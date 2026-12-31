@@ -6,8 +6,9 @@ inside 18 GB by the estimate below and 6 threads.  RUNS takes each solve's recor
 again from its own state when the last step is 1e-10 or more, and with 16 more cone points while the tail ratio is 1 or
 more.  Then, from that state, 10 % more points in the other pieces, and M + 8 when the period differs from the stored one
 by more than 1e-8 or by more than the stored error.  A solve whose log ends in `rc` is not repeated.  No solve starts
-after --until (UTC).  --plan lists the first solves and their memory estimates and runs nothing."""
+after --until (UTC).  Only one sched.py may use a SCRATCH at a time.  --plan lists the first solves and their memory estimates and runs nothing."""
 import datetime
+import fcntl
 import glob
 import json
 import math
@@ -90,6 +91,12 @@ if "plan" in kw:
 
 for d in ("log", "base"):
     os.makedirs(f"{R}/{d}", exist_ok=True)
+os.makedirs(scratch, exist_ok=True)
+lock = open(f"{scratch}/lock", "w")
+try:
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+except OSError:
+    sys.exit(f"another sched.py is using {scratch}")
 running, waiting6 = {}, {r["D"] + "_" + str(r["k"]) for r in rows if r["k"] == 6}
 until = datetime.datetime.fromisoformat(kw["until"]) if "until" in kw else None
 subprocess.Popen(["caffeinate", "-is", "-w", str(os.getpid())])

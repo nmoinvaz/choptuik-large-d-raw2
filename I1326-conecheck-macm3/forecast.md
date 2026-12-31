@@ -40,3 +40,19 @@ repeat, not a blind test.
 ## All rows
 
 54 solves (base, M + 8, 10 % more points inside), about 8 h after the two runs above, peak under 16 GB.
+
+## Score of the known case, and a second forecast (2026-12-31 20:49 UTC)
+
+Known case (r1/known.jsonl, r1/log/known_84.log): period 7.9279553589863, +2.69e-9 (forecast right), 6113 s (forecast
+2000, wrong by 3x: about 1.6 cores are busy), 16.5 GB peak (forecast 16). Tail ratio 5e4 at 84 cone points, so "below 1
+with 90 points in all rows" is wrong near D 8.
+
+Now: up to three solves at once (tool/sched.py), 110 cone points for solution 6 at D 8.25 to 8.8, 106 for its other
+rows, 90 for solutions 4 and 8; M + 8 only for rows that move.
+
+| what | forecast |
+|---|---|
+| control (60 cone) | not within 1e-8, ends 2026-12-31 22:30 UTC |
+| solution 6, all rows at the stored M | ends 2027-01-01 03:00 UTC, tail ratio below 1 at D 8.8 and 9.1, doubtful at 8.25 |
+| all 18 rows at the stored M | ends 2027-01-01 07:00 UTC |
+| point steps and M + 8 steps | only part of them before 12:00 UTC |
