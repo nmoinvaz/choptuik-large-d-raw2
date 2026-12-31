@@ -56,3 +56,6 @@ rows, 90 for solutions 4 and 8; M + 8 only for rows that move.
 | solution 6, all rows at the stored M | ends 2027-01-01 03:00 UTC, tail ratio below 1 at D 8.8 and 9.1, doubtful at 8.25 |
 | all 18 rows at the stored M | ends 2027-01-01 07:00 UTC |
 | point steps and M + 8 steps | only part of them before 12:00 UTC |
+
+Control (r2/control.jsonl), scored 2026-12-31 21:31 UTC: 7.9279563607864, +1.00e-6 from the stored period (forecast:
+not within 1e-8, above 1e-7: right), 2456 s (forecast ends 22:30, ended 21:30), 11.7 GB peak.

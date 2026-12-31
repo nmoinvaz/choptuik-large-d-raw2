@@ -1,1 +1,26 @@
   blocks, 1/condition (bound 1e-12): 0: 3e-11, 1: 3e-09, 2: 6e-09, 3: 7e-12, 4: 5e-16 -> 4e-12 with a shift of 8, 5: 1e-12, 6: 1e-14 -> 2e-12 with a shift of 8, 7: 7e-12, 8: 4e-12, 9: 2e-09 with a shift of 192
+  it 1: step 2.09e-06  dw -2.47e-07  damping 1  Delta 7.9279563608309  1620.3 s  factors 107.5 s (LU 89.1), 9.35 GB and 0.60 of columns, 7 passes to 7e-29 in 432.8 s, small system 372 with condition 5e+16 (bound 1e+26), 372 weak columns in quad-double 9 passes to 3e-61 in 792 s, smallest singular value about 2e-33, residual of the whole system 2e-37, the last of 1 sweeps changed the step by 3e-32
+  it 2: step 1.25e-10  dw +3.36e-12  damping 1  Delta 7.9279563607973  211.5 s  old factors
+  it 3: step 8.53e-12  dw +1.09e-12  damping 1  Delta 7.9279563607864  197.2 s  old factors
+  it 4: step 2.98e-16  dw +4.47e-17  damping 1  Delta 7.9279563607864  204.0 s  old factors
+D 8 M 161 N 29+29+29+28+28+28+27+27+27+60 uend 1.2 u0 0.00563 bend n1: Delta 7.9279563607864  start off by -2.5e-06    4 steps (1 LU), last 3e-16, residual 2e-21 (floor 5e-59)  tails N 4e-22 M 9e-15  cone 4.770 to 23.405  2456 s, 9.4 GB  factors 107.5 s (LU 89.1), 9.35 GB and 0.60 of columns, 7 passes to 7e-29 in 432.8 s, small system 372 with condition 5e+16 (bound 1e+26), 372 weak columns in quad-double 9 passes to 3e-61 in 792 s, smallest singular value about 2e-33, residual of the whole system 2e-37, the last of 1 sweeps changed the step by 3e-32, at the cone the last coefficients are 1e-28, 5.9e+04 of that value
+WARNING cone: the last coefficients at the cone are 5.9e+04 times the weakest singular value (1e-28 against 2e-33); the solution may be wrong in its 7th digit or off the solution
+     2461.11 real      2494.23 user       583.33 sys
+          9411231744  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            50370986  page reclaims
+                 969  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               42082  voluntary context switches
+            10086637  involuntary context switches
+      31215632789154  instructions retired
+       9283492323971  cycles elapsed
+         11678164184  peak memory footprint
+rc 0

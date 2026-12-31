@@ -1,0 +1,28 @@
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 6e-08, 2: 7e-09, 3: 2e-09 with a shift of 112
+  it 1: step 6.69e-08  dw -8.02e-09  damping 1  Delta 5.3168001750362  272.4 s  factors 52.4 s (LU 43.3), 3.20 GB and 0.11 of columns, 5 passes to 9e-31 in 51.4 s, small system 196 with condition 4e+16 (bound 5e+27), 196 weak columns in quad-double 7 passes to 2e-64 in 106 s, smallest singular value about 3e-33, residual of the whole system 1e-57, the last of 1 sweeps changed the step by 1e-31
+  blocks, 1/condition (bound 1e-12): 0: 8e-11, 1: 6e-08, 2: 7e-09, 3: 2e-09 with a shift of 112
+  it 2: step 1.82e-07  dw +2.15e-08  damping 1  Delta 5.3168000783419  308.2 s  factors 50.7 s (LU 42.5), 3.20 GB and 0.11 of columns, 5 passes to 8e-33 in 49.5 s, small system 196 with condition 3e+16 (bound 5e+27), 196 weak columns in quad-double 6 passes to 6e-61 in 101 s, smallest singular value about 5e-34, residual of the whole system 8e-50, the last of 1 sweeps changed the step by 1e-31
+  it 3: step 1.11e-13  dw -1.17e-14  damping 1  Delta 5.3168000783420  40.7 s  old factors
+  it 4: step 1.89e-18  dw -6.52e-20  damping 1  Delta 5.3168000783420  42.2 s  old factors
+  it 5: step 1.96e-24  dw +8.72e-26  damping 1  Delta 5.3168000783420  37.8 s  old factors
+  it 6: step 5.34e-29  dw +6.40e-30  damping 1  Delta 5.3168000783420  39.4 s  old factors
+D 11 M 81 N 34+33+33+106 uend 1.3 u0 0.0291 bend n1: Delta 5.3168000783420  start off by +6.1e-08    6 steps (2 LU), last 5e-29, residual 7e-36 (floor 2e-58)  tails N 1e-23 M 8e-11  cone 1.197 to 3.087  771 s, 5.3 GB  factors 50.7 s (LU 42.5), 3.20 GB and 0.11 of columns, 5 passes to 8e-33 in 49.5 s, small system 196 with condition 3e+16 (bound 5e+27), 196 weak columns in quad-double 6 passes to 6e-61 in 101 s, smallest singular value about 5e-34, residual of the whole system 8e-50, the last of 1 sweeps changed the step by 1e-31, at the cone the last coefficients are 3e-54, 6.1e-21 of that value
+      774.91 real       727.23 user       193.94 sys
+          5302190080  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            20852732  page reclaims
+                1110  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               10975  voluntary context switches
+             3224000  involuntary context switches
+       8590333124141  instructions retired
+       2906055323582  cycles elapsed
+          6765123104  peak memory footprint
+rc 0

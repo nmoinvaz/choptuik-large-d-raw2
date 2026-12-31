@@ -12,3 +12,12 @@
 2026-12-31 21:15:23 done s6_D10.5_base: 5.6049122480225, minus stored -8.06e-09, last step 1e-25, tail ratio 6.4e-25, 634 s, 6.5 GB
 2026-12-31 21:15:23 ROW solution 6 D 10.5: 5.6049122480225, minus stored -8.06e-09, stored error None, cone 106, as stored
 2026-12-31 21:15:23 start s6_D11_base 11 81:34+33+33+106:1.3:0.0291:n1:0.4 from r6_D11_M73_N3x32+64_1.3_0.0291_n1.npz: 5.2 GB estimated, 2 threads, 2 running, 17.7 GB
+2026-12-31 21:28:18 done s6_D11_base: 5.3168000783420, minus stored -6.28e-10, last step 5e-29, tail ratio 6.1e-21, 771 s, 5.3 GB
+2026-12-31 21:28:18 ROW solution 6 D 11: 5.3168000783420, minus stored -6.28e-10, stored error 1.8e-07, cone 106, as stored
+2026-12-31 21:28:18 start s4_D8_base 8 65:26+26+26+26+90:1.3:0.0153:n1:0.7 from t4_D8_M65_N124_1.3_0.0153_n1.npz: 3.1 GB estimated, 2 threads, 2 running, 15.6 GB
+2026-12-31 21:30:11 control: ok   D 8 M 161 cone 60 (differs): 7.9279563607864, minus stored +1.00e-06, solved True, tail ratio 59066.58327343203
+2026-12-31 21:30:11 start s6_D8.8_base 8.8 113:28+28+28+28+27+27+110:1.2:0.00994:n1:0.7 from r6_D8.8_M113_N28+28+28+28+27+27+44_1.2_0.00994_n1.npz: 10.7 GB estimated, 2 threads, 2 running, 13.8 GB
+2026-12-31 21:30:11 start s4_D8.5_base 8.5 65:30+30+30+90:1.3:0.0206:n1:0.7 from t4_D8.5_M65_N116_1.3_0.0206_n1.npz: 3.1 GB estimated, 2 threads, 3 running, 16.9 GB
+2026-12-31 21:32:41 done s4_D8_base: 5.8432962968898, minus stored +4.13e-10, last step 5e-34, tail ratio 4.4e-41, 260 s, 3.2 GB
+2026-12-31 21:32:41 ROW solution 4 D 8: 5.8432962968898, minus stored +4.13e-10, stored error 9.7e-09, cone 90, as stored
+2026-12-31 21:32:41 start s4_D10_base 10 57:32+32+90:1.3:0.0413:n1:0.7 from t4_D10_M57_N96_1.3_0.0413_n1.npz: 2.5 GB estimated, 2 threads, 3 running, 16.2 GB
