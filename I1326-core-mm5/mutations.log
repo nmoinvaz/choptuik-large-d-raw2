@@ -1,0 +1,11 @@
+exact --mutate=sqrtn exit 1  FAIL uniform collapse, q = +-s h/(1 +- h), s = sqrt(n): remainders [h**2/(h**2 - 1), h**3*sqrt(n)/(h**3 + h**2 - h - 1), h**2*sqrt(n)*(h**2*n - h**2 + h - 2)/(h**4*n - h**4 - 3*h**3*n + 2*h**3 + 3*h**2*n - h*n - 2*h + 1)]
+exact --mutate=sign exit 1  FAIL uniform collapse, q = +-s h/(1 +- h), s = sqrt(n + 1): remainders [0, -h*n*sqrt(n + 1)/(h - 1), 0]
+ends --mutate=sign exit 1  FAIL every rate above 1 ends on the static solution, every rate below 1 on the similarity cone away from it
+planted --mutate=frozen exit 1  FAIL the three planted cores are told apart at 0.008
+rate --mutate=sqrtn exit 1  FAIL no state holds F within 5% over the middle half of a half echo, and h x mean F / 2 gives reversal_chain.csv's size and b/d
+rate --mutate=period exit 1  FAIL no state holds F within 5% over the middle half of a half echo, and h x mean F / 2 gives reversal_chain.csv's size and b/d
+rate --mutate=level exit 1  FAIL no state holds F within 5% over the middle half of a half echo, and h x mean F / 2 gives reversal_chain.csv's size and b/d
+core --mutate=rate exit 1  FAIL the core's miss from the self-similar solution at the center's rate of the moment falls as 1 / (half echo)
+turns --mutate=period exit 1  FAIL the static limit of the turns holds, and the core's turns meet the solved ones at the center
+turns --mutate=angle exit 1  FAIL the static limit of the turns holds, and the core's turns meet the solved ones at the center
+sides --mutate=swap exit 1  FAIL successive solutions agree better before a reversal than after it, and better with each solution

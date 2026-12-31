@@ -1,0 +1,10 @@
+PASS n = 1.5, rate 2.5: far out 3.968627, static solution's closed formula 3.968627
+PASS n = 2.0, rate 2.0: far out 2.449490, static solution's closed formula 2.449490
+PASS n = 3.0, rate 1.5: far out 1.369306, static solution's closed formula 1.369306
+s 4 D 3.4: at xi 0.02 core and solved differ by 4.1e-03; solved: min 3.842 at 0.12, max 5.018 at 0.26; core: min 4.109 at 0.1, max 6.191 at 0.34; core_out: min 4.471 at 0.1, max 8.128 at 0.48; core_back: min 5.394 at 0.08, max 7.865 at 0.32
+s 4 D 3.5: at xi 0.02 core and solved differ by 3.2e-03; solved: min 3.522 at 0.12, max 4.230 at 0.26; core: min 3.797 at 0.1, max 5.245 at 0.36; core_out: min 4.049 at 0.1, max 6.533 at 0.46; core_back: min 4.689 at 0.08, max 6.352 at 0.32
+s 4 D 3.6: at xi 0.02 core and solved differ by 2.6e-03; solved: min 3.250 at 0.14, max 3.661 at 0.26; core: min 3.491 at 0.12, max 4.555 at 0.36; core_out: min 3.727 at 0.1, max 5.455 at 0.44; core_back: min 4.219 at 0.08, max 5.319 at 0.32
+s 4 D 4.0: at xi 0.02 core and solved differ by 1.3e-03; solved: min 2.392 at 0.2, max 2.393 at 0.22; core: min 2.630 at 0.14, max 2.967 at 0.44; core_out: min 2.782 at 0.14, max 3.238 at 0.4; core_back: min 2.931 at 0.12, max 3.183 at 0.32
+s 4 D 4.6: at xi 0.02 core and solved differ by 6.8e-04; solved: monotone; core: min 1.827 at 0.2, max 1.882 at 0.48; core_out: min 1.929 at 0.2, max 1.955 at 0.3; core_back: min 1.928 at 0.2, max 1.944 at 0.34
+s 4 D 5.0: at xi 0.02 core and solved differ by 4.9e-04; solved: monotone; core: min 1.473 at 0.28; core_out: min 1.474 at 0.46; core_back: monotone
+PASS the static limit of the turns holds, and the core's turns meet the solved ones at the center

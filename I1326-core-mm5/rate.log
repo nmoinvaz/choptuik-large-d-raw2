@@ -1,0 +1,12 @@
+s 1 D 4.0: half 1.723  F max 3.294, least 1.9528 at 0.95, max 2.942; mean 2.5388; middle max/min 1.243
+s 2 D 4.0: half 3.848  F max 3.631, least 1.6519 at 0.57, max 3.066; mean 2.1327; middle max/min 1.274
+s 3 D 4.0: half 5.662  F max 4.106, least 1.5156 at 0.66, max 3.280; mean 2.0802; middle max/min 1.396; b/d 2.0516 (reversal_chain.csv 2.0516), sqrt(mean^2-1) 1.824
+s 4 D 4.0: half 7.506  F max 4.459, least 1.4233 at 0.70, max 3.439; mean 2.0492; middle max/min 1.556; b/d 1.9608 (reversal_chain.csv 1.9608), sqrt(mean^2-1) 1.789
+s 3 D 3.5: half 6.650  F max 7.273, least 1.5109 at 0.67, max 5.323; mean 2.4546; middle max/min 1.648
+s 4 D 3.5: half 8.891  F max 8.149, least 1.4083 at 0.72, max 5.742; mean 2.3945; middle max/min 1.695
+s 3 D 5.0: half 4.271  F max 2.506, least 1.4565 at 0.58, max 2.233; mean 1.7178; middle max/min 1.217; b/d 1.6431 (reversal_chain.csv 1.6431), sqrt(mean^2-1) 1.397
+s 4 D 5.0: half 5.585  F max 2.643, least 1.4045 at 0.64, max 2.295; mean 1.6974; middle max/min 1.237; b/d 1.5613 (reversal_chain.csv 1.5613), sqrt(mean^2-1) 1.372
+s 3 D 6.0: half 3.347  F max 1.989, least 1.4237 at 0.55, max 1.870; mean 1.5510; middle max/min 1.178; b/d 1.4626 (reversal_chain.csv 1.4626), sqrt(mean^2-1) 1.186
+s 4 D 6.0: half 4.285  F max 2.081, least 1.3669 at 0.58, max 1.916; mean 1.5397; middle max/min 1.182; b/d 1.3890 (reversal_chain.csv 1.3890), sqrt(mean^2-1) 1.171
+s 5 D 6.0: half 5.233  F max 2.144, least 1.3319 at 0.62, max 1.944; mean 1.5258; middle max/min 1.186; b/d 1.3326 (reversal_chain.csv 1.3326), sqrt(mean^2-1) 1.152
+PASS no state holds F within 5% over the middle half of a half echo, and h x mean F / 2 gives reversal_chain.csv's size and b/d

@@ -1,0 +1,6 @@
+PASS n = 2: angle, vv and wave equations in double null form: ['0', '0', '0']
+PASS n = 3: angle, vv and wave equations in double null form: ['0', '0', '0']
+PASS dq_u/dln r = -(n/2) q_v - (y+n/2-1) q_u and dy/dln r = (n-1+y)(q_v^2 - y): remainders 0, 0
+PASS y = k(q_u+q_v) - q_u q_v is carried by the flow: remainder 0
+PASS static point (1,-1): det = 2*n*(k + 1)/(k - 1), trace = -k*n/(k - 1): attracting for k > 1, a saddle for k < 1
+PASS uniform collapse, q = +-s h/(1 +- h), s = sqrt(n + 1): remainders [0, 0, 0]
