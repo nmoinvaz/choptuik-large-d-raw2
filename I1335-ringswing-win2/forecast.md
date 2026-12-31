@@ -50,3 +50,20 @@ with exponent 1 + xi^2, so close to the plain mean and far from rho^-2. With it 
 
 Step 3 uses the plain mean of rho at s = 0, so that the mean of rho_s does not move with s. With the rho^-2 mean a
 term linear in s would be mixed into the power. The rho^-2 family and the mean of the Hamiltonian are run beside it.
+
+## Step 6, the blind prediction for solution 4 (written 2026-12-31 07:01 UTC, before any search for its rings below D 5)
+
+Already known from notes/LIGHT_RAYS_HIGHER.md, read at the start: no ring was found at any scanned D from 5 to 16. No ring of solution 4 below D 5 has
+been looked for by anyone, as far as that note says.
+
+The rule (ring_resonance.py predict, r4/ring_resonance_predict.csv): averaged ring of the mean Hamiltonian; a further pair m exists where
+n - m > 3 (kappa F^2 / 4)^(1/3); the last pair ends at the fold of the averaged background, moved by second-order averaging.
+
+Prediction:
+
+* At D 3.9 solution 4 has ONE pair: n = 0.955 is below 1, so no further pair can exist there.
+* At D 3.8 it also has one pair (n - 1 = 0.255, below delta = 0.87).
+* Its last pair ends at D 4.04 (second order; static fold 4.02). So a ring pair exists at D 3.9 and 4.0 and none at D 4.1.
+
+What I expect of that number, apart from the rule: the same rule misses the last ends of solutions 1, 2, 3 by -0.0001, +0.003, +0.044, growing with the
+solution, so the true end of solution 4 is likely lower than 4.04, between 3.9 and 4.0.
