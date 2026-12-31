@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""drive.py OUT SOL D [--ctl=scale:1.05|wrongD:D2] [--exclude=D,D] [--n=6] [--solved=1: solved states only] [--core=N: taskset -c N] [--auto=1: the start by scan_start.py] [--tag=NAME]
+"""drive.py OUT SOL D [--ctl=scale:1.05|wrongD:D2] [--exclude=D,D] [--n=6] [--solved=1: solved states only] [--core=N: taskset -c N] [--auto=1: the start by scan_start.py] [--maxF=X: exit 3 when the best start's max|F| is above X] [--pool=0: keep a solved state out of the pool] [--tag=NAME]
 
 One point of the fill: the start is predicted by rtshoot predict (order n in 1/D, taper 32) from the n states of OUT/pool nearest in 1/D, solved ones
 OUT/pool/<SOL>_<D>.rts and mapped log-grid starts OUT/pool/<SOL>_map_<D>.rts, then solved by rtshoot newton with the task's settings, one thread, nice 10.
@@ -36,6 +36,9 @@ if "auto" in opt:   # the variant of the start with the smallest max|F|, scored 
     open(f"{d}/pre_{tag}.log", "w").write(sc.stdout + sc.stderr)
     print(f"D {D}: " + [l for l in sc.stdout.splitlines() if l.startswith("best")][0], flush=True)
     near = []
+    if "maxF" in opt and float(re.search(r"best: max\|F\| ([0-9.e+-]+)", sc.stdout)[1]) > float(opt["maxF"]):
+        print(f"D {D}: start above --maxF={opt['maxF']}, not solved", flush=True)
+        sys.exit(3)
 cmd = [EXE, "predict", pre, *[p for _, p, _ in sorted(near)], f"--to={D}", "--by=1/D", "--taper=32"]
 code = 0
 if not near:
