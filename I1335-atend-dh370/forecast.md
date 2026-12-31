@@ -92,3 +92,8 @@ Result (33 points l >= 16, 28 tested): A fails at 86.8 % over all s, 12.2 % for 
 ## cone_match.py at D 3.45, l 6 (forecast 2026-12-31 12:08 UTC)
 State lift1231_D3.4500_M192 (raw repo 1 I1231-macm3/states). The stock settings blow up at D 3.45: RK4 background step 5e-4 is unstable (needs 1e-4 or less), the centre series diverges above x 0.005, the cone series above u 0.2. A driver sets XC 0.003, UC 0.15, us 0.1, rho 0.1, h 5e-5 and does not change cone_match.py. Forecast: one solve about 90 s; lambda for l 6 near Re 0.3 (0.24 at D 3.5, trend of the stored table), converged to 1e-6 from a guess within 0.3 in Im.
 First try (guess 0.3 + 1.9i): did not converge in 19 steps (lambda wandered 0.285-0.292, sigma_min/sigma_max stayed 6e-5): prediction missed.
+
+## Scoring of the last rate pair and the final tables (2026-12-31 12:45 UTC)
+D 3.475 l 256: N 9600 done 12:09 UTC (3429 s), N 12800 done 12:34 UTC (4932 s), against the corrected forecast of 11:55 and 12:50 and the first forecast of 13:10: the corrected one was 14 min late and 16 min early. Rate -0.3108 (N 9600: -0.3112, difference 4.8e-4; forecast about 6e-4 and -0.32).
+Final collapse (34 points l >= 16, 24 tested): A 86.8 / 22.8 / 13.9 % (all s, s >= -0.1, s >= 0.05), B 86.6 / 20.9 / 9.0 %, C 38.3 / 3.9 / 3.5 %. Controls on all three forms exit 1. Onsets: crossing at D 3.475 at l 137.7, forecast 144.6 (the forecast of the onset end is 5 % high in l).
+cone_match.py at D 3.45, l 6: eight guesses (Im 0.4 to 3.2 and 1.9), none converged: the prediction (one solve 90 s, converged to 1e-6) missed. Step 7 not done.
