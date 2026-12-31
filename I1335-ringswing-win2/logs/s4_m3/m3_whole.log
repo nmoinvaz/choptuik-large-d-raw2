@@ -1,0 +1,7 @@
+PASS solution 4 m 3: the end reaches full pulsing: s 1.0000, D 3.202814
+FAIL solution 4 m 3: the rotation number at the end is 4: D 3.202814, rotation 3.00000
+  solution 4 m 3: the pair ends at D 3.202814
+PASS solution 4 m 3: a stable and an unstable ring of the pair just below the end: D 3.20081, rotation and trace 3.1200 +1.458, 3.0000 +2.384
+PASS solution 4 m 3: ring 1 followed down to D 3.2: D 3.20000, trace +1.3353, rotation 3.1336
+PASS solution 4 m 3: ring 2 followed down to D 3.2: D 3.20000, trace +2.4423, rotation 3.0000
+FAILED: solution 4 m 3: the rotation number at the end is 4

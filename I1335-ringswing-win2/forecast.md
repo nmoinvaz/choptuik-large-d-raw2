@@ -222,3 +222,15 @@ What the full metric must then show at each state, fixed before any search:
 
 The leading drive alone gave 3.16 to 3.20; with the shift of m = 2 (-0.023) the end would be near 3.20, and at that the pair is marginal at 3.2.
 Score: the end within 0.03 of 3.22.
+
+### Score, solution 4 m = 3 (2026-12-31 17:12 UTC)
+
+| forecast | outcome |
+|---|---|
+| the end at D 3.22, within 0.03 (mine) | held: 3.202814, rotation number 3.00000; miss -0.017 |
+| the other forecast, 3.21 | miss -0.007, the closer of the two |
+| no pair at D 3.3, 3.25, 3.225; one at 3.2 | held (ring_resonance.py census) |
+| leading drive alone 3.16 to 3.20 (extrapolated) | just below: the end is 3.203 |
+
+The first run of `further` passed its check "two rings just below the end" with one ring that was not the pair's (rotation 2.5, the
+period-doubled ring of m = 2). The check now asks for one ring of rotation 3 with trace above 2 and one in (3, 3.5].

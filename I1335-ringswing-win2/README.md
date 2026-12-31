@@ -23,3 +23,10 @@ Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1335
 
 - `logs/r28`: the derivation checks and their controls. `logs/r31`: the rays of the last pair of solutions 1 to 4 (ring_static.csv),
   the turns table and the controls. `logs/r32`: the rerun from main. Runs r29 and r30 were stopped unfinished (bad starting rays).
+
+## Solution 4's third further pair
+
+- `logs/s4_m3/`: `further` for m = 1, 2, 3 with their controls, the ring search at the four new states (`s4_search.log`), the second integrator
+  (`closed_3.2*.log`), the census and its control, the end with one state left out (`m3_no*.log`). `first_two_rings_check.log`: the first run,
+  whose check took a ring of another pair.
+- `logs/s4_m3/states.txt`: the samples used and the blobs of the new states in `I1326-s4low-win2/walk`.
