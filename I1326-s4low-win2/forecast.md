@@ -165,3 +165,5 @@ Scored 15:05: D 3.25 other nodes on 192 SOLVED in 3441 s (45-70 min: yes), 6e-13
 Forecast: 30 to 40 min, within 1e-9 of 18.1136190621529, constraint about 3e-7.
 
 Scored 15:33: D 3.225 on 160 SOLVED in 2036 s (40-80 min: no, 34 min), 19.7222537629122 (19.72 +- 0.01: yes), constraint 1.8e-6 (6e-6 to 1.5e-5: no, lower).
+
+Scored 15:43: D 3.45 other nodes SOLVED in 1775 s (30-40 min: yes), 1.1e-11 from 160 (within 1e-9: yes), constraint 2.9e-7 (about 3e-7: yes).

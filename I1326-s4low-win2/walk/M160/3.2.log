@@ -128,3 +128,16 @@ C:\Users\nathan\Source\out-s4low\bin\rtshoot.exe newton C:/Users/nathan/Source/o
     the lowest: 2.140e-12 3.976e-10 1.219e-9 2.665e-9 6.171e-9 1.443e-8 2.659e-8 4.046e-8 1.004e-7 1.924e-7 2.969e-7 4.687e-7 7.518e-7 1.127e-6 1.536e-6 2.741e-6
     noise 1e-10: strong 1e-13 4e-25 7e-29; C 3.0e-7; weak step 1.1e-4, Delta 19.90699509192504901333137823 -3.7e-7 +- 6.6e-8; 6245 s
     noise 1e-10: strong 2e-7 3e-13 6e-19 2e-24 7e-29; C 3.0e-7; weak step 1.0e-4, Delta 19.90699473984227361600725183 -3.8e-7 +- 6.6e-8; 6251 s
+  jacobian 26: factors 97.9 s, subspaces 15.1 s, the small matrix 119.4 s
+  jacobian 26: 318 weak of sigma 2.0e-12 up, next 5.4e-3, f64 factors; Delta 19.90699473984227361600725183; 6485 s, the factors at 6349 s
+    the lowest: 2.006e-12 3.975e-10 1.220e-9 2.665e-9 6.171e-9 1.443e-8 2.659e-8 4.046e-8 1.004e-7 1.924e-7 2.969e-7 4.687e-7 7.518e-7 1.127e-6 1.536e-6 2.741e-6
+    noise 1e-10: strong 1e-13 2e-24 6e-29; C 3.0e-7; weak step 1.0e-4, Delta 19.90699473984227165182246167 -3.3e-7 +- 6.6e-8; 6488 s
+    noise 1e-10: strong 2e-7 3e-13 6e-19 2e-24 1e-28; C 3.0e-7; weak step 9.2e-5, Delta 19.90699442332463808315310573 -3.4e-7 +- 6.6e-8; 6494 s
+    noise 1e-12: strong 1e-7 5e-13 2e-18 1e-23 1e-28; C 3.0e-7; weak step 1.4e-2, Delta 19.90699409188160988682924687 -8.4e-6 +- 3.0e-9; 6499 s
+    noise 1e-12: strong 5e-6 1e-10 5e-14 8e-18 4e-22 2e-25 6e-29; C 1.6e-6; weak step 8.7e-4, Delta 19.90698574098948209493008105 -2.3e-7 +- 3.0e-9; 6506 s
+    noise 1e-12: strong 1e-6 1e-10 4e-14 2e-18 1e-21 2e-25 6e-29; C 4.5e-7; weak step 3.9e-4, Delta 19.90698550172389686810146050 -4.9e-7 +- 3.0e-9; 6513 s
+  jacobian 27: factors 86.8 s, subspaces 14.3 s, the small matrix 114.4 s
+  jacobian 27: 318 weak of sigma 1.3e-12 up, next 5.4e-3, f64 factors; Delta 19.90698501591670385063526136; 6730 s, the factors at 6599 s
+    the lowest: 1.316e-12 4.102e-10 1.220e-9 2.666e-9 6.179e-9 1.444e-8 2.659e-8 4.046e-8 1.004e-7 1.925e-7 2.968e-7 4.687e-7 7.518e-7 1.127e-6 1.536e-6 2.741e-6
+    noise 1e-12: strong 8e-7 2e-14 1e-21 2e-28; C 3.0e-7; weak step 2.7e-4, Delta 19.90698500654985448256567753 -3.3e-7 +- 2.9e-9; 6734 s
+    noise 1e-12: strong 5e-7 1e-12 3e-17 2e-22 2e-27 7e-29; C 2.9e-7; weak step 1.8e-4, Delta 19.90698466420200632827461990 -2.4e-7 +- 2.9e-9; 6740 s
