@@ -5,7 +5,8 @@ import sys
 import numpy as np
 
 sys.argv, paths = [sys.argv[0]], sys.argv[1:]
-exec(open("/Users/nathan/Source/out-s5walk/clean.py").read().replace("\nmain()\n", "\n"))
+sys.path.insert(0, "/Users/nathan/Source/out-s5walk")
+from clean import ODD, read, spectrum
 a, b = (read(p)[1][:-1].sum(axis=1).reshape(70, -1) for p in paths)
 ch = np.abs(a - b).max(axis=1)
 for i in np.argsort(ch)[::-1][:4]:

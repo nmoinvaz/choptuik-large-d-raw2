@@ -1,2 +1,27 @@
-begin 2026-12-31 21:09:28
+begin 2026-12-31 21:11:39
   start Delta 12.14255342065457803874605498
+  jacobian 0: strong 9e-8 2e-8 1e-8; Delta 12.14255342167472659417658010; 21 s, the factors at 10 s
+  jacobian 1: factors 10.6 s, subspaces 7.9 s, the small matrix 44.3 s
+  jacobian 1: 255 weak of sigma 5.7e-16 up, next 3.5e-2, f64 factors; Delta 12.14255342167472659417658010; 84 s, the factors at 31 s
+    the lowest: 5.723e-16 3.711e-14 8.605e-14 1.513e-13 2.833e-13 5.739e-13 1.532e-12 4.949e-12 3.037e-11 6.099e-11 8.750e-11 1.365e-10 2.322e-10 3.812e-10 6.161e-10 1.787e-9
+    noise 1e-22: strong 4e-7 1e-8 5e-9 3e-9; C 3.6e-8; weak step 6.1e-2, Delta 12.14255342086771604044895572 -5.8e-5 +- 4.1e-10; 85 s
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 1 (NaN)
+       87.49 real       893.02 user         4.77 sys
+          5921243136  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              377542  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              252909  involuntary context switches
+      11469719349064  instructions retired
+       3489853194085  cycles elapsed
+          3458388888  peak memory footprint
+end 2026-12-31 21:13:06

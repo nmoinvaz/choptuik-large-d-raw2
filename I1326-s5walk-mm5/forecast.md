@@ -117,3 +117,22 @@ now ends with exact factors at noise 1e-22, 1e-24, 1e-26 and tolerance 1e-9 (`po
 
 ## 21:01 UTC: walk from cleaned states, exact factors to noise 1e-22 (down5/)
 D 5.45 by 21:25 UTC: Delta 12.14255 +- 1e-5, no bump back above the line exp(-d k) with d 0.45. d(D) x period: 5.45 to 5.55, so d(5) 0.40, d(4) 0.31.
+
+## 21:12 UTC: D 5.45 to noise 1e-22 with exact factors (exact2/)
+By 21:40 UTC: the exact lowest sigma between 1e-17 and 1e-16. Steps at 1e-22 stay above 1e-4 (as on M 96), Delta 12.14255 +- 1e-5.
+
+## 21:31 UTC: walk4.sh, noise 1e-12 alone from cleaned starts, steps of 0.05 (down6/)
+About 3 min a point: D 5 by 22:00 UTC, D 4.6 by 22:30 UTC. Delta 13.79 +- 0.01 at D 5, 15.5 +- 0.1 at D 4.6 (rule 2), d 0.40 and 0.35.
+
+## 21:41 UTC: does the 1e-19 stage with exact factors hold the high harmonics? D 5.35 (t535/)
+By 21:55 UTC: the stage converges, the slope stays 0.44 +- 0.03 to k 22.
+
+## 22:07 UTC: residual over lowest singular value of the states (svals/)
+About 5 min a state, the last by 23:40 UTC. Below D 6 residual/sigma is above 1e-3 in every walked state, and the Newton step moves Delta by about +0.008 at 5.75 and +0.04 at 5.45.
+
+## 22:38 UTC: Newton in 64 harmonics from exact2/5.45 (newt/5.45)
+Forecast: converges quadratically to |F| below 1e-22 within 5 steps (~100 s each), Delta 12.14254 +- 1e-4, not 12.18. The 22:14 forecast (Delta moves +0.04 at 5.45) is wrong: the first step moves it -9.1e-6.
+
+## 22:41 UTC: newt/5.45 scored: WRONG. Refused at step 1 (|F| 4.7e-8), no step taken.
+## newt/5.45h40: the same with 40 harmonics
+Forecast: converges, |F| below 1e-20 within 6 steps (~100 s each), Delta 12.14255 +- 1e-4.

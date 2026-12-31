@@ -92,4 +92,5 @@ def main():
           + f", largest change {np.abs(change).max():.1e}")
 
 
-main()
+if __name__ == "__main__":
+    main()

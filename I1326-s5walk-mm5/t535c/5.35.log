@@ -1,0 +1,30 @@
+begin 2026-12-31 21:54:36
+  start Delta 12.47289499229373926959058616
+  jacobian 0: strong 4e-8 3e-9 7e-10 2e-10 7e-11 2e-11 8e-12 3e-12 8e-13 3e-13 9e-14 3e-14; Delta 12.47289499242047724947082810; 25 s, the factors at 11 s
+  jacobian 1: factors 10.8 s, subspaces 7.8 s, the small matrix 49.1 s
+  jacobian 1: 254 weak of sigma 1.1e-16 up, next 2.4e-2, f64 factors; Delta 12.47289499242047724947082810; 93 s, the factors at 36 s
+    the lowest: 1.118e-16 1.864e-15 5.063e-15 1.095e-14 2.361e-14 5.902e-14 1.334e-13 4.451e-13 2.132e-12 3.267e-12 4.998e-12 8.295e-12 1.295e-11 1.768e-11 3.122e-11 5.878e-10
+    noise 1e-12: strong 3e-7 2e-8 6e-9 2e-9 6e-10 2e-10 5e-11 2e-11 5e-12 2e-12 5e-13 2e-13; C 2.4e-7; weak step 1.4e-5, Delta 12.47289498988082347226767819 +2.4e-9 +- 9.7e-8; 97 s
+  jacobian 2: 255 weak of sigma 8.1e-19 up, next 3.5e-2, exact factors; Delta 12.47289499232469831288293068; 270 s, the factors at 210 s
+    the lowest: 8.131e-19 3.999e-17 1.145e-16 2.828e-16 8.916e-16 2.239e-15 6.018e-15 2.474e-14 3.451e-13 6.074e-13 1.080e-12 1.880e-12 2.601e-12 3.947e-12 7.449e-12 2.926e-10
+    noise 1e-19: strong 5e-9 5e-12 6e-14 6e-16 5e-18 4e-20 4e-22 3e-24 3e-26 2e-28; C 1.4e-8; weak step 2.0e-5, Delta 12.47289499189552122580696008 +3.1e-8 +- 7.7e-8; 273 s
+SOLVED (Delta's error by the rows 7.7e-8; the equations alone -5.3e-8 +- 1.3e-7, the constraint alone +1.6e-9 +- 9.7e-8) D 5.35 Delta 12.47289502326994345287213811 M 128; constraint 8.5e-9, top quarter of harmonics 1.3e-7, series ends: centre 4.8e-37, light cone 8.4e-46; constraint at x 0.915
+      275.69 real      2803.55 user         8.55 sys
+          8076541952  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              521719  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              542427  involuntary context switches
+      36990729436064  instructions retired
+      10835415936982  cycles elapsed
+          3642364944  peak memory footprint
+end 2026-12-31 21:59:12
