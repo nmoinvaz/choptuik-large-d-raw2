@@ -9,3 +9,11 @@ Machine: macmini-m5-pro. Issue: https://github.com/nmoinvaz/choptuik-large-d/iss
 - `s3_D4_M96.rts`, `s4_D4_M128.rts`: copies of the solution 3 and 4 states at D 4 made by earlier tasks.
 
 The overlay reads these with `solver/newmath/quiet_interval.py overlay` of the code repository.
+
+The same overlay on finer grids, for solutions 3 and 4:
+
+- `s3_D4_M128.rts`, `.log`: `rtshoot regrid s3_D4_M96.rts START --M=128`, then `rtshoot newton START s3_D4_M128.rts --iter=10`.
+- `s4_D4_M192.rts`, `.log`: `rtshoot regrid s4_D4_M128.rts START --M=192`, then `rtshoot newton START A --jac=f64 --iter=10`
+  (`s4_D4_M192_first.log`), then `rtshoot newton A s4_D4_M192.rts --jac=f64 --iter=10`. |F| stops at 2.1e-20, above the
+  1e-24 bar of rtshoot, so its log says NOT SOLVED.
+- `fine_compare.log`: the largest change of each value of the overlay and the quiet interval against the coarser states.

@@ -1,0 +1,21 @@
+overlay: 14 values, largest change 1.67e-06 at ('overlay', '2-3-4', '4.0', 'cone_fall')
+shape: 40 values, largest change 1.04e-07 at ('shape', '3', '4.0', 'center_slope')
+curve_center: 1204 values, largest change 1.44e-09 at ('curve_center', '3', '4.0', '-0.040')
+curve_cone: 1204 values, largest change 6.58e-10 at ('curve_cone', '4', '4.0', '-0.620')
+('overlay', '1-2', '4.0', 'center_max_diff') 1.15356372774 1.15356372774
+('overlay', '1-2', '4.0', 'center_max_diff_at') 1.4775 1.4775
+('overlay', '2-3', '4.0', 'center_max_diff') 0.385878626441 0.385878627208
+('overlay', '2-3', '4.0', 'center_max_diff_at') -0.135 -0.135
+('overlay', '3-4', '4.0', 'center_max_diff') 0.286311309552 0.286311309331
+('overlay', '3-4', '4.0', 'center_max_diff_at') -0.1275 -0.1275
+('overlay', '2-3-4', '4.0', 'center_fall') 1.3477589378 1.34775894152
+('overlay', '1-2', '4.0', 'cone_max_diff') 0.406633336302 0.406633336302
+('overlay', '1-2', '4.0', 'cone_max_diff_at') -1.5 -1.5
+('overlay', '2-3', '4.0', 'cone_max_diff') 0.0204966558958 0.0204966559961
+('overlay', '2-3', '4.0', 'cone_max_diff_at') -1.5 -1.5
+('overlay', '3-4', '4.0', 'cone_max_diff') 0.00237662248251 0.0023766229543
+('overlay', '3-4', '4.0', 'cone_max_diff_at') -0.5625 -0.5625
+('overlay', '2-3-4', '4.0', 'cone_fall') 8.62427922256 8.62427755273
+('quiet', '4', '4.0', 'arrive_rate_1.2') -5.49761326697 -5.49761879647
+('quiet', '4', '4.0', 'leave_static_ratio_3.0') 0.338461551584 0.338463131513
+quiet: 61 values, largest change 5.53e-06 at ('quiet', '4', '4.0', 'arrive_rate_1.2')
