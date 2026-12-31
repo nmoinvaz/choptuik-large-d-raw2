@@ -105,3 +105,6 @@ F12: 12800 steps passed (4.8e-4). Within 5e-3 of ring_waves.py at 0.006: passed 
 F13: D 4.0 and 4.05 at 0.0089 passed; solution 2 at l 64 missed (-0.0787, 0.008 from -0.0703).
 F14: D 4.1 rate missed (-0.3257). Onset passed (4.0453 +- 0.0002, the interpolation's spread). Half step passed (1.1e-4). Half edge not run.
 F16 missed: +0.0522, 0.0038 from +0.0484 (and 0.0006 from the 0.75 grid's damping 5 value).
+
+F17 (written 2026-12-31 14:38 UTC, before the run). ring_waves.py, damping 100, D 4.05, l 32, grid 0.0089, half the inner edge: the growth moves by less than 0.0005 from -0.02700; 25 to 40 min.
+F17 score 15:05 UTC: passed (-0.02700 + 0.1342i, the same to the digits printed; 26 min).
