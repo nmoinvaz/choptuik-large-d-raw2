@@ -1,0 +1,20 @@
+[    38 s] split l 2.0 J 16 M 64 us 0.15: lambda +0.00190146 +0.61481556i
+[    85 s] split l 2.0 angular    both     -0.2053411 +0.9981781i
+[    85 s] split l 2.0 angular    ends     -1.1290294 -2.1436659i
+[    85 s] split l 2.0 angular    interior +0.9236883 +3.1418440i
+[   133 s] split l 2.0 fiber      both     +0.4630290 +0.2174741i
+[   133 s] split l 2.0 fiber      ends     +2.0732940 -0.8411467i
+[   133 s] split l 2.0 fiber      interior -1.6102650 +1.0586209i
+[   180 s] split l 2.0 coupling   both     +0.3349714 -0.2305389i
+[   180 s] split l 2.0 coupling   ends     -0.0667579 -0.1201670i
+[   180 s] split l 2.0 coupling   interior +0.4017293 -0.1103718i
+[   227 s] split l 2.0 background both     -1.2491086 -3.6141678i
+[   227 s] split l 2.0 background ends     +1.8751111 +3.3341095i
+[   227 s] split l 2.0 background interior -3.1242194 -6.9482773i
+[   251 s] split l 2.0 J 16 on d39b_D3.9500_M64.npz: +0.0152252 +0.6680773i, predicted within 1.4e-03
+[   275 s] split l 2.0 J 16 on d39b_D3.9600_M64.npz: +0.0085143 +0.6412747i, predicted within 5.1e-04
+[   295 s] split l 2.0 J 16 on d39b_D3.9800_M64.npz: -0.0046152 +0.5886907i, predicted within 1.7e-04
+[   311 s] split l 2.0 J 16 on d39b_D3.9900_M64.npz: -0.0110375 +0.5628915i, predicted within 8.7e-06
+[   311 s] split l 2.0: solved slope -0.6564493 -2.6290548i
+  [FAIL] l 2.0 J 16 M 64 us 0.15 delta 0.0001: the parts against the solved slope of Re lambda 5.10e-01, of lambda 1.50e-01, bar 0.01
+FAIL: the parts do not add up to the solved slope

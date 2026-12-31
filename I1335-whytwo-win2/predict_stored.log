@@ -1,0 +1,8 @@
+  [ok] l 2: D_l predicted 3.973433, known 3.973, miss +0.0004, bar 0.01  (the lift is from this l)
+  [FAIL] l 3: D_l predicted 3.627273, known 3.673, miss -0.0457, bar 0.01
+  [FAIL] l 4: D_l predicted 3.572521, known 3.604, miss -0.0315, bar 0.01
+  [FAIL] l 6: D_l predicted 3.539003, known 3.555, miss -0.0160, bar 0.01
+  [ok] l 8: D_l predicted 3.525949, known 3.535, miss -0.0091, bar 0.01
+[     0 s] wrote why_two_predict.csv: 32 rows
+[     0 s] wrote why_two_predict_zero.csv: 5 rows
+FAIL: the candidate misses a known D_l

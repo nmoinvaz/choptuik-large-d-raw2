@@ -1,0 +1,43 @@
+[    24 s] test wave D 3.55 l 2.00000: lambda +0.0023015 +2.5859427i  ratio 2.4e-06 miss 5.8e-04
+[   381 s] test wave D 3.55 l 2.00781: lambda +0.0022868 +2.6111628i  ratio 2.2e-06 miss 2.5e-02
+[   396 s] test wave D 3.55 l 2.01562: lambda +0.0022703 +2.6363851i  ratio 1.2e-07 miss 2.8e-06
+[   412 s] test wave D 3.55 l 2.03125: lambda +0.0022321 +2.6868363i  ratio 4.3e-09 miss 9.8e-08
+[   427 s] test wave D 3.55 l 2.06250: lambda +0.0021350 +2.7877645i  ratio 3.0e-08 miss 6.7e-07
+[   442 s] test wave D 3.55 l 2.12500: lambda +0.0018610 +2.9897202i  ratio 2.7e-07 miss 5.1e-06
+[   457 s] test wave D 3.55 l 2.25000: lambda +0.0010168 +3.3939987i  ratio 5.6e-06 miss 3.8e-05
+[   476 s] test wave D 3.55 l 2.50000: lambda -0.0016997 +4.2038190i  ratio 3.1e-07 miss 2.6e-04
+[   496 s] test wave D 3.55 l 2.75000: lambda -0.0055457 +5.0150161i  ratio 1.2e-06 miss 3.9e-04
+[   515 s] test wave D 3.55 l 3.00000: lambda -0.0102979 +5.8273115i  ratio 9.8e-07 miss 3.6e-04
+[   535 s] test wave D 3.55 l 3.50000: lambda -0.0218863 +7.4544236i  ratio 2.1e-05 miss 1.0e-03
+[   554 s] test wave D 3.55 l 4.00000: lambda -0.0355238 +9.0840271i  ratio 3.9e-05 miss 1.1e-03
+[   573 s] test wave D 3.55 l 4.50000: lambda -0.0506212 +10.7154306i  ratio 2.2e-05 miss 9.1e-04
+[   592 s] test wave D 3.55 l 5.00000: lambda -0.0667876 +12.3481848i  ratio 7.4e-06 miss 6.0e-04
+[   611 s] test wave D 3.55 l 5.50000: lambda -0.0837514 +13.9819837i  ratio 3.1e-06 miss 4.1e-04
+[   630 s] test wave D 3.55 l 6.00000: lambda -0.1013163 +15.6166120i  ratio 1.5e-06 miss 2.9e-04
+[   649 s] test wave D 3.55 l 7.00000: lambda -0.1376870 +18.8877947i  ratio 6.1e-05 miss 8.0e-04
+[   669 s] test wave D 3.55 l 8.00000: lambda -0.1749849 +22.1609671i  ratio 1.6e-04 miss 9.3e-04
+[   686 s] test wave l 3 D 3.55000: lambda -0.0102979 +5.8273115i  ratio 1.3e-11 miss 2.1e-14
+Traceback (most recent call last):
+  File "D:\choptuik-whytwo\solver\newmath\why_two.py", line 905, in <module>
+    ck("l = 1, g = 0: the first program's rate", ok and abs(lam - want) < BAR_STORED,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\choptuik-whytwo\solver\newmath\why_two.py", line 818, in predict
+    write("why_two_coupling_removed.csv", "term,D2_cubic,D2_line,points", removed)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    
+    
+  File "D:\choptuik-whytwo\solver\newmath\why_two.py", line 205, in follow
+    try:
+    
+  File "D:\choptuik-whytwo\solver\newmath\why_two.py", line 818, in <lambda>
+    write("why_two_coupling_removed.csv", "term,D2_cubic,D2_line,points", removed)
+    
+  File "D:\choptuik-whytwo\solver\newmath\why_two.py", line 810, in at
+    # with one term removed altogether: the D where Re lambda is 0
+  File "D:\choptuik-whytwo\solver\newmath\why_two.py", line 51, in __init__
+    def __init__(s, path, n_cpl=None):
+                                   ^^^
+  File "C:\Users\nathan\Source\venv-i1274\Lib\site-packages\numpy\lib\_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\choptuik-whytwo\\solver\\newmath\\..\\..\\hp\\data\\lowD_states/lowDhm_D3.5250_M96.npz'

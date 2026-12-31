@@ -1,0 +1,6 @@
+  [FAIL] l = 1, g = 1: the shift of the center has rate 1: lambda 0.8817934 +0.3589753i, converged False, bar 1e-05
+  [FAIL] l = 1, g = 0: the first program's rate: lambda -1.126796 -0.288096i against 0.721559+0.000000j, converged False, bar 2e-04
+  [FAIL] l = 1, g = 0: the first program's rate: lambda -0.015203 +1.363643i against 0.413206+1.310089j, converged True, bar 2e-04
+  [FAIL] l = 2 at D 4 converges to a root: start (-0.017+0.537j), lambda -0.736821 +0.555777i, converged False, sigma ratio 1.0e+00
+  [ok] a start far from any rate does not count as converged: start 3+8j, ends at +1.4929 +7.3043i, converged False, sigma ratio 1.0e+00
+FAIL: l = 1, g = 1: the shift of the center has rate 1; l = 1, g = 0: the first program's rate; l = 1, g = 0: the first program's rate; l = 2 at D 4 converges to a root

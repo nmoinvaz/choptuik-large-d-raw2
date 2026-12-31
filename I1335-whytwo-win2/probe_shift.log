@@ -1,0 +1,26 @@
+D 3.85 M 96 J 12: 1.0010942 +0.0000000i ok True ratio 9.3e-12
+D 3.85 M 96 J 16: 1.0033021 -0.0046062i ok True ratio 1.7e-10
+D 3.85 M 96 J 24: 1.0023205 +0.0035578i ok True ratio 3.4e-09
+Traceback (most recent call last):
+  File "D:\choptuik-whytwo-out\probe_shift.py", line 10, in <module>
+    lam, ok, _, _, ratio = w.solve(bg, 1, 1.0 + 0j, J=J, gauge=1.0, tol=1e-9)
+                           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\choptuik-whytwo/solver/newmath\why_two.py", line 186, in solve
+    lam, ok, fixed = p.solve(guess, tol=tol, maxit=maxit)
+                     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\choptuik-whytwo/solver/newmath\why_two.py", line 154, in solve
+    M0, M = p.matching(z0, fixed), p.matching(z1, fixed)
+            ~~~~~~~~~~^^^^^^^^^^^
+  File "D:\choptuik-whytwo\solver\newmath\cone_match.py", line 402, in matching
+    Yc, pc = p.centre_leg(lam, fixed.setdefault("c", {}))
+             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\choptuik-whytwo\solver\newmath\cone_match.py", line 381, in centre_leg
+    Y, T = p.renormalise(p.centre_start(lam, fixed), fixed, "start")
+                         ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\choptuik-whytwo/solver/newmath\why_two.py", line 172, in centre_start
+    return Problem.centre_start(p.ends or p, lam, fixed)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\choptuik-whytwo\solver\newmath\cone_match.py", line 354, in centre_start
+    assert count == p.nE + p.nO, ("regular exponents at the centre", count, p.nE + p.nO)
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('regular exponents at the centre', 50, 51)

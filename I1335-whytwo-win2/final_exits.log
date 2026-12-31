@@ -1,0 +1,10 @@
+check none exit 0
+check cone exit 1
+check coupling exit 1
+check start exit 1
+check split exit 1
+predict lift exit 1
+plot check exit 0
+plot move exit 1
+cone_match check exit 0
+ALLDONE
