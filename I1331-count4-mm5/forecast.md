@@ -48,3 +48,13 @@ table's check does not count. Instead two rectangles, re 0.02 to 0.25 and 0.25 t
 Time: 4 h each, side by side, done 14:30 UTC.
 Zeros expected: box 1 holds mu and three complex pairs' upper zeros (near 0.086+0.441i, 0.097+0.360i, 0.099+0.326i),
 box 2 holds 0.4506+0.1013i only. Each of the three breaks the constraint. Poles: box 1 has 3, box 2 has 3.
+
+## 2026-12-31 10:48 UTC: the M 96 run at 0.451 goes on
+Three steps from a random vector stopped at 0.448770+0.099652i, last step 2.8e-4, not converged (M 64: 0.450632+0.101266i).
+Three more from there: 35 min, done 11:30. Forecast: it lands within 1e-6 of the M 64 rate and the constraint stays near 1.
+
+## 2026-12-31 11:22 UTC: score of the last entry, and the M 96 runs below rate 0.45
+The 0.451 run landed at 0.448774+0.099657i, 0.0025 from M 64, not within 1e-6: forecast wrong on the place, right on
+the constraint (1.0). Zeros that break the constraint move with M.
+M 96 for the three below 0.45: 35 to 70 min each, two side by side, all done 13:40. Forecast: each within 0.005 of its
+M 64 rate with constraint above 0.5.
