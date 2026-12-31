@@ -84,3 +84,10 @@ box1 (0.02..0.25) has winding 1, forecast 0: FAIL of the forecast. boxcheck.py f
 (b1/boxcheck1.log, exit 1), so one zero is missing. From the box's sum it lies at 0.030705+0.208863i, to about 1e-3.
 v9: Beyn on circles of radius 0.006 (f4a) and 0.02 (f4b) there, M 64, 6 points, 2 columns, then 2 Newton steps.
 Forecast: both give one zero near that place by 15:21, and it breaks the constraint like 0.104 and 0.087.
+Added 14:47: the 10:18 forecast (F4) had four zeros, so winding 1, and was right in number. The 11:45 entry dropped
+the third complex zero because the circle at 0.097+0.360 held none, and was wrong. F4's place for it was rough.
+
+## 2026-12-31 15:01 UTC: score of v9, and the fourth zero on M 96
+Both circles give 0.030494+0.208989i (lambda 0.025527+0.174948i), 4e-7 apart, 2e-4 from the box's estimate: forecast right.
+v10: Newton on M 96 from a random vector at that rate, up to three rounds of 3 steps, about 25 min each, stopped at 16:30.
+Forecast: it settles within 0.03 of the M 64 rate and breaks the constraint. As for 0.087, it may not settle.

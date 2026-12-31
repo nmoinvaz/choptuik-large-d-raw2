@@ -1,0 +1,45 @@
+box 0.05..2.5 + (-0.02..0.52)i: winding 5, 4 zeros, 0 poles, sum off by 1.1e-01, ratio within 0.0e0: FAIL
+  zero +0.973441711 +0.000000000i violates
+  zero +1.345538345 +0.000000000i violates
+  zero +1.652919613 +0.000000000i physical
+  zero +0.537064400 +0.043833867i violates
+box 0.05..2.5 + (-0.02..0.52)i: winding 5, 4 zeros, 0 poles, sum off by 1.1e-01, ratio within 3.3e-5: FAIL
+  zero +0.977309286 +0.000000000i violates
+  zero +1.341471218 +0.000000000i violates
+  zero +1.652919602 +0.000000000i physical
+  zero +0.537064053 +0.043833509i violates
+box 0.05..1.1 + (-0.05..0.55)i: winding 2, 2 zeros, 1 poles, sum off by 1.7e-01, ratio within 0.0e0: FAIL
+  zero +0.733179690 +0.000000000i physical
+  zero +0.071305849 +0.475540048i violates
+box 0.085..0.125 + (0.48..0.52)i: winding -1, 0 zeros, 1 poles, sum off by 5.0e-05, ratio within 0.0e0: closes
+box 0.2..0.7 + (-0.05..0.55)i: winding 0, 0 zeros, 0 poles, sum off by 7.0e-04, ratio within 0.0e0: closes
+box 1.1..2.5 + (-0.05..0.55)i: winding 0, 0 zeros, 0 poles, sum off by 1.2e-04, ratio within 0.0e0: closes
+box 0.05..1.1 + (-0.05..0.55)i: winding 2, 2 zeros, 1 poles, sum off by 1.7e-01, ratio within 0.0e0: FAIL
+  zero +0.733179660 +0.000000000i physical
+  zero +0.070396580 +0.469477872i violates
+box 1.1..2.5 + (-0.05..0.55)i: winding 0, 0 zeros, 0 poles, sum off by 1.2e-04, ratio within 0.0e0: closes
+box 0.04..2.5 + (-0.05..0.55)i: winding 4, 5 zeros, 2 poles, sum off by 2.0e-01, ratio within 0.0e0: FAIL
+  zero +0.655282791 +0.000000000i physical
+  zero +1.035853576 +0.000000000i physical
+  zero +1.684535460 +0.000000000i physical
+  zero +0.115098905 +0.164494882i violates
+  zero +0.303863366 +0.500000001i violates
+box 0.32..2.5 + (-0.05..0.55)i: winding 1, 4 zeros, 4 poles, sum off by 3.6e-01, ratio within 4.5e-13: FAIL
+  zero +0.575138493 +0.000000000i unresolved
+  zero +0.602024334 +0.000000000i violates
+  zero +0.632262429 +0.000000000i unresolved
+  zero +0.863707867 +0.000000000i physical
+box 0.04..2.5 + (-0.05..0.55)i: winding -4, 5 zeros, 10 poles, sum off by 1.4e-01, ratio within 9.1e-13: FAIL
+  zero +0.363411210 +0.000000000i physical
+  zero +0.575104960 +0.000000000i physical
+  zero +0.602667210 +0.000000000i violates
+  zero +0.632262652 +0.000000000i violates
+  zero +0.863707862 +0.000000000i physical
+box 0.1535..0.1595 + (-0.003..0.003)i: winding -2, 0 zeros, 2 poles, sum off by 1.0e-06, ratio within 0.0e0: closes
+box 0.2031..0.2091 + (0.497..0.503)i: winding -1, 0 zeros, 1 poles, sum off by 0.0e+00, ratio within 0.0e0: closes
+box 0.292..0.298 + (-0.003..0.003)i: winding -2, 0 zeros, 2 poles, sum off by 1.0e-06, ratio within 0.0e0: closes
+box 0.02..0.25 + (-0.02..0.52)i: winding 1, 3 zeros, 3 poles, sum off by 2.1e-01, ratio within 0.0e0: FAIL
+  zero +0.104030848 +0.333161605i violates
+  zero +0.086808837 +0.441282231i violates
+  zero +0.209644965 +0.000000000i given by a log
+box 0.25..0.49 + (-0.02..0.52)i: winding -2, 0 zeros, 3 poles, sum off by 4.6e-01, ratio within 0.0e0: FAIL
