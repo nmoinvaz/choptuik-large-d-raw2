@@ -1,0 +1,26 @@
+./rtl10 newton two96/6.5.a.rts two96/6.5.rts --kc=192 --ks=320 --weak=224 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=16 --noise=1e-19,1e-22,1e-24 --curve=1e-14
+  start Delta 9.24331710458155724168090717
+  jacobian 0: 191 weak of sigma 3.6e-19 up, next 1.2e-2, exact factors; Delta 9.24331710458155724168090717; 403 s, the factors at 249 s
+    the lowest: 3.623e-19 7.068e-18 9.912e-18 1.318e-17 1.835e-17 3.082e-17 9.194e-17 4.772e-16 2.448e-15 3.396e-15 4.077e-15 5.094e-15 6.704e-15 9.068e-15 1.568e-14 9.121e-14
+    noise 1e-19: strong 7e-15 3e-24 6e-30; C 3.3e-12; weak step 7.9e-8, Delta 9.24331710458155869142974794 -3.0e-11 +- 1.1e-6; 404 s
+    noise 1e-22: strong 6e-17 4e-22 3e-27 6e-30; C 2.5e-12; weak step 1.2e-7, Delta 9.24331710455150339879612832 -1.9e-13 +- 6.2e-9; 406 s
+    noise 1e-24: strong 2e-16 2e-21 3e-26 8e-30; C 6.6e-12; weak step 2.1e-7, Delta 9.24331710455131730278850267 +2.6e-12 +- 3.3e-10; 408 s
+SOLVED (Delta's error by the rows 3.3e-10; the equations alone -3.5e-14 +- 1.6e-9, the constraint alone +3.0e-11 +- 1.2e-6) D 6.5 Delta 9.24331710455394702314522662 M 96; constraint 4.1e-11, top quarter of harmonics 4.3e-9, series ends: centre 4.1e-65, light cone 2.3e-109; constraint at x 0.042
+      410.06 real       796.73 user         1.34 sys
+          2183921664  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              153851  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              125241  involuntary context switches
+       8347607384124  instructions retired
+       2579754761761  cycles elapsed
+          2181499040  peak memory footprint

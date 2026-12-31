@@ -1,0 +1,4 @@
+./two.sh: line 17:  1173 Terminated: 15          nice -n 10 /usr/bin/time -l ./rtl10 newton "$2" "$3" $base $4 >> "$d/$D.$1.log" 2>&1
+two D 6.9 M 96 run a: exit 143 04:53
+two D 6.5 M 96 run a: exit 0 05:05
+two D 6.5 M 96 run b: exit 0 05:12

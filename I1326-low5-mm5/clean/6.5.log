@@ -1,0 +1,3 @@
+./rtl10 predict clean/start_6.5.rts walk/M96/7.5.rts walk/M96/7.rts walk/M96/6.7947.rts walk/M96/6.6.rts walk/M96/6.4205.rts walk/M96/6.25.rts  --to=6.5 --by=1/D
+./rtl10 newton clean/start_6.5.rts clean/6.5.rts --kc=192 --ks=320 --weak=224 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=10 --noise=1e-19,1e-22,1e-24 --curve=1e-14 --fast=1
+  start Delta 9.24331716622919982805812861

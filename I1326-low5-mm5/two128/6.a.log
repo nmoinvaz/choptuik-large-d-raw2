@@ -1,0 +1,9 @@
+./rtl10 predict two128/start_6.rts walk/M128/from96/6.125.rts walk/M128/from96/6.25.rts walk/M128/from96/6.35.rts walk/M128/from96/6.4205.rts walk/M128/from96/6.6.rts walk/M128/from96/6.7947.rts --to=6 --by=1/D
+./rtl10 newton two128/start_6.rts two128/6.a.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=16 --noise=1e-12,1e-15,1e-17,1e-19 --curve=1e-7
+  start Delta 10.46599325851235973105589781
+  jacobian 0: 254 weak of sigma 1.0e-15 up, next 1.7e-3, exact factors; Delta 10.46599325851235973105589781; 750 s, the factors at 496 s
+    the lowest: 1.034e-15 3.813e-13 1.324e-12 3.698e-12 1.264e-11 3.736e-11 1.365e-10 6.058e-10 1.376e-9 2.597e-9 4.296e-9 8.156e-9 1.575e-8 2.907e-8 5.194e-8 1.285e-7
+    noise 1e-12: strong 2e-5 1e-7 1e-7; C 1.4e-6; weak step 8.5e-5, Delta 10.46599204392074787243585386 -2.9e-7 +- 4.7e-7; 752 s
+    noise 1e-12: strong 1e-10 1e-10; C 5.2e-10; weak step 4.3e-6, Delta 10.46599175153346904714395602 +3.6e-7 +- 4.7e-7; 754 s
+    noise 1e-15: strong 1e-10 1e-10; C 5.2e-10; weak step 3.9e-6, Delta 10.46599210897488615967879383 +3.4e-9 +- 1.5e-9; 755 s
+    noise 1e-17: strong 1e-10 1e-10; C 5.3e-10; weak step 2.5e-5, Delta 10.46599211232968729695204326 +3.3e-9 +- 3.9e-10; 757 s

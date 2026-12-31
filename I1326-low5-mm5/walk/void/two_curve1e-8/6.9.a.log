@@ -1,0 +1,27 @@
+./rtl10 predict two96/start_6.9.rts walk/M96/7.5.rts walk/M96/7.rts walk/M96/6.7947.rts walk/M96/6.6.rts walk/M96/6.4205.rts walk/M96/6.25.rts --to=6.9 --by=1/D
+./rtl10 newton two96/start_6.9.rts two96/6.9.a.rts --kc=192 --ks=320 --weak=224 --tau_c=1e-9 --pass=3e-5 --tol=3e-5 --full=1 --iter=16 --noise=1e-12,1e-15,1e-17,1e-19 --curve=1e-8
+  start Delta 8.45377611157286851408883956
+  jacobian 0: 191 weak of sigma 1.6e-15 up, next 1.3e-2, exact factors; Delta 8.45377611157286851408883956; 362 s, the factors at 238 s
+    the lowest: 1.590e-15 1.222e-13 2.840e-13 5.856e-13 1.272e-12 3.466e-12 1.228e-11 7.035e-11 3.247e-10 5.074e-10 7.628e-10 1.103e-9 1.667e-9 2.558e-9 4.126e-9 1.051e-8
+    noise 1e-12: strong 8e-7 2e-12 3e-15 7e-18 2e-20 4e-23 1e-25 2e-28; C 4.3e-8; weak step 5.9e-7, Delta 8.45377602721881160313980477 -1.0e-9 +- 1.1e-6; 365 s
+    noise 1e-15: strong 4e-11 5e-13 7e-15 9e-17 1e-18 2e-20 2e-22 3e-24 4e-26 5e-28; C 4.1e-11; weak step 1.7e-5, Delta 8.45377602618270545633641358 +2.0e-8 +- 3.0e-8; 368 s
+    noise 1e-17: strong 4e-8 2e-8 8e-9; C 1.4e-8; weak step 2.5e-1, Delta 8.45377603913110771722478835 -5.1e-5 +- 1.4e-9; 369 s
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 1 (NaN)
+      371.25 real       725.32 user         0.93 sys
+          2185707520  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              133816  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               75469  involuntary context switches
+       9649088003566  instructions retired
+       2741168814807  cycles elapsed
+          2181269664  peak memory footprint

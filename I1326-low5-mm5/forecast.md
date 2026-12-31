@@ -161,3 +161,30 @@ failed, it diverged). Fits of the other nine echoes put D 6.9 at 8.453775978 and
 below the accepted values.
 Forecast: solved again at 96 points, D 6.9 lands within 2e-7 of 8.453775978 by 04:20 (chance two in three), and D 6.5
 within 2e-7 of 9.2433171 by 04:40 (one in two).
+
+## D 6.9 and 6.5 from clean starts (written 2026-12-31 04:00 UTC)
+The re-solve of the accepted 6.9 state diverged (scored: forecast failed). Its accepted record has a top quarter of
+harmonics of 3.2e-7, a hundred times its neighbours'. Both points are now predicted from the six states converted from
+the log grid. Forecast: D 6.9 solves within 2e-7 of 8.453775978 with a top quarter under 3e-9 by 04:20 (two in three).
+
+## D 6 on 128 points and D 6.9, 6.5 on 96, two runs with J in double-double (written 2026-12-31 04:07 UTC)
+Scored: the clean 6.9 solve with f64 factors did not solve (forecast failed), and D 6 did not solve by 04:45 either
+(forecast failed). Both blew up at noise 1e-22 on f64 factors, whose directions go below sigma 1e-17.
+Forecast: run a of D 6 passes noise 1e-19 by 05:30 and D 6 is solved by 07:00 (chance one in two), its echo within 5e-6
+of 10.465993. D 6.9 is solved within 2e-7 of 8.453775978 by 05:30 (two in three).
+
+## The same three with a new J sooner (written 2026-12-31 04:13 UTC)
+Run a of D 6.9 with --curve=1e-8 broke at noise 1e-17: it reused the J of the start and took a step of 0.25 (scored:
+the 05:30 forecast for D 6.9 stands). All three restart with --curve=1e-6. Forecast: D 6.9 run a passes (two in three);
+D 6 solved by 07:00, one in two, unchanged.
+
+## D 6.9 and 6.5 with --curve=1e-7 (written 2026-12-31 04:53 UTC)
+With --curve=1e-6 the goal at noise 1e-17 is 1e-8 and D 6.9 took a new J of 6 minutes per halving of the step: stopped
+there, at 8.453776028 with the echo not yet determined. D 6.5 now runs first. Forecast: D 6.9 solved by 06:30 within 2e-7 of 8.453775978
+(two in three); D 6.5 solved by 05:45 within 2e-7 of 9.2433171 (one in two).
+
+## D 6 again with --curve=1e-7 (written 2026-12-31 05:03 UTC)
+Run a with --curve=1e-6 asked for steps of 1e-8 at noise 1e-17 and floored at 1e-8 to 6e-8 over two new J's: stopped at
+10.465992044 (echo not determined at that noise). D 6.5 with 1e-7 went through run a on one J, to 9.243317229457 +- 2.5e-10,
+against 9.243318020 accepted and 9.2433171 from the fits.
+Forecast: D 6 run a done by 05:30, D 6 solved by 06:10 (two in three), within 5e-6 of 10.465993.
