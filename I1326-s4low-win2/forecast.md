@@ -141,3 +141,8 @@ Scored 13:47: rt_indep.py of D 3.4 exit 0; segments within 2.0e-10, constraints 
 
 ## 2026-12-31 13:47 UTC: D 3.2 predicted on 160 with a first stage of 1e-10, 2 threads
 Forecast: SOLVED in 45 to 80 min, Delta 19.92 +- 0.02, constraint 8e-6 to 2e-5 (a raise to 192 follows).
+
+Scored 14:08: D 3.3 other nodes on 192 SOLVED in 3208 s on 2 threads (45-70 min: yes), agrees to 8.6e-13 (yes), constraint 5.7e-8 (yes).
+
+## 2026-12-31 14:08 UTC: D 3.25 on other nodes, 192, from its 160 state, 2 threads
+Forecast: 45 to 70 min, within 1e-9 of the 192 solve's value, constraint 2e-7 to 5e-7.
