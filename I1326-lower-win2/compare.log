@@ -1,0 +1,51 @@
+top formula one level below the own field, indexes 10 to 73: largest miss 0.0058
+index  2: largest miss, lower formula 0.0011, top formula 0.0664
+index  3: largest miss, lower formula 0.0027, top formula 0.0636
+index  4: largest miss, lower formula 0.0060, top formula 0.0616
+index  5: largest miss, lower formula 0.0096, top formula 0.0579
+index  6: largest miss, lower formula 0.0138, top formula 0.0658
+index  7: largest miss, lower formula 0.0187, top formula 0.1380
+index  8: largest miss, lower formula 0.0236, top formula 0.0986
+index  9: largest miss, lower formula 0.0292, top formula 0.2444
+index 10: largest miss, lower formula 0.0392, top formula 0.3158
+index 11: largest miss, lower formula 0.0477, top formula 0.2358
+index 12: largest miss, lower formula 0.0497, top formula 0.3276
+index 13: largest miss, lower formula 0.0544, top formula 0.5110
+index 14: largest miss, lower formula 0.0933, top formula 0.4669
+index 15: largest miss, lower formula 0.0736, top formula 0.3202
+index 16: largest miss, lower formula 0.0748, top formula 0.5475
+index 17: largest miss, lower formula 0.1089, top formula 0.7037
+index 18: largest miss, lower formula 0.1117, top formula 0.6138
+index 19: largest miss, lower formula 0.0990, top formula 0.4747
+index 20: largest miss, lower formula 0.0979, top formula 0.6616
+pair at index  7: lower 1 and 2, growth 5.4565 +- 0.0071 i, formula values 0.0101 apart
+pair at index 10: lower 4 and 1, growth 6.6118 +- 0.0334 i, formula values 0.0257 apart
+pair at index 12: lower 4 and 2, growth 7.8392 +- 0.0182 i, formula values 0.0614 apart
+pair at index 13: lower 6 and 1, growth 7.6296 +- 0.0460 i, formula values 0.0198 apart
+pair at index 14: lower 5 and 2, growth 8.6860 +- 0.0274 i, formula values 0.0108 apart
+pair at index 14: lower 4 and 3, growth 8.9421 +- 0.0082 i, formula values 0.0342 apart
+pair at index 16: lower 5 and 3, growth 9.8550 +- 0.0223 i, formula values 0.0350 apart
+pair at index 17: lower 9 and 1, growth 8.7718 +- 0.0700 i, formula values 0.1194 apart
+pair at index 17: lower 7 and 2, growth 9.7980 +- 0.0503 i, formula values 0.0592 apart
+pair at index 18: lower 6 and 3, growth 10.7296 +- 0.0108 i, formula values 0.0021 apart
+pair at index 18: lower 5 and 4, growth 10.9366 +- 0.0108 i, formula values 0.0208 apart
+pair at index 19: lower 7 and 3, growth 11.0808 +- 0.0274 i, formula values 0.1350 apart
+pair at index 20: lower 1 and 11, growth 9.6380 +- 0.0459 i, formula values 0.0118 apart
+pair at index 20: lower 9 and 2, growth 10.8293 +- 0.0638 i, formula values 0.0775 apart
+pair at index 20: lower 6 and 4, growth 11.8642 +- 0.0171 i, formula values 0.0206 apart
+15 pairs, formula gaps 0.0021 to 0.1350; 18 neighbouring real modes have a smaller gap than 0.1350, the smallest 0.0275
+x = 0.90, index 29: (1 - x^2)/2 - k/r^2 = +0.001031
+x = 0.90, index 43: (1 - x^2)/2 - k/r^2 = +0.001193
+x = 0.90, index 73: (1 - x^2)/2 - k/r^2 = +0.001268
+x = 0.85, index 10: r^2 = 19.96, N(x) - r_m^2/2 = -0.0309, over r^2 -0.00155
+x = 0.85, index 15: r^2 = 29.88, N(x) - r_m^2/2 = -0.0557, over r^2 -0.00186
+x = 0.85, index 29: r^2 = 57.77, N(x) - r_m^2/2 = -0.1260, over r^2 -0.00218
+x = 0.85, index 43: r^2 = 85.72, N(x) - r_m^2/2 = -0.1995, over r^2 -0.00233
+the miss of the lower formula at x = 0.85 grows with r at every step: it is not one function of r_m/r_j
+bar, index  8: 0.0236 -> 0.0986, factor 0.24
+bar, index  9: 0.0292 -> 0.2444, factor 0.12
+bar, index 10: 0.0392 -> 0.3158, factor 0.12
+bar, index 15: 0.0736 -> 0.3202, factor 0.23
+bar, index 20: 0.0979 -> 0.6616, factor 0.15
+PASS
+compare exit 0

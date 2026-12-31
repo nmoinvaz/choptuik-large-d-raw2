@@ -38,3 +38,13 @@ to 0.0015 and does not go to zero like 1/r^2 (that would give 0.0007 or less).  
 
 ## 2026-12-31 11:00 top modes at 29 and 43 with the series 1.25 times longer
 Forecast: no value moves by more than 1e-8; under 30 min.
+
+## 2026-12-31 11:16 the center continued round y = -1 (indexes 10, 20, 39)
+Question: at y = -1.5, reached on a half circle of radius 0.5, is C still 1 + y + g(y)/r^2?  Guess, low confidence: no,
+the difference is of order 1 (that would explain why the line's level function fails in the bulk).  Under 5 min.
+
+Scored 11:17: no, C is not 1 + y there: guess held.  C is real, small and positive (0.042, 0.014, 0.003).
+
+## 2026-12-31 11:17 complex turning points C(y) = 4 mu y, and the level N = r^2 (1 - 2 mu)/2 - (r^2/4 pi) |int between them of c sqrt(c^2 - 4 mu y)/y^2|
+Guess, low confidence: the pair exists near y = -1/(2x-1)^2 from above and below, and N at the computed modes (x about 0.9,
+index 39 or 43) is r^2/2 - (j - m) within 0.5.  Under 30 min.

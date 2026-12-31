@@ -15,3 +15,5 @@ Code: branch wip/i1326-lower, `solver/newmath/no_echo_lower_next.py` and `solver
 | planted.log, plantedmutatesign.log | planted, without and with --mutate=sign |
 | forecast.md | forecasts, written before the runs, and their scores |
 | modes_cut.log | modes 29:520:1,4,8,10 43:780:1,4,8,12 --cut=1.25 --procs=2 |
+| center.log, exponent.log, beyond.log, turning.log, compare.log, finite.log | the command of no_echo_lower_next.py of the same name |
+| echo.log | echo_lower.py |
