@@ -60,3 +60,14 @@ Scored 09:43: D 3.6 on 160 SOLVED in 1228 s (20-30 min: yes), 17.1546029189566, 
 ## 2026-12-31 09:43 UTC: D 3.6 other nodes and D 3.5 on 160, 2 threads each
 Forecast: D 3.6 nodes in 25 to 35 min, within 1e-9, constraint about 1.5e-8. D 3.5 on 160 in 25 to 35 min, within 1e-8 of the
 128 value, constraint 5e-8 to 5e-7.
+
+Scored 10:02: D 3.4 on 128 stopped after 26 min, not solved: the f64 stage shrank its step by about 0.9 a Jacobian (1.5e-3, needs 1e-4), the constraint 3e-6 there. The forecast (22 to 40 min to SOLVED) failed.
+
+## 2026-12-31 10:02 UTC: D 3.4 predicted directly on 160, order 8 in 1/D, 2 threads
+Forecast: SOLVED in 35 to 55 min, Delta 18.455278 +- 2e-4, constraint below 5e-7.
+
+Scored 10:14: D 3.4 predicted on 160 diverged to NaN on the second Jacobian (forecast failed). D 3.5 on 160 SOLVED in 1824 s (25-35 min: yes), 17.7829836249367, 3.1e-9 from 128 (within 1e-8: yes), constraint 1.2e-7 (5e-8 to 5e-7: yes).
+The constraint on 160 is 1.9e-9, 1.3e-8, 1.2e-7 at D 3.7, 3.6, 3.5: about 9 times per 0.1, so 1e-6 near D 3.4.
+
+## 2026-12-31 10:14 UTC: D 3.45 predicted on 160, order 8 in 1/D, a step of 0.05, 4 threads
+Forecast: SOLVED in 15 to 30 min, Delta 18.11 +- 0.02, constraint 2e-7 to 6e-7.
