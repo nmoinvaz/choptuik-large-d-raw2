@@ -1,0 +1,9 @@
+~/Source/out-rt3low/rtwalk/s3/M96/4.rts: D 4.0 M 96 nodes [0.07, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9] mu 2.0936775546498618490e-01 dps 45 mutate ''
+Delta = 2K from the paper's K: 1.132497234544172582514180452e+01  solver's 4 pi mu + 2 pi <d3>: 1.132497234544172582514180452e+01  diff 0.00e+00
+Delta = 2K from the cone data omega_3^-(t, 1): 1.132497234544172580824476175e+01  minus the centre's: -1.69e-17
+planted Frobenius order 1, max |mine - closed form|: {'w': '1.31e-54', 'S3': '5.86e-51', 'S4': '7.90e-52', 'S2': '1.95e-51'}
+centre series at xi = 0.07 vs state, per field ['w', 's2', 'd2', 's3', 'd3', 's4', 'd4'] ['2.46e-10', '1.11e-10', '1.61e-11', '2.24e-10', '6.01e-11', '3.52e-12', '6.50e-12']
+max |d3(t,0) - d2(t,0)| = 1.49e-10
+last series terms: centre at 0.07 order 260 2.40e-76 ; cone at 0.9 order 260 2.62e-112
+cone series at xi = 0.9 vs state ['1.76e-08', '1.97e-08', '1.81e-08', '9.12e-09', '8.41e-09', '3.31e-10', '9.52e-10']
+cone series at xi = 0.8 vs state ['7.99e-06', '9.66e-06', '7.97e-06', '4.17e-06', '3.45e-06', '1.00e-07', '5.32e-07']

@@ -1,0 +1,6 @@
+~/Source/out-low4/s4walk/nodes128/4.rts: D 4.0 M 128 nodes [0.05, 0.14, 0.24, 0.34, 0.44, 0.54, 0.64, 0.74, 0.84, 0.92] mu 2.0964176178106205670e-01 dps 45 mutate ''
+Delta = 2K from the paper's K: 1.501151905187548605525486830e+01  solver's 4 pi mu + 2 pi <d3>: 1.501151905187548605525486830e+01  diff 0.00e+00
+Delta = 2K from the cone data omega_3^-(t, 1): 1.501151905187548605509228742e+01  minus the centre's: -1.63e-19
+planted Frobenius order 1, max |mine - closed form|: {'w': '9.79e-55', 'S3': '9.30e-51', 'S4': '1.83e-51', 'S2': '3.10e-51'}
+centre series at xi = 0.05 vs state, per field ['w', 's2', 'd2', 's3', 'd3', 's4', 'd4'] ['6.00e-10', '2.08e-10', '3.00e-11', '3.69e-10', '4.86e-11', '1.85e-12', '1.03e-11']
+max |d3(t,0) - d2(t,0)| = 9.33e-11
