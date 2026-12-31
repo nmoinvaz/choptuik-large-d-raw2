@@ -1,0 +1,1 @@
+Forecast, 03:51 UTC: 0.05 to 1.1 holds the gauge zero 0.170014, the growing one 0.769363 and the violating one 0.127023 + 0.489141i, so winding 3 less poles; 1.1 to 2.5 holds none. About 6 h and 3 h on one thread each, from the same boxes at D 3.5.
