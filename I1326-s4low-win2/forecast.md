@@ -131,3 +131,8 @@ Scored 13:14: D 3.3 on 192 SOLVED in 2286 s on 3 threads (40-60 min: yes, 38 min
 
 ## 2026-12-31 13:14 UTC: D 3.3 on other nodes, 192, 2 threads
 Forecast: 45 to 70 min, within 1e-8 of 19.1688910599368, constraint 3e-8 to 1e-7.
+
+Scored 13:25: D 3.25 on 160 with a first stage of 1e-10 SOLVED in 1820 s on 3 threads (40-70 min: no, 30 min), 19.5370563131189 (19.54 +- 0.01: yes), constraint 3.1e-6 (3e-6 to 1e-5: yes). The gentler first stage was enough, so the start was the cause.
+
+## 2026-12-31 13:25 UTC: D 3.25 on 192, 2 threads
+Forecast: 45 to 70 min, within 1e-7 of 19.537056313, constraint 1e-7 to 3e-7.
