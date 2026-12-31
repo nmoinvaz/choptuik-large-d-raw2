@@ -173,3 +173,5 @@ Scored 15:48: D 3.2 on 160 with a 1e-10 first stage ran out of 30 Jacobians in t
 ## 2026-12-31 15:48 UTC: D 3.2 on 192 (3 threads) and on other nodes of 192 (2 threads), both from the unfinished 160 state; rt_indep.py of D 3.25 (1 thread)
 Forecast: each solve in 50 to 90 min, both at 19.906983 +- 2e-6 and within 1e-8 of each other, constraint 3e-7 to 8e-7.
 The independent check in 80 to 130 min, exit 0, segments and constraints within 5e-9.
+
+Scored 16:24: D 3.2 on 192 SOLVED in 2124 s on 3 threads (50-90 min: no, 35 min), 19.9069829771016 (19.906983 +- 2e-6: yes), constraint 2.9e-7 (3e-7 to 8e-7: no, just under).

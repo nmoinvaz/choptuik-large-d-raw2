@@ -3,3 +3,14 @@ C:/Users/nathan/Source/out-s4low/walk/M192/3.25.rts: D 3.25 M 192 nodes [0.04, 0
 Delta = 2K from the paper's K: 1.953705630591452151561113262e+01  solver's 4 pi mu + 2 pi <d3>: 1.953705630591452151561113262e+01  diff 0.00e+00
 Delta = 2K from the cone data omega_3^-(t, 1): 1.953705630591452131398108384e+01  minus the centre's: -2.02e-16
 planted Frobenius order 1, max |mine - closed form|: {'w': '1.47e-54', 'S3': '2.60e-50', 'S4': '6.83e-51', 'S2': '8.66e-51'}
+centre series at xi = 0.04 vs state, per field ['w', 's2', 'd2', 's3', 'd3', 's4', 'd4'] ['1.27e-08', '3.24e-09', '2.72e-09', '1.52e-08', '1.32e-08', '1.09e-09', '8.73e-10']
+max |d3(t,0) - d2(t,0)| = 1.73e-07
+last series terms: centre at 0.04 order 300 2.16e-77 ; cone at 0.92 order 300 6.11e-79
+cone series at xi = 0.92 vs state ['7.04e-07', '8.48e-07', '7.99e-07', '6.27e-08', '5.96e-08', '5.33e-09', '2.11e-08']
+cone series at xi = 0.81 vs state ['5.44e+34', '2.58e+34', '2.78e+34', '8.69e+33', '9.38e+33', '3.52e+33', '3.98e+33']
+planted truth (centre series, KP orders) vs my Taylor segments 0.1..0.5, max error: ['3.29e-25', '1.61e-07', '3.27e+66', '6.34e+798']
+segment 0.04 -> 0.165 in 10: last term 9.81e-105 ['7.52e-09', '1.07e-09', '7.97e-10', '1.27e-09', '7.47e-10', '5.42e-10', '5.29e-10'] E 5.95e-10
+segment 0.165 -> 0.28 in 10: last term 4.45e-142 ['1.08e-09', '1.71e-10', '2.64e-10', '2.71e-10', '3.85e-10', '1.18e-10', '1.18e-10'] E 1.38e-10
+segment 0.28 -> 0.385 in 11: last term 2.29e-148 ['2.29e-10', '5.05e-11', '5.78e-11', '7.18e-11', '6.82e-11', '1.97e-11', '2.08e-11'] E 4.58e-11
+segment 0.385 -> 0.49 in 13: last term 2.44e-150 ['1.13e-10', '1.69e-11', '2.41e-11', '1.73e-11', '2.58e-11', '6.38e-12', '6.44e-12'] E 2.71e-11
+segment 0.49 -> 0.595 in 17: last term 2.03e-157 ['5.80e-11', '1.28e-11', '1.24e-11', '1.65e-11', '1.44e-11', '1.98e-12', '2.11e-12'] E 1.93e-11
