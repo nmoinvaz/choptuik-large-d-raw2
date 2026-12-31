@@ -48,3 +48,12 @@ Scored 11:17: no, C is not 1 + y there: guess held.  C is real, small and positi
 ## 2026-12-31 11:17 complex turning points C(y) = 4 mu y, and the level N = r^2 (1 - 2 mu)/2 - (r^2/4 pi) |int between them of c sqrt(c^2 - 4 mu y)/y^2|
 Guess, low confidence: the pair exists near y = -1/(2x-1)^2 from above and below, and N at the computed modes (x about 0.9,
 index 39 or 43) is r^2/2 - (j - m) within 0.5.  Under 30 min.
+
+Scores 11:22:
+pairs: 13 found; 11 forecast, 8 of them pairs; 11, 15 and 19 (4,5) wrong, five not forecast.  Run time held.
+modes (first run): E at k = 1 as forecast to the printed digit; time held (35 min).
+straight, planted: held.
+index 73: 0.00127 at x = 0.9, inside 0.0010 to 0.0014; held.
+series 1.25 times longer: no move; held.
+turning points: the pair exists, and N = r^2/2 - (j - m) within 0.5 at index 43, k = 8 (0.003); but that comes from the
+pole term, and deeper down the integral does not supply what is needed.
