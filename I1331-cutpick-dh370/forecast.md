@@ -189,3 +189,10 @@ Single runs at p = 0, +1e-9 and -1e-9 of s2_a, s2_b, s2_c (`--aim=1 --aimfrom=3 
 - A run ends by u* or the step cap before the peaks leave band: 20 % per run.
 - At least one run holds 8 half echoes: 25 %.
 - Three growing modes of solution 2 (factors 7.2, 19.6 and 59 per half echo) mean that one strength cannot tune the families, so the first peak to leave will not show 13.3 per half echo: the first leaving peak at +1e-9 and -1e-9 comes at the same half echo +-1 in each family: 50 %.
+
+### 03:40 UTC: scores of step 4 (r43), forecast of the wide scan (r44)
+Scores: the template period came out at 2.9026 (echoes 2.9026 in all nine runs: right, 85 %). p = 0 holds 1 half echo in all three families, not 5 (wrong, 45 % for 5). The +-1e-9 runs end on the same side as p = 0 (all fade), peaks 1 to 3 equal to four digits: opposite sides in 2 or more families: wrong (55 %). No run ended by u* or the step cap (right). None holds 8 (right).
+Forecast, s2_b aimed edge at p = -1e-3, -1e-5, -1e-7, +1e-7, +1e-5, +1e-3 (r44, three at a time, same options as r43):
+- Peaks 1 to 3 differ from p = 0 by more than 1 % at +-1e-3: 80 %; at +-1e-5: 35 %; at +-1e-7: 5 %.
+- At least one of the six ends in collapse: 55 %.
+- At least one holds 3 half echoes within 2 % of .0771: 25 %.
