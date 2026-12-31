@@ -202,3 +202,5 @@ Scored 18:25: D 3.15 on 160 with --pass=1e-3 SOLVED in 3380 s (30-60 min: yes), 
 
 ## 2026-12-31 18:25 UTC: D 3.15 on 224 (3 threads) and on other nodes of 224 (3 threads), from the 160 state, --pass=1e-3
 Forecast: each in 60 to 150 min, both at 20.268844 +- 1e-5 and within 1e-8 of each other, constraint 1e-7 to 9e-7.
+
+Scored 19:29: D 3.15 on 224 SOLVED in 3818 s on 3 threads (60-150 min: yes, 64 min), 20.2688437846991 (20.268844 +- 1e-5: yes), constraint 1.6e-8 (1e-7 to 9e-7: no, lower).

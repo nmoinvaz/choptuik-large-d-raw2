@@ -1,0 +1,13 @@
+C:\Users\nathan\Source\out-s4low\bin\rtshoot.exe newton C:/Users/nathan/Source/out-s4low/walk/M224/start_3.15.rts C:/Users/nathan/Source/out-s4low/walk/M224/3.15.rts.new --kc=456 --ks=240 --weak=480 --fast=1 --iter=16 --noise=1e-12,1e-16,1e-19 --tau_c=1e-9 --pass=1e-3 --tol=1e-8 --full=1
+  start Delta 20.26884369213523155109425506
+  jacobian 0: strong 2e-5 5e-11 3e-17 1e-22 2e-28; Delta 20.26884383299849726689257549; 305 s, the factors at 200 s
+  jacobian 1: factors 216.3 s, subspaces 62.8 s, the small matrix 357.7 s
+  jacobian 1: 446 weak of sigma 1.0e-12 up, next 4.1e-3, f64 factors; Delta 20.26884383299849726689257549; 945 s, the factors at 521 s
+    the lowest: 1.001e-12 5.330e-11 2.075e-10 5.312e-10 1.384e-9 3.237e-9 6.132e-9 1.012e-8 3.634e-8 8.983e-8 1.665e-7 2.845e-7 4.816e-7 7.523e-7 1.025e-6 1.677e-6
+    noise 1e-12: strong 2e-6 6e-13 3e-19 3e-25 9e-29; C 4.4e-5; weak step 9.1e-5, Delta 20.26884369262111946858094392 +8.6e-8 +- 5.0e-9; 954 s
+    noise 1e-16: strong 1e-12 8e-19 3e-24 2e-28; C 2.6e-10; weak step 9.0e-5, Delta 20.26884377861251245486861502 +6.1e-9 +- 6.2e-11; 962 s
+  jacobian 2: 446 weak of sigma 1.4e-12 up, next 4.1e-3, exact factors; Delta 20.26884378469746001799860415; 3793 s, the factors at 3002 s
+    the lowest: 1.442e-12 5.163e-11 2.074e-10 5.317e-10 1.383e-9 3.237e-9 6.132e-9 1.012e-8 3.634e-8 8.983e-8 1.665e-7 2.845e-7 4.816e-7 7.523e-7 1.025e-6 1.677e-6
+    noise 1e-19: strong 4e-12 6e-23 1e-28; C 8.3e-9; weak step 7.5e-8, Delta 20.26884378469748951438900010 +1.6e-12 +- 6.0e-11; 3799 s
+    noise 1e-19: strong 3e-18 2e-26 2e-28; C 1.6e-8; weak step 3.0e-11, Delta 20.26884378469906752362205557 +8.8e-14 +- 6.0e-11; 3805 s
+SOLVED (Delta's error by the rows 6.0e-11; the equations alone +1.0e-13 +- 6.0e-11, the constraint alone -5.6e-8 +- 2.1e-7) D 3.15 Delta 20.26884378469915520306676185 M 224; constraint 1.6e-8, top quarter of harmonics 3.6e-9, series ends: centre 2.6e-120, light cone 1.1e-69; constraint at x 0.034
