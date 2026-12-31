@@ -1,0 +1,30 @@
+  start Delta 10.46596790054814559592017820
+  jacobian 0: 191 weak of sigma 4.4e-20 up, next 9.0e-3, exact factors; Delta 10.46596790054814559592017820; 525 s, the factors at 313 s
+    the lowest: 4.413e-20 1.740e-18 2.773e-18 4.573e-18 7.282e-18 1.197e-17 2.042e-17 6.273e-17 1.690e-16 2.464e-16 2.872e-16 3.360e-16 4.597e-16 6.777e-16 2.283e-15 1.454e-12
+    noise 1e-19: strong 3e-13 2e-22 8e-30; C 4.7e-9; weak step 1.2e-6, Delta 10.46596790054814784821665135 +1.6e-9 +- 1.1e-6; 527 s
+    noise 1e-19: strong 2e-14 2e-20 4e-25 6e-30; C 4.3e-10; weak step 2.8e-7, Delta 10.46596790210732608969748011 -4.3e-10 +- 1.1e-6; 529 s
+    noise 1e-22: strong 8e-15 1e-19 1e-24 2e-29; C 5.2e-10; weak step 1.4e-5, Delta 10.46596790167459123042803602 -2.7e-9 +- 1.1e-7; 531 s
+    noise 1e-22: strong 2e-12 4e-18 2e-22 1e-26 4e-30; C 8.1e-9; weak step 2.2e-5, Delta 10.46596789898524213776490115 -1.2e-8 +- 1.1e-7; 533 s
+  jacobian 1: 191 weak of sigma 2.2e-22 up, next 9.0e-3, exact factors; Delta 10.46596789898524213776490115; 916 s, the factors at 808 s
+    the lowest: 2.181e-22 9.214e-20 2.855e-19 8.514e-19 1.696e-18 2.575e-18 4.067e-18 9.362e-18 2.742e-17 3.915e-17 5.292e-17 7.709e-17 1.269e-16 2.563e-16 3.129e-15 9.900e-13
+    noise 1e-22: strong 2e-14 4e-23 1e-29; C 8.1e-9; weak step 1.1e-5, Delta 10.46596789898524213771386319 -2.4e-7 +- 9.8e-7; 917 s
+    noise 1e-22: strong 8e-13 4e-18 3e-23 3e-28; C 4.1e-9; weak step 7.5e-6, Delta 10.46596765416526130392975953 -1.3e-7 +- 9.8e-7; 919 s
+time: command terminated abnormally
+     1249.66 real      2134.79 user         3.65 sys
+          2727018496  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              348836  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              547395  involuntary context switches
+      24558422531906  instructions retired
+       7479964377703  cycles elapsed
+          2580875784  peak memory footprint

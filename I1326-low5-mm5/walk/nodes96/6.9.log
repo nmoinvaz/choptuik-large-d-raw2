@@ -1,0 +1,21 @@
+./rtl10 newton walk/nodes96/start_6.9.rts walk/nodes96/6.9.rts --kc=240 --ks=280 --weak=224 --iter=16 --noise=1e-19,1e-22,1e-24 --tau_c=1e-8 --pass=1e-6 --tol=1e-6 --full=1 --curve=1e-14
+  start Delta 8.45377821361848751295901518
+time: command terminated abnormally
+        7.05 real        12.89 user         0.02 sys
+           162365440  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10120  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 935  involuntary context switches
+        271473971529  instructions retired
+         55641946841  cycles elapsed
+           159695496  peak memory footprint

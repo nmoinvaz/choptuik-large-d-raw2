@@ -114,3 +114,18 @@ Forecast: D 6 passes, under 45 minutes on 3 threads; its echo is 10.4663 to with
 
 ## D 6.9 again from 6.5 to 7.5 (2026-12-31 01:52 UTC)
 Forecast: passes with rows under 3e-7 and top under 1e-8, its echo within 1e-7 of 8.453778214, under 35 minutes.
+
+## D 6, second setting from the phase-1 state (2026-12-31 02:10 UTC)
+Forecast: ends SOLVED with rows under 3e-7 and an echo within 5e-7 of 10.4659674, under 40 minutes on 2 threads.
+
+## D 6 from the phase-1 state with harmonics above 80 zeroed (2026-12-31 02:22 UTC)
+The D 6 main solve from six extrapolated states did not converge (failed forecast: 45 min). Its top quarter is 2.6e-7
+against 4e-9 at D 6.125. Forecast: after zeroing, phase 1 ends SOLVED with top under 2e-8, echo within 5e-7 of
+10.4659679, under 35 minutes on 3 threads. If the top comes back above 1e-7 it is truncation at 96, not junk.
+
+## Stopping at a weak step of 3e-5; D 6, then D 5.75 (2026-12-31 02:48 UTC)
+Score of the zeroed D 6 start: top came back to 2.3e-7, so by the stated rule it is truncation at 96, not junk. Its
+echo 10.4659678976 is within 5e-7 of 10.4659679 (held); 45 minutes, not under 35 (failed).
+Forecast: D 6 at 1e-24 passes within 15 minutes (rows under 3e-7, last step moving the echo under 3e-7), echo
+10.465968 +- 5e-7. D 5.75 from four states passes within 40 minutes more, echo 11.20 +- 0.02. D 7.5's second setting
+passes within 15 minutes, within 1e-7 of 7.508786834095.
