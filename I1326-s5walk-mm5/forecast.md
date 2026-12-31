@@ -62,3 +62,11 @@ now ends with exact factors at noise 1e-22, 1e-24, 1e-26 and tolerance 1e-9 (`po
   Every Jacobian with 255 weak directions gave quadratic strong steps, those with 254 stalled.
 - Forecast: each Jacobian now counts the same number of weak directions (256) and its strong steps go below 1e-20.
   D 6 reaches the stage 1e-26 within 60 minutes, Delta within 3e-5 of 10.46599195. D 5.875 mid stage within 45 minutes.
+
+## 2026-12-31 18:45 UTC: the start moved by 1e-4 at D 6 (r2/6_k10)
+
+- `r2/6_a` with the cut raised: strong solves quadratic, 256 weak directions every time, but the weak steps stay near
+  1e-5 and Delta chatters between 10.46599189 and 10.46599201 over seven Jacobians. No stage reaches steps of 1e-9.
+  Score of 18:02: the strong steps yes, the stage 1e-26 no.
+- Forecast for `6_k10` (`--kick=1e-4`, 8 Jacobians): Delta comes back into 10.4659918..10.4659921 within 50 minutes.
+- `r3/5.875_a` (cut 2.8e-2, 4 sweeps) still stalls at its first Jacobian; a direction across the cut is not the whole cause.

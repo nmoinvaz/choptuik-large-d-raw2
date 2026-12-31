@@ -1,0 +1,11 @@
+/Users/nathan/Source/out-s5walk/bin/rtl10 newton /Users/nathan/Source/out-s5walk/fast/5.875.a.rts /Users/nathan/Source/out-s5walk/r3/5.875_a.mid.rts.new --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --curve=1e-14 --cut=2.8e-2 --sweeps=4 --iter=16 --noise=1e-19,1e-22 --pass=5e-6 --tol=5e-6
+begin 2026-12-31 18:26:38
+  start Delta 10.81806080556895879568169357
+  jacobian 0: 255 weak of sigma 1.5e-14 up, next 3.4e-2, exact factors; Delta 10.81806080556895879568169357; 424 s, the factors at 252 s
+    the lowest: 1.486e-14 5.062e-14 9.501e-14 1.332e-13 1.724e-13 2.673e-13 7.201e-13 2.938e-12 2.364e-11 3.548e-11 4.632e-11 5.405e-11 6.721e-11 9.287e-11 1.422e-10 4.228e-10
+    noise 1e-19: strong 7e-9 2e-9 8e-10; C 4.0e-9; weak step 1.1e-4, Delta 10.81806080555170124347498938 +1.6e-10 +- 6.4e-10; 425 s
+    noise 1e-19: strong 8e-10 5e-10; C 1.2e-8; weak step 6.5e-5, Delta 10.81806080570637738903367545 -5.1e-10 +- 6.4e-10; 426 s
+  jacobian 1: 255 weak of sigma 3.3e-20 up, next 3.3e-2, exact factors; Delta 10.81806080570637738903367545; 833 s, the factors at 698 s
+    the lowest: 3.279e-20 2.450e-17 9.780e-17 2.282e-16 4.174e-16 1.146e-15 2.688e-15 9.706e-15 6.901e-14 2.080e-13 2.878e-13 4.155e-13 5.709e-13 8.190e-13 1.384e-12 2.991e-11
+    noise 1e-19: strong 1e-9 6e-11 8e-12 1e-12 1e-13 2e-14 3e-15 3e-16 4e-17 6e-18 8e-19 1e-19; C 1.2e-8; weak step 1.1e-4, Delta 10.81806080570671780611885842 -2.2e-6 +- 6.8e-7; 838 s
+    noise 1e-19: strong 3e-10 1e-10 8e-11; C 1.7e-9; weak step 1.2e-4, Delta 10.81805862354446549819946559 -2.1e-6 +- 6.8e-7; 839 s
