@@ -1,0 +1,5 @@
+next	exit 0	PASS next
+split_match	exit 1	FAIL split (mutation match)
+constant_near	exit 1	FAIL constant (mutation near)
+next_parity	exit 1	FAIL next (mutation parity)
+path_p1	exit 0	PASS path (mutation p1)

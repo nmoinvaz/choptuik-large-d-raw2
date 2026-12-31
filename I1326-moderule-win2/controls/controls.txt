@@ -1,0 +1,26 @@
+start 07:48
+predict	exit 0	
+reproduced mode_rule_predict.csv
+score	exit 0	PASS score
+reproduced mode_rule_score.csv
+exact	exit 0	
+reproduced mode_rule_exact.csv
+top	exit 0	
+reproduced mode_rule_top.csv
+two	exit 0	PASS two
+reproduced mode_rule_two.csv
+count	exit 0	PASS count
+reproduced mode_rule_count.csv
+check	exit 0	PASS check
+check_const	exit 1	FAIL  solution 3: the tones of the rule and zeros of S next to them: secant did not settle from (0.6211881286439257+6.064053668806185j)
+check_branch	exit 1	FAIL  solution 3: S has 2 zeros with Re lam' in [-2.5, 10] and Im lam' in [omega, 12] (k - 1 = 2): winding 1
+check_sheet	exit 1	FAIL  solution 3: the tones of the rule and zeros of S next to them: no tone at m = 2
+predict_sheet	exit 1	FAIL predict (mutation sheet): solution 6: no tone at m = 5
+predict_branch	exit 0	
+score_branch	exit 1	FAIL score (mutation branch)
+count_branch	exit 1	FAIL count (mutation branch)
+count_sheet	exit 1	FAIL count (mutation sheet)
+two_sheet	exit 1	FAIL two (mutation sheet)
+modes_drop	exit 1	  FAIL branch 6 ends at s = 0.45 with growth 2.133-1.171i
+modes_const	exit 1	  FAIL 0 complex rates above growth 2.05 are followed from s = 0 to 1, not 2 (k - 1) = 4
+end 07:53
