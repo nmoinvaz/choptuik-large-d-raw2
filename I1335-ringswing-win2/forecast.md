@@ -185,3 +185,19 @@ Seen already, so not forecasts: stored stable-ring turns of the last pair at D 3
    D 3.4: stable ring turns(3) + [turns(3) - turns(2)] x (6.92 - 4.56)/(4.56 - 2.13) = 3.516 + 1.43 x 0.97 = 4.90.
 5. The ring pairs at low D do not follow from the turns: they follow from the librations n of the averaged ring, and a static
    patch gives no libration at all. So n comes from the flips and the departures from the static profile.
+
+### Scores, light in the static solution and turns against the wait (2026-12-31 12:23 UTC)
+
+| forecast | outcome |
+|---|---|
+| 1. every x of a static patch closes, trace 2, C free | held (ring_static.py derive). Wording: the rate sqrt(C) is per unit of -ln(-t), not of ln r |
+| 2. C along a ray is not constant to 10 % | held (sqrt C 13.5 to 29.1 on solution 4's stable ray at D 3.4) |
+| 3. slopes agree within 25 %, not within 5 % | five of eight rows; one above 25 %, two below 5 % |
+| 4. solution 4: D 3.6 stable 3.59, unstable 3.67; D 3.4 stable 4.90 | 3.656, 3.765, 4.914 |
+| 5. pairs do not follow from the turns; librations from flips and departures | not decided; the exact flip gives no libration |
+
+A first draft of the note said a closed ray drops by 2 pi mu of ln r per half echo, so the wait did not enter. Wrong: 2 pi mu is
+the rays' coordinate half period; the areal radius drops by Delta/2 everywhere. Caught before the commit.
+
+For a later test: solution 5 at D 3.4, stable ray, about 6.2 turns per half echo (fit 0.558 x wait + 1.017 with a wait extrapolated
+by 2.36 from solution 4's).

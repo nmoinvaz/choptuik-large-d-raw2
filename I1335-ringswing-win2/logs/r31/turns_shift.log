@@ -1,0 +1,31 @@
+FAIL solution 1 D 3.2 fewer turns: the stored turns: 1.3174 here, 1.1660 in ring_map_branches.csv
+FAIL solution 1 D 3.2 more turns: the stored turns: 1.6800 here, 1.2841 in ring_map_branches.csv
+FAIL solution 1 D 3.4 fewer turns: the stored turns: 1.0495 here, 0.9968 in ring_map_branches.csv
+FAIL solution 1 D 3.4 more turns: the stored turns: 1.0702 here, 0.9985 in ring_map_branches.csv
+FAIL solution 3 D 3.2 fewer turns: the stored turns: 5.5663 here, 5.2330 in ring_map_branches.csv
+FAIL solution 3 D 3.2 more turns: the stored turns: 6.3962 here, 5.9726 in ring_map_branches.csv
+FAIL solution 3 D 3.4 fewer turns: the stored turns: 3.5160 here, 3.2439 in ring_map_branches.csv
+FAIL solution 3 D 3.4 more turns: the stored turns: 3.8113 here, 3.4739 in ring_map_branches.csv
+FAIL solution 3 D 3.6 fewer turns: the stored turns: 2.6555 here, 2.5093 in ring_map_branches.csv
+FAIL solution 3 D 3.6 more turns: the stored turns: 2.7542 here, 2.5787 in ring_map_branches.csv
+PASS rays with a stored value to compare: 10
+  D 3.2 fewer turns: turns = 0.869 x wait + 1.351, largest miss 0.061 turns over 3 solutions
+  D 3.2 more turns: turns = 0.961 x wait + 1.803, largest miss 0.222 turns over 3 solutions
+  D 3.3 fewer turns: turns = 0.656 x wait + 1.168, largest miss 0.003 turns over 3 solutions
+  D 3.3 more turns: turns = 0.731 x wait + 1.350, largest miss 0.121 turns over 3 solutions
+  D 3.4 fewer turns: turns = 0.558 x wait + 1.017, largest miss 0.046 turns over 4 solutions
+  D 3.4 more turns: turns = 0.594 x wait + 1.113, largest miss 0.068 turns over 4 solutions
+  D 3.6 fewer turns: turns = 0.448 x wait + 0.780, largest miss 0.023 turns over 3 solutions
+  D 3.6 more turns: turns = 0.458 x wait + 0.826, largest miss 0.015 turns over 3 solutions
+26 rows in D:/choptuik-ringswing-out/r31/ring_static_turns_shift.csv
+  D 3.2 fewer turns: slopes 0.912 0.836; spread 9 %
+  D 3.2 more turns: slopes 1.120 0.842; spread 28 %
+  D 3.2 librations per unit wait: 0.434 0.297
+  D 3.3 fewer turns: slopes 0.658 0.654; spread 1 %
+  D 3.3 more turns: slopes 0.818 0.662; spread 21 %
+  D 3.3 librations per unit wait: 0.388 0.278
+  D 3.4 fewer turns: slopes 0.531 0.549 0.593; spread 11 %
+  D 3.4 more turns: slopes 0.646 0.561 0.594; spread 14 %
+  D 3.6 fewer turns: slopes 0.432 0.464; spread 7 %
+  D 3.6 more turns: slopes 0.448 0.468; spread 4 %
+FAILED: solution 1 D 3.2 fewer turns: the stored turns, solution 1 D 3.2 more turns: the stored turns, solution 1 D 3.4 fewer turns: the stored turns, solution 1 D 3.4 more turns: the stored turns, solution 3 D 3.2 fewer turns: the stored turns, solution 3 D 3.2 more turns: the stored turns, solution 3 D 3.4 fewer turns: the stored turns, solution 3 D 3.4 more turns: the stored turns, solution 3 D 3.6 fewer turns: the stored turns, solution 3 D 3.6 more turns: the stored turns

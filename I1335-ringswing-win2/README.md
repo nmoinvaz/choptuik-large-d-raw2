@@ -18,3 +18,8 @@ Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1335
 - `logs/r22`, `r25`, `r26`: solution 4's further pairs (`further`). r25 asked for rings above the end of m = 2 and failed for that reason.
 - `logs/r19`, `r21`, `r23`, `r24`: the command `low`. r19 could not reach the ends below D 3.02, r21 was stopped (the script held two copies
   of the command), r23 asked for rotation numbers of rays that leave its domain; r24 is the tracked table.
+
+## Light in the static solution, turns against the wait
+
+- `logs/r28`: the derivation checks and their controls. `logs/r31`: the rays of the last pair of solutions 1 to 4 (ring_static.csv),
+  the turns table and the controls. `logs/r32`: the rerun from main. Runs r29 and r30 were stopped unfinished (bad starting rays).

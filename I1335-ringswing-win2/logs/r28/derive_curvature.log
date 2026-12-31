@@ -1,0 +1,7 @@
+FAIL the curvature of h in (tau, x): K from (t, r_c) minus the formula = 1.8e-03
+FAIL static profile a^2 = C x^2/(1 - x^2): h is flat: K = 0
+PASS static profile: every x is a closed ray: x' = 0.0e+00, y' = 0.0e+00 at x = 0.3
+PASS static profile: the rays are neutral: the linearized flow is nilpotent and not zero, so the trace of the return map is 2
+PASS static profile: the rate of turning is sqrt(C) for every x: 2.645751311065
+PASS the static solution in these coordinates: C = (k^2 - n)/(n - 1), k = dT/d tau free
+FAILED: the curvature of h in (tau, x), static profile a^2 = C x^2/(1 - x^2): h is flat
