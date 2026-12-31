@@ -30,3 +30,23 @@ Why:
 - Nothing grows at D 5.93 (every end found is below 4.7).
 
 Confidence: the test field rows are tabled; the scalar and vector rows are guesses (about 50%).
+
+## Added 2026-12-31 09:47 UTC, after launching the D 3.93125 runs and before any iteration result
+
+Scalar type at D 3.93125, x_min 0.0016, one run per l, each about 1.5 to 2.5 h (4 processes, 33k steps per half echo, 150 s
+per iteration at D 4.13 and the same here). Forecast: l = 2 has 3 or more growing kept modes (the ring end of solution 2 is
+near 3.3, so the rates are larger than at 4.13), l = 3 has 2 to 3, l = 4 has 2. Confidence about 50%.
+
+## Added 10:10 UTC, score of the D 3.93125 first runs (x_min 0.0016)
+l = 2: four growing modes found, none passes the constraint bar at x_min 0.0016 (best M_t 5e-3), so the kept count is 0; the
+forecast of 3 or more kept is not scored until the x_min 0.0008 run ends. l = 4: two kept (+0.461, +0.314), forecast 2, hit.
+
+## Added 11:19 UTC, before the D 3.93125 x_min 0.0004 runs (l = 2 and 3), each about 90 to 120 min
+At x_min 0.0008 the l = 2 modes +0.6348 and +0.3145 have M_t 3.1e-3 and 2.0e-3 (0.0016: 4.9e-3 and 5.0e-3), and the l = 3 mode
++0.5347 has 1.1e-3 (unchanged). Forecast: at 0.0004 M_t of the l = 2 modes falls below 1e-3 (they are physical, as at D 4.13),
+the l = 3 mode +0.5347 stays near 1e-3. Confidence 50%.
+
+## Added 12:56 UTC, before the D 3.93125 dxi 0.014 runs (l = 2 and 3, x_min 0.0016), about 40 to 60 min
+Result of the x_min 0.0004 runs: M_t of the marginal modes is the same at 0.0016, 0.0008 and 0.0004 (l = 2: 3.1e-3 and 2.0e-3;
+l = 3: 1.1e-3), so the floor is not set by x_min (forecast of a fall below 1e-3 missed). Forecast for dxi 0.014: M_t falls by
+a factor 2 or more (grid-limited floor), 50%.
