@@ -37,3 +37,9 @@ Round 3 (from 2026-12-30 23:23 UTC), all double-double on solution 1's data, J 8
   r35: its bisection from 0 to 1e-9, stopped at width 1.28e-14 (log lines `round:`). r36: both ends of that bracket in full.
 - `causes_table.md` is `one_strength_causes.py` over the logs of r32 to r36; `forecast.md` holds the forecasts and their scores;
   `scripts/` holds the shell scripts of the three rounds. No drop of the peaks 5 to 7 is removed by J, c, d or the aim.
+
+Round 4 (from 2026-12-31 02:15 UTC), solution 1's data, aimed edge `--aim=1 --aimfrom=3`, J 80, c .25, d .05, floor 1, double-double:
+- r41: single runs at p = 2.5e-11, 3.5e-11, 4.5e-11 (`scripts/r4_step1.sh`). r42: the bisection from 3.5e-11 and 4.5e-11 to width 8.2e-21 and both ends in full
+  (`scripts/r4_step3.sh`; `one_strength.py fix ... --ref=.0545 --band=.02 --limit=5e-12 --tol=1e-20`). The ends fade and collapse, each holds 16 half echoes.
+- `audit_table.md` is `one_strength_audit.py` over this folder: the sides of the two final ends of every stored bisection (18 of 24 void).
+- r43: solution 2's three families, p = 0 and +-1e-9 (`scripts/r4_step4.sh`).

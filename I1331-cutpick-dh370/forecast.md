@@ -176,3 +176,16 @@ Step 3, aimed edge, bracket 3.5e-11 / 4.5e-11 to width 1e-20, 4 runs per round (
 - 13 rounds finish before 05:15 UTC: 55 %.
 - Both ends in full hold at least 15 half echoes (8 + 8 for the factor 1e9 / 13.3 steps), side -1 and +1: 60 %. Exactly 7 + 5 + 1 per factor 13.3 of the width is the bar: 7 + 5 + log(1e-11/1e-20)/log(13.3) = 15.5, so about 16 half echoes.
 - A run ends by u* or the step cap before its peaks leave (side 0) at some round: 25 %.
+
+### 03:11 UTC: scores of step 3 (r42)
+The bisection ran 13 rounds from width 1e-11 to 8.2e-21 (02:23 to 03:10 UTC, 2844 s with the two end runs): finish before 05:15 UTC, right (55 %). The ends are side -1 (fade, 20 peaks) and side +1 (collapse, 19 peaks): both ends in full hold 16 half echoes (peaks within 2 % of .0545, `one_strength_audit.py`) and the echo 2.3892 holds within 1 % for 17: at least 15, right (60 %), and my estimate of 16 was right. No run ended by u* or the step cap before its peaks left, no ZeroSide or BadEnds: right (75 %). The expression "7 + 5 + log(...)" above was badly written (it gives 20, not 15.5); the number compared is 8 + log(1e-11/8.2e-21)/log(13.3) = 16.1.
+Bar: at least 5 more half echoes than untuned (7 held, so 12): met with 16, i.e. 9 more. One more for each factor 13.3 of the width: 8.2e-21 against p* = 3.79e-11 is 13.3^8.5, so about 8 or 9 more were expected: 9 seen.
+
+## Step 4 (03:12 UTC): solution 2's three families, aimed edge, r43
+Single runs at p = 0, +1e-9 and -1e-9 of s2_a, s2_b, s2_c (`--aim=1 --aimfrom=3 --per=2.90256 --ref=.0771`, J 80, c .25, d .05, floor 1, dd, step cap 900000, end 30), three at a time. The template's q is exp(-2.90256/2) = .2343 from the cone's period; once three crossings exist q is measured.
+- The cone's template period comes out within 1e-3 of 2.90256: 85 %.
+- p = 0 holds at least 5 half echoes within 2 % of the first peak (.0771) in each family: 45 %. (The earlier wrongly aimed runs held 3 or 4.)
+- p = +1e-9 and -1e-9 end on opposite sides (first leaving peak) in at least 2 families: 55 %. In all three: 30 %.
+- A run ends by u* or the step cap before the peaks leave band: 20 % per run.
+- At least one run holds 8 half echoes: 25 %.
+- Three growing modes of solution 2 (factors 7.2, 19.6 and 59 per half echo) mean that one strength cannot tune the families, so the first peak to leave will not show 13.3 per half echo: the first leaving peak at +1e-9 and -1e-9 comes at the same half echo +-1 in each family: 50 %.
