@@ -1,0 +1,17 @@
+uniform collapse slope dF/dln x: max |.| over x in (.05,1) 0.2605, at x=.9 -0.2048, at .99 -0.2542
+r52/s2_b_lo.npz window s 5e-2..1e-4: max|slope| 0.6239, edge(x=.9) sign changes 2, extrema: 2.4e-02:-0.621 4.3e-03:+0.587 6.5e-04:-0.433
+   all s: max|slope| 4.7965; late (s<1e-5) slope range -4.7965..-0.2605
+r52/s2_b_hi.npz window s 5e-2..1e-4: max|slope| 0.6239, edge(x=.9) sign changes 2, extrema: 2.4e-02:-0.621 4.3e-03:+0.587 6.5e-04:-0.433
+   all s: max|slope| 0.6239; late (s<1e-5) slope range -0.2632..0.0000
+r55/s2_c_lo.npz window s 5e-2..1e-4: max|slope| 0.6238, edge(x=.9) sign changes 2, extrema: 2.4e-02:-0.619 4.4e-03:+0.593 7.4e-04:-0.452
+   all s: max|slope| 0.6241; late (s<1e-5) slope range -0.2658..0.0000
+r55/s2_c_hi.npz window s 5e-2..1e-4: max|slope| 0.6238, edge(x=.9) sign changes 2, extrema: 2.4e-02:-0.619 4.4e-03:+0.593 7.4e-04:-0.452
+   all s: max|slope| 6.7345; late (s<1e-5) slope range -6.7345..-0.2611
+r55/s2_a_lo.npz window s 5e-2..1e-4: max|slope| 0.6237, edge(x=.9) sign changes 2, extrema: 2.4e-02:-0.619 4.4e-03:+0.597 7.3e-04:-0.476
+   all s: max|slope| 0.6240; late (s<1e-5) slope range -0.2909..0.0000
+r55/s2_a_hi.npz window s 5e-2..1e-4: max|slope| 0.6237, edge(x=.9) sign changes 2, extrema: 2.4e-02:-0.619 4.4e-03:+0.597 7.3e-04:-0.476
+   all s: max|slope| 4.7181; late (s<1e-5) slope range -4.7181..-0.2611
+r53/s1_c_lo.npz window s 5e-2..1e-4: max|slope| 0.5286, edge(x=.9) sign changes 5, extrema: 1.7e-02:+0.524 5.1e-03:-0.526 1.5e-03:+0.526 4.4e-04:-0.524 1.5e-04:+0.524
+   all s: max|slope| 0.5286; late (s<1e-5) slope range -0.5285..0.5285
+r53/s1_c_hi.npz window s 5e-2..1e-4: max|slope| 0.5286, edge(x=.9) sign changes 5, extrema: 1.7e-02:+0.524 5.1e-03:-0.526 1.5e-03:+0.526 4.4e-04:-0.524 1.5e-04:+0.524
+   all s: max|slope| 1.1375; late (s<1e-5) slope range -1.1375..0.5388

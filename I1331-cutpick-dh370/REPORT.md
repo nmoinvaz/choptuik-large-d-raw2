@@ -1,85 +1,102 @@
-# REPORT #1331: which echoing solution does a tuned collapse end on (D = 12, n = 10)
+# #1331 round 5: the narrowed critical point of solution 2's data does not follow solution 1, it ends on the uniform collapse
 
-## Verdict
+Bars missed: the mode count of the uniform collapse (not made), a bisection on another grid (not made), floor ×1.05 and
+J 120 controls (floor control's dd bisection found no change of side, J 120 not started), the exponent on four decades
+of b (b not narrowed), the line of five starts, and D 8 (no start here).
 
-No tuned family ended on solution 1. Solution 1's own data, tuned or untuned, hold echo 2.3892 for 6 half echoes (the
-same either way), and solution 2's three families hold echo 2.9026 for 3 half echoes, then fade or collapse with echo
-2.92 to 3.03 and no peak near 0.0545 (numerical evidence, double-double, edge law of notes/WHICH_SOLUTION.md).
+## Result (numerical evidence)
 
-The tuned strength moves because (a) float64 flags are noise below dp of about 1e-8, and (b) in double-double the edge
-cone moves it by 6.1e-9 against a bracket width of 5e-14. The step 1 bar (same strength from two J and two d) is **not
-met**; the step 2 bar (5 more half echoes than untuned) is **not met** (gain 0).
+The three points asked after the first verdict (notes/WHICH_SOLUTION.md, 12.8):
 
-Branch `wip/i1331-cutpick`. Notes: `notes/WHICH_SOLUTION.md`. Raw: `I1331-cutpick-dh370` in choptuik-large-d-raw2.
+1. **Growing modes of the uniform collapse at D = 12: not counted.** No linearization was made and no literature on the
+   mode count was read. The runs show one rate, .909 = n/(n + 1). Two families (a, c), tuned in one number each, give no
+   cap of the leaving size as the bracket narrows (3.2 to 3.6 decades), which is what one tuned direction looks like, not
+   a count. Open.
+2. **Does the time on it grow like ln(1/\|p − p*\|)? Yes, on both sides.** c: slope 1.16 ± .07 below (4 runs, ± is the
+   leave-one-out half range) and 1.06 ± .04 above (4 runs); a: 1.04 and 1.09 from two points per side. Closed form
+   1/λ = 1.10. The fade end stays on it too, and it forms no horizon. Since (1) is open, two critical solutions at
+   D = 12 are not claimed.
+3. **Grid: partly.** The runs match the exact uniform collapse to 2e-7 (c fade end) at the closest approach, 3e-6 (c
+   collapse end) and 2e-6 (a fade end), and the rate is .9091 against .90909. s_leave keeps falling as |p − p*| falls over
+   3.2 decades, with no floor. A run at J 60 with the same p fades after the same four peaks (fourth peak .06600 against
+   .06593): p* moves with J, so a stay on another grid needs its own bisection, **not done**.
 
-## Commits (origin/main..wip/i1331-cutpick)
+- **Half echoes on solution 1: zero**, for the critical runs of a, b and c. No peak is at .0545 and no echo at 2.3892.
+  Solution 1's own data hold both for 16 half echoes (r53: 20 peaks fade end, 19 collapse end).
+- **Shared before parting: 3 half echoes (4 peaks) of solution 2's own echo**, period 2.9026, half period 1.4513.
+  They part at the 5th peak:
 
-```
-62176648e solver/matter: add one_strength, collapse tuned in one strength
-2b89000d8 solver/matter: one_strength runs in double-double
-5a67f521a solver/matter: one_strength check with floor, drop and noise controls
-425af135a solver/matter: one_strength side is fade below .02, collapse above .1
-ead5105ef solver/matter: one_strength recone, peaks table script
-7b00c8c08 solver/matter: one_strength step cap option, peak plot script
-1e58a2c23 solver/matter: one_strength reopen accepts a stalled end as a side
-aff703c6b solver/matter: one_strength peaks table and picture, held bar at 0.0545
-dc62c7ccf solver/matter: one_strength ocol option, plain pulse base, table of s2_a
-4f3521232 solver/matter: one_strength plain pulse row in table and picture
-0e2451e7d notes: WHICH_SOLUTION, which solution a one-strength collapse ends on
-5c667b3c9 notes: solution 2 ends with a larger step cap; long rows in the table
-```
-(this report is added in a last commit.)
+| pair | width | run folder | shared peaks | fifth peak, fade end | fifth peak, collapse end |
+|---|---|---|---|---|---|
+| b | 8.5e-17 | `r52` | .07666 .07521 .06969 .06476 | .03488 | .41481 |
+| c, old | 9.4e-14 | `r55` | .07658 .07486 .06969 .06593 | .03802 | .40012 |
+| c, narrowed | 4.6e-17 | `r62` | .07658 .07486 .06969 .06593 | .03802 | .41148 |
+| a, old | 1.1e-10 | `r55` | .07659 .07486 .06969 .06686 | .04207 | .41277 |
+| a, narrowed | 5.4e-14 | `r62` | .07659 .07486 .06969 .06686 | .04207 | .40989 |
 
-## Commands, exit codes, decisive lines
+- **What the narrowed critical run does after the parting:** it stays on the uniform collapse (flat FRW, a = |T|^(1/(n+1)),
+  rc = 1/√(2(n+1)) = .213201, b = .513168). Narrowing lengthened the stay: c from 2 decades of s to 5 (rc within 1.2 %,
+  `r62/table_c.txt`), a from 1 decade to 5 (`r62/table_a.txt`, `r62/table_a_old.txt`). The growth rate of the difference of
+  the two ends is .909 = n/(n+1) on both.
+- **Exponent of the leaving size, c, 4 runs per side:** 1.1625 ± .0651 below (3.20 decades) and 1.0587 ± .0446 above (3.38 decades); ± is the leave-one-out half range, a spread over runs, not an enclosure (forecast 1.10 ± .03). The 1.10 forecast was inside .06 above (-.041) and missed it by .002 below (+.062). a, two points per side: 1.04 and 1.09, no error bar.
+- **Open:** floor ×1.05 (threshold moves from −1.36e-9 to about −3.1347e-6 in float64; dd bisection stopped twice, `fix:
+  no change of side`), J 120, b narrowed, the line of starts between solution 1 and b, D 8.
+
+## Commits (branch wip/i1331-cutpick, tip below)
+
+114dfba32 and aadead674 (side rule, audit), cd3aa9b9d, 97987fd9d, 03c9504da (notes sections 8 to 10), c8e499a1f,
+4dc6a6d00, dbcc5d118, a406b865b (final-outcome side, q auto, run tables), 08302c098, cdfd3b43c, 4a4d2e3e3 (tuned table,
+dropped again), 888291414 (jump test), 66dffaea9 (plateau at equal s), 8dbd0428b (uniform collapse in closed form),
+0bf5c12f2 (leaving size), 289abbda4 (LIT_REVIEW addendum), 52776c788 (notes section 12 and the verdict), c48374d23 (the three questions and the four-run fit) (slope
+script and the ladder), @@TIP@@ (this report). Raw: `I1331-cutpick-dh370` in the second raw repository, @@RAW@@.
+
+## Commands and exit codes
 
 | command | rc | decisive line |
 |---|---|---|
-| `one_strength.py check` (r17) | 0 | 4 PASS |
-| `one_strength.py check --mutate=floor` | 1 | FAIL edge, b - w(1) -6.48e-01 |
-| `one_strength.py check --mutate=drop` | 1 | FAIL echo, 9.0e+00 |
-| `one_strength.py check --mutate=noise` | 1 | FAIL smoothness, 7.1e-10 |
-| `plot_one_strength.py --check` | 0 | PASS: 52 points, the stored picture is the same |
-| `plot_one_strength.py --mutate=drop` | 1 | picture differs |
-| `one_strength_table.py` (CSV, 9 logs) | 0 | s1 held 4 and 5 peaks, s2 held 0 |
-| `check_csv_makers.py` / `--mutate=plant\|stale\|gone` | 0 / 1 / 1 / 1 | 1096 tracked CSVs, all named |
-| `wrap_prose.py --since origin/main` | 0 | 0 of 407 files gained prose lines over 120 |
-| `proof_status_lint.py` | 0 | 0 lines listed |
-| `check_links.py` | 0 | 0 broken |
-| `make_doc_index.py check` | 0 | check: pass |
-| `check_la_sites.py` (solver/proof) | 0 | 3215 sites, 3215 exempt |
-
-Runs (raw folder rounds): r3/r4 solution 1 tuned; r18 untuned (echo 2.3892 x 6, peaks .05451 .05450 .05450 .05431 .05223
-.04651 .04268); r9 solution 2 tuned; r19 solution 2 untuned (same four peaks); r20 solution 2 ends at 900000 steps (s2_b
-fade at 6 peaks, s2_c fade at 6, s2_a collapse at 5); r15 plain pulse (hovers at peaks .35 to .44, no echo).
+| `one_strength.py fix` on b, c, a (r47 to r49), then c and a narrowed (r58) | 0 | widths 8.5e-17 (b, 07:09), 4.6e-17 (c, 12:09), 5.4e-14 (a, 12:26) |
+| `scripts/r4_trace.sh` ends of the pairs (r50, r52, r55, r62) | 0 | table above |
+| `one_strength_plateau.py table r62/s2_c_lo.npz r62/s2_c_hi.npz` | 0 | rows 1e-6 to 1e-10 have rc .21335 to .21277 |
+| `one_strength_plateau.py table r62/s2_a_lo.npz r62/s2_a_hi.npz` | 0 | rows 1e-6 to 1e-10 have rc .21519 to .21084 |
+| `one_strength_exponent.py fit r62/pstar_c.txt ...` | 0 | below 1.1625 (± .0651, 4 runs, 3.20 decades); above 1.0587 (± .0446, 4 runs, 3.38 decades) |
+| `one_strength_slope.py slope r62/exponent_c.txt` | 0 | slope 1.168 and 1.054 (two points per side, before the ladder) |
+| `scripts/checks.sh r63` (`one_strength.py check`, plain and three mutations) | 0, 1, 1, 1 | plain passes, floor, drop, noise exit 1 |
+| selftests and mutations of `one_strength_jump.py`, `_plateau.py`, `_exponent.py`, `_slope.py`, `one_strength.py sidecheck` | 0 and 1 | `r63/selftests.log` |
+| `check_csv_makers.py` and `--mutate=plant`, `stale`, `gone` | 0, 1, 1, 1 | 1096 tracked CSVs |
+| `check_la_sites.py` (in `solver/proof`) | 0 | 3215 sites exempt |
+| `wrap_prose.py --since origin/main` | 1 | AGENTS.md has 1 over-long line, not mine; `notes/WHICH_SOLUTION.md` and this report are clean |
+| `proof_status_lint.py`, `check_links.py`, `make_doc_index.py write` and `check` | 0 | 0 broken links, check: pass |
 
 ## Not done
 
-- The control "solution 2 with a second strength tuned stays longer on 2.9026 than with one": needs a nested
-  double-double bisection (about 5 h or more), and float64 cannot resolve it. `run`/`run_dd` have no second-direction
-  option.
-- D = 4 (step 4); the plain pulse in double-double.
-- J, c and d halving in double-double for step 1 (1 to 2 h each); only float64 and the cone change were measured.
-- Hernanz not ported (D = 4 double null); its two points (characteristic edge, e^sigma anchor mode) are in the notes.
-- No picture opened (dh370 has no `open`, and the Previews rule skips non-coordinator machines).
+- A finer-grid test of the stay: it needs its own bisection at that J (about 13 halvings, a J 60 run to s = 3e-12 took
+  6 min). The same p at J 60 fades after the four shared peaks (`r64/table_J60.txt`). The same p at J 100 also fades, after the same four peaks and a fifth of .03991 (`r64/table_J100.txt`).
+- The growing modes of the uniform collapse at D = 12. No linearization, no literature read. Open.
+- Floor ×1.05 and J 120 controls. Floor ×1.05 moves the threshold, so a same-p control is invalid (all ends fade after
+  4 peaks, `r56`, `r59`); its dd bisection returned `no change of side` twice (`r60`, rc 1, 12:01 and 13:27 UTC).
+- The exponent on four decades or more on b. b was not narrowed. The fits on c cover 3.2 and 3.4 decades.
+- The line of five starts (`scripts/mixbase.py`, selftest passes, no runs).
+- D 8: no D 8 start exists in this folder, so the forecast (r .92582, rate .85714) was not tested.
 
-## Anything wrong in the notes
+## Wrong in the notes
 
-- Issue bracket for s2_a (-2.7e-4 to -2.4e-4) has no change of side on the light-ray edge (both ends collapse); the ray
-  stage found -4.2935e-4 and the double-double reopen 7.5e-6.
-- `cone_run.py` as given has no floor on b (b - w(1) reaches -1e2 and nan ends on the upper side) and its side flag was
-  a peak threshold; both were replaced in `one_strength.py`.
+- `notes/WHICH_SOLUTION.md` kept an old Summary, "the method does not decide the question", whose bullets rested on void
+  bisections (section 10). It is replaced by the verdict above. F1332 ends with "The question of F1326 is open", which
+  this round answers only for solution 2's data.
+- `wrap_prose.py --since origin/main` flags AGENTS.md (1 prose line over 120 at this base, 0 at origin/main): not mine.
+- `no_echo_every_D.py`, pointed to earlier, is not the file for the D 8 check.
 
-## Proposed findings row
+## Proposed findings row (successor to F1332; numerical evidence)
 
 ```
-2026-12-31,dh370,"one_strength.py",rule-misfire,"numerical evidence: no tuned family ended on solution 1 at D 12; sol 1 untuned = tuned (6 echoes), sol 2 leaves 2.9026 after 3 half echoes, p_c moves 6e-9 with the edge cone; side flag on a peak threshold bisects a peak crossing, not a fade/collapse boundary"
+Data started near solution 2 at D = 12 (a, b, c, tuned to 4.6e-17 to 5.4e-14): the critical run's ends share 3 half echoes of solution 2's echo (2.9026), part at the 5th peak, then stay 5 decades of s on the uniform collapse (rc .2132, b .5132), not on solution 1 (16 half echoes held by its own data). The stay's time grows as ln(1/|p-p*|), slope 1.16 and 1.06 vs 1.10. Modes not counted.
 ```
 
 ## Proposed issue comment
 
-#1331: tuned in one strength, no family ended on solution 1 at D 12 (numerical evidence, double-double, edge law of
-notes/WHICH_SOLUTION.md). Solution 1's own data tuned or untuned hold echo 2.3892 for 6 half echoes (gain 0).
-Solution 2's three families hold 2.9026 for 3 half echoes, then fade (s2_b, s2_c) or collapse (s2_a) with echo 2.92
-to 3.03. The tuned strength moves by 6.1e-9 with the edge cone, against a bracket width of 5e-14, so the step 1 bar
-is not met. Not done: second-strength control, D = 4, J/d in double-double. Branch wip/i1331-cutpick; raw
-I1331-cutpick-dh370.
+On solution 2's data (a, b, c, D = 12) the tuned critical run follows solution 2's echo for 3 half echoes and then the
+uniform collapse for five decades of s. It stays on solution 1 for zero half echoes. Solution 1's own data hold
+16 half echoes. The time on the uniform collapse grows with ln(1/|p − p*|) on both sides (slope 1.16 and 1.06, closed form
+1.10). Open: the number of growing modes of the uniform collapse (so two critical solutions at D = 12 are not claimed), a
+bisection on another grid, floor ×1.05 and J 120 controls, b narrowed, the line of starts.
+Branch wip/i1331-cutpick @@TIP@@, notes/WHICH_SOLUTION.md section 12.

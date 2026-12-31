@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/cutpick/solver/matter/one_strength.py", line 889, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/cutpick/solver/matter/one_strength.py", line 815, in main
+    return check(kw)
+  File "/home/nathan/Worktrees/choptuik-large-d/cutpick/solver/matter/one_strength.py", line 686, in check
+    r = run(name, 0.0, f, cone)
+  File "/home/nathan/Worktrees/choptuik-large-d/cutpick/solver/matter/one_strength.py", line 158, in run
+    B, R1 = base(name)
+            ~~~~^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/cutpick/solver/matter/one_strength.py", line 87, in base
+    R1 = float(next(l for l in open(path) if l.startswith("# R1")).split()[2])
+                               ~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-cutpick/in/s1_c_2.txt'

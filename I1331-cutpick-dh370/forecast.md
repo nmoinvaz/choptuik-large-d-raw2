@@ -211,3 +211,75 @@ Bisection and ends (part b, c): width 1e-20 reached for each family; each tuned 
 r45 (--q=auto on solution 1's data): p = 0 holds 7 half echoes with peaks and 12 crossings equal to r34's run to 9 digits; the lo end of r42 holds 16 with the peaks of r42's lo end to 5 digits. The forecast (90 %) held. The measured q went outside .15 to .40 only at the last crossings of p = 0 (.466), after the run had left solution 1.
 Scan so far: s2_b collapses at p = -1e-7, -1e-5, -1e-3 and fades at -1e-9, 0, +1e-9, +1e-7, +1e-5, +1e-3, so p* in (-1e-7, -1e-9). s2_a and s2_c fade at 0 and +-1e-9 and collapse at +1e-5, +1e-4 (and +1e-3), so p* in (1e-9, 1e-5); s2_a fades at -1e-4 and -1e-3, s2_c ends past u* at -1e-4 and -1e-3 (side 0). Forecast: s2_c's change at positive p (65 %) held; s2_a's change was forecast within |p| <= 1e-3 with |p| >= 1e-6 (75 %): it is at 1e-5 or below (the 1e-6 and 1e-7 runs pending).
 Bisections, from the narrowest bracket of the scan to 1e-20 (4 processes in all): s2_b first with 2 processes, rounds of factor 3: 28 rounds of 3 to 6 min, done in 1.4 to 2.8 h: 70 %. No ZeroSide or BadEnds in s2_b: 75 %.
+
+### 07:20 UTC: scores of the bisections, forecast of the ends (r50)
+Scores: width 1e-20 was not reached (forecast 70 % for b in 1.4 to 2.8 h: wrong). Probes near p* took 7 to 20 min with the machine at load 10 to 12, not 3 to 6 min. Stopped at 07:14 UTC by the clock: b 19 rounds (width 8.5e-17, p* -1.36229e-9), c 20 rounds (9.4e-14, 1.50936e-9), a 13 rounds (1.1e-10, 9.5221e-7). No ZeroSide or BadEnds in any log (right, 75 %). Every ending of the scan was fade or collapse except s2_c at -1e-3 to -1e-5 (past u*, side 0).
+Forecast, both ends of each bracket in full (r50; a follows when a slot frees):
+- Each end holds solution 2 for 1 half echo (peaks .0771 then 3 % off), as in the scan: 80 %.
+- At least one family settles at peak .0545 within 2 % for at least 2 peaks after the first leave, with half echoes within 1 % of 2.3892: 55 %. All three: 35 %. (The width is only 1e-7 to 1e-5 of p*, so at best 4 to 6 half echoes held after settling.)
+- At least one family settles elsewhere (peaks and period away from both solutions by more than 3 %): 30 %.
+- The two ends of a family differ in peaks by less than 1 % up to the last half echo they share, and end on opposite sides: 85 %.
+
+### 07:43 UTC: scores so far of r50, forecast of the J 120 control (r51)
+Ends so far, J 80: s2_c lo fade (peaks .07658 .07486 .06969 .06593 .03802 .00000), s2_c hi collapse (.07658 .07486 .06969 .06593 .40012), s2_b lo collapse (.07666 .07521 .06969 .06476 .41481), s2_a hi collapse (.07659 .07486 .06969 .06686 .41277). The pair of c differs only in peak 5. Held 1 half echo near .0771, as the untuned runs: right (80 %). No family settles at .0545 (forecast 55 % for at least one: wrong so far). Ends of a family agree in peaks 1 to 4 and end on opposite sides: right (85 %).
+Forecast, J 120 of s2_c lo and hi at the same p (r51): peaks 1 to 4 equal the J 80 ones to 1 %: 80 %; the sides at J 120 equal those at J 80 (lo fade, hi collapse): 45 %.
+
+### 07:53 UTC: t5's check of the jump (r52 solution 2's b ends, r53 solution 1's r42 ends), cap 13:00 UTC
+New instruction: the two ends of b differ by 8.5e-17 in p and 59 per half echo gives about 6e-8 at peak 5; the ends differ by .38. Find the step where the difference jumps, name the discrete choice, replay it in both ends, bisect again.
+Forecast, step by step difference of the central field of b lo and b hi (r52), same run, trace of every step:
+- The difference grows smoothly (at most 59 per half echo) until a step where it jumps by more than a factor 1e3: 75 %.
+- The jump is at a crossing (an aim: us changes, or the crossing step differs by one between the ends): 45 %. At the clamp of q (.15 to .40): 10 %. At the floor (b against w(1)): 20 %. At the stop rule (fade at peak < .02, collapse at o > .4): 10 %. No jump, the ends really differ by about 1e3 from the start, i.e. a mode growing faster than 59: 15 %.
+- The difference at peak 5 of the solution 1 ends (r53, 16 half echoes held) stays below 1e-3 up to peak 15: 85 %.
+
+## 08:35 UTC: linearity of |dF| at crossing 5 with the bracket width (r54)
+Family b, rounds 8, 12, 16 of the bisection (widths 1.5e-11, 1.9e-13, 2.3e-15), each pair stopped at step 30000, 2 runs at a time.
+Forecast: |dF| at crossing 5 = 5.5e6 x width within a factor 2 for all three (smooth dependence, no jump): 8e-5, 1e-6, 1.3e-8. Each run about 5 min at load 11. The pair at round 8 may differ in the number of crossings by 1.
+
+## 08:45 UTC: t5's no-echo forecast on the plateau after crossing 5 (r55, r54)
+r54 (scaling of |dF| at crossing 5 with the width, family b, rounds 8, 12, 16): 5.5e6 x width at rounds 8 and 12 (forecast 5.5e6 within a factor 2: hit).
+t5's forecast, r = |d phi / d ln t| = 1.44458 within 1 % and rate 1.68644 within 3 % on two families (J 80 traces of c and a, r55).
+My own forecast: the center's d phi / d ln s in the code's own normalization is not 1.44458 (the first look gives .21 on b's lo end) because the code's phi is scaled differently, so the check of r goes through the stationary solution of the code's own equations (Newton from the plateau) and not through the file's number. The rate: the difference at equal steps is dominated by the time shift (rate 1), which explains s^-0.95; at equal s the rate comes out near 1.686 (60 %), otherwise the plateau is not the solution without an echo (40 %).
+
+## 08:55 UTC: t5's uniform-collapse reading of the stay (r56, r55)
+Written before the runs finish. The reading: the stay is the uniform collapse j = 0 (r^2 = n/(n+1)), the rate of the difference at equal s is n/(n+1) because the
+edge's mismatch counts relative to conformal time eta ~ T^(n/(n+1)), and s is linear in T.
+- Floor (b lo, hi at floor factor 1/4 and 1/16, J 80; b at J 120 with the floor kept): mine, 55%: the plateau stays with the same r (within 1%) and
+  the rate moves, because the edge is no longer a characteristic and data from outside enters; 30%: nothing changes (the law's b is above the floor on the plateau
+  anyway); 15%: the run changes ending class.
+- J 120: the plateau's r and the rate agree with J 80 to 0.1%.
+- c and a at D 12: sqrt(2n) rc = .9535 within 1% and rate .909 within 3% on both, 85%.
+- Another D: r^2 = rate = n/(n+1) at that D (D 8: r .92582, rate .85714). No start at D 8 in this folder (cone files are D 12 only), so not run unless t5 sends one.
+
+## 09:00 UTC: t5's follow-up (exponent of the leaving size, c and a narrowed, a line of starts)
+- Floor x1.05 lo/hi, J 120 lo/hi: mine, 80%: same plateau (b = .51317, rc .21321, rate .909 within 1%); edge x moves by 1.05 so F(x) differs only by that map.
+- Exponent of s_leave against |p - p*| (b, rounds 8, 12, 16 and the ends, 1% of the field step -0.16256): 1.10 on both sides within .03, 65%.
+  Lower: the 1% bar is crossed in the departure's tail, where the departure of the ends is not yet a power of s alone; I expect .02 of bias.
+- c and a narrowed by three decades: both reach the uniform state with b = .5132 and 1-g peak .0079, 75%. The 25%: an end collapses or fades
+  before the stay (the aim law, q auto, ends the run).
+- Line of starts between solution 1 and solution 2's b family, five points: no sharp boundary; a mixed start shows echoes of the nearer solution
+  at p = 0 and ends on the uniform state after a threshold in p, 50%; the other 50%: at some mix the end is solution 1 (13.3 per half echo) and a boundary
+  falls between two neighbors.
+
+## 09:30 UTC: floor x1.05 and J 120 need their own bisections (r59, r60)
+The ends of r56 at floor 1.05 (same p as the floor 1 ends) both fade at crossing 4 with b = .525 = 1.05 w1: p* moves with the floor (and with J), so a control needs its own bisection.
+Floor 1.05: p* between -4e-9 and -1.3623e-9 (collapse side below) 70%. After bisection to a width giving 5 peaks, the plateau has the same rc (.2132 within 2 %) and the same rate (.909 within .03), b = 1.05 x .51317 = .5388 within 1 %, 60 %. The edge moves faster than the ingoing ray, so F(1) - F(0) is not -.16256 (the closed form does not apply at the edge), no forecast for it.
+J 120 (own bisection, bracket p* +- 5e-10): rc, b and rate as at J 80 within 1 %, 80 %.
+
+## 2026-12-31 23:06 UTC: finish round (t5: finish within two hours); ladder written after launch, before its results
+Ladder on c: |p - p*| = 1e-15 and 3e-16 at both ends (r62 lo_d1e-15 and hi_d1e-15 launched 22:42, lo_d3e-16 and hi_d3e-16 22:47 and after), J 80, same settings as the narrowed ends.
+- Each ladder run holds the uniform state and leaves at s_leave between the two narrowed points and the old points (4e-12 to 4e-8); the 6-run fit (3 per side at |p - p*| 3.7e-14, 1e-15 or 3e-16, 2.3e-17) gives slope 1.10 within .06 on each side, 60%. A lo end at 1e-15 may end in the other class if p* moved: 10%.
+- The narrowed a (r62, 5.4e-14) reaches the uniform state with b = .5132 and a stay of at least 3 decades, 70%.
+- Both a ends share 4 peaks with c and b (3 half echoes) and part at the fifth, 90%.
+
+### Scores of the 2026-12-31 round (written at the finish)
+| forecast | result | score |
+|---|---|---|
+| c and a narrowed by three decades both reach the uniform state with b .5132 and 1-g peak .0079 (75%) | c (4.6e-17): b .513166, peak .007863 at s 1e-8, five decades; a (5.4e-14): b .513159, peak .007858, five decades | hit |
+| c and a: sqrt(2n) rc = .9535 within 1% and rate .909 within 3% (85%) | c .95343 and .9091; a .95331 and .9091 (rows 1e-8) | hit |
+| exponent 1.10 within .03 on both sides, b rounds and ends (65%) | b not narrowed; on c two points per side: 1.168 and 1.054 | not tested as forecast, two-point slopes straddle 1.10 at +.07 and -.05 |
+| floor x1.05 and J 120 give the same plateau (80%) | the dd bisection at floor 1.05 stopped twice with no change of side; J 120 not started | not tested |
+| line of five starts: no sharp boundary (50%) | not run | not tested |
+| fade/collapse ends of a share 4 peaks with b and c, part at the fifth | a: .07659 .07486 .06969 .06686 shared, fifth .04207 (fade) and .40989 (collapse) | hit |
+| 3 runs per side on c fit the slope within .06 of 1.10 on each side (60%) | 4 runs per side: 1.1625 ± .0651 (below, +.062 from 1.10) and 1.0587 ± .0446 (above, -.041); leave-one-out half ranges are spreads over runs | mixed: above hit, below .002 outside .06, inside its own half range |
+| narrowed a stays at least 3 decades on the uniform state (70%) | five decades (rc within the table of section 12.2) | hit |
+| same-p run at J 60 shows the stay (not forecast; added to test the grid) | four shared peaks, then fades with b .5000, no stay (p* moves with J) | not a test of the stay |

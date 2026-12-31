@@ -1,0 +1,15 @@
+rc 0 : /home/nathan/Source/venv-1336dd/bin/python one_strength_jump.py selftest : planted growth 59 per 400 rows: ratio 59.000000 PASS; jump None PASS
+rc 1 : /home/nathan/Source/venv-1336dd/bin/python one_strength_jump.py selftest --mutate=jump : planted growth 59 per 400 rows: ratio 59.000000 PASS; jump 1500 FAIL
+rc 0 : /home/nathan/Source/venv-1336dd/bin/python one_strength_plateau.py selftest : planted rc 0.2132 lam 0.9092: read rc 0.21320 lam 0.90920 PASS
+rc 1 : /home/nathan/Source/venv-1336dd/bin/python one_strength_plateau.py selftest --mutate=step : planted rc 0.2132 lam 0.9092: read rc 0.21320 lam 0.92738 FAIL
+rc 0 : /home/nathan/Source/venv-1336dd/bin/python one_strength_exponent.py selftest : planted 1.1: read 1.1001 PASS
+rc 1 : /home/nathan/Source/venv-1336dd/bin/python one_strength_exponent.py selftest --mutate=enter : planted 1.1: read -0.0000 FAIL
+rc 0 : /home/nathan/Source/venv-1336dd/bin/python one_strength_slope.py selftest : planted 1.1: lo 1.1000 hi 1.1000 PASS
+rc 1 : /home/nathan/Source/venv-1336dd/bin/python one_strength_slope.py selftest --mutate=swap : planted 1.1: lo 0.9091 hi 0.9091 FAIL
+rc 0 : /home/nathan/Source/venv-1336dd/bin/python one_strength.py sidecheck : q kept between .15 and .40 from [0.0, 1.0]: 0.2343, want 0.2343 PASS
+rc 1 : /home/nathan/Source/venv-1336dd/bin/python one_strength.py sidecheck --mutate=zeroside : q kept between .15 and .40 from [0.0, 1.0]: 0.2343, want 0.2343 PASS
+rc 0 : python3 check_csv_makers.py : 1096 tracked CSVs: 994 named by a script, 176 covered by the registry (75 by both), 155 registry rows
+rc 1 : python3 check_csv_makers.py --mutate=plant : FAIL zz_planted_table.csv: named by no tracked script and covered by no row of data/csv_makers.csv
+rc 1 : python3 check_csv_makers.py --mutate=stale : FAIL data/csv_makers.csv: zz_no_such_table_*.csv matches no tracked CSV
+rc 1 : python3 check_csv_makers.py --mutate=gone : FAIL data/csv_makers.csv: hp/data/all_D_msteps.csv: maker zz_no_such_maker.py is not a tracked file
+rc 0 : python3 check_la_sites.py : check_la_sites: 398 files (370 under solver/proof, 28 outside it), 3215 sites, 3215 exempt (132 in the 30 files of the claim of #1159, 3083 
