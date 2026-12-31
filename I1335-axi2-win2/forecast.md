@@ -27,3 +27,14 @@ Bar: every run on the side that 2 m / r >= 0.85 of the same run gives (axi_horiz
 A failure is reported as it is, and the rule is not changed again.
 
 Expected to pass: 85 %.
+
+## Score (2026-12-31 07:45 UTC)
+
+| forecast | outcome |
+| --- | --- |
+| round data reach gam > 8 while 2 m / r goes to 1 (90 %) | held: the D = 3.9 run reaches 16 |
+| the closest black hole has gam below 5 and disperses or collapses smaller (70 %) | held: it disperses, gam 3.1 |
+| a bisection by the new rule gives a shrinking radius (55 %) | not run |
+| step 2, both D = 3.8 comparisons pass (65 %); D = 3.9 at 80 nodes (50 %) | not run |
+| step 3 reached (60 %) | not run |
+| the frozen rule passes on unseen runs (85 %) | **failed**: 1 of 12 finished runs changes side |
