@@ -10,6 +10,7 @@ choptuik-large-d.
 - `shoot2/`: second round (012080f58), VOID from its second D on: the root search did not reach its zero.
 - `shoot3/`, `shoot4/`, `shoot5/`: the good rounds, rates and eigenvectors, one npz per D and `shoot.jsonl`. Rows with
   `dip` under 1.5 or `change` over 1e-3 are no result (D 35 and up, D 3.4). `void*` folders are void.
+- `shoot_mutate/`: the shooting program's control at D 12, one metric coupling dropped; it returns no result (exit 1).
 - `grid/`: rates from the grid program (grid_mp.py, its copy here) at several resolutions, with each run's log and the
   states re-noded to its grid. The `l2_up*` files are stored runs copied in to be tested.
 - `series/`: the series runs, controls, sums, the table's log (`table.txt`) and the lock test. `planted_l1_*` are early
