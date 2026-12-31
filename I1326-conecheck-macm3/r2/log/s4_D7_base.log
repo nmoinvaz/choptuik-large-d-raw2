@@ -1,0 +1,27 @@
+  blocks, 1/condition (bound 1e-12): 0: 5e-11, 1: 3e-11, 2: 2e-14 -> 7e-12 with a shift of 8, 3: 3e-10, 4: 3e-08 with a shift of 112
+  it 1: step 4.16e-09  dw -5.87e-10  damping 1  Delta 6.9083101228514  160.2 s  factors 26.4 s (LU 22.3), 2.58 GB and 0.11 of columns, 4 passes to 6e-31 in 30.5 s, small system 204 with condition 4e+16 (bound 5e+27), 204 weak columns in quad-double 5 passes to 1e-63 in 63 s, smallest singular value about 5e-24, residual of the whole system 9e-52, the last of 1 sweeps changed the step by 2e-41
+  it 2: step 1.65e-15  dw +3.81e-17  damping 1  Delta 6.9083101228514  24.2 s  old factors
+  it 3: step 7.49e-22  dw +1.57e-23  damping 1  Delta 6.9083101228514  23.3 s  old factors
+  it 4: step 3.38e-28  dw +6.86e-30  damping 1  Delta 6.9083101228514  23.2 s  old factors
+  it 5: step 1.53e-34  dw +3.08e-36  damping 1  Delta 6.9083101228514  23.5 s  old factors
+  it 6: step 5.86e-41  dw +6.63e-42  damping 1  Delta 6.9083101228514  20.9 s  old factors
+D 7 M 81 N 30+30+30+30+90 uend 1.3 u0 0.00717 bend n1: Delta 6.9083101228514  start off by -4.5e-09    6 steps (1 LU), last 6e-41, residual 3e-49 (floor 2e-58)  tails N 4e-18 M 2e-08  cone 4.043 to 16.685  309 s, 5.2 GB  factors 26.4 s (LU 22.3), 2.58 GB and 0.11 of columns, 4 passes to 6e-31 in 30.5 s, small system 204 with condition 4e+16 (bound 5e+27), 204 weak columns in quad-double 5 passes to 1e-63 in 63 s, smallest singular value about 5e-24, residual of the whole system 9e-52, the last of 1 sweeps changed the step by 2e-41, at the cone the last coefficients are 9e-58, 1.8e-34 of that value
+      310.88 real       334.91 user        60.96 sys
+          5191483392  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1545645  page reclaims
+                  55  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2135  voluntary context switches
+             1019576  involuntary context switches
+       4188687214580  instructions retired
+       1295900623442  cycles elapsed
+          5047849280  peak memory footprint
+rc 0
