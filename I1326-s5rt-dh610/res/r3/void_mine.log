@@ -1,0 +1,4 @@
+/home/nathan/Source/out-s5low/target/quick/rtshoot newton res/r1/6.rts res/r3/mine.rts --kc=256 --ks=320 --weak=288 --tau_c=1e-9 --full=1 --iter=16 --noise=1e-22,1e-24,1e-26 --curve=1e-14 --pass=1e-9 --tol=1e-9 4 res/r3/mine.rts res/r1/6.rts
+rtshoot: rtshoot resid STATE | newton STATE OUT | regrid STATE OUT | convert STATE OUT --vars=W|w | mirror STATE OUT | sigma STATE... | svals STATE | predict OUT STATE... --to=D | modes STATE | jac STATE OUT | walk OUTDIR [STATE...] --to=D
+Command exited with non-zero status 2
+0.00 s, peak 4308 kB

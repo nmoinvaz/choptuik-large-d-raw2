@@ -1,0 +1,7 @@
+| run | start Δ | end | Δ | error by the rows | Jacobians |
+|---|---|---|---|---|---|
+| exact, two runs | 10.46596949097403926036586357 | SOLVED | 10.46596793779881941445593308 | 1.7e-8 | 7 |
+| fast, f64 factors | 10.46596949097403926036586357 | NOT SOLVED | 10.46596789732338856436613468 | - | 15 |
+| second start, stopped | 10.46602958469635424111533284 | not ended | 10.4660292021 (range 10.4660291361 to 10.4660318038 over the last 30 steps) | 1.5e-8 | 7 |
+| stored state, continued to 1e-26, stopped | 10.46599194707330118043714057 | not ended | 10.4659919311 (range 10.4659918799 to 10.4659920658 over the last 30 steps) | 9.1e-9 | 9 |
+| first end state, continued to 1e-26, stopped | 10.46596793779881941445593308 | not ended | 10.4659680839 (range 10.4659678009 to 10.4659680839 over the last 30 steps) | 3.0e-9 | 10 |
