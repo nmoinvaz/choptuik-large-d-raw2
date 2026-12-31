@@ -48,3 +48,9 @@ Scored 09:22: D 3.7 other nodes SOLVED in 1233 s (20-35 min: yes), agrees to 1e-
 
 ## 2026-12-31 09:22 UTC: D 3.6 on 160, 3 threads
 Forecast: 20 to 30 min, within 2e-9 of 17.154602918965, constraint below 1e-8.
+
+Scored 09:35: D 3.5 on 128 SOLVED in 1484 s (25-40 min: yes), 17.7829836218659 (17.80 +- 0.02: yes), constraint 5.7e-6 (3e-7 to 1e-6: no, much larger), top 5.6e-7 (yes).
+Predictor test on D 3.5: max |dz| 1.85e-2 for order 8 in 1/D, 2.62e-2 for order 8 in sqrt(D-3).
+
+## 2026-12-31 09:35 UTC: D 3.4 on 128, order 8 in 1/D, 2 threads
+Forecast: 22 to 40 min, Delta 18.45 +- 0.02, constraint 5e-6 to 5e-5, top quarter 8e-7 to 1.5e-6.
