@@ -15,3 +15,10 @@ Inputs were read from the raw-data folders I1326-exist2, I1326-lcert-dh370 (r4) 
 - `log/conv_261.txt`, `log/conv_135.txt`: the extrapolations of `conv`.
 - `log/lower_<group>.log` and `.json`: the power-iteration lower bound. `log/sets_base.txt`, `log/chain_261.txt`: outputs of `sets` and `chain`.
 - `log/rec261_n500.npz`: the recorded differences of run 1 (group 261, N 500, 10 steps), input of `ball`.
+- `ev/controls2.txt`: the controls of the follow-up (2027-01-01, after the rebase on main): `round` at groups 261, 260 and 146 (exit 0) and
+  with `--mutate=half` (exit 1); `run` and its `smallell`, `sign`, `sign2` mutations at groups 260 and 146. `ev/round.sh`, `ev/more.sh`
+  and `ev/more2.sh` are the scripts that ran them and the runs of groups 260 and 146; `ev/chain_groups2.txt` the chain test at
+  groups 260 and 146, seeds 1 and 2.
+- `log/g260_*`, `log/g146_*`, `log/lower_260.*`, `log/lower_146.*`, `log/conv_260.txt`, `log/conv_146.txt`, `log/round.log`: the runs
+  of groups 260 (N 2000, 4000, 8000) and 146 (N 1000, 2000, 4000) at 80 steps per part.
+- `forecast.md` carries a second forecast (20:55 UTC, before these runs) and its scoring.
