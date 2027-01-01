@@ -1,0 +1,8 @@
+Proposition 1: max over N = 1..40 of |U_N r / (nu f_N) - 1| = 3.52e-18 at nu 1e-20, r 1.7
+  ok
+first solution: r_1 = 1.6225220913868, miss 8.03e-31
+Proposition 2: eps 0.02: zero nu 0.03244365418, nu / (r_1 eps) = 0.99979083
+  ok
+Proposition 2: eps -0.02: zero nu -0.0324520676, nu / (r_1 eps) = 1.0000501
+  ok
+ALL OK

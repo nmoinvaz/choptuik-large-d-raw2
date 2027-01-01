@@ -1,0 +1,11 @@
+n = 2: sphere check (nabla^2 V + k_V^2 V)_phi = 0, div V = 0 at the test point
+  dR_ai / V_i over (J_a + m r^n A_a) / (2 r^n), at 3 points (a = t, a = r): (0.852839929772, 0.826195079120); (0.897268552091, 0.854545454545); (0.871777515870, 0.846449136276)
+  FAIL: dR_ai = (J_a + m r^n A_a) / (2 r^n)
+  ij part: dR_ij / (nabla_(i V_j) D_a(r^(n-1) f^a)) per point: [1.0, 1.0, 1.0] (one value at each point, same for all components)
+  ok: dR_ij has the sphere tensor nabla_(i V_j) times one factor
+n = 3: sphere check (nabla^2 V + k_V^2 V)_phi = 0, div V = 0 at the test point
+  dR_ai / V_i over (J_a + m r^n A_a) / (2 r^n), at 3 points (a = t, a = r): (0.785367008394, 0.789115969724); (0.851886909725, 0.850902336261); (0.775876185265, 0.752943269211)
+  FAIL: dR_ai = (J_a + m r^n A_a) / (2 r^n)
+  ij part: dR_ij / (nabla_(i V_j) D_a(r^(n-1) f^a)) per point: [0.6666666666666288, 0.5555555555555429, 1.25] (one value at each point, same for all components)
+  ok: dR_ij has the sphere tensor nabla_(i V_j) times one factor
+FAILED

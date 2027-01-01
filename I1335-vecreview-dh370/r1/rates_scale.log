@@ -1,0 +1,11 @@
+omega = 3.822135905, rho = 0.05; background u (2T + 2 + omega d_th) Z = 2 T (c Y), |mu| <= 9, residual per order j = 1..36 over the largest right side: max 2.1e+00 (j <= 3: 2.1e+00)
+  FAIL: background residual below 1e-5 (the state's harmonic cut M = 17 leaks inward, 3e-7 at worst)
+  l = 2 even: top stable rate +3.677407521 +0.000000000i (Im mod 2 omega), csv any -1.000000000 +3.822135905i, |diff| 6.0e+00
+  l = 2 odd : top stable rate +3.677407520 +3.822135905i (Im mod 2 omega), csv any -1.000000000 +0.000000000i, |diff| 6.0e+00
+  l = 3 even: top stable rate +2.677407521 +0.000000000i (Im mod 2 omega), csv any -2.000000000 +3.822135905i, |diff| 6.0e+00
+  l = 3 odd : top stable rate +2.677407520 +3.822135905i (Im mod 2 omega), csv any -2.000000000 +0.000000000i, |diff| 6.0e+00
+  l = 4 even: top stable rate +1.677407521 +0.000000000i (Im mod 2 omega), csv any -3.000000000 +3.822135905i, |diff| 6.0e+00
+  l = 4 odd : top stable rate +1.677407520 +3.822135905i (Im mod 2 omega), csv any -3.000000000 +0.000000000i, |diff| 6.0e+00
+  map s_t -> s_t + 1, even: tensor eigenvalues with Re s >= -2.5: 21; without a vector partner: 3, of them s_t = -i mu omega (chi constant in u, Q = 0: the kernel): 3 at [7.644272j, 0j, -7.644272j]
+  map s_t -> s_t + 1, odd: tensor eigenvalues with Re s >= -2.5: 14; without a vector partner: 2, of them s_t = -i mu omega (chi constant in u, Q = 0: the kernel): 2 at [-3.822136j, 3.822136j]
+FAILED
