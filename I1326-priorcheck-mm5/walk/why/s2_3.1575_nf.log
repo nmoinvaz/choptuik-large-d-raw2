@@ -1,0 +1,6 @@
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.1575_G1.txt D 3.1575 start period 9.1103036490663019812e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [372, 372, 372, 372, 393, 435, 477, 498, 477, 498, 498, 456, 456, 435, 414, 393, 393, 372, 372, 372]
+  it 0 residual 5.44e-3 (points 5.4e-3 series 4.6e-7) -> 4.68e-5 step 1.000 of 5.32e-3 dh +2.697e-6 period 9.1103090435518043111e+00 next 2.7e-5 dh +4.0e-7  steps 2132 292 s
+  it 1 residual 4.68e-5 (points 4.7e-5 series 2.9e-8) -> 1.62e-9 step 1.000 of 2.67e-5 dh +4.015e-7 period 9.1103098466047890673e+00 next 5.9e-9 dh -4.9e-11  steps 2132 283 s frozen
+       same matrix: residual 5.10e-13 period 9.1103098465069412677e+00 next 7.3e-13
+       same matrix: residual 5.19e-17 period 9.1103098465069550454e+00 next 5.2e-17
+SOLVED D 3.1575 period 9.11030984650695504538958e+00 /Users/nathan/Source/out-priorcheck/flow/walk/why/s2_3.1575_nf.txt 592 s

@@ -1,0 +1,25 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_6.925781250000_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_6.925781250000_G1.txt d=6.925781250000 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_6.925781250000_start.txt D 6.92578125 start period 4.2352712379434209774e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [213, 213, 213, 213, 196, 196, 196, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213]
+  it 0 residual 5.01e-4 (points 6.5e-6 series 5.0e-4) -> 1.84e-7 step 1.000 of 6.35e-4 dh -2.536e-5 period 4.2352205199133820700e+00 next 1.8e-7 dh -1.1e-8  steps 410 24 s
+  it 1 residual 1.84e-7 (points 3.7e-10 series 1.8e-7) -> 5.64e-15 step 1.000 of 1.80e-7 dh -1.133e-8 period 4.2352204972603525278e+00 next 4.9e-15 dh +2.0e-15  steps 410 20 s frozen
+       same matrix: residual 5.48e-22 period 4.2352204972603565248e+00 next 5.1e-22
+SOLVED D 6.92578125 period 4.23522049726035652475748e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_6.925781250000_G1.txt 46 s
+       45.91 real        43.94 user         0.06 sys
+            40615936  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3105  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                9279  involuntary context switches
+        667689514520  instructions retired
+        161890467663  cycles elapsed
+            33620376  peak memory footprint
+END rc 0

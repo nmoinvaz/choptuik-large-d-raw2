@@ -1,0 +1,13 @@
+/Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/start/s3_4_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.05_G1.txt d=4.05 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/start/s3_4_G1.txt D 4.05 start period 1.1324972345423805237e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [281, 281, 281, 298, 315, 332, 349, 332, 349, 349, 332, 332, 315, 298, 298, 298, 281, 281, 281, 281]
+  it 0 residual 3.58e-1 (points 3.6e-1 series 9.3e-3) -> 2.94e-1 step 0.263 of 1.14e0 dh -1.369e-1 period 1.1252907618611513904e+01 next 5.6e-1 dh -9.1e-2  steps 862 77 s
+  it 1 residual 2.94e-1 (points 2.9e-1 series 6.9e-3) -> 2.06e-1 step 0.316 of 9.51e-1 dh -7.117e-2 period 1.1207994991665442563e+01 next 5.6e-1 dh -4.8e-2  steps 945 72 s
+  it 2 residual 2.06e-1 (points 2.1e-1 series 4.7e-3) -> 1.37e-1 step 0.920 of 3.26e-1 dh -4.652e-2 period 1.1122395615726921449e+01 next 1.5e-1 dh +4.3e-3  steps 1055 79 s
+  it 3 residual 1.37e-1 (points 1.4e-1 series 1.7e-3) -> 3.82e-2 step 1.000 of 1.87e-1 dh +1.263e-2 period 1.1147652909600778444e+01 next 5.1e-2 dh +2.1e-3  steps 1003 81 s
+  it 4 residual 3.82e-2 (points 3.8e-2 series 4.3e-4) -> 3.96e-3 step 1.000 of 4.49e-2 dh +2.940e-3 period 1.1153531975852489816e+01 next 6.8e-3 dh +3.4e-4  steps 1019 80 s
+  it 5 residual 3.96e-3 (points 4.0e-3 series 3.1e-5) -> 4.49e-5 step 1.000 of 7.07e-3 dh +3.567e-4 period 1.1154245472977042173e+01 next 3.7e-5 dh +1.6e-6  steps 1019 79 s
+  it 6 residual 4.49e-5 (points 4.5e-5 series 5.2e-7) -> 4.63e-10 step 1.000 of 3.70e-5 dh +1.592e-6 period 1.1154248657266805488e+01 next 3.2e-10 dh +1.2e-12  steps 1019 86 s frozen
+       same matrix: residual 5.39e-15 period 1.1154248657269304267e+01 next 2.8e-15
+       same matrix: residual 8.27e-20 period 1.1154248657269305955e+01 next 5.4e-20
+SOLVED D 4.05 period 1.11542486572693059554710e+01 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.05_G1.txt 574 s
+END rc 0

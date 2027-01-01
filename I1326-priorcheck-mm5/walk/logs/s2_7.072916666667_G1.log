@@ -1,0 +1,25 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_7.072916666667_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_7.072916666667_G1.txt d=7.072916666667 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_7.072916666667_start.txt D 7.072916666667 start period 4.1587709074667771109e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [213, 213, 213, 213, 196, 196, 196, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213]
+  it 0 residual 5.79e-4 (points 5.9e-6 series 5.8e-4) -> 2.18e-7 step 1.000 of 7.57e-4 dh -2.449e-5 period 4.1587219291467517086e+00 next 2.1e-7 dh -1.3e-8  steps 414 21 s
+  it 1 residual 2.18e-7 (points 3.1e-10 series 2.2e-7) -> 7.34e-15 step 1.000 of 2.07e-7 dh -1.334e-8 period 4.1587219024598026224e+00 next 6.1e-15 dh +1.9e-15  steps 414 23 s frozen
+       same matrix: residual 4.55e-22 period 4.1587219024598064297e+00 next 4.0e-22
+SOLVED D 7.072916666667 period 4.15872190245980642971216e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_7.072916666667_G1.txt 46 s
+       45.60 real        44.88 user         0.06 sys
+            45023232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3374  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                6335  involuntary context switches
+        674228356635  instructions retired
+        165240731092  cycles elapsed
+            38093208  peak memory footprint
+END rc 0

@@ -1,0 +1,23 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_4.43125_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_4.43125_G2.txt d=4.43125 n0=26 nn=30 nf=22 k=60 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_4.43125_G1.txt D 4.43125 start period 6.8381712823127329193e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 307, 307, 328, 328, 349, 307, 328, 328, 328, 328, 328, 328, 328, 307, 307, 307, 307, 307, 307]
+  it 0 residual 4.26e-8 (points 2.7e-9 series 4.3e-8) -> 8.40e-17 step 1.000 of 4.38e-8 dh +1.955e-13 period 6.8381712823131238920e+00 next 9.7e-17 dh +1.0e-17  steps 945 158 s
+SOLVED D 4.43125 period 6.83817128231312389201696e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_4.43125_G2.txt 164 s
+      164.50 real       155.16 user         0.37 sys
+           108806144  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6837  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               45060  involuntary context switches
+       1782466654785  instructions retired
+        442625201813  cycles elapsed
+            76038600  peak memory footprint
+END rc 0

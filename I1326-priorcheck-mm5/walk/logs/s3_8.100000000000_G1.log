@@ -1,0 +1,25 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_8.100000000000_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_8.100000000000_G1.txt d=8.100000000000 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_8.100000000000_start.txt D 8.1 start period 4.7438296463502987541e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [213, 213, 213, 213, 196, 196, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213, 213]
+  it 0 residual 1.54e-3 (points 1.2e-5 series 1.5e-3) -> 2.96e-6 step 1.000 of 1.83e-3 dh -6.098e-5 period 4.7437076913183684070e+00 next 2.7e-6 dh -1.2e-7  steps 499 32 s
+  it 1 residual 2.96e-6 (points 6.8e-10 series 3.0e-6) -> 4.82e-13 step 1.000 of 2.73e-6 dh -1.241e-7 period 4.7437074430550299087e+00 next 4.4e-13 dh +1.6e-13  steps 499 29 s frozen
+       same matrix: residual 4.12e-19 period 4.7437074430553428497e+00 next 3.9e-19
+SOLVED D 8.1 period 4.74370744305534284971034e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_8.100000000000_G1.txt 64 s
+       63.73 real        57.80 user         0.10 sys
+            47529984  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3527  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               16651  involuntary context switches
+        811770641957  instructions retired
+        203733699515  cycles elapsed
+            32588184  peak memory footprint
+END rc 0

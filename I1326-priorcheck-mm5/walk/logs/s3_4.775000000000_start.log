@@ -1,0 +1,24 @@
+/Users/nathan/Source/out-priorcheck/flow/target/release/flow_period predict /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.775000000000_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.7_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.625000000000_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.55_G1.txt d=4.775000000000
+start at D 4.775 period 9.075985620280323e+00
+END rc 0
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period predict /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.775000000000_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.7_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.625000000000_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.55_G1.txt d=4.775000000000
+start at D 4.775 period 9.075985620280323e+00
+       33.21 real        33.10 user         0.04 sys
+             6848512  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 614  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                3499  involuntary context switches
+        404985550672  instructions retired
+        111923010044  cycles elapsed
+             5439896  peak memory footprint
+END rc 0

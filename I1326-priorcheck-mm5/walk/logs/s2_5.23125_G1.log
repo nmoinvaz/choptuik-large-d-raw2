@@ -1,0 +1,26 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_5.23125_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_5.23125_G1.txt d=5.23125 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_5.23125_start.txt D 5.23125 start period 5.6170408183283353688e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [230, 230, 230, 247, 247, 213, 230, 230, 247, 247, 247, 247, 230, 230, 230, 230, 230, 230, 230, 230]
+  it 0 residual 8.90e-4 (points 4.1e-4 series 8.9e-4) -> 1.35e-6 step 1.000 of 2.05e-3 dh -1.862e-4 period 5.6166683735522929464e+00 next 1.2e-5 dh -3.3e-7  steps 495 40 s
+  it 1 residual 1.35e-6 (points 9.2e-7 series 1.3e-6) -> 1.08e-10 step 1.000 of 1.24e-5 dh -3.829e-7 period 5.6166676078027467636e+00 next 5.8e-10 dh +2.6e-10  steps 495 30 s frozen
+       same matrix: residual 5.38e-15 period 5.6166676083155515440e+00 next 1.8e-14
+       same matrix: residual 2.43e-19 period 5.6166676083155346135e+00 next 2.1e-18
+SOLVED D 5.23125 period 5.61666760831553461346945e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_5.23125_G1.txt 73 s
+       73.42 real        69.43 user         0.15 sys
+            60620800  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4925  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               19956  involuntary context switches
+        926299377529  instructions retired
+        229683784883  cycles elapsed
+            47202712  peak memory footprint
+END rc 0

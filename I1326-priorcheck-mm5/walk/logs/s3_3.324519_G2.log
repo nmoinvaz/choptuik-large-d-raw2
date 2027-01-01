@@ -1,0 +1,25 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_3.324519_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_3.324519_G2.txt d=3.324519 n0=26 nn=30 nf=22 k=60 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_3.324519_G1.txt D 3.324519 start period 1.4086888961241185046e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [412, 412, 412, 433, 475, 517, 559, 559, 580, 559, 538, 517, 496, 496, 475, 454, 454, 433, 412, 412]
+  it 0 residual 3.31e-4 (points 3.3e-4 series 2.7e-8) -> 1.28e-7 step 1.000 of 2.60e-4 dh +1.568e-8 period 1.4086888992593893014e+01 next 1.9e-8 dh +1.6e-9  steps 2178 662 s
+  it 1 residual 1.28e-7 (points 1.3e-7 series 3.4e-10) -> 7.17e-15 step 1.000 of 1.89e-8 dh +1.583e-9 period 1.4086888995759293915e+01 next 2.0e-14 dh -2.4e-16  steps 2178 575 s frozen
+       same matrix: residual 1.70e-21 period 1.4086888995759293427e+01 next 4.9e-21
+SOLVED D 3.324519 period 1.40868889957592934270399e+01 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_3.324519_G2.txt 1258 s
+     1258.18 real      1080.03 user         1.98 sys
+           347209728  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               38748  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              326184  involuntary context switches
+      15660241388577  instructions retired
+       3891030214929  cycles elapsed
+           279184008  peak memory footprint
+END rc 0

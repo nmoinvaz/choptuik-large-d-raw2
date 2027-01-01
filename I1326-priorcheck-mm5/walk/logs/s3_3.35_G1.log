@@ -1,0 +1,30 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_3.35_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_3.35_G1.txt d=3.35 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_3.35_start.txt D 3.35 start period 1.3973882269759832619e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [315, 315, 332, 349, 383, 417, 451, 434, 451, 451, 434, 417, 400, 383, 383, 366, 349, 349, 332, 332]
+  it 0 residual 2.45e-1 (points 2.4e-1 series 3.5e-4) -> 1.22e-1 step 0.500 of 1.55e-1 dh +5.552e-3 period 1.3979434592911501352e+01 next 4.6e-2 dh +8.0e-4  steps 1430 302 s
+  it 1 residual 1.22e-1 (points 1.2e-1 series 1.8e-4) -> 6.09e-2 step 0.500 of 4.13e-2 dh -2.519e-3 period 1.3976915213836426430e+01 next 2.5e-2 dh -1.5e-3  steps 1479 292 s
+  it 2 residual 6.09e-2 (points 6.1e-2 series 9.2e-5) -> 3.59e-3 step 1.000 of 3.40e-2 dh -2.075e-3 period 1.3972765214206109451e+01 next 8.0e-3 dh -2.5e-4  steps 1476 277 s
+  it 3 residual 3.59e-3 (points 3.6e-3 series 3.4e-6) -> 2.24e-4 step 1.000 of 8.38e-3 dh -2.205e-4 period 1.3972324220499425735e+01 next 3.9e-5 dh -3.3e-7  steps 1477 284 s
+  it 4 residual 2.24e-4 (points 2.2e-4 series 1.0e-7) -> 2.56e-8 step 1.000 of 3.90e-5 dh -3.036e-7 period 1.3972323613357452889e+01 next 5.7e-8 dh -6.0e-10  steps 1477 214 s frozen
+       same matrix: residual 9.79e-12 period 1.3972323612152624117e+01 next 2.2e-11
+       same matrix: residual 4.23e-15 period 1.3972323612153126578e+01 next 9.9e-15
+       same matrix: residual 1.80e-18 period 1.3972323612153126381e+01 next 4.2e-18
+SOLVED D 3.35 period 1.39723236121531263806186e+01 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_3.35_G1.txt 1398 s
+     1398.05 real      1194.75 user         2.58 sys
+           225591296  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               45568  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              421304  involuntary context switches
+      15387179005081  instructions retired
+       3888863656709  cycles elapsed
+           193774096  peak memory footprint
+END rc 0

@@ -1,0 +1,27 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.2175_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.2175_G1.txt d=3.2175 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.2175_start.txt D 3.2175 start period 9.1178483283520085205e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [315, 315, 315, 332, 349, 366, 400, 417, 400, 417, 400, 400, 383, 366, 349, 349, 332, 332, 315, 315]
+  it 0 residual 3.63e-2 (points 3.6e-2 series 5.6e-5) -> 8.49e-4 step 1.000 of 1.11e-2 dh -3.127e-4 period 9.1172229250792409464e+00 next 3.0e-3 dh -4.6e-5  steps 1201 138 s
+  it 1 residual 8.49e-4 (points 8.5e-4 series 6.0e-8) -> 5.86e-6 step 1.000 of 2.72e-3 dh -4.185e-5 period 9.1171392257234991943e+00 next 3.0e-6 dh +7.7e-8  steps 1221 141 s
+  it 2 residual 5.86e-6 (points 5.9e-6 series 7.1e-9) -> 2.40e-11 step 1.000 of 3.01e-6 dh +7.751e-8 period 9.1171393807345158007e+00 next 6.8e-11 dh -5.2e-13  steps 1221 125 s frozen
+       same matrix: residual 2.75e-16 period 9.1171393807334744526e+00 next 1.0e-15
+       same matrix: residual 3.95e-21 period 9.1171393807334744804e+00 next 1.4e-20
+SOLVED D 3.2175 period 9.11713938073347448041915e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.2175_G1.txt 419 s
+      418.53 real       416.30 user         0.50 sys
+           199884800  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               25268  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               54452  involuntary context switches
+       6794000542722  instructions retired
+       1577580938163  cycles elapsed
+           152502800  peak memory footprint
+END rc 0

@@ -1,0 +1,42 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period predict /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.1175_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.1375_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.1575_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.1775_G1.txt d=3.1175
+start at D 3.1175 period 9.060319133409624e+00
+       50.57 real        50.21 user         0.04 sys
+             8978432  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 744  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                5547  involuntary context switches
+        642858627376  instructions retired
+        186157568395  cycles elapsed
+             7176600  peak memory footprint
+END rc 0
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period predict /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.1175_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.127500000000_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.1375_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.1575_G1.txt d=3.1175
+start at D 3.1175 period 9.058002013123464e+00
+       43.27 real        43.24 user         0.02 sys
+             8257536  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 700  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+                1107  involuntary context switches
+        662784710904  instructions retired
+        165137023016  cycles elapsed
+             6603136  peak memory footprint
+END rc 0

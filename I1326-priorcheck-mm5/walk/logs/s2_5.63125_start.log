@@ -1,0 +1,21 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period predict /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_5.63125_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_5.53125_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_5.43125_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_5.33125_G1.txt d=5.63125
+start at D 5.63125 period 5.177871156735448e+00
+       26.35 real        24.68 user         0.05 sys
+             6356992  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 586  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                6508  involuntary context switches
+        271912684122  instructions retired
+         77875275999  cycles elapsed
+             5226904  peak memory footprint
+END rc 0

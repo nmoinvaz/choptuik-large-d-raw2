@@ -1,0 +1,26 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_5.6_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_5.6_G1.txt d=5.6 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_5.6_start.txt D 5.6 start period 7.3328627290813924292e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [230, 230, 247, 247, 264, 230, 247, 247, 247, 247, 247, 247, 247, 247, 230, 230, 230, 230, 230, 230]
+  it 0 residual 3.21e-3 (points 2.8e-4 series 3.2e-3) -> 9.38e-6 step 1.000 of 5.57e-3 dh -1.425e-4 period 7.3325778179629673844e+00 next 6.6e-5 dh +6.6e-5  steps 604 51 s
+  it 1 residual 9.38e-6 (points 8.0e-7 series 9.4e-6) -> 3.14e-9 step 1.000 of 7.55e-5 dh +7.546e-5 period 7.3327287285675439588e+00 next 7.7e-9 dh +5.6e-9  steps 604 51 s frozen
+       same matrix: residual 3.52e-13 period 7.3327287397794325310e+00 next 2.5e-12
+       same matrix: residual 2.48e-16 period 7.3327287397843811100e+00 next 5.1e-16
+SOLVED D 5.6 period 7.33272873978438110996129e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_5.6_G1.txt 106 s
+      105.99 real        99.58 user         0.23 sys
+            70942720  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6116  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               29332  involuntary context switches
+       1188908194999  instructions retired
+        298345183100  cycles elapsed
+            63848880  peak memory footprint
+END rc 0

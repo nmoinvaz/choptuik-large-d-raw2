@@ -1,0 +1,26 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.2975_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.2975_G1.txt d=3.2975 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.2975_start.txt D 3.2975 start period 9.0527707099708099171e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [298, 298, 315, 315, 332, 366, 383, 400, 383, 400, 383, 383, 366, 349, 332, 332, 315, 315, 315, 315]
+  it 0 residual 7.54e-3 (points 7.5e-3 series 3.0e-5) -> 4.81e-5 step 1.000 of 3.60e-3 dh -1.404e-4 period 9.0524898125911536269e+00 next 1.6e-4 dh -5.2e-6  steps 1101 149 s
+  it 1 residual 4.81e-5 (points 4.8e-5 series 1.2e-8) -> 3.26e-8 step 1.000 of 1.63e-4 dh -5.160e-6 period 9.0524794918247619010e+00 next 1.3e-8 dh +6.3e-10  steps 1118 146 s
+  it 2 residual 3.26e-8 (points 3.3e-8 series 4.0e-11) -> 8.07e-16 step 1.000 of 1.32e-8 dh +6.265e-10 period 9.0524794930778075891e+00 next 2.5e-15 dh -2.1e-17  steps 1118 169 s frozen
+       same matrix: residual 7.78e-23 period 9.0524794930778075471e+00 next 2.1e-22
+SOLVED D 3.2975 period 9.05247949307780754714509e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.2975_G1.txt 478 s
+      477.77 real       407.96 user         0.78 sys
+           179634176  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               22911  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              135750  involuntary context switches
+       5775986464519  instructions retired
+       1458098359375  cycles elapsed
+           129073656  peak memory footprint
+END rc 0

@@ -1,0 +1,70 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.0975_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.0975_G1.txt d=3.0975 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.0975_start.txt D 3.0975 start period 9.0095363080296152188e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [332, 332, 332, 349, 366, 400, 434, 451, 434, 451, 451, 434, 400, 400, 383, 366, 366, 349, 349, 349]
+  it 0 residual 5.14e-1 (points 5.1e-1 series 1.4e-4) -> 5.12e-1 step 0.329 of 9.13e-1 dh -1.848e-3 period 9.0083221261594006698e+00 next 5.5e-1 dh -1.7e-3  steps 1602 186 s
+  it 1 residual 5.12e-1 (points 5.1e-1 series 9.8e-5) -> 3.01e-1 step 0.449 of 6.68e-1 dh -3.361e-3 period 9.0053018453470414118e+00 next 3.7e-1 dh -2.2e-3  steps 1648 197 s
+  it 2 residual 3.01e-1 (points 3.0e-1 series 1.0e-4) -> 4.11e-1 step 0.126 of 2.37e0 dh -9.742e-3 period 9.0028401449710162617e+00 next 1.6e0 dh -7.0e-3  steps 1646 177 s
+  it 3 residual 4.11e-1 (points 4.1e-1 series 1.2e-4) -> 4.79e-1 step 0.173 of 1.73e0 dh -8.008e-3 period 9.0000685767680199015e+00 next 1.3e0 dh -6.1e-3  steps 1640 176 s
+  it 4 residual 4.79e-1 (points 4.8e-1 series 1.4e-4) -> 4.94e-1 step 0.151 of 1.99e0 dh -8.321e-3 period 8.9975599333374115086e+00 next 1.7e0 dh -6.9e-3  steps 1636 183 s
+  it 5 residual 4.94e-1 (points 4.9e-1 series 1.6e-4) -> 5.03e-1 step 0.123 of 2.43e0 dh -9.357e-3 period 8.9952534078661258261e+00 next 2.1e0 dh -8.1e-3  steps 1633 193 s
+  it 6 residual 5.03e-1 (points 5.0e-1 series 1.9e-4) -> 5.09e-1 step 0.105 of 2.85e0 dh -1.023e-2 period 8.9931026101488236511e+00 next 2.5e0 dh -9.1e-3  steps 1634 175 s
+  it 7 residual 5.09e-1 (points 5.1e-1 series 2.1e-4) -> 5.12e-1 step 0.092 of 3.26e0 dh -1.096e-2 period 8.9910854171605149993e+00 next 2.9e0 dh -9.9e-3  steps 1636 177 s
+  it 8 residual 5.12e-1 (points 5.1e-1 series 2.3e-4) -> 5.13e-1 step 0.082 of 3.64e0 dh -1.159e-2 period 8.9891751532684404540e+00 next 3.3e0 dh -1.1e-2  steps 1639 182 s
+  it 9 residual 5.13e-1 (points 5.1e-1 series 2.5e-4) -> 5.15e-1 step 0.075 of 4.01e0 dh -1.212e-2 period 8.9873598290651402778e+00 next 3.7e0 dh -1.1e-2  steps 1637 173 s
+  it 10 residual 5.15e-1 (points 5.1e-1 series 2.7e-4) -> 5.16e-1 step 0.068 of 4.42e0 dh -1.260e-2 period 8.9856479385428056854e+00 next 4.1e0 dh -1.2e-2  steps 1640 192 s
+  it 11 residual 5.16e-1 (points 5.2e-1 series 2.8e-4) -> 5.17e-1 step 0.064 of 4.71e0 dh -1.303e-2 period 8.9839862830595956381e+00 next 4.4e0 dh -1.2e-2  steps 1644 190 s
+NOT SOLVED D 3.0975 period 8.98398628305959563812257e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.0975_G1.txt 2216 s
+     2215.70 real      2214.24 user         1.12 sys
+           218742784  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               93788  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               51570  involuntary context switches
+      41186359348759  instructions retired
+       8362083970598  cycles elapsed
+           179667496  peak memory footprint
+END rc 1
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.0975_start.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.0975_G1.txt d=3.0975 n0=20 nn=24 nf=18 k=50 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.0975_start.txt D 3.0975 start period 9.0077330536329308273e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [332, 332, 332, 349, 366, 400, 434, 451, 434, 451, 451, 434, 400, 400, 383, 366, 366, 349, 349, 349]
+  it 0 residual 2.05e-1 (points 2.0e-1 series 5.0e-5) -> 2.18e-1 step 0.116 of 1.29e0 dh +4.627e-3 period 9.0088108829949252975e+00 next 1.0e0 dh +3.8e-3  steps 1593 205 s
+  it 1 residual 2.18e-1 (points 2.2e-1 series 5.0e-5) -> 2.83e-1 step 0.404 of 7.43e-1 dh -3.119e-3 period 9.0062917883678212301e+00 next 5.3e-1 dh -2.3e-3  steps 1640 185 s
+  it 2 residual 2.83e-1 (points 2.8e-1 series 4.9e-5) -> 2.89e-1 step 0.011 of 7.08e0 dh +3.170e-2 period 9.0069632956033955522e+00 next 7.0e0 dh +3.2e-2  steps 1640 219 s
+  it 3 residual 2.89e-1 (points 2.9e-1 series 5.1e-5) -> 2.90e-1 step 0.005 of 8.17e0 dh +3.759e-2 period 9.0073082896465285678e+00 next 8.1e0 dh +3.7e-2  steps 1644 230 s
+  it 4 residual 2.90e-1 (points 2.9e-1 series 5.2e-5) -> 2.91e-1 step 0.006 of 6.21e0 dh +2.884e-2 period 9.0076565245396816511e+00 next 6.2e0 dh +2.9e-2  steps 1640 205 s
+  it 5 residual 2.91e-1 (points 2.9e-1 series 5.2e-5) -> 2.95e-1 step 0.020 of 3.82e0 dh +1.788e-2 period 9.0083580969974816619e+00 next 3.8e0 dh +1.8e-2  steps 1637 209 s
+  it 6 residual 2.95e-1 (points 2.9e-1 series 5.4e-5) -> 2.59e-1 step 0.125 of 1.51e-1 dh +5.633e-4 period 9.0084989210002034354e+00 next 1.0e-1 dh -6.1e-4  steps 1638 209 s
+  it 7 residual 2.59e-1 (points 2.6e-1 series 4.7e-5) -> 1.73e-1 step 0.480 of 3.12e-1 dh -1.694e-3 period 9.0068720627399705836e+00 next 9.0e-2 dh +3.4e-4  steps 1626 190 s
+  it 8 residual 1.73e-1 (points 1.7e-1 series 3.7e-5) -> 9.48e-2 step 0.500 of 1.32e-1 dh +5.614e-4 period 9.0074334970070975131e+00 next 1.6e-2 dh +1.5e-5  steps 1616 229 s
+  it 9 residual 9.48e-2 (points 9.5e-2 series 2.0e-5) -> 3.65e-3 step 1.000 of 6.12e-2 dh -2.516e-4 period 9.0069302202306610174e+00 next 7.0e-3 dh +4.2e-5  steps 1597 242 s
+  it 10 residual 3.65e-3 (points 3.7e-3 series 1.9e-6) -> 4.24e-5 step 1.000 of 4.94e-3 dh +3.233e-5 period 9.0069948853615453446e+00 next 6.2e-5 dh -2.5e-7  steps 1602 196 s
+  it 11 residual 4.24e-5 (points 4.2e-5 series 6.8e-9) -> 3.26e-9 step 1.000 of 6.25e-5 dh -2.555e-7 period 9.0069943742667134430e+00 next 4.8e-9 dh +3.0e-11  steps 1602 193 s frozen
+       same matrix: residual 5.18e-13 period 9.0069943743276663830e+00 next 3.8e-13
+       same matrix: residual 3.99e-17 period 9.0069943743276631413e+00 next 1.1e-17
+SOLVED D 3.0975 period 9.00699437432766314129116e+00 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s2_3.0975_G1.txt 2531 s
+     2531.48 real      2488.79 user         2.02 sys
+           251969536  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               95815  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              190364  involuntary context switches
+      42111060807372  instructions retired
+       9082693090234  cycles elapsed
+           184959504  peak memory footprint
+END rc 0

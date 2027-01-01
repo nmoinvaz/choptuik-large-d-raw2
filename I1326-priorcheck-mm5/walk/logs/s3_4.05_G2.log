@@ -1,0 +1,6 @@
+/Users/nathan/Source/out-priorcheck/flow/target/release/flow_period solve /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.05_G1.txt /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.05_G2.txt d=4.05 n0=26 nn=30 nf=22 k=60 tol=1e-15 it=12
+/Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.05_G1.txt D 4.05 start period 1.1154248657269305955e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [328, 349, 349, 370, 391, 412, 433, 412, 433, 412, 412, 391, 391, 370, 370, 349, 349, 349, 349, 349]
+  it 0 residual 1.60e-8 (points 1.3e-8 series 1.6e-8) -> 6.29e-15 step 1.000 of 4.99e-8 dh +5.333e-12 period 1.1154248657279972226e+01 next 5.0e-15 dh +5.1e-16  steps 1475 226 s
+  it 1 residual 6.29e-15 (points 6.3e-15 series 4.5e-17) -> 1.80e-26 step 1.000 of 4.95e-15 dh +5.051e-16 period 1.1154248657279973236e+01 next 8.5e-25 dh +1.7e-27  steps 1475 199 s frozen
+SOLVED D 4.05 period 1.11542486572799732362773e+01 /Users/nathan/Source/out-priorcheck/flow/walk/sol/s3_4.05_G2.txt 433 s
+END rc 0

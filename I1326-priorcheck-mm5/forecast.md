@@ -61,3 +61,27 @@ Time. About 1 CPU minute a Newton step on G1, 1 GB. The two walks together about
 Question: does a printed error that grows with --prior mark a wrong period? One exact Jacobian at each stored state, noise 1e-12, priors 1e-3 and 1e-5.
 Forecast: ratio above 10 at all three (D 5 and D 4 of solution 4, right; D 6.25 of solution 5, off by 1.8e-8), since the stored noise-1e-12 stages
 print errors near 1e-6 whatever the point. About 1.2 h in all on 3 threads.
+
+## Scores (04:45 UTC)
+
+Pilot, second setup (pilot_result.csv): D 6 ratio over 10 forecast, 1 found: wrong. D 5 and D 4 under 3, 1 found: right. D 6.25 unsure, 1 found.
+The test did not tell the known cases apart, so no point of the 201 was tested and the expected-flagged counts have no score.
+Noise 1e-12 (diag_result.csv): ratio above 10 at all three forecast; 45.9, 100 and 17.5 found: right.
+
+## Which grid setting carries the difference at D 3.1575 (08:35 UTC, before the runs)
+Forecast: nn or nf, not k; 4 solves, 2 at a time, about 25 min.
+
+## D 3.1575 with nf=26 on the second grid (08:49 UTC, before the run)
+Forecast: the distance from the stored period drops from 3.0e-7 to about 1e-8 (under 5e-8). About 20 min.
+
+Scores (09:09 UTC): nf carries 6.197e-6 of 6.197e-6, n0 9e-14, nn 8e-16, k 8e-15: right. nf=26 leaves 1.6e-8 from the stored period: right.
+
+## Second grid at D 3.0975, solution 2 (written 10:40 UTC, 19 min into the run)
+From the ratio of the second grid's difference at D 3.1375 and 3.1175 (1.0e-6, 3.7e-6): it ends about 1.3e-5 below the stored period, inside
+the first-to-second grid difference of about 1e-4. Time: 35 to 45 min from 10:21.
+
+## Scores of the flow walks and of D 3.0975 (10:50 UTC)
+Reach: solution 3 down to 3.17 (3.05 forecast) and up to 8.5 (right); solution 2 down to 3.0975 (3.01 forecast) and up to 8 (right). Short at the low end.
+Failures: solution 3 has 1 (range 0 to 10: right; at D 3.7, not where forecast). Solution 2 has none (range 0 to 8: right), once 16 rows are read at their D_solved.
+Time: about 5 h forecast; the solves ran from 02:42 to 10:48 UTC, 24 solve hours in all, and did not finish: wrong.
+D 3.0975, second grid: 1.42e-5 below the stored period (1.3e-5 forecast: right), grid difference 1.0e-4; it ended 27 min after 10:21 (35 to 45 forecast: wrong).
