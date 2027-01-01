@@ -1,0 +1,20 @@
+solution 3: N 224, 8 segments of 1460 RK4 steps, start period 11.3249723454, built in 7s
+  f64  0 period 11.325026385233 |R| 1.11e-05 period step 5.4e-05 next/this 8.2e-01 factor 0.5 92s
+  f64  1 period 11.324850864184 |R| 8.34e-06 period step 1.8e-04 next/this 4.0e-01 factor 0.25 173s
+  f64  2 period 11.324956780646 |R| 4.22e-06 period step 1.1e-04 next/this 9.5e-02 factor 0.5 248s
+  f64  3 period 11.324853826213 |R| 2.68e-07 period step 1.0e-04 next/this 6.5e-01 factor 1 314s
+  f64  4 period 11.324988200870 |R| 5.12e-07 period step 1.3e-04 next/this 4.7e-02 factor 1 380s
+  f64  5 period 11.324987971055 |R| 4.52e-07 period step 2.3e-07 next/this 7.6e-01 factor 0.125 390s
+  f64  6 period 11.324987047570 |R| 3.39e-07 period step 9.2e-07 next/this 7.5e-01 factor 0.25 461s
+  f64  7 period 11.324987004609 |R| 3.34e-07 period step 4.3e-08 next/this 5.9e-01 factor 0.015625 539s
+float64 ends at period 11.324987004609, |R| 3.34e-07 (stalled); the period moves 1.15e+10 per unit of residual (2-norm), 1.15e+10 with multisolver.weak_directions; times 1e-14 that is 1.2e-04
+the residual is taken in double-double
+  residual in double-double 3.34e-07, in float64 3.34e-07, apart 2.5e-11 724s
+  dd  0 period 11.324972338343 |R| 3.25e-07 period step 1.5e-05 next/this 1.4e-04 factor 1 858s
+  dd  1 period 11.324972344934 |R| 5.74e-11 period step 6.6e-09 next/this 3.5e-02 factor 1 888s
+  dd  2 period 11.324972345080 |R| 3.57e-12 period step 1.5e-10 next/this 3.0e-04 factor 1 917s
+  dd  3 period 11.324972345080 |R| 5.86e-16 period step 9.4e-14 next/this 3.6e-02 factor 1 947s
+double-double ends at period 11.324972345080, -1.5e-05 from float64
+period 11.324972345080, minus the file's -3.63e-10; |R| 5.86e-16 in dd; the period moves 1.15e+10 per unit of residual
+field at the center 1.658408, largest 2m/r 0.548151; rates ln|mu|/T, largest first (c: a complex pair): 3.09253 2.19063 1.67934 1.12753 1.00000 0.71262 0.23232
+ok   solution 3 against the file's period 11.3249723454 (1121s)

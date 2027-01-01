@@ -1,0 +1,23 @@
+solution 3: N 224, 8 segments of 1458 RK4 steps, start period 11.3136473731, built in 9s
+  f64  0 period 11.317943195040 |R| 1.98e-03 period step 4.3e-03 next/this 6.1e-01 factor 0.5 115s
+  f64  1 period 11.318244855158 |R| 1.49e-03 period step 3.0e-04 next/this 4.9e-01 factor 0.25 225s
+  f64  2 period 11.322887240815 |R| 7.30e-04 period step 4.6e-03 next/this 3.1e-01 factor 0.5 331s
+  f64  3 period 11.324082319040 |R| 3.67e-04 period step 1.2e-03 next/this 6.2e-01 factor 0.5 438s
+  f64  4 period 11.323715059584 |R| 2.76e-04 period step 3.7e-04 next/this 8.7e-01 factor 0.25 558s
+  f64  5 period 11.322838749775 |R| 2.60e-04 period step 8.8e-04 next/this 9.8e-01 factor 0.0625 669s
+  f64  6 period 11.321645185298 |R| 2.58e-04 period step 1.2e-03 next/this 9.9e-01 factor 0.015625 787s
+/Users/nathan/Source/out-repro/in/expert/shoot.py:11: RuntimeWarning: overflow encountered in exp
+  c=s.c; d=c.P@h; g=np.exp(c.Q@(d*d*s.iy)); gb=c.A@g; g1=c.e1@gb; ix=np.exp(-l)/2
+/Users/nathan/Source/out-repro/in/expert/shoot.py:12: RuntimeWarning: invalid value encountered in subtract
+  return ((gb-s.y*g1)*(c.D@h)+(g-gb)*d*s.iy)*ix, 1-g1*ix
+float64 ends at period 11.321645185298, |R| 2.58e-04 (stalled); the period moves 1.09e+12 per unit of residual (2-norm), 1.09e+12 with multisolver.weak_directions; times 1e-14 that is 1.1e-02
+the residual is taken in double-double
+  residual in double-double 2.58e-04, in float64 2.58e-04, apart 2.5e-11 1052s
+/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_dd.py:52: RuntimeWarning: overflow encountered in ldexp
+  return np.ldexp(y[0], k.astype(int)), np.ldexp(y[1], k.astype(int))
+/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_dd.py:52: RuntimeWarning: invalid value encountered in cast
+  return np.ldexp(y[0], k.astype(int)), np.ldexp(y[1], k.astype(int))
+  dd  0 period 11.320276190127 |R| 2.61e-04 period step 1.4e-03 next/this 1.0e+00 factor 0.00390625 1504s
+  dd  1 period 11.284616243324 |R| 1.11e-02 period step 3.6e-02 next/this 1.3e-01 factor 0.0078125 1828s
+  dd  2 period 11.206546504251 |R| 4.93e-02 period step 7.8e-02 next/this 8.3e-01 factor 0.125 2018s
+  dd  3 period 11.185177680764 |R| 4.93e-02 period step 2.1e-02 next/this 9.9e-01 factor 0.015625 2293s

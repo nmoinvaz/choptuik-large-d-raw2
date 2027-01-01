@@ -1,0 +1,8 @@
+solution 4: N 256, 8 segments of 2639 RK4 steps, start period 15.0115190519, built in 10s
+  f64  0 period 15.011977510457 |R| 3.14e-05 period step 4.6e-04 next/this 3.6e-01 factor 0.5 286s
+  f64  1 period 15.012281554795 |R| 3.24e-05 period step 3.0e-04 next/this 7.3e-01 factor 1 552s
+/Users/nathan/Source/out-repro/in/expert/shoot.py:11: RuntimeWarning: overflow encountered in exp
+  c=s.c; d=c.P@h; g=np.exp(c.Q@(d*d*s.iy)); gb=c.A@g; g1=c.e1@gb; ix=np.exp(-l)/2
+/Users/nathan/Source/out-repro/in/expert/shoot.py:12: RuntimeWarning: invalid value encountered in subtract
+  return ((gb-s.y*g1)*(c.D@h)+(g-gb)*d*s.iy)*ix, 1-g1*ix
+  f64  2 period 15.013242910036 |R| 1.21e-03 period step 9.6e-04 next/this 9.1e-01 factor 0.0625 857s

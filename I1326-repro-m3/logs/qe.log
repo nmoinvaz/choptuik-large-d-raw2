@@ -1,0 +1,1 @@
+/Users/nathan/Source/out-repro/run/run.sh: line 6: 53952 Terminated: 15          nice -n 10 /Users/nathan/Source/venv-repro/bin/python -u solver/newmath/restart_harmonics.py solve $k --N=$N "$@" --state=$R/$name.npz --solver=$I/expert --data=$I/solution_harmonics.csv > $R/$name.log 2>&1

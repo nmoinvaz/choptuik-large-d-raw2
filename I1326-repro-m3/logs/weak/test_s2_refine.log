@@ -1,0 +1,10 @@
+solution 2: N 104, 8 segments of 219 RK4 steps, start period 7.6963085225, built in 6s
+  residual in double-double 6.07e-06, in float64 6.07e-06, apart 2.4e-12 10s
+  the float64 Jacobian along its 6 weakest directions (singular values up to 1.6e-05) was off by up to 3.8e-09 27s
+  dd  0 period 7.696309326706 |R| 1.74e-10 period step 8.0e-07 next/this 1.1e-02 factor 1 29s
+  dd  1 period 7.696309349150 |R| 1.71e-12 period step 2.2e-08 next/this 9.9e-03 factor 1 31s
+  dd  2 period 7.696309348940 |R| 1.54e-14 period step 2.1e-10 next/this 4.5e-03 factor 1 33s
+  dd  3 period 7.696309348941 |R| 7.59e-17 period step 8.3e-13 next/this 9.5e-03 factor 1 36s
+period 7.696309348941, minus the file's +8.26e-07; |R| 7.59e-17 in dd; the period moves 7.75e+05 per unit of residual
+field at the center 1.149784, largest 2m/r 0.549533; rates ln|mu|/T, largest first (c: a complex pair): 2.87742 1.76137 1.11295 1.00000 0.33899 0.00000 -0.00000
+FAIL solution 2 against the file's period 7.6963085225 (40s)

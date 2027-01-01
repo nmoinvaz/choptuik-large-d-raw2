@@ -1,0 +1,14 @@
+ok   solution 2, N 128: field at the center off by 5.97e-08, cone radius by 7.66e-09 (relative), at 8 times, time shift -1.3e-08
+s2_N128 exit 0
+ok   solution 2, N 152: field at the center off by 3.43e-09, cone radius by 7.69e-10 (relative), at 8 times, time shift -1.5e-10
+s2_N152 exit 0
+FAIL solution 3, N 152: field at the center off by 5.18e-05, cone radius by 8.19e-05 (relative), at 8 times, time shift -1.8e-05
+s3_N152 exit 1
+ok   solution 3, N 200: field at the center off by 2.52e-08, cone radius by 2.89e-08 (relative), at 8 times, time shift -4.9e-09
+s3_N200 exit 0
+ok   solution 3, N 224: field at the center off by 1.85e-09, cone radius by 7.01e-10 (relative), at 8 times, time shift 1.0e-10
+s3_N224 exit 0
+ok   solution 3, N 256: field at the center off by 3.66e-10, cone radius by 7.17e-11 (relative), at 8 times, time shift 3.6e-11
+s3_N256_from224 exit 0
+FAIL solution 3, N 256: field at the center off by 9.49e-01, cone radius by 1.29e-01 (relative), at 8 times, time shift 7.2e-02
+mutate=sign exit 1

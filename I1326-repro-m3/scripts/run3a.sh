@@ -1,0 +1,2 @@
+#!/bin/sh
+for a in "3 128" "3 176" "3 224"; do set -- $a; f=/Users/nathan/Source/out-repro/run/s$1_N$2_y1; OPENBLAS_NUM_THREADS=6 VECLIB_MAXIMUM_THREADS=6 nice -n 10 /Users/nathan/Source/venv-repro/bin/python -u solver/newmath/restart_harmonics.py solve $1 --N=$2 --M=192 --ymax=1 --state=$f.npz --solver=/Users/nathan/Source/out-repro/in/expert --data=/Users/nathan/Source/out-repro/in/solution_harmonics.csv > $f.log 2>&1; echo "N $2 exit $?"; done

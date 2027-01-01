@@ -1,0 +1,9 @@
+solution 3: N 176, 8 segments of 913 RK4 steps, start period 11.3249723451, built in 0s
+  residual in double-double 2.08e-07, in float64 2.08e-07, apart 8.4e-12 21s
+  dd  0 period 11.324972140642 |R| 1.61e-11 period step 2.0e-07 next/this 3.6e-01 factor 1 91s
+  dd  1 period 11.324970137497 |R| 1.39e-10 period step 2.0e-06 next/this 8.6e-05 factor 1 146s
+  dd  2 period 11.324970137674 |R| 2.40e-14 period step 1.8e-10 next/this 1.5e-04 factor 1 162s
+  dd  3 period 11.324970137674 |R| 3.64e-18 period step 2.8e-14 next/this 2.1e-04 factor 1 179s
+period 11.324970137674, minus the file's -2.21e-06; |R| 3.64e-18 in dd; the period moves 8.88e+09 per unit of residual
+field at the center 1.658408, largest 2m/r 0.548121; rates ln|mu|/T, largest first (c: a complex pair): 3.09253 2.19063 1.67934 1.12753 1.00000 0.71262 0.23232
+FAIL solution 3 against the file's period 11.3249723454 (266s)

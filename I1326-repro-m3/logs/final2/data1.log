@@ -1,0 +1,6 @@
+solution 1: period 3.4454524022, from the cone values alone: gbar >= 2.0764, largest 2m/r 0.3348
+  surface l = 0.9, carried to l = 1 by its slope: cone radius off by 6.25e-03 (relative), field on the cone off by 2.66e-01
+  surface l = 0.98, carried to l = 1 by its slope: cone radius off by 1.68e-04 (relative), field on the cone off by 6.06e-03
+  surface l = 0.99, carried to l = 1 by its slope: cone radius off by 4.03e-05 (relative), field on the cone off by 1.42e-03
+  the last two taken together (the miss is quadratic in 1 - l): cone radius off by 2.24e-06, field on the cone by 1.20e-04
+ok   the march from the center values alone meets the radius and the field of the cone

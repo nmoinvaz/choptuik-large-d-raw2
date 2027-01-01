@@ -1,0 +1,20 @@
+solution 4: N 256, 8 segments of 2639 RK4 steps, start period 15.0115190519, built in 10s
+  f64  0 period 15.011520085266 |R| 1.58e-08 period step 1.0e-06 next/this 1.7e-03 factor 1 without 95 directions below 0.01 278s
+  f64  1 period 15.011520085326 |R| 2.63e-09 period step 6.0e-11 next/this 6.5e-04 factor 1 without 95 directions below 0.01 286s
+  f64  0 period 15.011520046124 |R| 1.73e-10 period step 3.9e-08 next/this 5.5e-04 factor 1 without 68 directions below 0.0001 299s
+  f64  1 period 15.011520046122 |R| 1.12e-11 period step 1.7e-12 next/this 1.3e-02 factor 1 without 68 directions below 0.0001 307s
+  f64  0 period 15.011520107850 |R| 2.61e-10 period step 6.2e-08 next/this 2.8e-01 factor 1 without 55 directions below 1e-06 319s
+  f64  1 period 15.011520108571 |R| 1.60e-12 period step 7.2e-10 next/this 6.1e-02 factor 1 without 58 directions below 1e-06 581s
+  f64  2 period 15.011520108566 |R| 1.62e-12 period step 5.5e-12 next/this 7.3e-01 factor 0.25 without 58 directions below 1e-06 606s
+  f64  0 period 15.011520122433 |R| 1.32e-06 period step 1.4e-08 next/this 9.3e-02 factor 1 without 29 directions below 1e-08 618s
+  f64  1 period 15.011520117175 |R| 2.40e-07 period step 5.3e-09 next/this 1.4e-01 factor 1 without 29 directions below 1e-08 626s
+  f64  2 period 15.011520122063 |R| 3.05e-08 period step 4.9e-09 next/this 2.1e-01 factor 1 without 29 directions below 1e-08 634s
+  f64  3 period 15.011519267560 |R| 3.73e-08 period step 8.5e-07 next/this 8.4e-03 factor 1 without 29 directions below 1e-08 907s
+  f64  4 period 15.011519267463 |R| 3.61e-08 period step 9.7e-11 next/this 9.1e-01 factor 0.03125 without 29 directions below 1e-08 956s
+  f64  5 period 15.011519280389 |R| 9.50e-10 period step 1.3e-08 next/this 4.1e-02 factor 1 without 29 directions below 1e-08 1194s
+  f64  6 period 15.011519280395 |R| 9.47e-10 period step 5.8e-12 next/this 8.8e-01 factor 0.00390625 without 29 directions below 1e-08 1252s
+  residual in double-double 1.04e-09, in float64 9.47e-10, apart 1.0e-10 1333s
+  dd  0 period 15.011516545709 |R| 2.94e-06 period step 2.7e-06 next/this 3.3e-01 factor 1 without 19 directions below 1e-09 1703s
+  dd  1 period 15.011516915783 |R| 1.86e-06 period step 3.7e-07 next/this 1.9e-01 factor 1 without 19 directions below 1e-09 2013s
+  dd  2 period 15.011516422888 |R| 3.48e-07 period step 4.9e-07 next/this 2.3e-01 factor 1 without 19 directions below 1e-09 2087s
+  dd  3 period 15.011516850192 |R| 1.23e-06 period step 4.3e-07 next/this 3.2e-01 factor 1 without 19 directions below 1e-09 2399s

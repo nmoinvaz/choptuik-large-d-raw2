@@ -1,0 +1,21 @@
+solution 3: N 128, 8 segments of 471 RK4 steps, start period 11.3249723454, built in 6s
+  f64  0 period 11.325321669354 |R| 2.89e-05 period step 3.5e-04 next/this 8.6e-01 factor 0.5 13s
+  f64  1 period 11.325225318751 |R| 2.20e-05 period step 9.6e-05 next/this 6.8e-01 factor 0.25 21s
+  f64  2 period 11.325005888574 |R| 1.86e-05 period step 2.2e-04 next/this 8.7e-01 factor 0.25 29s
+  f64  3 period 11.324246114348 |R| 1.50e-04 period step 7.6e-04 next/this 2.6e-01 factor 1 35s
+  f64  4 period 11.321876047589 |R| 2.35e-04 period step 2.4e-03 next/this 4.5e-02 factor 1 42s
+  f64  6 period 11.323088582482 |R| 3.36e-06 period step 1.2e-03 next/this 3.1e-02 factor 1 54s
+  f64  7 period 11.323050201792 |R| 1.75e-07 period step 3.8e-05 next/this 1.1e-01 factor 1 54s
+  f64  8 period 11.323045833059 |R| 2.12e-08 period step 4.4e-06 next/this 4.7e-01 factor 1 54s
+  f64  9 period 11.323047772705 |R| 1.17e-11 period step 1.9e-06 next/this 5.7e-01 factor 1 61s
+  f64 10 period 11.323048059441 |R| 9.06e-12 period step 2.9e-07 next/this 4.3e-01 factor 0.25 69s
+float64 ends at period 11.323048059441, |R| 9.06e-12 (stalled); the period moves 3.97e+09 per unit of residual (2-norm), 3.97e+09 with multisolver.weak_directions; times 1e-14 that is 4.0e-05
+the residual is taken in double-double
+  residual in double-double 2.34e-11, in float64 9.06e-12, apart 1.5e-11 94s
+  dd  0 period 11.323079333893 |R| 2.32e-09 period step 3.1e-05 next/this 3.6e-05 factor 1 111s
+  dd  1 period 11.323079335134 |R| 9.11e-14 period step 1.2e-09 next/this 2.6e-02 factor 1 116s
+  dd  2 period 11.323079335104 |R| 3.25e-15 period step 2.9e-11 next/this 1.0e-04 factor 1 121s
+double-double ends at period 11.323079335104, +3.1e-05 from float64
+period 11.323079335104, minus the file's -1.89e-03; |R| 3.25e-15 in dd; the period moves 3.97e+09 per unit of residual
+field at the center 1.658458, largest 2m/r 0.548165; rates ln|mu|/T, largest first (c: a complex pair): 3.09294 2.19091 1.67949 1.12762 1.00000 0.71259 0.23190
+FAIL solution 3 against the file's period 11.3249723454 (139s)

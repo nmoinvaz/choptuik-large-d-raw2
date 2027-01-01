@@ -1,0 +1,20 @@
+solution 3: N 176, 8 segments of 913 RK4 steps, start period 11.3249723454, built in 9s
+  f64  0 period 11.324973582776 |R| 1.89e-09 period step 1.2e-06 next/this 5.8e-05 factor 1 without 54 directions below 0.01 53s
+  f64  1 period 11.324973582778 |R| 1.62e-09 period step 2.0e-12 next/this 8.5e-04 factor 1 without 54 directions below 0.01 55s
+  f64  0 period 11.324973619070 |R| 9.48e-11 period step 3.6e-08 next/this 3.2e-04 factor 1 without 38 directions below 0.0001 58s
+  f64  1 period 11.324973619081 |R| 9.17e-11 period step 1.1e-11 next/this 2.7e-02 factor 1 without 38 directions below 0.0001 60s
+  f64  0 period 11.324973463963 |R| 5.11e-10 period step 1.6e-07 next/this 1.2e-03 factor 1 without 16 directions below 1e-06 63s
+  f64  1 period 11.324973463801 |R| 1.05e-12 period step 1.6e-10 next/this 3.1e-01 factor 1 without 16 directions below 1e-06 65s
+  f64  2 period 11.324973463999 |R| 1.03e-12 period step 2.0e-10 next/this 2.5e-01 factor 1 without 16 directions below 1e-06 107s
+  f64  3 period 11.324973464000 |R| 1.03e-12 period step 4.5e-13 next/this 8.9e-01 factor 0.0078125 without 16 directions below 1e-06 167s
+  f64  4 period 11.324973464040 |R| 1.03e-12 period step 4.0e-11 next/this 7.4e-01 factor 1 without 16 directions below 1e-06 211s
+  f64  0 period 11.324973553233 |R| 8.73e-10 period step 8.9e-08 next/this 1.6e-02 factor 1 without 6 directions below 1e-08 214s
+  f64  1 period 11.324973558109 |R| 1.29e-12 period step 4.9e-09 next/this 4.4e-01 factor 1 without 6 directions below 1e-08 217s
+  f64  2 period 11.324973557991 |R| 1.25e-12 period step 1.2e-10 next/this 9.2e-01 factor 0.0625 without 6 directions below 1e-08 273s
+  f64  3 period 11.324973558091 |R| 1.10e-12 period step 1.0e-10 next/this 8.3e-01 factor 0.0625 without 6 directions below 1e-08 330s
+  residual in double-double 7.45e-12, in float64 1.10e-12, apart 8.5e-12 418s
+  dd  0 period 11.324970137615 |R| 2.90e-10 period step 3.4e-06 next/this 1.2e-05 factor 1 495s
+  dd  1 period 11.324970137674 |R| 7.65e-15 period step 5.9e-11 next/this 1.2e-03 factor 1 512s
+period 11.324970137674, minus the file's -2.21e-06; |R| 7.65e-15 in dd; the period moves 8.88e+09 per unit of residual
+field at the center 1.658408, largest 2m/r 0.548121; rates ln|mu|/T, largest first (c: a complex pair): 3.09253 2.19063 1.67934 1.12753 1.00000 0.71262 0.23231
+FAIL solution 3 against the file's period 11.3249723454 (610s)

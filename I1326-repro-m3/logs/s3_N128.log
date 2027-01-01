@@ -1,0 +1,53 @@
+solution 3: N 128, 8 segments of 471 RK4 steps, start period 11.3249723454, built in 3s
+  f64  0 period 11.325005258423 |R| 5.55e-05 period step 3.3e-05 next/this 8.5e-01 factor 0.25 13s
+  f64  1 period 11.325002961266 |R| 3.15e-05 period step 2.3e-06 next/this 7.3e-01 factor 0.5 23s
+  f64  2 period 11.324446071389 |R| 2.89e-05 period step 5.6e-04 next/this 7.9e-01 factor 0.5 33s
+  f64  3 period 11.323732809709 |R| 3.23e-05 period step 7.1e-04 next/this 9.3e-01 factor 0.125 45s
+  f64  4 period 11.322347321737 |R| 7.84e-04 period step 1.4e-03 next/this 6.9e-01 factor 0.5 54s
+  f64  5 period 11.321564339138 |R| 1.28e-03 period step 7.8e-04 next/this 9.3e-01 factor 0.25 65s
+  f64  6 period 11.319431888637 |R| 1.37e-03 period step 2.1e-03 next/this 9.0e-01 factor 0.125 77s
+  f64  7 period 11.316695414503 |R| 1.46e-03 period step 2.7e-03 next/this 9.0e-01 factor 0.125 90s
+  f64  8 period 11.313098056329 |R| 1.59e-03 period step 3.6e-03 next/this 9.0e-01 factor 0.125 102s
+  f64  9 period 11.308302620336 |R| 1.79e-03 period step 4.8e-03 next/this 9.1e-01 factor 0.125 113s
+  f64 10 period 11.301897716038 |R| 2.11e-03 period step 6.4e-03 next/this 9.1e-01 factor 0.125 125s
+  f64 11 period 11.293386763221 |R| 2.57e-03 period step 8.5e-03 next/this 9.1e-01 factor 0.125 137s
+  f64 12 period 11.282152979364 |R| 3.24e-03 period step 1.1e-02 next/this 9.1e-01 factor 0.125 149s
+  f64 13 period 11.267348072689 |R| 4.20e-03 period step 1.5e-02 next/this 9.2e-01 factor 0.125 161s
+  f64 14 period 11.247519018964 |R| 5.64e-03 period step 2.0e-02 next/this 9.3e-01 factor 0.125 173s
+  f64 15 period 11.219060713762 |R| 8.19e-03 period step 2.8e-02 next/this 9.5e-01 factor 0.125 186s
+/Users/nathan/Source/out-repro/in/expert/shoot.py:11: RuntimeWarning: overflow encountered in exp
+  c=s.c; d=c.P@h; g=np.exp(c.Q@(d*d*s.iy)); gb=c.A@g; g1=c.e1@gb; ix=np.exp(-l)/2
+/Users/nathan/Source/out-repro/in/expert/shoot.py:12: RuntimeWarning: invalid value encountered in subtract
+  return ((gb-s.y*g1)*(c.D@h)+(g-gb)*d*s.iy)*ix, 1-g1*ix
+  f64 16 period 11.191343050670 |R| 1.01e-02 period step 2.8e-02 next/this 9.7e-01 factor 0.0625 199s
+  f64 17 period 11.167756609090 |R| 1.15e-02 period step 2.4e-02 next/this 9.8e-01 factor 0.03125 213s
+  f64 18 period 11.108137878476 |R| 2.77e-02 period step 6.0e-02 next/this 9.5e-01 factor 0.0625 226s
+  f64 19 period 11.117849624637 |R| 4.41e-02 period step 9.7e-03 next/this 8.5e-01 factor 0.125 238s
+  f64 20 period 11.133762692444 |R| 4.43e-02 period step 1.6e-02 next/this 8.9e-01 factor 0.125 251s
+  f64 21 period 11.142767005423 |R| 4.28e-02 period step 9.0e-03 next/this 7.1e-01 factor 0.25 263s
+  f64 22 period 11.055809002763 |R| 3.97e-02 period step 8.7e-02 next/this 8.6e-01 factor 0.5 274s
+  f64 23 period 11.063569054857 |R| 4.66e-02 period step 7.8e-03 next/this 7.1e-01 factor 0.25 286s
+  f64 24 period 11.058671652023 |R| 3.58e-02 period step 4.9e-03 next/this 8.6e-01 factor 0.25 298s
+  f64 25 period 11.024056177421 |R| 3.23e-02 period step 3.5e-02 next/this 5.7e-01 factor 1 308s
+  f64 26 period 11.019491840413 |R| 2.33e-02 period step 4.6e-03 next/this 1.8e-01 factor 1 319s
+  f64 28 period 11.073871727070 |R| 2.48e-02 period step 5.4e-02 next/this 4.6e-01 factor 0.125 339s
+  f64 29 period 11.080592850094 |R| 1.37e-02 period step 6.7e-03 next/this 8.7e-01 factor 0.5 350s
+  f64 30 period 11.112406910037 |R| 1.05e-02 period step 3.2e-02 next/this 3.5e-01 factor 0.5 361s
+  f64 31 period 11.160549209374 |R| 1.05e-02 period step 4.8e-02 next/this 3.7e-01 factor 1 372s
+  f64 32 period 11.202345187639 |R| 5.62e-03 period step 4.2e-02 next/this 1.9e-01 factor 1 383s
+  f64 34 period 11.234582732240 |R| 4.24e-03 period step 3.2e-02 next/this 5.8e-01 factor 1 400s
+  f64 35 period 11.267235502795 |R| 4.72e-03 period step 3.3e-02 next/this 7.6e-01 factor 0.5 411s
+/Users/nathan/Source/out-repro/in/expert/shoot.py:11: RuntimeWarning: overflow encountered in multiply
+  c=s.c; d=c.P@h; g=np.exp(c.Q@(d*d*s.iy)); gb=c.A@g; g1=c.e1@gb; ix=np.exp(-l)/2
+  f64 36 period 11.270864257445 |R| 4.71e-03 period step 3.6e-03 next/this 1.0e+00 factor 0.0078125 423s
+float64 ends at period 11.270864257445, |R| 4.71e-03 (stalled); the period moves 1.06e+11 per unit of residual (2-norm), 1.06e+11 with multisolver.weak_directions; times 1e-14 that is 1.1e-03
+the residual is taken in double-double
+  residual in double-double 4.71e-03, in float64 4.71e-03, apart 1.5e-11 452s
+/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_dd.py:52: RuntimeWarning: invalid value encountered in cast
+  return np.ldexp(y[0], k.astype(int)), np.ldexp(y[1], k.astype(int))
+/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_dd.py:52: RuntimeWarning: overflow encountered in ldexp
+  return np.ldexp(y[0], k.astype(int)), np.ldexp(y[1], k.astype(int))
+double-double ends at period 11.270864257445, +0.0e+00 from float64
+period 11.270864257445, minus the file's -5.41e-02; |R| 4.71e-03 in dd; the period moves 1.06e+11 per unit of residual
+field at the center 1.657288, largest 2m/r 0.548614; rates ln|mu|/T, largest first (c: a complex pair): 3.10043 2.20367 1.67926 1.13153 0.99958 0.71318 0.22516
+FAIL solution 3 against the file's period 11.3249723454 (540s)

@@ -1,0 +1,12 @@
+solution 2: N 104, 8 segments of 219 RK4 steps, start period 7.6963085225, built in 7s
+/Users/nathan/Source/out-repro/in/expert/shoot.py:11: RuntimeWarning: overflow encountered in exp
+  c=s.c; d=c.P@h; g=np.exp(c.Q@(d*d*s.iy)); gb=c.A@g; g1=c.e1@gb; ix=np.exp(-l)/2
+/Users/nathan/Source/out-repro/in/expert/shoot.py:12: RuntimeWarning: invalid value encountered in subtract
+  return ((gb-s.y*g1)*(c.D@h)+(g-gb)*d*s.iy)*ix, 1-g1*ix
+/Users/nathan/Source/out-repro/in/expert/shoot2.py:10: RuntimeWarning: overflow encountered in exp
+  c=s.c; y=s.y; iy=s.iy; d=c.P@h; dd=c.P@H; g=np.exp(c.Q@(d*d*iy)); dg=g*(c.Q@(2*d*iy*dd)); gb=c.A@g; dgb=c.A@dg; g1=c.e1@gb; dg1=c.e1@dgb; ix=np.exp(-l)/2
+/Users/nathan/Source/out-repro/in/expert/shoot2.py:11: RuntimeWarning: invalid value encountered in subtract
+  hy=c.D@h; w=gb-y*g1; S=(g-gb)*d*iy; f=w*hy+S
+/Users/nathan/Source/out-repro/in/expert/shoot2.py:12: RuntimeWarning: invalid value encountered in subtract
+  df=(dgb-y*dg1)*hy+w*(c.D@H)+((dg-dgb)*d+(g-gb)*dd)*iy
+FAIL solution 2: the integration of a segment blows up from this start

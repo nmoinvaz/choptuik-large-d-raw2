@@ -1,0 +1,35 @@
+start |R| 4.50e-05, 13s
+  tau 1e-02 cut 70 it 0 period 15.011520020567 |R| 3.09e-06 step 5.3e-05 next/this 1.2e-03 factor 1 80s
+  tau 1e-02 cut 70 it 1 period 15.011520021739 |R| 4.42e-08 step 6.2e-08 next/this 2.4e-02 factor 1 83s
+  tau 1e-02 cut 70 it 2 period 15.011520021712 |R| 4.42e-08 step 1.5e-09 next/this 5.5e-04 factor 1 85s
+  tau 1e-04 cut 49 it 0 period 15.011519655450 |R| 4.69e-08 step 6.5e-06 next/this 1.1e-03 factor 1 88s
+  tau 1e-04 cut 49 it 1 period 15.011519654939 |R| 7.33e-10 step 7.0e-09 next/this 1.4e-01 factor 1 90s
+  tau 1e-06 cut 42 it 1 period 15.011516588810 |R| 2.76e-05 step 1.8e-04 next/this 1.3e-01 factor 1 177s
+  tau 1e-06 cut 42 it 2 period 15.011516137460 |R| 8.29e-06 step 2.5e-05 next/this 2.7e-01 factor 1 179s
+  tau 1e-06 cut 42 it 3 period 15.011518796458 |R| 5.89e-05 step 2.9e-04 next/this 4.1e-01 factor 1 245s
+  tau 1e-06 cut 42 it 4 period 15.011518747440 |R| 3.14e-05 step 2.2e-04 next/this 3.1e-01 factor 1 325s
+  tau 1e-06 cut 42 it 5 period 15.011519445937 |R| 2.36e-05 step 1.8e-04 next/this 2.2e-01 factor 1 394s
+  tau 1e-06 cut 42 it 6 period 15.011519295330 |R| 1.05e-05 step 1.3e-04 next/this 1.6e-01 factor 1 458s
+  tau 1e-06 cut 42 it 7 period 15.011519088075 |R| 2.03e-06 step 2.0e-05 next/this 1.0e-01 factor 1 460s
+  tau 1e-06 cut 42 it 8 period 15.011519066394 |R| 2.43e-07 step 2.0e-06 next/this 6.6e-02 factor 1 463s
+  tau 1e-06 cut 42 it 9 period 15.011519064947 |R| 1.55e-08 step 1.3e-07 next/this 5.2e-02 factor 1 465s
+  tau 1e-06 cut 42 it 10 period 15.011519064869 |R| 8.20e-10 step 6.9e-09 next/this 1.5e-01 factor 1 468s
+  tau 1e-06 cut 42 it 11 period 15.011519064860 |R| 3.46e-10 step 1.0e-09 next/this 4.9e-01 factor 1 471s
+  tau 1e-08 cut 21 it 0 period 15.011559057580 |R| 7.82e-04 step 9.3e-04 next/this 3.1e-02 factor 1 536s
+  tau 1e-08 cut 21 it 1 period 15.011558973875 |R| 4.05e-05 step 2.9e-05 next/this 6.1e-01 factor 1 539s
+  tau 1e-08 cut 21 it 2 period 15.011560421868 |R| 1.20e-06 step 5.6e-05 next/this 2.7e-02 factor 1 597s
+  tau 1e-08 cut 21 it 3 period 15.011560494744 |R| 2.96e-08 step 1.5e-06 next/this 1.4e-01 factor 1 599s
+  tau 1e-08 cut 21 it 4 period 15.011560489162 |R| 9.03e-09 step 2.1e-07 next/this 2.0e-01 factor 1 601s
+  tau 1e-08 cut 21 it 6 period 15.011558824901 |R| 6.83e-07 step 2.7e-05 next/this 6.5e-03 factor 1 676s
+  tau 1e-08 cut 21 it 7 period 15.011558831009 |R| 6.68e-09 step 1.8e-07 next/this 3.8e-01 factor 1 678s
+  tau 1e-08 cut 21 it 8 period 15.011558961490 |R| 2.05e-09 step 2.8e-06 next/this 2.6e-02 factor 1 737s
+  tau 1e-08 cut 21 it 9 period 15.011558961268 |R| 1.79e-09 step 7.2e-08 next/this 6.5e-01 factor 0.125 746s
+  tau 1e-08 cut 21 it 10 period 15.011558873218 |R| 2.33e-09 step 1.6e-06 next/this 4.0e-02 factor 1 799s
+  tau 1e-08 cut 21 it 11 period 15.011558873543 |R| 2.02e-09 step 6.3e-08 next/this 7.2e-01 factor 0.125 808s
+/Users/nathan/Source/out-repro/in/expert/shoot.py:11: RuntimeWarning: overflow encountered in exp
+  c=s.c; d=c.P@h; g=np.exp(c.Q@(d*d*s.iy)); gb=c.A@g; g1=c.e1@gb; ix=np.exp(-l)/2
+/Users/nathan/Source/out-repro/in/expert/shoot.py:12: RuntimeWarning: invalid value encountered in subtract
+  return ((gb-s.y*g1)*(c.D@h)+(g-gb)*d*s.iy)*ix, 1-g1*ix
+/Users/nathan/Source/out-repro/in/expert/shoot.py:11: RuntimeWarning: overflow encountered in multiply
+  c=s.c; d=c.P@h; g=np.exp(c.Q@(d*d*s.iy)); gb=c.A@g; g1=c.e1@gb; ix=np.exp(-l)/2
+end period 15.011558873543 |R| 2.02e-09 866s

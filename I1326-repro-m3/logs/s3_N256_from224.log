@@ -1,0 +1,9 @@
+solution 3: N 256, 8 segments of 1991 RK4 steps, start period 11.3249723451, built in 0s
+  residual in double-double 3.27e-09, in float64 3.27e-09, apart 2.4e-11 71s
+  dd  0 period 11.324972345906 |R| 4.12e-15 period step 8.3e-10 next/this 9.1e-02 factor 1 390s
+  dd  1 period 11.324972345546 |R| 2.84e-17 period step 3.6e-10 next/this 2.3e-01 factor 1 449s
+  dd  2 period 11.324972345436 |R| 1.60e-19 period step 1.1e-10 next/this 9.4e-04 factor 1 692s
+  dd  3 period 11.324972345436 |R| 1.17e-22 period step 1.7e-13 next/this 3.7e-04 factor 1 748s
+period 11.324972345436, minus the file's -6.69e-12; |R| 1.17e-22 in dd; the period moves 5.67e+10 per unit of residual
+field at the center 1.658408, largest 2m/r 0.548160; rates ln|mu|/T, largest first (c: a complex pair): 3.09253 2.19063 1.67934 1.12753 1.00000 0.71262 0.23232
+ok   solution 3 against the file's period 11.3249723454 (1149s)

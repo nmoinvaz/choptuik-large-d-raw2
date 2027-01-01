@@ -1,0 +1,8 @@
+solution 4: N 256, 8 segments of 2639 RK4 steps, start period 15.0115192804, built in 0s
+  residual in double-double 1.04e-09, in float64 9.45e-10, apart 1.0e-10 88s
+  the float64 Jacobian along its 24 weakest directions (singular values up to 3.3e-09) was off by up to 1.6e-09 1175s
+/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_dd.py:52: RuntimeWarning: invalid value encountered in cast
+  return np.ldexp(y[0], k.astype(int)), np.ldexp(y[1], k.astype(int))
+/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_dd.py:52: RuntimeWarning: overflow encountered in ldexp
+  return np.ldexp(y[0], k.astype(int)), np.ldexp(y[1], k.astype(int))
+  dd  0 period 15.011415854571 |R| 2.71e-04 period step 1.0e-04 next/this 9.9e-01 factor 0.0078125 1684s

@@ -1,0 +1,8 @@
+jac (2065, 2065) 224s
+sigma max 1.181e+03, smallest 12: 3.05e-11 2.81e-11 1.16e-11 7.25e-12 2.86e-12 2.46e-12 1.05e-12 8.34e-13 4.61e-13 4.04e-13 1.10e-13 7.50e-14
+below 1e-6/-8/-10/-11/-12/-13: [58, 29, 14, 9, 5, 1] 228s
+direction -1: float64 sigma 7.499e-14, double-double u.Jv +9.741e-14, |Jv - sigma u| 2.08e-10, 367s
+direction -2: float64 sigma 1.102e-13, double-double u.Jv +3.113e-13, |Jv - sigma u| 5.69e-11, 503s
+direction -5: float64 sigma 8.344e-13, double-double u.Jv +1.103e-12, |Jv - sigma u| 3.09e-10, 641s
+direction -12: float64 sigma 3.053e-11, double-double u.Jv +3.056e-11, |Jv - sigma u| 2.64e-10, 784s
+direction -30: float64 sigma 1.097e-08, double-double u.Jv +1.097e-08, |Jv - sigma u| 5.18e-10, 932s

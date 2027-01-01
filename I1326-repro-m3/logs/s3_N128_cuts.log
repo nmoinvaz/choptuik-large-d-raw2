@@ -1,0 +1,27 @@
+solution 3: N 128, 8 segments of 471 RK4 steps, start period 11.3249723454, built in 8s
+  f64  0 period 11.324973677414 |R| 6.78e-08 period step 1.3e-06 next/this 1.2e-04 factor 1 without 38 directions below 0.01 19s
+  f64  1 period 11.324973677346 |R| 7.95e-09 period step 6.9e-11 next/this 3.1e-03 factor 1 without 38 directions below 0.01 20s
+  f64  0 period 11.324973702808 |R| 7.67e-10 period step 2.5e-08 next/this 4.8e-04 factor 1 without 27 directions below 0.0001 21s
+  f64  1 period 11.324973702620 |R| 3.02e-10 period step 1.9e-10 next/this 4.0e-03 factor 1 without 27 directions below 0.0001 22s
+  f64  2 period 11.324973702621 |R| 3.02e-10 period step 8.6e-13 next/this 5.9e-01 factor 1 without 27 directions below 0.0001 23s
+  f64  0 period 11.324973653974 |R| 4.82e-09 period step 4.9e-08 next/this 1.3e-01 factor 1 without 11 directions below 1e-06 24s
+  f64  1 period 11.324973714434 |R| 6.35e-10 period step 6.0e-08 next/this 7.0e-01 factor 1 without 11 directions below 1e-06 25s
+  f64  2 period 11.324973723445 |R| 9.39e-12 period step 9.0e-09 next/this 6.9e-04 factor 1 without 12 directions below 1e-06 36s
+  f64  3 period 11.324973723425 |R| 7.22e-12 period step 2.0e-11 next/this 5.9e-01 factor 1 without 12 directions below 1e-06 37s
+  f64  0 period 11.324933161384 |R| 2.93e-07 period step 4.1e-05 next/this 3.6e-04 factor 1 without 4 directions below 1e-08 38s
+  f64  1 period 11.324933173765 |R| 4.93e-11 period step 1.2e-08 next/this 5.2e-01 factor 1 without 4 directions below 1e-08 38s
+  f64  2 period 11.324933152184 |R| 2.56e-12 period step 2.2e-08 next/this 3.0e-01 factor 1 without 4 directions below 1e-08 50s
+  f64  3 period 11.324933158264 |R| 2.56e-12 period step 6.1e-09 next/this 5.7e-01 factor 1 without 4 directions below 1e-08 61s
+  f64  4 period 11.324933158261 |R| 2.56e-12 period step 2.9e-12 next/this 7.8e-01 factor 0.0078125 without 4 directions below 1e-08 78s
+  f64  5 period 11.324933158278 |R| 2.56e-12 period step 1.7e-11 next/this 9.1e-01 factor 0.0078125 without 4 directions below 1e-08 94s
+  f64  6 period 11.324933158469 |R| 2.56e-12 period step 1.9e-10 next/this 7.7e-01 factor 0.125 without 4 directions below 1e-08 108s
+  residual in double-double 1.48e-11, in float64 2.56e-12, apart 1.4e-11 133s
+  dd  0 period 11.323085366171 |R| 1.67e-05 period step 1.8e-03 next/this 1.7e-02 factor 1 155s
+  dd  1 period 11.323067093288 |R| 8.47e-06 period step 1.8e-05 next/this 9.8e-02 factor 0.5 166s
+  dd  2 period 11.323079429650 |R| 3.19e-10 period step 1.2e-05 next/this 7.7e-03 factor 1 183s
+  dd  3 period 11.323079334532 |R| 4.15e-12 period step 9.5e-08 next/this 6.1e-03 factor 1 188s
+  dd  4 period 11.323079335108 |R| 2.54e-14 period step 5.8e-10 next/this 6.1e-03 factor 1 194s
+  dd  5 period 11.323079335104 |R| 1.55e-16 period step 3.5e-12 next/this 6.1e-03 factor 1 200s
+period 11.323079335104, minus the file's -1.89e-03; |R| 1.55e-16 in dd; the period moves 3.97e+09 per unit of residual
+field at the center 1.658458, largest 2m/r 0.548165; rates ln|mu|/T, largest first (c: a complex pair): 3.09294 2.19091 1.67949 1.12762 1.00000 0.71259 0.23190
+FAIL solution 3 against the file's period 11.3249723454 (224s)

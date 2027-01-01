@@ -1,0 +1,56 @@
+solution 3: N 128, 8 segments of 471 RK4 steps, start period 11.3249723454, built in 7s
+  f64  0 period 11.325156590539 |R| 3.57e-05 period step 1.8e-04 next/this 7.8e-01 factor 0.5 17s
+  f64  1 period 11.324432446516 |R| 1.59e-04 period step 7.2e-04 next/this 8.1e-01 factor 0.5 27s
+  f64  2 period 11.322266024099 |R| 2.96e-04 period step 2.2e-03 next/this 9.4e-01 factor 0.125 39s
+  f64  3 period 11.315352061883 |R| 1.70e-03 period step 6.9e-03 next/this 9.5e-01 factor 0.125 49s
+/Users/nathan/Source/out-repro/in/expert/shoot.py:11: RuntimeWarning: overflow encountered in exp
+  c=s.c; d=c.P@h; g=np.exp(c.Q@(d*d*s.iy)); gb=c.A@g; g1=c.e1@gb; ix=np.exp(-l)/2
+/Users/nathan/Source/out-repro/in/expert/shoot.py:12: RuntimeWarning: invalid value encountered in subtract
+  return ((gb-s.y*g1)*(c.D@h)+(g-gb)*d*s.iy)*ix, 1-g1*ix
+  f64  4 period 11.300429875701 |R| 6.62e-03 period step 1.5e-02 next/this 8.2e-01 factor 0.125 60s
+  f64  5 period 11.263271193643 |R| 1.76e-02 period step 3.7e-02 next/this 7.1e-01 factor 0.5 69s
+  f64  6 period 11.174279467779 |R| 2.88e-02 period step 8.9e-02 next/this 5.2e-01 factor 0.5 78s
+  f64  7 period 11.110616891460 |R| 1.89e-02 period step 6.4e-02 next/this 4.6e-01 factor 0.5 87s
+  f64  8 period 11.067930365716 |R| 2.50e-02 period step 4.3e-02 next/this 8.6e-01 factor 0.0625 96s
+  f64  9 period 11.051507507078 |R| 1.46e-02 period step 1.6e-02 next/this 8.6e-01 factor 0.5 105s
+  f64 10 period 11.001854940502 |R| 1.64e-02 period step 5.0e-02 next/this 2.6e-01 factor 0.5 113s
+  f64 11 period 10.976529031158 |R| 8.98e-03 period step 2.5e-02 next/this 5.8e-01 factor 1 121s
+  f64 12 period 11.015973252518 |R| 1.49e-02 period step 3.9e-02 next/this 1.6e-01 factor 0.25 131s
+  f64 13 period 11.020619255987 |R| 1.13e-02 period step 4.6e-03 next/this 9.3e-01 factor 0.25 139s
+  f64 14 period 11.067314556162 |R| 5.99e-03 period step 4.7e-02 next/this 1.8e-01 factor 1 147s
+  f64 15 period 11.066943722172 |R| 5.66e-03 period step 3.7e-04 next/this 8.5e-01 factor 0.0625 150s
+  f64 16 period 11.117559410961 |R| 1.55e-02 period step 5.1e-02 next/this 2.9e-01 factor 1 158s
+  f64 17 period 11.167054998150 |R| 5.51e-03 period step 4.9e-02 next/this 1.6e-01 factor 1 166s
+  f64 18 period 11.166974769102 |R| 5.16e-03 period step 8.0e-05 next/this 9.7e-01 factor 0.125 168s
+  f64 19 period 11.196231502932 |R| 5.27e-03 period step 2.9e-02 next/this 4.7e-01 factor 1 176s
+  f64 20 period 11.251741030007 |R| 7.58e-03 period step 5.6e-02 next/this 3.5e-01 factor 1 184s
+  f64 21 period 11.196807317144 |R| 1.33e-02 period step 5.5e-02 next/this 8.6e-01 factor 0.0625 194s
+  f64 22 period 11.231175161218 |R| 1.25e-02 period step 3.4e-02 next/this 8.6e-01 factor 0.25 204s
+float64 ends at period 11.231175161218, |R| 1.25e-02 (stalled); the period moves 6.89e+10 per unit of residual (2-norm), 6.89e+10 with multisolver.weak_directions; times 1e-14 that is 6.9e-04
+the residual is taken in double-double
+  residual in double-double 1.25e-02, in float64 1.25e-02, apart 1.5e-11 232s
+/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_dd.py:52: RuntimeWarning: overflow encountered in ldexp
+  return np.ldexp(y[0], k.astype(int)), np.ldexp(y[1], k.astype(int))
+/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_dd.py:52: RuntimeWarning: invalid value encountered in cast
+  return np.ldexp(y[0], k.astype(int)), np.ldexp(y[1], k.astype(int))
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_harmonics.py", line 231, in <module>
+    (data_check if ARGS[0] == "data" else solve)(int(ARGS[1]))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_harmonics.py", line 214, in solve
+    z, zl, res, stalled = newton(s, z, K, t0, double_double(s, z, K, t0)); per = per_residual(s.F(z, jac=True)[1])[0]
+                          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/repro/solver/newmath/restart_harmonics.py", line 169, in newton
+    nxt = np.linalg.norm(lu_solve(lu, -Rn))
+                         ~~~~~~~~^^^^^^^^^
+  File "/Users/nathan/Source/venv-repro/lib/python3.14/site-packages/scipy/linalg/_decomp_lu.py", line 189, in lu_solve
+    return _lu_solve(lu, piv, b, trans=trans, overwrite_b=overwrite_b,
+                     check_finite=check_finite)
+  File "/Users/nathan/Source/venv-repro/lib/python3.14/site-packages/scipy/_lib/_util.py", line 1138, in wrapper
+    return f(*arrays, *other_args, **kwargs)
+  File "/Users/nathan/Source/venv-repro/lib/python3.14/site-packages/scipy/linalg/_decomp_lu.py", line 196, in _lu_solve
+    b1 = asarray_chkfinite(b)
+  File "/Users/nathan/Source/venv-repro/lib/python3.14/site-packages/numpy/lib/_function_base_impl.py", line 685, in asarray_chkfinite
+    raise ValueError(
+        "array must not contain infs or NaNs")
+ValueError: array must not contain infs or NaNs
