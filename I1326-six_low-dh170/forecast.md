@@ -22,3 +22,8 @@ the six forms of ring_map_fourth.py (k/n linear in k, D_inf - c/k^p for p = 1, 0
 Bar: a rule carries the ends when both forecasts are within 0.003 of the ends (larger than the quoted ends' spreads, smaller than the step 0.013 from 4 to 5).
 A rule that misses either is refuted. Forecast before the numbers: every rule whose ends rise with k misses E6, since the bracket of E6 (3.935, 3.9375)
 lies below E5 = 3.94036. So no rule survives (80 %).
+
+## Scores (16:27 UTC)
+
+- t5: end 3.946 ± 0.006: MISSED (3.93628). Below D 4: met. 3.65 to 3.75 turns: MISSED (3.9459).
+- Mine: periods at 3.98, 3.95, 3.9 met (22.5440, 22.7760, 23.1724). End near 3.946 from shrinking steps: MISSED. No rule survives: met (0 of 9).
