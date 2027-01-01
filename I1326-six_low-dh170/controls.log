@@ -1,0 +1,12 @@
+rc=0 | /home/nathan/Source/venv-1326s5/bin/python flow_rings.py selftest | selftest: ok
+rc=1 | flow_rings.py selftest --mutate=angle | selftest: FAILED
+rc=1 | flow_rings.py selftest --mutate=clock | selftest: FAILED
+rc=0 | flow_rings.py validate /home/nathan/Source/out-six_low/five_raw/I1326-five_low-dh370/met/s4_3.9_G1.npz | validate s4_3.9_G1.npz: 2 rings found, 2 stored: ok
+rc=1 | validate /home/nathan/Source/out-six_low/five_raw/I1326-five_low-dh370/met/s4_3.9_G1.npz --mutate=angle | validate s4_3.9_G1.npz: 2 rings found, 2 stored: FAILED
+rc=0 | /home/nathan/Source/venv-1326s5/bin/python flow_ends_sixth.py fit | all checks passed
+rc=1 | flow_ends_sixth.py fit --mutate=pair | FAILED
+rc=1 | flow_ends_sixth.py fit --mutate=power | FAILED
+rc=1 | flow_ends_sixth.py fit --mutate=trace | FAILED
+rc=1 | flow_ends_sixth.py fit --mutate=grid | FAILED
+rc=0 | flow_ends_sixth.py plot --check | all checks passed
+rc=1 | plot --check --mutate=drop | FAILED

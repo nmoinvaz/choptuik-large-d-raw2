@@ -11,3 +11,7 @@ cp -u $O/README_raw.md $F/README.md
 cp -u $O/csv_orig/* $F/in/ 2>/dev/null
 [ -f $O/REPORT.md ] && cp -u $O/REPORT.md $F/
 true
+cp -u $O/controls.log $O/repo_checks.log $O/table_acc2.log $F/ 2>/dev/null
+cp -u $O/period_table.py $O/fill_note.py $F/scripts/ 2>/dev/null
+mkdir -p $F/acc2 && cp -ru $O/acc2/. $F/acc2/ 2>/dev/null
+true

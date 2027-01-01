@@ -1,0 +1,7 @@
+/home/nathan/Source/out-six_low/r8/start_3.98.txt D 3.98 start period 2.2543994914746601486e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [434, 434, 400, 400, 383, 383, 366, 349, 349, 332, 332, 349, 366, 417, 468, 468, 502, 468, 451, 451]
+  it 0 residual 2.37e-4 (points 2.4e-4 series 2.5e-6) -> 6.27e-8 step 1.000 of 4.55e-5 dh +2.596e-5 period 2.2544046836916569921e+01 next 2.1e-5 dh -1.1e-5  steps 1647 100 s
+  it 1 residual 6.27e-8 (points 6.3e-8 series 4.5e-11) -> 2.82e-8 step 1.000 of 3.24e-5 dh -2.451e-5 period 2.2543997821554041568e+01 next 1.4e-9 dh +5.0e-10  steps 1647 87 s frozen
+       same matrix: residual 1.57e-12 period 2.2543997822554891273e+01 next 1.5e-11
+       same matrix: residual 6.28e-15 period 2.2543997822549546137e+01 next 3.5e-15
+       same matrix: residual 2.83e-18 period 2.2543997822549548094e+01 next 7.4e-16
+SOLVED D 3.98 period 2.25439978225495480943746e+01 /home/nathan/Source/out-six_low/r8/s6_3.98_G1.txt 194 s

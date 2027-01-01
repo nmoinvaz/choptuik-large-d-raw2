@@ -15,5 +15,7 @@ Machine: dh170-fedora. Issue: https://github.com/nmoinvaz/choptuik-large-d/issue
 | `rings/s6_rings*.csv` | the ring rows those searches wrote; the merged rows are in `solver/newmath/flow_rings.csv` of the branch |
 | `in/` | the three `flow_period` csv files of the branch before this task's rows |
 | `forecast.md` | the forecasts, written before the runs, and their scores |
+| `controls.log`, `repo_checks.log`, `table_acc2.log` | exit codes of the checks and their controls; the acceptance table of `flow_period.py table` |
+| `acc2/` | the SOLVED logs and solutions that table read |
 | `scripts/` | the scripts that ran them (`chain.sh`, `g2*.sh`, `rings_run*.sh`, `rings_g2.sh`, `acc.sh`, `merge_*.py`, `stage_raw.sh`) |
 | `REPORT.md` | the report |
