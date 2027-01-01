@@ -1,0 +1,4 @@
+in/s6_8.txt D 8 start period 7.9279553562945159700e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 213, 230, 247, 247, 247, 247]
+  it 0 residual 4.95e-12 (points 5.0e-12 series 7.4e-16) -> 7.64e-14 step 1.000 of 2.38e-7 dh -2.688e-9 period 7.9279553509180113751e+00 next 9.4e-13 dh -4.0e-14  steps 813 11 s
+  it 1 residual 7.64e-14 (points 7.6e-14 series 1.8e-14) -> 2.47e-24 step 1.000 of 9.43e-13 dh -3.778e-14 period 7.9279553509179358213e+00 next 6.3e-17 dh -4.6e-19  steps 813 10 s frozen
+SOLVED D 8 period 7.92795535091793582127650e+00 walk/s6_8.txt 22 s

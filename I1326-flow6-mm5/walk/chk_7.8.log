@@ -1,0 +1,9 @@
+walk/chk_7.8_start.txt D 7.8 start period 8.2177850865860507176e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 230, 247, 247, 247, 247, 247]
+  it 0 residual 4.52e-2 (points 1.8e-5 series 4.5e-2) -> 6.12e-4 step 1.000 of 3.80e-2 dh -8.825e-4 period 8.2160201823467829286e+00 next 5.8e-4 dh +1.0e-5  steps 819 10 s
+  it 1 residual 6.12e-4 (points 3.2e-7 series 6.1e-4) -> 5.03e-7 step 1.000 of 1.11e-3 dh +1.112e-3 period 8.2182432986706977435e+00 next 2.2e-4 dh -2.2e-4  steps 819 11 s
+  it 2 residual 5.03e-7 (points 5.0e-7 series 1.7e-7) -> 5.84e-9 step 1.000 of 1.72e-4 dh -1.716e-4 period 8.2179000213588622565e+00 next 3.1e-6 dh -3.1e-6  steps 819 11 s
+  it 3 residual 5.84e-9 (points 2.6e-9 series 5.8e-9) -> 2.03e-12 step 1.000 of 3.33e-6 dh -3.333e-6 period 8.2178933556967253426e+00 next 2.4e-9 dh -2.4e-9  steps 819 11 s frozen
+       same matrix: residual 2.50e-15 period 8.2178933508814654071e+00 next 2.6e-12
+       same matrix: residual 3.02e-18 period 8.2178933508762189442e+00 next 3.7e-15
+       same matrix: residual 4.70e-21 period 8.2178933508762116156e+00 next 1.6e-16
+SOLVED D 7.8 period 8.21789335087621161561607e+00 walk/chk_7.8.txt 44 s

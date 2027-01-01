@@ -1,0 +1,15 @@
+walk/s6_7.25_start.txt D 7.25 start period 9.1503046454668112335e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 247, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 264, 230, 247, 264, 264, 247, 247]
+  it 0 residual 1.25e-3 (points 5.5e-6 series 1.2e-3) -> 6.23e-4 step 0.500 of 7.66e-4 dh +3.253e-5 period 9.1503371749628640558e+00 next 4.8e-4 dh -2.3e-4  steps 836 12 s
+  it 1 residual 6.23e-4 (points 2.9e-6 series 6.2e-4) -> 6.13e-4 step 0.016 of 2.34e-1 dh -2.340e-1 period 9.1430255749907880226e+00 next 1.6e-1 dh -1.6e-1  steps 834 15 s
+  it 2 residual 6.13e-4 (points 4.7e-6 series 6.1e-4) -> 5.36e-4 step 0.125 of 2.33e-2 dh -2.334e-2 period 9.1371913026369514942e+00 next 1.5e-2 dh -1.5e-2  steps 835 13 s
+  it 3 residual 5.36e-4 (points 5.6e-6 series 5.4e-4) -> 4.02e-4 step 0.250 of 1.95e-3 dh -1.470e-3 period 9.1364563631815556268e+00 next 1.6e-3 dh -7.3e-4  steps 834 13 s
+  it 4 residual 4.02e-4 (points 5.0e-6 series 4.0e-4) -> 2.01e-4 step 0.500 of 4.90e-3 dh +4.498e-3 period 9.1409545604231023145e+00 next 2.4e-3 dh +2.3e-3  steps 834 12 s
+  it 5 residual 2.01e-4 (points 1.2e-5 series 2.0e-4) -> 1.49e-4 step 0.250 of 1.72e-2 dh +1.722e-2 period 9.1495648880928251705e+00 next 1.9e-3 dh +4.9e-4  steps 844 13 s
+  it 6 residual 1.49e-4 (points 1.1e-5 series 1.5e-4) -> 1.19e-6 step 1.000 of 3.10e-3 dh +3.102e-3 period 9.1557689700859561489e+00 next 8.6e-4 dh -4.3e-4  steps 844 12 s
+  it 7 residual 1.19e-6 (points 1.1e-6 series 1.2e-6) -> 6.61e-6 step 1.000 of 2.15e-3 dh -2.150e-3 period 9.1514694016709919563e+00 next 2.7e-4 dh -2.0e-4  steps 845 12 s
+  it 8 residual 6.61e-6 (points 6.6e-6 series 9.7e-8) -> 6.12e-8 step 1.000 of 6.47e-4 dh -6.472e-4 period 9.1501749161775948823e+00 next 9.7e-5 dh +9.7e-5  steps 845 12 s
+  it 9 residual 6.12e-8 (points 2.2e-8 series 6.1e-8) -> 1.82e-9 step 1.000 of 8.45e-5 dh +8.450e-5 period 9.1503439171293174764e+00 next 2.3e-6 dh -2.3e-6  steps 845 11 s frozen
+       same matrix: residual 1.41e-10 period 9.1503392902332257923e+00 next 1.4e-7
+  it 10 residual 1.41e-10 (points 1.4e-10 series 1.5e-11) -> 7.47e-15 step 1.000 of 1.46e-7 dh -1.461e-7 period 9.1503389979767029863e+00 next 8.4e-13 dh +8.1e-13  steps 845 11 s frozen
+       same matrix: residual 1.67e-19 period 9.1503389979783274374e+00 next 1.7e-16
+SOLVED D 7.25 period 9.15033899797832743739470e+00 walk/s6_7.25.txt 139 s

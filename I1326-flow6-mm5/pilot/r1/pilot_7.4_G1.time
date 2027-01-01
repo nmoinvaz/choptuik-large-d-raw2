@@ -1,0 +1,22 @@
+
+thread 'main' (101616378) panicked at src/main.rs:658:69:
+called `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+        0.17 real         0.00 user         0.00 sys
+             3833856  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 432  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                   8  involuntary context switches
+           119146802  instructions retired
+            32080609  cycles elapsed
+             2654568  peak memory footprint

@@ -1,0 +1,5 @@
+in/s6_7.4.txt D 7.4 start period 8.8740149986120142463e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 247, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 264, 230, 247, 247, 247, 247, 247]
+  it 0 residual 1.12e-11 (points 1.1e-11 series 1.3e-15) -> 2.49e-14 step 1.000 of 1.27e-7 dh -6.083e-9 period 8.8740149864450249624e+00 next 6.7e-14 dh -8.3e-15  steps 829 11 s
+  it 1 residual 2.49e-14 (points 2.5e-14 series 2.3e-15) -> 2.49e-26 step 1.000 of 6.72e-14 dh -8.014e-15 period 8.8740149864450089343e+00 next 8.0e-17 dh +2.3e-18  steps 829 11 s frozen
+SOLVED D 7.4 period 8.87401498644500893428352e+00 r1/pilot_7.4_G1b.txt 22 s
+rc 0
