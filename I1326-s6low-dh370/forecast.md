@@ -24,3 +24,24 @@ The rules agree to 1e-3 at D 7 and 6.5 and part at D 5 by 1.0. I expect A to be 
 - D 7.4 from start A (log-grid state, 3e-11 from stored) and start B (mu x (1+5.9e-6): Delta +1.0e-5, max|F| 1.2e-5): both 3 threads, stage a 20 to 50 min, stage b 30 to 90 min, peak under 3 GB each.
 - The two Deltas meet within 1e-7 of each other and of the stored 8.874014998613 within 1e-6; rows error below 3e-7. If not, report the smallest sigma and both residuals to t5 before any walk.
 - D 8 from its start (2 threads): 1.5 to 3 h.
+
+## D 7.2, 7.0 and 6.8 (written 2026-12-31 22:45 UTC, before their solves; fc/fc2.py, output fc/fc2.txt)
+Rule: solution 5's period at the same D times the ratio solution 6 / solution 5, the ratio a polynomial in ln(D-2) through the 5 nearest D (it goes 1.160 at D 7.4 to 1.138 at D 9.1, smoothly). Solution 5's period at 7.2 is interpolated in ln(D-2).
+
+| D | forecast | spread over 4, 5, 6 points |
+|---|---|---|
+| 7.2 | 9.2467 | 2e-4 |
+| 7 | 9.6524 | 1.9e-3 |
+| 6.8 | 10.0961 | 7.1e-3 |
+
+- Predicted starts from eight log-grid states (D 7.4, 8, 8.25, 8.5, 8.8, 9.1, 9.4, 9.7) in ln(D-2): max |F| below 3e-5 at 7.2; I expect a refusal or 1e-4 at 6.8.
+- Each solve (stage a, 3 threads): 1.5 to 2.5 h, peak 2 GB, the last exact Newton step moves the period by under 1e-7.
+- Periods within 3e-3 of the forecast at 7.2 and 7, 1e-2 at 6.8.
+
+## D 7.2 from two starts (written 2026-12-31 22:50 UTC, before the solves)
+- Start A: ln(D-2) through 8 log-grid states (7.4 to 9.7), no taper: max|F| 3.5e-5, constraint 1.4e-5, Delta 9.246592. Start B: 1/D, taper 12, same states: max|F| 2.1e-5, Delta 9.246597. The ln start is a little above the 3e-5 of solution 5's rule; both are run.
+- Forecast of the ratio rule 9.2467; the two starts say 9.24659. Solves: 1.8 to 2.5 h each, 3 threads each, 2 GB, ending SOLVED with the two Deltas within 1e-7 and the last step under 1e-7.
+
+## Scores and the next starts (written 2027-01-01 04:03 UTC)
+- D 7.2 start A ended SOLVED at 9.246608112082 after 5 h 12 min, 1.9 GB; forecast 9.2467 (-9e-5 off); the last noise-1e-19 step moved Delta by 1.6e-12; rows error 1.5e-9. My forecast of 1.8 to 2.5 h was wrong by a factor 2: the start sat at 3.5e-5 and stage a needed 30 steps.
+- D 7.0: start A is ln(D-2) through 9 states (solved 7.2A and the log-grid 7.4 to 9.7), max|F| 2.1e-5; start B the same with mu x (1+5.9e-6). Forecast 9.6524 (ratio rule); the start says 9.65404. Each 4 to 6 h at 3 threads; 7.0B waits for the 3 threads of 7.2B. Accept if the last exact step moves Delta by under 1e-7 and A and B meet within 1e-7.
