@@ -16,3 +16,4 @@ Folders (paths as the note notes/AIM_FLOW.md names them):
   `.mono` of D 6 and D 11 and 12 on the D 12 grid; the other `.mono` are not kept, their eigenvalues are in `fm/walk_D*.csv`).
 - `sol`, `st`, `pol`, `r28`, `s1`, `s1.log`, `build.log`: the first D 12 solves of solution 1 and 2, the polish of solution 1,
   the early gain and drift runs, and the build log of `flow_cascade` on this machine.
+- `border`: the `.rec` files (clock, rho, H(0), min f, core, grid, p) of the two end runs of seven stage 2 brackets, and the output of `border_check.py` on them (`border.csv`, `border.txt`); made from the runs of `s2g` and `s2d4`.
