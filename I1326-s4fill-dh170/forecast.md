@@ -59,3 +59,13 @@ A point whose best start has max|F| above 1.5e-6 is not started; it waits for it
 D 6.35, fresh start, `--accept=2e-6 --iter=8`: SOLVED with the stage 1e-12 or 1e-19 kept by 04:50 UTC, period within 2e-6 of the polynomial through its neighbors: 40% likely.
 D 7.4 and D 6.5 resumes: SOLVED by 04:15 UTC, 70%. D 7.2 (started 00:00 at the default settings): SOLVED or NOT SOLVED by 04:00 UTC.
 Solution 5 (stage 4) and solution 3 (stage 5) will not be started: there is no time for a 100 min solve.
+
+## Scored at 05:05 UTC (the 03:42 forecast)
+
+| Item | Forecast | Result |
+|---|---|---|
+| D 7.4 resume | SOLVED by 04:15, 70% | SOLVED 03:45 (stage 1e-19 kept by `--accept=2e-6`); but its period is 1.1e-5 from the neighbors' polynomial |
+| D 6.5 resume | SOLVED by 04:15, 70% | not SOLVED at 05:05: first resume NOT SOLVED 03:53 (constraint 2.9e-8), second resume still in the 1e-19 stage |
+| D 6.35 fresh | SOLVED by 04:50, 40% | not SOLVED at 05:05, still in the 1e-19 stage (Jacobian 2, weak step 8.8e-5) |
+| D 7.2 | ends by 04:00 | stopped by hand at about 04:15 at Jacobian 11 after 2 h 50 min |
+| Stages 4 and 5 | not started | not started |

@@ -1,0 +1,7 @@
+Pausing jobs above 20% CPU while wait-arriba runs
+  Paused 187272 at 96% CPU: rtshoot newton /home/nathan/Source/out-s4fill/st/4…e-26 --tau_c=1e-9 --pass=1e-4 --tol=1e-8 --full=1
+Waiting for a line matching '^SOLVED|^NOT SOLVED|rtshoot: ' in st/4/6.5.log
+  187272 rtshoot ended while paused
+Timed out after 1h00m at 03:12 UTC, with 0 of 1 matching lines
+Resumed 0 processes after 1h00m
+  187272 rtshoot ended while paused

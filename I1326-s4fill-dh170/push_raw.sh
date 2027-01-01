@@ -15,7 +15,10 @@ for sol in 3 4 5; do
   for d in $O/st/$sol/void_r*; do [ -d $d ] && { mkdir -p $F/void/s$sol; cp -r $d $F/void/s$sol/; }; done
 done
 [ -d $O/ctl ] && { mkdir -p $F/ctl; cp -r $O/ctl/. $F/ctl/; }
-cp $O/forecast.md $O/drive.py $O/scan_start.py $O/push_raw.sh $F/ 2>/dev/null || true
+cp $O/forecast.md $O/drive.py $O/scan_start.py $O/queue.py $O/push_raw.sh $O/REPORT.md $O/relations_note.txt $F/ 2>/dev/null || true
+for sol in 3 4 5; do [ -d $O/st/$sol/attempts ] && { mkdir -p $F/s$sol/attempts; cp -r $O/st/$sol/attempts/. $F/s$sol/attempts/; }; done
+mkdir -p $F/logs; cp $O/logs/*.out $O/logs/queue_*.log $F/logs/ 2>/dev/null || true
+for sol in 3 4 5; do for f in $O/st/$sol/*.rts.new; do [ -f $f ] && cp $f $F/s$sol/attempts/ 2>/dev/null; done; done
 cp $O/logs/*.sh $F/logs/ 2>/dev/null || true
 cp $O/fc/fc.txt $F/fc/ 2>/dev/null || true
 cd $R

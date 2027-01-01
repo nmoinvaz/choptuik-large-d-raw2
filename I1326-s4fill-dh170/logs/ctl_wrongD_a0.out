@@ -1,0 +1,7 @@
+D 5.6: predict from [(5.39, 'solved'), (5.5, 'solved'), (5.62, 'map'), (5.7, 'solved'), (5.75, 'map'), (5.8, 'solved')] exit 0
+Traceback (most recent call last):
+  File "/home/nathan/Source/out-s4fill/drive.py", line 68, in <module>
+    h, z = read(glob.glob(f"{out}/pool/{sol}_{v}.rts")[0])
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+exit 1

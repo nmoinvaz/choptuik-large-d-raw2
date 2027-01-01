@@ -1,0 +1,20 @@
+/home/nathan/Source/out-s4fill/target-native/quick/rtshoot newton /home/nathan/Source/out-s4fill/st/4/pre_6.1.rts /home/nathan/Source/out-s4fill/st/4/6.1.rts.new --kc=192 --ks=240 --weak=224 --fast=1 --iter=16 --noise=1e-12,1e-19,1e-26 --tau_c=1e-9 --pass=1e-4 --tol=1e-8 --full=1
+  start Delta 8.36627403231462374810070198
+  jacobian 0: strong 5e-7 9e-13 2e-17 7e-21 1e-25 4e-30; Delta 8.36627399494068036001319718; 123 s, the factors at 63 s
+  jacobian 1: factors 84.4 s, subspaces 36.7 s, the small matrix 207.7 s
+  jacobian 1: 190 weak of sigma 2.1e-18 up, next 2.7e-3, f64 factors; Delta 8.36627399494068036001319718; 453 s, the factors at 207 s
+    the lowest: 2.055e-18 1.988e-15 4.626e-15 7.283e-15 1.177e-14 2.570e-14 6.014e-14 2.291e-13 1.410e-12 2.096e-12 2.584e-12 3.216e-12 4.229e-12 6.212e-12 9.713e-12 5.242e-11
+    noise 1e-12: strong 2e-7 2e-8 6e-9 2e-9 4e-10 1e-10 3e-11 8e-12 2e-12 6e-13 2e-13 4e-14; C 2.5e-8; weak step 5.7e-6, Delta 8.36627398761943996608332731 -2.8e-8 +- 1.2e-6; 461 s
+    noise 1e-12: strong 6e-9 1e-9 3e-10 6e-11 1e-11 2e-12 5e-13 1e-13 2e-14 4e-15 9e-16 2e-16; C 1.3e-9; weak step 1.1e-6, Delta 8.36627396028472732927930795 +5.3e-9 +- 1.2e-6; 469 s
+    noise 1e-12: strong 2e-9 5e-10 1e-10 3e-11 7e-12 2e-12 4e-13 9e-14 2e-14 5e-15 1e-15 3e-16; C 1.3e-9; weak step 2.4e-6, Delta 8.36627396549902484252328067 -2.7e-10 +- 1.2e-6; 476 s
+  jacobian 2: factors 54.0 s, subspaces 15.3 s, the small matrix 233.3 s
+  jacobian 2: 190 weak of sigma 7.2e-19 up, next 5.3e-3, f64 factors; Delta 8.36627396549902484252328067; 780 s, the factors at 530 s
+    the lowest: 7.209e-19 3.257e-16 1.161e-15 2.358e-15 4.266e-15 6.541e-15 1.085e-14 2.313e-14 1.124e-13 2.117e-13 2.712e-13 3.215e-13 3.975e-13 5.089e-13 1.730e-12 2.290e-10
+    noise 1e-12: strong 1e-10 3e-13 2e-15 1e-17 7e-20 4e-22 2e-24 1e-26 8e-29; C 1.3e-9; weak step 3.4e-6, Delta 8.36627396549678549080871744 +2.1e-9 +- 1.2e-6; 786 s
+    noise 1e-12: strong 2e-9 7e-10 3e-10 2e-10; C 8.5e-10; weak step 1.7e-6, Delta 8.36627396756506993900779871 -8.2e-11 +- 1.2e-6; 788 s
+  jacobian 3: factors 56.3 s, subspaces 14.9 s, the small matrix 213.5 s
+  jacobian 3: 190 weak of sigma 6.9e-17 up, next 3.0e-3, f64 factors; Delta 8.36627396748257633924243103; 1074 s, the factors at 845 s
+    the lowest: 6.882e-17 7.156e-16 1.381e-15 2.623e-15 4.585e-15 7.263e-15 1.203e-14 2.766e-14 1.249e-13 2.149e-13 2.719e-13 3.224e-13 3.802e-13 4.663e-13 8.073e-13 6.257e-11
+    noise 1e-12: strong 8e-10 7e-12 1e-13 3e-15 5e-17 1e-18 2e-20 4e-22 7e-24 1e-25 3e-27 5e-29; C 2.7e-10; weak step 1.7e-6, Delta 8.36627396744526195140088728 -4.8e-11 +- 1.2e-6; 1083 s
+    noise 1e-12: strong 3e-10 4e-11 5e-12 6e-13 8e-14 1e-14 1e-15 2e-16 2e-17 3e-18 4e-19 5e-20; C 1.0e-10; weak step 4.3e-7, Delta 8.36627396738124140712912798 -4.6e-11 +- 1.2e-6; 1091 s
+    noise 1e-19: strong 1e-10 2e-11 3e-12 4e-13 7e-14 1e-14 2e-15 3e-16 4e-17 6e-18 9e-19 1e-19; C 4.8e-11; weak step 1.1e-6, Delta 8.36627396732788054156463159 +5.5e-10 +- 1.1e-6; 1099 s
