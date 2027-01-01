@@ -1,7 +1,7 @@
 TRUE = "W012 W013 K001 K002 K003 K004 K005 K006 K008 E001 E002 E003 E004 F012 F013 F016 F017 P015"
 BAD = [
- ("K007", "outdated", "It shows D 3.4 and 3.5 as only predicted and says a squash grows so slowly that 16 digits end the run, but both are now solved and the squash reaches 15 % there.",
-  "F1380, K008, F1381", "", "At D 3.8 and 3.9 a squash grows so slowly that 16 digits end the run while it is small; at D 3.4 and 3.5 it is followed to 15 %, and what a strongly squashed collapse turns into is not known.", "current"),
+ ("K007", "outdated", "It shows D 3.4 and 3.5 as only predicted and says a squash grows so slowly that 16 digits end the run, but both are now computed, to squashes of 16 % and 15 %, confirmed on both finer grids up to 1.3 % and 6 %.",
+  "F1380, K008, F1381", "", "At D 3.8 and 3.9 a squash grows so slowly that 16 digits end the run while it is small; at D 3.5 and 3.4 it is followed to 16 % and 15 % (confirmed on both finer grids up to 1.3 % and 6 %), and what a strongly squashed collapse turns into is not known.", "current"),
  ("H001", "overclaims", "It says nearly one curve for all solutions, but the finding covers solutions 1 to 11 with half a period times two above 2.5, and solutions 2 to 5 dip off it for shorter echoes.",
   "F1201", "", "For solutions 1 to 11 with echo periods above 2.5, the longer the echo, the larger the wave along the Cauchy horizon, within -23 % to +15 % of one curve; the field's slope there stays finite from D 4 up.", "current"),
  ("M001", "outdated", "Its table still shows where the first two dots meet as only measured, though that is derived since; only the says text notes it.",

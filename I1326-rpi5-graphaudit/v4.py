@@ -7,7 +7,7 @@ BAD = [
  ("L009", "finding missing", "The row cites no finding, though the end of solution 1's rings near D 3.46 is a stored result.",
   "F1300, F1318", "", "", "current"),
  ("L012", "outdated", "It says each solution has as many pairs of light rings as its number, which is refuted: solutions 1 to 3 each have one pair more near D 3.",
-  "R107, F1304, F1355", "", "Near D 3.05 solution k has k pairs of light rings and closer to D 3 one more; each pair meets at its own D and goes on as a hidden ring, which tells where waves with many lobes stop growing.", "current"),
+  "R107, F1304, F1355", "", "Near D 3.05 solutions 1, 2 and 3 have one, two and three pairs of light rings, and closer to D 3 each has one more; each pair meets at its own D and goes on as a hidden ring, which tells where waves with many lobes stop growing.", "current"),
  ("L017", "overclaims", "It says light never makes a full turn at D 4 and 5, but for the shell data at D 4, which the graph leaves out, it turns 2.07 pi, 1.04 turns.",
   "F1322, notes/RING_THRESHOLD.md", "Just before a black hole forms, light circles more and more at 3.4 dimensions, but levels off near one turn at 4 and 5", "At D 3.4 light circles more and more as a collapse comes closer to the threshold; at D 4 and 5 it levels off near one turn, at most 1.04 (shell data at D 4).", "current"),
  ("L022", "overclaims", "It says every pair of light rings, but the finding covers the pairs found for solutions 1 to 4.",
