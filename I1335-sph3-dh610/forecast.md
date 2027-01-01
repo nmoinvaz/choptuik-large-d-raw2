@@ -122,3 +122,12 @@ D 4.1, test field, l = 32, x_min 0.0025, diss 100, default steps: leading rate -
 
 ## Controls scored, 2027-01-01 03:34 UTC
 Solution 3 controls (raw r3/ctl): sampler on f96_4.55.rts at nt 768, Nq 2400: unmutated sw bg PASS (exit 0), --mutate=p FAIL (exit 1), --mutate=norm FAIL (exit 1, third run, see its log). sw plant on D 5, l = 2, x_min 0.0016: mode +0.56676+0.0832i kept (M_t 3.3e-05), the same with 0.01 added to K dropped (M_t 3.4e-03), PASS exit 0; --eps=0 FAIL exit 1. The first plant run on D 4.55 at the default x_min kept no mode in either form (exit 1 both) and is void as a check.
+
+## Stage 4, solution 3, D 4.1, B 28, l = 4 scored, 2027-01-01 03:52 UTC
+l = 4 (x_min 0.0005, nt 2048, block 28, 17815 s, exit 0): the same two modes come back, +0.63393+0.0298i (M_t 7.3e-04) and +0.52136+0.5274i (M_t 7.8e-04), with the same M_t as at block 14 to the digits quoted, and no further mode passes: the other rows have M_t 0.77 to 0.99. Forecast (same two, no third that passes, 70%): hit. Block 14 left three rows below the top five unconverged (residual 3e-3 to 2e-2); block 28 has them at 4e-6 to 4e-4, and they still break the constraints (M_t 0.9). l = 2 at block 28 is still running.
+
+## Stage 4, solution 3, D 4.1, B 28, l = 2 scored, 2027-01-01 03:54 UTC
+l = 2 (x_min 0.0005, nt 2048, block 28, 17939 s, exit 0): +0.75684+0.4813i (M_t 5.1e-03) and +0.50391+0.2514i (M_t 6.2e-03) come back at the same M_t as at block 14; no other row with Re > 0 is kept or marginal (the others: +1.70731 and +0.74350 at M_t 0.65 and 0.83, as before; the new rows are at Re < 0). Forecast (same two at the same M_t, 100% of the forecast's first part; a further mode that passes, 20%): first part hit, the 20% event did not happen.
+
+## D 4.1 l = 2 at x_min 0.00025 stopped, 2027-01-01 08:15 UTC
+Not scored. The run reached iteration 8 (27886 s; +0.75684+0.481i and +0.74350+0.010i at residual 2e-10, rates as at x_min 0.0005) and was stopped by me before it ended, so M_t was never written. The forecast (both under 1e-3 60%, one 20%, neither 20%) is neither hit nor missed. Forecast time 7 h (ending 06:30 UTC) was too low: the run took more than 9 h and had not reached iteration 9.
