@@ -1,0 +1,10 @@
+np.cumsum and np.cumprod on 5000 terms equal a left-to-right loop bit for bit: True
+1823 cells of the run: weights k = 0, 1, 2 differ from exact by 0.0u 1.8u 3.1u (assumed 2u 5u 12u); powers x, x^2, x^3 by 1.0u 2.8u 3.4u (assumed 2u 4u 6u)
+x*x and x**3 on 50000 random x in (0, 1): relative error at most 1.00u and 1.00u (a correctly rounded square is 1u; x**3 is not a single operation)
+numpy 2.5.4 SIMD baseline ['X86_V2'] found ['X86_V3'] not found ['X86_V4', 'AVX512_ICL', 'AVX512_SPR']
+CPU avx512 flags: []
+cone_tail.py: tokens of a double-double or fused product: none
+exb_split.py: tokens of a double-double or fused product: none
+exgaps_round.py: tokens of a double-double or fused product: none
+exb_round.py: tokens of a double-double or fused product: none
+PASS round

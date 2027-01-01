@@ -1,0 +1,16 @@
+balls six exit 0
+balls all exit 0
+balls mutate=sign exit 1
+balls mutate=low exit 1
+balls mutate=low:Psi exit 1
+derive exit 0
+derive sign exit 1
+dn exit 0
+dn sign exit 1
+sandwich exit 0
+round exit 0
+round pow exit 1
+exb_round  exit 0
+exb_round up exit 1
+exb_round exact32 exit 1
+sens 1 0; sens 40 0; sens 50 1; sens 1000 1

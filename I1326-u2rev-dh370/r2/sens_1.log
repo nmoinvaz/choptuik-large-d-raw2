@@ -1,0 +1,14 @@
+A. 3644 cells, 4 columns: relative error bound of one B-bar evaluation 3.04e-11; UP - 1 = 1.0e-09
+B. 48 cells, exact against float64: 2.32e-16; against float32: 8.37e-07; tracked float64 bound 3.04e-11
+D. cell weights (k = 0, 1, 2) 0.0u 2.2u 4.3u and powers of the ends 1.0u 2.8u 3.6u against the exact values of the same float dl; assumed in A: 2.0u 5.0u 12.0u and 2.0u 4.0u 6.0u
+C. scalars of run (float against 60 digits; margin is relative, positive on the safe side)
+   h (step length, at least T/steps)    margin +1.00e-14
+   sbar                                 margin +1.00e-14
+   g1                                   margin +9.82e-15
+   eps                                  margin +2.99e-14
+   fac                                  margin +9.92e-15
+   em (at least exp(-tau))              margin +1.00e-14
+E. library functions: largest relative error 1.11e-16 (expm1); the code's smallest margin on one is 1e-14
+   T_n by the recurrence at precision 200 (midpoints, as Shells rounds them) against cosh(n acosh t) in balls, n <= 560: relative difference 1.2e-55
+PASS
+exit 0
