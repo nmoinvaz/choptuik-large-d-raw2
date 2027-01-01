@@ -8,6 +8,7 @@ Downloaded texts and abstracts are not kept here. The scripts were run from a wo
 
     python3 search5.py > search5.log      # arXiv and INSPIRE since 2024; writes api/search5.tsv
     python3 screen5.py > screen5.log      # word screen of those records
+    python3 search_cites.py > search_cites.log   # what cites the two sigma-model papers, and three arXiv words
     python3 bib.py api/bib.json           # bibliographic records from INSPIRE and Crossref
     python3 kasner_check.py               # sympy; exit 0
     python3 kasner_check.py --mutate=q    # exit 1
@@ -17,5 +18,6 @@ Downloaded texts and abstracts are not kept here. The scripts were run from a wo
 | search5.log | each query and its number of hits |
 | search5_ids.tsv | query key and arXiv id or INSPIRE record of every hit |
 | screen5_titles.log | the records the screen kept, id and title |
+| search_cites.log | its hits |
 | bib.json | the records checked |
 | kasner.log, kasner_mut.log | the Kasner values check and its planted fault |
