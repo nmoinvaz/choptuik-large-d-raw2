@@ -1,0 +1,6 @@
+/home/nathan/Worktrees/choptuik-large-d/exb/solver/rt/exb_split.py:227: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  pr.solve(solver=cp.CLARABEL, **kw)
+t/T 0.1464 nq     true norm: lower 5.75607e+02, program value 5.79448e+02 at angle 0.000
+t/T 0.1464 nw     true norm: lower 9.45571e+01, program value 9.45571e+01 at angle 0.000
+t/T 0.9490 nq     true norm: lower 3.41693e+02, program value 3.43389e+02 at angle 0.000
+t/T 0.9490 nw     true norm: lower 7.28162e+01, program value 7.28162e+01 at angle 0.000

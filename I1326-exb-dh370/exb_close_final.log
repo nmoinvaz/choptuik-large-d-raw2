@@ -1,0 +1,39 @@
+chain old: b = 2.121469e+05 (part 531 of 560)
+chain u2: b = 1.535603e+04 (part 506 of 560)
+largest lower bound of the true norm in true_links_0949.csv: 3.412362e+02
+chain old: float B-bar over the true norm, link by link in the part of t/T = 0.949: smallest ratio 1
+chain u2: float B-bar over the true norm, link by link in the part of t/T = 0.949: smallest ratio 1
+links in part 531 (t/T = 0.949):
+| link | B-bar old, certified | B-bar old, float | B-bar u2, certified | B-bar u2, float | true norm (lower bound) |
+|---|---|---|---|---|---|
+| dPsi | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 |
+| dch | 12.5 | 11.8 | 12.5 | 11.8 | 7.08 |
+| dchi | 279 | 267 | 279 | 267 | 159 |
+| db | 357 | 329 | 46.6 | 43.8 | 19.3 |
+| y | 2.24e+03 | 1.91e+03 | 328 | 286 | 78.3 |
+| dZ | 471 | 408 | 144 | 129 | 14.5 |
+| dF | 2.96e+04 | 2.11e+04 | 491 | 355 | 2.63 |
+| dM | 3.96e+03 | 2.88e+03 | 76.5 | 58.1 | 1.04 |
+| dchih | 478 | 452 | 478 | 452 | 149 |
+| dbh | 370 | 331 | 151 | 140 | 18.1 |
+| dbp | 3.57e+03 | 3.13e+03 | 1.05e+03 | 968 | 39.1 |
+| dcp | 130 | 121 | 130 | 121 | 7.96 |
+| nq | 5.03e+04 | 4.01e+04 | 1.48e+04 | 1.22e+04 | 341 |
+| nw | 2.12e+05 | 1.54e+05 | 9.97e+03 | 7.55e+03 | 72.8 |
+| groups | chain | b | c_T | 2 c_T L | K2 total | K2 allowed | allowed / total | largest b allowed |
+|---|---|---|---|---|---|---|---|---|
+B. eta_m = 0.21633: c_D 5.1139e+06, c_conv 1.5103e+03; single-term value 1.2449e+03; Cauchy route (mid ellipse) 6.6448e+07
+   random functions: |D1 f|_(eta*) / (c_D sup) at most 0.002, |f|_(eta*) / (c_conv sup) at most 0.004
+   Bernstein factor: T_n alone has |c_n| e^(eta_m n) / sup = 2.0000, the bound uses 2.0
+| 140 | old | 2.1215e+05 | 3.2553e+08 | 2.49e+13 | 2.51e+13 | 1.09e+12 | 0.04 | 4.845e+03 |
+| 140 | u2 | 1.5356e+04 | 2.8307e+07 | 2.17e+12 | 2.30e+12 | 1.09e+12 | 0.47 | 4.845e+03 |
+B. eta_m = 0.21566: c_D 2.0754e+07, c_conv 3.0170e+03; single-term value 2.4897e+03; Cauchy route (mid ellipse) 2.6604e+08
+   random functions: |D1 f|_(eta*) / (c_D sup) at most 0.001, |f|_(eta*) / (c_conv sup) at most 0.003
+   Bernstein factor: T_n alone has |c_n| e^(eta_m n) / sup = 2.0000, the bound uses 2.0
+| 280 | old | 2.1215e+05 | 6.6080e+08 | 8.68e+12 | 8.69e+12 | 3.20e+12 | 0.37 | 7.385e+04 |
+| 280 | u2 | 1.5356e+04 | 6.7083e+07 | 8.81e+11 | 8.85e+11 | 3.20e+12 | 3.62 | 7.385e+04 |
+largest b allowed as a power of the groups, between 140 and 280: G^3.93
+chain old: the test allows b at about 366 groups by that power law (beyond the computed counts: an extrapolation)
+chain u2: the test allows b at about 188 groups by that power law (between the two computed counts)
+PASS
+exit 0

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/exb/solver/rt/exb_split.py", line 337, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exb/solver/rt/exb_split.py", line 332, in main
+    return cmd_true(a)
+  File "/home/nathan/Worktrees/choptuik-large-d/exb/solver/rt/exb_split.py", line 264, in cmd_true
+    sup = max(np.abs(Phif @ v[:n1]).max(), np.abs(Phif @ v[n1:]).max())
+                            ~^^^^^
+TypeError: 'NoneType' object is not subscriptable
+feas exit 1
