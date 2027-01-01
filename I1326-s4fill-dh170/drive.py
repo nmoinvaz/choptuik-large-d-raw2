@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""drive.py OUT SOL D [--ctl=scale:1.05|wrongD:D2] [--exclude=D,D] [--n=6] [--solved=1: solved states only] [--core=N: taskset -c N] [--auto=1: the start by scan_start.py] [--maxF=X: exit 3 when the best start's max|F| is above X] [--pool=0: keep a solved state out of the pool] [--tag=NAME]
+"""drive.py OUT SOL D [--ctl=scale:1.05|wrongD:D2] [--exclude=D,D] [--n=6] [--solved=1: solved states only] [--core=N: taskset -c N] [--iter=N: Jacobians, default 16] [--accept=a: keep the last stage converged with Delta's error below a] [--resume=STATE: start from STATE, no prediction] [--auto=1: the start by scan_start.py] [--maxF=X: exit 3 when the best start's max|F| is above X] [--pool=0: keep a solved state out of the pool] [--tag=NAME]
 
 One point of the fill: the start is predicted by rtshoot predict (order n in 1/D, taper 32) from the n states of OUT/pool nearest in 1/D, solved ones
 OUT/pool/<SOL>_<D>.rts and mapped log-grid starts OUT/pool/<SOL>_map_<D>.rts, then solved by rtshoot newton with the task's settings, one thread, nice 10.
@@ -30,7 +30,10 @@ os.makedirs(d, exist_ok=True)
 env = {**os.environ, "RAYON_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1"}
 pre = f"{d}/pre_{tag}.rts"
 pin = ["taskset", "-c", opt["core"]] if "core" in opt else []
-if "auto" in opt:   # the variant of the start with the smallest max|F|, scored without the answer
+if "resume" in opt:   # the last iterate of a run that hit its step cap is the start
+    near = []
+    pre = opt["resume"]
+elif "auto" in opt:   # the variant of the start with the smallest max|F|, scored without the answer
     sc = subprocess.run([sys.executable, f"{os.path.dirname(os.path.abspath(__file__))}/scan_start.py", out, sol, D, f"--best={pre}", "--near=1/D", "--top=3"]
                         + ([f"--exclude={opt['exclude']}"] if "exclude" in opt else []) + (["--solved=1"] if "solved" in opt else []), capture_output=True, text=True, env=env)
     open(f"{d}/pre_{tag}.log", "w").write(sc.stdout + sc.stderr)
@@ -67,8 +70,8 @@ if ctl:
         write(start, float(D), h["M"], h["nodes"], [sum(z)])
 log = f"{d}/{tag}.log"
 dst = f"{d}/{tag}.rts"
-cmd = [EXE, "newton", start, dst + ".new", "--kc=192", "--ks=240", "--weak=224", "--fast=1", "--iter=16", "--noise=1e-12,1e-19,1e-26", "--tau_c=1e-9",
-       "--pass=1e-4", "--tol=1e-8", "--full=1"]
+cmd = [EXE, "newton", start, dst + ".new", "--kc=192", "--ks=240", "--weak=224", "--fast=1", f"--iter={opt.get('iter', 16)}", "--noise=1e-12,1e-19,1e-26", "--tau_c=1e-9",
+       "--pass=1e-4", "--tol=1e-8", "--full=1"] + ([f"--accept={opt['accept']}"] if "accept" in opt else [])
 with open(log, "w") as f:
     print(" ".join(cmd), file=f, flush=True)
     code = subprocess.run([*pin, "nice", "-n", "10", *cmd], stdout=f, stderr=subprocess.STDOUT, env=env).returncode
