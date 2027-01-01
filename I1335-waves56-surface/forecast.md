@@ -1,0 +1,7 @@
+## F1 (written 09:38 UTC): flow solve of solution 4 at D 4.2, G2, from the stored state: converges (residual under 1e-17) in 3 to 5 Newton steps, 10 to 25 min on 4 threads; period equal to the stored Delta to 1e-6.
+## F2 (written 09:51 UTC): known case from the flow state, solution 4, D 4.2, l 16, damping 1000, dxi 0.0075: +0.3541 + 0.2009i within 1e-3; about 45 min on one thread.
+F1 scored: right; converged in 4 min, period equal to the stored one to 1e-12.
+F2 scored: right; +0.354099 + 0.200886i, difference 3.8e-5, 28 min.
+## F3 (written 12:12 UTC): G2 solves of s5 D 4.55 (predicted from the walk), s6 D 4.65 and 4.7 (from walk states) converge to under 1e-17, 5 to 20 min each on one thread; periods of the s6 ones within 1e-5 of the walk's.
+F3 scored: wrong; a G2 Newton step took 13 to 16 min on one thread, the three solves were stopped. Walk states (20/24/18) are used instead: at D 4.7 the walk state has residual 2.1e-8 on the G2 grid and its period moves 2e-8 in one step.
+## F4 (written 13:02 UTC, before any wave on s5 or s6): ring formula, solver/newmath/waves_higher_forecast56.csv. l=16 waves (damping 1000, both grids) end within 0.05 in D of 4.5195 (s5) and 4.6658 (s6); I expect within 0.01, as on s4. Rate positive at s5 D 4.5 and s6 D 4.65, negative at s5 D 4.55 and s6 D 4.7.

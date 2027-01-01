@@ -1,0 +1,12 @@
+C:/Users/nathan/Source/out-waves56/st/start_s5_4.55.txt D 4.55 start period 1.5758304660738248479e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [315, 315, 298, 298, 298, 281, 281, 281, 281, 298, 315, 349, 366, 366, 366, 366, 349, 332, 332, 315]
+  it 0 residual 5.69e-4 (points 5.7e-4 series 1.8e-4) -> 2.84e-4 step 0.500 of 1.28e-3 dh +1.208e-3 period 1.5759512725870558946e+01 next 4.7e-4 dh +4.7e-4  steps 1148 94 s
+  it 1 residual 2.84e-4 (points 2.8e-4 series 8.8e-5) -> 1.42e-4 step 0.500 of 3.45e-4 dh +1.223e-5 period 1.5759524960481223055e+01 next 1.8e-4 dh -1.1e-4  steps 1148 80 s
+  it 2 residual 1.42e-4 (points 1.4e-4 series 4.4e-5) -> 7.09e-5 step 0.500 of 4.15e-4 dh -4.154e-4 period 1.5759109548879015523e+01 next 2.6e-4 dh -2.6e-4  steps 1148 84 s
+  it 3 residual 7.09e-5 (points 7.1e-5 series 2.2e-5) -> 9.08e-7 step 1.000 of 3.57e-4 dh -3.575e-4 period 1.5758394602293252026e+01 next 7.4e-5 dh -2.4e-5  steps 1148 80 s
+  it 4 residual 9.08e-7 (points 9.1e-7 series 4.7e-9) -> 8.53e-8 step 1.000 of 1.01e-4 dh +3.169e-5 period 1.5758457978327290892e+01 next 5.0e-8 dh +1.0e-8  steps 1148 70 s frozen
+       same matrix: residual 8.49e-11 period 1.5758457999244508008e+01 next 1.1e-9
+       same matrix: residual 1.38e-12 period 1.5758458001531276819e+01 next 1.2e-12
+       same matrix: residual 1.44e-15 period 1.5758458001528832481e+01 next 2.4e-14
+       same matrix: residual 2.04e-17 period 1.5758458001528879607e+01 next 3.5e-17
+       same matrix: residual 2.54e-20 period 1.5758458001528879537e+01 next 9.6e-19
+SOLVED D 4.55 period 1.57584580015288795367361e+01 C:/Users/nathan/Source/out-waves56/st/s5_4.55.txt 423 s

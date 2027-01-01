@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\nathan\Worktrees\choptuik-large-d\waves56\solver\newmath\flow_polar.py", line 445, in <module>
+    sys.exit(cmd_compare() if cmd == "compare" else cmd_rt() if cmd == "rt" else cmd_sample(cmd == "window"))
+                                                    ~~~~~~^^
+  File "C:\Users\nathan\Worktrees\choptuik-large-d\waves56\solver\newmath\flow_polar.py", line 381, in cmd_rt
+    nf = NullFrame(path, nt, np.concatenate([nodes, lo + (X - lo) * off]))
+  File "C:\Users\nathan\Worktrees\choptuik-large-d\waves56\solver\newmath\flow_polar.py", line 263, in __init__
+    assert cut < n // 4, "f's harmonics do not fall below %.0e" % FLOOR
+           ^^^^^^^^^^^^
+AssertionError: f's harmonics do not fall below 2e-11

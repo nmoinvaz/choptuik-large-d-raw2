@@ -1,0 +1,5 @@
+export RAYON_NUM_THREADS=1
+C:/Users/nathan/Worktrees/choptuik-large-d/waves56/solver/newmath/flow_period/target/release/flow_period.exe predict C:/Users/nathan/Source/out-waves56/st/start_s5_4.55.txt C:/Users/nathan/Source/out-waves56/in/I1326-flow-low-mm5/sol/w5_4.4.txt C:/Users/nathan/Source/out-waves56/in/I1326-flow-low-mm5/sol/w5_4.5.txt C:/Users/nathan/Source/out-waves56/in/I1326-flow-low-mm5/sol/w5_4.6.txt d=4.55 > C:/Users/nathan/Source/out-waves56/logs/pred_s5_4.55.log 2>&1 || echo "FAIL predict"
+g2(){ nice -n 10 C:/Users/nathan/Worktrees/choptuik-large-d/waves56/solver/newmath/flow_period/target/release/flow_period.exe solve $2 C:/Users/nathan/Source/out-waves56/st/$1.txt n0=26 nn=30 nf=22 k=60 > C:/Users/nathan/Source/out-waves56/logs/solve_$1.log 2>&1; echo "$1 exit $? $(date -u +%H:%M)"; }
+g2 s5_4.55 C:/Users/nathan/Source/out-waves56/st/start_s5_4.55.txt & g2 s6_4.65 C:/Users/nathan/Source/out-waves56/in/I1326-flow6-mm5/walk/s6_4.65.txt & g2 s6_4.7 C:/Users/nathan/Source/out-waves56/in/I1326-flow6-mm5/walk/s6_4.7.txt & wait
+echo alldone
