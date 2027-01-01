@@ -1,0 +1,3 @@
+15:18 G1 with n0=26 (else G1, nf22) gives 22.33467710191 = G2's value: the G1-G2 gap 6.4e-6 is n0 (20 vs 26), not nf (G1 nf22 vs nf26 differ 4.2e-10) and not rtol (1e-14 vs 1e-16 differ 4e-14).
+16:01 D 3.5 sol 5 G1 (nf22 nn24 k50) by n0: 20 22.33468356911, 26 22.33467710191, 32 22.33467620376. five_low's unmoved G1 nf18 walk value 22.3346762036 equals n0=32 to 1.6e-10. nn 30 and k 60 move nothing (1e-14). s4 at D3.5 G1->G2 moves 3.7e-10.
+17:36 D 3.5 sol 5: n0=32 moved up/down agree with unmoved to 1e-18 (22.33467620376442008); n0=38 gives 22.33467620376422 (2e-13 from n0=32). n0 converged at 32 (26 was 9e-7 off, 20 was 7.4e-6 off). pole strength at n0=32 0.9931.

@@ -1,0 +1,4 @@
+sol/s5_3.5_G1nf22.txt D 3.5 start period 2.2334683569114953378e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-16 cfl 5 fine 0.45 unknowns [498, 498, 477, 456, 435, 435, 414, 414, 414, 435, 498, 540, 624, 624, 624, 624, 582, 582, 540, 519]
+  it 0 residual 7.51e-12 (points 7.5e-12 series 6.7e-17) -> 8.70e-16 step 1.000 of 6.61e-12 dh -2.125e-14 period 2.2334683569114910873e+01 next 8.7e-16 dh -4.7e-20  steps 3361 1237 s
+  it 1 residual 8.70e-16 (points 8.7e-16 series 3.0e-20) -> 8.22e-27 step 1.000 of 8.75e-16 dh -4.732e-20 period 2.2334683569114910873e+01 next 6.6e-20 dh -2.1e-22  steps 3361 1028 s frozen
+SOLVED D 3.5 period 2.23346835691149108730379e+01 sol/s5_3.5_G1nf22_rtol16.txt 2327 s
