@@ -2,8 +2,9 @@
 
 CODE is the code repository (the stored rows are read from its HEAD, so a second run compares with the same rows), RUNS
 the folder of sched.py's records, OUT a folder for this script's files.  Makes OUT/table.md and OUT/table.csv: each row's
-cone points (its N less the other pieces'), stored period and error, the new period at the stored M, their difference, the step in M + 8 and in 10 % more points (each
-that period minus the new one), and the tail ratio before and after.  A row has moved when the difference is above 1e-8 or
+cone points (its N less the other pieces'), stored period and error, the new period at the stored M, their difference, the
+step in M + 8 and in 10 % more points (each the new period minus that one, the sign of the stored tables), and the tail
+ratio before and after.  A row has moved when the difference is above 1e-8 or
 above the stored error.  --write puts the moved rows that have both steps into hp/data/points_log_s4.csv and
 points_log_s6_s11.csv, made by log_colloc.py's `steps` and `rows`.  Exit 1 when a row's tail ratio is 1 or more or a moved
 row lacks a step.  --mutate=shift adds 1e-6 to every new period before the comparison: every row must then count as moved,
@@ -50,7 +51,7 @@ for note in sorted(glob.glob(f"{runs}/base/*")):
     d = float(base["Delta"]) + shift - float(s["Delta"])
     err = float(s["error"]) if s["error"] else None
     moved = abs(d) > min(1e-8, err or 1)
-    sm, sn = (None if r is None else float(r["Delta"]) - float(base["Delta"]) for r in (mstep, nstep))
+    sm, sn = (None if r is None else float(base["Delta"]) - float(r["Delta"]) for r in (mstep, nstep))
     error = ""
     if mstep and nstep:
         with open(f"{out}/ordered_{k}_{D}.jsonl", "w") as h:
