@@ -1,0 +1,97 @@
+== toy
+solution 0: strength 0.709805376, frequency 3.978969507, orientation +0.607, growing weak modes -0.0000, the field's own miss 1e-30
+solution 1: strength 0.839607073, frequency 4.512481007, orientation +0.588, growing weak modes 2.0000, the field's own miss 7e-43
+solution 2: strength 0.906924202, frequency 4.957568549, orientation +0.577, growing weak modes 4.0000, the field's own miss 9e-34
+solution 3: strength 0.950064965, frequency 5.346576611, orientation +0.577, growing weak modes 6.0000, the field's own miss 1e-27
+solution 4: strength 0.980796251, frequency 5.696280408, orientation +0.566, growing weak modes 8.0000, the field's own miss 7e-30
+solution 5: strength 1.004139309, frequency 6.016550669, orientation +0.569, growing weak modes 10.0000, the field's own miss 5e-21
+   before solution 0, at 0.1 of the way: 0.0000
+   before solution 0, at 0.5 of the way: 0.0000
+   before solution 0, at 0.9 of the way: -0.0000
+   before solution 1, at 0.1 of the way: 2.0000
+   before solution 1, at 0.5 of the way: 2.0000
+   before solution 1, at 0.9 of the way: 2.0000
+   before solution 2, at 0.1 of the way: 4.0000
+   before solution 2, at 0.5 of the way: 4.0000
+   before solution 2, at 0.9 of the way: 4.0000
+   before solution 3, at 0.1 of the way: 6.0000
+   before solution 3, at 0.5 of the way: 6.0000
+   before solution 3, at 0.9 of the way: 6.0000
+   before solution 4, at 0.1 of the way: 8.0000
+   before solution 4, at 0.5 of the way: 8.0000
+   before solution 4, at 0.9 of the way: 8.0000
+   before solution 5, at 0.1 of the way: 10.0000
+   before solution 5, at 0.5 of the way: 13.0000
+   before solution 5, at 0.9 of the way: 10.0000
+FAIL solution m has 2m growing weak modes, two more after it, and all orientations are alike
+exit 1
+04:12
+== full
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/count/solver/newmath/why_count.py", line 511, in <module>
+    sys.exit({"identity": identity, "css": css, "lines": lines, "finite": finite, "toy": toy, "curves": curves, "table": lambda: table()}[cmd]())
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+KeyError: 'full'
+exit 1
+04:12
+== curves
+curve 0 41 points
+curve 1 41 points
+curve 2 lost at 0.66
+curve 2 37 points
+curve 3 41 points
+curve 4 lost at 1.02
+curve 4 21 points
+exit 0
+04:16
+== finite
+D 22 solution 0 r 0.975900  growing weak modes 0.0000
+D 22    after 0 r 1.250726  growing weak modes 1.0000
+D 22 solution 1 r 1.525552  growing weak modes 1.0000
+D 22    after 1 r 1.715524  growing weak modes 2.0000
+D 22 solution 2 r 1.905495  growing weak modes 2.0000
+D 22    after 2 r 2.047883  growing weak modes 3.0000
+D 22 solution 3 r 2.190270  growing weak modes 3.0000
+D 12 solution 0 r 0.953463  growing weak modes 0.0000
+D 12    after 0 r 1.199021  growing weak modes 1.0000
+D 12 solution 1 r 1.444580  growing weak modes 1.0000
+D 12    after 1 r 1.599350  growing weak modes 2.0000
+D 12 solution 2 r 1.754121  growing weak modes 2.0000
+D 12    after 2 r 1.861207  growing weak modes 3.0000
+D 12 solution 3 r 1.968294  growing weak modes 3.0000
+ok   the same count at D 22 and 12
+exit 0
+04:20
+== css --top=20
+solution 0 r 1.000000  growing weak modes 0.0000   the rate at 0 moves by 1.0042 per unit of r
+   after 0 r 1.311261  growing weak modes 1.0000 
+solution 1 r 1.622522  growing weak modes 1.0000   the rate at 0 moves by 1.6399 per unit of r
+   after 1 r 1.864003  growing weak modes 2.0000 
+solution 2 r 2.105483  growing weak modes 2.0000   the rate at 0 moves by 2.1419 per unit of r
+   after 2 r 2.308269  growing weak modes 3.0000 
+solution 3 r 2.511055  growing weak modes 3.0000   the rate at 0 moves by 2.5704 per unit of r
+   after 3 r 2.688674  growing weak modes 4.0000 
+solution 4 r 2.866293  growing weak modes 4.0000   the rate at 0 moves by 2.9514 per unit of r
+   after 4 r 3.025983  growing weak modes 5.0000 
+solution 5 r 3.185674  growing weak modes 5.0000   the rate at 0 moves by 3.2984 per unit of r
+   after 5 r 3.331809  growing weak modes 6.0000 
+solution 6 r 3.477945  growing weak modes 6.0000   the rate at 0 moves by 3.6196 per unit of r
+   after 6 r 3.613394  growing weak modes 7.0000 
+solution 7 r 3.748843  growing weak modes 7.0000   the rate at 0 moves by 3.9205 per unit of r
+   after 7 r 3.875600  growing weak modes 8.0000 
+solution 8 r 4.002357  growing weak modes 8.0000   the rate at 0 moves by 4.2046 per unit of r
+   after 8 r 4.121873  growing weak modes 9.0000 
+solution 9 r 4.241389  growing weak modes 9.0000   the rate at 0 moves by 4.4747 per unit of r
+   after 9 r 4.354755  growing weak modes 10.0000 
+solution 10 r 4.468121  growing weak modes 10.0000   the rate at 0 moves by 4.7327 per unit of r
+   after 10 r 4.576183  growing weak modes 11.0000 
+solution 11 r 4.684245  growing weak modes 11.0000   the rate at 0 moves by 4.9804 per unit of r
+   after 11 r 4.787673  growing weak modes 12.0000 
+solution 12 r 4.891100  growing weak modes 12.0000   the rate at 0 moves by 5.2187 per unit of r
+   after 12 r 4.990435  growing weak modes 13.0000 
+solution 13 r 5.089769  growing weak modes 13.0000   the rate at 0 moves by 5.4489 per unit of r
+   after 13 r 5.185455  growing weak modes 14.0000 
+solution 14 r 5.281141  growing weak modes 14.0000   the rate at 0 moves by 5.6717 per unit of r
+   after 14 r 5.373548  growing weak modes 15.0000 
+solution 15 r 5.465955  growing weak modes 15.0000   the rate at 0 moves by 5.8877 per unit of r
+   after 15 r 5.555395  growing weak modes 16.0000 

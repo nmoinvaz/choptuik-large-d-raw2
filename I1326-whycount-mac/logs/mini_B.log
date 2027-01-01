@@ -1,0 +1,61 @@
+   the pair: 0.5365223 +- 1.993487 i w
+solution 0: growing spherical modes 3.0000 without the shift of t; the miss at the exact rates 0, 1, 2 is 3e-33 of that half a unit on
+solution 1: growing spherical modes 7.0000 without the shift of t; the miss at the exact rates 0, 1, 2 is 5e-47 of that half a unit on
+solution 2: growing spherical modes 11.0000 without the shift of t; the miss at the exact rates 0, 1, 2 is 8e-39 of that half a unit on
+solution 3: growing spherical modes 15.0000 without the shift of t; the miss at the exact rates 0, 1, 2 is 2e-25 of that half a unit on
+solution 4: growing spherical modes 19.0000 without the shift of t; the miss at the exact rates 0, 1, 2 is 6e-15 of that half a unit on
+ok   solution m has 4m + 3 growing spherical modes; the rates 0, 1, 2 are exact
+exit 0
+solution 0 r 1.000000  growing weak modes 0.0000   the rate at 0 moves by 1.0042 per unit of r
+   after 0 r 1.311261  growing weak modes 1.0000 
+solution 1 r 1.622522  growing weak modes 1.0000   the rate at 0 moves by 1.6399 per unit of r
+   after 1 r 1.864003  growing weak modes 2.0000 
+solution 2 r 2.105483  growing weak modes 2.0000   the rate at 0 moves by 2.1419 per unit of r
+   after 2 r 2.308269  growing weak modes 3.0000 
+solution 3 r 2.511055  growing weak modes 3.0000   the rate at 0 moves by 2.5704 per unit of r
+   after 3 r 2.688674  growing weak modes 4.0000 
+solution 4 r 2.866293  growing weak modes 4.0000   the rate at 0 moves by 2.9514 per unit of r
+   after 4 r 3.025983  growing weak modes 5.0000 
+solution 5 r 3.185674  growing weak modes 5.0000   the rate at 0 moves by 3.2984 per unit of r
+   after 5 r 3.331809  growing weak modes 6.0000 
+solution 6 r 3.477945  growing weak modes 6.0000   the rate at 0 moves by 3.6196 per unit of r
+   after 6 r 3.613394  growing weak modes 7.0000 
+solution 7 r 3.748843  growing weak modes 7.0000   the rate at 0 moves by 3.9205 per unit of r
+   after 7 r 3.875600  growing weak modes 8.0000 
+solution 8 r 4.002357  growing weak modes 8.0000   the rate at 0 moves by 4.2046 per unit of r
+   after 8 r 4.121873  growing weak modes 9.0000 
+solution 9 r 4.241389  growing weak modes 9.0000   the rate at 0 moves by 4.4747 per unit of r
+   after 9 r 4.354755  growing weak modes 10.0000 
+solution 10 r 4.468121  growing weak modes 10.0000   the rate at 0 moves by 4.7327 per unit of r
+   after 10 r 4.576183  growing weak modes 11.0000 
+solution 11 r 4.684245  growing weak modes 11.0000   the rate at 0 moves by 4.9804 per unit of r
+   after 11 r 4.787673  growing weak modes 12.0000 
+solution 12 r 4.891100  growing weak modes 12.0000   the rate at 0 moves by 5.2187 per unit of r
+   after 12 r 4.990435  growing weak modes 13.0000 
+solution 13 r 5.089769  growing weak modes 13.0000   the rate at 0 moves by 5.4489 per unit of r
+   after 13 r 5.185455  growing weak modes 14.0000 
+solution 14 r 5.281141  growing weak modes 14.0000   the rate at 0 moves by 5.6717 per unit of r
+   after 14 r 5.373548  growing weak modes 15.0000 
+solution 15 r 5.465955  growing weak modes 15.0000   the rate at 0 moves by 5.8877 per unit of r
+   after 15 r 5.555395  growing weak modes 16.0000 
+solution 16 r 5.644835  growing weak modes 16.0000   the rate at 0 moves by 6.0977 per unit of r
+   after 16 r 5.731573  growing weak modes 17.0000 
+solution 17 r 5.818312  growing weak modes 17.0000   the rate at 0 moves by 6.3020 per unit of r
+   after 17 r 5.902579  growing weak modes 18.0000 
+solution 18 r 5.986845  growing weak modes 18.0000   the rate at 0 moves by 6.5011 per unit of r
+   after 18 r 6.068837  growing weak modes 19.0000 
+solution 19 r 6.150829  growing weak modes 19.0000   the rate at 0 moves by 6.6955 per unit of r
+   after 19 r 6.230720  growing weak modes 20.0000 
+solution 20 r 6.310610  growing weak modes 20.0000   the rate at 0 moves by 6.8854 per unit of r
+   after 20 r 6.388553  growing weak modes 21.0000 
+ok   solution j has j growing weak modes and one more after it, j = 0 to 20; every passage of the rate 0 is upward
+exit 0
+drift rate r, miss of the solution itself, (miss of a weak field / rate) r over it
+  0.30  +7.577394e-02  1.000000000000000
+  1.30  -1.067908e-01  1.000000000000000
+  1.90  +2.305197e-01  1.000000000000000
+  2.30  -6.256607e-01  1.000000000000000
+  3.00  -1.058278e+01  1.000000000000000
+ok   a weak field's miss is rate x (the solution's miss)/r near the rate 0, at drift rates that are no solutions too
+exit 0
+done

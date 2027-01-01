@@ -1,0 +1,108 @@
+drift rate r, miss of the solution itself, (miss of a weak field / rate) r over it
+  0.30  +7.577394e-02  1.000000000000000
+  1.30  -1.067908e-01  1.000000000000000
+  1.90  +2.305197e-01  1.000000000000000
+  2.30  -6.256607e-01  1.000000000000000
+  3.00  -1.058278e+01  1.000000000000000
+ok   a weak field's miss is rate x (the solution's miss)/r near the rate 0, at drift rates that are no solutions too
+drift rate r, miss of the solution itself, (miss of a weak field / rate) r over it
+  0.30  +7.577394e-02  1.037276766769226
+  1.30  -1.067908e-01  1.016537563637320
+  1.90  +2.305197e-01  1.018991002659883
+  2.30  -6.256607e-01  1.011648534063065
+  3.00  -1.058278e+01  1.006061140444109
+FAIL a weak field's miss is rate x (the solution's miss)/r near the rate 0, at drift rates that are no solutions too
+P' + A P + A' = 0    h' + A h + k^2/r^2 = 0
+ok   the two equations of the proof
+P' + A P + A' = a(x)*k(x)**3/2    h' + A h + k^2/r^2 = 0
+FAIL the two equations of the proof
+solution 0 r 1.000000  growing weak modes 0.0000
+   after 0 r 1.311261  growing weak modes 1.0000
+solution 1 r 1.622522  growing weak modes 1.0000
+   after 1 r 1.864003  growing weak modes 2.0000
+solution 2 r 2.105483  growing weak modes 2.0000
+   after 2 r 2.308269  growing weak modes 3.0000
+FAIL solution j has j growing weak modes and one more after it, j = 0 to 2
+solution 0: strength 0.709805376, frequency 3.978969507, orientation +0.605, growing weak modes 0.0000, the slowest at -, the field's own miss 4e-33 of that at a rate 0.5 higher
+solution 1: strength 0.839607073, frequency 4.512481007, orientation +0.587, growing weak modes 2.0000, the slowest at 0.683275, the field's own miss 1e-47 of that at a rate 0.5 higher
+solution 2: strength 0.906924202, frequency 4.957568549, orientation +0.577, growing weak modes 4.0000, the slowest at 0.643971, the field's own miss 4e-41 of that at a rate 0.5 higher
+   before solution 0, at 0.1 of the way: -0.0000
+   before solution 0, at 0.5 of the way: 0.0000
+   before solution 0, at 0.9 of the way: 0.0000
+   before solution 1, at 0.1 of the way: 2.0000
+   before solution 1, at 0.5 of the way: 2.0000
+   before solution 1, at 0.9 of the way: 2.0000
+   before solution 2, at 0.1 of the way: 4.0000
+   before solution 2, at 0.5 of the way: 4.0000
+   before solution 2, at 0.9 of the way: 4.0000
+FAIL solution m has 2m growing weak modes, two more after it, and all orientations are alike
+   the pair: 0.4881514 +- 1.995402 i w
+solution 0: growing spherical modes 3.0000 without the shift of t; the miss at the exact rates 0, 1, 2 is 3e-01 of that half a unit on
+FAIL solution m has 4m + 3 growing spherical modes; the rates 0, 1, 2 are exact
+   the pair: 0.5365223 +- 1.993487 i w
+solution 0: growing spherical modes 3.0000 without the shift of t; the miss at the exact rates 0, 1, 2 is 3e-33 of that half a unit on
+FAIL solution m has 4m + 3 growing spherical modes; the rates 0, 1, 2 are exact
+CSS, D = infinity: solutions 0 to 20, 42 counts
+  speed of the passing rate over r: 1.000000 1.000000 1.000000 1.000001 1.000002 1.000007 1.000021 1.000048 1.000095
+CSS, finite D: D 12 7 counts, D 22 7 counts
+
+| complex field, solution | strength | frequency | weak modes | growing spherical modes |
+|---|---|---|---|---|
+| 0 | 0.709805376 | 3.978969507 | 0 | 3 |
+| 1 | 0.839607073 | 4.512481007 | 2 | 7 |
+| 2 | 0.906924202 | 4.957568549 | 4 | 11 |
+| 3 | 0.950064965 | 5.346576611 | 6 | 15 |
+| 4 | 0.980796251 | 5.696280408 | 8 | 19 |
+| 5 | 1.004139309 | 6.016550669 | 10 |  |
+| 6 | 1.022655468 | 6.313741300 | 12 |  |
+| 7 | 1.037809611 | 6.592216307 | 14 |  |
+| 8 | 1.050509509 | 6.855122065 | 16 |  |
+| 9 | 1.061352238 | 7.104813918 | 18 |  |
+| 10 | 1.070749052 | 7.343108578 | 20 |  |
+
+| DSS solution | D | grids | growing weak modes | their rates |
+|---|---|---|---|---|
+| 1 | 4 | b, c | 0 |  |
+| 2 | 3.53 | c | 2 | 0.3333 ± 0.604i |
+| 2 | 4 | b, c | 2 | 0.4402, 0.3389 |
+| 2 | 6 | c | 2 | 0.4324 ± 0.749i |
+| 3 | 3.5 | c | 4 | 0.4157 ± 0.104i, 0.1308, 0.0596 |
+| 3 | 4 | b, c | 4 | 0.5278 ± 0.025i, 0.1564, 0.0691 |
+| 3 | 5 | c | 4 | 0.6932 ± 0.428i, 0.1414 ± 0.548i |
+| 4 | 4 | a, b, c | 5 | 0.5948 ± 0.370i, 0.2843 ± 0.049i, 0.0594 |
+| 4 | 4.4 | a, c | not settled |  |
+| 4 | 5 | a, c | not settled |  |
+| 5 | 4 | a, b | not settled |  |
+ok   counts of all tables
+CSS, D = infinity: solutions 0 to 20, 42 counts
+  speed of the passing rate over r: 1.000000 1.000000 1.000000 1.000001 1.000002 1.000007 1.000021 1.000048 1.000095
+CSS, finite D: D 12 7 counts, D 22 7 counts
+
+| complex field, solution | strength | frequency | weak modes | growing spherical modes |
+|---|---|---|---|---|
+| 0 | 0.709805376 | 3.978969507 | 0 | 3 |
+| 1 | 0.839607073 | 4.512481007 | 2 | 7 |
+| 2 | 0.906924202 | 4.957568549 | 4 | 11 |
+| 3 | 0.950064965 | 5.346576611 | 6 | 15 |
+| 4 | 0.980796251 | 5.696280408 | 8 | 19 |
+| 5 | 1.004139309 | 6.016550669 | 10 |  |
+| 6 | 1.022655468 | 6.313741300 | 12 |  |
+| 7 | 1.037809611 | 6.592216307 | 14 |  |
+| 8 | 1.050509509 | 6.855122065 | 16 |  |
+| 9 | 1.061352238 | 7.104813918 | 18 |  |
+| 10 | 1.070749052 | 7.343108578 | 20 |  |
+
+| DSS solution | D | grids | growing weak modes | their rates |
+|---|---|---|---|---|
+| 1 | 4 | b, c | 0 |  |
+| 2 | 3.53 | c | 2 | 0.3333 ± 0.604i |
+| 2 | 4 | b, c | 2 | 0.4402, 0.3389 |
+| 2 | 6 | c | 2 | 0.4324 ± 0.749i |
+| 3 | 3.5 | c | 4 | 0.4157 ± 0.104i, 0.1308, 0.0596 |
+| 3 | 4 | b, c | 4 | 0.5278 ± 0.025i, 0.1564, 0.0691 |
+| 3 | 5 | c | 4 | 0.6932 ± 0.428i, 0.1414 ± 0.548i |
+| 4 | 4 | a, b, c | 5 | 0.5948 ± 0.370i, 0.2843 ± 0.049i, 0.0594 |
+| 4 | 4.4 | a, c | not settled |  |
+| 4 | 5 | a, c | not settled |  |
+| 5 | 4 | a, b | not settled |  |
+FAIL counts of all tables
