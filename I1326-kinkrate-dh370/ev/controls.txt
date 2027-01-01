@@ -1,0 +1,227 @@
+$ all
+PASS solution 5: a = kappa/h = 0.14094, 1/a - 1 = 6.0950, stored exponent 6.1, nearest growth_flow rate 0.140944
+PASS solution 6: a = kappa/h = 0.11763, 1/a - 1 = 7.5010, stored exponent 7.5, nearest growth_flow rate 0.117628
+kink_formula: passed
+exit 0
+$ wave --mutate=coef
+FAIL n = 3 (D = 5): box phi = -e^(-2 sigma)[2 phi_uv + (n/r)(r_u phi_v + r_v phi_u)]
+FAIL n = 4 (D = 6): box phi = -e^(-2 sigma)[2 phi_uv + (n/r)(r_u phi_v + r_v phi_u)]
+kink_formula: FAILED
+exit 1
+$ ricci --mutate=factor
+FAIL n = 2: R_vv = -(n/r)(r_vv - 2 sigma_v r_v)
+FAIL n = 3: R_vv = -(n/r)(r_vv - 2 sigma_v r_v)
+kink_formula: FAILED
+exit 1
+$ orders --mutate=sign
+PASS A = c r0^(-n/2) solves it
+FAIL delta phi = c R^(-n/2) y^s becomes e^((n/2 - a s) sigma_c) (1 - X)^s / b^s with sigma_c = -ln R
+kink_formula: FAILED
+exit 1
+$ orders --mutate=order
+    raise NotImplementedError('solving %s when the argument '
+        'is not real or imaginary.' % e)
+NotImplementedError: solving Abs(rho(u)/r0(u)) when the argument is not real or imaginary.
+exit 1
+$ flow --mutate=sign
+PASS lambda_g = -2 a'(1)/g(1) = n - (n - 1) G/g = Flow.cone: y grows as e^(lambda_g s)
+FAIL H ~ y^q = y^(s-1) is delta phi ~ y^s: the rate is n/2 - a s
+kink_formula: FAILED
+exit 1
+$ flow --mutate=drop
+PASS lambda_g = -2 a'(1)/g(1) = n - (n - 1) G/g = Flow.cone: y grows as e^(lambda_g s)
+FAIL H ~ y^q = y^(s-1) is delta phi ~ y^s: the rate is n/2 - a s
+kink_formula: FAILED
+exit 1
+$ flow --mutate=shift
+PASS lambda_g = -2 a'(1)/g(1) = n - (n - 1) G/g = Flow.cone: y grows as e^(lambda_g s)
+FAIL H ~ y^q = y^(s-1) is delta phi ~ y^s: the rate is n/2 - a s
+kink_formula: FAILED
+exit 1
+$ files --mutate=a
+FAIL solution 5: a = kappa/h = 0.14376, 1/a - 1 = 5.9559, stored exponent 6.1, nearest growth_flow rate 0.140944
+FAIL solution 6: a = kappa/h = 0.11999, 1/a - 1 = 7.3343, stored exponent 7.5, nearest growth_flow rate 0.117628
+kink_formula: FAILED
+exit 1
+$ files --mutate=shift
+FAIL solution 5: a = kappa/h = 0.14094, 1/a - 1 = 7.0950, stored exponent 6.1, nearest growth_flow rate 0.140944
+FAIL solution 6: a = kappa/h = 0.11763, 1/a - 1 = 8.5010, stored exponent 7.5, nearest growth_flow rate 0.117628
+kink_formula: FAILED
+exit 1
+$ 13:29 python solver/newmath/kinkrate/grid_rates.py check
+4 of 5 pairs matched, control 0 of 6
+grid_rates: passed
+exit 0
+
+$ 13:29 python solver/newmath/kinkrate/grid_rates.py check --mutate=drop
+0 of 5 pairs matched, control 0 of 6
+grid_rates: FAILED
+exit 1
+
+$ 13:29 python solver/newmath/kinkrate/grid_rates.py check --mutate=sign
+0 of 5 pairs matched, control 0 of 6
+grid_rates: FAILED
+exit 1
+
+$ 13:29 python solver/newmath/kinkrate/grid_rates.py check --mutate=a
+0 of 5 pairs matched, control 0 of 6
+grid_rates: FAILED
+exit 1
+
+$ 13:29 python solver/newmath/kinkrate/grid_rates.py check --mutate=grid
+0 of 5 pairs matched, control 4 of 6
+grid_rates: FAILED
+exit 1
+
+$ 13:29 python solver/newmath/kinkrate/kink_evolve.py fit
+PASS q 0.6: planted -1.7, recovered -1.69216 (condition 1.4e+06)
+PASS q 1.5: planted -1.7, recovered -1.70045 (condition 8.6e+06)
+PASS q 2.5: planted -1.7, recovered -1.69904 (condition 3.4e+07)
+exit 0
+
+$ 13:29 python solver/newmath/kinkrate/kink_evolve.py fit --mut=basis
+FAIL q 0.6: planted -1.7, recovered -1.75525 (condition 3.2e+01)
+FAIL q 1.5: planted -1.7, recovered -4.12911 (condition 3.4e+01)
+FAIL q 2.5: planted -1.7, recovered -22.01710 (condition 1.5e+01)
+exit 1
+
+$ 13:29 python solver/newmath/kinkrate/kink_evolve.py fit --mut=window
+PASS q 0.6: planted -1.7, recovered -1.72239 (condition 1.4e+06)
+FAIL q 1.5: planted -1.7, recovered 0.10967 (condition 8.6e+06)
+FAIL q 2.5: planted -1.7, recovered -20.35059 (condition 3.4e+07)
+exit 1
+
+$ 13:29 python solver/newmath/kinkrate/kink_evolve.py fit --mut=shift
+FAIL q 0.6: planted -1.7, recovered -79.23418 (condition 8.8e+06)
+FAIL q 1.5: planted -1.7, recovered -25.06817 (condition 2.4e+07)
+FAIL q 2.5: planted -1.7, recovered -17.69009 (condition 7.8e+07)
+exit 1
+
+$ 13:32 nice -n 10 python solver/newmath/kinkrate/kink_evolve.py through_check in/s1_4.txt
+grids 255 and 278 points, 255 of them at X <= 1, largest difference of the right sides 6.08e-14, cone rates 0.7296600412 0.7296600412
+PASS rhs at X <= 1 unchanged by the extra domain
+PASS cone rate unchanged
+exit 0
+
+$ 13:32 nice -n 10 python solver/newmath/kinkrate/kink_evolve.py through_check in/s1_4.txt --mut=offset
+grids 255 and 278 points, 255 of them at X <= 1, largest difference of the right sides 2.25e-03, cone rates 0.7296600412 0.7296600412
+FAIL rhs at X <= 1 unchanged by the extra domain
+PASS cone rate unchanged
+exit 1
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05
+/home/nathan/Source/venv-1326k/bin/python: can't open file '/home/nathan/Source/out-kinkrate/solver/newmath/kinkrate/grid_rates.py': [Errno 2] No such file or directory
+exit 2
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05 --mutate=drop
+/home/nathan/Source/venv-1326k/bin/python: can't open file '/home/nathan/Source/out-kinkrate/solver/newmath/kinkrate/grid_rates.py': [Errno 2] No such file or directory
+exit 2
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05 --mutate=sign
+/home/nathan/Source/venv-1326k/bin/python: can't open file '/home/nathan/Source/out-kinkrate/solver/newmath/kinkrate/grid_rates.py': [Errno 2] No such file or directory
+exit 2
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05 --mutate=a
+/home/nathan/Source/venv-1326k/bin/python: can't open file '/home/nathan/Source/out-kinkrate/solver/newmath/kinkrate/grid_rates.py': [Errno 2] No such file or directory
+exit 2
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05 --mutate=grid
+/home/nathan/Source/venv-1326k/bin/python: can't open file '/home/nathan/Source/out-kinkrate/solver/newmath/kinkrate/grid_rates.py': [Errno 2] No such file or directory
+exit 2
+
+# the five entries above ran with a relative script path from ctl.sh's directory (exit 2, usage printed): void, rerun below
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05
+6 of 12 pairs matched, control 2 of 76
+grid_rates: passed
+exit 0
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05 --mutate=drop
+0 of 12 pairs matched, control 2 of 76
+grid_rates: FAILED
+exit 1
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05 --mutate=sign
+0 of 12 pairs matched, control 0 of 76
+grid_rates: FAILED
+exit 1
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05 --mutate=a
+2 of 12 pairs matched, control 4 of 76
+grid_rates: FAILED
+exit 1
+
+$ 14:02 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05 --mutate=grid
+0 of 14 pairs matched, control 8 of 56
+grid_rates: FAILED
+exit 1
+
+$ 14:03 python solver/newmath/kinkrate/kink_evolve.py table /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv --ref=exact --bar=0.05
+s1_4.txt,2.5,384,1.875,-0.188801,-1.66706,-1.66799,+9.27e-04
+s1_4.txt,2.5,384,2.000,-0.158757,-1.84038,-1.84207,+1.69e-03
+table: passed (0 whole-period rows off by more than 0.05)
+exit 0
+
+$ 14:03 python solver/newmath/kinkrate/kink_evolve.py table /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv --ref=exact --bar=0.05 --mut=plus
+s1_4.txt,2.5,384,1.875,-0.188801,-1.66706,8.12821,-9.80e+00
+s1_4.txt,2.5,384,2.000,-0.158757,-1.84038,8.73298,-1.06e+01
+table: FAILED (2 whole-period rows off by more than 0.05)
+exit 1
+
+$ 14:03 python solver/newmath/kinkrate/kink_evolve.py table /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv --ref=exact --bar=0.05 --mut=drop
+s1_4.txt,2.5,384,1.875,-0.188801,-1.66706,-4.89810,+3.23e+00
+s1_4.txt,2.5,384,2.000,-0.158757,-1.84038,-5.28752,+3.45e+00
+table: FAILED (2 whole-period rows off by more than 0.05)
+exit 1
+
+$ 14:03 python solver/newmath/kinkrate/kink_evolve.py table /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv --ref=exact --bar=0.05 --mut=shift
+s1_4.txt,2.5,384,1.875,-0.188801,-1.66706,0.29125,-1.96e+00
+s1_4.txt,2.5,384,2.000,-0.158757,-1.84038,0.27294,-2.11e+00
+table: FAILED (2 whole-period rows off by more than 0.05)
+exit 1
+
+$ 14:03 python solver/newmath/kinkrate/kink_evolve.py summary /home/nathan/Source/out-kinkrate/ev2/summary_test.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv --bar=0.05
+summary: 4 rows written to /home/nathan/Source/out-kinkrate/ev2/summary_test.csv, 0 rows off by more than 0.05 in the logarithm
+exit 0
+
+$ 14:03 python solver/newmath/kinkrate/kink_evolve.py summary /home/nathan/Source/out-kinkrate/ev2/summary_test.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv --bar=0.05 --mut=drop
+summary: 4 rows written to /home/nathan/Source/out-kinkrate/ev2/summary_test.csv, 4 rows off by more than 0.05 in the logarithm
+exit 1
+
+$ 14:29 python solver/newmath/kinkrate/kink_evolve.py table /home/nathan/Source/out-kinkrate/ev2/adv_s1_s2.5_o192.csv --ref=exact --bar=0.05
+s1_4.txt,2.5,192,0.875,-0.392093,-0.93626,-0.91050,-2.58e-02
+s1_4.txt,2.5,192,1.000,-0.301587,-1.19870,-1.16794,-3.08e-02
+table: passed (0 whole-period rows off by more than 0.05)
+exit 0
+
+$ 14:29 python solver/newmath/kinkrate/kink_evolve.py table /home/nathan/Source/out-kinkrate/ev2/adv_s1_s2.5_o192.csv --ref=exact --bar=0.01
+s1_4.txt,2.5,192,0.875,-0.392093,-0.93626,-0.91050,-2.58e-02
+s1_4.txt,2.5,192,1.000,-0.301587,-1.19870,-1.16794,-3.08e-02
+table: FAILED (1 whole-period rows off by more than 0.01)
+exit 1
+
+$ 14:29 python solver/newmath/kinkrate/kink_evolve.py table /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv --ref=exact --bar=0.01
+s1_4.txt,2.5,384,1.875,-0.188801,-1.66706,-1.66799,+9.27e-04
+s1_4.txt,2.5,384,2.000,-0.158757,-1.84038,-1.84207,+1.69e-03
+table: passed (0 whole-period rows off by more than 0.01)
+exit 0
+
+$ 14:38 python solver/newmath/kinkrate/kink_evolve.py summary /home/nathan/Source/out-kinkrate/ev2/summary_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.2_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.6_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s3.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.2_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.6_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s2.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s3.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/thr_s1_s2.5_o192.csv --ref=exact --bar=0.03 --upto=1.0
+summary: 40 rows written to /home/nathan/Source/out-kinkrate/ev2/summary_o384.csv, 0 rows up to 1.0 half periods off by more than 0.03 in the logarithm
+exit 0
+
+$ 14:38 python solver/newmath/kinkrate/kink_evolve.py summary /home/nathan/Source/out-kinkrate/ev2/summary_mut.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.2_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.6_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s3.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.2_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.6_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s2.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s3.5_o384.csv --ref=exact --bar=0.03 --upto=1.0 --mut=plus
+summary: 32 rows written to /home/nathan/Source/out-kinkrate/ev2/summary_mut.csv, 16 rows up to 1.0 half periods off by more than 0.03 in the logarithm
+exit 1
+
+$ 14:38 python solver/newmath/kinkrate/kink_evolve.py summary /home/nathan/Source/out-kinkrate/ev2/summary_mut.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.2_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.6_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s3.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.2_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.6_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s2.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s3.5_o384.csv --ref=exact --bar=0.03 --upto=1.0 --mut=drop
+summary: 32 rows written to /home/nathan/Source/out-kinkrate/ev2/summary_mut.csv, 16 rows up to 1.0 half periods off by more than 0.03 in the logarithm
+exit 1
+
+$ 14:38 python solver/newmath/kinkrate/kink_evolve.py summary /home/nathan/Source/out-kinkrate/ev2/summary_mut.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.2_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.6_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s3.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.2_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.6_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s2.5_o384.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s3.5_o384.csv --ref=exact --bar=0.03 --upto=1.0 --mut=shift
+summary: 32 rows written to /home/nathan/Source/out-kinkrate/ev2/summary_mut.csv, 16 rows up to 1.0 half periods off by more than 0.03 in the logarithm
+exit 1
+
+$ 14:38 python solver/newmath/kinkrate/kink_evolve.py summary /home/nathan/Source/out-kinkrate/ev2/summary_o192.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.2_o192.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s1.6_o192.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s2.5_o192.csv /home/nathan/Source/out-kinkrate/ev2/k_s1_s3.5_o192.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.2_o192.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s1.6_o192.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s2.5_o192.csv /home/nathan/Source/out-kinkrate/ev2/k_s2_s3.5_o192.csv --ref=exact --bar=0.03 --upto=1.0
+summary: 32 rows written to /home/nathan/Source/out-kinkrate/ev2/summary_o192.csv, 6 rows up to 1.0 half periods off by more than 0.03 in the logarithm
+exit 1
+

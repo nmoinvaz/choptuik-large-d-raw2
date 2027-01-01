@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/i1326-kinkrate/solver/newmath/growth_low_d.py", line 1463, in <module>
+    sys.exit(globals()[args[0]](*args[1:]))
+             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/i1326-kinkrate/solver/newmath/growth_low_d.py", line 721, in rates
+    o, h, before, after, cone, E = solve(path, grid, shift)
+                                   ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/i1326-kinkrate/solver/newmath/growth_low_d.py", line 690, in solve
+    step = closing(f, H, h, Zs, end, hold=shift != 0)
+  File "/home/nathan/Worktrees/choptuik-large-d/i1326-kinkrate/solver/newmath/growth_low_d.py", line 585, in closing
+    c = cho_factor(C, overwrite_a=True, check_finite=False)
+  File "/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/linalg/_decomp_cholesky.py", line 212, in cho_factor
+    c = _cholesky(a, lower=lower, overwrite_a=overwrite_a, clean=False,
+                    check_finite=check_finite)
+  File "/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/linalg/_decomp_cholesky.py", line 53, in _cholesky
+    _check_format_errors_warnings("potrf", err_lst)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/linalg/_decomp_cholesky.py", line 23, in _check_format_errors_warnings
+    raise LinAlgError(msg)
+numpy.linalg.LinAlgError: Internal potrf return info = [3510] for slices [0].
