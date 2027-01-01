@@ -25,14 +25,14 @@ Stage 3 (r2, with r4 for the rows that stopped at the module's floor; flow_engin
 
 | forecast | outcome | score |
 |---|---|---|
-| 14 of 14 within the stated error | 14 of 14: module − accepted 2.8e-15 to 3.7e-13, stated errors 3.6e-11 to 7.0e-10 | hit |
-| module − own below 1e-12, below 1e-13 in most | 14 of 14 below 1e-16 (largest 8.9e-17) | hit, and tighter |
-| module Newton steps 3 to 5 | 3 to 5 in 8 rows, 6 to 10 in 4 rows (6.4205: 8, 6.5: 10, 6.6: 7, 7.25: 6), 1 to 2 in two continuation rows | partly missed |
+| 14 of 14 within the stated error | 14 of 14: module − accepted 1.6e-16 to 3.7e-13 in size, stated errors 3.6e-11 to 7.5e-10 (flow_engines.csv) | hit |
+| module − own below 1e-12, below 1e-13 in most | 14 of 14 below 1e-16 in size (largest 8.9e-17) | hit, and tighter |
+| module Newton steps 3 to 5 | 9 rows 3 to 5, D 6.4205 8; the four rows whose last run is a continuation (6.5, 6.6, 7.25, 7.5) show 1 to 2 there | partly missed |
 | own loop 2 to 4 full steps plus 3 to 6 same-matrix | 2 to 3 full, 2 to 6 same-matrix | hit |
-| module 1.5 to 2.2 times the own loop's seconds | 1.2 to 4.1 per row in r2, 2.53 over the 14 rows (21 493 s against 8 497 s) | missed |
-| total wall time about 1 h | about 3.3 h for r2, plus the continuation r4 | missed |
+| module 1.5 to 2.2 times the own loop's seconds | 2.4 over the 14 rows (23 648 s against 9 845 s, module r2 against own); per row 1.2 to 4.1 | missed |
+| total wall time about 1 h | r2 ended by 05:04 UTC, and the task started 01:43 UTC, so r2 took at most 3.4 h | missed |
 | 0 to 2 rows regridded | 0 of 14: every module solve took one round | hit |
-| (not forecast) module reports converged | 9 of 14; 5 stop at a floor of 1.0e-17 to 2.1e-17 in its 2-norm correction against tol_dz 1e-17 | missed: the forecast did not consider the module's own stop rule |
+| (not forecast) module reports converged | 8 of 14 in r2. Six stopped not converged: five at a floor of 1.0e-17 to 2.1e-17 in its 2-norm correction against tol_dz 1e-17 (6.35, 6.4205, 6.5, 6.6, 7.5), and 7.25, which r4 converged | missed: the forecast did not consider the module's own stop rule |
 
 Stage 4 solve controls (r5, cfl 2.5; r6 and r7, selftest at cfl 5):
 
