@@ -36,7 +36,7 @@ F010,true,,,,,current
 F011,true,,,,,current
 C001,true,,,,,current
 C002,true,,,,,current
-C003,true,,,,,current
+C003,true,"Still true; its data file holds solution 5 at D 6 from the old solver (about 1e-5 off), so redraw when the data is remade.","F1395, F1404, solver/newmath/reversal_core.csv",,,current
 G001,overclaims,"It states 2n - 1 growing disturbances for every solution n, but that is solved for n = 1 to 11 only and is a conjecture beyond; the row also cites the superseded F1096.","F1167, F1244, F1108, R033",,"At infinite D every growth rate of a solution is the rate of a weak field on it plus 2, and solutions 1 to 11 have 1, 3, 5 and so on to 21 growing disturbances.",current
 G002,true,,,,,current
 G003,true,,,,,current
@@ -137,13 +137,13 @@ M002,outdated,"The drawing still labels the light rings with one pair for soluti
 M003,outdated,"Its lowest solved D for solutions 4 and 5 and its light rings for solutions 1 to 3 only are behind: solution 4 is solved to D 3.15, solution 5 to D 4, and solution 4's rings are known.","hp/data/solutions_all_D.csv, F1404, F1393",,,current
 M004,outdated,"The map of what is missing lacks solution 5 at D 4, the growing modes of solutions 2 to 5 at D 3.3 to 7 and solution 4's light rings.","F1404, F1401, F1393",,,current
 M005,cannot tell,"No finding or tracked file carries these counts, and the papers have been rewritten since.",none,,,current
-F012,true,,,,,current
+F012,true,"Still true; its data file holds solution 5 at D 5.875 to 6.125 from the old solver (up to 5.5e-5 off), so redraw when the data is remade.","F1395, F1404, solver/newmath/reversal_switch_swing.csv",,,current
 F013,true,,,,,current
 F014,cannot tell,"The formula from two flips and its match to solution 2 are in no finding, note or tracked script, and the cited note reports the related two-flip forecast of the turn as missed.","F1378, notes/REVERSAL_PUSH.md",,,current
 F015,wrong number,"It says within 5 %, but the largest miss from D 4 to 60 is 5.2 % of the height.","F1378, notes/REVERSAL_PUSH.md",,"One simple wave put through the magnet's law gives Choptuik's solution on the light cone within 5.2 % from D 4 to 60; its height is read off, not derived.",current
 F016,true,,,,,current
 W013,true,,,,,current
-P015,true,,,,,current
+P015,true,"Still true; its data file holds solution 5 at D 6 from the old solver (about 1e-5 off), so redraw when the data is remade.","F1395, F1404, solver/newmath/period_closure.csv",,,current
 F017,true,,,,,current
 M007,finding missing,"The row cites no finding, though the value of solution 5 at D 7 solved again is stored.",F1395,,,current
 K008,true,,,,,current
@@ -164,9 +164,9 @@ L026,true,,,,,current
 F020,true,,,,,current
 F021,true,,,,,current
 S011,finding missing,"The row cites no finding, though the flow method it pictures has stored results.","F1395, F1404",,,current
-C010,true,,,,,current
+C010,true,"Still true; its data file holds solution 5 at D 6 from the old solver (about 1e-5 off), so redraw when the data is remade.","F1395, F1404, solver/newmath/center_pole.csv",,,current
 L027,overclaims,"The title promises rings without end for any center that never flips, which holds only above a least rate.",F1392,"A center that never flipped, and ran fast enough, would have light rings without end",,current
-L028,true,,,,,current
+L028,true,"Still true; its data file holds solution 5 at D 6 from the old solver (about 1e-5 off), so redraw when the data is remade.","F1395, F1404, solver/newmath/hidden_horizon_omega.csv",,,current
 L029,overclaims,"The title promises rings without end for any core that never reverses, which holds only above a least rate.",F1392,"A self-similar core that never reverses, and runs fast enough, has light rings without end",,current
 M009,true,,,,,current
 P018,true,,,,,current
@@ -179,3 +179,8 @@ P021,true,,,,,current
 L030,true,,,,,current
 P022,finding missing,"The row cites no finding, though the falling slope and its open limit are stored.","F1418, R227",,,current
 L031,finding missing,"The row cites no finding, though the ends of the last ring pairs are stored.","F1393, F1390",,,current
+S012,finding missing,"The row cites no finding, and the center's curve with its curvature motion is stored in a note only.","notes/LADDER_LAW.md, solver/newmath/curve_flow_check.py",,,current
+G047,finding missing,"The row cites no finding, though the marginal mode and the count of one or two per solution are stored.","F1413, F1414, F1415",,,current
+G048,cannot tell,The eleven rates of solution 6 at D 5 are in no finding and no tracked file of the main repository.,"solver/newmath/growth_low_d.csv, F1401",,,current
+G049,cannot tell,"The two curves with solution 6 within 0.015 are in no finding, and the rates of solution 6 are in no tracked file of the main repository.","solver/newmath/growth_low_d.csv, F1402, R036",,,current
+L032,overclaims,"It states the time as a law met from solution 2 on, but solution 2 misses by 1 to 2 %, the finding leaves the limit open, and solution 6 at D 4 is in no tracked file.","F1358, notes/REVERSAL_FORMULA.md, notes/FLOW_PERIOD.md","On the clock of light at the edge, half an echo takes nearly the same time from solution 2 on","On the clock that light keeps at the past light cone half an echo lasts close to 2 artanh(1/sqrt(D - 1)), the boost of one exact reversal of the field at the center, within 2 % for solutions 2 to 6 at D 4 to 6. Whether high solutions tend to it is open.",current
