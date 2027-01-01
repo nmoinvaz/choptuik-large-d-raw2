@@ -1,0 +1,3 @@
+sol/s5_5.875_G2.txt D 5.875 start period 1.0818452369155287403e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 2.5 fine 0.45 unknowns [307, 307, 307, 307, 307, 307, 307, 307, 307, 328, 328, 349, 328, 349, 349, 349, 328, 328, 328, 328]
+  it 0 residual 1.20e-16 (points 1.2e-16 series 1.4e-19) -> 5.11e-29 step 1.000 of 2.74e-16 dh +2.495e-16 period 1.0818452369155287902e+01 next 2.7e-18 dh +1.5e-18  steps 2815 98 s
+SOLVED D 5.875 period 1.08184523691552879017710e+01 sol/x9.txt 102 s
