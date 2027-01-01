@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/phasecurve/solver/newmath/growth_low_d.py", line 1342, in <module>
+    sys.exit(globals()[args[0]](*args[1:]))
+             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/phasecurve/solver/newmath/growth_low_d.py", line 939, in path
+    w = Wall(o.D, 2 * o.h, r0)
+  File "/Users/nathan/Worktrees/choptuik-large-d/phasecurve/solver/newmath/growth_low_d.py", line 856, in __init__
+    o.shift, o.top, o.A = shift(o.n, o.F)
+                          ~~~~~^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/phasecurve/solver/newmath/growth_low_d.py", line 838, in shift
+    A, B, _, _ = core_tail(n, F, rate)
+                 ~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/phasecurve/solver/newmath/growth_low_d.py", line 814, in core_tail
+    hi = min(8.0, z[-1] - 0.5, 16 / abs(exponent(n, F, 0.0).real))  # further out the tail sinks under the rounding
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'real'
