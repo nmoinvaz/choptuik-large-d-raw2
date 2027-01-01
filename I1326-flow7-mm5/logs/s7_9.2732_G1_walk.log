@@ -1,0 +1,6 @@
+./start.txt D 9.2732 start period 7.2889433474032518331e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 213, 213, 213, 230, 230, 230, 230, 247, 213, 230, 230, 247]
+  it 0 residual 1.77e-5 (points 7.3e-9 series 1.8e-5) -> 3.02e-11 step 1.000 of 1.66e-5 dh -1.044e-6 period 7.2889412588080434998e+00 next 1.1e-6 dh -1.1e-6  steps 858 10 s
+  it 1 residual 3.02e-11 (points 7.2e-13 series 3.0e-11) -> 8.40e-13 step 1.000 of 1.10e-6 dh +1.103e-6 period 7.2889434653584614013e+00 next 1.2e-11 dh +1.2e-11  steps 858 13 s frozen
+       same matrix: residual 1.00e-17 period 7.2889434653823250956e+00 next 1.7e-12
+  it 2 residual 1.00e-17 (points 1.0e-17 series 1.3e-18) -> 6.17e-24 step 1.000 of 1.67e-12 dh +1.142e-12 period 7.2889434653846081128e+00 next 5.3e-15 dh +2.2e-16  steps 858 11 s frozen
+SOLVED D 9.2732 period 7.28894346538460811275271e+00 ./trial.txt 36 s

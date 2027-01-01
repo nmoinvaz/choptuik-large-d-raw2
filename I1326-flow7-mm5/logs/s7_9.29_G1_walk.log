@@ -1,0 +1,24 @@
+./start.txt D 9.29 start period 7.2712716428420000000e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 213, 213, 213, 230, 230, 230, 230, 247, 213, 230, 230, 247]
+  it 0 residual 6.44e-4 (points 6.4e-4 series 1.8e-4) -> 1.93e-5 step 1.000 of 5.86e-3 dh +3.179e-3 period 7.2776296801115606094e+00 next 2.6e-4 dh +4.7e-5  steps 862 10 s
+  it 1 residual 1.93e-5 (points 1.9e-5 series 1.1e-5) -> 2.27e-6 step 1.000 of 1.41e-3 dh -1.409e-3 period 7.2748118811432023155e+00 next 3.4e-4 dh -3.4e-4  steps 860 10 s
+  it 2 residual 2.27e-6 (points 2.8e-7 series 2.3e-6) -> 1.83e-6 step 0.500 of 9.11e-4 dh -9.108e-4 period 7.2739010685165634386e+00 next 5.6e-4 dh -5.6e-4  steps 860 10 s
+  it 3 residual 1.83e-6 (points 1.5e-7 series 1.8e-6) -> 2.25e-6 step 1.000 of 8.06e-4 dh -8.058e-4 period 7.2722895108713312804e+00 next 2.4e-4 dh -1.4e-4  steps 860 10 s
+  it 4 residual 2.25e-6 (points 6.0e-8 series 2.2e-6) -> 5.78e-7 step 1.000 of 3.49e-4 dh -3.494e-4 period 7.2715907029357465335e+00 next 1.1e-4 dh -1.1e-4  steps 859 10 s
+  it 5 residual 5.78e-7 (points 1.5e-8 series 5.8e-7) -> 7.85e-7 step 0.500 of 2.72e-4 dh -2.022e-4 period 7.2713885250124535339e+00 next 1.8e-4 dh -1.8e-4  steps 859 11 s
+  it 6 residual 7.85e-7 (points 6.2e-8 series 7.9e-7) -> 6.48e-7 step 1.000 of 1.77e-4 dh -1.769e-4 period 7.2710347477701442242e+00 next 1.8e-5 dh -6.0e-6  steps 859 10 s
+  it 7 residual 6.48e-7 (points 5.4e-8 series 6.5e-7) -> 3.86e-7 step 1.000 of 1.65e-4 dh -1.091e-5 period 7.2710129191123431846e+00 next 2.3e-5 dh -2.0e-5  steps 859 10 s frozen
+       same matrix: residual 1.66e-7 period 7.2709736234256300619e+00 next 9.9e-5
+  it 8 residual 1.66e-7 (points 2.3e-8 series 1.7e-7) -> 2.72e-7 step 0.500 of 3.17e-4 dh +8.864e-5 period 7.2710622629830318443e+00 next 7.8e-5 dh +9.6e-6  steps 859 9 s frozen
+  it 9 residual 2.72e-7 (points 6.2e-8 series 2.7e-7) -> 2.04e-7 step 1.000 of 1.55e-4 dh +3.418e-5 period 7.2711306160585809492e+00 next 2.4e-5 dh +7.1e-6  steps 859 9 s frozen
+       same matrix: residual 6.19e-8 period 7.2711448710269136487e+00 next 7.0e-5
+  it 10 residual 6.19e-8 (points 1.6e-8 series 6.2e-8) -> 9.44e-8 step 0.500 of 1.96e-4 dh +6.752e-5 period 7.2712123882725137112e+00 next 8.1e-5 dh +2.7e-5  steps 859 10 s frozen
+  it 11 residual 9.44e-8 (points 2.7e-8 series 9.4e-8) -> 7.90e-8 step 1.000 of 1.09e-4 dh +3.728e-5 period 7.2712869481094765174e+00 next 7.0e-6 dh +2.5e-6  steps 859 10 s frozen
+       same matrix: residual 1.03e-8 period 7.2712919596967204543e+00 next 3.6e-5
+  it 12 residual 1.03e-8 (points 3.1e-9 series 1.0e-8) -> 2.60e-8 step 1.000 of 6.44e-5 dh +2.350e-5 period 7.2713389526720206291e+00 next 7.0e-6 dh -2.6e-6  steps 859 10 s frozen
+       same matrix: residual 5.29e-9 period 7.2713337391668305830e+00 next 1.3e-5
+  it 13 residual 5.29e-9 (points 1.6e-9 series 5.3e-9) -> 9.64e-10 step 1.000 of 1.25e-5 dh +4.591e-6 period 7.2713429208236920505e+00 next 6.0e-7 dh -2.2e-7  steps 859 10 s frozen
+       same matrix: residual 9.08e-11 period 7.2713424741530503755e+00 next 1.3e-7
+  it 14 residual 9.08e-11 (points 2.8e-11 series 9.1e-11) -> 7.94e-14 step 1.000 of 1.13e-7 dh +4.182e-8 period 7.2713425577929475984e+00 next 7.7e-11 dh -2.8e-11  steps 859 10 s frozen
+       same matrix: residual 1.07e-16 period 7.2713425577363152056e+00 next 1.2e-13
+       same matrix: residual 1.63e-19 period 7.2713425577364036854e+00 next 4.9e-15
+SOLVED D 9.29 period 7.27134255773640368540065e+00 ./trial.txt 152 s

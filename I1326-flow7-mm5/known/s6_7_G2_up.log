@@ -1,0 +1,9 @@
+../in/s6_7.txt D 7 start period 9.6634211843056050454e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 307, 307, 307, 286, 286, 286, 286, 286, 286, 286, 307, 307, 328, 286, 307, 328, 328, 328, 307]
+  it 0 residual 5.40e-4 (points 5.4e-4 series 1.7e-4) -> 3.64e-7 step 1.000 of 4.85e-3 dh -4.854e-3 period 9.6537129489845744028e+00 next 3.8e-5 dh -3.8e-5  steps 1272 22 s
+  it 1 residual 3.64e-7 (points 3.6e-7 series 3.5e-8) -> 3.92e-7 step 1.000 of 2.99e-4 dh +5.761e-5 period 9.6538281737454203775e+00 next 3.8e-6 dh +2.1e-6  steps 1272 22 s frozen
+       same matrix: residual 1.11e-8 period 9.6538323045358731799e+00 next 3.7e-5
+  it 2 residual 1.11e-8 (points 1.1e-8 series 1.4e-9) -> 4.99e-9 step 1.000 of 3.41e-5 dh -5.572e-6 period 9.6538211614517622758e+00 next 5.4e-8 dh +4.0e-9  steps 1272 21 s frozen
+       same matrix: residual 1.55e-11 period 9.6538211694386840992e+00 next 4.8e-8
+  it 3 residual 1.55e-11 (points 1.6e-11 series 1.6e-12) -> 9.55e-15 step 1.000 of 4.73e-8 dh +7.207e-9 period 9.6538211838532500069e+00 next 1.7e-13 dh +7.9e-15  steps 1272 20 s frozen
+       same matrix: residual 6.67e-20 period 9.6538211838532658438e+00 next 3.1e-14
+SOLVED D 7 period 9.65382118385326584380533e+00 s6_7_G2_up.txt 86 s

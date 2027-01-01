@@ -1,0 +1,8 @@
+./start.txt D 6 start period 1.4291702970519443494e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [298, 281, 281, 281, 281, 264, 264, 264, 264, 264, 247, 247, 247, 247, 264, 281, 298, 281, 298, 298]
+  it 0 residual 9.36e-5 (points 9.4e-5 series 5.4e-6) -> 5.21e-5 step 0.500 of 4.66e-3 dh -2.752e-4 period 1.4291427754206834364e+01 next 2.9e-3 dh -3.3e-4  steps 1078 31 s
+  it 1 residual 5.21e-5 (points 5.2e-5 series 2.7e-6) -> 5.07e-5 step 0.031 of 2.37e-2 dh -5.470e-3 period 1.4291085854740941879e+01 next 2.3e-2 dh -5.4e-3  steps 1076 34 s
+  it 2 residual 5.07e-5 (points 5.1e-5 series 2.6e-6) -> 5.01e-5 step 0.016 of 5.00e-2 dh -1.172e-2 period 1.4290719478442923491e+01 next 4.9e-2 dh -1.2e-2  steps 1076 35 s
+  it 3 residual 5.01e-5 (points 5.0e-5 series 2.6e-6) -> 5.00e-5 step 0.004 of 1.19e-1 dh -2.798e-2 period 1.4290500872935356618e+01 next 1.2e-1 dh -2.8e-2  steps 1076 43 s
+  it 4 residual 5.00e-5 (points 5.0e-5 series 2.6e-6) -> 5.02e-5 step 0.002 of 2.28e-1 dh -5.336e-2 period 1.4290084015540115780e+01 next 2.3e-1 dh -5.3e-2  steps 1076 44 s
+  it 5 residual 5.02e-5 (points 5.0e-5 series 2.5e-6) -> 5.08e-5 step 0.000 of 1.29e0 dh +2.990e-1 period 1.4290629093510702117e+01 next 1.3e0 dh +3.0e-1  steps 1074 38 s
+NOT SOLVED D 6 period 1.42906290935107021172013e+01 ./trial.txt 226 s

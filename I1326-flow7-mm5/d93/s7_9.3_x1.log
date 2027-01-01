@@ -1,0 +1,6 @@
+start93.txt D 9.3 start period 7.2610386167914808932e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.1, xs: 0.3, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 307, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 265, 286, 307, 307]
+  it 0 residual 1.32e-2 (points 1.5e-6 series 1.3e-2) -> 1.30e-4 step 1.000 of 2.57e-2 dh -4.897e-6 period 7.2610288233345515956e+00 next 7.0e-4 dh -1.6e-6  steps 1033 64 s
+  it 1 residual 1.30e-4 (points 4.9e-7 series 1.3e-4) -> 4.20e-7 step 1.000 of 5.54e-4 dh -8.685e-5 period 7.2608551297742121325e+00 next 1.3e-4 dh +2.3e-5  steps 1034 55 s
+  it 2 residual 4.20e-7 (points 4.2e-7 series 7.7e-9) -> 2.23e-7 step 0.500 of 1.79e-4 dh +3.058e-5 period 7.2608857126827823306e+00 next 8.9e-5 dh +2.0e-5  steps 1033 60 s
+  it 3 residual 2.23e-7 (points 2.2e-7 series 3.9e-9) -> 1.32e-8 step 1.000 of 8.90e-5 dh +1.913e-5 period 7.2609239681653520300e+00 next 3.4e-6 dh -5.3e-7  steps 1033 57 s frozen
+       same matrix: residual 6.78e-10 period 7.2609229000151805389e+00 next 9.2e-6
