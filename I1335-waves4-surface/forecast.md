@@ -19,3 +19,18 @@ of solution 4 between (B) and (A), nearer 4.25 at l = 16 and 4.13 at l = 32.
 
 At D 4.2, l = 16, kappa 6 at degree 192 and 3200 steps does not hold the wave; kappa 8 does (+0.355464 + 0.201478i). Forecast: at kappa 8 the second program brackets the l = 16 end between
 D 4.4 and 4.6, so both forecasts of F1 (4.353 rings, 4.213 shift) are low; at l = 32, D 4.1 positive and D 4.2 negative. About 20 min a run at degree 192.
+
+Score of F2 (2026-12-31 23:56 UTC): wrong in part. At kappa 8 and degree 192 the second program's leading value stays positive at D 4.4 and 4.5 (+0.097, +0.136) and moves to +0.250 at degree 256, so it gives no
+bracket. At l = 32 its values are -0.36 at D 4.1 and 4.2, not the ring mode. The ring formula (F1, A) matches ring_waves.py at D 4.2 and 4.3 (l = 16: +0.3575 and +0.1315 against +0.3541 and +0.1325).
+
+## F3: the outer region damped, ring_waves.py --xs (written 2026-12-31 23:56 UTC)
+
+Forecast: --xs=0.3 leaves D 4.2, l = 16 at +0.354 within 2e-3; D 4.3 gives +0.13 within 0.01; D 4.4 gives a negative rate near -0.12 and the same from --xs=0.5 within 0.01. About 50 to 70 min a run with six running.
+Runs before F2 had no forecast written for them beyond F1.
+
+Score of F3 (2027-01-01 00:20 UTC): wrong. With --xs=0.3 solution 3's D 4.1, l = 16 gives +0.23937 + 0.0556i instead of +0.181559 + 0.050120i, so the layer moves a known mode and no run with it is used.
+
+## F4: l = 32 and the damping test (written 2027-01-01 00:20 UTC)
+
+l = 32 ends between D 4.1 and 4.2, near 4.19 (a line through +0.304 and -0.034): forecast A of F1 (4.185), not B (4.102). A grid of 0.006 moves the end by less than 0.005. The second program at degree 320
+finds the ring mode at D 4.2 near -0.034. Damping 1000 at l = 16: D 4.2 stays at +0.354 within 2e-3, D 4.3 at +0.132 within 0.01. About 1.5 h a run.
