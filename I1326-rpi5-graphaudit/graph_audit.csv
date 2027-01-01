@@ -149,3 +149,33 @@ M007,finding missing,"The row cites no finding, though the value of solution 5 a
 K008,true,,,,,current
 F019,finding missing,"The row cites no finding, though the small wave between two reversals is a stored result.","F1385, F1377",,,current
 M008,overclaims,"It says a tuned collapse lands on solution 1 at D 4, 12 and 20, but the runs found at D 12 and 20 started from solution 1's own fields.","F1144, F1406, F1332",,,current
+P016,overclaims,"It says the series stops working below the listed D, but its data stop there with the miss still at 0.02 % or less (solution 7 at 0.0025 %), and solved points lie lower that are not drawn.","solver/inner_conv/data/large_d_period_test.csv, F1308, hp/data/solutions_all_D.csv",,"With nothing fitted, the series derived at infinite D gives the periods of solutions 1 to 7 within about 0.02 % from D 3.15, 4.3, 6, 5.5, 6, 7.4 and 9.3 up, and ever better above; lower D are not compared here.",current
+G043,overclaims,"It says nothing is fitted, but where the line lies comes from two constants fitted at D 4, and the footer's tests at other D have since run and fail above D 5.5.","F1402, R035, notes/GROWTH_LOW_D.md",,"Counted in half turns of the phase of the waves inside the solution, the growing modes of solutions 2, 3 and 4 near D 4 lie about one half turn apart on one line, with constants fitted at D 4; the rule holds from D 3.4 to 5 and fails above 5.5.",current
+G044,overclaims,"It says the lines have nothing fitted and the modes alternate between two opposite directions, but two different constants, for odd and even modes, are fitted at D 4.","F1402, R035, R036",,"Each further growing mode of a solution turns the phase by about half a turn; odd and even modes sit at places fitted at D 4, which solutions 2, 3 and 4 share.",current
+G045,finding missing,"The row cites no finding, though the half-turn rule and the extra turn of the fastest mode, both fitted, are stored.","F1402, R036",,,current
+C004,true,,,,,current
+C005,finding missing,"The row cites no finding, though the horizon at complex distance that meets the center at the pole is stored.",F1391,,,current
+C006,finding missing,"The row cites no finding, and none carries the least distance 0.00023 or the law 0.135 times the square root of D - 3.","F1388, solver/newmath/center_pole.csv",,,current
+C007,overclaims,"It gives one curve to 1 to 3 % for all higher solutions, but that holds for solutions 3 and 4 only, and solution 2 differs by 7 % at D 4.","solver/newmath/center_pole_shape.csv, F1389",,"Scaled with the distance of the pole from real time, the center's flip is nearly one curve at one D: solutions 3 and 4 differ by 2 to 3 % within three pole distances at D 3.5 to 6, solution 2 by 7 % at D 4.",current
+C009,overclaims,"It says the product is one function of D, and the finding says it is not one function, only equal to 0.6 % between solutions 2 to 5.",F1389,,"The pole's distance times the root of the two peak rates beside the flip differs by at most 0.6 % between solutions 2 to 5 at one D, and tends to the bare pole's value toward D 3; the simple power of the echo length is only right to 20 %.",current
+L024,true,,,,,current
+L025,true,,,,,current
+L026,true,,,,,current
+F020,true,,,,,current
+F021,true,,,,,current
+S011,finding missing,"The row cites no finding, though the flow method it pictures has stored results.","F1395, F1404",,,current
+C010,true,,,,,current
+L027,overclaims,"The title promises rings without end for any center that never flips, which holds only above a least rate.",F1392,"A center that never flipped, and ran fast enough, would have light rings without end",,current
+L028,true,,,,,current
+L029,overclaims,"The title promises rings without end for any core that never reverses, which holds only above a least rate.",F1392,"A self-similar core that never reverses, and runs fast enough, has light rings without end",,current
+M009,true,,,,,current
+P018,true,,,,,current
+P019,true,,,,,current
+C011,true,,,,,current
+P020,true,,,,,current
+G046,overclaims,"It says every way to grow was found, but fewer than 2k - 1 are seen at 8 of 51 states, among them solution 5 at D 6.","F1401, R033",,"At 43 of 51 states from D 3.3 to 7 solutions 2, 3, 4, 5 show 3, 5, 7, 9 growing modes, all real, and no state has more. The lines, with constants fitted at D 4, were written down before most of the dots.",current
+K009,true,,,,,current
+P021,true,,,,,current
+L030,true,,,,,current
+P022,finding missing,"The row cites no finding, though the falling slope and its open limit are stored.","F1418, R227",,,current
+L031,finding missing,"The row cites no finding, though the ends of the last ring pairs are stored.","F1393, F1390",,,current
