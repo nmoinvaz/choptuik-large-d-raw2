@@ -33,3 +33,8 @@ The answer is in [division/REPORT_division.md](division/REPORT_division.md). The
 | `optest/`, `check_ops.py` | the operators alone, three versions |
 | `centre_mp.py` | the centre series in mpmath |
 | `make_var.sh`, `build_var.sh`, `run_step5.sh`, `step5/`, `step5_table.py`, `cross.out` | one division put back at a time |
+
+## planted/
+
+`planted_records.jsonl`: sigma_ms's planted-truth records on the new pins, M = 8 with its four mutations (copied from
+`sm_new/planted*.json`) and M = 16. `matter/sigma_ms/tables.py --planted` reads it.
