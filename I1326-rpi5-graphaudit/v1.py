@@ -1,6 +1,6 @@
 TRUE = "P001 P003 P006 P007 P010 P011 P013 S002 S003 S004 S007 S008 S009 S010 F001 F002 F003 F004"
 BAD = [
- ("P002", "outdated", "The title says every solution found so far, but solutions 12 to 125 are solved and not drawn, and solutions 4 and 5 are now solved down to D 3.15 and D 4, not 5 and 6.25 as drawn (picture needs a redraw).",
+ ("P002", "outdated", "The title says every solution found so far, but solutions above 11, up to 125, are solved at infinite D and not drawn, and solutions 4 and 5 are now solved down to D 3.15 and D 4, not 5 and 6.25 as drawn (picture needs a redraw).",
   "F1215 F1313 F1382 F1404", "The echoing solutions 1 to 11 across the dimensions", "", "current"),
  ("P004", "overclaims", "The steps are called even, but they are only nearly equal (1.6 % at D 4, 4 % at D 12), and below D 6 solution 1 leaves them.",
   "R007 F1344", "", "The next solution waits longer at the same static level, which adds a nearly even step to the echo up to about D 20; above D 44 to 93 the next echo is the shorter one.", "current"),
