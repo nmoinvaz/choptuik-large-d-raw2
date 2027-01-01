@@ -2,11 +2,11 @@
 
 ## Verdict
 
-Partly done; stage 3 is not finished and stages 4 and 5 were not started. Solution 4 was solved at D 5.39 (the known case), 5.6, 5.7, 5.8, 5.9, 6.65, 6.8 and 7.4.
+Partly done; stage 3 is not finished and stages 4 and 5 were not started. Solution 4 was solved at D 5.39 (the known case), 5.6, 5.7, 5.8, 5.9, 6.1, 6.65, 6.8 and 7.4.
 Five of them meet the rule for a state (D 5.39 to 5.9, in `solver/newmath/rest_wave_states.csv`).
-D 6.65, 6.8 and 7.4 are solved with constraint below 2e-11, but their periods are 1.3e-5, 6.5e-6 and 1.1e-5 from the polynomial through their six nearest neighbors, so they do not count yet.
-D 6.1, 6.2, 6.35, 6.5 and 7.2 have no solved state; the D 6.35 milestone was not reached.
-The 1.05-scale control exited 1; the wrong-D control was rerun at the cap (see Commands).
+D 6.1, 6.65, 6.8 and 7.4 are solved with constraint below 5e-11, but their periods are 9.1e-6, 1.3e-5, 6.5e-6 and 1.1e-5 from the polynomial through their six nearest neighbors, so they do not count yet.
+D 6.2, 6.35, 6.5 and 7.2 have no solved state; the D 6.35 milestone was not reached.
+The 1.05-scale control exited 1; the wrong-D control did not finish (see Commands).
 
 ## Commits (branch `wip/i1326-s4fill`)
 
@@ -32,9 +32,9 @@ Raw folder `I1326-s4fill-dh170` in `choptuik-large-d-raw2`: last push ad4bdbce b
 | 6.65 | SOLVED 01:17 | 7.403566823047 | 1.9e-14 | 6.8e-12 | no, -1.27e-5 from the polynomial |
 | 6.8 | SOLVED 03:29 (resume) | 7.181584467969 | 4.0e-12 | 6.5e-11 | no, +6.5e-6 |
 | 7.4 | SOLVED 03:45 (resume) | 6.428952133618 | 1.3e-11 | 5.9e-11 | no, +1.1e-5 |
-| 6.1 | NOT SOLVED (first try: start 9.3e-7, weak step 0.63); second try running at the cap | | | | |
-| 6.5 | NOT SOLVED twice (constraint 2.9e-8 on the first resume); third try running at the cap | | | | |
-| 6.35, 6.2, 7.2 | no state (7.2 stopped by hand at Jacobian 11) | | | | |
+| 6.1 | NOT SOLVED first try (start 9.3e-7, weak step 0.63); SOLVED 05:24 on the second (`--accept=2e-6 --iter=8`) | 8.366273954342 | 4.3e-11 | 2.2e-9 | no, +9.1e-6 |
+| 6.5 | NOT SOLVED twice (constraint 2.9e-8 on the first resume); third try stopped at the cap at Jacobian 4 | | | | |
+| 6.35, 6.2, 7.2 | no state (6.35 stopped at the cap at Jacobian 3; 7.2 stopped by hand at Jacobian 11; 6.2 stopped at the start) | | | | |
 
 The ± on the resumed rows is the weak-direction determination of the solver, 1.2e-6; it is the solver's stated width, not a spread over fit choices.
 The polynomial is exact through six values, so the 2e-6 holds a period to what its neighbors predict; the neighbors at D 6.6, 7.0 and 7.5 have stored errors of 1.4e-6, 1.6e-7 and 4.5e-8.
@@ -53,13 +53,13 @@ The polynomial is exact through six values, so the 2e-6 holds a period to what i
 | `solver/proof/check_la_sites.py` | 0 | 3262 sites, all exempt |
 | `check_csv_makers.py` | 0 | 1387 tracked CSVs |
 | control `--ctl=scale:1.05` at D 5.6 (`--iter=3`) | 1 | `rtshoot: series_lus: order 0: singular or non-finite pivot at column 0 (NaN)`, 1810 s |
-| control `--ctl=wrongD:6.0` at D 5.6 | 1 | IndexError: the pool file is `4_6.rts`, so this is not a real control result; rerun with `wrongD:6 --iter=1`, result in `logs/ctl_wrongD.out` if it ended before the cap |
+| control `--ctl=wrongD:6.0` at D 5.6 | 1 | IndexError: the pool file is `4_6.rts`, so this is not a real control result; rerun with `wrongD:6 --iter=1`, stopped by the cap with no exit code |
 
 The scale control fails as required. The wrong-D control has no valid result in this report. The `--mutate` controls of the checker do fail as required.
 
 ## What is not done
 
-- Stage 3: D 6.1, 6.2, 6.35, 6.5, 7.0 and 7.2 have no state. The D 6.35 milestone and its hc line were not sent.
+- Stage 3: D 6.2, 6.35, 6.5, 7.0 and 7.2 have no state. The D 6.35 milestone and its hc line were not sent.
 - Stage 4 (solution 5) and stage 5 (solution 3) were not started.
 - Controls: the wrong-D exit 1 is missing.
 - R071 was not re-tested on the new states.
