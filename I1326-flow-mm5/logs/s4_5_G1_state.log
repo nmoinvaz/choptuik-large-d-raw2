@@ -1,0 +1,5 @@
+st4_5.txt D 5 start period 1.1169551950887269598e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 fine 0.45 unknowns [264, 247, 247, 247, 247, 247, 264, 281, 298, 298, 298, 298, 298, 298, 281, 281, 281, 264, 264, 264]
+  it 0 residual 4.28e-2 (points 5.4e-8 series 4.3e-2) -> 2.64e-5 step 1.000 of 3.20e-2 dh -5.132e-6 period 1.1169541686175609049e+01 next 2.5e-5 dh -3.8e-6  steps 862 25 s
+  it 1 residual 2.64e-5 (points 9.4e-10 series 2.6e-5) -> 1.00e-9 step 1.000 of 2.55e-5 dh +4.887e-6 period 1.1169551459232343919e+01 next 7.6e-10 dh +7.6e-10  steps 862 23 s frozen
+  it 2 residual 1.00e-9 (points 1.0e-9 series 1.0e-10) -> 3.83e-18 step 1.000 of 7.65e-10 dh +7.647e-10 period 1.1169551460761816643e+01 next 1.8e-17 dh +7.6e-19  steps 862 28 s frozen
+SOLVED D 5 period 1.11695514607618166430516e+01 sol/s4_5_G1.txt 77 s

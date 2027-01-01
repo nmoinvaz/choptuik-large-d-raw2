@@ -1,0 +1,9 @@
+sol/w5_start_5.6.txt D 5.6 start period 1.1661442230589135729e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [264, 264, 247, 247, 247, 247, 247, 247, 247, 264, 281, 298, 264, 281, 298, 281, 281, 281, 264, 264]
+  it 0 residual 8.72e-3 (points 8.7e-3 series 1.4e-4) -> 4.37e-3 step 0.500 of 4.12e-3 dh +1.496e-3 period 1.1662937984648698526e+01 next 3.0e-3 dh -1.6e-3  steps 922 23 s
+  it 1 residual 4.37e-3 (points 4.4e-3 series 6.9e-5) -> 6.58e-5 step 1.000 of 2.87e-3 dh -1.139e-3 period 1.1660660284835369519e+01 next 8.9e-4 dh +8.9e-4  steps 923 25 s
+  it 2 residual 6.58e-5 (points 6.6e-5 series 8.1e-8) -> 9.73e-7 step 1.000 of 5.60e-4 dh +3.569e-4 period 1.1661374064465504539e+01 next 1.8e-6 dh +1.2e-6  steps 924 26 s
+  it 3 residual 9.73e-7 (points 9.7e-7 series 7.0e-9) -> 8.63e-12 step 1.000 of 1.73e-6 dh +1.308e-6 period 1.1661376680560949212e+01 next 3.2e-10 dh +3.2e-10  steps 924 19 s frozen
+       same matrix: residual 2.96e-15 period 1.1661376681207527151e+01 next 1.8e-13
+       same matrix: residual 6.27e-19 period 1.1661376681207164795e+01 next 5.8e-17
+       same matrix: residual 1.33e-22 period 1.1661376681207164912e+01 next 1.2e-18
+SOLVED D 5.6 period 1.16613766812071649115376e+01 sol/w5_5.6.txt 96 s
