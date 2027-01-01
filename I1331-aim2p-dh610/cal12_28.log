@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/aim2p/solver/newmath/aim_flow.py", line 259, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim2p/solver/newmath/aim_flow.py", line 249, in main
+    return cmd_calibrate(sys.argv[2:])
+  File "/home/nathan/Worktrees/choptuik-large-d/aim2p/solver/newmath/aim_flow.py", line 121, in cmd_calibrate
+    d = yk - yr
+        ~~~^~~~
+ValueError: operands could not be broadcast together with shapes (41,) (10,) 

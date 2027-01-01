@@ -1,0 +1,4 @@
+walk/sp12/D11.txt D 11 start period 2.4496290076129467557e+00 pieces 24 Spec { n0: 24, nn: 44, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [263, 203, 246, 246, 246, 246, 246, 263, 263, 263, 263, 263, 263, 263, 263, 263, 263, 263, 263, 263, 263, 263, 263, 263]
+  it 0 residual 4.27e-15 (points 4.1e-15 series 4.3e-15) -> 3.02e-16 step 1.000 of 8.13e-8 dh +4.464e-17 period 2.4496290076129468450e+00 next 4.1e-15 dh +5.8e-24  steps 547 37 s
+  it 1 residual 3.02e-16 (points 1.1e-16 series 3.0e-16) -> 1.19e-27 step 1.000 of 4.09e-15 dh +5.798e-24 period 2.4496290076129468450e+00 next 1.8e-22 dh -1.1e-28  steps 547 54 s frozen
+SOLVED D 11 period 2.44962900761294684498402e+00 walk/fm_D11sp12/b.txt 92 s

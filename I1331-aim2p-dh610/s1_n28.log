@@ -1,0 +1,15 @@
+unplanted                    end horizon  20.120  extrema  82  dH 0.00e+00  dtau 0.00e+00  dy(3..6) 0.00e+00  visit 15
+refit_1e-4                   end horizon   9.101  extrema  65  dH 7.13e-01  dtau 1.86e-04  dy(3..6) 1.88e-02  visit 6
+norefit_1e-4                 end horizon   8.360  extrema  44  dH 7.25e-01  dtau 7.08e-04  dy(3..6) 4.53e-02  visit 6
+refit_3e-4                   end horizon   8.406  extrema  25  dH 7.27e-01  dtau 6.96e-04  dy(3..6) 1.06e-02  visit 6
+norefit_3e-4                 end horizon   8.125  extrema  70  dH 7.24e-01  dtau 7.06e-04  dy(3..6) 3.11e-02  visit 6
+sign_turned_3e-4             end horizon   7.225  extrema  64  dH 7.20e-01  dtau 2.62e-03  dy(3..6) 5.31e+00  visit 4
+drift_left_out_3e-4          end horizon   2.640  extrema   8  dH 6.46e-01  dtau 1.11e-01  dy(3..6) 4.56e+00  visit 1
+FAIL refit matches the unplanted run (max|dtau| < 1e-6)
+FAIL no refit is 10 times further
+FAIL refit sign turned is 10 times further
+ok   drift left out fails (max|dtau| > 1e-3)
+FAIL frame kept with the refit (dy < 1e-4)
+ok   frame lost without it (dy > 1e-3)
+ok   detector finds 10 extrema on the unplanted run
+rc 1

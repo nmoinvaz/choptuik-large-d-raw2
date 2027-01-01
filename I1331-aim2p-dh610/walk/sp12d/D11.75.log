@@ -1,0 +1,12 @@
+gc/n24.txt D 11.75 start period 2.3891885536406162927e+00 pieces 20 Spec { n0: 24, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [183, 183, 183, 183, 183, 183, 143, 143, 166, 166, 166, 166, 183, 183, 183, 183, 183, 183, 183, 183]
+  it 0 residual 5.01e0 (points 3.8e-4 series 5.0e0) -> 4.95e0 step 0.013 of 2.34e1 dh +1.509e-3 period 2.3892272487740669593e+00 next 2.3e1 dh +1.5e-3  steps 449 9 s
+  it 1 residual 4.95e0 (points 3.8e-4 series 5.0e0) -> 4.89e0 step 0.013 of 2.31e1 dh +1.662e-3 period 2.3892703967114865714e+00 next 2.3e1 dh +1.6e-3  steps 450 8 s
+  it 2 residual 4.89e0 (points 3.7e-4 series 4.9e0) -> 4.83e0 step 0.013 of 2.28e1 dh +1.808e-3 period 2.3893179791834916809e+00 next 2.3e1 dh +1.8e-3  steps 450 8 s
+  it 3 residual 4.83e0 (points 3.7e-4 series 4.8e0) -> 4.76e0 step 0.013 of 2.25e1 dh +1.950e-3 period 2.3893699851283237998e+00 next 2.2e1 dh +1.9e-3  steps 449 8 s
+  it 4 residual 4.76e0 (points 3.6e-4 series 4.8e0) -> 4.70e0 step 0.014 of 2.22e1 dh +2.085e-3 period 2.3894264103765050131e+00 next 2.2e1 dh +2.1e-3  steps 449 8 s
+  it 5 residual 4.70e0 (points 3.6e-4 series 4.7e0) -> 4.64e0 step 0.014 of 2.18e1 dh +2.215e-3 period 2.3894872573908196559e+00 next 2.2e1 dh +2.2e-3  steps 449 8 s
+  it 6 residual 4.64e0 (points 3.5e-4 series 4.6e0) -> 4.58e0 step 0.014 of 2.15e1 dh +2.340e-3 period 2.3895525350560567060e+00 next 2.1e1 dh +2.3e-3  steps 450 8 s
+  it 7 residual 4.58e0 (points 3.5e-4 series 4.6e0) -> 4.51e0 step 0.014 of 2.12e1 dh +2.460e-3 period 2.3896222585139562942e+00 next 2.1e1 dh +2.4e-3  steps 450 8 s
+  it 8 residual 4.51e0 (points 3.4e-4 series 4.5e0) -> 4.45e0 step 0.014 of 2.08e1 dh +2.574e-3 period 2.3896964490396588536e+00 next 2.1e1 dh +2.5e-3  steps 452 8 s
+  it 9 residual 4.45e0 (points 3.4e-4 series 4.5e0) -> 4.39e0 step 0.015 of 2.05e1 dh +2.683e-3 period 2.3897751339566885808e+00 next 2.0e1 dh +2.6e-3  steps 452 12 s
+NOT SOLVED D 11.75 period 2.38977513395668858082989e+00 walk/sp12d/D11.75.txt 82 s

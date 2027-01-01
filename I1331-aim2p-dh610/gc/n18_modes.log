@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/aim2p/solver/newmath/cascade_dd.py", line 247, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim2p/solver/newmath/cascade_dd.py", line 233, in main
+    return cmd_modes(sys.argv[2:])
+  File "/home/nathan/Worktrees/choptuik-large-d/aim2p/solver/newmath/cascade_dd.py", line 45, in cmd_modes
+    b = np.fromfile(state + ".mono")
+FileNotFoundError: [Errno 2] No such file or directory: 'gc/n18.txt.mono'

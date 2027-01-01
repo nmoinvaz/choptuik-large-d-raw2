@@ -1,0 +1,12 @@
+walk/sp12/D9.txt D 10 start period 2.6068740637236227450e+00 pieces 24 Spec { n0: 24, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [200, 200, 166, 166, 166, 183, 183, 183, 183, 183, 183, 183, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200]
+  it 0 residual 1.62e-1 (points 2.4e-3 series 1.6e-1) -> 1.29e-1 step 0.158 of 1.90e0 dh -1.568e-1 period 2.5573055160350738248e+00 next 1.5e0 dh -1.3e-1  steps 464 13 s
+  it 1 residual 1.29e-1 (points 2.0e-3 series 1.3e-1) -> 9.40e-2 step 0.332 of 9.03e-1 dh -9.650e-2 period 2.4931967386322766291e+00 next 5.3e-1 dh -5.8e-2  steps 447 20 s
+  it 2 residual 9.40e-2 (points 1.3e-3 series 9.4e-2) -> 3.26e-2 step 0.188 of 1.59e0 dh -3.157e-2 period 2.4813200316197775990e+00 next 1.3e0 dh -2.5e-2  steps 443 15 s
+  it 3 residual 3.26e-2 (points 1.1e-3 series 3.3e-2) -> 5.75e-2 step 0.197 of 1.52e0 dh -1.487e-2 period 2.4754659854074526969e+00 next 1.3e0 dh -1.1e-2  steps 436 9 s
+  it 4 residual 5.75e-2 (points 8.8e-4 series 5.7e-2) -> 9.12e-2 step 0.152 of 1.98e0 dh -2.837e-3 period 2.4746050073927355185e+00 next 1.7e0 dh -2.0e-3  steps 436 8 s
+  it 5 residual 9.12e-2 (points 7.5e-4 series 9.1e-2) -> 9.99e-2 step 0.127 of 2.36e0 dh +3.196e-3 period 2.4754187698416661037e+00 next 2.1e0 dh +3.0e-3  steps 432 7 s
+  it 6 residual 9.99e-2 (points 6.5e-4 series 1.0e-1) -> 1.04e-1 step 0.129 of 2.33e0 dh +6.669e-3 period 2.4771338333549569844e+00 next 2.0e0 dh +6.0e-3  steps 429 7 s
+  it 7 residual 1.04e-1 (points 5.7e-4 series 1.0e-1) -> 1.26e-1 step 0.147 of 2.04e0 dh +9.083e-3 period 2.4798090528152349984e+00 next 1.7e0 dh +8.0e-3  steps 430 7 s
+  it 8 residual 1.26e-1 (points 4.8e-4 series 1.3e-1) -> 1.37e-1 step 0.153 of 1.96e0 dh +1.081e-2 period 2.4831109960958433159e+00 next 1.7e0 dh +9.4e-3  steps 432 7 s
+  it 9 residual 1.37e-1 (points 4.1e-4 series 1.4e-1) -> 1.35e-1 step 0.146 of 2.05e0 dh +1.164e-2 period 2.4865103771577016151e+00 next 1.8e0 dh +1.0e-2  steps 433 7 s
+NOT SOLVED D 10 period 2.48651037715770161507769e+00 walk/sp12/D10.txt 99 s

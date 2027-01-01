@@ -1,0 +1,4 @@
+gc/n24.txt D 12 start period 2.3891885536406162927e+00 pieces 20 Spec { n0: 24, nn: 44, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [263, 263, 263, 263, 263, 263, 203, 203, 246, 246, 246, 246, 263, 263, 263, 263, 263, 263, 263, 263]
+  it 0 residual 3.77e-14 (points 3.8e-14 series 2.2e-14) -> 3.32e-10 step 1.000 of 1.13e-4 dh +1.939e-17 period 2.3891885536406163315e+00 next 3.9e-10 dh -8.0e-21  steps 546 22 s
+  it 1 residual 3.32e-10 (points 1.5e-13 series 3.3e-10) -> 9.84e-23 step 1.000 of 3.86e-10 dh -2.441e-20 period 2.3891885536406163314e+00 next 5.2e-22 dh +8.5e-27  steps 546 20 s frozen
+SOLVED D 12 period 2.38918855364061633144660e+00 walk/fm_D12/b.txt 42 s

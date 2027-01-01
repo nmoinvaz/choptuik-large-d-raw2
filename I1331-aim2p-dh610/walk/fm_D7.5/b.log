@@ -1,0 +1,3 @@
+walk/s1_D7.5.txt D 7.5 start period 2.7734761594846404388e+00 pieces 24 Spec { n0: 18, nn: 44, nf: 26, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 64 } rtol 1e-14 cfl 5 fine 0.45 unknowns [304, 304, 304, 304, 254, 279, 279, 279, 279, 279, 304, 304, 304, 304, 304, 304, 304, 304, 304, 304, 304, 304, 304, 304]
+  it 0 residual 1.65e-14 (points 1.7e-14 series 2.0e-17) -> 7.49e-23 step 1.000 of 4.65e-13 dh -1.363e-16 period 2.7734761594846401662e+00 next 7.5e-23 dh +2.0e-27  steps 480 30 s
+SOLVED D 7.5 period 2.77347615948464016624710e+00 walk/fm_D7.5/b.txt 32 s

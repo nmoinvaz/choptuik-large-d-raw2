@@ -1,0 +1,12 @@
+walk/s1_D9.txt D 10 start period 2.6068740637236227157e+00 pieces 24 Spec { n0: 18, nn: 36, nf: 26, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 64 } rtol 1e-14 cfl 5 fine 0.45 unknowns [272, 272, 222, 222, 222, 247, 247, 247, 247, 247, 247, 272, 272, 272, 272, 272, 272, 272, 272, 272, 272, 272, 272, 272]
+  it 0 residual 2.44e-1 (points 2.4e-3 series 2.4e-1) -> 2.05e-1 step 0.095 of 3.15e0 dh -1.568e-1 period 2.5770168262567938257e+00 next 2.8e0 dh -1.4e-1  steps 592 25 s
+  it 1 residual 2.05e-1 (points 2.2e-3 series 2.1e-1) -> 1.86e-1 step 0.142 of 2.12e0 dh -1.181e-1 period 2.5435459988802075076e+00 next 1.8e0 dh -1.0e-1  steps 578 23 s
+  it 2 residual 1.86e-1 (points 1.9e-3 series 1.9e-1) -> 1.56e-1 step 0.163 of 1.84e0 dh -8.084e-2 period 2.5171739437075402839e+00 next 1.6e0 dh -6.6e-2  steps 570 36 s
+  it 3 residual 1.56e-1 (points 1.6e-3 series 1.6e-1) -> 1.18e-1 step 0.115 of 2.61e0 dh -5.241e-2 period 2.5051150043032440489e+00 next 2.3e0 dh -4.6e-2  steps 567 21 s
+  it 4 residual 1.18e-1 (points 1.4e-3 series 1.2e-1) -> 8.13e-2 step 0.097 of 3.08e0 dh -3.825e-2 period 2.4976713414601590253e+00 next 2.8e0 dh -3.4e-2  steps 564 21 s
+  it 5 residual 8.13e-2 (points 1.2e-3 series 8.1e-2) -> 5.78e-2 step 0.079 of 3.80e0 dh -2.861e-2 period 2.4931564074555759601e+00 next 3.5e0 dh -2.6e-2  steps 562 21 s
+  it 6 residual 5.78e-2 (points 1.1e-3 series 5.8e-2) -> 4.29e-2 step 0.074 of 4.07e0 dh -2.207e-2 period 2.4899051565137426411e+00 next 3.8e0 dh -2.0e-2  steps 559 21 s
+  it 7 residual 4.29e-2 (points 1.1e-3 series 4.3e-2) -> 3.43e-2 step 0.074 of 4.03e0 dh -1.679e-2 period 2.4874053731217217000e+00 next 3.7e0 dh -1.5e-2  steps 559 24 s
+  it 8 residual 3.43e-2 (points 9.8e-4 series 3.4e-2) -> 6.05e-2 step 0.081 of 3.72e0 dh -1.215e-2 period 2.4854440225900226000e+00 next 3.5e0 dh -1.1e-2  steps 560 20 s
+  it 9 residual 6.05e-2 (points 9.0e-4 series 6.1e-2) -> 8.67e-2 step 0.070 of 4.29e0 dh -7.815e-3 period 2.4843498792565807004e+00 next 4.0e0 dh -7.2e-3  steps 560 18 s
+NOT SOLVED D 10 period 2.48434987925658070044357e+00 walk/s1_D10.txt 232 s

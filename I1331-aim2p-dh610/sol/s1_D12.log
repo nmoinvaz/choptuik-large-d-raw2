@@ -1,0 +1,7 @@
+st/s1_D12.txt D 12 start period 2.3891885536406154422e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [179, 179, 179, 179, 179, 179, 139, 139, 162, 162, 162, 162, 179, 179, 179, 179, 179, 179, 179, 179]
+  it 0 residual 5.41e1 (points 3.2e-8 series 5.4e1) -> 1.88e2 step 0.500 of 3.86e2 dh -1.825e-6 period 2.3891867288609360899e+00 next 1.1e1 dh -4.7e-7  steps 442 22 s
+  it 1 residual 1.88e2 (points 1.6e-8 series 1.9e2) -> 6.60e0 step 1.000 of 1.99e2 dh +4.388e-7 period 2.3891876063974710203e+00 next 7.0e0 dh +4.6e-7  steps 458 15 s
+  it 2 residual 6.60e0 (points 2.0e-14 series 6.6e0) -> 1.50e-2 step 1.000 of 7.42e0 dh +4.736e-7 period 2.3891885536386151659e+00 next 1.5e-2 dh +1.0e-12  steps 464 16 s
+  it 3 residual 1.50e-2 (points 1.4e-14 series 1.5e-2) -> 5.38e-9 step 1.000 of 1.53e-2 dh +1.001e-12 period 2.3891885536406163144e+00 next 6.7e-9 dh -5.9e-17  steps 464 14 s
+  it 4 residual 5.38e-9 (points 1.2e-16 series 5.4e-9) -> 3.80e-25 step 1.000 of 6.70e-9 dh -5.864e-17 period 2.3891885536406161971e+00 next 1.2e-22 dh -3.0e-28  steps 464 15 s frozen
+SOLVED D 12 period 2.38918855364061619712743e+00 sol/s1_D12.txt 83 s

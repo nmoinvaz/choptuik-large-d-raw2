@@ -1,0 +1,9 @@
+gc/n14.txt D 12 start period 2.3891885536405974481e+00 pieces 20 Spec { n0: 14, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 64 } rtol 1e-14 cfl 5 fine 0.45 unknowns [187, 187, 187, 187, 187, 187, 147, 147, 170, 170, 170, 170, 187, 187, 187, 187, 187, 187, 187, 187]
+  it 0 residual 1.60e2 (points 1.6e-14 series 1.6e2) -> 1.59e2 step 0.002 of 1.25e2 dh +5.557e-17 period 2.3891885536405974483e+00 next 1.3e2 dh +5.5e-17  steps 604 41 s
+  it 1 residual 1.59e2 (points 1.6e-14 series 1.6e2) -> 1.59e2 step 0.002 of 1.25e2 dh +5.544e-17 period 2.3891885536405974486e+00 next 1.2e2 dh +5.5e-17  steps 604 30 s
+  it 2 residual 1.59e2 (points 1.6e-14 series 1.6e2) -> 1.59e2 step 0.002 of 1.25e2 dh +5.531e-17 period 2.3891885536405974489e+00 next 1.2e2 dh +5.5e-17  steps 604 24 s
+  it 3 residual 1.59e2 (points 1.6e-14 series 1.6e2) -> 1.58e2 step 0.002 of 1.25e2 dh +5.517e-17 period 2.3891885536405974491e+00 next 1.2e2 dh +5.5e-17  steps 603 24 s
+  it 4 residual 1.58e2 (points 1.5e-14 series 1.6e2) -> 1.58e2 step 0.002 of 1.24e2 dh +5.504e-17 period 2.3891885536405974494e+00 next 1.2e2 dh +5.5e-17  steps 603 16 s
+  it 5 residual 1.58e2 (points 1.5e-14 series 1.6e2) -> 1.57e2 step 0.002 of 1.24e2 dh +5.491e-17 period 2.3891885536405974497e+00 next 1.2e2 dh +5.5e-17  steps 603 25 s
+  it 6 residual 1.57e2 (points 1.5e-14 series 1.6e2) -> 1.57e2 step 0.002 of 1.24e2 dh +5.477e-17 period 2.3891885536405974499e+00 next 1.2e2 dh +5.5e-17  steps 602 29 s
+  it 7 residual 1.57e2 (points 1.5e-14 series 1.6e2) -> 1.57e2 step 0.002 of 1.23e2 dh +5.464e-17 period 2.3891885536405974502e+00 next 1.2e2 dh +5.5e-17  steps 603 29 s

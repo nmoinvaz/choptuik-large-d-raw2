@@ -1,0 +1,5 @@
+gc/n14.txt D 12 start period 2.3891885536405974481e+00 pieces 20 Spec { n0: 14, nn: 24, nf: 18, jn: 6, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [179, 179, 179, 179, 179, 179, 133, 133, 156, 156, 156, 156, 179, 179, 179, 179, 179, 179, 179, 179]
+  it 0 residual 9.03e-10 (points 9.0e-10 series 9.2e-13) -> 5.90e-14 step 1.000 of 1.51e-6 dh +4.484e-16 period 2.3891885536405983448e+00 next 5.7e-14 dh -1.2e-22  steps 470 28 s
+  it 1 residual 5.90e-14 (points 4.0e-17 series 5.9e-14) -> 1.12e-28 step 1.000 of 5.67e-14 dh -1.210e-22 period 2.3891885536405983448e+00 next 8.5e-25 dh +5.4e-28  steps 470 22 s frozen
+SOLVED D 12 period 2.38918855364059834482038e+00 gc/jn6.txt 52 s
+wrote 179 x 179 hi then lo to gc/jn6.mono

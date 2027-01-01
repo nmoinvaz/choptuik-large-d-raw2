@@ -1,0 +1,4 @@
+walk/s1_D8.txt D 8 start period 2.7117900544444010366e+00 pieces 24 Spec { n0: 24, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [200, 200, 200, 166, 166, 183, 183, 183, 183, 183, 183, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200]
+  it 0 residual 1.16e-14 (points 1.2e-14 series 2.6e-17) -> 1.32e-22 step 1.000 of 2.46e-13 dh +1.421e-17 period 2.7117900544444010650e+00 next 6.5e-22 dh +4.6e-24  steps 332 8 s
+SOLVED D 8 period 2.71179005444440106503693e+00 walk/sp12/D8.txt 8 s
+rc 0

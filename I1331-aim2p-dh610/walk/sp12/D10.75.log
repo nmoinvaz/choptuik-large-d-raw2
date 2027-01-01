@@ -1,0 +1,12 @@
+walk/sp12/D10.5.txt D 10.75 start period 2.4837963032367725474e+00 pieces 24 Spec { n0: 24, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [183, 143, 166, 166, 166, 166, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183, 183]
+  it 0 residual 6.28e-1 (points 4.3e-4 series 6.3e-1) -> 4.97e-1 step 0.188 of 1.59e0 dh -1.495e-2 period 2.4781718333603211043e+00 next 1.3e0 dh -1.2e-2  steps 460 8 s
+  it 1 residual 4.97e-1 (points 3.5e-4 series 5.0e-1) -> 3.99e-1 step 0.179 of 1.68e0 dh -1.026e-2 period 2.4745059577827066123e+00 next 1.4e0 dh -8.3e-3  steps 457 6 s
+  it 2 residual 3.99e-1 (points 2.8e-4 series 4.0e-1) -> 3.22e-1 step 0.175 of 1.71e0 dh -7.160e-3 period 2.4719952475599482481e+00 next 1.4e0 dh -5.8e-3  steps 454 7 s
+  it 3 residual 3.22e-1 (points 2.3e-4 series 3.2e-1) -> 2.58e-1 step 0.185 of 1.62e0 dh -5.006e-3 period 2.4701409298900091554e+00 next 1.3e0 dh -4.0e-3  steps 454 7 s
+  it 4 residual 2.58e-1 (points 1.9e-4 series 2.6e-1) -> 2.01e-1 step 0.207 of 1.45e0 dh -3.400e-3 period 2.4687361405142081139e+00 next 1.2e0 dh -2.6e-3  steps 453 7 s
+  it 5 residual 2.01e-1 (points 1.5e-4 series 2.0e-1) -> 1.50e-1 step 0.244 of 1.23e0 dh -2.174e-3 period 2.4676757010438264466e+00 next 9.4e-1 dh -1.6e-3  steps 453 7 s
+  it 6 residual 1.50e-1 (points 1.1e-4 series 1.5e-1) -> 1.02e-1 step 0.310 of 9.68e-1 dh -1.244e-3 period 2.4669047622114383901e+00 next 6.7e-1 dh -8.0e-4  steps 451 7 s
+  it 7 residual 1.02e-1 (points 7.9e-5 series 1.0e-1) -> 5.80e-2 step 0.443 of 6.77e-1 dh -5.643e-4 period 2.4664044140422980429e+00 next 3.8e-1 dh -2.6e-4  steps 450 7 s
+  it 8 residual 5.80e-2 (points 4.4e-5 series 5.8e-2) -> 2.23e-2 step 0.752 of 3.99e-1 dh -1.204e-4 period 2.4662234318839821594e+00 next 1.3e-1 dh +2.1e-5  steps 449 7 s
+  it 9 residual 2.23e-2 (points 1.1e-5 series 2.2e-2) -> 2.67e-3 step 1.000 of 1.49e-1 dh +5.634e-5 period 2.4663361045860000496e+00 next 4.2e-3 dh +6.1e-6  steps 449 7 s
+NOT SOLVED D 10.75 period 2.46633610458600004956525e+00 walk/sp12/D10.75.txt 70 s
