@@ -1,0 +1,25 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/bin/rtl10 newton /Users/nathan/Source/out-priorcheck/pilot/states/s4_D5_M128.rts /Users/nathan/Source/out-priorcheck/pilot/s4_D5_M128.p1e-5.rts --kc=256 --ks=240 --weak=288 --iter=1 --noise=1e-24 --tau_c=1e-9 --pass=1e-4 --tol=1e-8 --prior=1e-5
+  start Delta 11.16955146068650967969291748
+  jacobian 0: 254 weak of sigma 2.2e-18 up, next 5.7e-3, exact factors; Delta 11.16955146068650967969291748; 499 s, the factors at 270 s
+    the lowest: 2.178e-18 5.247e-14 9.794e-14 1.744e-13 2.900e-13 4.522e-13 7.659e-13 1.628e-12 3.530e-12 6.127e-12 9.280e-12 1.299e-11 1.818e-11 2.593e-11 3.620e-11 5.179e-11
+    noise 1e-24: strong 4e-19 8e-30; C 6.0e-13; weak step 2.4e-12, Delta 11.16955146068650967977175744 -1.7e-13 +- 1.5e-10; 499 s
+SOLVED (Delta's error by the rows 1.5e-10; the equations alone -1.7e-13 +- 6.2e-10, the constraint alone +2.0e-17 +- 9.8e-7) D 5 Delta 11.16955146068634253558400378 M 128; constraint 6.0e-13, top quarter of harmonics 1.5e-11, series ends: centre 1.9e-86, light cone 3.4e-79; constraint at x 0.165
+      502.63 real      1422.86 user         2.25 sys
+          3757080576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              240125  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              147164  involuntary context switches
+      17248778148091  instructions retired
+       4734815721721  cycles elapsed
+          3514404248  peak memory footprint
+END rc 0

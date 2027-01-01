@@ -1,0 +1,25 @@
+/usr/bin/time -l /Users/nathan/Source/out-priorcheck/bin/rtl10 newton /Users/nathan/Source/out-priorcheck/control/states/plant_unfixed.rts /Users/nathan/Source/out-priorcheck/control/plant_unfixed.p1e-3.rts --kc=120 --ks=240 --weak=128 --iter=1 --noise=1e30 --tau_c=1e30 --tol=1e-8 --pass=1e-4 --prior=1e-3
+  start Delta 4.27559462514125450801051271
+  jacobian 0: 94 weak of sigma 1.2e-9 up, next 2.0e-2, exact factors; Delta 4.27559462514125450801051271; 19 s, the factors at 9 s
+    the lowest: 1.209e-9 2.911e-9 4.453e-9 6.962e-9 1.202e-8 1.883e-8 4.212e-8 1.165e-7 2.300e-6 2.806e-6 3.322e-6 3.967e-6 4.577e-6 6.088e-6 9.803e-6 3.003e-5
+    noise 1e30: strong 2e-7 8e-16 2e-22 4e-30; C 6.7e-9; weak step 7.1e-23, Delta 4.27559462482174665551512850 +6.8e-27 +- 2.4e-4; 19 s
+SOLVED (Delta's error by the rows 2.4e-4; the equations alone +6.8e-27 +- 2.4e-4, the constraint alone +6.8e-27 +- 2.4e-4) D 6.8515625 Delta 4.27559462482174665551512851 M 48; constraint 6.7e-9, top quarter of harmonics 3.3e-10, series ends: centre 1.5e-42, light cone 1.4e-79; constraint at x 0.1
+       19.65 real        54.16 user         0.12 sys
+           514113536  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               31825  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                8148  involuntary context switches
+        722405932981  instructions retired
+        201566259344  cycles elapsed
+           505398136  peak memory footprint
+END rc 0
