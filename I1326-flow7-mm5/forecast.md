@@ -68,3 +68,26 @@ D 4.5 by 16:30 (0.45); D 4 by 18:00 (0.25). Period at D 5 within 1.2 % x 2.658 o
 
 ## 14:56 UTC, walk on W with tol 1e-9
 At 14:56 the walk is at D 5.3499 (17.272824). Forecast: D 5 solved by 16:00 (odds 0.7); D 4.5 by 17:40 (0.35); D 4 by 18:40 (0.1).
+
+## 15:58 UTC, D = 5 acceptance (4 threads) with the walk beside it (4 threads)
+Walk state at D 5: 19.136887228824 (reached 15:57; 13:34-entry forecast of 15:15 FAILED, 14:56-entry forecast of 16:00 held).
+Forecast: G2 up and G3 down both solve by 16:50 (odds 0.85); each within 1e-5 of the walk (0.8); spread below 1e-7 (0.8);
+step from 6 within 1.2 % of 2.65775 (0.95 if they solve). Walk D 4.5 by 18:20 (0.45); D 4.5 accepted by 19:00 (0.25).
+
+## 16:21 UTC, D = 5 G3 again with tol 3e-9
+The 15:58 entry: G2 solved (19.136887210047), G3 "both solve" FAILED at tol 1e-10: residual 1e-18, correction floor near 1e-9.
+Forecast: G3 down solves by 16:40 (0.85), within 5e-8 of G2 (0.9).
+
+## 16:29 UTC, D = 5 accepted, walk to 4.5 on 8 threads, step 0.027
+16:21 entry held: G3 19.136887221606 at 16:28, 1.2e-8 from G2.
+Forecast: walk at D 4.5 by 17:50 (0.6); D 4.5 accepted by 18:25 (0.5); D 4 not reached before the cap (0.97).
+
+## 17:41 UTC, scoring the walk; mode count and drift at D 5
+16:29 entry: walk at D 4.5 by 17:50 FAILED: it stopped at D 4.69 (17:40), the step below 0.005 after a start at residual
+1.6e-6 stalled at 1.9e-7. D 4.5 and D 4 are not reached; D 4 not reached before the cap held.
+Forecast: rates on the accepted D 5 states (G2, G3; 4 threads each) done by 18:05 (0.85); 13 real settled rates above the cone's
+rate on both (0.75), agreeing within 1e-6 (0.8). Drift at D 5 between 1e21 and 1e23 (0.5).
+
+## 17:51 UTC, scoring the D 5 mode count and drift
+17:41 entry: rates done by 18:05 HELD (17:46); 13 above the cone's rate on both grids HELD; agreement within 1e-6 HELD (2.0e-9);
+drift between 1e21 and 1e23 HELD (6.7e21).
