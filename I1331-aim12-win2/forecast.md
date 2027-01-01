@@ -70,3 +70,13 @@ Replaced by eps = 1e-4 and eps = 0.  eps = 0 has a known threshold: |p*| under 3
 The pair of s1_m1_e1e-4_J80 that read 13.02 now separates by 13.33 at every zero.  26 borders, 8 processes: about 70 min.
 Result: half echoes, distances and p* (to 1e-8 relative) as before; every J >= 80 growth within 1% of 13.31; the turned runs
 find no border; the held-end runs show no half echo of solution 1.
+
+## Scores of F1, F2, F4, F8, F9 and F10 (written 2027-01-01 10:21 UTC)
+F1: 16 half echoes, echo 2.3892, p -1.7168e-11: as forecast.
+F2: not scored; F3's runs replaced these.
+F4: all three hold solution 1; p* within 0.13% of J = 60 (forecast 1%).
+F8: 11 half echoes on solution 1 (forecast at least 4); the ends separate by 13.36 (forecast 13.31 +-0.3).
+F9: eps = 1e-2 made a black hole at once: wrong.  With eps = 1e-4: distance 1.2e-2 (J = 60) and 4.5e-4 (J = 80), ends
+separate by 13.33 on J = 80 after the clock fix (13.02 before it, outside the forecast).
+F10: about 75 min (forecast 70); 13.33; p* the same; every J >= 80 growth within 0.4%; turned runs find no border; held-end
+runs show no half echo: as forecast.
