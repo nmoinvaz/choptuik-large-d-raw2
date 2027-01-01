@@ -1,0 +1,8 @@
+starts/h_3.01.txt D 3.01 start period 2.0645943613553332519e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 20, jn: 4, wn: 0.3, wf: 0.2, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [789, 789, 713, 713, 656, 656, 618, 580, 580, 580, 618, 656, 713, 713, 789, 789, 713, 789, 789, 789]
+  it 0 residual 1.27e-1 (points 1.3e-1 series 8.4e-3) -> 5.34e-2 step 1.000 of 2.59e-1 dh +1.036e-4 period 2.0648015054949802318e+00 next 4.1e-2 dh +4.3e-5  steps 2945 1606 s
+  it 1 residual 5.34e-2 (points 5.3e-2 series 3.7e-7) -> 2.67e-2 step 0.500 of 6.86e-3 dh -6.901e-6 period 2.0647946044682994666e+00 next 4.2e-3 dh -8.9e-7  steps 3436 2520 s
+  it 2 residual 2.67e-2 (points 2.7e-2 series 1.8e-7) -> 8.10e-5 step 1.000 of 6.66e-3 dh +3.078e-6 period 2.0648007612126376172e+00 next 1.5e-3 dh +1.2e-6  steps 3436 2201 s frozen
+       same matrix: residual 2.67e-5 period 2.0648030885471109703e+00 next 2.2e-4
+  it 3 residual 2.67e-5 (points 2.7e-5 series 1.9e-10) -> 4.15e-8 step 1.000 of 1.94e-4 dh -1.909e-7 period 2.0648027067753009430e+00 next 2.9e-8 dh +2.5e-11  steps 3436 1825 s frozen
+       same matrix: residual 1.07e-11 period 2.0648027068251081198e+00 next 3.5e-11
+SOLVED D 3.01 period 2.06480270682510811979182e+00 try/s1_3.01_H1.txt 8263 s

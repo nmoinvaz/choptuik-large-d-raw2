@@ -1,0 +1,5 @@
+/Users/nathan/Source/out-lowcount/run/states/s1_3.02_H1.txt D 3.02 start period 2.2033026290865657286e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 24, jn: 4, wn: 0.3, wf: 0.2, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [829, 829, 760, 760, 714, 668, 668, 668, 668, 714, 714, 760, 829, 829, 760, 829, 829, 829, 829, 829]
+  it 0 residual 1.09e-2 (points 1.1e-2 series 3.8e-9) -> 3.08e-4 step 1.000 of 1.63e-2 dh +1.712e-6 period 2.2033060531402943772e+00 next 2.0e-4 dh -2.6e-8  steps 3454 2799 s
+  it 1 residual 3.08e-4 (points 3.1e-4 series 4.4e-9) -> 4.08e-8 step 1.000 of 2.02e-4 dh -3.188e-8 period 2.2033059893797223711e+00 next 7.3e-8 dh -1.4e-11  steps 3454 2313 s frozen
+       same matrix: residual 3.05e-11 period 2.2033059893516855991e+00 next 2.2e-11
+SOLVED D 3.02 period 2.20330598935168559913683e+00 /Users/nathan/Source/out-lowcount/run/states/s1_3.02_H2.txt 5186 s
