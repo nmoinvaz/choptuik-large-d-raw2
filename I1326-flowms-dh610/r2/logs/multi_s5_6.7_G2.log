@@ -1,0 +1,8 @@
+/home/nathan/Source/out-flowms/in/s5_6.7_G2.txt D 6.7 start period 8.8388241620463549184e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 2.5 fine 0.45 unknowns [307, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 328, 286, 307, 328, 328, 307, 307, 307, 307]
+  solve 0 on grids [9, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 10, 8, 9, 10, 10, 9, 9, 9, 9]
+  |F| ["5.1e-4", "2.8e-7"] step [1.0] next ["2.1e-3"] MaxIter
+  |F| ["2.8e-7", "1.7e-8"] step [1.0] next ["3.2e-6"] MaxIter
+  |F| ["1.7e-8", "7.8e-15", "7.0e-26", "1.2e-28"] step [1.0, 1.0, 1.0] next ["9.1e-12", "2.5e-17", "1.7e-17"] Tol
+  converged period 8.82999416787845992538932e+00 steps 2244 step error 0.00 correction 1.7e-17 1163 s
+  grids unchanged: 1 solves
+SOLVED D 6.7 period 8.82999416787845992538932e+00 /home/nathan/Source/out-flowms/r2/sol/multi_s5_6.7_G2.txt 1163 s

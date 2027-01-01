@@ -1,0 +1,8 @@
+/home/nathan/Source/out-flowms/in/s4_4_G2.txt D 4 start period 1.5026530570927215637e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 2.5 fine 0.45 unknowns [370, 370, 370, 391, 412, 475, 496, 475, 496, 475, 475, 454, 433, 433, 412, 412, 391, 391, 370, 370]
+  solve 0 on grids [12, 12, 12, 13, 14, 17, 18, 17, 18, 17, 17, 16, 15, 15, 14, 14, 13, 13, 12, 12]
+  |F| ["2.7e-3", "1.3e-5"] step [1.0] next ["3.2e-4"] MaxIter
+  |F| ["1.3e-5", "1.7e-9"] step [1.0] next ["9.3e-9"] MaxIter
+  |F| ["1.7e-9", "5.1e-18", "5.5e-28"] step [1.0, 1.0] next ["8.8e-17", "9.8e-21"] TolDz
+  converged period 1.50115190518753431423679e+01 steps 3706 step error 0.00 correction 9.8e-21 3296 s
+  grids unchanged: 1 solves
+SOLVED D 4 period 1.50115190518753431423679e+01 /home/nathan/Source/out-flowms/r2/sol/multi_s4_4_G2.txt 3296 s

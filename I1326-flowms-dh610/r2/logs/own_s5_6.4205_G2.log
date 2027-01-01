@@ -1,0 +1,9 @@
+/home/nathan/Source/out-flowms/in/s5_6.4205_G2.txt D 6.4205 start period 9.4282869534105331197e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 2.5 fine 0.45 unknowns [307, 307, 286, 286, 286, 286, 286, 286, 286, 307, 328, 328, 307, 307, 328, 328, 328, 307, 307, 307]
+  it 0 residual 5.64e-4 (points 5.6e-4 series 1.7e-4) -> 8.89e-7 step 1.000 of 4.25e-3 dh -4.246e-3 period 9.4197940023698560346e+00 next 1.1e-3 dh -1.1e-3  steps 2422 231 s
+  it 1 residual 8.89e-7 (points 8.9e-7 series 3.0e-7) -> 2.71e-7 step 1.000 of 4.60e-4 dh -4.598e-4 period 9.4188743135901623268e+00 next 2.4e-6 dh -2.3e-6  steps 2421 233 s
+  it 2 residual 2.71e-7 (points 2.7e-7 series 7.2e-8) -> 5.38e-11 step 1.000 of 3.11e-6 dh -3.106e-6 period 9.4188681019099247110e+00 next 8.3e-9 dh -8.3e-9  steps 2421 201 s frozen
+       same matrix: residual 2.52e-13 period 9.4188680853663290111e+00 next 2.0e-11
+       same matrix: residual 6.59e-16 period 9.4188680853253377169e+00 next 5.5e-14
+       same matrix: residual 1.78e-18 period 9.4188680853252286952e+00 next 1.5e-16
+       same matrix: residual 4.77e-21 period 9.4188680853252284040e+00 next 2.0e-18
+SOLVED D 6.4205 period 9.41886808532522840400377e+00 /home/nathan/Source/out-flowms/r2/sol/own_s5_6.4205_G2.txt 693 s

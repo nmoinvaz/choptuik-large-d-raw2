@@ -1,0 +1,4 @@
+  stable 2.5, rtol 1e-14: 54 steps, 2 refused, longest over the bound by 2.527; own loop 57 steps, 3.829
+  stable 0.25, error test off, first step 0.5 of the time: 470 steps, 3 refused, longest over the bound by 2.682; without the bound 0 refused, its first step 1092.1 times the bound
+  exact derivative against differences of the steps: start 5.53e-8 of 3.18e0, time 4.02e-8
+FAIL

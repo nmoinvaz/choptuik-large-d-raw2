@@ -1,0 +1,7 @@
+/home/nathan/Source/out-flowms/in/s5_7.5_G3.txt D 7.5 start period 7.5162956219809588717e+00 pieces 24 Spec { n0: 28, nn: 36, nf: 26, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 64 } rtol 1e-14 cfl 2.5 fine 0.45 unknowns [332, 332, 332, 332, 332, 332, 332, 332, 332, 332, 332, 332, 357, 357, 307, 332, 332, 357, 357, 357, 357, 332, 332, 332]
+  solve 0 on grids [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 7, 8, 8, 9, 9, 9, 9, 8, 8, 8]
+  |F| ["3.1e-4", "1.6e-7"] step [1.0] next ["1.8e-4"] MaxIter
+  |F| ["1.6e-7", "2.4e-11"] step [1.0] next ["1.2e-8"] MaxIter
+  |F| ["2.4e-11", "1.2e-19", "6.2e-20", "3.1e-20", "3.1e-20"] step [1.0, 0.47328796738784534, 0.5] next ["2.7e-17", "1.6e-17", "9.9e-18"] Refused
+  not converged period 7.50878683514579937632812e+00 steps 2006 step error 0.02 correction 9.9e-18 1967 s
+NOT SOLVED D 7.5 period 7.50878683514579937632812e+00 /home/nathan/Source/out-flowms/r2/sol/multi_s5_7.5_G3.txt 1967 s

@@ -1,0 +1,8 @@
+/home/nathan/Worktrees/choptuik-large-d/flowms/solver/newmath/flow_period/start_s5_D7.txt D 7 start period 8.2865661852808746753e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 230, 247, 247, 247, 247, 247, 247, 247]
+  solve 0 on grids [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 9, 9, 8, 9, 9, 9, 9, 9, 9, 9]
+  |F| ["4.5e-4", "2.6e-7"] step [1.0] next ["1.9e-3"] MaxIter
+  |F| ["2.6e-7", "6.8e-9"] step [1.0] next ["1.0e-6"] MaxIter
+  |F| ["6.8e-9", "9.0e-16", "3.0e-26"] step [1.0, 1.0] next ["2.9e-12", "5.6e-18"] TolDz
+  converged period 8.27828618526793890383645e+00 steps 727 step error 0.49 correction 5.6e-18 81 s
+  grids unchanged: 1 solves
+SOLVED D 7 period 8.27828618526793890383645e+00 d7_multi.txt 81 s

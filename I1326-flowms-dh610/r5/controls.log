@@ -1,0 +1,7 @@
+mutate=field: not solved, period 8.27827422412492247275419e+00, 1.20e-5 from the known period
+mutate=edge: not solved, period 8.27828664036802715184405e+00, 4.55e-7 from the known period
+mutate=radius: period 8.27828618526782878334070e+00, 2.20e-11 from the known period  period not spoiled: the module's error test refuses the long steps
+multicheck mutate=none: exit 0
+multicheck mutate=radius: exit 1
+multicheck mutate=tangent: exit 1
+exit 0

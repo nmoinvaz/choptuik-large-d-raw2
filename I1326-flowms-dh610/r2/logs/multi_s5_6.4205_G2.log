@@ -1,0 +1,8 @@
+/home/nathan/Source/out-flowms/in/s5_6.4205_G2.txt D 6.4205 start period 9.4282869534105331197e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 2.5 fine 0.45 unknowns [307, 307, 286, 286, 286, 286, 286, 286, 286, 307, 328, 328, 307, 307, 328, 328, 328, 307, 307, 307]
+  solve 0 on grids [9, 9, 8, 8, 8, 8, 8, 8, 8, 9, 10, 10, 9, 9, 10, 10, 10, 9, 9, 9]
+  |F| ["5.6e-4", "3.8e-4"] step [0.3306071107694784] next ["4.1e-3"] MaxIter
+  |F| ["3.8e-4", "2.1e-7"] step [1.0] next ["1.8e-3"] MaxIter
+  |F| ["2.1e-7", "6.5e-9"] step [1.0] next ["1.4e-6"] MaxIter
+  |F| ["6.5e-9", "1.4e-14", "1.7e-23", "1.1e-23", "5.7e-24", "4.9e-24", "4.9e-24"] step [1.0, 1.0, 0.3537499597621686, 0.46834885568978485, 0.1477260303572283] next ["5.4e-11", "3.3e-17", "2.3e-17", "1.9e-17", "1.3e-17"] Refused
+  not converged period 9.41886808532522838080751e+00 steps 2343 step error 0.00 correction 1.3e-17 2065 s
+NOT SOLVED D 6.4205 period 9.41886808532522838080751e+00 /home/nathan/Source/out-flowms/r2/sol/multi_s5_6.4205_G2.txt 2065 s

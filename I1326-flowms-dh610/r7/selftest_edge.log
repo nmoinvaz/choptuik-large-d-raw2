@@ -1,0 +1,13 @@
+e-7"] step [1.0] next ["1.8e-3"] MaxIter
+  |F| ["2.6e-7", "6.7e-9"] step [1.0] next ["1.0e-6"] MaxIter
+  |F| ["6.7e-9", "8.8e-16", "2.8e-26"] step [1.0, 1.0] next ["2.8e-12", "9.8e-18"] TolDz
+  converged period 8.27828664036813723462055e+00 steps 727 step error 0.49 correction 9.8e-18 245 s
+  grids unchanged: 1 solves
+SOLVED D 7 period 8.27828664036813723462055e+00 /tmp/tmpn4kl9kk4/s5_7.txt 245 s
+
+period 8.278286640368, known 8.2782861852458: +4.6e-07
+largest difference 1.41e-16 of 3.58e3
+largest over all 4.04e-9, for ln X > -1.5 4.84e-11
+s5_7.txt: D 7 period 8.2782866404 pole at 0.28868 strength x sqrt(D-1) 1.0097 K sqrt(D-1) 1.2821 largest q^2 on the cone 0.99866335
+PASS (multicheck)
+FAIL

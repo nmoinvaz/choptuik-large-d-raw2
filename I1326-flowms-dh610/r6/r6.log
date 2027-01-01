@@ -1,0 +1,6 @@
+selftest mutate=radius: exit 1
+selftest mutate=none: exit 0
+selftest mutate=edge: exit 1
+selftest mutate=field: exit 1
+selftest mutate=stored: exit 1
+selftest mutate=tangent: exit 1
