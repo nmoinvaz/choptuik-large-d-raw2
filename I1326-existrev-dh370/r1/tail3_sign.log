@@ -1,0 +1,10 @@
+step 1/64  1 s
+step 21/64  22 s
+step 41/64  46 s
+step 61/64  67 s
+linearization check (smooth data, eps 1e-07): |(x_eps(T) - x(T)) / eps - v(T)| / |v(T)| = 1.89e+05
+closing |x(T) - J x0| = 9.89e-01 (scale 9.82); T = 1.3044723718, 64 steps of 0.02038
+int_0^T W(sigma, 0) dsigma = -2.53721878; T - int = 3.84169115 (half the proper-time period if Delta/2 = T - int W)
+k 401 data in component 0: sup on E 2.370e-10, coefficient norm 3.134e-10; bound (smallest over m < k) 5.393e-06
+k 401 data in component 1: sup on E 3.229e-09, coefficient norm 5.079e-09; bound (smallest over m < k) 5.393e-06
+FAIL

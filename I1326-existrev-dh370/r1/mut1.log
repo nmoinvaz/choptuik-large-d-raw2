@@ -1,0 +1,20 @@
+== mutate=none
+window 1: max over 3 points q 2.607e-32 W 3.563e-33; note's bound q 7.161e-28 W 8.250e-30; |B' two ways| 7.9e-150; 102 s
+PASS
+exit 0
+== mutate=coef
+window 1: max over 3 points q 2.322e-17 W 7.214e-20; note's bound q 7.161e-28 W 8.250e-30; |B' two ways| 7.9e-150; 98 s
+FAIL
+exit 1
+== mutate=sign
+window 1: max over 3 points q 2.607e-32 W 2.620e+01; note's bound q 7.161e-28 W 8.250e-30; |B' two ways| 7.9e-150; 105 s
+FAIL
+exit 1
+== mutate=window
+window 1: max over 3 points q 9.783e-01 W 1.808e+00; note's bound q 7.161e-28 W 8.250e-30; |B' two ways| 7.9e-150; 111 s
+FAIL
+exit 1
+== mutate=mass
+window 1: max over 3 points q 5.896e+01 W 1.053e+01; note's bound q 7.161e-28 W 8.250e-30; |B' two ways| 1.0e+02; 122 s
+FAIL
+exit 1

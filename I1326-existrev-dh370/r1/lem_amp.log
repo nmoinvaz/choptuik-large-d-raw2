@@ -1,0 +1,10 @@
+/home/nathan/Worktrees/choptuik-large-d/existrev/solver/rt/exrev_lemma1.py:75: RuntimeWarning: xtol=0.000000 is too small, no further improvement in the approximate
+ solution is possible.
+  return fsolve(lambda v: rhs(v) - v, x, xtol=1e-14)
+residual of the true c-hat: 8.881784197001252e-16
+e 1e-08: |defect| 1.335e-08  G 24.002  |k| 5.117  4ab 4.27e-07  bound 2.670e-08  true error 3.000e-08  ratio 1.124
+e 1e-06: |defect| 1.335e-06  G 24.002  |k| 5.117  4ab 4.27e-05  bound 2.670e-06  true error 3.000e-06  ratio 1.124
+e 1e-04: |defect| 1.335e-04  G 23.992  |k| 5.117  4ab 4.27e-03  bound 2.670e-04  true error 3.000e-04  ratio 1.124
+e 1e-03: |defect| 1.335e-03  G 23.898  |k| 5.113  4ab 4.25e-02  bound 2.670e-03  true error 3.000e-03  ratio 1.123
+e 1e-02: |defect| 1.336e-02  G 22.984  |k| 5.074  4ab 4.10e-01  bound 2.673e-02  true error 3.000e-02  ratio 1.122
+mutate=amp  FAIL

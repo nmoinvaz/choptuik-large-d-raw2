@@ -1,0 +1,19 @@
+step 1/256  2 s
+step 21/256  36 s
+step 41/256  55 s
+step 61/256  83 s
+step 81/256  137 s
+step 101/256  192 s
+step 121/256  235 s
+step 141/256  275 s
+step 161/256  312 s
+step 181/256  339 s
+step 201/256  359 s
+step 221/256  398 s
+step 241/256  451 s
+linearization check (smooth data, eps 1e-08): |(x_eps(T) - x(T)) / eps - v(T)| / |v(T)| = 1.66e-03
+closing |x(T) - J x0| = 4.04e-03 (scale 9.82); T = 1.3044723718, 256 steps of 0.00510
+int_0^T W(sigma, 0) dsigma = -2.54365841; T - int = 3.84813078 (half the proper-time period if Delta/2 = T - int W)
+k 401 data in component 0: sup on E 5.230e-09, coefficient norm 8.806e-09; bound (smallest over m < k) 5.393e-06
+k 401 data in component 1: sup on E 2.336e-09, coefficient norm 3.997e-09; bound (smallest over m < k) 5.393e-06
+PASS

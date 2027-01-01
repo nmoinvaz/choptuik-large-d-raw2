@@ -1,0 +1,12 @@
+step 1/128  1 s
+step 21/128  20 s
+step 41/128  34 s
+step 61/128  67 s
+step 81/128  112 s
+step 101/128  157 s
+step 121/128  201 s
+closing |x(T) - J x0| = 6.61e-02 (scale 9.82); T = 1.3044723718, 128 steps of 0.01019
+int_0^T W(sigma, 0) dsigma = -2.54329523; T - int = 3.84776760 (half the proper-time period if Delta/2 = T - int W)
+k 401 data in component 0: sup on E 3.850e-10, coefficient norm 5.112e-10; bound (smallest over m < k) 5.393e-06
+k 401 data in component 1: sup on E 1.315e-08, coefficient norm 1.421e-08; bound (smallest over m < k) 5.393e-06
+PASS

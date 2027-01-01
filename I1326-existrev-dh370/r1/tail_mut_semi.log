@@ -1,0 +1,29 @@
+step 1/128  2 s
+/home/nathan/Worktrees/choptuik-large-d/existrev/solver/rt/cone_core.py:89: RuntimeWarning: overflow encountered in multiply
+  j = self.j * np.asarray(o.v)[:, None] if np.ndim(o.v) else self.j * o.v
+/home/nathan/Worktrees/choptuik-large-d/existrev/solver/rt/cone_core.py:91: RuntimeWarning: overflow encountered in multiply
+  t = o.j * np.asarray(self.v)[:, None] if np.ndim(self.v) else o.j * self.v
+/home/nathan/Worktrees/choptuik-large-d/existrev/solver/rt/cone_core.py:93: RuntimeWarning: overflow encountered in multiply
+  return Tan(self.v * o.v, j)
+<string>:14: RuntimeWarning: invalid value encountered in matmul
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/existrev/solver/rt/exrev_tail.py", line 165, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/existrev/solver/rt/exrev_tail.py", line 125, in main
+    F4 = [f(y4, w) for w in V4]
+          ~^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/existrev/solver/rt/exrev_tail.py", line 112, in <lambda>
+    f = lambda y, w: (lambda r: (r[0], dsg * r[1]))(jvp(cn, y, w))
+                                                    ~~~^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/existrev/solver/rt/exrev_tail.py", line 54, in jvp
+    f = cone_funcs_dir(cn, x[:n1], x[n1:], v[:n1], v[n1:])
+  File "<string>", line 15, in cone_funcs_dir
+  File "/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/_lib/_util.py", line 1138, in wrapper
+    return f(*arrays, *other_args, **kwargs)
+  File "/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/linalg/_decomp_lu.py", line 107, in lu_factor
+    a1 = asarray_chkfinite(a)
+  File "/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/numpy/lib/_function_base_impl.py", line 685, in asarray_chkfinite
+    raise ValueError(
+        "array must not contain infs or NaNs")
+ValueError: array must not contain infs or NaNs

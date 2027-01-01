@@ -1,0 +1,4 @@
+  window 128 theta 0/1 u 1.00: |res_q| 4.66e-32 |res_W| 4.60e-35
+  window 128 theta 1/1 u 1.00: |res_q| 3.90e-30 |res_W| 3.56e-29
+window 128: max over 2 points q 3.898e-30 W 3.562e-29; note's bound q 9.645e-27 W 2.652e-27; |B' two ways| 1.5e-126; 99 s
+PASS

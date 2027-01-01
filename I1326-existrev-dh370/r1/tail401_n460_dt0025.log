@@ -1,0 +1,33 @@
+step 1/522  2 s
+step 21/522  59 s
+step 41/522  127 s
+step 61/522  177 s
+step 81/522  219 s
+step 101/522  253 s
+step 121/522  301 s
+step 141/522  359 s
+step 161/522  411 s
+step 181/522  456 s
+step 201/522  488 s
+step 221/522  520 s
+step 241/522  583 s
+step 261/522  653 s
+step 281/522  714 s
+step 301/522  770 s
+step 321/522  819 s
+step 341/522  864 s
+step 361/522  904 s
+step 381/522  948 s
+step 401/522  1002 s
+step 421/522  1041 s
+step 441/522  1083 s
+step 461/522  1125 s
+step 481/522  1161 s
+step 501/522  1181 s
+step 521/522  1241 s
+linearization check (smooth data, eps 1e-08): |(x_eps(T) - x(T)) / eps - v(T)| / |v(T)| = 1.67e-03
+closing |x(T) - J x0| = 2.30e-04 (scale 9.82); T = 1.3044723718, 522 steps of 0.00250
+int_0^T W(sigma, 0) dsigma = -2.54368056; T - int = 3.84815293 (half the proper-time period if Delta/2 = T - int W)
+k 401 data in component 0: sup on E 9.337e-07, coefficient norm 9.770e-07; bound (smallest over m < k) 5.393e-06
+k 401 data in component 1: sup on E 4.030e-07, coefficient norm 5.204e-07; bound (smallest over m < k) 5.393e-06
+FAIL
