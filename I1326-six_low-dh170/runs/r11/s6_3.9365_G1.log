@@ -1,0 +1,4 @@
+/home/nathan/Source/out-six_low/r11/start_3.9365.txt D 3.9365 start period 2.2881767396269035266e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [434, 434, 417, 400, 383, 383, 366, 366, 349, 349, 332, 349, 366, 417, 468, 468, 502, 502, 468, 451]
+  it 0 residual 9.30e-7 (points 9.3e-7 series 8.0e-9) -> 8.78e-13 step 1.000 of 4.56e-8 dh +5.302e-9 period 2.2881767406873326693e+01 next 4.9e-10 dh -3.7e-10  steps 1637 577 s
+  it 1 residual 8.78e-13 (points 8.8e-13 series 5.3e-17) -> 2.06e-17 step 1.000 of 4.93e-10 dh -3.726e-10 period 2.2881767406128111188e+01 next 5.6e-15 dh +2.2e-15  steps 1637 765 s frozen
+       same matrix: residual 7.52e-23 period 2.2881767406128115617e+01 next 1.1e-15

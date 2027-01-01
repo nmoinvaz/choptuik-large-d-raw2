@@ -1,0 +1,6 @@
+/home/nathan/Source/out-six_low/r8/s6_3.9_G1.txt D 3.9 start period 2.3172420279292151829e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [559, 538, 517, 496, 496, 475, 454, 454, 433, 433, 433, 433, 475, 517, 580, 601, 643, 601, 580, 559]
+  it 0 residual 1.21e-7 (points 1.2e-7 series 5.3e-10) -> 1.41e-12 step 1.000 of 4.58e-7 dh +1.111e-8 period 2.3172420301505854469e+01 next 5.7e-11 dh +3.3e-11  steps 2474 2198 s
+  it 1 residual 1.41e-12 (points 1.4e-12 series 7.0e-15) -> 9.44e-20 step 1.000 of 5.69e-11 dh +3.270e-11 period 2.3172420301571263962e+01 next 7.7e-14 dh -3.8e-14  steps 2474 1808 s frozen
+       same matrix: residual 2.47e-22 period 2.3172420301571188358e+01 next 3.3e-15
+       same matrix: residual 7.97e-24 period 2.3172420301571187811e+01 next 2.8e-15
+  it 2 residual 7.97e-24 (points 8.0e-24 series 3.9e-27) -> 3.98e-24 step 0.500 of 2.82e-15 dh -2.615e-16 period 2.3172420301571187549e+01 next 1.8e-15 dh -9.3e-16  steps 2474 1849 s frozen

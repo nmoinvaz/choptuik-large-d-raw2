@@ -1,0 +1,4 @@
+in/s6_4_G2.txt D 4 start period 2.2391725483005366218e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [538, 517, 496, 496, 475, 454, 454, 433, 433, 412, 412, 412, 454, 517, 559, 559, 601, 580, 559, 559]
+  it 0 residual 2.01e-20 (points 2.0e-20 series 3.8e-23) -> 2.09e-20 step 1.000 of 1.06e-13 dh +2.419e-14 period 2.2391725483005414601e+01 next 5.7e-15 dh +1.7e-15  steps 2350 527 s
+  it 1 residual 2.09e-20 (points 2.1e-20 series 9.3e-25) -> 2.06e-20 step 0.016 of 5.74e-15 dh +1.690e-15 period 2.2391725483005414654e+01 next 2.2e-15 dh +1.5e-15  steps 2350 431 s frozen
+  it 2 residual 2.06e-20 (points 2.1e-20 series 9.1e-25) -> 1.93e-20 step 0.062 of 2.17e-15 dh +1.540e-15 period 2.2391725483005414846e+01 next 8.9e-16 dh -1.3e-16  steps 2350 695 s frozen
