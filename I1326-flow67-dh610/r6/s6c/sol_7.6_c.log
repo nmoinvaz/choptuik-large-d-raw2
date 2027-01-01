@@ -1,0 +1,17 @@
+s6/sol_7.5.txt D 7.6 start period 8.6995106951576402555e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 307, 286, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 307, 286, 307, 307, 307, 307, 307]
+  it 0 residual 7.06e-3 (points 7.1e-3 series 3.3e-3) -> 5.13e-3 step 0.500 of 1.09e-1 dh -1.094e-1 period 8.5901080225050327499e+00 next 5.2e-2 dh -5.2e-2  steps 1198 116 s
+  it 1 residual 5.13e-3 (points 5.1e-3 series 1.6e-3) -> 2.69e-3 step 0.500 of 4.49e-2 dh -4.488e-2 period 8.5452284772362651721e+00 next 2.3e-2 dh -2.3e-2  steps 1208 103 s
+  it 2 residual 2.69e-3 (points 2.7e-3 series 8.0e-4) -> 1.58e-4 step 1.000 of 2.47e-2 dh -2.466e-2 period 8.4959080333711534008e+00 next 3.5e-3 dh -9.5e-4  steps 1201 87 s
+  it 3 residual 1.58e-4 (points 1.6e-4 series 8.4e-6) -> 1.19e-4 step 0.250 of 3.99e-2 dh +3.992e-2 period 8.5158655805149944091e+00 next 1.3e-2 dh +1.3e-2  steps 1203 76 s
+  it 4 residual 1.19e-4 (points 1.2e-4 series 1.7e-5) -> 1.79e-5 step 1.000 of 1.09e-2 dh +1.090e-2 period 8.5376723850119590348e+00 next 4.7e-3 dh -4.7e-3  steps 1205 80 s
+  it 5 residual 1.79e-5 (points 1.4e-5 series 1.8e-5) -> 1.03e-5 step 0.500 of 4.28e-3 dh +4.279e-3 period 8.5419513592145298256e+00 next 2.9e-3 dh +2.9e-3  steps 1206 71 s
+  it 6 residual 1.03e-5 (points 6.9e-6 series 1.0e-5) -> 8.55e-6 step 0.250 of 5.45e-3 dh +5.448e-3 period 8.5446753068448363940e+00 next 4.3e-3 dh +4.3e-3  steps 1207 80 s
+  it 7 residual 8.55e-6 (points 5.3e-6 series 8.6e-6) -> 7.47e-6 step 0.250 of 5.82e-3 dh +5.824e-3 period 8.5475875216725558091e+00 next 4.7e-3 dh +4.7e-3  steps 1208 68 s
+  it 8 residual 7.47e-6 (points 4.1e-6 series 7.5e-6) -> 6.84e-6 step 0.250 of 6.26e-3 dh +6.259e-3 period 8.5507168744679289647e+00 next 5.0e-3 dh +5.0e-3  steps 1209 68 s
+  it 9 residual 6.84e-6 (points 3.3e-6 series 6.8e-6) -> 6.44e-6 step 0.250 of 6.52e-3 dh +6.524e-3 period 8.5539786369468456470e+00 next 5.2e-3 dh +5.2e-3  steps 1212 72 s
+  it 10 residual 6.44e-6 (points 2.6e-6 series 6.4e-6) -> 8.52e-6 step 0.500 of 6.50e-3 dh +6.504e-3 period 8.5604824965248926007e+00 next 4.6e-3 dh +4.6e-3  steps 1212 74 s
+  it 11 residual 8.52e-6 (points 4.8e-6 series 8.5e-6) -> 1.09e-5 step 1.000 of 5.64e-3 dh +5.636e-3 period 8.5717548828268514683e+00 next 7.2e-4 dh -7.2e-4  steps 1215 88 s
+  it 12 residual 1.09e-5 (points 4.8e-6 series 1.1e-5) -> 6.82e-6 step 0.500 of 2.77e-3 dh +2.772e-3 period 8.5745264866721753105e+00 next 1.8e-3 dh +1.8e-3  steps 1215 80 s
+  it 13 residual 6.82e-6 (points 3.6e-6 series 6.8e-6) -> 5.81e-6 step 0.250 of 2.90e-3 dh +2.900e-3 period 8.5759767067682966293e+00 next 2.3e-3 dh +2.3e-3  steps 1217 70 s
+  it 14 residual 5.81e-6 (points 3.6e-6 series 5.8e-6) -> 5.18e-6 step 0.250 of 2.76e-3 dh +2.762e-3 period 8.5773579475792931377e+00 next 2.3e-3 dh +2.3e-3  steps 1218 69 s
+NOT SOLVED D 7.6 period 8.57735794757929313766717e+00 s6c/sol_7.6_c.txt 1208 s

@@ -1,0 +1,8 @@
+s6e/sol_7.6.txt D 7.6 start period 8.5407903431948380000e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 307, 286, 307, 307, 307, 307, 307]
+  it 0 residual 4.43e-4 (points 4.4e-4 series 1.5e-4) -> 2.46e-7 step 1.000 of 4.28e-3 dh -4.277e-3 period 8.5322357879649972700e+00 next 1.1e-5 dh +6.2e-6  steps 1204 1460 s
+  it 1 residual 2.46e-7 (points 2.5e-7 series 4.4e-8) -> 1.78e-7 step 1.000 of 2.30e-4 dh +2.852e-5 period 8.5322928319022398537e+00 next 7.4e-7 dh -4.3e-7  steps 1204 1595 s frozen
+       same matrix: residual 1.25e-9 period 8.5322919622310130220e+00 next 2.0e-5
+  it 2 residual 1.25e-9 (points 1.3e-9 series 4.2e-10) -> 7.14e-10 step 1.000 of 2.09e-5 dh -1.695e-5 period 8.5322580653091110868e+00 next 1.3e-8 dh +1.1e-8  steps 1204 1490 s frozen
+       same matrix: residual 8.61e-13 period 8.5322580877645925286e+00 next 1.3e-9
+  it 3 residual 8.61e-13 (points 8.6e-13 series 2.5e-14) -> 7.56e-19 step 1.000 of 1.33e-9 dh -1.327e-9 period 8.5322580851097176408e+00 next 2.0e-16 dh +3.4e-17  steps 1204 1519 s frozen
+       same matrix: residual 2.09e-25 period 8.5322580851097177082e+00 next 5.4e-16

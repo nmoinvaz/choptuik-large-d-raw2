@@ -7,7 +7,8 @@ F=$W/I1326-flow67-dh610
 mkdir -p $F/scripts
 for d in r1 r2 r3 r4 r5 r6 r7 r8 r9; do [ -d $R/$d ] && rsync -a --exclude='*.rts' $R/$d/ $F/$d/; done
 cp $R/forecast.md $F/
-cp $R/prog/{st3,cond,spec4,forecast67}.py $R/prog/{mk_start,solve67,sync_raw}.sh $F/scripts/
+cp $R/prog/runs.csv $F/runs.csv
+cp $R/prog/{st3,cond,spec4,forecast67,dss,st2}.py $R/prog/{mk_start,solve67,sync_raw}.sh $F/scripts/
 cd $W
 git fetch -q origin && git rebase -q origin/main
 python3 make_index.py

@@ -9,3 +9,9 @@ Machine dh610-fedora (Fedora, 6 threads). Issue: https://github.com/nmoinvaz/cho
   at D 7 and solution 4 at D 5, starts at dh 0 and +-0.1 %, two grids and 20, 24, 28 pieces.
 - `r5` on: solutions 6 and 7 with the same program. Each solution is a text file of the program (`sol_*.txt`) with its log.
 - `forecast.md`: the forecasts and their scores. `scripts/`: the drivers.
+- `r6`: solution 6 at D 7.5 to 7.8 (`s6e` first grid with h at the stored period, `s6f` starts moved by +-0.1 % and second grids),
+  `r8`: solution 7 (D 9.3 and D 11.75 starts converted from the Python states; `g1` D 9.3, `h` D 11.75).
+- `runs.csv`: one row per solve that `solver/newmath/flow67_periods.py` reads (solution, D, grid, start, log path inside this folder).
+  `python3 solver/newmath/flow67_periods.py check <this folder>` rebuilds `flow67_periods.csv` from it.
+- `scripts/dss.py`, `scripts/st2.py`: the patched state conversion (centre series only for x <= 0.04 on element 0; start saved with
+  IT 0). `r1` and `r2` stay VOID.

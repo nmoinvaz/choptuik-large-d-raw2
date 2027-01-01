@@ -1,0 +1,4 @@
+
+thread '<unnamed>' (2266819) panicked at src/main.rs:293:5:
+predict refused: the shifted series would diverge (sum of absolute terms 0.825 > 0.8 at c -0.41863256503174234, d -0.06429325984122619)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

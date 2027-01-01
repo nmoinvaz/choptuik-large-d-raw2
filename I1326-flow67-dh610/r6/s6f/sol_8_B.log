@@ -1,0 +1,3 @@
+../../r5/g3/sol_s6_D8_a.txt D 8 start period 7.9279553562940000000e+00 pieces 24 Spec { n0: 28, nn: 36, nf: 26, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 64 } rtol 1e-14 cfl 5 fine 0.45 unknowns [357, 332, 332, 332, 332, 332, 332, 332, 332, 332, 332, 332, 332, 332, 332, 357, 357, 307, 332, 357, 357, 357, 357, 357]
+  it 0 residual 3.60e-4 (points 2.4e-14 series 3.6e-4) -> 7.20e-18 step 1.000 of 3.62e-4 dh -4.215e-13 period 7.9279553562931569849e+00 next 6.7e-17 dh +4.0e-17  steps 1144 1135 s
+  it 1 residual 7.20e-18 (points 1.7e-21 series 7.2e-18) -> 6.30e-18 step 0.125 of 6.73e-17 dh +4.034e-17 period 7.9279553562931569950e+00 next 5.8e-17 dh +2.1e-17  steps 1144 1429 s frozen

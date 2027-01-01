@@ -1,0 +1,8 @@
+/home/nathan/Source/out-flow67/r5/g4/sol_s6_D8.25.txt D 8.25 start period 7.5883830838280259922e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-12 fine 0.45 unknowns [286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 286, 286, 307, 307, 307]
+  it 0 residual 3.58e-4 (points 3.6e-4 series 1.3e-4) -> 1.54e-7 step 1.000 of 3.76e-3 dh +3.763e-3 period 7.5959083955350606512e+00 next 5.6e-5 dh -5.6e-5  steps 1264 128 s
+  it 1 residual 1.54e-7 (points 1.5e-7 series 7.7e-8) -> 1.34e-7 step 1.000 of 2.43e-4 dh +3.749e-5 period 7.5959833755449229581e+00 next 4.2e-6 dh +1.7e-6  steps 1264 97 s frozen
+  it 2 residual 1.34e-7 (points 1.3e-7 series 7.3e-8) -> 5.27e-10 step 1.000 of 1.52e-5 dh -2.399e-6 period 7.5959785777368806258e+00 next 1.2e-6 dh +2.7e-7  steps 1264 82 s frozen
+  it 3 residual 5.27e-10 (points 5.3e-10 series 2.8e-10) -> 2.79e-12 step 1.000 of 1.13e-6 dh +2.531e-7 period 7.5959790839785759710e+00 next 2.9e-10 dh -7.5e-11  steps 1264 85 s frozen
+  it 4 residual 2.79e-12 (points 2.8e-12 series 1.4e-12) -> 4.53e-17 step 1.000 of 2.93e-10 dh -7.536e-11 period 7.5959790838278646215e+00 next 1.2e-13 dh +1.2e-13  steps 1264 112 s frozen
+  it 5 residual 4.53e-17 (points 4.5e-17 series 3.3e-17) -> 3.89e-17 step 1.000 of 1.24e-13 dh +1.243e-13 period 7.5959790838281131739e+00 next 4.9e-14 dh +4.9e-14  steps 1264 83 s frozen
+SOLVED D 8.25 period 7.59597908382811317388952e+00 /home/nathan/Source/out-flow67/r5/g5/s6_D8.25_m.txt 592 s

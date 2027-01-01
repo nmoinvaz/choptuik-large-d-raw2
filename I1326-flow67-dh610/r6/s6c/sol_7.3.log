@@ -1,0 +1,5 @@
+start_7.3.txt D 7.3 start period 9.0485193020644826256e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 307, 286, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 328, 286, 307, 307, 328, 307, 307]
+
+thread 'main' (2241534) panicked at src/main.rs:555:53:
+the start cannot be evolved
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
