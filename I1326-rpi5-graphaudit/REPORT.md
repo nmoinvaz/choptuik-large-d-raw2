@@ -61,6 +61,16 @@ From the main checkout, `W=/home/nathan/Source/out-graphaudit`.
 | `python3 -I $W/work/old_s5.py . $W/in/graphs` | 1 | 14 graphs (exit 1 means found) |
 | same with `--mutate=shift` | 1 | 23 graphs |
 
+The repository checks, run from the branch with the report committed, each exit 0: `wrap_prose.py --since
+origin/main`, `proof_status_lint.py`, `check_links.py`, `check_csv_makers.py`, `make_doc_index.py write` and `check`,
+and `check_la_sites.py` in `solver/proof`.
+
+## Commits
+
+* Raw output, repository choptuik-large-d-raw2, folder `I1326-rpi5-graphaudit`: 9adaec8, b9e9954, b8ced22, 234060f,
+  c638e84, 2323125 (batches of 30), 6c8d094, 3efa821, af6af55.
+* Branch `wip/i1326-graphaudit`: one commit, this report. No CSV is added to the main repository.
+
 ## What is not done
 
 * The verdicts are one reading, with no second reader. The scripts check ids and numbers, not judgments.
