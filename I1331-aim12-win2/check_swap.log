@@ -38,6 +38,14 @@ pass  s2_m2_e1e-3_J80: the ends separate by 13.30 per half echo over 10 zeros on
       s2_m2_e1e-4_J80: ends share 16 zeros; longest stretch on solution 1: 0 and 0 half echoes
 pass  s2_m2_e1e-4_J80: the ends separate by 13.37 per half echo over 10 zeros on it, one step at most 2.16 off (solution 1's growing mode 13.31, +0.45%), bar 1 %
 pass  growth measured on 6 runs of J >= 80 (bar: 4)
+      solution 1: the reference of J = 60 differs from the first by 3.56e-07 inside the cone
+      solution 2: the reference of J = 60 differs from the first by 5.00e-08 inside the cone
+      mode 1, eps 0.001: p* of J = 60 and J = 80 differ by 0.015%
+      mode 1, eps 0.01: p* of J = 60 and J = 80 differ by 0.130%
+      mode 2, eps 0.0001: p* of J = 60 and J = 80 differ by 0.082%
+      mode 2, eps 0.001: p* of J = 60 and J = 80 differ by 0.042%
+      mode 2, eps 0.001: p* of J = 80 and J = 100 differ by 0.006%
+      mode 2, eps 0.01: p* of J = 60 and J = 80 differ by 0.063%
       s2_e0: p -5.656549999822e-06; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 5 9 12 17
       s2_m1_e1e-2: p -3.224123853877e-02; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 6 10 13 18
       s2_m1_e1e-2_J80: p -3.219945090910e-02; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 6 10 13 18

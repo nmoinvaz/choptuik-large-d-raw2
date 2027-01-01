@@ -25,7 +25,7 @@ From `solver/matter/`, with `DIR` the folder `I1331-cutpick-dh370/in/cone` of th
 
     python3 aim_tune.py refs --in=DIR --out=REFS --J=80
     python3 aim_tune.py border --refs=REFS/refs_J80.npz --J=80 --name=NAME --out=RUNS --mode=2 --eps=1e-3 --dd --mid=P --width=3e-8 --tol=1e-22
-    python3 aim_tune.py table --refs=REFS/refs_J80.npz --dir=RUNS --field=s2_m2_e1e-3_J80
+    python3 aim_tune.py table --refs=REFS/refs_J80.npz,REFS/refs_J60.npz --dir=RUNS --field=s2_m2_e1e-3_J80
 
 `--mid` is the float64 border, which the same command without `--dd`, `--mid`, `--width` and `--tol` finds.
 `--dd` needs multidouble and gmpy2.
