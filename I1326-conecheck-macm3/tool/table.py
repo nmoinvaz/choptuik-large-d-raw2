@@ -2,7 +2,7 @@
 
 CODE is the code repository (the stored rows are read from its HEAD, so a second run compares with the same rows), RUNS
 the folder of sched.py's records, OUT a folder for this script's files.  Makes OUT/table.md and OUT/table.csv: each row's
-stored period and error, the new period at the stored M, their difference, the step in M + 8 and in 10 % more points (each
+cone points (its N less the other pieces'), stored period and error, the new period at the stored M, their difference, the step in M + 8 and in 10 % more points (each
 that period minus the new one), and the tail ratio before and after.  A row has moved when the difference is above 1e-8 or
 above the stored error.  --write puts the moved rows that have both steps into hp/data/points_log_s4.csv and
 points_log_s6_s11.csv, made by log_colloc.py's `steps` and `rows`.  Exit 1 when a row's tail ratio is 1 or more or a moved
@@ -73,7 +73,8 @@ for note in sorted(glob.glob(f"{runs}/base/*")):
     ratio = base["tail_ratio"]
     if ratio is None or not ratio < 1:
         bad.append(f"{k} D {D}: tail ratio {ratio}")
-    table.append(dict(solution=k, D=D, M=M, cone=cone, stored=s["Delta"], stored_error=s["error"], new=base["Delta"][:14],
+    before = int(s["N"]) - sum(map(int, inner.split("+")))
+    table.append(dict(solution=k, D=D, M=M, cone_before=before, cone=cone, stored=s["Delta"], stored_error=s["error"], new=base["Delta"][:14],
                       difference=f"{d:+.1e}", M_step="" if sm is None else f"{sm:+.1e}", N_step="" if sn is None else f"{sn:+.1e}",
                       new_error=error, ratio_before=s["tail_ratio"], ratio_after="" if ratio is None else f"{ratio:.0e}",
                       too_small="no error stored" if err is None else (f"{abs(d) / err:.1f} times" if abs(d) > err else "no"),
@@ -86,7 +87,7 @@ with open(f"{out}/table.csv", "w", newline="") as h:
     w = csv.DictWriter(h, list(table[0]), lineterminator="\n")
     w.writeheader()
     w.writerows(table)
-names = ["solution", "D", "M", "cone", "stored period", "stored error", "new period", "new minus stored", "step in M",
+names = ["solution", "D", "M", "cone before", "cone", "stored period", "stored error", "new period", "new minus stored", "step in M",
          "step in points", "new error", "tail ratio before", "after", "stored error too small", "s", "GB"]
 with open(f"{out}/table.md", "w") as h:
     h.write("| " + " | ".join(names) + " |\n|" + "---|" * len(names) + "\n")
