@@ -18,4 +18,5 @@ The scripts here were run from a work folder beside the checkout and name its pa
 | `r3/point4_run*.sh`, `.tsv` | located inputs tried; the first round (`point4_run.tsv`) used wrong arguments and a stale checkout |
 | `r3/ellrs_build.log` | build of the l = 1 block kernel |
 | `r4/` | the update of `data/check_commands.csv` and the closing checks (`final.sh`, `final.tsv`) |
+| `r5/` | the rows still marked fail, run again at the branch tip; `solution_sheets.py check` alone |
 | `forecast.md` | forecasts and scores |

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/lemma6b1_cover.py", line 486, in <module>
+    drop = tuple(int(x) for x in opts["drop"].split(",")) if "drop" in opts else None
+           ^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/lemma6b1_cover.py", line 486, in <genexpr>
+    drop = tuple(int(x) for x in opts["drop"].split(",")) if "drop" in opts else None
+                 ~~~^^^
+ValueError: invalid literal for int() with base 10: 'j'

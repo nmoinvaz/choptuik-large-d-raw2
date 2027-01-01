@@ -1,0 +1,9 @@
+rows 780 -> 793 gone 7 new 20
+  35  fail  ->  pass
+   2  fail  ->  not run here: time limit
+   1  fail  ->  left out: long by its text
+now failing, was not:
+   solver/newmath/flow_period $ python3 ../flow_period.py selftest | new row
+   solver/matter $ python3 axi_growth.py check data/axi_growth.csv data/axi_growth_runs.csv | new row
+main {'pass': 355, 'left out': 207, 'fail': 127, 'control fired': 59, 'not run here': 19, 'cannot run as written': 9, 'missing package': 2, 'control silent': 2}
+branch {'pass': 401, 'left out': 214, 'fail': 84, 'control fired': 59, 'not run here': 21, 'cannot run as written': 9, 'missing package': 3, 'control silent': 2}

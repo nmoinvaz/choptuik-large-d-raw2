@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/axi_growth.py", line 194, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/axi_growth.py", line 189, in main
+    return check(argv[1], argv[2], mutate)
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/axi_growth.py", line 139, in check
+    for r in rows_of(source):
+             ~~~~~~~^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/axi_growth.py", line 44, in rows_of
+    with open(path, encoding="utf-8", newline="") as fh:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'solver/matter/data/axi_growth.csv'

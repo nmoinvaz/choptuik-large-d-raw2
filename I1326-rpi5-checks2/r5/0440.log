@@ -1,0 +1,11 @@
+FAIL oblate D = 3.8, per60_nl9 against per80_nl9: p* differ by 1.5e-04; to tau 2.75 psi2/psi0 by 0.065 and f2 by 0.108 of the largest
+FAIL oblate D = 3.8, per60_nl9 against per60_nl11: p* differ by 9.8e-08; to tau 2.75 psi2/psi0 by 0.076 and f2 by 0.120 of the largest
+ok   oblate D = 3.9, per60_nl9 against per60_nl11: p* differ by 1.6e-06; to tau 2.75 psi2/psi0 by 0.031 and f2 by 0.057 of the largest
+FAIL oblate D = 3.9, per60_nl9 against per80_nl9: p* differ by 1.4e-04; to tau 1.25 psi2/psi0 by 0.112 and f2 by 0.237 of the largest
+     oblate D = 4: one resolution only, not compared
+ok   prolate D = 3.8, per60_nl11 against per60_nl9: p* differ by 9.8e-07; to tau 2.75 psi2/psi0 by 0.003 and f2 by 0.017 of the largest
+ok   prolate D = 3.8, per60_nl11 against per80_nl9: p* differ by 3.2e-05; to tau 2.75 psi2/psi0 by 0.007 and f2 by 0.015 of the largest
+ok   prolate D = 3.9, per60_nl9 against per60_nl11: p* differ by 1.2e-08; to tau 2.50 psi2/psi0 by 0.003 and f2 by 0.048 of the largest
+ok   prolate D = 3.9, per60_nl9 against per80_nl9: p* differ by 3.1e-05; to tau 2.50 psi2/psi0 by 0.004 and f2 by 0.048 of the largest
+     prolate D = 4: one resolution only, not compared
+FAIL 5 of 8 comparisons agree

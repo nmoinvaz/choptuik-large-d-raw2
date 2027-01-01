@@ -1,0 +1,110 @@
+control-pass: exit 0, reported pass, expected pass
+control-fail: exit 1, reported fail, expected fail
+1/89 fail                         2    0.3     hp/i1153: python3 m_wall.py --selftest
+2/89 fail                         1    2.8     .: python3 hp/parts_quoted.py --selftest
+3/89 fail                         1    0.5     hp: python3 published_table3.py --check
+4/89 fail                         1    0.1     hp: python3 raw_sources.py check
+5/89 not run here: time limit     -9   300.1   .: python3 hp/solution_sheets.py check
+6/89 fail                         1    0.7     lean/review: python3 gen_react.py --check
+7/89 pass                         0    0.1     lean: python3 review/make_mustfail_leanmap.py --check
+8/89 pass                         0    0.1     lean: python3 review/make_mustfail_leanreal.py --check
+9/89 fail                         1    4.5     .: python3 proof_status_lint.py --selftest
+10/89 fail                         1    0.1     .: python3 readme_bars.py --selftest
+11/89 fail                         1    0.3     .: python3 solver/cauchy/outer_patch.py check --fast
+12/89 fail                         1    0.3     solver/factored_s: python3 join2_band.py --selftest
+13/89 fail                         1    0.3     solver/independent_second_zero: python3 rich_family.py check --kind arc3 --data
+14/89 fail                         1    8.7     solver/inner_amp: python3 pade_second_zero.py --selftest
+15/89 fail                         1    0.2     .: python3 solver/inner_conv/box_code_review.py selftest
+16/89 fail                         1    1.3     solver/inner_conv: python3 far_inverse.py check
+17/89 fail                         1    1.2     solver/inner_conv: python3 far_weighted.py check
+18/89 fail                         1    1.4     solver/inner_conv: python3 far_weighted_defect.py check
+19/89 fail                         1    1.3     solver/inner_conv: python3 far_weighted_whole.py check
+20/89 fail                         1    0.5     solver/inner_conv: python3 large_d_rates.py check
+21/89 fail                         1    0.2     solver/inner_conv: python3 large_d_series.py check
+22/89 fail                         1    0.3     solver/inner_conv: python3 mode_box.py check
+23/89 fail                         1    0.5     solver/inner_conv: python3 mode_finite_dd.py check
+24/89 fail                         1    0.3     solver/inner_conv: python3 nk_box_numbers.py --check
+25/89 fail                         1    0.3     solver/inner_conv: python3 nk_box_numbers.py check
+26/89 fail                         1    0.2     solver/inner_conv: python3 nk_box_record.py --check
+27/89 fail                         1    0.1     solver/inner_conv: python3 nk_box_second_table.py --parts=centre_hi.json.gz:box3:3 --start=21/5000 --out=data/nk_box_second_wide.csv --check
+28/89 fail                         1    0.2     solver/inner_conv: python3 review_box_tau.py selftest
+29/89 fail                         1    0.2     .: python3 solver/inner_conv/review_points_89.py check
+30/89 fail                         1    0.1     .: python3 solver/inner_conv/six_poly.py --check --write --main=main.csv
+31/89 fail                         1    0.8     solver/inner_pert: python3 growth_mp.py check 7
+32/89 fail                         1    0.7     solver/inner_stokes: python3 complex_amp.py check
+33/89 fail                         1    7.2     solver/inner_stokes: python3 complex_amp_jac.py check
+34/89 fail                         1    27.4    solver/inner_stokes: python3 inner_nb.py check 1 3 5 7
+35/89 fail                         1    0.7     solver/lowd_law: python3 part2.py selftest
+36/89 fail                         1    0.0     solver/matter: python3 axi_compare.py --check
+37/89 fail                         1    0.1     solver/matter: python3 axi_converge.py --check
+38/89 fail                         1    0.2     solver/matter: python3 axi_growth.py check data/axi_growth.csv data/axi_growth_runs.csv
+39/89 fail                         1    0.2     solver/matter: python3 axi_growth.py check solver/matter/data/axi_growth.csv solver/matter/data/axi_growth_runs.csv
+40/89 fail                         1    0.2     solver/matter: python3 axi_rates.py --check
+41/89 fail                         1    0.1     .: python3 solver/matter/axi_tests.py --check
+42/89 fail                         1    0.2     solver/matter: python3 axi_thresholds.py --check
+43/89 fail                         1    0.1     solver/matter: python3 compare_published_matter.py --check
+44/89 fail                         1    0.7     solver/matter: python3 complex_imag.py check
+45/89 fail                         1    0.5     solver/matter: python3 ell_b12rs.py check
+46/89 fail                         1    0.5     solver/matter: python3 ell_fastm.py check
+47/89 fail                         1    0.9     solver/matter: python3 ell_orth.py selftest
+48/89 fail                         1    0.7     solver/matter: python3 near_tuned.py check
+49/89 fail                         1    0.7     solver/matter: python3 near_tuned.py check --part=ab
+50/89 fail                         1    0.7     solver/matter: python3 near_tuned.py check --part=step
+51/89 fail                         1    0.2     solver/matter: python3 one_strength.py check
+52/89 fail                         1    0.2     solver/newmath: python3 cone_match.py check
+53/89 fail                         1    0.2     solver/newmath/flow_period: python3 ../flow_period.py selftest
+54/89 fail                         1    0.4     solver/newmath: python3 front_slope.py check
+55/89 fail                         1    0.4     solver/newmath: python3 mode_reaction.py check
+56/89 fail                         1    0.5     solver/newmath: python3 mode_tones_finite.py check
+57/89 fail                         1    3.9     solver/newmath: python3 period_all.py check
+58/89 fail                         1    2.7     solver/newmath: python3 period_every.py check
+59/89 fail                         1    0.5     solver/newmath: python3 ring_map.py check
+60/89 fail                         1    0.3     .: python3 solver/newmath/size_curves.py --b18=1807.10342.pdf --gbh=2404.15839.pdf --check
+61/89 fail                         1    372.4   solver/newmath: python3 wave_lobes.py check --out=solver/newmath/wave_lobes_checks.csv
+62/89 fail                         1    0.3     solver/newmath: python3 why_two.py check
+63/89 fail                         1    0.1     solver/proof: python3 b3_chain_check.py check
+64/89 fail                         1    0.4     solver/proof: python3 b7_M3.py check
+65/89 fail                         1    0.3     solver/proof: python3 b7_adjoint.py check
+66/89 fail                         1    6.5     solver/proof: python3 j1_h2_M3.py check
+67/89 fail                         1    6.6     solver/proof: python3 j1_h2_M3.py check --M=1
+68/89 fail                         1    9.7     solver/proof: python3 j1_h2_M3.py check --M=3
+69/89 fail                         1    121.6   solver/proof: python3 j1_h2_path_M3.py check
+70/89 fail                         1    0.4     solver/proof: python3 jarc_cert.py check
+71/89 fail                         3    0.4     solver/proof: python3 lemma6b1_cover.py check --drop=5,6
+72/89 fail                         1    0.3     solver/proof: python3 lemma6b1_cover.py check --drop=j,k
+73/89 fail                         1    0.3     solver/proof: python3 lemma6b1_cover.py check --tag=_repro
+74/89 fail                         3    1.6     solver/proof: python3 lemma6b1_cover_M.py check
+75/89 fail                         3    1.6     solver/proof: python3 lemma6b1_cover_M.py check --M=3
+76/89 fail                         1    0.4     solver/proof: python3 m7_zero_mp.py check
+77/89 fail                         1    0.4     solver/proof: python3 m7_zero_mp.py check --out
+78/89 fail                         1    0.2     solver/proof: python3 route3_abs.py --check
+79/89 fail                         1    0.4     solver/proof: python3 route3_late.py --check
+80/89 fail                         1    0.4     solver/proof: python3 route3_late.py --check tables_K13_J800.json
+81/89 pass                         0    2.7     solver/proof: python3 start_cover_M2.py --box=data/A_M_box_M3_1e-10.json --selftest
+82/89 pass                         0    0.4     solver/proof: python3 start_cover_M2.py --selftest
+83/89 fail                         1    0.4     solver/proof: python3 start_cover_lemmas_M.py check
+84/89 fail                         1    0.5     solver/proof: python3 theorem_A_sets_M.py --M=7 --selftest
+85/89 fail                         1    0.5     solver/proof: python3 theorem_A_sets_M.py --selftest
+86/89 fail                         1    0.3     solver/quadform: python3 algfit.py check
+87/89 fail                         1    0.1     solver/rt: python3 rt_low.py check
+88/89 fail                         1    43.7    .: python3 solver/rt/rt_mpsolve.py --selftest --inner gcr --precond lu_f64
+89/89 fail                         1    9.1     solver: python3 series_digits.py --check
+793 commands, 214 left out, 42 run by CI with the same arguments
+      9  cannot run as written
+     59  control fired
+      2  control silent
+     84  fail
+     60  left out: an argument the text does not give
+     14  left out: build
+      3  left out: long by its text
+    124  left out: raw data or an input file
+      3  left out: script not in the repository
+     10  left out: workflow loop, its values are not expanded
+      2  missing package: hpkernel
+      1  missing package: rustkernel
+      1  not run here: memory limit
+     20  not run here: time limit
+    401  pass
+table: ~/Worktrees/choptuik-large-d/checks2/data/check_commands.csv
+run exit 0
+end 2027-01-01 03:46:46

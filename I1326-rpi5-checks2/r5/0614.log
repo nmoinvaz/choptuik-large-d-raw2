@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/b7_adjoint.py", line 366, in <module>
+    worst = check(os.path.join(HERE, OPTS["adj"]), os.path.join(HERE, OPTS.get("start", "b7_box_point.json")))
+                                     ~~~~^^^^^^^
+KeyError: 'adj'

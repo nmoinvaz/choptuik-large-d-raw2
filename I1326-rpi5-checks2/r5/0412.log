@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_stokes/complex_amp.py", line 526, in <module>
+    main()
+    ~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_stokes/complex_amp.py", line 471, in main
+    M = int([a for a in argv if a.startswith("--M=")][0].split("=")[1])
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

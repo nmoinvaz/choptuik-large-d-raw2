@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/nk_box_record.py", line 125, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/nk_box_record.py", line 63, in main
+    n, folder, N, log = [v for v in sys.argv[1:] if not v.startswith("--")]
+    ^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 0)

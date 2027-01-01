@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/mode_finite_dd.py", line 906, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/mode_finite_dd.py", line 859, in main
+    return check(argv[1] if len(argv) > 1 else DEFAULT_STATE, int(kw.get("J", 12)), int(kw.get("M", 9)), kw.get("mutate", ""), procs=procs)
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/mode_finite_dd.py", line 781, in check
+    st = mf.State(path); rho = mf.rho_of(st, J); s = round(0.85 * min(rho, 1.0), 4); w = st.w
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/mode_finite.py", line 47, in __init__
+    data = open(path, "rb").read(); s.sha = hashlib.sha256(data).hexdigest()[:16]; t = data.split()
+           ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '~/Source/rawpush-rt3/I1326-ninth-mm5/newton/nodes/s3b/s3_D24.4812_M33_J160_a0.08.txt'

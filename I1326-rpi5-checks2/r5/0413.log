@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_stokes/complex_amp_jac.py", line 881, in <module>
+    ok, rows = check(RAW)
+               ~~~~~^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_stokes/complex_amp_jac.py", line 258, in check
+    r5 = records(os.path.join(raw, "R5K4", "sector_R5_K4_0.jsonl"))
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_stokes/complex_amp_jac.py", line 231, in records
+    return R.read_records(path)
+           ~~~~~~~~~~~~~~^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_stokes/complex_amp_rays.py", line 124, in read_records
+    for line in open(fn):
+                ~~~~^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '~/Worktrees/choptuik-large-d/checks2-run/solver/inner_stokes/../../../choptuik-large-d-raw/I363-r12-sprite/R5K4/sector_R5_K4_0.jsonl'

@@ -8,7 +8,7 @@ SKIP = {"reword.py", "hits.py", "hits.txt", "raw1_files.txt", "raw2_files.txt", 
         "LARGE_D_WALL.before_wrap.md"}   # text of repository files, and lists of the raw repositories' own files
 home = os.path.expanduser("~").encode()
 n = 0
-for top in ("r1", "r2", "r3", "r4"):
+for top in ("r1", "r2", "r3", "r4", "r5"):
     for d, dirs, files in os.walk(os.path.join(O, top)):
         dirs[:] = [x for x in dirs if x not in SKIP_DIRS]
         for f in files:

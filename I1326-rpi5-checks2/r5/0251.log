@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/independent_second_zero/rich_family.py", line 226, in <module>
+    opt[argv[i][2:]] = argv[i + 1]
+                       ~~~~^^^^^^^
+IndexError: list index out of range

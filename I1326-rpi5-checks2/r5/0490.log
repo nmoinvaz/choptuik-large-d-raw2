@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/ell_fastm.py", line 638, in <module>
+    checkcmd(sys.argv[2:])
+    ~~~~~~~~^^^^^^^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/ell_fastm.py", line 486, in checkcmd
+    recf, st, D, lam = args[0], args[1], float(args[2]), float(args[3])
+                       ~~~~^^^
+IndexError: list index out of range

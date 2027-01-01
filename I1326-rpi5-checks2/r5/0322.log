@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/large_d_series.py", line 180, in <module>
+    elif ARGS and ARGS[0] == "check": sys.exit(check(ARGS[1]))
+                                                     ~~~~^^^
+IndexError: list index out of range

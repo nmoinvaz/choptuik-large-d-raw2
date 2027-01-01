@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/one_strength.py", line 624, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/one_strength.py", line 568, in main
+    return check(kw)
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/matter/one_strength.py", line 530, in check
+    cone = load_cone(kw["cone"])
+                     ~~^^^^^^^^
+KeyError: 'cone'

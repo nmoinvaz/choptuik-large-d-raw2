@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/far_weighted_defect.py", line 218, in <module>
+    if __name__ == "__main__": sys.exit(dict(defect=defect, refine=refine, allowed=allowed, bound=bound, check=check, check_bound=check_bound)[CMD]())
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/far_weighted_defect.py", line 203, in check
+    b = Block(fb.load_fields(KW["fields"]), J, M, M + 2, L, N); z = dict(np.load(KW["center"])); K = (int(z["M"]) + 1) // 2; z.update(J=np.array(Jc), x=np.append(z["x"][:2 * K * (Jc + 1)], z["x"][-1])); rng = np.random.default_rng(3); v = np.zeros(len(b.jr) + 1, complex)
+                             ~~^^^^^^^^^^
+KeyError: 'fields'

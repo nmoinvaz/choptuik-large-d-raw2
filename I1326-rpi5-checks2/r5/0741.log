@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/route3_late.py", line 995, in <module>
+    good = main()
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/route3_late.py", line 983, in main
+    return run_check(args[0])
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/route3_late.py", line 629, in run_check
+    R = analyze(path)
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/route3_late.py", line 409, in analyze
+    tab = Tab(path)
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/route3_late.py", line 165, in __init__
+    D = json.load(open(path))
+                  ~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'tables_K13_J800.json'

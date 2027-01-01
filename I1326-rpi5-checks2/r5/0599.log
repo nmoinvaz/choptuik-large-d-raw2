@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/newmath/why_two.py", line 1081, in <module>
+    sys.exit(split(dirs, 1, J, "split") if kw.get("mutate") == "split" else check(dirs, kw.get("mutate")))
+                                                                            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/newmath/why_two.py", line 1025, in check
+    d5 = Bg(state_path(5.0, dirs))
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/newmath/why_two.py", line 57, in __init__
+    low = float(json.loads(str(np.load(path)["meta"]))["D"]) < 3.8
+                               ~~~~~~~^^^^^^
+  File "~/Source/out-checks2/venv/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'None/lift1231_D5.0000_M96.npz'

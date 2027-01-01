@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/far_weighted_whole.py", line 304, in <module>
+    if __name__ == "__main__": sys.exit(main())
+                                        ~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/far_weighted_whole.py", line 300, in main
+    if cmd == "check": return check()
+                              ~~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/far_weighted_whole.py", line 226, in check
+    o = small_case(state)
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/far_weighted_whole.py", line 218, in small_case
+    return run(state, 12, 5, 11, 25, 22, 2.0, [90.0], d2s=[0.2], label="small")[0]
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/far_weighted_whole.py", line 192, in run
+    t0 = time.time(); fl = fw.Fields(state, r, max(N1 + 8, 130), max(Lm, 40)); ff = FloatFields(fl, N1, fl.L); tf = time.time() - t0
+                           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/far_weighted.py", line 73, in __init__
+    s.f, s.r, s.N = f, r, N; Y, Z, w, e, st = ls.load_u(f, r, L); s.L = Y.shape[1] // 2
+                                              ~~~~~~~~~^^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/low_symbol.py", line 116, in load_u
+    s, x = conv.load(f); D, w = s.unpack(x); _, S = s.series_S(x); J = s.J; L = L or s.L; sc = (r / s.rho) ** np.arange(J + 1.0)
+           ~~~~~~~~~^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/conv.py", line 163, in load
+    def load(f): z = np.load(f); s = Conv(int(z["M"]), int(z["J"]), float(z["rho"]), float(z["e"])); return s, z["x"]
+                     ~~~~~~~^^^
+  File "~/Source/out-checks2/venv/lib/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '~/Worktrees/choptuik-large-d/checks2-run/solver/inner_conv/../../../out-89hb/raw0/I89-low-dh370/states/u_13_90_100.npz'
