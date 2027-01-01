@@ -27,3 +27,6 @@ python3 solver/newmath/cascade_dd.py tune pol/s2.txt r4_s2modes.npz --vec=0,3,1,
 python3 solver/newmath/cascade_dd.py bisect pol/s2.txt r4_s2modes.npz --vec=0,3,1,2 --base=0,B,E1,E2 --lo=-1e-22 --hi=1e-22 --rounds=30 --tag=u1
 python3 solver/newmath/cascade_dd.py check chk
 ```
+
+`r7/`: bisections of x1 on solution 2 with V1 (rate 1.76) seeded at 1e-8, 1e-11 and 1e-14 (`ladder.sh`, logs `L*.log`, brackets `L*.csv`,
+probes in `probes.tar.xz`), and the runs of each last bracket's two ends (`end_*`).
