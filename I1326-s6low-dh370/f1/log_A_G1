@@ -1,0 +1,35 @@
+start_A.txt D 7.2 start period 9.2466081120821641548e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 247, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 264, 247, 247, 264, 264, 247, 247]
+  it 0 residual 1.79e-1 (points 3.1e-8 series 1.8e-1) -> 1.78e-1 step 0.001 of 2.13e2 dh -5.953e-2 period 9.2464402063717795994e+00 next 2.1e2 dh -5.9e-2  steps 819 31 s
+  it 1 residual 1.78e-1 (points 1.4e-1 series 1.8e-1) -> 1.78e-1 step 0.001 of 1.25e2 dh +2.529e-1 period 9.2467446365017384380e+00 next 1.2e2 dh +2.5e-1  steps 872 36 s
+  it 2 residual 1.78e-1 (points 1.4e-1 series 1.8e-1) -> 1.78e-1 step 0.000 of 2.20e2 dh +2.761e-1 period 9.2469324926612862943e+00 next 2.2e2 dh +2.8e-1  steps 909 38 s
+  it 3 residual 1.78e-1 (points 1.4e-1 series 1.8e-1) -> 1.78e-1 step 0.000 of 5.14e2 dh +2.818e-1 period 9.2469736246854270031e+00 next 5.1e2 dh +2.8e-1  steps 915 46 s
+  it 4 residual 1.78e-1 (points 1.4e-1 series 1.8e-1) -> 1.78e-1 step 0.000 of 1.66e3 dh +2.741e-1 period 9.2469767219596966002e+00 next 1.7e3 dh +2.7e-1  steps 915 47 s
+  it 5 residual 1.78e-1 (points 1.4e-1 series 1.8e-1) -> 1.78e-1 step 0.000 of 3.93e3 dh +2.592e-1 period 9.2469773395576615764e+00 next 3.9e3 dh +2.6e-1  steps 914 42 s
+  it 6 residual 1.78e-1 (points 1.4e-1 series 1.8e-1) -> 1.78e-1 step 0.000 of 1.45e4 dh +1.990e-1 period 9.2469773717361636395e+00 next 1.4e4 dh +2.0e-1  steps 915 48 s
+  it 7 residual 1.78e-1 (points 1.4e-1 series 1.8e-1) -> 1.78e-1 step 0.000 of 3.66e3 dh +2.132e-1 period 9.2469775083515017443e+00 next 3.7e3 dh +2.1e-1  steps 915 56 s
+  it 8 residual 1.78e-1 (points 1.4e-1 series 1.8e-1) -> 1.78e-1 step 0.000 of 5.35e4 dh +6.035e-1 period 9.2469775348041900624e+00 next 5.3e4 dh +6.0e-1  steps 915 58 s
+NOT SOLVED D 7.2 period 9.24697753480419006239937e+00 sol_A_G1.txt 413 s
+Command exited with non-zero status 1
+	Command being timed: "nice -n 10 /home/nathan/Source/out-s6low/flowsrc/solver/newmath/flow_period/target/release/flow_period solve start_A.txt sol_A_G1.txt n0=20 nn=24 nf=18 k=50"
+	User time (seconds): 1470.30
+	System time (seconds): 13.64
+	Percent of CPU this job got: 359%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:52.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 66220
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 5801750
+	Voluntary context switches: 4098
+	Involuntary context switches: 37386
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 4168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

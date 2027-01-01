@@ -1,0 +1,31 @@
+pred_6.txt D 7.2 start period 9.2465691763583439975e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 247, 247, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 264, 230, 247, 264, 264, 247, 247]
+  it 0 residual 1.62e-4 (points 3.2e-8 series 1.6e-4) -> 6.69e-10 step 1.000 of 1.45e-4 dh -2.467e-9 period 9.2465691714245115625e+00 next 1.0e-9 dh +1.0e-9  steps 842 60 s
+  it 1 residual 6.69e-10 (points 2.4e-15 series 6.7e-10) -> 3.25e-18 step 1.000 of 1.01e-9 dh +1.011e-9 period 9.2465691734474086430e+00 next 5.3e-17 dh -2.2e-18  steps 842 49 s frozen
+       same matrix: residual 3.50e-25 period 9.2465691734474086386e+00 next 1.2e-16
+  it 2 residual 3.50e-25 (points 3.5e-25 series 7.4e-26) -> 1.75e-25 step 0.500 of 1.17e-16 dh +2.488e-18 period 9.2465691734474086411e+00 next 2.4e-17 dh +8.6e-19  steps 842 53 s frozen
+  it 3 residual 1.75e-25 (points 1.7e-25 series 3.7e-26) -> 1.74e-25 step 0.002 of 2.43e-17 dh +8.620e-19 period 9.2465691734474086411e+00 next 1.0e-16 dh -4.0e-18  steps 842 64 s frozen
+NOT SOLVED D 7.2 period 9.24656917344740864109970e+00 sol_G1.txt 232 s
+Command exited with non-zero status 1
+	Command being timed: "nice -n 10 /home/nathan/Source/out-s6low/flowsrc/solver/newmath/flow_period/target/release/flow_period solve pred_6.txt sol_G1.txt n0=20 nn=24 nf=18 k=50"
+	User time (seconds): 435.60
+	System time (seconds): 8.11
+	Percent of CPU this job got: 191%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:51.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 46412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3198195
+	Voluntary context switches: 265
+	Involuntary context switches: 6295
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

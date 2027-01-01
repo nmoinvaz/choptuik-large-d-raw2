@@ -1,0 +1,5 @@
+flow D 7.2  G1 9.24656917344740864109970  G2 9.24656918500935284941145  G2-G1 1.156e-08
+RT 7.2A: start 9.246592  solved 9.24660811208216508487695819  rows error 1.5e-9  miss vs G2 +3.893e-05  vs G1 +3.894e-05  start miss vs G2 +2.281e-05  miss/rows 2.6e+04
+RT 7.2B: start 9.246597  solved 9.24660597195987427228238017  rows error 5.6e-9  miss vs G2 +3.679e-05  vs G1 +3.680e-05  start miss vs G2 +2.781e-05  miss/rows 6.6e+03
+A - B 2.140e-06
+flow D 7.4  G1 8.874014986445008  G2 8.87401499861044242230236  G2-G1 1.217e-08  G2 - stored log-grid -2.56e-12  G2 - RT milestone -1.62e-10

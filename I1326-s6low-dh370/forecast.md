@@ -49,3 +49,9 @@ Rule: solution 5's period at the same D times the ratio solution 6 / solution 5,
 ## D 7.2, second start scored (2027-01-01 04:24 UTC)
 - Forecast for 7.2 B (written 22:50): SOLVED, two Delta within 1e-7. Result: B ended SOLVED at 9.246605971960 (5 h 33 min, 1.9 GB, last step 8.5e-12, rows error 5.6e-9, constraint 8.6e-11); A is 9.246608112082. They differ by 2.14e-6: the forecast of 1e-7 failed by a factor 20.
 - The starts were 9.246592 (A) and 9.246597 (B); each solve moved 1.6e-5 and 9e-6 and left its own Delta 2e-6 apart. The weak directions stay near the start, as the warning from solution 5 said.
+
+## Flow program from the RT states at D 7.2 (2027-01-01 04:27 UTC)
+- Forecast: the flow value at D 7.2 is near 9.246569174 (t5's interpolation); solves from A (9.246608112) and B (9.246605972) on grids G1 and G2 return to it within 1e-8 if the flow program leaves its start, and stay 3.7e-5 to 3.9e-5 off if it keeps it. Each solve 5 to 15 min on 4 threads, 1 to 2 GB.
+- (04:30 UTC) Predict from flow states 7.05, 7.15, 7.25, 7.35, 7.4, 7.5 gives a start at period 9.246569176358. Forecast: the solves on G1 and G2 end within 1e-8 of it and agree with each other within 1e-9.
+- (04:48 UTC) Results so far: flow from the RT states A and B does not start (series residual 0.18, step 0: the RT state is not a smooth enough start for the cone series), run stopped after A on G1. Flow from the predicted start: G1 9.2465691734474, G2 9.2465691850094, both NOT SOLVED by the program's own rule (next correction 1e-16 to 2e-15, goal 1e-17), period moves under 2e-17 at the end.
+- Forecast for D 7.4 on G2 from the flow solve on G1 (8.874014986445): the flow states are all G1, G2 was 1.2e-8 higher at D 7.2, so G2 at 7.4 is near the stored 8.874014998613 within 3e-9. Solve 5 to 10 min, 4 threads.
