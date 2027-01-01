@@ -1,0 +1,7 @@
+d12/walk4b/s_8.1_start.txt D 8.1 start period 5.8432962965612934042e+00 pieces 20 Spec { n0: 14, nn: 16, nf: 12, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 30 } rtol 1e-14 cfl 5 fine 0.45 unknowns [148, 148, 137, 137, 137, 137, 137, 137, 137, 137, 148, 148, 148, 126, 137, 137, 148, 148, 148, 148]
+  it 0 residual 2.32e-3 (points 2.3e-3 series 2.3e-3) -> 1.47e-3 step 1.000 of 5.22e-2 dh -5.219e-2 period 5.7389098587951810662e+00 next 8.5e-3 dh +8.5e-3  steps 421 65 s
+  it 1 residual 1.47e-3 (points 1.5e-3 series 2.5e-4) -> 3.43e-5 step 1.000 of 9.51e-3 dh +9.510e-3 period 5.7579303329057964778e+00 next 2.5e-4 dh +1.8e-4  steps 419 35 s
+  it 2 residual 3.43e-5 (points 3.4e-5 series 1.5e-5) -> 7.00e-8 step 1.000 of 2.48e-4 dh +1.744e-4 period 5.7582791262038519783e+00 next 4.2e-7 dh +1.8e-7  steps 419 40 s
+  it 3 residual 7.00e-8 (points 7.0e-8 series 1.6e-8) -> 9.28e-14 step 1.000 of 4.21e-7 dh +1.814e-7 period 5.7582794889648720592e+00 next 5.1e-13 dh +5.1e-13  steps 419 51 s frozen
+       same matrix: residual 4.75e-19 period 5.7582794889658873073e+00 next 2.3e-18
+SOLVED D 8.1 period 5.75827948896588730729482e+00 d12/walk4b/s_8.1.txt 199 s

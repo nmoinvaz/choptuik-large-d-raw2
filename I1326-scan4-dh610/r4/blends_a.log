@@ -1,0 +1,7 @@
+s2s3w0.5q0 h 4.7553 mu 4.8252e-05 flat 935 s
+s2s3w0.5q5 h 4.7553 mu 2.8779e-01 flat 1080 s
+Terminated                 nice -n 10 /home/nathan/Source/venv-1236/bin/python /home/nathan/Worktrees/choptuik-large-d/scan4/solver/newmath/period_scan4.py blend r1/s${k}_c20.txt --other r1/s${n}_c20.txt --h $h --w 0.5 --q 0 5 10 15 --label s${k}s${n} --grid c20 --dim 4 --out r4 --csv r4/blend.csv
+
+thread 'main' (3008611) panicked at src/misfit.rs:245:28:
+called `Result::unwrap()` on an `Err` value: Os { code: 32, kind: BrokenPipe, message: "Broken pipe" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

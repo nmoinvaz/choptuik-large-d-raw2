@@ -1,0 +1,7 @@
+d12/walk2b/s_6.75_start.txt D 6.75 start period 4.3318320837425668481e+00 pieces 20 Spec { n0: 14, nn: 16, nf: 12, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 30 } rtol 1e-14 cfl 5 fine 0.45 unknowns [137, 137, 137, 137, 126, 126, 126, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137]
+  it 0 residual 2.37e-1 (points 4.5e-3 series 2.4e-1) -> 1.36e-2 step 0.946 of 3.17e-1 dh +3.453e-3 period 4.3383617375679506203e+00 next 1.9e-2 dh -2.8e-3  steps 304 7 s
+  it 1 residual 1.36e-2 (points 2.6e-4 series 1.4e-2) -> 1.47e-5 step 1.000 of 1.84e-2 dh -2.749e-3 period 4.3328629836474193227e+00 next 3.1e-5 dh +2.7e-5  steps 302 6 s
+  it 2 residual 1.47e-5 (points 4.6e-6 series 1.5e-5) -> 7.07e-10 step 1.000 of 3.09e-5 dh +2.685e-5 period 4.3329166833487757035e+00 next 6.4e-9 dh +2.1e-9  steps 302 7 s frozen
+       same matrix: residual 1.92e-13 period 4.3329166875704140752e+00 next 1.1e-12
+       same matrix: residual 3.39e-17 period 4.3329166875706966860e+00 next 2.0e-16
+SOLVED D 6.75 period 4.33291668757069668599568e+00 d12/walk2b/s_6.75.txt 22 s

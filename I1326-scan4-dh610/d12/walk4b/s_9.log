@@ -1,0 +1,6 @@
+d12/walk4b/s_9_start.txt D 9 start period 5.1153371787576986454e+00 pieces 20 Spec { n0: 14, nn: 16, nf: 12, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 30 } rtol 1e-14 cfl 5 fine 0.45 unknowns [137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 148, 137, 126, 137, 137, 137, 137, 137, 137]
+  it 0 residual 5.47e-2 (points 4.4e-5 series 5.5e-2) -> 2.60e-4 step 1.000 of 5.05e-2 dh -3.594e-4 period 5.1146184544999807337e+00 next 2.5e-4 dh +1.1e-4  steps 413 35 s
+  it 1 residual 2.60e-4 (points 9.5e-8 series 2.6e-4) -> 3.35e-7 step 1.000 of 3.22e-4 dh +3.216e-4 period 5.1152616773575989174e+00 next 4.0e-7 dh -2.7e-7  steps 413 27 s
+  it 2 residual 3.35e-7 (points 1.2e-8 series 3.4e-7) -> 1.63e-12 step 1.000 of 4.01e-7 dh -2.723e-7 period 5.1152611328370294565e+00 next 1.5e-12 dh -8.3e-13  steps 413 47 s frozen
+       same matrix: residual 1.19e-17 period 5.1152611328353706776e+00 next 1.1e-17
+SOLVED D 9 period 5.11526113283537067761969e+00 d12/walk4b/s_9.txt 117 s

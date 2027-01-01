@@ -1,0 +1,4 @@
+in/states/s1_4_G1.txt D 4 start period 3.4454524022278857590e+00 pieces 20 Spec { n0: 14, nn: 16, nf: 12, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 30 } rtol 1e-14 cfl 5 fine 0.45 unknowns [159, 159, 159, 159, 159, 159, 170, 170, 159, 148, 159, 159, 159, 170, 170, 170, 159, 159, 159, 159]
+  it 0 residual 2.05e-6 (points 2.1e-6 series 1.3e-9) -> 2.69e-12 step 1.000 of 2.20e-6 dh +4.043e-9 period 3.4454524103139274769e+00 next 4.8e-12 dh +1.4e-12  steps 219 6 s
+  it 1 residual 2.69e-12 (points 2.7e-12 series 4.3e-15) -> 8.22e-23 step 1.000 of 4.80e-12 dh +1.358e-12 period 3.4454524103166429529e+00 next 1.0e-22 dh +8.7e-24  steps 219 5 s frozen
+SOLVED D 4 period 3.44545241031664295294634e+00 r1/s1_c20.txt 12 s

@@ -1,0 +1,3 @@
+clean: verify exit 0 (want 0) s1 c10 period 3.445452 known 3.445452 mu 3.501e-17 ok
+field: verify exit 1 (want 1) s1 c10 period 3.445452 known 3.445452 mu 1.997e-05 FAILS
+label: verify exit 1 (want 1) s1 c10 period 3.479907 known 3.445452 mu 3.501e-17 FAILS

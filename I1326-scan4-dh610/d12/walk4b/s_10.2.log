@@ -1,0 +1,9 @@
+d12/walk4b/s_10.2_start.txt D 10.2 start period 4.5027911072352859435e+00 pieces 20 Spec { n0: 14, nn: 16, nf: 12, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 30 } rtol 1e-14 cfl 5 fine 0.45 unknowns [137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 115, 126, 126, 137, 137, 137, 137, 137]
+  it 0 residual 8.25e-1 (points 4.7e-4 series 8.2e-1) -> 5.20e-1 step 0.368 of 8.15e-1 dh -7.086e-3 period 4.4975745438340972556e+00 next 5.1e-1 dh -4.4e-3  steps 460 39 s
+  it 1 residual 5.20e-1 (points 2.9e-4 series 5.2e-1) -> 2.13e-1 step 0.588 of 5.11e-1 dh -5.140e-3 period 4.4915349774442258661e+00 next 2.1e-1 dh -2.6e-3  steps 444 51 s
+  it 2 residual 2.13e-1 (points 1.2e-4 series 2.1e-1) -> 1.27e-3 step 1.000 of 2.08e-1 dh -4.691e-3 period 4.4821525007591730614e+00 next 3.3e-3 dh -3.3e-3  steps 435 42 s
+  it 3 residual 1.27e-3 (points 1.5e-5 series 1.3e-3) -> 3.43e-5 step 1.000 of 8.58e-3 dh +8.578e-3 period 4.4993084174019247603e+00 next 8.7e-4 dh +7.7e-4  steps 423 47 s
+  it 4 residual 3.43e-5 (points 3.4e-5 series 2.7e-5) -> 6.05e-6 step 1.000 of 8.75e-4 dh +7.435e-4 period 4.5007954119284726269e+00 next 5.7e-6 dh -1.0e-6  steps 423 45 s
+  it 5 residual 6.05e-6 (points 3.4e-8 series 6.1e-6) -> 3.28e-11 step 1.000 of 5.70e-6 dh -1.039e-6 period 4.5007933331124734015e+00 next 4.6e-11 dh +2.3e-11  steps 423 26 s frozen
+       same matrix: residual 7.10e-16 period 4.5007933331576593369e+00 next 6.6e-16
+SOLVED D 10.2 period 4.50079333315765933689690e+00 d12/walk4b/s_10.2.txt 256 s
