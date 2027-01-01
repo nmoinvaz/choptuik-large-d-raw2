@@ -29,12 +29,20 @@ D 4.55 of solution 5:
     flow_rings.py table STATE tab/sK_D.npz
     flow_polar.py sample tab/sK_D.npz --out=bg --Nt=3072 --Nq=4800      (solution 5)
     flow_polar.py sample tab/sK_D.npz --out=bg --Nt=3072 --Nq=6400      (solution 6; D 4.7 with --Nt=3456)
+    flow_polar.py sample tab/s5_D.npz --out=bg --Nt=4096 --Nq=6400      (solution 5 at D 4.2, 4.3, 4.4)
+
+Solution 5 at D 4.2 misses the 1e-4 bar between the x nodes (4.0e-4) and was used all the same. Solution 6 at D 4.2
+fails by far (7.7e-3) and no wave was run on it.
 
 The ring windows are `flow_polar.py rt`'s, with the options in `waves_higher.py`'s docstring.
 
 ## Files
 
 - `forecast.md`: what was written before each run, and its score.
-- `rw/`: one `waves_higher.py rates` run per CSV, `sK_D<D>_l<l>_dxi<step>_diss<damping>.csv`.
+- `rw/`: one `waves_higher.py rates` run per CSV, `sK_D<D>_l<l>_dxi<step>_diss<damping>.csv`, each at
+  `--cfl=0.2 --nochecks --xmin=0.0002 --iters=12`; the `s4_4.2_nq3600` one is the known case.
+- `diag/`: runs of the same kind that test the damping: `--diss=10000`, and `--xs=0.8` (damped beyond x = 0.8).
 - `rings/`: the shards of `flow_polar.py rings`.
-- `logs/`, `scripts/`: the run logs and the queue scripts.
+- `logs/`, `scripts/`: the run logs and the queue scripts. `scripts/` also holds throwaway probes: `wide.py` and
+  `outer.py` (more starts and a window out to x = 0.9, solution 5 at D 4.5) and `center.py` (a window inside x = 0.09)
+  found no ring with a larger rate.
