@@ -1,0 +1,10 @@
+$ family_referee.py solve I1326-flow-low-mm5/sol/s5_4_G2.txt --N=36 --Nc=40 --from=C:/Users/nathan/Source/out-secondsix/runs/s5_4_G2_N32c32_m0.001_b0_c6.state.npz --procs=3 --resume
+s5_4_G2 N 36: S 20 h 9.3440832125530 unknowns 6926 points 292..472 steps 742..12471, rays outward at 29 interfaces (6 s to set up)
+s5_4_G2_N36c40_m0_b0_from32c32m0.001: resumed after 6 steps
+  it 6 residual 1.49e-18 -> 4.80e-19 step 1.7e-07 corrected 1x next/this 1.4e-02 dh +6.03e-08 period 18.6881664269544 drift 3.1e+20 weak 34 smallest 2.9e-15 J 511 s
+  it 8 residual 4.80e-19 -> 1.86e-17 step 1.1e-09 corrected 0x next/this 2.1e-01 dh +4.34e-10 period 18.6881664278225 drift 3.1e+20 weak 32 smallest 3.4e-15 J 473 s
+  it 9 residual 1.86e-17 -> 8.30e-18 step 2.2e-10 corrected 0x next/this 7.2e-01 dh +9.98e-11 period 18.6881664280221 drift 3.1e+20 weak 32 smallest 3.4e-15 26 s
+  it 10 residual 8.30e-18 -> 3.40e-19 step 1.6e-10 corrected 0x next/this 8.4e-01 dh -9.04e-11 period 18.6881664278412 drift 3.1e+20 weak 31 smallest 2.9e-15 J 467 s
+  it 11 residual 3.40e-19 -> 2.39e-19 step 1.3e-10 corrected 0x next/this 2.1e-01 dh +7.53e-11 period 18.6881664279918 drift 3.1e+20 weak 36 smallest 2.3e-15 J 557 s
+  it 13 residual 2.39e-19 -> 2.40e-21 step 1.0e-11 corrected 0x next/this 5.3e+00 dh +2.66e-12 period 18.6881664279971 drift 1.7e+20 weak 23 smallest 2.8e-15 J 509 s
+  it 14 residual 2.40e-21 -> 1.23e-19 step 9.9e-11 corrected 0x next/this 5.9e-01 dh +6.73e-11 period 18.6881664281316 drift 3.1e+20 weak 34 smallest 2.9e-15 J 523 s

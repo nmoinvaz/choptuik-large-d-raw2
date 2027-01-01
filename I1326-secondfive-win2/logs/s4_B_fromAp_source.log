@@ -1,0 +1,16 @@
+$ family_referee.py solve I1326-flow-mm5/sol/s4_4_G2.txt --N=36 --Nc=40 --from=C:/Users/nathan/Source/out-secondsix/runs/s4_4_G2_N32c32_m0.001_b0.state.npz --mutate=source --procs=2
+s4_4_G2 N 36: S 20 h 7.5057595258116 unknowns 6121 points 256..400 steps 597..8850, rays outward at 23 interfaces (6 s to set up)
+s4_4_G2_N36c40_m0_b0_from32c32m0.001_source:
+  it 0 residual 8.00e-04 -> 7.32e-13 step 7.4e-04 held corrected 4x next/this 4.9e-01 dh -7.44e-04 period 15.0100312406828 drift 2.9e+16 weak 26 smallest 3.3e-15 J 464 s
+  it 1 residual 7.32e-13 -> 8.46e-16 step 2.6e-04 corrected 3x next/this 4.9e-02 dh -1.19e-06 period 15.0100288754524 drift 5.8e+14 weak 26 smallest 5.1e-15 J 508 s
+  it 2 residual 8.46e-16 -> 1.61e-14 step 1.0e-05 corrected 2x next/this 5.6e-01 dh +6.55e-06 period 15.0100419753003 drift 5.8e+14 weak 26 smallest 5.1e-15 83 s
+  it 3 residual 1.61e-14 -> 2.49e-15 step 3.6e-04 corrected 3x next/this 2.4e-03 dh -3.01e-04 period 15.0094406337356 drift 4.2e+16 weak 22 smallest 2.1e-15 J 475 s
+  it 5 residual 2.49e-15 -> 1.16e-16 step 1.5e-06 corrected 1x next/this 5.0e-03 dh +9.23e-07 period 15.0094424800023 drift 4.2e+16 weak 26 smallest 2.3e-15 J 462 s
+  it 6 residual 1.16e-16 -> 1.08e-18 step 6.9e-09 corrected 1x next/this 5.7e-03 dh -5.31e-09 period 15.0094424693798 drift 4.2e+16 weak 26 smallest 2.3e-15 51 s
+  it 7 residual 1.08e-18 -> 1.50e-15 step 3.9e-11 corrected 0x next/this 5.9e-03 dh +3.07e-11 period 15.0094424694413 drift 4.2e+16 weak 26 smallest 2.3e-15 26 s
+  it 8 residual 1.50e-15 -> 8.88e-18 step 2.3e-13 corrected 0x next/this 2.2e-02 dh -1.81e-13 period 15.0094424694409 drift 4.2e+16 weak 26 smallest 2.3e-15 25 s
+  it 9 residual 8.88e-18 -> 2.12e-19 step 5.8e-15 corrected 0x next/this 7.1e-01 dh +2.92e-15 period 15.0094424694409 drift 4.2e+16 weak 26 smallest 2.3e-15 26 s
+  drift 4.2e+16 in h per unit of residual; times the last residual 2.1e-19: 8.9e-03; the next step would move h by -3.1e-15; 1.09 GB at most
+floor: period 15.0094424694409; nearest stored solution 4 (15.0115190518800), -2.08e-03  (2233 s)
+FAIL
+exit 1 19:24

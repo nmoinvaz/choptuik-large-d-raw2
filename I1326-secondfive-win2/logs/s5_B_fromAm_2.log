@@ -1,0 +1,17 @@
+$ family_referee.py solve I1326-flow-low-mm5/sol/s5_4_G2.txt --N=36 --Nc=40 --from=C:/Users/nathan/Source/out-secondsix/runs/s5_4_G2_N32c32_m-0.001_b0_c6.state.npz --procs=3
+s5_4_G2 N 36: S 20 h 9.3440832125557 unknowns 6926 points 292..472 steps 742..12471, rays outward at 29 interfaces (7 s to set up)
+s5_4_G2_N36c40_m0_b0_from32c32m-0.001:
+  it 0 residual 5.46e-09 -> 4.09e-17 step 1.0e-06 held corrected 2x next/this 5.8e-02 dh -2.40e-09 period 18.6881664203146 drift 2.5e+19 weak 39 smallest 2.6e-15 J 610 s
+  it 2 residual 4.09e-17 -> 4.03e-17 step 4.0e-06 held corrected 6x next/this 7.7e-02 dh -3.28e-08 period 18.6881663548065 drift 2.8e+20 weak 33 smallest 3.4e-15 J 730 s
+  it 4 residual 4.03e-17 -> 3.40e-18 step 4.3e-06 corrected 3x next/this 5.9e-01 dh +1.71e-08 period 18.6881663889278 drift 8.9e+19 weak 32 smallest 2.7e-15 J 596 s
+  it 5 residual 3.40e-18 -> 9.69e-19 step 1.0e-06 corrected 4x next/this 3.0e-01 dh -7.22e-08 period 18.6881662445670 drift 3.4e+20 weak 33 smallest 3.2e-15 J 645 s
+  it 6 residual 9.69e-19 -> 4.13e-19 step 3.5e-07 corrected 3x next/this 2.9e-01 dh +1.21e-07 period 18.6881664868066 drift 3.4e+20 weak 33 smallest 3.2e-15 118 s
+  it 7 residual 4.13e-19 -> 2.87e-19 step 1.0e-07 corrected 2x next/this 2.0e-01 dh -3.67e-08 period 18.6881664134091 drift 3.4e+20 weak 33 smallest 3.2e-15 87 s
+  it 8 residual 2.87e-19 -> 7.83e-20 step 2.0e-08 corrected 2x next/this 7.3e-02 dh +7.36e-09 period 18.6881664281373 drift 3.4e+20 weak 33 smallest 3.2e-15 94 s
+  it 10 residual 7.83e-20 -> 2.06e-18 step 2.7e-10 corrected 0x next/this 3.9e-01 dh +2.44e-11 period 18.6881664281861 drift 3.1e+20 weak 31 smallest 3.5e-15 J 526 s
+  it 11 residual 2.06e-18 -> 2.22e-19 step 1.2e-10 corrected 0x next/this 3.2e-01 dh -5.14e-11 period 18.6881664280833 drift 3.1e+20 weak 34 smallest 2.5e-15 J 517 s
+  it 12 residual 2.22e-19 -> 1.53e-20 step 3.6e-11 corrected 0x next/this 7.1e-01 dh -2.76e-11 period 18.6881664280281 drift 2.9e+20 weak 28 smallest 3.2e-15 J 546 s
+  drift 2.9e+20 in h per unit of residual; times the last residual 1.5e-20: 4.5e+00; the next step would move h by 3.5e-12; 1.37 GB at most
+floor: period 18.6881664280281; nearest stored solution 5 (18.6881664279010), +1.27e-10  (4712 s)
+PASS
+exit 0 20:10
