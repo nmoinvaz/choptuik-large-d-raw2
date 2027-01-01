@@ -1,0 +1,24 @@
+2027-01-01 18:52:56 start
+[    15 s] D 4.000 l 8: N 277 h 0.0200 x_min 0.0040 steps 12314 harmonics 513 coefficient tail 8.2e-07 block 28
+time: command terminated abnormally
+       48.52 real        41.14 user         1.70 sys
+          1070661632  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               79404  page reclaims
+                  45  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+               21380  involuntary context switches
+        200924734488  instructions retired
+         79181920760  cycles elapsed
+          1041663272  peak memory footprint
+./run_sw.sh: line 9: 41320 Terminated: 15          /usr/bin/time -l nice -n 10 $PY nonspherical_second.py sw rates "$bg" $l --refine=0 --csv="$OUT/$tag.csv" "$@"
+rates exit 143
+2027-01-01 18:53:44 end

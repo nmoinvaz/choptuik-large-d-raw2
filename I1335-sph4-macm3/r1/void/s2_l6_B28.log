@@ -1,0 +1,32 @@
+2027-01-01 18:41:31 start
+[    13 s] D 4.000 l 6: N 277 h 0.0200 x_min 0.0040 steps 12314 harmonics 513 coefficient tail 1.4e-06 block 28
+[    95 s]   iter 1: +1.75464+0.816i(1e+00)  +1.54882+0.653i(1e+00)  +1.54882-0.653i(1e+00)  +1.33395+0.816i(1e+00)  +1.29584+0.410i(1e+00)
+[   175 s]   iter 2: +1.25000+0.092i(4e-02)  +1.25000-0.092i(4e-02)  +0.75530+0.000i(2e-01)  +0.71362+0.816i(2e-01)  +0.64096+0.371i(1e-01)
+[   247 s]   iter 3: +1.23566+0.144i(2e-06)  +1.23566-0.144i(2e-06)  +0.28815+0.767i(6e-05)  +0.28815-0.767i(6e-05)  +0.21321+0.678i(3e-04)
+[   325 s]   iter 4: +1.23566+0.144i(1e-10)  +1.23566-0.144i(1e-10)  +0.41581+0.537i(1e-02)  +0.41581-0.537i(1e-02)  +0.28807+0.768i(8e-07)
+[   400 s]   iter 5: +1.23566+0.144i(1e-13)  +1.23566-0.144i(1e-13)  +0.28807+0.767i(3e-08)  +0.28807-0.767i(3e-08)  +0.21323+0.678i(2e-08)
+[   477 s]   iter 6: +1.23566+0.144i(3e-14)  +1.23566-0.144i(3e-14)  +0.28807+0.767i(1e-10)  +0.28807-0.767i(1e-10)  +0.21323+0.678i(1e-10)
+[   551 s]   iter 7: +1.23566+0.144i(3e-14)  +1.23566-0.144i(3e-14)  +0.28807+0.767i(1e-11)  +0.28807-0.767i(1e-11)  +0.21323+0.678i(1e-11)
+[   624 s]   iter 8: +1.23566+0.144i(3e-14)  +1.23566-0.144i(3e-14)  +0.28807+0.767i(8e-12)  +0.28807-0.767i(8e-12)  +0.21323+0.678i(1e-11)
+time: command terminated abnormally
+      684.35 real       640.84 user        27.71 sys
+          1070350336  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               82631  page reclaims
+                  45  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              228119  involuntary context switches
+       3526511221108  instructions retired
+       1281025314317  cycles elapsed
+          1041368384  peak memory footprint
+./run_sw.sh: line 9: 35044 Terminated: 15          /usr/bin/time -l nice -n 10 $PY nonspherical_second.py sw rates "$bg" $l --refine=0 --csv="$OUT/$tag.csv" "$@"
+rates exit 143
+2027-01-01 18:52:56 end
