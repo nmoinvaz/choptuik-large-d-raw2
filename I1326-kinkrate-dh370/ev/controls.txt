@@ -225,3 +225,18 @@ $ 14:38 python solver/newmath/kinkrate/kink_evolve.py summary /home/nathan/Sourc
 summary: 32 rows written to /home/nathan/Source/out-kinkrate/ev2/summary_o192.csv, 6 rows up to 1.0 half periods off by more than 0.03 in the logarithm
 exit 1
 
+$ 14:44 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_a.csv --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.01
+4 of 21 pairs matched, control 0 of 148
+grid_rates: FAILED
+exit 1
+
+$ 14:44 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_a.csv --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.05
+6 of 21 pairs matched, control 4 of 148
+grid_rates: FAILED
+exit 1
+
+$ 14:44 python solver/newmath/kinkrate/grid_rates.py check --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_a.csv --extra=/home/nathan/Source/out-kinkrate/gl/s6_4_G3_e.csv --tol=0.1
+13 of 21 pairs matched, control 10 of 148
+grid_rates: passed
+exit 0
+
