@@ -1,0 +1,9 @@
+l280_per10 | exit 0 | PASS run
+l280_per20 | exit 0 | PASS run
+l280_per40 | exit 0 | PASS run
+l280_per40_rho3e-6 | exit 1 | FAIL: 24 groups do not close: 0, 1, 2, 3, 4, 5, 7, 6, 264, 265
+l280_rho1e-6 | exit 0 | PASS run
+l280_per80 | exit 0 | PASS run
+2027-01-01 23:07
+l280_per80_rho3e-7 | exit 0 | PASS run
+2027-01-01 23:24 done

@@ -1,0 +1,13 @@
+ichicert | exit 0 | PASS ichicert
+ichicert_ichi99 | exit 1 | FAIL: the certified profile lies below the float orbit's (ratio 0.990304)
+ichicert_ics101 | exit 1 | FAIL: the certified profile is above 1.01 times the float one (ratio 1.018667)
+ichicert_gap | exit 1 | FAIL: the files of 1/chi do not follow each other
+inputs | exit 0 | PASS inputs
+selftest | exit 0 | PASS selftest
+run_ok | exit 0 | PASS run
+ics_1 | exit 0 | PASS run
+ics_2.5 | exit 0 | PASS run
+ics_3 | exit 0 | PASS run
+ics_5 | exit 1 | FAIL: 2 groups do not close: 274, 261
+profdiff | exit 0 | PASS profdiff
+profdiff_pd | exit 1 | FAIL: the profiles differ by more than a tenth of the inflation
