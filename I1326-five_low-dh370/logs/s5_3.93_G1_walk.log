@@ -1,0 +1,9 @@
+sol/st_5_3.93_G1.txt D 3.93 start period 1.9129466154045297715e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [383, 366, 349, 349, 332, 332, 332, 315, 315, 332, 366, 417, 451, 451, 451, 434, 434, 400, 400, 383]
+  it 0 residual 2.31e-3 (points 2.3e-3 series 4.2e-5) -> 1.16e-3 step 0.500 of 6.73e-4 dh +4.429e-4 period 1.9129909066907952883e+01 next 1.8e-4 dh +8.6e-5  steps 1425 159 s
+  it 1 residual 1.16e-3 (points 1.2e-3 series 2.1e-5) -> 3.10e-6 step 1.000 of 2.08e-4 dh -1.308e-4 period 1.9129647487129871034e+01 next 6.9e-5 dh -6.9e-5  steps 1535 157 s
+  it 2 residual 3.10e-6 (points 3.1e-6 series 2.4e-9) -> 4.12e-7 step 1.000 of 6.63e-5 dh -5.989e-5 period 1.9129527704741494701e+01 next 1.5e-8 dh +2.7e-9  steps 1535 139 s frozen
+       same matrix: residual 1.05e-10 period 1.9129527710144826849e+01 next 2.6e-10
+       same matrix: residual 1.02e-12 period 1.9129527710069262511e+01 next 9.3e-14
+       same matrix: residual 5.69e-16 period 1.9129527710069246336e+01 next 6.0e-16
+       same matrix: residual 2.37e-18 period 1.9129527710069246169e+01 next 4.1e-19
+SOLVED D 3.93 period 1.91295277100692461694006e+01 sol/w5_3.93_G1.txt 477 s

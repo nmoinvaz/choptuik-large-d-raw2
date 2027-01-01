@@ -1,0 +1,3 @@
+sol/st_4_3.95_G2.txt D 3.95 start period 1.5245853118305437271e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [370, 370, 370, 391, 433, 475, 496, 496, 496, 496, 475, 454, 433, 433, 412, 412, 391, 391, 391, 370]
+  it 0 residual 1.46e-1 (points 1.5e-1 series 3.7e-3) -> 4.03e-2 step 0.185 of 4.06e-1 dh -1.403e-1 period 1.5193974610492609178e+01 next 7.9e-2 dh -2.3e-2  steps 1982 476 s
+  it 1 residual 4.03e-2 (points 4.0e-2 series 3.0e-3) -> 2.22e-1 step 0.258 of 1.16e0 dh -2.499e-1 period 1.5064932837321020621e+01 next 3.1e-1 dh +8.4e-2  steps 2182 479 s

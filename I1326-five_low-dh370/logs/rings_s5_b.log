@@ -1,0 +1,14 @@
+check s5_3.93_G1.npz: gb' = (n-1)(G-gb)/X to 1.6e-09; the step at s = 4.9203 left out and interpolated from its neighbors: G and gb to 5.8e-11
+s5_3.93_G1.npz: D 3.93 X 0.035358726 P 67.351009 turns 3.28027547 trace -69.16598 det-1 8e-07 residual 1e-14 X on path 0.0026 .. 0.0754
+s5_3.93_G1.npz: D 3.93 X 0.036020227 P 65.531182 turns 3.28068488 trace 84.458895 det-1 2e-07 residual 2e-15 X on path 0.0029 .. 0.0787
+met/s5_3.94_G1.npz: D 3.94 h 9.532641439522 1383 steps, 320 Chebyshev terms
+check s5_3.94_G1.npz: gb' = (n-1)(G-gb)/X to 1.5e-09; the step at s = 4.7085 left out and interpolated from its neighbors: G and gb to 4.6e-10
+s5_3.94_G1.npz: D 3.94 X 0.036384949 P 65.268881 turns 3.25021333 trace -10.216158 det-1 5e-07 residual 3e-15 X on path 0.0028 .. 0.0778
+s5_3.94_G1.npz: D 3.94 X 0.036503176 P 64.957542 turns 3.25021532 trace 14.52755 det-1 4e-07 residual 1e-14 X on path 0.0029 .. 0.0784
+met/s5_3.95_G1.npz: D 3.95 h 9.500721310415 1364 steps, 320 Chebyshev terms
+check s5_3.95_G1.npz: gb' = (n-1)(G-gb)/X to 1.5e-09; the step at s = 4.5854 left out and interpolated from its neighbors: G and gb to 1.4e-10
+s5_3.95_G1.npz: no closed ray
+check s5_3.96_G1.npz: gb' = (n-1)(G-gb)/X to 1.6e-09; the step at s = 4.6519 left out and interpolated from its neighbors: G and gb to 3.0e-10
+s5_3.96_G1.npz: no closed ray
+check s5_3.98_G1.npz: gb' = (n-1)(G-gb)/X to 1.6e-09; the step at s = 4.7554 left out and interpolated from its neighbors: G and gb to 7.4e-12
+s5_3.98_G1.npz: no closed ray

@@ -1,0 +1,8 @@
+sol/st_5_3.85_G1.txt D 3.85 start period 1.9650068659559862392e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [383, 383, 366, 349, 349, 332, 332, 332, 332, 349, 383, 434, 468, 468, 468, 451, 434, 434, 400, 400]
+  it 0 residual 2.63e-1 (points 2.6e-1 series 1.1e-3) -> 1.52e-1 step 0.046 of 8.13e-1 dh +1.366e-1 period 1.9662676766732238087e+01 next 7.5e-1 dh +1.1e-1  steps 1611 143 s
+  it 1 residual 1.52e-1 (points 1.5e-1 series 1.1e-3) -> 1.42e-1 step 0.017 of 5.39e-1 dh +9.983e-2 period 1.9666148872758536435e+01 next 5.3e-1 dh +9.8e-2  steps 1665 156 s
+  it 2 residual 1.42e-1 (points 1.4e-1 series 1.0e-3) -> 1.32e-1 step 0.018 of 5.24e-1 dh +1.028e-1 period 1.9669824782507061009e+01 next 5.2e-1 dh +1.0e-1  steps 1671 151 s
+  it 3 residual 1.32e-1 (points 1.3e-1 series 1.0e-3) -> 1.22e-1 step 0.019 of 5.04e-1 dh +1.048e-1 period 1.9673724865435759594e+01 next 4.9e-1 dh +1.0e-1  steps 1678 137 s
+  it 4 residual 1.22e-1 (points 1.2e-1 series 1.0e-3) -> 1.13e-1 step 0.019 of 4.82e-1 dh +1.060e-1 period 1.9677848755160228230e+01 next 4.7e-1 dh +1.0e-1  steps 1686 168 s
+  it 5 residual 1.13e-1 (points 1.1e-1 series 9.8e-4) -> 1.04e-1 step 0.020 of 4.77e-1 dh +1.067e-1 period 1.9682043189416520264e+01 next 4.7e-1 dh +1.0e-1  steps 1693 185 s
+  it 6 residual 1.04e-1 (points 1.0e-1 series 9.8e-4) -> 9.57e-2 step 0.020 of 4.71e-1 dh +1.069e-1 period 1.9686298134195779876e+01 next 4.6e-1 dh +1.0e-1  steps 1700 172 s

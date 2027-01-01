@@ -1,0 +1,3 @@
+sol/st_5_3.575_G1.txt D 3.575 start period 2.1706043699115177722e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [434, 417, 400, 383, 383, 366, 366, 349, 349, 366, 400, 468, 536, 536, 536, 502, 502, 468, 451, 434]
+  it 0 residual 4.43e-2 (points 4.4e-2 series 8.1e-5) -> 2.13e-2 step 0.500 of 1.04e-2 dh +3.712e-3 period 2.1709755968992562846e+01 next 2.4e-3 dh -5.9e-7  steps 1699 215 s
+  it 1 residual 2.13e-2 (points 2.1e-2 series 4.0e-5) -> 2.78e-3 step 1.000 of 3.48e-3 dh -1.838e-3 period 2.1706079245812691914e+01 next 9.7e-4 dh -7.2e-5  steps 1851 186 s
