@@ -11,3 +11,8 @@ Driver: `solver/newmath/low_count.py` of the main repository (notes/LOW_COUNT.md
 - `logs/`: solver and driver logs, and the forecasts written before each stage.
 - `tries/`: Newton runs started by hand, with their logs. D = 3.003 was damped to a step of 0.089 and stopped.
 - `starts_by_hand/`: starting states made while finding the grids.
+
+Result: one growing spherical mode on two grids at every D solved from 4 to 3.05. At D = 3.02 grids H2 and H3 give
+all ten listed rates alike within 4.5e-5 but do not pass the period and cone tests. D = 3.01 has one grid and does not
+settle. `logs/check*.txt` are the outputs of `low_count.py check`, plain and with each `--mutate`.
+

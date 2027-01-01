@@ -1,1 +1,5 @@
 run/states/s1_3.02_H1.txt D 3.02 start period 2.2033026290865657286e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 28, jn: 4, wn: 0.3, wf: 0.2, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [945, 945, 864, 864, 810, 756, 756, 756, 756, 810, 810, 864, 945, 945, 864, 945, 945, 945, 945, 945]
+  it 0 residual 1.59e-2 (points 1.6e-2 series 4.8e-9) -> 3.88e-4 step 1.000 of 1.99e-2 dh +1.047e-6 period 2.2033047237312043319e+00 next 2.3e-4 dh -6.6e-8  steps 4466 4298 s
+  it 1 residual 3.88e-4 (points 3.9e-4 series 5.5e-9) -> 4.96e-8 step 1.000 of 2.31e-4 dh -7.431e-8 period 2.2033045751160304461e+00 next 7.0e-8 dh +3.6e-11  steps 4466 2918 s frozen
+       same matrix: residual 2.47e-11 period 2.2033045751883909684e+00 next 1.0e-10
+SOLVED D 3.02 period 2.20330457518839096841075e+00 try/s1_3.02_H3.txt 7318 s

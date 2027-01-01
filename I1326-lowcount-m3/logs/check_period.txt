@@ -1,0 +1,15 @@
+D 4 G1: not resolved, period off the stored one by 2.00e-07; 1 positive rates that are neither a zero nor within 1e-5 of kappa/h, largest 2.674077670, 1/rate - gamma = -2.3e-11, rate nearest kappa/h off it by -2.6e-07
+D 3.5: rate 3.101875684 / 3.101875684, 8 of 10 listed rates agree between the grids, lowest -3.2065
+D 3.4: rate 3.286805171 / 3.286805167, 8 of 10 listed rates agree between the grids, lowest -3.1911
+D 3.3: rate 3.562367522 / 3.562367525, 8 of 10 listed rates agree between the grids, lowest -3.1708
+D 3.2: rate 4.022449880 / 4.022449870, 10 of 10 listed rates agree between the grids, lowest -3.9328
+D 3.1: rate 4.988390081 / 4.988390103, 10 of 10 listed rates agree between the grids, lowest -3.9695
+D 3.05: rate 6.125170019 / 6.125170140, 10 of 10 listed rates agree between the grids, lowest -3.8475
+D 3.02 H1: not resolved, period off the stored one by -1.84e-06; 2 positive rates that are neither a zero nor within 1e-5 of kappa/h, largest 7.735365619, 1/rate - gamma = 1.1e-06, rate nearest kappa/h off it by 1.2e-03
+D 3.02 H2: not resolved, period off the stored one by 1.52e-06; 2 positive rates that are neither a zero nor within 1e-5 of kappa/h, largest 7.735428034, 1/rate - gamma = 3.2e-08, rate nearest kappa/h off it by 3.2e-05
+D 3.02 H3: not resolved, period off the stored one by 1.06e-07; 2 positive rates that are neither a zero nor within 1e-5 of kappa/h, largest 7.735430811, 1/rate - gamma = -1.5e-08, rate nearest kappa/h off it by -1.3e-05
+D 3.02: not settled, 0 resolving grids; the largest rates of the last two grids differ by 2.8e-06
+D 3.01 H1: not resolved, period off the stored one by 2.08e-04; 2 positive rates that are neither a zero nor within 1e-5 of kappa/h, largest 8.915456093, 1/rate - gamma = 2.9e-05, rate nearest kappa/h off it by 3.7e-02
+D 3.01: not settled, 0 resolving grids
+FAIL D 4: 1 resolving grids, not 2
+check failed (18 rows)
