@@ -1,0 +1,12 @@
+$ rt_control.py state ../m1/start_7.4.rts
+../m1/start_7.4.rts counts: constraint 6.8e-09
+exit 0
+$ rt_control.py state ../m1/start_7.4b.rts
+FAIL: ../m1/start_7.4b.rts is refused: constraint 1.2e-06, the limit is 1e-06
+exit 1
+$ rt_control.py state ../r2/A/a/out.rts
+../r2/A/a/out.rts counts: constraint 3.1e-12
+exit 0
+$ state start_7.4b --mutate=nobar
+../m1/start_7.4b.rts counts: constraint 1.2e-06
+exit 0

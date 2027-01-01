@@ -45,3 +45,7 @@ Rule: solution 5's period at the same D times the ratio solution 6 / solution 5,
 ## Scores and the next starts (written 2027-01-01 04:03 UTC)
 - D 7.2 start A ended SOLVED at 9.246608112082 after 5 h 12 min, 1.9 GB; forecast 9.2467 (-9e-5 off); the last noise-1e-19 step moved Delta by 1.6e-12; rows error 1.5e-9. My forecast of 1.8 to 2.5 h was wrong by a factor 2: the start sat at 3.5e-5 and stage a needed 30 steps.
 - D 7.0: start A is ln(D-2) through 9 states (solved 7.2A and the log-grid 7.4 to 9.7), max|F| 2.1e-5; start B the same with mu x (1+5.9e-6). Forecast 9.6524 (ratio rule); the start says 9.65404. Each 4 to 6 h at 3 threads; 7.0B waits for the 3 threads of 7.2B. Accept if the last exact step moves Delta by under 1e-7 and A and B meet within 1e-7.
+
+## D 7.2, second start scored (2027-01-01 04:24 UTC)
+- Forecast for 7.2 B (written 22:50): SOLVED, two Delta within 1e-7. Result: B ended SOLVED at 9.246605971960 (5 h 33 min, 1.9 GB, last step 8.5e-12, rows error 5.6e-9, constraint 8.6e-11); A is 9.246608112082. They differ by 2.14e-6: the forecast of 1e-7 failed by a factor 20.
+- The starts were 9.246592 (A) and 9.246597 (B); each solve moved 1.6e-5 and 9e-6 and left its own Delta 2e-6 apart. The weak directions stay near the start, as the warning from solution 5 said.
