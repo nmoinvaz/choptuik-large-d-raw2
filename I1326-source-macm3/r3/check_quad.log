@@ -1,0 +1,16 @@
+  tail per unit constant: ODE 0.907456357947-1.003730847727j, hypergeometric 0.907456357350-1.003730848134j, relative miss 5.3e-10
+  residual eta^5 / ln^6 eta, value at 4e5 over value at 1e5: 3.03 3.13 3.12
+  obstruction without logs from the integral: 1.2116723119
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/source/solver/inner_conv/source_inner.py", line 589, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/source/solver/inner_conv/source_inner.py", line 563, in main
+    return check()
+  File "/Users/nathan/Worktrees/choptuik-large-d/source/solver/inner_conv/source_inner.py", line 535, in check
+    top = order2(CASES["a2"])[0]
+          ~~~~~~^^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/source/solver/inner_conv/source_inner.py", line 284, in order2
+    assert abs(al[-1] - again) < 1e-2 * (1 + abs(again)), f"tail not settled: {k}{p} {al[-1]} {again}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: tail not settled: 4e (83.50208982971117-69.52938360053867j) (-289.84647434000857+58.38931100052993j)
