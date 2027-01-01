@@ -63,3 +63,11 @@ D 4.0 is -0.276, below the range; the end from these two is near 3.969, outside 
 ## F9: solution 4 at l = 8, damping 1000 (written 2027-01-01 03:53 UTC)
 
 From F1: the rings alone, read beyond their table, give 4.676 and the shift of solution 3, extrapolated, gives 4.396. Neither is scored. Forecast: l = 8 still grows at D 4.4 and stops between 4.4 and 4.6. About 10 min a run.
+
+Score of F7 (2027-01-01 05:44 UTC): right. D 4.22 is +0.236, D 4.34 is +0.033 on both grids (+0.03296), D 4.5 is -0.045 on the 0.01 grid. On the 0.0075 grid D 4.5 leads with +0.035 at a residual of
+6e-3, against 4e-7 for -0.045: not yet read.
+
+## F10: the solves at D 4.18 and 4.35 (no forecast was written before them)
+
+D 4.18 solved at 05:42 UTC, about 1.8 h on 4 threads (solve/newton_s4_D4.18_t4.log). Forecast for D 4.35: SOLVED in 1.5 to 2 h. Then l = 16 there is within 0.03 of zero (F8), and l = 32 at D 4.18 is positive and
+below 0.02 on both grids.
