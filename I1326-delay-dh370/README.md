@@ -2,8 +2,7 @@
 
 Machine: dh370-fedora (Fedora, one thread per job). Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1326
 
-Code: branch wip/i1326-delay of the code repository, solver/newmath/delay_core.py, tip afd387c6f when the runs were made
-(the runs used 54806989e for check, family and events, and fb8d0dbe6 for ray and iso).
+Code: branch wip/i1326-delay of the code repository, solver/newmath/delay_core.py (runs at 54806989e for check and events, fb8d0dbe6 for ray and iso, 9d217d15e for family).
 Metric tables: rebuilt from I1326-shellD-dh370/tables.sh into /home/nathan/Source/out-shellD/tab (not copied here, 228 MB).
 
 - forecast.md: written before any computation.
