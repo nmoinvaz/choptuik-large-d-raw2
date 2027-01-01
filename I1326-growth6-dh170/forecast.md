@@ -33,3 +33,24 @@ i.e. a linear response (slope -3.1 per unit h for the slowest mode).
   2.9804 2.5848 2.2237 1.9084 1.6124, every grid within 2e-4): HELD. D 6 forecast 8 of 11 (modes 4 to 11), found 7 (mode 4
   wanders 1.0044 to 1.0241 over five grids and 0.806 on grid d): MISSED by one.
 - Rule's rates, D 7 (modes 11 down to 5): -1.1 -4.0 -2.7 -3.7 -2.8 -4.7 -4.3 %. D 6: +3.1 +0.5 +1.5 +1.1 +2.1 +1.2 +2.1 %.
+
+## Sink of the slow modes (written 07:0x UTC, before r3 and before the check at solution 5 D 6.25)
+Hypothesis: the rate a grid gives is off by about  d(lam) = eps * K * exp((lam_max - lam) h) / h,  eps = 1.1e-16, h the half
+period, K = sigma_1(half-period map) / exp(lam_max h) (the note says about 1e10). Reason: an error eps in the entries of the
+factors moves the multipliers by eps times the norm of the map, and a mode of rate lam has the multiplier exp(lam h).
+Forecast 1: the errors |mine - other program| on the runs of r2 lie within a factor 10 of this, with K measured in r3
+(s6_7 a, s6_6 a, s6_7_G2 b; K between 1e8 and 1e12).
+Forecast 2 (solution 5 at D 6.25, h and lam_max from growth_low_d.csv, K taken from solution 6): the error at lam = 0.4528
+is above 0.1, i.e. the rate is lost, and the rates of the table above lam = 1.27 are good to 1e-3.
+
+## Forecast 3 (written 06:4x UTC 2027-01-01, after the r3 norms of s6_7 a, s6_7 b and s6_6 a, before the norm of s5 D 6.25)
+Measured so far, log10 sigma_1 of the half-period map: s6_7 a 10.155, s6_7 b 8.717, s6_6 a 10.443 (largest multiplier 7.396
+and 9.141). So forecast 1 (K between 1e8 and 1e12) was wrong: K = sigma_1 / largest multiplier is 1e1.3 to 1e2.8. The
+sink of forecast 1 is eps * largest multiplier = 2.5e-9 at D 7, which is no sink for multipliers of 7 and more. Hypothesis A
+is refuted by numbers already in hand, and I say so before the check.
+Hypothesis C (made after seeing them, so weaker): the factors carry errors of the size of the joints left after closing
+(joint_after in the table: 2e-10 s6_7 a, 3e-9 s6_7 b, 1e-11 s6_6 a, 4.2e-11 s5 D 6.25 b), so the multiplier noise is
+N = joint_after * sigma_1 and a rate moves by N / (exp(lam h) h). The sink is the rate where that reaches 1e-3.
+Forecast: s6_7 a sink 1.3, s6_6 a 0.6. For s5 D 6.25, grid b, h = 4.909, sigma_1 between 1e9.5 and 1e10.5 gives N between
+0.13 and 1.3 and a sink between 0.67 and 1.14: the rate 0.452826566 (multiplier 9.2, rate move 0.003 to 0.03) is lost on
+this grid, and the lowest rate that grid b settles is above 0.67.
