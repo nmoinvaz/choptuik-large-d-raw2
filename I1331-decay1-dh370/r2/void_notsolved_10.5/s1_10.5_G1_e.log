@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 1463, in <module>
+    sys.exit(globals()[args[0]](*args[1:]))
+             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 721, in rates
+    o, h, before, after, cone, E = solve(path, grid, shift)
+                                   ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 685, in solve
+    o = solution(path)
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 522, in solution
+    return Rays(path) if path.endswith(".rts") else Saved(path)
+                                                    ~~~~~^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 437, in __init__
+    words = iter(open(path).read().split())
+                 ~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'walk/s1_10.5_G1.txt'

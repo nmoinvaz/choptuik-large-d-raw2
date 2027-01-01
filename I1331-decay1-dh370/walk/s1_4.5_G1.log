@@ -1,0 +1,8 @@
+p_s1_4.5_G1.txt D 4.5 start period 3.3510933033063231453e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 213, 213, 213, 230, 230, 230, 230, 230, 230, 230, 230, 230]
+  it 0 residual 1.95e-2 (points 1.9e-2 series 2.7e-3) -> 7.95e-3 step 0.500 of 8.86e-2 dh -5.474e-2 period 3.2963494946189809593e+00 next 3.7e-2 dh -1.3e-2  steps 336 31 s
+  it 1 residual 7.95e-3 (points 8.0e-3 series 1.4e-3) -> 9.71e-4 step 1.000 of 3.40e-2 dh +1.303e-2 period 3.3224141367914789507e+00 next 1.1e-2 dh +1.1e-2  steps 316 20 s
+  it 2 residual 9.71e-4 (points 9.7e-4 series 2.8e-5) -> 2.82e-5 step 1.000 of 9.40e-3 dh +9.396e-3 period 3.3412061680471166756e+00 next 2.1e-4 dh -3.6e-5  steps 335 27 s
+  it 3 residual 2.82e-5 (points 2.8e-5 series 3.6e-6) -> 2.73e-8 step 1.000 of 2.04e-4 dh -3.432e-5 period 3.3411375268727179602e+00 next 8.9e-8 dh -7.1e-8  steps 338 30 s
+  it 4 residual 2.73e-8 (points 2.7e-8 series 2.2e-10) -> 7.13e-15 step 1.000 of 8.90e-8 dh -7.121e-8 period 3.3411373844535421442e+00 next 2.6e-14 dh -1.2e-14  steps 338 27 s frozen
+       same matrix: residual 2.77e-21 period 3.3411373844535187473e+00 next 1.0e-20
+SOLVED D 4.5 period 3.34113738445351874732527e+00 s1_4.5_G1.txt 142 s

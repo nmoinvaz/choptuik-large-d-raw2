@@ -1,0 +1,7 @@
+Pausing jobs above 20% CPU while wait-arriba runs
+  Paused 2377693 at 97% CPU: python -Wignore -c import sys; from multiprocessin…--Lg=2e-3 --rounds=10 --procs=2 --keep=1 --out=b1
+  Paused 2377690 at 89% CPU: python -Wignore -c import sys; from multiprocessin…--Lg=2e-3 --rounds=10 --procs=2 --keep=1 --out=b1
+Waiting for a line matching 'SOLVED D 12 |FAILED' in walk/walk.out
+walk/walk.out has a line matching 'SOLVED D 12 |FAILED', after 9m17s at 11:52 UTC
+  FAILED at D=10.75
+Resumed 2 processes after 9m19s

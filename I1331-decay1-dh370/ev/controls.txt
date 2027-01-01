@@ -1,0 +1,34 @@
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/decay_rates.py check /home/nathan/Source/out-decay1/r2/all.csv --skip=_c,_d
+decay_rates check: passed (3 sources at D 4, 3 settled decaying)
+exit 0
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/decay_rates.py check /home/nathan/Source/out-decay1/r2/all.csv --skip=_c,_d --mutate=shift
+FAIL 0 decaying rates settle at D 4, not 3
+decay_rates check: FAILED (3 sources at D 4, 0 settled decaying)
+exit 1
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/decay_rates.py check /home/nathan/Source/out-decay1/r2/all.csv --skip=_c,_d --mutate=sign
+FAIL 0 decaying rates settle at D 4, not 3
+decay_rates check: FAILED (3 sources at D 4, 0 settled decaying)
+exit 1
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/decay_rates.py check /home/nathan/Source/out-decay1/r2/all.csv --skip=_c,_d --mutate=drop
+FAIL 0 decaying rates settle at D 4, not 3
+decay_rates check: FAILED (1 sources at D 4, 0 settled decaying)
+exit 1
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/decay_rates.py check /home/nathan/Source/out-decay1/r2/all.csv --skip=_c,_d --mutate=bar
+FAIL slowest settled decaying -0.894691 real- not -0.8946910705 real-
+decay_rates check: FAILED (3 sources at D 4, 3 settled decaying)
+exit 1
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/decay_rates.py extrap_check
+decay_rates extrap check: passed (planted -0.940995370, recovered -0.940995370)
+exit 0
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/decay_rates.py extrap_check --mutate=truth
+decay_rates extrap check: FAILED (planted -0.940995370, recovered -0.967295173)
+exit 1
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/aim_fit.py check
+aim_fit check: planted 0.33, recovered 0.33022678125274146 passed
+exit 0
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/aim_fit.py check --mutate=floor
+aim_fit check: planted 0.33, recovered 0.868968481020653 FAILED
+exit 1
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/decay1/aim_fit.py check --mutate=ratio
+aim_fit check: planted 0.33, recovered 0.5001148027285474 FAILED
+exit 1

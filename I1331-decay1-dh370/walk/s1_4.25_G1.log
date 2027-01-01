@@ -1,0 +1,16 @@
+s1_4.0_G1.txt D 4.25 start period 3.4454524022278857590e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 247, 264, 264, 264, 230, 247, 247, 247, 264, 264, 264, 264, 247, 247, 247]
+  it 0 residual 1.03e-1 (points 1.0e-1 series 4.5e-3) -> 5.68e-2 step 0.500 of 1.98e-1 dh -1.984e-1 period 3.2470866450904104888e+00 next 8.7e-2 dh -7.0e-2  steps 358 42 s
+  it 1 residual 5.68e-2 (points 5.7e-2 series 2.4e-3) -> 4.52e-2 step 0.428 of 3.51e-1 dh -8.265e-2 period 3.1763688449642781137e+00 next 1.1e-1 dh -4.6e-3  steps 397 40 s
+  it 2 residual 4.52e-2 (points 4.5e-2 series 1.4e-3) -> 2.65e-2 step 0.500 of 1.35e-1 dh +1.595e-2 period 3.1923152896930498297e+00 next 8.0e-2 dh +1.9e-2  steps 408 38 s
+  it 3 residual 2.65e-2 (points 2.6e-2 series 7.2e-4) -> 1.49e-2 step 0.500 of 1.56e-1 dh +5.144e-2 period 3.2437579326008038671e+00 next 6.8e-2 dh +3.5e-2  steps 436 44 s
+  it 4 residual 1.49e-2 (points 1.5e-2 series 3.8e-4) -> 8.26e-3 step 0.500 of 8.29e-2 dh +5.796e-2 period 3.3017179708272002952e+00 next 4.6e-2 dh +3.3e-2  steps 438 46 s
+  it 5 residual 8.26e-3 (points 8.3e-3 series 2.0e-4) -> 1.94e-3 step 1.000 of 5.61e-2 dh +4.263e-2 period 3.3869777839915819279e+00 next 1.2e-2 dh +4.9e-3  steps 457 43 s
+  it 6 residual 1.94e-3 (points 1.9e-3 series 6.4e-5) -> 3.60e-5 step 1.000 of 1.05e-2 dh +5.632e-3 period 3.3982410690975164470e+00 next 2.3e-4 dh +1.6e-5  steps 459 41 s
+  it 7 residual 3.60e-5 (points 3.6e-5 series 1.3e-6) -> 4.09e-8 step 1.000 of 2.35e-4 dh +1.583e-5 period 3.3982727368296911741e+00 next 2.9e-7 dh +5.8e-8  steps 459 44 s
+  it 8 residual 4.09e-8 (points 4.1e-8 series 1.0e-10) -> 3.23e-14 step 1.000 of 2.87e-7 dh +5.797e-8 period 3.3982728527670542029e+00 next 6.8e-14 dh +2.5e-14  steps 459 44 s frozen
+       same matrix: residual 1.52e-20 period 3.3982728527671044522e+00 next 2.3e-20
+SOLVED D 4.25 period 3.39827285276710445216893e+00 s1_4.25_G1.txt 399 s
+
+real	6m39.460s
+user	6m34.685s
+sys	0m2.603s

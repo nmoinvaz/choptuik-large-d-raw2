@@ -1,0 +1,32 @@
+p_s1_12_G1.txt D 12 start period 2.3892237891221304071e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [179, 179, 116, 139, 162, 162, 162, 162, 162, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179]
+  it 0 residual 1.03e1 (points 4.6e-6 series 1.0e1) -> 9.91e0 step 0.036 of 8.38e0 dh -1.649e-5 period 2.3892226083584858269e+00 next 8.1e0 dh -1.6e-5  steps 457 25 s
+  it 1 residual 9.91e0 (points 4.5e-6 series 9.9e0) -> 9.54e0 step 0.037 of 8.08e0 dh -1.598e-5 period 2.3892214218674432336e+00 next 7.8e0 dh -1.5e-5  steps 457 18 s
+  it 2 residual 9.54e0 (points 4.3e-6 series 9.5e0) -> 9.17e0 step 0.039 of 7.78e0 dh -1.546e-5 period 2.3892202296480135697e+00 next 7.5e0 dh -1.5e-5  steps 457 15 s
+  it 3 residual 9.17e0 (points 4.1e-6 series 9.2e0) -> 8.81e0 step 0.040 of 7.48e0 dh -1.494e-5 period 2.3892190316988928630e+00 next 7.2e0 dh -1.4e-5  steps 458 14 s
+  it 4 residual 8.81e0 (points 4.0e-6 series 8.8e0) -> 8.44e0 step 0.042 of 7.18e0 dh -1.441e-5 period 2.3892178280184228160e+00 next 6.9e0 dh -1.4e-5  steps 459 15 s
+  it 5 residual 8.44e0 (points 3.8e-6 series 8.4e0) -> 8.07e0 step 0.044 of 6.88e0 dh -1.388e-5 period 2.3892166186045445279e+00 next 6.6e0 dh -1.3e-5  steps 459 13 s
+  it 6 residual 8.07e0 (points 3.6e-6 series 8.1e0) -> 7.70e0 step 0.046 of 6.59e0 dh -1.334e-5 period 2.3892154034547437907e+00 next 6.3e0 dh -1.3e-5  steps 459 13 s
+  it 7 residual 7.70e0 (points 3.5e-6 series 7.7e0) -> 7.33e0 step 0.048 of 6.29e0 dh -1.279e-5 period 2.3892141825659859470e+00 next 6.0e0 dh -1.2e-5  steps 459 12 s
+  it 8 residual 7.33e0 (points 3.3e-6 series 7.3e0) -> 6.97e0 step 0.050 of 5.99e0 dh -1.224e-5 period 2.3892129559346376988e+00 next 5.7e0 dh -1.2e-5  steps 460 11 s
+  it 9 residual 6.97e0 (points 3.1e-6 series 7.0e0) -> 6.60e0 step 0.053 of 5.69e0 dh -1.168e-5 period 2.3892117235563724278e+00 next 5.4e0 dh -1.1e-5  steps 459 10 s
+  it 10 residual 6.60e0 (points 3.0e-6 series 6.6e0) -> 6.23e0 step 0.056 of 5.39e0 dh -1.112e-5 period 2.3892104854260544406e+00 next 5.1e0 dh -1.1e-5  steps 459 15 s
+  it 11 residual 6.23e0 (points 2.8e-6 series 6.2e0) -> 5.87e0 step 0.059 of 5.09e0 dh -1.055e-5 period 2.3892092415375959336e+00 next 4.8e0 dh -9.9e-6  steps 460 19 s
+  it 12 residual 5.87e0 (points 2.6e-6 series 5.9e0) -> 5.50e0 step 0.063 of 4.79e0 dh -9.977e-6 period 2.3892079918837781370e+00 next 4.5e0 dh -9.4e-6  steps 460 16 s
+  it 13 residual 5.50e0 (points 2.5e-6 series 5.5e0) -> 5.13e0 step 0.067 of 4.49e0 dh -9.396e-6 period 2.3892067364560246853e+00 next 4.2e0 dh -8.8e-6  steps 460 14 s
+  it 14 residual 5.13e0 (points 2.3e-6 series 5.1e0) -> 4.76e0 step 0.072 of 4.19e0 dh -8.810e-6 period 2.3892054752441101218e+00 next 3.9e0 dh -8.2e-6  steps 460 15 s
+  it 15 residual 4.76e0 (points 2.1e-6 series 4.8e0) -> 4.40e0 step 0.077 of 3.89e0 dh -8.219e-6 period 2.3892042082357785546e+00 next 3.6e0 dh -7.6e-6  steps 460 15 s
+  it 16 residual 4.40e0 (points 2.0e-6 series 4.4e0) -> 4.03e0 step 0.084 of 3.59e0 dh -7.621e-6 period 2.3892029354162349644e+00 next 3.3e0 dh -7.0e-6  steps 461 12 s
+  it 17 residual 4.03e0 (points 1.8e-6 series 4.0e0) -> 3.66e0 step 0.091 of 3.29e0 dh -7.018e-6 period 2.3892016567674511805e+00 next 3.0e0 dh -6.4e-6  steps 461 10 s
+  it 18 residual 3.66e0 (points 1.6e-6 series 3.7e0) -> 3.30e0 step 0.100 of 2.99e0 dh -6.408e-6 period 2.3892003722671936923e+00 next 2.7e0 dh -5.8e-6  steps 460 10 s
+  it 19 residual 3.30e0 (points 1.5e-6 series 3.3e0) -> 2.93e0 step 0.111 of 2.69e0 dh -5.793e-6 period 2.3891990818876184583e+00 next 2.4e0 dh -5.1e-6  steps 461 10 s
+  it 20 residual 2.93e0 (points 1.3e-6 series 2.9e0) -> 2.56e0 step 0.125 of 2.39e0 dh -5.173e-6 period 2.3891977855931615090e+00 next 2.1e0 dh -4.5e-6  steps 461 11 s
+  it 21 residual 2.56e0 (points 1.2e-6 series 2.6e0) -> 2.19e0 step 0.143 of 2.09e0 dh -4.546e-6 period 2.3891964833372211447e+00 next 1.8e0 dh -3.9e-6  steps 461 11 s
+  it 22 residual 2.19e0 (points 9.9e-7 series 2.2e0) -> 1.83e0 step 0.167 of 1.79e0 dh -3.913e-6 period 2.3891951750566220008e+00 next 1.5e0 dh -3.3e-6  steps 461 10 s
+  it 23 residual 1.83e0 (points 8.2e-7 series 1.8e0) -> 1.46e0 step 0.201 of 1.50e0 dh -3.275e-6 period 2.3891938606616357995e+00 next 1.2e0 dh -2.6e-6  steps 461 10 s
+  it 24 residual 1.46e0 (points 6.6e-7 series 1.5e0) -> 1.09e0 step 0.251 of 1.20e0 dh -2.631e-6 period 2.3891925400159829803e+00 next 9.0e-1 dh -2.0e-6  steps 461 11 s
+  it 25 residual 1.09e0 (points 4.9e-7 series 1.1e0) -> 7.28e-1 step 0.335 of 8.95e-1 dh -1.980e-6 period 2.3891912128900311032e+00 next 6.0e-1 dh -1.3e-6  steps 461 11 s
+  it 26 residual 7.28e-1 (points 3.3e-7 series 7.3e-1) -> 3.61e-1 step 0.504 of 5.95e-1 dh -1.324e-6 period 2.3891898788196723492e+00 next 3.0e-1 dh -6.6e-7  steps 461 10 s
+  it 27 residual 3.61e-1 (points 1.6e-7 series 3.6e-1) -> 3.59e-5 step 1.000 of 2.96e-1 dh -6.612e-7 period 2.3891885564210324139e+00 next 2.8e-5 dh -1.4e-9  steps 462 10 s
+  it 28 residual 3.59e-5 (points 7.8e-13 series 3.6e-5) -> 1.97e-13 step 1.000 of 2.76e-5 dh -1.390e-9 period 2.3891885536406159921e+00 next 1.5e-13 dh -2.2e-18  steps 462 9 s frozen
+       same matrix: residual 4.00e-21 period 2.3891885536406159877e+00 next 3.7e-21
+SOLVED D 12 period 2.38918855364061598770497e+00 s1_12_G1.txt 382 s

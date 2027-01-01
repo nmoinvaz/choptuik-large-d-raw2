@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 1463, in <module>
+    sys.exit(globals()[args[0]](*args[1:]))
+             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 721, in rates
+    o, h, before, after, cone, E = solve(path, grid, shift)
+                                   ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 711, in solve
+    return o, float(h), float(joint), float(after), cone, spectrum(f, Zs, h, grid[3], 24, seed=seed)
+                                                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/decay1/solver/newmath/growth_low_d.py", line 640, in spectrum
+    Y = np.c_[Z[:, :a], times(Z[:, a:], f[j].cv[:, :keep + 1]) / w]
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+ValueError: operands could not be broadcast together with shapes (271,28) (29,) 
