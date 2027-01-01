@@ -29,3 +29,16 @@ settles (40 % that it settles). Coincidences of two grids far below the cone's e
 
 F10. `collapse_d4.py check` (14 bisection runs and 3 more at dx 1e-4, about 20 to 60 s each, 3 jobs in parallel: plain, --mutate=sign,
 --mutate=gauge): the plain check exits 0 (85 %), the two mutations exit 1 (90 % each). Time 6 to 15 min.
+
+## Added at 2027-01-01 12:52 UTC
+
+F11. Four more quadrature grids at D 12 and 10.5 (k 48,22,26,22; l 32,30,28,22; m 32,32,28,30; n 64,22,26,22, each 1 to 2 min): the slowest
+real rate at D 12 on the 11 grids (a, b, e, g, h, i, j, k, l, m, n) still spreads by more than 1e-2 (75 %); its median stays within
+-0.95 to -1.01 (70 %). At D 10.5 spread above 3e-3 (60 %).
+
+## Added at 2027-01-01 12:56 UTC
+
+F11 scored: D 12 on 10 real values spread -0.9224 to -1.0225 (0.10), median -0.9734. With pieces 40, 48, 64 at points 22, outer 26, coeffs 22 the
+rate rises -0.9414, -0.9313, -0.9224 (D 10.5: -0.9706 at 48, -0.9734 at 64, stable).
+F12. Grids o 96,22,26,22 and p 128,22,26,22 at D 12 (1 to 4 min each): the rate goes on rising, -0.90 to -0.93 at 128 pieces (50 %);
+at D 11 it stays within 5e-3 of its value at 64 pieces (65 %). At D 9 the rate stays -0.9748 within 3e-3 (80 %).
