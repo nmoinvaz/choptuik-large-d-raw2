@@ -46,3 +46,8 @@ D 4.1 stays at +0.304 within 5e-3, D 4.2 is near -0.06 (the ring formula gives -
 ## F6: solution 3, l = 64, damping 1000 (written 2027-01-01 01:19 UTC)
 
 The ring formula on solution 3's stored rings gives +0.27 at D 3.95 and crosses zero near 3.99. Forecast: D 3.95 between +0.2 and +0.35, D 4.0 between -0.2 and 0, end between 3.975 and 3.995. About 3 h a run.
+
+## F7: solution 3, l = 8, damping 1000 (written 2027-01-01 02:14 UTC)
+
+The distances of solution 3's ends from its ring end fall by 0.61 from l = 16 to 32, so l = 8 would end 0.47 above 3.870, near D 4.34. Forecast: D 4.22 between +0.05 and +0.3, D 4.34 within 0.05 of zero,
+D 4.5 negative. About 1 h a run.
