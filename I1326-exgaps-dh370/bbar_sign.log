@@ -1,0 +1,6 @@
+A. 8 operator calls and 2 outputs of terms(-1) against the variation of section 2 at k = 2: 2 differences
+B. 14 expressions (arguments of the operators, two outputs): B-bar = |DN| monomial by monomial
+C. cone_defect.check_window: N_q, N_W and 23 profiled functions against the reference: no difference
+   dZ: f = Psi*dbeta + Z*dch*s + beta*dPsi against Psi*dbeta - Z*dch*s + beta*dPsi
+   output q differs from the variation of N_q
+FAIL

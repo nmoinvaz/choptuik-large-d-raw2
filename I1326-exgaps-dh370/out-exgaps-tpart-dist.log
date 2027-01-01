@@ -1,0 +1,15 @@
+A. coefficients of D1 T_n against central differences: largest relative difference 9.4e-07
+C. distance of the ellipses eta* and eta_m on 1441 x 1441 points: 1.8753e-04, d1 = 3.7389e-04 (ratio 0.50)
+B. eta_m = 0.21633: c_D 5.1139e+06, c_conv 1.5103e+03; single-term value 1.2449e+03; Cauchy route (mid ellipse) 6.6448e+07
+   random functions: |D1 f|_(eta*) / (c_D sup) at most 0.002, |f|_(eta*) / (c_conv sup) at most 0.004
+C. distance of the ellipses eta* and eta_m on 1441 x 1441 points: 9.3619e-05, d1 = 1.8695e-04 (ratio 0.50)
+B. eta_m = 0.21566: c_D 2.0754e+07, c_conv 3.0170e+03; single-term value 2.4897e+03; Cauchy route (mid ellipse) 2.6604e+08
+   random functions: |D1 f|_(eta*) / (c_D sup) at most 0.001, |f|_(eta*) / (c_conv sup) at most 0.003
+
+| groups | rate | growth of eta | c_D | c_conv | b | c_T | 2 L / rho | 2 c_T L | K2 total | K2 allowed | eps allowed at K2 total | eps stored |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 140 | 0.1425 | 1.327e-03 | 5.114e+06 | 1.510e+03 | 1.133e+03 | 6.824e+06 | 1.36e+11 | 5.22e+11 | 6.58e+11 | 1.09e+12 | 5.62e-24 | 3.4e-24 |
+| 280 | 0.1425 | 6.637e-04 | 2.075e+07 | 3.017e+03 | 1.887e+03 | 2.645e+07 | 4.16e+09 | 3.47e+11 | 3.52e+11 | 3.20e+12 | 2.73e-24 | 3.0e-25 |
+FAIL
+   C: distance 1.875e-04 below d1 3.739e-04
+   C: distance 9.362e-05 below d1 1.869e-04

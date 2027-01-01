@@ -1,0 +1,24 @@
+/home/nathan/Worktrees/choptuik-large-d/exgaps/solver/rt/exgaps_tpart.py:155: RuntimeWarning: overflow encountered in exp
+  tight = max(np.exp(eta_m * n) * 1.0 / np.cosh(eta_m * n) for n in (50, 200, 1000, 4000))
+/home/nathan/Worktrees/choptuik-large-d/exgaps/solver/rt/exgaps_tpart.py:155: RuntimeWarning: overflow encountered in cosh
+  tight = max(np.exp(eta_m * n) * 1.0 / np.cosh(eta_m * n) for n in (50, 200, 1000, 4000))
+/home/nathan/Worktrees/choptuik-large-d/exgaps/solver/rt/exgaps_tpart.py:155: RuntimeWarning: invalid value encountered in scalar divide
+  tight = max(np.exp(eta_m * n) * 1.0 / np.cosh(eta_m * n) for n in (50, 200, 1000, 4000))
+A. coefficients of D1 T_n against central differences: largest relative difference 9.4e-07
+C. distance of the ellipses eta* and eta_m on 1441 x 1441 points: 1.8753e-04, d1 = 1.8695e-04 (ratio 1.00)
+B. eta_m = 0.21633: c_D 2.5569e+06, c_conv 7.5567e+02; single-term value 1.2449e+03; Cauchy route (mid ellipse) 3.3235e+07
+   random functions: |D1 f|_(eta*) / (c_D sup) at most 0.003, |f|_(eta*) / (c_conv sup) at most 0.008
+   Bernstein factor: T_n alone has |c_n| e^(eta_m n) / sup = 2.0000, the bound uses 1.0
+C. distance of the ellipses eta* and eta_m on 1441 x 1441 points: 9.3619e-05, d1 = 9.3473e-05 (ratio 1.00)
+B. eta_m = 0.21566: c_D 1.0377e+07, c_conv 1.5090e+03; single-term value 2.4897e+03; Cauchy route (mid ellipse) 1.3304e+08
+   random functions: |D1 f|_(eta*) / (c_D sup) at most 0.002, |f|_(eta*) / (c_conv sup) at most 0.005
+   Bernstein factor: T_n alone has |c_n| e^(eta_m n) / sup = 2.0000, the bound uses 1.0
+
+| groups | rate | growth of eta | c_D | c_conv | b | c_T | 2 L / rho | 2 c_T L | K2 total | K2 allowed | eps allowed at K2 total | eps stored |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 140 | 0.1425 | 1.327e-03 | 2.557e+06 | 7.557e+02 | 1.133e+03 | 3.413e+06 | 1.36e+11 | 2.61e+11 | 3.97e+11 | 1.09e+12 | 9.31e-24 | 3.4e-24 |
+| 280 | 0.1425 | 6.637e-04 | 1.038e+07 | 1.509e+03 | 1.887e+03 | 1.322e+07 | 4.16e+09 | 1.74e+11 | 1.78e+11 | 3.20e+12 | 5.40e-24 | 3.0e-25 |
+FAIL
+   B: the Bernstein factor is below the value of T_n alone
+   B: the Bernstein factor is below the value of T_n alone
+exit 1

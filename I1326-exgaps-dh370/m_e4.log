@@ -1,0 +1,21 @@
+OK   A1 dB/ds = -Omega^2 M/(2R^2)
+OK   A2 E2: R B_s + B A + Omega^2/4 = 0
+OK   A3 C_ss = 2E C_s - Psi^2 C
+OK   A4 C_s = A_sigma - B_s - (1-s) A_s
+OK   D1 Riccati: (s^2 chat)' = s [W + s (W chat - Psi^2 - chat^2)]
+OK   D2 a0'/a0 = chat
+OK   D3 chi' = (W - 2 chat) chi
+OK   D4 (s beta)' = chi - 2 c beta
+OK   D5 (s Z)' = beta Psi - c Z
+OK   D6 (s^3 Mhat)' = s^2 (Psi^2 beta/chi - c Mhat)
+OK   D7 N_W: -2 Z Psi + 2 chi Mhat = 2 (-B_s/R - w Psi)
+OK   D8 c' = W c1 - s Psi^2 - chat c1
+OK   D9 beta' = chih - bh - 2 chat beta
+OK   D10 F = G/s
+OK   D11 N_q cone = -Psi_s + 2F + s F_s
+FAIL B1 (r K)_v = 0 with E1, E2, E5  residual -(4*r(u, v)**2*Derivative(phi(u, v), u)*Derivative(phi(u, v), v)*Derivative(r(u, v), u) + r(u, v)*exp(2*c(u, v))*Derivative(c(u, v), u) - exp(2*c(u, v))*Derivative(r(u, v), u) - 4*Derivative(r(u, v), u)**2*Derivative(r(u, v), v))/r(u, v)
+C solved: r1, p1, c1, r2, p2, c2, r3, p3, c3, r4, p4, c4, r5 | pivots: ['p1'] -exp(c0(t))/2; ['c1', 'r2'] -exp(2*c0(t))/2; ['p2'] -3*exp(c0(t))/2; ['c2', 'r3'] -9*exp(2*c0(t))/4; ['p3'] -3*exp(c0(t)); ['c3', 'r4'] -6*exp(2*c0(t)); ['p4'] -5*exp(c0(t)); ['c4', 'r5'] -25*exp(2*c0(t))/2
+FAIL C1 no residual of E1-E5 through delta^3  residual 4
+OK   C2 parity: r2 = r4 = phi_1 = phi_3 = c_1 = c_3 = 0
+C: r3 = (3*Derivative(c0(t), t)**2 + 3*Derivative(c0(t), (t, 2)) + Derivative(p0(t), t)**2)*exp(c0(t))/18 ; phi_2 = Derivative(c0(t), t)*Derivative(p0(t), t)/3 + Derivative(p0(t), (t, 2))/6 ; c_2 = Derivative(c0(t), (t, 2))/2 + Derivative(p0(t), t)**2/3
+FAIL: B1 (r K)_v = 0 with E1, E2, E5, C1 no residual of E1-E5 through delta^3
