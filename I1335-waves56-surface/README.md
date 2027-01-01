@@ -43,6 +43,7 @@ The ring windows are `flow_polar.py rt`'s, with the options in `waves_higher.py`
   `--cfl=0.2 --nochecks --xmin=0.0002 --iters=12`; the `s4_4.2_nq3600` one is the known case.
 - `diag/`: runs of the same kind that test the damping: `--diss=10000`, and `--xs=0.8` (damped beyond x = 0.8).
 - `rings/`: the shards of `flow_polar.py rings`.
-- `logs/`, `scripts/`: the run logs and the queue scripts. `scripts/` also holds throwaway probes: `wide.py` and
-  `outer.py` (more starts and a window out to x = 0.9, solution 5 at D 4.5) and `center.py` (a window inside x = 0.09)
-  found no ring with a larger rate.
+- `logs/`, `scripts/`: the run logs and the queue scripts. `scripts/` also holds the ring searches, each with its log:
+  `wide.py` (`logs/wide_s5_4.5.log`) and `outer.py`, a window out to x = 0.9 (`logs/outer_s5_4.5.log`), found no ring
+  with a smaller |Im turns| at D 4.5; `match42.py` (`logs/match_s5_4.2.log`) compares every ring found at D 4.2 with
+  the waves at l = 8, 12 and 16. The other probes there are not used by any result.
