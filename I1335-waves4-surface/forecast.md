@@ -37,3 +37,12 @@ finds the ring mode at D 4.2 near -0.034. Damping 1000 at l = 16: D 4.2 stays at
 
 Note on F4 (2027-01-01 00:39 UTC), after 5 to 7 iterations: damping 1000 leaves solution 3's D 4.1 (+0.18155) and D 4.2 (+0.3541) where damping 100 puts them and moves the other values far below. Forecast
 for damping 1000: l = 16 at D 4.4 near -0.12 (the ring formula gives -0.119), at D 4.5 near -0.38, so the end is near 4.35. Solution 3, l = 8: crosses zero between D 4.22 and 4.5. About 1 h a run.
+
+## F5: l = 32 with damping 1000 (written 2027-01-01 01:18 UTC)
+
+Damping 100 on a 0.006 grid wanders at D 4.2, l = 32, so F4's grid claim fails and so does its second program claim: degree 320 leads with +0.110 and has no value near -0.034. Forecast for damping 1000:
+D 4.1 stays at +0.304 within 5e-3, D 4.2 is near -0.06 (the ring formula gives -0.064). About 1 h a run.
+
+## F6: solution 3, l = 64, damping 1000 (written 2027-01-01 01:19 UTC)
+
+The ring formula on solution 3's stored rings gives +0.27 at D 3.95 and crosses zero near 3.99. Forecast: D 3.95 between +0.2 and +0.35, D 4.0 between -0.2 and 0, end between 3.975 and 3.995. About 3 h a run.
