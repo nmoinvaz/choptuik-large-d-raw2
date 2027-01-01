@@ -1,0 +1,5 @@
+run,extrema,max_dH,max_dtau,end
+refit,7,3.953818404778264e-05,3.220347609689256e-07,END open s 9.000419 steps 3421 min_f 9.5075e-1 refined_piece
+no_refit,7,0.00018158943701174213,2.250150663407613e-05,END open s 9.000419 steps 3421 min_f 9.5077e-1 refined_piece
+refit_sign_turned,7,9.105257003838574e-05,7.716752143727135e-06,END open s 9.000419 steps 3421 min_f 9.5072e-1 refined_piece
+drift_left_out,5,0.6228305784513859,0.11114225724681737,END horizon s 2.641443 steps 1048 min_f -1.6650e-1 refined_p

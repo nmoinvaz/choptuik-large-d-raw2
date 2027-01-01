@@ -1,0 +1,13 @@
+invariance refit: extrema 7 max|dH| 3.954e-05 max|dtau| 3.220e-07   END open s 9.000419 steps 3421 min_f 9.5075e-1 refined_piece
+invariance no_refit: extrema 7 max|dH| 1.816e-04 max|dtau| 2.250e-05   END open s 9.000419 steps 3421 min_f 9.5077e-1 refined_piece
+invariance refit_sign_turned: extrema 7 max|dH| 9.105e-05 max|dtau| 7.717e-06   END open s 9.000419 steps 3421 min_f 9.5072e-1 refined_piece
+invariance drift_left_out: extrema 5 max|dH| 6.228e-01 max|dtau| 1.111e-01   END horizon s 2.641443 steps 1048 min_f -1.6650e-1 refined_p
+dwell unplanted: longest end clock 31.934 at x1 +0.00e+00 (blowup), 26.73 half periods
+dwell refit: longest end clock 13.208 at x1 +0.00e+00 (horizon), 11.06 half periods
+dwell no_refit: longest end clock 11.346 at x1 +5.00e-11 (horizon), 9.50 half periods
+ok   refit matches unplanted (max|dtau| < 1e-5)
+ok   no refit is further by 10 or more
+ok   sign turned is further by 10 or more
+ok   drift left out fails (max|dtau| > 1e-3)
+ok   refit keeps 8 half periods
+ok   refit beats no refit
