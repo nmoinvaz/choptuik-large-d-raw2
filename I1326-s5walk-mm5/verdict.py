@@ -7,7 +7,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-KNOWN = {"a": 9.8186308576636, "d": 9.0317519486929}  # D 6.25 and 6.6
+KNOWN = {"a": 9.8186308576636, "d": 9.0317519486929, "e": 6.884854642214, "g": 8.2782861853}  # D 6.25, 6.6, 8 and 7
 
 
 def read(name):

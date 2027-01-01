@@ -1,0 +1,17 @@
+shift: period 9.031752039 -> 9.032752039
+shift: period 9.818630875 -> 9.819630875
+shift: period 10.465991947 -> 10.466991947
+CMP svals fast D 6.6 23:33
+CMP solve fast D 6.6 23:35 SOLVED (Delta's error by the rows 1.0e-7; the equations alone -2.3e-12 +- 1.3e-7, the constraint alone -9.0e-9 +- 1.0e-7
+CMP svals exact D 6.6 23:38
+CMP solve exact D 6.6 23:40 SOLVED (Delta's error by the rows 1.0e-7; the equations alone -2.3e-12 +- 1.3e-7, the constraint alone -9.0e-9 +- 1.0e-7
+CMP solve rtl10 D 6.6 23:42 SOLVED (Delta's error by the rows 1.0e-7; the equations alone -2.3e-12 +- 1.3e-7, the constraint alone -9.0e-9 +- 1.0e-7
+CMP svals fast D 6.25 23:45
+CMP solve fast D 6.25 23:48 SOLVED (Delta's error by the rows 9.9e-8; the equations alone -1.5e-12 +- 1.3e-7, the constraint alone -8.2e-9 +- 9.9e-8
+CMP svals exact D 6.25 23:51
+CMP solve exact D 6.25 23:54 SOLVED (Delta's error by the rows 9.9e-8; the equations alone -1.5e-12 +- 1.3e-7, the constraint alone -8.2e-9 +- 9.9e-8
+CMP svals fast D 6 23:59
+CMP solve fast D 6 00:02 SOLVED (Delta's error by the rows 9.9e-8; the equations alone -1.9e-12 +- 1.3e-7, the constraint alone -7.6e-9 +- 9.9e-8
+CMP svals exact D 6 00:06
+CMP solve exact D 6 00:09 SOLVED (Delta's error by the rows 9.9e-8; the equations alone -1.9e-12 +- 1.3e-7, the constraint alone -7.6e-9 +- 9.9e-8
+CMP DONE

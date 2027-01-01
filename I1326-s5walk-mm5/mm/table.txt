@@ -1,0 +1,12 @@
+build  D     max|F| resid  max|F| harmonics        sigma_1..5                                  period reached          solve       svals s  solve s
+fast   6.6   1.06e-11      2.623877286249811e-11  6.155e-21 8.414e-21 1.157e-20 1.383e-20 3.063e-20 9.03175203944312387645 SOLVED          173      102
+exact  6.6   1.06e-11      2.623877286249811e-11  6.155e-21 8.414e-21 1.157e-20 1.383e-20 3.063e-20 9.03175203944312387645 SOLVED          172      119
+       6.6   changes: |F| entries 6.89e-26 (limit 1e-28), sigma 9.83e-09 % (limit 1 %), period 2.66e-21 (limit 1e-9), states differ
+fast   6.25  3.49e-10      7.424017201539076e-10  6.915e-21 6.764e-20 9.189e-20 1.053e-19 2.350e-19 9.81863087572708201002 SOLVED          203      160
+exact  6.25  3.49e-10      7.424017201539076e-10  6.915e-21 6.764e-20 9.189e-20 1.053e-19 2.350e-19 9.81863087572708192889 SOLVED          180      182
+       6.25  changes: |F| entries 6.50e-25 (limit 1e-28), sigma 4.74e-09 % (limit 1 %), period 8.11e-17 (limit 1e-9), states differ
+fast   6     4.10e-13      4.340478574748352e-12  2.285e-20 3.587e-19 4.653e-19 5.357e-19 5.532e-19 10.46599194731402651550 SOLVED          298      207
+exact  6     4.10e-13      4.340478574748430e-12  2.285e-20 3.587e-19 4.653e-19 5.357e-19 5.532e-19 10.46599194731402651528 SOLVED          219      201
+       6     changes: |F| entries 7.77e-26 (limit 1e-28), sigma 3.39e-09 % (limit 1 %), period 2.21e-19 (limit 1e-9), states differ
+control: the unchanged program's D 6.6 state is the same bytes as the fast build's
+FAIL: |F| at D 6.6, |F| at D 6.25, |F| at D 6

@@ -1,0 +1,7 @@
+diff -r /Users/nathan/Worktrees/choptuik-large-d/s5walk/solver/rt/shoot/src/galerkin.rs src-fast/src/galerkin.rs
+303c303
+<         sv.iter().map(|x| format!("{x:.3e}")).collect::<Vec<_>>().join(" "),
+---
+>         sv.iter().map(|x| format!("{x:.17e}")).collect::<Vec<_>>().join(" "),
+305a306
+>     r.iter().enumerate().for_each(|(i, &v)| println!("f {i} {:e} {:e}", P::part(v, 0), P::part(v, 1)));

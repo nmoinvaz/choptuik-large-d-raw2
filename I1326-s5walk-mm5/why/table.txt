@@ -1,0 +1,14 @@
+start, mode                               start        reached       off  printed constraint weak   lowest     s  verdict
+stored, fast                      10.4669919471  10.4659919473  -1.0e-04  9.9e-08    4.6e-11  256  7.8e-19   207  SOLVED
+period only, fast                 10.4660938136  10.4659919471  -1.0e-04  9.9e-08    4.6e-11  256  4.3e-20   258  SOLVED
+period+fields, fast               10.4660938136  10.4660751632  -1.9e-05  9.9e-08     5.2e-9  253  5.3e-14   172  SOLVED
+stored, exact                     10.4669919471  10.4659919503  -1.0e-04  5.1e-08    3.2e-10  256  2.9e-11   408  SOLVED
+period+fields, exact              10.4660938136 rtshoot: series_lus: order 0: singular or non-finite pivot at column 3 (NaN)
+stored, fast, prior 1e-4          10.4669919471  10.4659919473  -1.0e-04  9.9e-06    3.0e-12  256  7.8e-19   295  SOLVED
+period only, fast, prior 1e-4     10.4660938136  10.4659919471  -1.0e-04  9.9e-06    2.8e-12  256  4.3e-20   295  SOLVED
+period+fields, fast, prior 1e-4   10.4660938136  10.4660752819  -1.9e-05  9.9e-06    4.9e-11  255  5.6e-20   839  SOLVED
+check 1: spread of the SOLVED periods at prior 1e-6 8.3e-05, largest printed error 9.9e-08, ratio 841
+check 2: stored_fast_prior4: printed error x100, period moved +1.1e-11
+check 2: mu_fast_prior4: printed error x100, period moved +4.7e-13
+check 2: secant_fast_prior4: printed error x100, period moved +1.2e-07
+PASS

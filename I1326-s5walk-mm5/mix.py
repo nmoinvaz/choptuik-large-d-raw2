@@ -9,7 +9,8 @@ import numpy as np
 from clean import read
 
 
-def period(v, m=128):
+def period(v):
+    m = (len(v) - 1) // 70
     return 2 * np.pi * (2 * v[-1, 0] + v[m:2 * m, 0].mean())
 
 

@@ -1,0 +1,8 @@
+NEWT DONE e1
+NEWT DONE e2
+e1: D 8 period 6.8850491066648 Refused; |F| 3.6e-2 3.6e-2; |dz| -; constraint 1.3e-3; 61 s
+FAIL e1: period minus known +1.94e-04, |F| 3.6e-2 -> 3.6e-2
+e2: D 8 period 6.8880491066648 Refused; |F| 3.6e-2 3.6e-2; |dz| -; constraint 1.4e-3; 59 s
+FAIL e2: period minus known +3.19e-03, |F| 3.6e-2 -> 3.6e-2
+VERDICT exit 1
+D8 AND BUILD DONE

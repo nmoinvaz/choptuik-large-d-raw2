@@ -143,3 +143,18 @@ Forecast: D 6.25 reaches 9.81863086 from both starts to 1e-7; D 6 gives 10.46599
 ## 22:47 UTC: D 6.25 refused from both starts (verdict.py, exit 1). The same at D 6.6 (ctrl.sh)
 Forecast: refused again at step 1 (50%), about 4 min.
 Scored 22:51 UTC: D 6.25 and 6.6 refused from both starts, 5.45 too. The queue stopped. The "about 10 min a run" forecast was 5x high (2 min, refused).
+22:54 UTC forecast, D 8 (M 96, 40 harmonics): solved state within 1e-6 of the log grid 6.884854642214; Newton --harm=40 takes its first step from the moved start 50% (it never has), and then ends within 1e-6 of it 40% of all. Fast sums off, at D 6.6, 6.25, 6: |F| changes < 1e-28, lowest five sigma < 1%, ladder period < 1e-9 (t5's numbers, which I expect to hold, 90%); seconds +0 to +50%.
+22:54 UTC scored: the D 8 noise solve NOT SOLVED (constraint 3.5e-4, period moved -1.8e-3). Wrong. Newton now starts from the 1/D prediction (known +1.9e-4).
+23:18 UTC: the ladder without the prior stopped after one stage at D 6.6 (NOT SOLVED, mm/run_noprior); cmp.sh restarted with the walk recipe (--prior=1e-6). Forecast: each solve SOLVED, reached period stays within 1e-3 of the moved start (the prior holds it).
+23:42 UTC forecast, --fast=1 left off (fast build): each solve SOLVED, period within 1e-9 of the --fast=1 solve, 2 to 5 times the seconds.
+00:18 UTC forecast D 6 (correct period 10.4660938122): secant start with --fast=1 goes back below 10.46601 (prior holds the weak directions near the start fields) 60%, stays within 2e-5 of 10.466094 40%; mu-only start returns to 10.466 minus (10.46599) 80%; --prior=1e-4 moves the period by more than 1e-5 from the 1e-6 result and the printed error grows at least 10x.
+
+## 01:03 UTC: scores
+- Fast sums off: |F| changes below 1e-28 WRONG (up to 6.5e-25); sigma below 1% and period below 1e-9 right (below 1e-7 % and
+  8.1e-17); seconds +0 to +50% WRONG for four of six (-26.5% to +16.7%, mm/table.txt).
+- Newton in 40 harmonics from a moved start: never took a step (forecast 50%).
+- 23:18 (the prior holds a moved period): wrong. At D 6.6 and 6.25 the ladder returned to the known period.
+- 23:42 (--fast=1 left off): SOLVED right; period within 1e-9 WRONG (-1.4e-8 at D 6.6, +3.0e-9 at D 6); time +341% at 6.6
+  and +97% at 6, as forecast.
+- 00:18 (D 6): secant start goes back below 10.46601 (60%) wrong, it stays at 10.466075; mu-only start returns right;
+  --prior=1e-4 moves the period by 1e-5 WRONG (at most 1.2e-7), printed error 100 times larger right.

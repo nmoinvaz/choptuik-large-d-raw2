@@ -1,0 +1,13 @@
+mix: t -0.003899, period 8.278286184 -> 8.281286184, largest change 1.1e-03 -> d8/moved_7.rts
+NEWT DONE g1
+NEWT DONE g2
+g1: D 7 period 8.2782861840237 Refused; |F| 7.4e-10 7.4e-10; |dz| -; constraint 1.2e-10; 48 s
+FAIL g1: period minus known -1.28e-09, |F| 7.4e-10 -> 7.4e-10
+g2: D 7 period 8.2812861840240 Refused; |F| 1.3e-3 1.3e-3; |dz| -; constraint 7.2e-5; 57 s
+FAIL g2: period minus known +3.00e-03, |F| 1.3e-3 -> 1.3e-3
+D7 VERDICT exit 1
+mix: t 0.004727, period 9.031752039 -> 9.032752039, largest change 3.8e-04 -> /Users/nathan/Source/out-s5walk/mm/run/start_6.6.rts
+mix: t 0.003182, period 9.818630875 -> 9.819630875, largest change 4.0e-04 -> /Users/nathan/Source/out-s5walk/mm/run/start_6.25.rts
+mix: t 0.002841, period 10.465991947 -> 10.466991947, largest change 4.3e-04 -> /Users/nathan/Source/out-s5walk/mm/run/start_6.rts
+CMP svals fast D 6.6 23:16
+CMP solve fast D 6.6 23:17 NOT SOLVED D 6.6 Delta 9.03258276699346613829443537 M 128; constraint 7.8e-5, top quarter of harmonics 1.7e-5, series en

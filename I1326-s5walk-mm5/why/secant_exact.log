@@ -1,0 +1,6 @@
+  start Delta 10.46609381355930118044885819
+  jacobian 0: 256 weak of sigma 1.8e-14 up, next 3.4e-2, exact factors; Delta 10.46609381355930118044885819; 402 s, the factors at 233 s
+    the lowest: 1.845e-14 3.389e-13 8.437e-13 1.744e-12 3.970e-12 1.154e-11 5.094e-11 3.644e-10 7.399e-10 1.076e-9 1.479e-9 1.945e-9 2.763e-9 4.344e-9 7.477e-9 1.526e-8
+    noise 1e-12: strong 4e-5 1e-8 1e-9 2e-10 3e-11 4e-12 5e-13 8e-14 1e-14 2e-15 2e-16 3e-17; C 2.0e-6; weak step 2.3e-4, Delta 10.46607887210404055768964009 +7.6e-6 +- 9.8e-8; 409 s
+rtshoot: series_lus: order 0: singular or non-finite pivot at column 3 (NaN)
+exit 2

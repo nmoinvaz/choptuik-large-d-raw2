@@ -1,0 +1,20 @@
+begin fast 22:57:17
+   Compiling rtshoot v0.1.0 (/Users/nathan/Source/out-s5walk/mm/src-fast)
+    Finished `release` profile [optimized] target(s) in 7m 00s
+exit 0
+end fast 23:04:17
+begin exact 23:04:17
+   Compiling crossbeam-utils v0.8.23
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crossbeam-deque v0.8.8
+   Compiling rayon-core v1.13.0
+   Compiling either v1.19.0
+   Compiling rayon v1.12.0
+   Compiling multidouble v10.5.1
+   Compiling multisolver v0.11.0
+   Compiling multishoot v14.0.0
+   Compiling rtshoot v0.1.0 (/Users/nathan/Source/out-s5walk/mm/src-exact)
+    Finished `release` profile [optimized] target(s) in 8m 08s
+exit 0
+end exact 23:12:26
+BUILD DONE

@@ -7,3 +7,9 @@ Machine: macmini-m5-pro. Issue: https://github.com/nmoinvaz/choptuik-large-d/iss
 - `exact/`, `fast/`: states (`.rts`) and logs of the two settings; `point.sh` is the command of each point
   (`point.sh DIR NAME START exact|fast THREADS`), with the program `rtshoot` of the code repository (the build
   `rtl10` of the low5 task, sizes 128, 192 and 256 compiled).
+- `down*/`, `walk/`, `svals/`, `newt/`, `starts/`, `d8/`: the walk below D 6, the singular values and the Newton tries.
+  The walk below D 6.25 does not count: the ladder holds the period of its start.
+- `mm/`: the same solves with multidouble's `dd_matmul` rounded once instead of `fast = true`; `table.py` compares
+  them. `fast.diff` and `print.diff` are the only changes to the program. `run/nofast/` leaves newton's `--fast=1` off.
+- `why/`: D 6 from several starts and two priors; `table.py` (output `table.txt`) shows SOLVED periods 8.3e-5 apart
+  with printed errors of 9.9e-8.

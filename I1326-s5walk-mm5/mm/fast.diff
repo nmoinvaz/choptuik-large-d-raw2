@@ -1,0 +1,10 @@
+diff -r src-fast/src/galerkin.rs src-exact/src/galerkin.rs
+94c94
+<             let (h, l) = dd_matmul(fields, from, to, (&h, &l), (&e.0, &e.1), true);
+---
+>             let (h, l) = dd_matmul(fields, from, to, (&h, &l), (&e.0, &e.1), false);
+diff -r src-fast/src/strong.rs src-exact/src/strong.rs
+205c205
+<             dd_matmul(c.len(), m.len(), h.len() / m.len(), (&ch, &cl), (&h, &l), true)
+---
+>             dd_matmul(c.len(), m.len(), h.len() / m.len(), (&ch, &cl), (&h, &l), false)
