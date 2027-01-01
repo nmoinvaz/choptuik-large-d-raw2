@@ -1,0 +1,102 @@
+D 4.0  mu 0.168307078963450  T = 2 pi mu 1.057504565637463  Delta 3.4454524022278
+the start against the flow's equation: 9.21e-06 of 4.76e+01
+  newton 0: max|R| 1.414e-08  |phase| 0.0e+00  max|dX| 8.425e-09  dT 7.679e-11  T 1.057504565637463  19.5s
+  newton 1: max|R| 1.208e-13  |phase| 6.3e-17  max|dX| 1.819e-12  dT -2.693e-14  T 1.057504565714250  21.1s
+  newton 2: max|R| 5.795e-14  |phase| 2.9e-16  max|dX| 5.655e-13  dT -5.036e-15  T 1.057504565714223  17.8s
+T 1.057504565714218  T - 2 pi mu +7.68e-11
+PASS
+D 4.0  mu 0.207613226102772  T = 2 pi mu 1.304472371825087  Delta 7.6963085225142
+the start against the flow's equation: 3.46e-05 of 8.65e+01
+  newton 0: max|R| 7.332e-07  |phase| 0.0e+00  max|dX| 3.911e-07  dT 1.965e-09  T 1.304472371825087  17.8s
+  newton 1: max|R| 6.040e-13  |phase| 6.5e-16  max|dX| 2.336e-10  dT -3.709e-13  T 1.304472373790468  16.8s
+  newton 2: max|R| 1.084e-12  |phase| 1.9e-16  max|dX| 7.941e-11  dT 5.781e-13  T 1.304472373790097  14.3s
+T 1.304472373790675  T - 2 pi mu +1.97e-09
+PASS
+T 1.0575045660  foci -0.25, 1.05  eta_star 0.215  eta_a 0.22  growth rate of the ellipse 0.1499  eta_0 0.10645  g1 0.9383  last Chebyshev coefficients 0.0e+00
+one: ln growth over half an echo 26.99;  over its eighths 10.0 3.1 2.4 2.2 2.3 2.5 2.3 2.1
+one, restarted at each eighth: 10.0 9.9 9.5 9.6 10.0 10.4 10.3 10.0
+35 groups: largest L 4.110e+02 (group 26), median 3.13e+02;  K2 = 2 L / rho at rho = 0.1 / L: 3.38e+06
+140 groups: largest L 3.666e+01 (group 103), median 3.07e+01;  K2 = 2 L / rho at rho = 0.1 / L: 2.69e+04
+edge(200): start 7.46e-10  end 2.59e-04  ln growth 12.76
+edge(300): start 1.44e-14  end 1.71e-10  ln growth 9.38
+edge(350): start 6.33e-17  end 2.41e-13  ln growth 8.25
+edge(400): start 2.78e-19  end 4.26e-16  ln growth 7.33
+edge(450): start 1.22e-21  end 8.93e-19  ln growth 6.60
+edge(500): start 5.37e-24  end 2.16e-21  ln growth 6.00
+edge(600): start 1.04e-28  end 1.74e-26  ln growth 5.13
+T 1.0575045657  foci -0.25, 1.05  eta_star 0.215  eta_a 0.22  growth rate of the ellipse 0.1499  eta_0 0.10645  g1 0.9383  last Chebyshev coefficients 0.0e+00
+one: ln growth over half an echo 26.98;  over its eighths 10.0 3.1 2.4 2.2 2.3 2.5 2.3 2.1
+one, restarted at each eighth: 10.0 9.9 9.5 9.6 10.0 10.4 10.3 10.0
+35 groups: largest L 4.109e+02 (group 26), median 3.13e+02;  K2 = 2 L / rho at rho = 0.1 / L: 3.38e+06
+140 groups: largest L 3.666e+01 (group 103), median 3.07e+01;  K2 = 2 L / rho at rho = 0.1 / L: 2.69e+04
+edge(200): start 7.46e-10  end 2.57e-04  ln growth 12.75
+edge(300): start 1.44e-14  end 1.70e-10  ln growth 9.38
+edge(350): start 6.33e-17  end 2.40e-13  ln growth 8.24
+edge(400): start 2.78e-19  end 4.24e-16  ln growth 7.33
+edge(450): start 1.22e-21  end 8.89e-19  ln growth 6.59
+edge(500): start 5.37e-24  end 2.15e-21  ln growth 5.99
+edge(600): start 1.04e-28  end 1.74e-26  ln growth 5.12
+T 1.3044723808  foci -0.25, 1.05  eta_star 0.215  eta_a 0.22  growth rate of the ellipse 0.1499  eta_0 0.08977  g1 0.9383  last Chebyshev coefficients 5.6e-10
+one: ln growth over half an echo 54.23;  over its eighths 22.6 5.7 4.0 3.3 3.1 3.4 5.3 6.7
+one, restarted at each eighth: 22.6 20.6 19.0 18.5 18.7 19.8 22.4 23.8
+35 groups: largest L 2.387e+06 (group 33), median 1.64e+05;  K2 = 2 L / rho at rho = 0.1 / L: 1.14e+14
+140 groups: largest L 1.660e+04 (group 131), median 2.34e+03;  K2 = 2 L / rho at rho = 0.1 / L: 5.51e+09
+edge(200): start 2.65e-11  end 1.01e+07  ln growth 40.48
+edge(300): start 9.66e-17  end 2.71e-01  ln growth 35.57
+edge(350): start 1.84e-19  end 7.82e-05  ln growth 33.68
+edge(400): start 3.52e-22  end 2.83e-08  ln growth 32.02
+edge(450): start 6.71e-25  end 1.20e-11  ln growth 30.51
+edge(500): start 1.28e-27  end 5.69e-15  ln growth 29.12
+edge(600): start 4.66e-33  end 1.73e-21  ln growth 26.64
+T 1.3044723738  foci -0.25, 1.05  eta_star 0.215  eta_a 0.22  growth rate of the ellipse 0.1499  eta_0 0.08977  g1 0.9383  last Chebyshev coefficients 0.0e+00
+one: ln growth over half an echo 54.17;  over its eighths 22.6 5.7 3.9 3.3 3.1 3.4 5.3 6.7
+one, restarted at each eighth: 22.6 20.6 19.0 18.5 18.7 19.8 22.4 23.8
+35 groups: largest L 2.380e+06 (group 33), median 1.64e+05;  K2 = 2 L / rho at rho = 0.1 / L: 1.13e+14
+140 groups: largest L 1.658e+04 (group 131), median 2.34e+03;  K2 = 2 L / rho at rho = 0.1 / L: 5.50e+09
+edge(200): start 2.65e-11  end 9.54e+06  ln growth 40.42
+edge(300): start 9.66e-17  end 2.55e-01  ln growth 35.51
+edge(350): start 1.84e-19  end 7.39e-05  ln growth 33.62
+edge(400): start 3.52e-22  end 2.68e-08  ln growth 31.96
+edge(450): start 6.71e-25  end 1.13e-11  ln growth 30.45
+edge(500): start 1.28e-27  end 5.37e-15  ln growth 29.07
+edge(600): start 4.66e-33  end 1.63e-21  ln growth 26.58
+  window 1 of 70: 3 s
+  window 10 of 70: 33 s
+  70 windows of degree 400: 265 s
+largest multipliers: 100.15347 2.87918 1.00000 0.34732 0.21410 0.12063   norm of J U (eta_star) 1.419e+03
+  relative rounding bound of the columns m <= 300: median 1.8e-10, largest 2.6e-09;  outside part at m = 250, 300, 350, 400: 4.9e-22 1.7e-15 5.7e-10 6.1e+00
+  ln growth of edge data of degree n_c on the fixed ellipse, from windows [0, 17, 35, 52, 63]: 3.7 3.2 2.6 1.6 0.8
+S as the proof bounds it, degrees <= 250: 3.132e+04 (smallest over the nodes 9.54e+03)
+k1 250: ||A_fin|| 3.64e+01  sum |A| kappa 5.11e+02  rounding 2.56e-06  composed 2.19e-07  outside 3.77e-19  rows 2.56e-30  tail 1.06e-04  Z1 1.06e-04  (composed 1.06e-04)
+k1 300: ||A_fin|| 3.64e+01  sum |A| kappa 5.36e+02  rounding 2.56e-06  composed 2.19e-07  outside 9.16e-13  rows 2.05e-36  tail 1.07e-07  Z1 2.56e-06  (composed 2.19e-07)
+  321 s in all
+  window 1 of 70: 1 s
+  window 10 of 70: 11 s
+  70 windows of degree 400: 108 s
+largest multipliers: 100.15346 2.87918 1.00000 0.34732 0.21410 0.12063   norm of J U (eta_star) 1.419e+03
+  relative rounding bound of the columns m <= 300: median 1.8e-10, largest 2.6e-09;  outside part at m = 250, 300, 350, 400: 1.5e-12 3.7e-07 1.1e-04 6.1e+00
+  ln growth of edge data of degree n_c on the fixed ellipse, from windows [0, 17, 35, 52, 63]: 3.7 3.2 2.6 1.6 0.8
+k1 250: ||A_fin|| 3.64e+01  sum |A| kappa 5.11e+02  rounding 2.56e-06  composed 2.19e-07  outside 7.63e-10  rows 4.11e-19  tail 1.06e-04  Z1 1.06e-04  (composed 1.06e-04)
+k1 300: ||A_fin|| 3.64e+01  sum |A| kappa 5.36e+02  rounding 2.56e-06  composed 2.19e-07  outside 5.64e-04  rows 9.21e-21  tail 1.07e-07  Z1 5.64e-04  (composed 5.64e-04)
+  147 s in all
+  window 1 of 70: 7 s
+  window 10 of 70: 68 s
+  70 windows of degree 500: 464 s
+largest multipliers: 64392.24253 878.33580 72.44321 3.68574 1.00000 0.27132   norm of J U (eta_star) 1.961e+06
+  relative rounding bound of the columns m <= 300: median 2.4e-10, largest 1.9e-08;  outside part at m = 250, 300, 350, 400: 4.7e-28 7.9e-22 2.3e-14 2.1e-09
+  ln growth of edge data of degree n_c on the fixed ellipse, from windows [0, 17, 35, 52, 63]: 13.3 9.2 6.6 4.5 2.4
+k1 350: ||A_fin|| 4.51e+01  sum |A| kappa 9.31e+02  rounding 6.79e-02  composed 3.78e-04  outside 3.50e-11  rows 1.63e-32  tail 7.13e-02  Z1 7.13e-02  (composed 7.13e-02)
+k1 375: ||A_fin|| 4.51e+01  sum |A| kappa 9.40e+02  rounding 6.79e-02  composed 3.78e-04  outside 4.37e-08  rows 3.23e-35  tail 1.32e-03  Z1 6.79e-02  (composed 1.32e-03)
+k1 400: ||A_fin|| 4.51e+01  sum |A| kappa 9.47e+02  rounding 6.79e-02  composed 3.78e-04  outside 5.66e-05  rows 5.00e-38  tail 2.55e-05  Z1 6.79e-02  (composed 3.78e-04)
+  534 s in all
+  window 1 of 70: 2 s
+  window 10 of 70: 27 s
+  70 windows of degree 500: 161 s
+largest multipliers: 64392.18663 878.33577 72.44321 3.68574 1.00000 0.27132   norm of J U (eta_star) 1.961e+06
+  relative rounding bound of the columns m <= 300: median 2.4e-10, largest 1.9e-08;  outside part at m = 250, 300, 350, 400: 1.3e-17 2.0e-13 1.2e-09 7.1e-05
+  ln growth of edge data of degree n_c on the fixed ellipse, from windows [0, 17, 35, 52, 63]: 13.3 9.2 6.6 4.5 2.4
+k1 350: ||A_fin|| 4.52e+01  sum |A| kappa 9.31e+02  rounding 6.78e-02  composed 3.77e-04  outside 1.74e-06  rows 5.58e-24  tail 7.13e-02  Z1 7.13e-02  (composed 7.13e-02)
+k1 375: ||A_fin|| 4.52e+01  sum |A| kappa 9.39e+02  rounding 6.78e-02  composed 3.77e-04  outside 3.45e-04  rows 6.43e-26  tail 1.32e-03  Z1 6.78e-02  (composed 1.32e-03)
+k1 400: ||A_fin|| 4.52e+01  sum |A| kappa 9.46e+02  rounding 6.78e-02  composed 3.77e-04  outside 7.97e-01  rows 8.06e-28  tail 2.55e-05  Z1 7.97e-01  (composed 7.97e-01)
+  214 s in all
+ALLDONE

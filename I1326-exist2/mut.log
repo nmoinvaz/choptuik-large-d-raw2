@@ -1,0 +1,17 @@
+  window 1: residual q 7.16e-28  W 8.25e-30  errors c_hat 1.2e-43  M 8.9e-33  |1/a| 1.50  125 s
+windows 1 to 1 of 140: residual on E at most q 7.16e-28, W 8.25e-30
+PASS
+none exit 0
+  window 1: residual q 4.29  W 4.54  errors c_hat 5.5e-13  M 0.042  |1/a| 1.50  132 s
+FAIL: the residual on window 1 exceeds 1e-26
+coef exit 1
+  window 1: residual q 7.16e-28  W 8.40e-14  errors c_hat 1.2e-43  M 8.9e-33  |1/a| 1.50  135 s
+FAIL: the residual on window 1 exceeds 1e-26
+term exit 1
+  window 1: residual q 3.11e-13  W 1.00e-13  errors c_hat 1.2e-43  M 8.9e-33  |1/a| 1.50  125 s
+FAIL: the residual on window 1 exceeds 1e-26
+time exit 1
+  window 1: residual q 0.00249  W 0.00264  errors c_hat 1.2e-43  M 2.4e-5  |1/a| 1.50  98 s
+FAIL: the residual on window 1 exceeds 1e-26
+cone exit 1
+MUTDONE

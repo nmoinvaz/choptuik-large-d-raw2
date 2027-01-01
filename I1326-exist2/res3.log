@@ -1,0 +1,42 @@
+  window 1 of 70: 5 s
+  window 10 of 70: 39 s
+  70 windows of degree 400: 212 s
+largest multipliers: 100.15347 2.87918 1.00000 0.34732 0.21410 0.12063   norm of J U (eta_star) 1.419e+03
+  relative rounding bound of the columns m <= 300: median 1.8e-10, largest 2.6e-09;  outside part at m = 250, 300, 350, 400: 5.1e-30 6.6e-20 2.1e-10 6.1e+00
+  ln growth of edge data of degree n_c on the fixed ellipse, from windows [0, 17, 35, 52, 63]: 3.7 3.2 2.6 1.6 0.8
+k1 250: ||A_fin|| 3.64e+01  sum |A| kappa 5.11e+02  rounding 2.56e-06  composed 2.19e-07  outside 1.29e-24  rows 7.87e-34  tail 1.06e-04  Z1 1.06e-04  (composed 1.06e-04)
+k1 300: ||A_fin|| 3.64e+01  sum |A| kappa 5.36e+02  rounding 2.56e-06  composed 2.19e-07  outside 3.84e-15  rows 1.56e-40  tail 1.07e-07  Z1 2.56e-06  (composed 2.19e-07)
+  254 s in all
+  window 1 of 70: 3 s
+  window 10 of 70: 21 s
+  70 windows of degree 400: 149 s
+largest multipliers: 100.15346 2.87918 1.00000 0.34732 0.21410 0.12063   norm of J U (eta_star) 1.419e+03
+  relative rounding bound of the columns m <= 300: median 1.8e-10, largest 2.6e-09;  outside part at m = 250, 300, 350, 400: 4.6e-30 6.6e-20 2.1e-10 6.1e+00
+  ln growth of edge data of degree n_c on the fixed ellipse, from windows [0, 17, 35, 52, 63]: 3.7 3.2 2.6 1.6 0.8
+k1 250: ||A_fin|| 3.64e+01  sum |A| kappa 5.11e+02  rounding 2.56e-06  composed 2.19e-07  outside 1.03e-24  rows 7.77e-34  tail 1.06e-04  Z1 1.06e-04  (composed 1.06e-04)
+k1 300: ||A_fin|| 3.64e+01  sum |A| kappa 5.36e+02  rounding 2.56e-06  composed 2.19e-07  outside 3.62e-15  rows 1.63e-40  tail 1.07e-07  Z1 2.56e-06  (composed 2.19e-07)
+  208 s in all
+  window 1 of 70: 4 s
+  window 10 of 70: 53 s
+  70 windows of degree 500: 249 s
+largest multipliers: 64392.24253 878.33580 72.44321 3.68574 1.00000 0.27132   norm of J U (eta_star) 1.961e+06
+  relative rounding bound of the columns m <= 300: median 2.4e-10, largest 1.9e-08;  outside part at m = 250, 300, 350, 400: 2.3e-29 2.3e-23 2.6e-17 1.9e-10
+  ln growth of edge data of degree n_c on the fixed ellipse, from windows [0, 17, 35, 52, 63]: 13.3 9.2 6.6 4.5 2.4
+S as the proof bounds it, degrees <= 350: 6.392e+04 (smallest over the nodes 1.89e+04)
+k1 350: ||A_fin|| 4.51e+01  sum |A| kappa 9.31e+02  rounding 6.79e-02  composed 3.78e-04  outside 1.20e-11  rows 4.33e-30  tail 7.13e-02  Z1 7.13e-02  (composed 7.13e-02)
+k1 375: ||A_fin|| 4.51e+01  sum |A| kappa 9.40e+02  rounding 6.79e-02  composed 3.78e-04  outside 2.35e-08  rows 2.25e-33  tail 1.32e-03  Z1 6.79e-02  (composed 1.32e-03)
+k1 400: ||A_fin|| 4.51e+01  sum |A| kappa 9.47e+02  rounding 6.79e-02  composed 3.78e-04  outside 2.91e-05  rows 8.41e-36  tail 2.55e-05  Z1 6.79e-02  (composed 3.78e-04)
+k1 425: ||A_fin|| 4.51e+01  sum |A| kappa 9.53e+02  rounding 6.79e-02  composed 3.78e-04  outside 9.38e-02  rows 1.24e-38  tail 5.13e-07  Z1 9.38e-02  (composed 9.38e-02)
+  410 s in all
+  window 1 of 70: 3 s
+  window 10 of 70: 28 s
+  70 windows of degree 500: 217 s
+largest multipliers: 64392.18663 878.33577 72.44321 3.68574 1.00000 0.27132   norm of J U (eta_star) 1.961e+06
+  relative rounding bound of the columns m <= 300: median 2.4e-10, largest 1.9e-08;  outside part at m = 250, 300, 350, 400: 3.5e-29 3.3e-23 3.1e-17 2.0e-10
+  ln growth of edge data of degree n_c on the fixed ellipse, from windows [0, 17, 35, 52, 63]: 13.3 9.2 6.6 4.5 2.4
+k1 350: ||A_fin|| 4.52e+01  sum |A| kappa 9.31e+02  rounding 6.78e-02  composed 3.77e-04  outside 1.33e-11  rows 5.74e-30  tail 7.13e-02  Z1 7.13e-02  (composed 7.13e-02)
+k1 375: ||A_fin|| 4.52e+01  sum |A| kappa 9.39e+02  rounding 6.78e-02  composed 3.77e-04  outside 2.54e-08  rows 2.83e-33  tail 1.32e-03  Z1 6.78e-02  (composed 1.32e-03)
+k1 400: ||A_fin|| 4.52e+01  sum |A| kappa 9.46e+02  rounding 6.78e-02  composed 3.77e-04  outside 3.06e-05  rows 1.19e-35  tail 2.55e-05  Z1 6.78e-02  (composed 3.77e-04)
+k1 425: ||A_fin|| 4.52e+01  sum |A| kappa 9.53e+02  rounding 6.78e-02  composed 3.77e-04  outside 9.40e-02  rows 1.80e-38  tail 5.13e-07  Z1 9.40e-02  (composed 9.40e-02)
+  323 s in all
+ALLDONE

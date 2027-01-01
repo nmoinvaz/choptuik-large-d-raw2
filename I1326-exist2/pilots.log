@@ -1,0 +1,21 @@
+n_c 400: matrices of size 802; B at 12 times and its polynomial: 11.5 s of CPU; norms of its terms 9e+01 2e+00 9e-02 3e-03 1e-03 6e-04 2e-03 2e-03 2e-03 2e-03 7e-04 6e-04
+error bound over gamma |V|, columns q (W) of degree: 0: 1.8e-01 (1.5e-01)  50: 1.8e+00 (1.8e+00)  100: 1.2e+01 (1.2e+01)  150: 6.2e+01 (6.3e+01)  200: 3.1e+02 (3.1e+02)  250: 1.5e+03 (1.5e+03)  300: 7.5e+03 (7.6e+03)  350: 3.5e+04 (3.6e+04)  400: 1.7e+05 (1.7e+05)
+one substep: order 40, 848 matrix products, 41.2 s of CPU (21 Gflop/s), relative error bound of its columns 1.5e-08; peak memory 0.50 GB
+all 70 windows of 8 substeps: 6.6 CPU hours
+PASS
+n_c 500: matrices of size 1002; B at 12 times and its polynomial: 15.8 s of CPU; norms of its terms 4e+02 1e+01 8e-01 1e-01 4e-02 1e-01 7e-02 3e-01 7e-02 3e-01 3e-02 9e-02
+error bound over gamma |V|, columns q (W) of degree: 0: 7.2e-01 (6.7e-01)  50: 2.8e+00 (2.9e+00)  100: 2.4e+01 (2.5e+01)  150: 1.8e+02 (1.8e+02)  200: 1.2e+03 (1.3e+03)  250: 8.5e+03 (8.8e+03)  300: 5.6e+04 (5.8e+04)  350: 3.7e+05 (3.8e+05)  400: 2.5e+06 (2.6e+06)  450: 1.7e+07 (1.8e+07)  500: 1.2e+08 (1.2e+08)
+one substep: order 50, 1094 matrix products, 104.5 s of CPU (21 Gflop/s), relative error bound of its columns 1.4e-05; peak memory 0.82 GB
+all 70 windows of 8 substeps: 16.6 CPU hours
+PASS
+n_c 500: matrices of size 1002; B at 12 times and its polynomial: 18.2 s of CPU; norms of its terms 4e+02 1e+01 8e-01 1e-01 4e-02 1e-01 7e-02 3e-01 7e-02 3e-01 3e-02 9e-02
+error bound over gamma |V|, columns q (W) of degree: 0: 3.7e-01 (3.3e-01)  50: 7.9e-01 (8.3e-01)  100: 3.1e+00 (3.2e+00)  150: 9.7e+00 (9.9e+00)  200: 2.8e+01 (2.9e+01)  250: 8.0e+01 (8.2e+01)  300: 2.2e+02 (2.3e+02)  350: 6.1e+02 (6.2e+02)  400: 1.6e+03 (1.7e+03)  450: 4.5e+03 (4.6e+03)  500: 1.2e+04 (1.3e+04)
+one substep: order 36, 750 matrix products, 83.3 s of CPU (18 Gflop/s), relative error bound of its columns 1.4e-09; peak memory 0.71 GB
+all 70 windows of 16 substeps: 26.3 CPU hours
+PASS
+n_c 500: matrices of size 1002; B at 12 times and its polynomial: 18.5 s of CPU; norms of its terms 1e+02 2e+01 2e+00 1e-01 1e-02 5e-03 2e-03 1e-02 2e-03 1e-02 6e-04 4e-03
+error bound over gamma |V|, columns q (W) of degree: 0: 3.3e-01 (2.3e-01)  50: 2.8e+00 (3.0e+00)  100: 2.4e+01 (2.5e+01)  150: 1.8e+02 (1.8e+02)  200: 1.2e+03 (1.3e+03)  250: 8.5e+03 (8.8e+03)  300: 5.6e+04 (5.8e+04)  350: 3.7e+05 (3.9e+05)  400: 2.5e+06 (2.6e+06)  450: 1.7e+07 (1.8e+07)  500: 1.2e+08 (1.2e+08)
+one substep: order 50, 1094 matrix products, 138.3 s of CPU (16 Gflop/s), relative error bound of its columns 1.4e-05; peak memory 0.82 GB
+all 70 windows of 8 substeps: 21.9 CPU hours
+PASS
+PILOTSDONE

@@ -1,0 +1,16 @@
+window 1, time 0.50 of it: largest residual at ten points 3.15e-59
+window 1, time 1.0 of it: largest residual at ten points 1.78e-49
+window 40, time 0.50 of it: largest residual at ten points 1.13e-59
+window 40, time 1.0 of it: largest residual at ten points 1.09e-59
+window 128, time 0.50 of it: largest residual at ten points 3.03e-59
+window 128, time 1.0 of it: largest residual at ten points 3.82e-59
+PASS
+window 1, time 0.50 of it: largest residual at ten points 2.63e-14
+window 1, time 1.0 of it: largest residual at ten points 2.64e-14
+FAIL: above 1e-26
+field exit 1
+window 1, time 0.50 of it: largest residual at ten points 3.34e-13
+window 1, time 1.0 of it: largest residual at ten points 3.43e-13
+FAIL: above 1e-26
+ray exit 1
+CHECKDONE

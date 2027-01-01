@@ -1,0 +1,25 @@
+FAIL: no ball closes with 35 groups at rho 1e-05
+once exit 1
+35 groups: the ball of radius 1.00e-04 closes on every group; largest L 5.902e+02 (group 1), K2 = 2 L / rho 1.18e+07
+PASS
+/Users/nathan/Worktrees/choptuik-large-d/exist2/solver/rt/cone_ball.py:46: RuntimeWarning: overflow encountered in multiply
+  dF = 2 * c["PboX"] * dPsi + c["P2oX"] * db + c["P2boX2"] * dchi
+/Users/nathan/Worktrees/choptuik-large-d/exist2/solver/rt/cone_tail.py:127: RuntimeWarning: overflow encountered in multiply
+  dF = 2 * c["PboX"] * dPsi + c["P2oX"] * db + sg * c["P2boX2"] * dchi
+/Users/nathan/Worktrees/choptuik-large-d/exist2/solver/rt/cone_ball.py:78: RuntimeWarning: invalid value encountered in multiply
+  T = lambda f: np.exp((1 - w) * np.log(f[:, i] + 1e-300) + w * np.log(f[:, i + 1] + 1e-300))
+35 groups: the ball of radius 5.62e-09 closes on every group; largest L 7.949e+06 (group 33), K2 = 2 L / rho 2.83e+15
+PASS
+/Users/nathan/Worktrees/choptuik-large-d/exist2/solver/rt/cone_tail.py:127: RuntimeWarning: overflow encountered in multiply
+  dF = 2 * c["PboX"] * dPsi + c["P2oX"] * db + sg * c["P2boX2"] * dchi
+/Users/nathan/Worktrees/choptuik-large-d/exist2/solver/rt/cone_ball.py:78: RuntimeWarning: invalid value encountered in multiply
+  T = lambda f: np.exp((1 - w) * np.log(f[:, i] + 1e-300) + w * np.log(f[:, i + 1] + 1e-300))
+/Users/nathan/Worktrees/choptuik-large-d/exist2/solver/rt/cone_ball.py:46: RuntimeWarning: overflow encountered in multiply
+  dF = 2 * c["PboX"] * dPsi + c["P2oX"] * db + c["P2boX2"] * dchi
+70 groups: the ball of radius 1.00e-07 closes on every group; largest L 4.265e+05 (group 69), K2 = 2 L / rho 8.53e+12
+PASS
+140 groups: the ball of radius 5.62e-07 closes on every group; largest L 3.827e+04 (group 138), K2 = 2 L / rho 1.36e+11
+PASS
+280 groups: the ball of radius 3.16e-06 closes on every group; largest L 6.569e+03 (group 275), K2 = 2 L / rho 4.15e+09
+PASS
+BALLDONE
