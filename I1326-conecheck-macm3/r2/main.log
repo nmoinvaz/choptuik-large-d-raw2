@@ -87,3 +87,21 @@ Waiting for process 99515 to exit
 2027-01-01 00:06:23 s4_D12_base done before
 2027-01-01 00:06:23 done s4_D12_base: 3.8811168056452, minus stored -3.27e-10, last step 1e-19, tail ratio 2.0e-36, 150 s, 2.9 GB
 2027-01-01 00:06:23 ROW solution 4 D 12: 3.8811168056452, minus stored -3.27e-10, stored error 3.4e-10, cone 90, as stored
+2027-01-01 00:21:34 done s6_D9.7_base: 6.1577682682219, minus stored +8.46e-08, last step 5e-27, tail ratio 2.0e-27, 908 s, 7.4 GB
+2027-01-01 00:21:34 ROW solution 6 D 9.7: 6.1577682682219, minus stored +8.46e-08, stored error None, cone 106, moved
+2027-01-01 00:21:34 start s8_D15.5_base 15.5 113:39+39+39+90:1.3:0.0642:n1:0.4 from x8_D15.5_M113_N3x39+77_1.3_0.0642_n1.npz: 8.3 GB estimated, 2 threads, 2 running, 17.8 GB
+2027-01-01 00:21:34 s4_D8_nstep done before
+2027-01-01 00:21:34 done s4_D8_nstep: 5.8432962968897, minus stored +4.13e-10, last step 6e-31, tail ratio 2.7e-40, 212 s, 3.4 GB
+2027-01-01 00:21:34 s4_D8.5_nstep done before
+2027-01-01 00:21:34 done s4_D8.5_nstep: 5.4476328363202, minus stored -2.38e-11, last step 1e-32, tail ratio 2.7e-40, 192 s, 3.0 GB
+2027-01-01 00:21:34 s4_D10_nstep done before
+2027-01-01 00:21:34 done s4_D10_nstep: 4.5889315183128, minus stored -3.32e-11, last step 2e-33, tail ratio 8.1e-38, 131 s, 3.0 GB
+2027-01-01 00:21:34 s4_D12_nstep done before
+2027-01-01 00:21:34 done s4_D12_nstep: 3.8811168056386, minus stored -3.33e-10, last step 2e-26, tail ratio 6.8e-36, 111 s, 3.0 GB
+2027-01-01 00:36:04 done s8_D15.5_base: 4.3821079170546, minus stored +4.84e-10, last step 4e-21, tail ratio 1.8e-03, 866 s, 9.4 GB
+2027-01-01 00:36:04 ROW solution 8 D 15.5: 4.3821079170546, minus stored +4.84e-10, stored error 4e-07, cone 90, as stored
+2027-01-01 00:36:04 start s8_D16.2_base 16.2 105:39+39+39+90:1.3:0.0747:n1:0.4 from x8_D16.2_M105_N3x39+71_1.3_0.0747_n1.npz: 7.3 GB estimated, 2 threads, 2 running, 16.8 GB
+2027-01-01 00:38:41 done s6_D9.1_base: 6.6694788612896, minus stored +1.01e-08, last step 5e-27, tail ratio 4.8e-26, 2048 s, 9.7 GB
+2027-01-01 00:38:41 ROW solution 6 D 9.1: 6.6694788612896, minus stored +1.01e-08, stored error 3.6e-07, cone 106, moved
+2027-01-01 00:38:41 SOL6 DONE: every row of solution 6 has its solve at the stored M
+2027-01-01 00:38:41 start s4_D5.75_base 5.75 109:26+26+26+26+26+25+25+25+90:1.2:0.00148:n1:0.7 from p4_D5.75_M109_N26+26+26+26+26+25+25+25+41_1.2_0.00148_n1.npz: 9.3 GB estimated, 2 threads, 2 running, 16.6 GB

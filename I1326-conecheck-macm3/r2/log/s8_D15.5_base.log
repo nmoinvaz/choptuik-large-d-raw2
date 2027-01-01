@@ -1,0 +1,24 @@
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 1e-08, 2: 9e-10, 3: 2e-09 with a shift of 144
+  it 1: step 1.57e-09  dw -1.58e-10  damping 1  Delta 4.3821079170546  545.3 s  factors 80.9 s (LU 68.4), 5.39 GB and 0.20 of columns, 5 passes to 2e-33 in 101.8 s, small system 260 with condition 3e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 1e-62 in 214 s, smallest singular value about 4e-42, residual of the whole system 2e-38, the last of 1 sweeps changed the step by 3e-22
+  it 2: step 1.84e-17  dw -1.88e-18  damping 1  Delta 4.3821079170546  105.9 s  old factors
+  it 3: step 4.13e-21  dw -3.05e-22  damping 1  Delta 4.3821079170546  92.1 s  old factors
+D 15.5 M 113 N 39+39+39+90 uend 1.3 u0 0.0642 bend n1: Delta 4.3821079170546  start off by -4.8e-10    3 steps (1 LU), last 4e-21, residual 5e-29 (floor 2e-58)  tails N 9e-30 M 3e-17  cone 0.598 to 1.228  866 s, 9.4 GB  factors 80.9 s (LU 68.4), 5.39 GB and 0.20 of columns, 5 passes to 2e-33 in 101.8 s, small system 260 with condition 3e+16 (bound 4e+27), 260 weak columns in quad-double 6 passes to 1e-62 in 214 s, smallest singular value about 4e-42, residual of the whole system 2e-38, the last of 1 sweeps changed the step by 3e-22, at the cone the last coefficients are 6e-45, 1.8e-03 of that value
+      869.49 real       733.16 user       265.83 sys
+          9368977408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            33997453  page reclaims
+                1266  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                9806  voluntary context switches
+             4336278  involuntary context switches
+       8374106020348  instructions retired
+       2954453017330  cycles elapsed
+          9606225576  peak memory footprint
+rc 0
