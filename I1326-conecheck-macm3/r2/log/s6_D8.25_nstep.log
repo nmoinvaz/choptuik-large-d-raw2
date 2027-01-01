@@ -1,0 +1,24 @@
+  blocks, 1/condition (bound 1e-12): 0: 2e-11, 1: 7e-08, 2: 7e-11, 3: 6e-14 -> 6e-11 with a shift of 8, 4: 3e-12, 5: 6e-14 -> 1e-11 with a shift of 8, 6: 7e-12, 7: 2e-11, 8: 2e-09 with a shift of 168
+  it 1: step 7.60e-09  dw -3.85e-10  damping 1  Delta 7.5959790838382  937.1 s  factors 143.6 s (LU 127.0), 11.35 GB and 0.47 of columns, 6 passes to 9e-30 in 196.5 s, small system 324 with condition 4e+16 (bound 1e+27), 324 weak columns in quad-double 8 passes to 3e-63 in 378 s, smallest singular value about 3e-37, residual of the whole system 3e-51, the last of 1 sweeps changed the step by 1e-28
+  it 2: step 2.99e-14  dw -1.39e-15  damping 1  Delta 7.5959790838382  156.5 s  old factors
+  it 3: step 5.10e-18  dw -2.55e-19  damping 1  Delta 7.5959790838382  154.7 s  old factors
+D 8.25 M 137 N 28+28+28+28+27+27+27+27+110 uend 1.2 u0 0.00683 bend n1: Delta 7.5959790838382  start off by -3.5e-09    3 steps (1 LU), last 5e-18, residual 2e-25 (floor 3e-58)  tails N 4e-21 M 4e-13  cone 4.066 to 18.335  1275 s, 16.8 GB  factors 143.6 s (LU 127.0), 11.35 GB and 0.47 of columns, 6 passes to 9e-30 in 196.5 s, small system 324 with condition 4e+16 (bound 1e+27), 324 weak columns in quad-double 8 passes to 3e-63 in 378 s, smallest singular value about 3e-37, residual of the whole system 3e-51, the last of 1 sweeps changed the step by 1e-28, at the cone the last coefficients are 2e-63, 5.7e-27 of that value
+     1277.96 real      2122.36 user       261.51 sys
+         16804675584  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            68741271  page reclaims
+                1738  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               52145  voluntary context switches
+             5403571  involuntary context switches
+      23404481069254  instructions retired
+       6898474329891  cycles elapsed
+         16616960696  peak memory footprint
+rc 0

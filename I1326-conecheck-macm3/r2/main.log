@@ -119,3 +119,29 @@ Waiting for process 99515 to exit
 2027-01-01 01:08:25 start s6_D8.25_mstep 8.25 129:25+25+25+25+24+24+24+24+110:1.2:0.00683:n1:0.7 from s6_D8.25_base_D8.25_M137_N25+25+25+25+24+24+24+24+110_1.2_0.00683_n1.npz: 15.5 GB estimated, 2 threads, 1 running, 15.5 GB
 2027-01-01 01:28:42 done s6_D8.25_mstep: 7.5959791164183, minus stored -1.48e-07, last step 9e-16, tail ratio 1.3e-28, 1213 s, 15.0 GB
 2027-01-01 01:28:42 start s6_D8.25_nstep 8.25 137:28+28+28+28+27+27+27+27+110:1.2:0.00683:n1:0.7 from s6_D8.25_base_D8.25_M137_N25+25+25+25+24+24+24+24+110_1.2_0.00683_n1.npz: 18.0 GB estimated, 6 threads, 1 running, 18.0 GB
+2027-01-01 01:50:00 done s6_D8.25_nstep: 7.5959790838382, minus stored -1.81e-07, last step 5e-18, tail ratio 5.7e-27, 1275 s, 16.8 GB
+2027-01-01 01:50:00 start s4_D5.75_mstep 5.75 117:26+26+26+26+26+25+25+25+90:1.2:0.00148:n1:0.7 from s4_D5.75_base_D5.75_M109_N26+26+26+26+26+25+25+25+90_1.2_0.00148_n1.npz: 10.5 GB estimated, 2 threads, 1 running, 10.5 GB
+2027-01-01 01:50:00 start s4_D7_nstep 7 81:33+33+33+33+90:1.3:0.00717:n1:0.7 from s4_D7_base_D7_M81_N30+30+30+30+90_1.3_0.00717_n1.npz: 4.9 GB estimated, 2 threads, 2 running, 15.4 GB
+2027-01-01 01:54:16 done s4_D7_nstep: 6.9083101229972, minus stored +2.23e-10, last step 9e-26, tail ratio 1.5e-34, 254 s, 5.5 GB
+2027-01-01 01:54:16 start s4_D6.6_nstep 6.6 81:28+28+28+28+27+27+90:1.2:0.00482:n1:0.7 from s4_D6.6_base_D6.6_M81_N25+25+25+25+24+24+90_1.2_0.00482_n1.npz: 5.3 GB estimated, 2 threads, 2 running, 15.8 GB
+2027-01-01 01:59:30 done s4_D6.6_nstep: 7.4810698216493, minus stored +2.74e-08, last step 2e-17, tail ratio 4.8e-39, 313 s, 5.3 GB
+2027-01-01 01:59:30 start s4_D7.5_nstep 7.5 73:31+31+31+31+90:1.3:0.0108:n1:0.7 from s4_D7.5_base_D7.5_M73_N28+28+28+28+90_1.3_0.0108_n1.npz: 4.2 GB estimated, 2 threads, 2 running, 14.7 GB
+2027-01-01 02:02:42 done s4_D7.5_nstep: 6.3212927616276, minus stored -9.94e-11, last step 4e-30, tail ratio 5.1e-39, 189 s, 4.3 GB
+2027-01-01 02:02:42 start s6_D10.5_nstep 10.5 81:28+28+27+27+106:1.2:0.0238:n1:0.7 from s6_D10.5_base_D10.5_M81_N25+25+24+24+106_1.2_0.0238_n1.npz: 5.7 GB estimated, 2 threads, 2 running, 16.2 GB
+2027-01-01 02:03:48 done s4_D5.75_mstep: 9.1232746379232, minus stored -6.41e-08, last step 2e-13, tail ratio 7.4e-22, 824 s, 9.3 GB
+2027-01-01 02:03:48 start s4_D5.75_nstep 5.75 109:29+29+29+29+29+28+28+28+90:1.2:0.00148:n1:0.7 from s4_D5.75_base_D5.75_M109_N26+26+26+26+26+25+25+25+90_1.2_0.00148_n1.npz: 9.7 GB estimated, 2 threads, 2 running, 15.4 GB
+2027-01-01 02:07:54 done s6_D10.5_nstep: 5.6049122886346, minus stored +3.26e-08, last step 4e-15, tail ratio 1.8e-25, 309 s, 6.0 GB
+2027-01-01 02:07:54 start s6_D11_nstep 11 81:38+37+37+106:1.3:0.0291:n1:0.4 from s6_D11_base_D11_M81_N34+33+33+106_1.3_0.0291_n1.npz: 5.8 GB estimated, 2 threads, 2 running, 15.4 GB
+2027-01-01 02:14:01 done s6_D11_nstep: 5.3168000783420, minus stored -6.28e-10, last step 9e-30, tail ratio 1.5e-20, 364 s, 7.0 GB
+2027-01-01 02:16:16 done s4_D5.75_nstep: 9.1232746421407, minus stored -5.99e-08, last step 1e-15, tail ratio 2.0e-25, 745 s, 8.2 GB
+2027-01-01 02:16:16 start s4_D5.62_mstep 5.62 117:28+28+28+28+28+27+27+27+90:1.2:0.00117:n1:0.7 from s4_D5.62_base_D5.62_M109_N28+28+28+28+28+27+27+27+90_1.2_0.00117_n1.npz: 10.8 GB estimated, 2 threads, 1 running, 10.8 GB
+2027-01-01 02:26:22 done s4_D5.62_mstep: 9.4362866712936, minus stored -2.24e-09, last step 9e-12, tail ratio 3.4e-22, 603 s, 9.9 GB
+2027-01-01 02:26:22 start s4_D5.62_nstep 5.62 109:31+31+31+31+31+30+30+30+90:1.2:0.00117:n1:0.7 from s4_D5.62_base_D5.62_M109_N28+28+28+28+28+27+27+27+90_1.2_0.00117_n1.npz: 9.9 GB estimated, 2 threads, 1 running, 9.9 GB
+2027-01-01 02:34:41 done s4_D5.62_nstep: 9.4362866657175, minus stored -7.82e-09, last step 3e-16, tail ratio 6.2e-26, 496 s, 9.2 GB
+2027-01-01 02:34:41 start s6_D8.8_mstep 8.8 121:28+28+28+28+27+27+110:1.2:0.00994:n1:0.7 from s6_D8.8_base_D8.8_M113_N28+28+28+28+27+27+110_1.2_0.00994_n1.npz: 13.2 GB estimated, 2 threads, 1 running, 13.2 GB
+2027-01-01 02:56:38 done s6_D8.8_mstep: 6.9654645347825, minus stored -1.66e-08, last step 1e-19, tail ratio 4.4e-28, 1314 s, 14.2 GB
+2027-01-01 02:56:38 start s6_D8.8_nstep 8.8 113:31+31+31+31+30+30+110:1.2:0.00994:n1:0.7 from s6_D8.8_base_D8.8_M113_N28+28+28+28+27+27+110_1.2_0.00994_n1.npz: 12.0 GB estimated, 2 threads, 1 running, 12.0 GB
+2027-01-01 03:10:00 done s6_D8.8_nstep: 6.9654645384212, minus stored -1.30e-08, last step 2e-20, tail ratio 6.0e-27, 799 s, 12.1 GB
+2027-01-01 03:10:00 start s6_D9.1_mstep 9.1 113:26+26+25+25+25+25+106:1.2:0.0119:n1:0.7 from s6_D9.1_base_D9.1_M105_N26+26+25+25+25+25+106_1.2_0.0119_n1.npz: 10.8 GB estimated, 2 threads, 1 running, 10.8 GB
+2027-01-01 03:24:44 done s6_D9.1_mstep: 6.6694788603222, minus stored +9.10e-09, last step 6e-20, tail ratio 1.8e-28, 881 s, 12.0 GB
+2027-01-01 03:24:44 start s6_D9.1_nstep 9.1 105:29+29+28+28+28+28+106:1.2:0.0119:n1:0.7 from s6_D9.1_base_D9.1_M105_N26+26+25+25+25+25+106_1.2_0.0119_n1.npz: 9.8 GB estimated, 2 threads, 1 running, 9.8 GB

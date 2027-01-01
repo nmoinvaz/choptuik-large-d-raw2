@@ -1,0 +1,24 @@
+  blocks, 1/condition (bound 1e-12): 0: 3e-09, 1: 9e-08, 2: 4e-12, 3: 2e-16 -> 6e-12 with a shift of 8, 4: 1e-11, 5: 2e-11, 6: 3e-09 with a shift of 112
+  it 1: step 3.28e-07  dw -3.07e-09  damping 1  Delta 7.4810698216493  234.3 s  factors 29.0 s (LU 23.8), 2.81 GB and 0.14 of columns, 5 passes to 2e-29 in 44.3 s, small system 204 with condition 4e+16 (bound 4e+26), 204 weak columns in quad-double 7 passes to 2e-64 in 104 s, smallest singular value about 1e-23, residual of the whole system 2e-54, the last of 1 sweeps changed the step by 2e-42
+  it 2: step 6.91e-13  dw +2.77e-15  damping 1  Delta 7.4810698216493  30.7 s  old factors
+  it 3: step 2.03e-17  dw +8.16e-19  damping 1  Delta 7.4810698216493  30.4 s  old factors
+D 6.6 M 81 N 28+28+28+28+27+27+90 uend 1.2 u0 0.00482 bend n1: Delta 7.4810698216493  start off by -2.7e-08    3 steps (1 LU), last 2e-17, residual 3e-23 (floor 2e-58)  tails N 1e-15 M 1e-07  cone 5.637 to 27.471  313 s, 5.3 GB  factors 29.0 s (LU 23.8), 2.81 GB and 0.14 of columns, 5 passes to 2e-29 in 44.3 s, small system 204 with condition 4e+16 (bound 4e+26), 204 weak columns in quad-double 7 passes to 2e-64 in 104 s, smallest singular value about 1e-23, residual of the whole system 2e-54, the last of 1 sweeps changed the step by 2e-42, at the cone the last coefficients are 6e-62, 4.8e-39 of that value
+      314.87 real       360.60 user        52.25 sys
+          5305188352  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2038686  page reclaims
+                 285  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                4329  voluntary context switches
+             1116901  involuntary context switches
+       4136012358772  instructions retired
+       1178493505314  cycles elapsed
+          5123281384  peak memory footprint
+rc 0
