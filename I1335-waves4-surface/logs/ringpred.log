@@ -1,0 +1,15 @@
+def ring_rate(D, l, T, turns_im, trace):
+    """the rate a closed ray gives a wave with l lobes (RING_MAP.md section 4): (D - 2) / 2 - (L |Im angle| + |Im w| / 2) / T, L = l + (D - 3) / 2, 2 cos w = trace"""
+    w = np.arccos(complex(trace) / 2)
+    return (D - 2) / 2 - ((l + (D - 3) / 2) * 2 * np.pi * abs(turns_im) + abs(w.imag) / 2) / T
+
+16 4.1 re +0.5435 pi/T 0.431919 L*turns_re/T 5.1191 re_w/T 0.2837 T 7.2736
+16 4.2 re +0.3575 pi/T 0.445470 L*turns_re/T 4.9056 re_w/T 0.3115 T 7.0523
+16 4.3 re +0.1315 pi/T 0.459237 L*turns_re/T 4.7194 re_w/T 0.3251 T 6.8409
+16 4.4 re -0.1189 pi/T 0.473234 L*turns_re/T 4.5545 re_w/T 0.3250 T 6.6386
+16 4.5 re -0.3820 pi/T 0.487469 L*turns_re/T 4.4068 re_w/T 0.3152 T 6.4447
+32 4.1 re +0.3301 pi/T 0.431919 L*turns_re/T 10.0682 re_w/T 0.2837 T 7.2736
+32 4.2 re -0.0639 pi/T 0.445470 L*turns_re/T 9.6339 re_w/T 0.3115 T 7.0523
+32 4.3 re -0.5338 pi/T 0.459237 L*turns_re/T 9.2545 re_w/T 0.3251 T 6.8409
+32 4.4 re -1.0505 pi/T 0.473234 L*turns_re/T 8.9180 re_w/T 0.3250 T 6.6386
+32 4.5 re -1.5923 pi/T 0.487469 L*turns_re/T 8.6163 re_w/T 0.3152 T 6.4447

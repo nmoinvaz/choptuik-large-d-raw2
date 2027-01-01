@@ -71,3 +71,17 @@ Score of F7 (2027-01-01 05:44 UTC): right. D 4.22 is +0.236, D 4.34 is +0.033 on
 
 D 4.18 solved at 05:42 UTC, about 1.8 h on 4 threads (solve/newton_s4_D4.18_t4.log). Forecast for D 4.35: SOLVED in 1.5 to 2 h. Then l = 16 there is within 0.03 of zero (F8), and l = 32 at D 4.18 is positive and
 below 0.02 on both grids.
+
+## F11: damping 3000 on the decaying side (written 2027-01-01 06:24 UTC)
+
+Damping 1000 was taken after the runs with damping 100 had been seen. If it only removes the rough modes near the light cone, damping 3000 leaves the leading rate: l = 16 at D 4.4 on the 0.0075 grid stays at
+-0.128 within 0.02, l = 32 at D 4.2 on the 0.0089 grid stays at -0.063 within 0.01. About 50 min a run.
+
+## F12: solution 3, l = 64, damping 100 (written 2027-01-01 07:10 UTC)
+
+The 0.0075 grid gives -0.194 at D 3.95 where 0.0059 gives +0.175 (both damping 1000): the fourth-difference damping, of size (diss/256)(2 sin(kh/2))^8, damps the l = 64 wave itself. Forecast for damping 100 on
+0.0059: D 3.97 is higher than with damping 1000, +0.03 to +0.12, D 4.0 between -0.23 and -0.1, and the end between 3.975 and 3.99. About 1.5 h a run.
+
+Score of F11 (2027-01-01 07:47 UTC): l = 16 right (-0.127 against -0.128 at D 4.4). l = 32 wrong: -0.087 at D 4.2, 0.024 below the value at damping 1000. With 100, 1000 and 3000 that rate is
+-0.034, -0.063 and -0.087, so the l = 32 end carries about 0.008 in D from the damping.
+Score of F10: D 4.35 solved in 40 min, sooner than said. l = 16 there is +0.014 and -0.006 on the two grids (within 0.03), l = 32 at D 4.18 is +0.013 and +0.017: both as forecast.
