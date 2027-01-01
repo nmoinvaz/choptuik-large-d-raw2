@@ -1,0 +1,7 @@
+start_s6_D8.25.txt D 8.25 start period 7.5959792648920041458e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-12 fine 0.45 unknowns [286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 286, 286, 307, 307, 307]
+  it 0 residual 1.50e-1 (points 2.0e-8 series 1.5e-1) -> 2.58e-1 step 0.001 of 2.92e2 dh -7.624e-2 period 7.5958224891071691314e+00 next 2.9e2 dh -7.6e-2  steps 1220 113 s
+  it 1 residual 2.58e-1 (points 2.6e-1 series 1.5e-1) -> 2.58e-1 step 0.000 of 3.08e3 dh -1.124e-1 period 7.5958170164747008515e+00 next 3.1e3 dh -1.1e-1  steps 1365 146 s
+  it 2 residual 2.58e-1 (points 2.6e-1 series 1.5e-1) -> 2.58e-1 step 0.000 of 1.58e4 dh +3.164e-2 period 7.5958170540931476789e+00 next 1.6e4 dh +3.2e-2  steps 1386 178 s
+  it 3 residual 2.58e-1 (points 2.6e-1 series 1.5e-1) -> 2.58e-1 step 0.000 of 4.32e4 dh +3.533e-1 period 7.5958171308582965099e+00 next 4.3e4 dh +3.5e-1  steps 1385 200 s
+  it 4 residual 2.58e-1 (points 2.6e-1 series 1.5e-1) -> 2.58e-1 step 0.000 of 5.87e5 dh +6.778e0 period 7.5958171579227043112e+00 next 5.9e5 dh +6.8e0  steps 1384 149 s
+NOT SOLVED D 8.25 period 7.59581715792270431118616e+00 g1/sol_s6_D8.25_fine.txt 795 s

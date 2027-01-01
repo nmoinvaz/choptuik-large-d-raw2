@@ -1,0 +1,16 @@
+T 2105 residual 3.5e-08
+sv max 7.812e+01 smallest 8: 2.60e-10 6.21e-11 3.04e-11 2.88e-11 1.42e-11 7.69e-12 1.33e-12 2.78e-13
+  vec 1: sigma 2.78e-13  h-component -0.010  largest H component 0.093 at piece 11
+  vec 2: sigma 1.33e-12  h-component 0.001  largest H component 0.082 at piece 12
+  vec 3: sigma 7.69e-12  h-component 0.002  largest H component 0.105 at piece 10
+h amplification kappa_h = |row h of A^-1| = 3.58e+10  (h moves by eps*kappa_h for a residual error eps)
+step bound: noise 1e-16/sigma_min = 3.6e-04
+vec 1 norm by piece 0.02 0.04 0.10 0.23 0.40 0.48 0.30 0.12 0.09 0.19 0.38 0.47 0.20 0.03
+   piece 5 largest entries at X 0:-0.08 0.000544:-0.08 0.00216:-0.08 0.00479:-0.08 0.00834:-0.08 0.0127:-0.08
+   left vec norm by row block 0.01 0.01 0.00 0.01 0.02 0.12 0.30 0.65 0.59 0.30 0.15 0.07 0.03 0.02
+vec 2 norm by piece 0.08 0.21 0.30 0.36 0.35 0.27 0.12 0.04 0.10 0.13 0.27 0.46 0.41 0.19
+   piece 11 largest entries at X 0.0176:-0.07 0.0141:-0.07 0.0212:-0.07 0.0107:-0.07 0.0247:-0.07 0.0077:-0.07
+   left vec norm by row block 0.02 0.01 0.01 0.01 0.01 0.05 0.16 0.32 0.70 0.54 0.27 0.13 0.06 0.03
+vec 3 norm by piece 0.01 0.02 0.05 0.08 0.07 0.12 0.22 0.19 0.58 0.46 0.44 0.20 0.29 0.11
+   piece 8 largest entries at X 0.00131:-0.09 0.00033:-0.09 0:-0.09 0.0029:-0.09 0.00506:-0.09 0.0077:-0.09
+   left vec norm by row block 0.02 0.01 0.01 0.02 0.04 0.08 0.27 0.56 0.52 0.49 0.26 0.13 0.06 0.03

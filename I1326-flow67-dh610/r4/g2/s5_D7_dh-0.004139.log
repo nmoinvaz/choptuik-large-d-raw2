@@ -1,0 +1,5 @@
+../g1/sol_s5_D7_dh-0.004139.txt D 7 start period 8.2789333699525442708e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 247, 230, 247, 247, 247, 247, 247, 247]
+  it 0 residual 7.36e-7 (points 7.4e-7 series 5.6e-7) -> 9.12e-8 step 1.000 of 3.26e-4 dh -3.259e-4 period 8.2782816265517112986e+00 next 2.3e-6 dh +2.3e-6  steps 730 42 s
+  it 1 residual 9.12e-8 (points 9.1e-8 series 2.5e-9) -> 6.40e-13 step 1.000 of 2.28e-6 dh +2.279e-6 period 8.2782861851775969241e+00 next 5.4e-11 dh +5.4e-11  steps 730 39 s frozen
+  it 2 residual 6.40e-13 (points 6.4e-13 series 5.6e-13) -> 1.01e-16 step 1.000 of 5.41e-11 dh +5.414e-11 period 8.2782861852858864888e+00 next 5.1e-15 dh -1.1e-15  steps 730 36 s frozen
+SOLVED D 7 period 8.27828618528588648875847e+00 sol_s5_D7_dh-0.004139.txt 118 s

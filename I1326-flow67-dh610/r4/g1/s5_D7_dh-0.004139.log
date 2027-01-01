@@ -1,0 +1,12 @@
+../start_s5_D7.txt D 7 start period 8.2700081840236705569e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 247, 230, 247, 247, 247, 247, 247, 247]
+  it 0 residual 1.22e-1 (points 4.5e-4 series 1.2e-1) -> 6.11e-2 step 0.500 of 2.66e-1 dh -7.225e-3 period 8.2627833794223432452e+00 next 1.0e-1 dh -3.5e-3  steps 717 46 s
+  it 1 residual 6.11e-2 (points 2.4e-2 series 6.1e-2) -> 3.05e-2 step 0.500 of 9.87e-2 dh -3.658e-3 period 8.2591252980979823359e+00 next 4.8e-2 dh -1.9e-3  steps 738 35 s
+  it 2 residual 3.05e-2 (points 1.2e-2 series 3.1e-2) -> 1.53e-2 step 0.500 of 5.42e-2 dh -2.718e-3 period 8.2564071220636156488e+00 next 3.5e-2 dh -1.4e-3  steps 745 37 s
+  it 3 residual 1.53e-2 (points 6.9e-3 series 1.5e-2) -> 4.25e-3 step 1.000 of 4.51e-2 dh -1.236e-3 period 8.2539345138455676271e+00 next 1.9e-2 dh +5.2e-4  steps 742 27 s
+  it 4 residual 4.25e-3 (points 4.3e-3 series 3.2e-5) -> 3.63e-3 step 0.250 of 8.28e-2 dh +7.588e-3 period 8.2577286521723543583e+00 next 6.2e-2 dh -1.6e-3  steps 749 43 s
+  it 5 residual 3.63e-3 (points 3.6e-3 series 2.4e-5) -> 4.89e-3 step 1.000 of 5.58e-2 dh -1.263e-3 period 8.2552032141859597892e+00 next 1.7e-2 dh -1.3e-2  steps 748 35 s
+  it 6 residual 4.89e-3 (points 4.9e-3 series 5.1e-5) -> 7.37e-4 step 1.000 of 2.69e-2 dh +2.100e-2 period 8.2972017228194163552e+00 next 5.9e-3 dh +3.4e-4  steps 760 40 s
+  it 7 residual 7.37e-4 (points 7.4e-4 series 1.0e-5) -> 3.68e-4 step 0.500 of 8.09e-3 dh -8.088e-3 period 8.2891138652757355885e+00 next 3.6e-3 dh -3.6e-3  steps 761 56 s
+  it 8 residual 3.68e-4 (points 3.7e-4 series 1.3e-5) -> 4.06e-5 step 1.000 of 3.84e-3 dh -3.841e-3 period 8.2814327259453567797e+00 next 1.1e-3 dh +7.1e-4  steps 758 30 s
+  it 9 residual 4.06e-5 (points 4.1e-5 series 1.3e-5) -> 7.36e-7 step 1.000 of 1.25e-3 dh -1.250e-3 period 8.2789333699525442708e+00 next 3.4e-4 dh -3.4e-4  steps 758 27 s
+NOT SOLVED D 7 period 8.27893336995254427076573e+00 sol_s5_D7_dh-0.004139.txt 380 s

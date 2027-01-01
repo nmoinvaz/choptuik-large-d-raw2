@@ -1,0 +1,5 @@
+g2/sol_s6_D8_deg16.txt D 8 start period 7.9279676169797516277e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-12 fine 0.45 unknowns [307, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 265, 286, 307, 307, 307, 307]
+  it 0 residual 8.47e-3 (points 3.2e-9 series 8.5e-3) -> 3.79e-6 step 1.000 of 2.13e-2 dh -5.624e-6 period 7.9279563683781313338e+00 next 5.9e-6 dh -4.8e-7  steps 1264 67 s
+  it 1 residual 3.79e-6 (points 1.3e-10 series 3.8e-6) -> 9.91e-13 step 1.000 of 5.91e-6 dh -5.060e-7 period 7.9279553562821442765e+00 next 6.2e-12 dh +6.2e-12  steps 1264 45 s frozen
+  it 2 residual 9.91e-13 (points 1.3e-13 series 9.9e-13) -> 8.30e-17 step 1.000 of 6.19e-12 dh +6.186e-12 period 7.9279553562945159700e+00 next 4.1e-14 dh +3.8e-14  steps 1264 56 s frozen
+SOLVED D 8 period 7.92795535629451597001997e+00 g3/sol_s6_D8_a.txt 170 s

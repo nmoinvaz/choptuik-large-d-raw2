@@ -1,0 +1,5 @@
+g3/start_s5_D7_p28.txt D 7 start period 8.2782861840236705575e+00 pieces 28 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 247, 247, 230, 230, 247, 247, 247, 247, 247, 247, 247, 247]
+  it 0 residual 2.10e-1 (points 2.1e-8 series 2.1e-1) -> 2.09e-1 step 0.004 of 2.34e0 dh -4.087e-2 period 8.2779587831052042991e+00 next 2.3e0 dh -4.1e-2  steps 730 44 s
+  it 1 residual 2.09e-1 (points 5.8e-5 series 2.1e-1) -> 2.09e-1 step 0.002 of 4.76e0 dh -7.377e-2 period 8.2776684476669770223e+00 next 4.8e0 dh -7.4e-2  steps 729 59 s
+  it 2 residual 2.09e-1 (points 1.1e-4 series 2.1e-1) -> 2.09e-1 step 0.000 of 5.32e4 dh +7.181e2 period 8.2777000994575776074e+00 next 5.3e4 dh +7.2e2  steps 729 40 s
+NOT SOLVED D 7 period 8.27770009945757760739041e+00 g3/sol_s5_D7_p28.txt 144 s

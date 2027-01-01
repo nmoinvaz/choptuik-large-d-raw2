@@ -1,0 +1,26 @@
+solution 6 = s5 + 2(s5-s4) - (s4-s3), splines in ln(D-2); bias = forecast - CSV at the stored D 7.4-8.5
+s6 D 8.50 forecast 7.2933 known 7.2938
+s6 D 8.25 forecast 7.5958 known 7.5960
+s6 D 8.00 forecast 7.9282 known 7.9280
+s6 D 7.80 forecast 8.2185 known 8.2179
+s6 D 7.60 forecast 8.5333 known 8.5323
+s6 D 7.40 forecast 8.8756 known 8.8740
+forecast below the stored range (bias +0.0016 at 7.4 and growing toward lower D):
+s6 D 7.20 forecast 9.2488  steps s4-s3 1.2852 s5-s4 1.2919
+s6 D 7.00 forecast 9.6567  steps s4-s3 1.3616 s5-s4 1.3700
+s6 D 6.80 forecast 10.1039  steps s4-s3 1.4455 s5-s4 1.4560
+s6 D 6.60 forecast 10.5951  steps s4-s3 1.5380 s5-s4 1.5507
+s6 D 6.40 forecast 11.1351  steps s4-s3 1.6402 s5-s4 1.6550
+s6 D 6.20 forecast 11.7298  steps s4-s3 1.7524 s5-s4 1.7700
+s6 D 6.00 forecast 12.3824  steps s4-s3 1.8753 s5-s4 1.8959
+solution 7 = s6 + 2(s6-s5) - (s5-s4)
+s7 D 9.30 forecast 7.2601 known 7.2609
+s7 D 9.00 forecast 7.5887 known -
+s7 D 8.80 forecast 7.8270 known -
+s7 D 8.60 forecast 8.0825 known -
+s7 D 8.40 forecast 8.3572 known -
+s7 D 8.20 forecast 8.6531 known -
+s7 D 8.00 forecast 8.9726 known -
+s7 D 7.80 forecast 9.3184 known -
+s7 D 7.60 forecast 9.6937 known -
+s7 D 7.40 forecast 10.1020 known -

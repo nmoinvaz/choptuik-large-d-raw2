@@ -1,0 +1,4 @@
+g4/sol_s4_D5_fineB.txt D 5 start period 1.1169551460686502151e+01 pieces 24 Spec { n0: 28, nn: 36, nf: 26, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 64 } rtol 1e-14 fine 0.45 unknowns [382, 357, 357, 357, 357, 357, 382, 382, 407, 407, 432, 407, 432, 432, 432, 432, 432, 407, 407, 407, 382, 382, 382, 382]
+  it 0 residual 3.26e-16 (points 3.3e-16 series 1.4e-16) -> 2.56e-16 step 0.500 of 1.31e-15 dh -3.597e-16 period 1.1169551460686501791e+01 next 7.7e-16 dh -7.2e-16  steps 2906 273 s
+  it 1 residual 2.56e-16 (points 2.6e-16 series 1.2e-16) -> 2.55e-16 step 0.002 of 7.66e-16 dh -7.231e-16 period 1.1169551460686501786e+01 next 8.0e-16 dh -6.4e-16  steps 2906 234 s frozen
+NOT SOLVED D 5 period 1.11695514606865017855583e+01 g5/sol_s4_D5_fineB_rtol14.txt 515 s
