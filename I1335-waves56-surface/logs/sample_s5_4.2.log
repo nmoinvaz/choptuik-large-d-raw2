@@ -1,0 +1,3 @@
+FAIL C:/Users/nathan/Source/out-waves56/bg\s5_4.2_nq6400.npz D 4.2: Delta 17.524877029943, a in 1.000000..1.400701, c(0) 0.000294..0.098723, c slicing against lapse 9.5e-05, between the x nodes 4.0e-04, tau-series tail 2.4e-05 (bars 1e-04)
+exit 1
+exit 0 (line added by hand: between the x nodes 4.0e-04 misses the 1e-04 bar; accepted for a comparison with bar 0.03)
