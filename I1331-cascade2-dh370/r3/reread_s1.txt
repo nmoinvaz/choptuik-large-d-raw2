@@ -1,0 +1,13 @@
+border_s1_b0:lo              horizon   s_end 11.88 tau_end 0.383744  extrema +1.55 -1.55 +1.55 -1.55 +1.55 -1.55  half periods (extrema) 1.723 1.723 1.723 1.723
+                             solution-1 template: rms ratio 0.011  T* 0.383750 (tau_end + 6.65e-06)  phi 0.000  on 520 records, 5.5 half periods long
+border_s1_b0:hi              dispersal s_end 11.54 tau_end 0.383752  extrema +1.55 -1.55 +1.55 -1.55 +1.55 -1.54 +1.35  half periods (extrema) 1.723 1.723 1.723 1.723 1.710
+                             solution-1 template: rms ratio 0.176  T* 0.383752 (tau_end + 5.77e-08)  phi 3.411  on 503 records, 8.2 half periods long
+border_s1_b1e-2:lo           horizon   s_end 9.52 tau_end 0.382650  extrema +1.55 -1.55 +1.55 -1.55 +1.55 -1.55 +1.61  half periods (extrema) 1.723 1.723 1.723 1.723 1.726
+                             solution-1 template: rms ratio 0.009  T* 0.382654 (tau_end + 3.45e-06)  phi 0.000  on 402 records, 5.9 half periods long
+border_s1_b1e-2:hi           dispersal s_end 9.56 tau_end 0.382678  extrema +1.55 -1.55 +1.55 -1.55 +1.55 -1.54 +1.34 -0.07  half periods (extrema) 1.723 1.723 1.723 1.723 1.712 0.939
+                             solution-1 template: rms ratio 0.475  T* 0.382679 (tau_end + 2.94e-07)  phi 3.374  on 404 records, 7.3 half periods long
+border_s1_b3e-2:lo           horizon   s_end 7.56 tau_end 0.380242  extrema +1.55 -1.55 +1.55 -1.55 +1.55 -1.54 +1.41  half periods (extrema) 1.723 1.723 1.723 1.724 1.746
+                             solution-1 template: rms ratio 0.003  T* 0.380244 (tau_end + 2.49e-06)  phi 0.000  on 302 records, 6.0 half periods long
+border_s1_b3e-2:hi           dispersal s_end 7.78 tau_end 0.380392  extrema +1.55 -1.55 +1.55 -1.55 +1.55 -1.54 +0.71 +0.00 +0.01 -0.00 +0.00 -0.00  half periods (extrema) 1.723 1.723 1.723 1.723 1.690 0.930 0.150
+                             solution-1 template: rms ratio 0.582  T* 0.380393 (tau_end + 3.16e-07)  phi 3.365  on 315 records, 7.2 half periods long
+a run fits the solution-1 template within 0.25 of its rms over at least 2 half periods: yes

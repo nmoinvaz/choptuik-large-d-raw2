@@ -1,0 +1,19 @@
+track_s3:d=0.1               horizon   s_end 3.14 tau_end 0.138692  extrema -4.17  half periods (extrema) -
+                             solution-1 template: rms ratio 0.607  T* 0.627505 (tau_end + 4.89e-01)  phi 0.270  on 83 records, 0.0 half periods long
+track_s3:d=0.03              horizon   s_end 3.44 tau_end 0.139698  extrema -4.17  half periods (extrema) -
+                             solution-1 template: rms ratio 0.589  T* 0.632601 (tau_end + 4.93e-01)  phi 0.261  on 98 records, 0.0 half periods long
+track_s3:d=0.01              horizon   s_end 3.98 tau_end 0.148527  extrema -4.16  half periods (extrema) -
+                             solution-1 template: rms ratio 0.580  T* 0.172050 (tau_end + 2.35e-02)  phi 2.940  on 125 records, 0.3 half periods long
+track_s3:d=0.001             horizon   s_end 6.86 tau_end 0.170311  extrema -4.16  half periods (extrema) -
+                             solution-1 template: rms ratio 0.556  T* 0.177943 (tau_end + 7.63e-03)  phi 2.771  on 269 records, 1.0 half periods long
+track_s3:d=0.0001            horizon   s_end 10.26 tau_end 0.172177  extrema -4.16  half periods (extrema) -
+                             solution-1 template: rms ratio 0.487  T* 0.179528 (tau_end + 7.35e-03)  phi 2.728  on 439 records, 1.1 half periods long
+track_s3:d=1e-06             open      s_end 12.00 tau_end 0.172310  extrema -4.16  half periods (extrema) -
+                             solution-1 template: rms ratio 0.503  T* 0.179815 (tau_end + 7.51e-03)  phi 2.719  on 526 records, 1.0 half periods long
+track_s3:d=1e-09             open      s_end 12.00 tau_end 0.172311  extrema -4.16  half periods (extrema) -
+                             solution-1 template: rms ratio 0.503  T* 0.179816 (tau_end + 7.51e-03)  phi 2.719  on 526 records, 1.0 half periods long
+border_s3:lo                 dispersal s_end 22.54 tau_end 0.172317  extrema -4.16  half periods (extrema) -
+                             solution-1 template: rms ratio 0.716  T* 0.179822 (tau_end + 7.51e-03)  phi 2.725  on 1053 records, 1.0 half periods long
+border_s3:hi                 horizon   s_end 21.46 tau_end 0.172316  extrema -4.16  half periods (extrema) -
+                             solution-1 template: rms ratio 0.703  T* 0.179822 (tau_end + 7.51e-03)  phi 2.725  on 999 records, 1.0 half periods long
+a run fits the solution-1 template within 0.25 of its rms over at least 2 half periods: no

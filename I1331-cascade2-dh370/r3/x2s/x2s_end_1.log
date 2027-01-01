@@ -1,0 +1,56 @@
+ends horizon dispersal
+it 0 0 horizon s_lo 6.48 s_hi 2.40
+it 1 0.0015 dispersal s_lo 6.48 s_hi 2.54
+it 2 0.00075000000000000002 dispersal s_lo 6.48 s_hi 2.74
+it 3 0.00037500000000000001 dispersal s_lo 6.48 s_hi 3.02
+it 4 0.0001875 dispersal s_lo 6.48 s_hi 3.28
+it 5 9.3750000000000002e-05 dispersal s_lo 6.48 s_hi 3.54
+it 6 4.6875000000000001e-05 dispersal s_lo 6.48 s_hi 3.98
+it 7 2.34375e-05 dispersal s_lo 6.48 s_hi 4.50
+it 8 1.171875e-05 dispersal s_lo 6.48 s_hi 4.80
+it 9 5.8593750000000001e-06 dispersal s_lo 6.48 s_hi 5.02
+it 10 2.9296875000000001e-06 dispersal s_lo 6.48 s_hi 5.18
+it 11 1.46484375e-06 dispersal s_lo 6.48 s_hi 5.32
+it 12 7.3242187500000002e-07 dispersal s_lo 6.48 s_hi 5.42
+it 13 3.6621093750000001e-07 dispersal s_lo 6.48 s_hi 5.50
+it 14 1.8310546875e-07 dispersal s_lo 6.48 s_hi 5.56
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: overflow encountered in exp
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in matmul
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in multiply
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in subtract
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: invalid value encountered in subtract
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+it 15 9.1552734375000002e-08 dispersal s_lo 6.48 s_hi 5.70
+it 16 4.5776367187500001e-08 horizon s_lo 5.98 s_hi 5.70
+it 17 6.8664550781250008e-08 dispersal s_lo 5.98 s_hi 5.82
+it 18 5.7220458984375004e-08 dispersal s_lo 5.98 s_hi 5.96
+it 19 5.1498413085937506e-08 horizon s_lo 5.90 s_hi 5.96
+it 20 5.4359436035156259e-08 horizon s_lo 5.80 s_hi 5.96
+it 21 5.5789947509765635e-08 dispersal s_lo 5.80 s_hi 6.00
+it 22 5.5074691772460947e-08 dispersal s_lo 5.80 s_hi 6.06
+it 23 5.4717063903808603e-08 horizon s_lo 5.80 s_hi 6.06
+it 24 5.4895877838134775e-08 horizon s_lo 5.82 s_hi 6.06
+it 25 5.4985284805297857e-08 horizon s_lo 5.80 s_hi 6.06
+it 26 5.5029988288879402e-08 dispersal s_lo 5.80 s_hi 6.06
+it 27 5.500763654708863e-08 horizon s_lo 5.80 s_hi 6.06
+it 28 5.5018812417984016e-08 horizon s_lo 5.78 s_hi 6.06
+it 29 5.5024400353431709e-08 dispersal s_lo 5.78 s_hi 6.06
+it 30 5.5021606385707862e-08 dispersal s_lo 5.78 s_hi 6.08
+it 31 5.5020209401845939e-08 dispersal s_lo 5.78 s_hi 6.08
+it 32 5.5019510909914974e-08 horizon s_lo 5.78 s_hi 6.08
+it 33 5.501986015588046e-08 dispersal s_lo 5.78 s_hi 6.08
+it 34 5.5019685532897717e-08 dispersal s_lo 5.78 s_hi 6.08
+it 35 5.5019598221406349e-08 dispersal s_lo 5.78 s_hi 6.08
+it 36 5.5019554565660662e-08 dispersal s_lo 5.78 s_hi 6.08
+it 37 5.5019532737787821e-08 horizon s_lo 5.78 s_hi 6.08
+it 38 5.5019543651724245e-08 dispersal s_lo 5.78 s_hi 6.08
+it 39 5.5019538194756033e-08 dispersal s_lo 5.78 s_hi 6.08
+it 40 5.5019535466271924e-08 dispersal s_lo 5.78 s_hi 6.08
+it 41 5.5019534102029872e-08 dispersal s_lo 5.78 s_hi 6.08
+it 42 5.5019533419908847e-08 dispersal s_lo 5.78 s_hi 6.08
+it 43 5.5019533078848337e-08 dispersal s_lo 5.78 s_hi 6.08
+it 44 5.5019532908318079e-08 dispersal s_lo 5.78 s_hi 6.08

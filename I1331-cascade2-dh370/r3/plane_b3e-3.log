@@ -1,0 +1,56 @@
+ends horizon dispersal
+it 0 0 horizon s_lo 4.86 s_hi 2.40
+it 1 0.0015 dispersal s_lo 4.86 s_hi 2.54
+it 2 0.00075000000000000002 dispersal s_lo 4.86 s_hi 2.76
+it 3 0.00037500000000000001 dispersal s_lo 4.86 s_hi 3.02
+it 4 0.0001875 dispersal s_lo 4.86 s_hi 3.32
+it 5 9.3750000000000002e-05 dispersal s_lo 4.86 s_hi 3.62
+it 6 4.6875000000000001e-05 dispersal s_lo 4.86 s_hi 4.38
+it 7 2.34375e-05 dispersal s_lo 4.86 s_hi 5.00
+it 8 1.171875e-05 horizon s_lo 5.24 s_hi 5.00
+it 9 1.7578125000000002e-05 dispersal s_lo 5.24 s_hi 5.38
+it 10 1.4648437500000001e-05 horizon s_lo 5.54 s_hi 5.38
+it 11 1.6113281250000001e-05 dispersal s_lo 5.54 s_hi 5.70
+it 12 1.5380859375e-05 horizon s_lo 5.84 s_hi 5.70
+it 13 1.57470703125e-05 horizon s_lo 7.28 s_hi 5.70
+it 14 1.5930175781250001e-05 dispersal s_lo 7.28 s_hi 5.84
+it 15 1.5838623046875001e-05 dispersal s_lo 7.28 s_hi 5.96
+it 16 1.5792846679687502e-05 dispersal s_lo 7.28 s_hi 6.10
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: overflow encountered in exp
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in matmul
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in multiply
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in subtract
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: invalid value encountered in subtract
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+it 17 1.5769958496093751e-05 dispersal s_lo 7.28 s_hi 6.48
+it 18 1.5758514404296876e-05 horizon s_lo 7.22 s_hi 6.48
+it 19 1.5764236450195314e-05 horizon s_lo 6.78 s_hi 6.48
+it 20 1.5767097473144532e-05 dispersal s_lo 6.78 s_hi 6.62
+it 21 1.5765666961669923e-05 dispersal s_lo 6.78 s_hi 6.74
+it 22 1.5764951705932618e-05 dispersal s_lo 6.78 s_hi 6.82
+it 23 1.5764594078063964e-05 horizon s_lo 6.70 s_hi 6.82
+it 24 1.5764772891998293e-05 dispersal s_lo 6.70 s_hi 6.86
+it 25 1.5764683485031129e-05 dispersal s_lo 6.70 s_hi 6.90
+it 26 1.5764638781547548e-05 horizon s_lo 6.70 s_hi 6.90
+it 27 1.5764661133289337e-05 dispersal s_lo 6.70 s_hi 6.92
+it 28 1.5764649957418442e-05 dispersal s_lo 6.70 s_hi 6.96
+it 29 1.5764644369482997e-05 horizon s_lo 6.68 s_hi 6.96
+it 30 1.5764647163450718e-05 dispersal s_lo 6.68 s_hi 6.96
+it 31 1.5764645766466857e-05 horizon s_lo 6.68 s_hi 6.96
+it 32 1.5764646464958788e-05 dispersal s_lo 6.68 s_hi 6.96
+it 33 1.5764646115712823e-05 horizon s_lo 6.68 s_hi 6.96
+it 34 1.5764646290335803e-05 horizon s_lo 6.68 s_hi 6.96
+it 35 1.5764646377647296e-05 horizon s_lo 6.68 s_hi 6.96
+it 36 1.5764646421303042e-05 dispersal s_lo 6.68 s_hi 6.96
+it 37 1.5764646399475169e-05 horizon s_lo 6.68 s_hi 6.96
+it 38 1.5764646410389103e-05 dispersal s_lo 6.68 s_hi 6.94
+it 39 1.5764646404932138e-05 dispersal s_lo 6.68 s_hi 6.96
+it 40 1.5764646402203655e-05 dispersal s_lo 6.68 s_hi 6.96
+it 41 1.576464640083941e-05 dispersal s_lo 6.68 s_hi 6.94
+it 42 1.5764646400157291e-05 horizon s_lo 6.68 s_hi 6.94
+it 43 1.5764646400498351e-05 dispersal s_lo 6.68 s_hi 6.96
+it 44 1.5764646400327822e-05 dispersal s_lo 6.68 s_hi 6.96
