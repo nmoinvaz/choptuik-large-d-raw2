@@ -1,0 +1,9 @@
+A1 4 (abs:"critical collapse" OR abs:"discretely self-similar" OR abs:"discrete self-similarity" OR abs:Choptuik) AND (abs:static OR abs:plateau OR abs:quasistatic OR abs:"quasi-static")
+A2 1 (abs:"critical collapse" OR abs:"discretely self-similar" OR abs:"discrete self-similarity" OR abs:Choptuik) AND (abs:heteroclinic OR abs:homoclinic OR abs:"limit cycle" OR abs:intermittent OR abs:intermittency)
+A3 20 (abs:"critical collapse" OR abs:"discretely self-similar" OR abs:"discrete self-similarity" OR abs:Choptuik) AND (abs:"self-similar solutions" OR abs:transition OR abs:transitions OR abs:bounce OR abs:Kasner)
+A4 94 (abs:"critical collapse" OR abs:"discretely self-similar" OR abs:"discrete self-similarity" OR abs:Choptuik)
+I1 9 date>=2024 and "critical collapse" and (static or plateau or "quasi-static")
+I2 12 date>=2024 and "discretely self-similar"
+I3 43 date>=2024 and (refersto:recid:397709 or refersto:recid:417456)
+I5 294 date>=2024 and refersto:recid:33714
+I4 2 date>=2024 and "critical collapse" and (heteroclinic or "limit cycle" or Kasner or intermittent)
