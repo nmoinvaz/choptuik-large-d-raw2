@@ -1,0 +1,6 @@
+$ family_referee.py solve I1326-flow6-mm5/sol/s6_4_G2.txt --N=32 --Nc=32 --move=0.001 --procs=3 --resume --cap=4e-3
+s6_4_G2 N 32: S 20 h 11.1958627415027 unknowns 6686 points 256..448 steps 699..17202, rays outward at 40 interfaces (7 s to set up)
+s6_4_G2_N32c32_m0.001_b0: resumed after 4 steps
+  it 4 residual 5.95e-14 -> 1.62e-14 step 1.1e-04 held corrected 3x next/this 5.5e-01 dh +1.13e-06 period 22.3917703329241 drift 3.6e+17 weak 39 smallest 3.8e-15 J 1050 s
+  it 5 residual 1.62e-14 -> 4.10e-15 step 1.5e-04 held corrected 4x next/this 4.8e-01 dh +1.45e-06 period 22.3917732358249 drift 7.4e+17 weak 30 smallest 8.8e-15 J 1096 s
+  it 6 residual 4.10e-15 -> 8.23e-15 step 3.0e-04 held corrected 5x next/this 8.8e-01 dh -1.96e-06 period 22.3917693182055 drift 3.4e+18 weak 39 smallest 3.0e-15 J 1087 s

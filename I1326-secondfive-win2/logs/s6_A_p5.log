@@ -1,0 +1,8 @@
+$ family_referee.py solve I1326-flow6-mm5/sol/s6_4_G2.txt --N=32 --Nc=32 --move=0.001 --procs=4 --resume --cap=1.2e-3 --block=64
+s6_4_G2 N 32: S 20 h 11.1958627415027 unknowns 6686 points 256..448 steps 699..17202, rays outward at 40 interfaces (7 s to set up)
+s6_4_G2_N32c32_m0.001_b0: resumed after 7 steps
+  it 7 residual 8.23e-15 -> 4.44e-14 step 7.1e-08 held corrected 2x next/this 1.0e+00 dh -2.52e-09 period 22.3917693131735 drift 1.0e+19 weak 39 smallest 4.3e-15 J 1842 s
+  drift 1.0e+19 in h per unit of residual; times the last residual 4.4e-14: 4.6e+05; the next step would move h by -1.9e-04; 0.88 GB at most
+failed: period 22.3917693131735; nearest stored solution 6 (22.3917254830072), +4.38e-05  (7708 s)
+FAIL
+exit 1 22:33

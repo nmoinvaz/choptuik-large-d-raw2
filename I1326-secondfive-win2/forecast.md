@@ -13,3 +13,13 @@
 ## 19:31 UTC
 - scored: solution 4 by grid A's ends: 15.0115190519001 from the upper end, the direct value: met. Source turned: -2.1e-3: fails as it should.
 - solution 6, grid A, moved starts, beside other jobs (about 5 cores free for three runs): 1 to 3 h each, drift 1e23 to 1e24; I give even odds that both reach the floor or settle in the cap.
+
+## 21:02 UTC
+- solution 6, grid A: about 1000 s a step beside other jobs. s4 and s5 took 11 to 21 steps, so I expect both lanes by about 00:30 UTC and grid B from their ends (7 steps of 1500 s) by about 03:30, inside the cap (04:11) with little spare.
+
+## 21:35 UTC
+- both solution 6 lanes lost about 40 minutes: a resume bug (fixed) and a stop for low memory on the machine. Grid A now by about 01:30; grid B from its ends may not finish inside the cap (04:11). I give it one chance in three.
+
+## 22:31 UTC
+- scored: solution 6 from moved starts on grid A: not met. The lower lane crawls (trust radius 1e-5, ratio 0.999); stopped.
+- added, not in the rule: solution 6 grid A from the stored start. I expect a floor or a settled state in 5 to 10 steps, within 1e-7 of 22.3917254830072.
