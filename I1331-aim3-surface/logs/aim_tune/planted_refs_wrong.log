@@ -1,0 +1,14 @@
+FAIL  solution 2, J 80: C 0.265912, light cone at x 1.0000000 (bar 1 +- 1e-6), max |M(S) - S| 3.1e-09 (bar 1e-6), Delta 2.389188555 against 2.902559228 stored (-5.1e-01, bar 1e-6), largest phi 0.46723, largest (T - u) |d phi/du| at the center 0.81224
+FAIL  differs from the stored state of solution 2 by 4.7e+01 of the largest phi (bar 1e-4)
+  map on 20 smooth functions: largest factors 13.27 -3.27 0.01856+2.941i 0.01856-2.941i 1.916 0.8692 0.5742 -0.07813+0.2396i | rates 1.7817 0.8164 0.7433 0.7433 0.4480 -0.0966
+Traceback (most recent call last):
+  File "C:\Users\nathan\Worktrees\choptuik-large-d\aim3\solver\matter\aim_three.py", line 308, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "C:\Users\nathan\Worktrees\choptuik-large-d\aim3\solver\matter\aim_three.py", line 304, in main
+    return commands[A[0]](kw)
+           ~~~~~~~~~~~~~~^^^^
+  File "C:\Users\nathan\Worktrees\choptuik-large-d\aim3\solver\matter\aim_three.py", line 275, in refs
+    V = AT.basis(f, modes)[0] @ v[:, :GROWING]
+                                      ^^^^^^^
+NameError: name 'GROWING' is not defined

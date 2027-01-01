@@ -1,0 +1,10 @@
+      solution 1: gap ratio 0.3028, (T - u) |d phi/du| 0.81224 (homogeneous collapse 0.2132), Delta 2.389186416 on the grid against 2.389188554 stored
+      solution 2: gap ratio 0.2343, (T - u) |d phi/du| 0.90593 (homogeneous collapse 0.2132), Delta 2.902560456 on the grid against 2.902559228 stored
+pass  3 runs of kind turned
+FAIL  s2_m1_e1e-3_turned: no border (a run ended in nan)
+FAIL  s2_m2_e1e-2_turned: no border (a run ended in nan)
+FAIL  s2_m2_e1e-3_turned: no border (a run ended in nan)
+      solution 1: the reference of J = 60 differs from the first by 3.56e-07 inside the cone
+      solution 2: the reference of J = 60 differs from the first by 5.00e-08 inside the cone
+FAIL  solution 1 held for 3 half echoes by both ends in 0 runs (bar: 2)
+4 missed
