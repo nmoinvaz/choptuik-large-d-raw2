@@ -64,3 +64,19 @@ The inner pair at X 0.005 (turns 3.64 to 3.72 at D 3.72 to 3.70, G1 and G2 agree
 ## Forecast 2027-01-01 10:50 UTC: acceptance of solution 5 at D 3.5
 G1 walk gave period 22.33467620 at D 3.5 (1343 s, 3 threads); forecast before the walk was 22.1 +- 0.3 (met, 0.23 above the center).
 accept.sh 5 3.5 (hup, hdn, G2, G2 cfl25) at 4 threads: about 50 min in all; G2 agrees with G1 to 1e-9 (as at D 3.7, 4.1e-11), hup and hdn return the G1 period to 1e-10.
+
+## Scoring 2027-01-01 11:18 UTC: D 3.5
+G2 at D 3.5: 22.3346771019 against G1 22.3346762036, difference 9.0e-7 (forecast 1e-9; missed by three orders, and at D 3.7 it was 4.1e-11). The G1 grid resolves the solution to about 1e-6 here, so the quoted error at D 3.5 is that difference, not 1e-9.
+
+## Scoring 2027-01-01 11:42 UTC: D 3.5 moved starts
+hup 22.33468353174651, hdn 22.33468353174651 (agree to 1e-15), G1 walk 22.33467620358908, G2 22.33467710190996.
+Forecast (G1 period returned by hup and hdn to 1e-10) missed: both return 22.3346835317, 7.3e-6 above the walk's own G1 solution, which also has
+residual 3e-20. Two discrete solutions of one grid 7e-6 apart: the period is flat to that level at D 3.5 (notes/CENTER_FLIP.md 5). Quote
+22.33468 with the spread over solves.
+
+## Scoring 2027-01-01 11:53 UTC: rings below D 3.9 and the second pair
+- Forecast turns of the last pair 3.75 +- 0.15 at D 3.8 and 4.1 +- 0.4 at D 3.7: observed 3.796 and 3.825 at D 3.78, 3.681 at D 3.81 (one ray), and 4.141 and 4.197 at D 3.7. Met.
+  The pair "exists at every D below its end" was not seen whole: the net found only one ray at D 3.84, 3.81, 3.69, 3.66, 3.63, 3.6 (trace above ~300; a guess from the neighbor D did not find the other).
+- Forecast (09:22 UTC) second pair ends at 3.74 +- 0.02 and a pair at 3.74 and none at 3.75: pair at 3.74, no closed ray of that kind at 3.745 or 3.75; fit of the end 3.7451 +- 0.0015 (flow_ends.csv). Met.
+- Period of solution 5 at D 3.5 22.1 +- 0.3 (coordinator): 22.3347. Met.
+- Forecast "no second pair" (made earlier, before the search went below X 0.01): missed.
