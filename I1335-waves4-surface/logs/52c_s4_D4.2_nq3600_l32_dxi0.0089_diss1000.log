@@ -1,2 +1,5 @@
 start 2027-01-01 01:18:17 ring_waves.py rates C:/Users/nathan/Source/out-waves4/bg/s4_D4.2_nq3600.npz 32 --cfl=0.2 --dxi=0.0089 --nochecks --diss=1000 --xmin=0.0002 --iters=12 --csv=C:/Users/nathan/Source/out-waves4/rw/s4_D4.2_nq3600_l32_dxi0.0089_diss1000.csv
 [    22 s] D 4.200 l 32: N 958 h 0.0089 x_min 0.0002 steps/half echo 6400 (implicit) T 7.0523 nk 769
+[   361 s]   iter 1: +1.42913+0.000i  +1.39055+0.445i  +1.37700+0.112i  +1.37700-0.112i
+[   700 s]   iter 2: +0.32632+0.000i  +0.24430+0.437i  +0.24430-0.437i  -0.01029+0.384i
+[  1035 s]   iter 3: -0.06569+0.078i  -0.06569-0.078i  -0.24702+0.277i  -0.24702-0.277i
