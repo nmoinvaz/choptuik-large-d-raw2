@@ -1,0 +1,14 @@
+[package]
+name = "optest"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+md820 = { package = "multidouble", version = "=8.2.0" }
+md900 = { package = "multidouble", version = "=9.0.0" }
+md1011 = { package = "multidouble", version = "=10.11.0" }
+
+[profile.release]
+codegen-units = 4
+
+[workspace]

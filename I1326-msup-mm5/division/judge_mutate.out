@@ -1,0 +1,6 @@
+qd 1/c0, 128 values, 8.2.0: largest relative error 9.786e-01 u^4
+qd 1/c0, 128 values, 9.0.0: largest relative error 6.582e+18 u^4
+dd 1/det, 79 orders, 8.2.0: largest relative error 1.055 u^2 (order 58)
+dd 1/det, 79 orders, 9.0.0: largest relative error 8112964.324 u^2 (order 32)
+of the 33 orders whose bits differ, 9.0.0 is closer to the exact quotient at 0
+FAIL: qd 1/c0 of 9.0.0 exceeds 2 u^4; dd 1/det of 9.0.0 exceeds u^2

@@ -1,0 +1,8 @@
+emulation of each build's constants against that build's own residual, centre block (160 components)
+| state | constants of | build max abs F | mpmath max abs F | max abs difference |
+|---|---|---|---|---|
+| old | 8.2.0 | 5.53e-62 | 2.31e-41 | 2.31e-41 |
+| old | 9.0.0 | 2.31e-41 | 5.53e-62 | 2.31e-41 |
+| new | 8.2.0 | 2.31e-41 | 8.91e-62 | 2.31e-41 |
+| new | 9.0.0 | 8.91e-62 | 2.31e-41 | 2.31e-41 |
+FAIL: old 8.2.0: differs by 2.31e-41; old 9.0.0: differs by 2.31e-41; new 8.2.0: differs by 2.31e-41; new 9.0.0: differs by 2.31e-41

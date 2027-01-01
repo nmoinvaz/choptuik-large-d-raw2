@@ -19,3 +19,17 @@ sm_old/ stops in mode_rate_centre; sm_old_eta/ holds the old pin's eta 7 and eta
 
 bisect/ holds the quad-double residual of sigma_ms at the old and new eta 7 states, built on several multishoot releases
 (scripts/bis.sh, scripts/bis2.sh, scripts/qd_cross.py).
+
+## division/
+
+Which quad-double division is right: sigma_ms's residual at the two eta 7 states on multidouble 8.2.0 and 9.0.0.
+The answer is in [division/REPORT_division.md](division/REPORT_division.md). The scripts name their paths under
+`/Users/nathan/Source/out-msup`.
+
+| files | what |
+|---|---|
+| `patch_trace.py`, `build_trace.sh`, `trace_*.txt`, `cmp_trace.py`, `chain.py`, `cmp_F.py`, `dump_F.py`, `step1.out` | first values that differ |
+| `judge.py`, `operands.json` | exact relative errors on those operands |
+| `optest/`, `check_ops.py` | the operators alone, three versions |
+| `centre_mp.py` | the centre series in mpmath |
+| `make_var.sh`, `build_var.sh`, `run_step5.sh`, `step5/`, `step5_table.py`, `cross.out` | one division put back at a time |

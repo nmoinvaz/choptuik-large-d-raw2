@@ -1,0 +1,18 @@
+emulation of each build's constants against that build's own residual, centre block (160 components)
+| state | constants of | build max abs F | mpmath max abs F | max abs difference |
+|---|---|---|---|---|
+| old | 8.2.0 | 5.53e-62 | 5.53e-62 | 1.84e-65 |
+| old | 9.0.0 | 2.31e-41 | 2.31e-41 | 1.88e-65 |
+| new | 8.2.0 | 2.31e-41 | 2.31e-41 | 1.81e-65 |
+| new | 9.0.0 | 8.91e-62 | 8.91e-62 | 1.65e-65 |
+
+the equations, constants exact except the one named; max abs F of the centre block
+| constants | old state (8.2.0 solve) | new state (9.0.0 solve) |
+|---|---|---|
+| all exact | 6.07e-35 | 6.07e-35 |
+| D matrix in dd | 1.82e-36 | 1.82e-36 |
+| 2 pi in dd | 6.25e-35 | 6.25e-35 |
+| k2 in dd | 6.07e-35 | 6.07e-35 |
+| 1/det of 8.2.0 | 6.07e-35 | 6.07e-35 |
+| 1/det of 9.0.0 | 6.07e-35 | 6.07e-35 |
+PASS: the transcription matches both builds 
