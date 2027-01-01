@@ -1,0 +1,14 @@
+== echo --mutate=delta
+none solution 4 D 4.18 s4_D4.18.rts: Delta 14.192895412271, stored no row, relative nan
+FAIL solution 4 D 4.2 s4_D4.2.rts: Delta 14.106017027603, stored 14.104606566946, relative 1.0e-04
+exit 1
+== known, angular term dropped
+FAIL noang s3_D4.1_nq2400_l16_noang.csv: l 16 +0.513082 0.496397i against +0.1816 0.0501i, difference 5.6e-01 (bar 1e-03)
+exit 1
+== known, sample of the wrong D
+FAIL wrongD s3_D4.22_nq2400_l16_wrongD.csv: l 16 -0.212017 0.333028i against +0.1816 0.0501i, difference 4.8e-01 (bar 1e-03)
+exit 1
+== rings4 --mutate=state
+FAIL D 3.9 lower terms 45: no ring
+FAIL D 3.9 outer terms 45: no ring
+exit 1

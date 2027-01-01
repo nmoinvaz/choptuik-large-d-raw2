@@ -13,6 +13,7 @@ agree() { C:/Users/nathan/Source/venv-i1326u/Scripts/python.exe waves_higher.py 
 if [ -f $s/D4.2_l16_N192_nt6400_k8.csv ] && [ -f $s/D4.2_l16_N256_nt3200_k8.csv ]; then
   agree $s/D4.2_l16_N192_nt3200_k8.csv,$s/D4.2_l16_N256_nt3200_k8.csv,$s/D4.2_l16_N192_nt6400_k8.csv
 fi
+if [ -f $s/speed_s3_D4.1_l16_N160_nt6400.csv ]; then agree $s/speed_s3_D4.1_l16_N160_nt3200.csv,$s/speed_s3_D4.1_l16_N192_nt3200.csv,$s/speed_s3_D4.1_l16_N160_nt6400.csv; fi
 if [ -f $s/D4.4_l16_N192_nt6400_k8.csv ]; then agree $s/D4.4_l16_N192_nt3200_k8.csv,$s/D4.4_l16_N256_nt3200_k8.csv,$s/D4.4_l16_N192_nt6400_k8.csv; fi
 if [ -f $s/D4.1_l32_N384_nt3200_k8.csv ] && [ -f $s/D4.1_l32_N320_nt6400_k8.csv ]; then
   agree $s/D4.1_l32_N320_nt3200_k8.csv,$s/D4.1_l32_N384_nt3200_k8.csv,$s/D4.1_l32_N320_nt6400_k8.csv

@@ -85,3 +85,6 @@ The 0.0075 grid gives -0.194 at D 3.95 where 0.0059 gives +0.175 (both damping 1
 Score of F11 (2027-01-01 07:47 UTC): l = 16 right (-0.127 against -0.128 at D 4.4). l = 32 wrong: -0.087 at D 4.2, 0.024 below the value at damping 1000. With 100, 1000 and 3000 that rate is
 -0.034, -0.063 and -0.087, so the l = 32 end carries about 0.008 in D from the damping.
 Score of F10: D 4.35 solved in 40 min, sooner than said. l = 16 there is +0.014 and -0.006 on the two grids (within 0.03), l = 32 at D 4.18 is +0.013 and +0.017: both as forecast.
+
+Score of F8 (2027-01-01 07:58 UTC): solution 4 at D 4.35 right (+0.014, -0.006). Solution 3, l = 8, D 4.4 wrong: -0.069, not within 0.02. Solution 3, l = 64, D 3.97: +0.007 at damping 1000, but that damping takes
+the wave down (F12). F9 was not run: the l = 8 runs on solution 4 gave way to the l = 64 runs.

@@ -1,11 +1,12 @@
 FAIL s4_D4.2_nq3600 l 16: second program +0.355464 0.201478i (degree 256: +0.352759 0.130582i, 6400 steps: +0.356205 0.186086i, smooth), ring_waves dxi 0.00750 +0.354067 0.200865i, difference 1.5e-03 (bar 5e-03)
+FAIL s3_D4.1_nq2400+speed l 16: second program +0.545081 0.451592i (degree 192: +0.545327 0.451024i, 6400 steps: +0.545099 0.451442i, smooth), ring_waves dxi 0.00750 +0.181551 0.050124i, difference 5.4e-01 (bar 5e-03)
 FAIL s4_D4.4_nq2400 l 16: second program +0.097408 0.000000i (degree 256: +0.120356 0.023071i, 6400 steps: +0.097408 0.000000i, smooth), ring_waves dxi 0.00600 -0.090846 0.473234i, difference 5.1e-01 (bar 5e-03)
 FAIL s4_D4.4_nq2400 l 16: second program +0.097408 0.000000i (degree 256: +0.120356 0.023071i, 6400 steps: +0.097408 0.000000i, smooth), ring_waves dxi 0.00750 -0.127988 0.454603i, difference 5.1e-01 (bar 5e-03)
 FAIL s4_D4.4_nq2400 l 16: second program +0.097408 0.000000i (degree 256: +0.120356 0.023071i, 6400 steps: +0.097408 0.000000i, smooth), ring_waves dxi 0.01000 -0.116407 0.401976i, difference 4.6e-01 (bar 5e-03)
 solution,l,D_end,dxi,grids,lo,hi,minus_ring_end,bracket,damping
 3,8,4.3593,0.0100,2,4.3592,4.3593,+0.4889,two or more grids,1000
 4,16,4.3479,0.0100,3,4.3479,4.3639,+0.4204,two or more grids,1000
-4,32,4.1834,0.0089,2,4.1832,4.1834,+0.2559,two or more grids,1000
+4,32,4.1834,0.0089,2,4.1834,4.1844,+0.2559,two or more grids,1000
 solution,fit,ls,D_inf,p,ring_end,minus_ring_end
 3,"power, p fitted",8 16 32,3.9159,0.918,3.8704,+0.0455
 3,"power, p = 1",8 16 32,3.9359,1.000,3.8704,+0.0655
