@@ -1,0 +1,17 @@
+met/s4_3.925_G1.npz: D 3.925 h 7.687896525094 1200 steps, 320 Chebyshev terms
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/ringfix/solver/newmath/flow_rings.py", line 460, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/ringfix/solver/newmath/flow_rings.py", line 454, in main
+    sys.exit(0 if cmd_check() else 1)
+                  ~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/ringfix/solver/newmath/flow_rings.py", line 417, in cmd_check
+    a, b = M.at(st[k], X), Mx.at(st[k], X)
+                           ~~~~~^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/ringfix/solver/newmath/flow_rings.py", line 160, in at
+    zz = 2 * (w - self.w0) / (0 - self.w0) - 1
+                  ^^^^^^^
+AttributeError: 'Metric' object has no attribute 'w0'
+s4_3.925_G1.npz: D 3.925 X 0.11507195 P 34.017722 turns 2.60895234 trace -9.4234155 det-1 7e-08 residual 6e-15 X on path 0.0086 .. 0.1153
+s4_3.925_G1.npz: D 3.925 X 0.11814089 P 32.490211 turns 2.60900855 trace 14.725361 det-1 2e-08 residual 4e-15 X on path 0.0091 .. 0.1183

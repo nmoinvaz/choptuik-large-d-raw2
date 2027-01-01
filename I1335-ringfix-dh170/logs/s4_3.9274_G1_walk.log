@@ -1,0 +1,4 @@
+sol/st_4_3.9274_G1.txt D 3.9274 start period 1.5363907349777548108e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [298, 298, 298, 315, 349, 383, 400, 400, 400, 400, 383, 366, 366, 349, 349, 332, 332, 315, 315, 298]
+  it 0 residual 3.69e-8 (points 3.7e-8 series 1.6e-10) -> 1.80e-15 step 1.000 of 8.82e-9 dh +1.969e-10 period 1.5363907350171331254e+01 next 2.2e-15 dh -2.3e-16  steps 1210 116 s
+  it 1 residual 1.80e-15 (points 1.8e-15 series 3.3e-19) -> 2.03e-25 step 1.000 of 2.22e-15 dh -2.288e-16 period 1.5363907350171330796e+01 next 3.1e-22 dh -1.1e-23  steps 1210 100 s frozen
+SOLVED D 3.9274 period 1.53639073501713307962313e+01 sol/w4_3.9274_G1.txt 221 s

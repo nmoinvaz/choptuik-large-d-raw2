@@ -1,0 +1,4 @@
+4 G1 3.925 rc=0 SOLVED D 3.925 period 1.53757930501877661759274e+01 sol/w4_3.925_G1.txt 171 s
+4 G1 3.92 rc=0 SOLVED D 3.92 period 1.54006053472501499184294e+01 sol/w4_3.92_G1.txt 265 s
+Terminated                 nice -n 10 $P solve sol/st_${sol}_${d}_${grid}.txt $out $g > $log 2>&1
+4 G1 3.9275 rc=143   it 0 residual 6.34e-7 (points 6.3e-7 series 1.2e-8) -> 5.78e-13 step 1.000 of 1.86e-7 dh +1.484e-8 period 1.5363412452
