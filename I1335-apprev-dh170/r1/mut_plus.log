@@ -1,0 +1,53 @@
+--- part A
+ok   A1 Y = (2T + omega d_theta) Phi / c
+ok   A2 Z = 2 Phi_u
+ok   A3 y = d_s Phi = Y/|t|
+ok   A4 Phi_s - ds^2 Phi = -(Eq.6 residual)/(c t^2)
+ok   A5 Eq.7 is an identity for (Phi, c)
+ok   A6 c_s = (1/2) y^2 c
+ok   A7 [d_s, ds] F = -(1/2) y^2 ds F
+ok   A8 c_u = c E/2 with E = Y^2/2
+--- part B
+ok   B1 Eq.(lin) p_s = D dy - eta Dy  (test-field f, gauge a)
+ok   B2 Eq.(lin) eta_s = y dy
+ok   B4 d_s delta_1 = -y^2/2 delta_1 - (Dy) delta_2
+ok   B5 d_s delta_2 = -y^2/2 delta_2 - (Dy) delta_1 / 2
+ok   B6 zero errors: f_s = D^2 f - y^2 f/2
+ok   B7 zero errors: a_s = gauge equation
+ok   B8 p = eta = 0: f_s = -a Dy
+ok   B9 p = eta = 0: a_s = -f Dy / 2
+ok   B10 d_s(Dv - f) = -y^2/2 (Dv - f)
+ok   B11 homogeneous solution f,a = sinh/cosh
+ok   B11 homogeneous solution f,a = cosh/sinh
+--- part C
+ok   C1 tensor: wave operator = pair elimination up to a factor with no chi  factor (1 - n)/(n*c(u, theta) + 2*u*Derivative(c(u, theta), u) - c(u, theta))
+ok   C1b the factor is -1/(c b)
+ok   C2 tensor pair at e = 0 has RHS 2 c chi_u
+ok   C3 vector: M[Omega] = pair elimination up to a factor with no chi  factor (1 - n)/(n*c(u, theta) + 2*u*Derivative(c(u, theta), u) - c(u, theta))
+ok   C3b the factor is -1/(c b)
+ok   C4 vector pair at e = 0 has RHS 2 c chi_u + c E chi
+--- part D
+ok   D1 forward: first vector equation is the second tensor equation
+ok   D2 forward: second vector equation = 2 d_u(first tensor equation)
+ok   D3 converse: d_u G = (1/2) (second vector equation)
+ok   D4 kernel: Q = 0, chi = const in u, first equation gives mu + i m omega = 0 (by hand)  not symbolic
+--- part E
+ok   E tensor -l: first solution, D=inf, l=2: rightmost Re = -2.000000000
+ok   E tensor -l: first solution, D=inf, l=3: rightmost Re = -3.000000000
+ok   E tensor -l: first solution, D=inf, l=4: rightmost Re = -4.000000000
+ok   E tensor -l: first solution, D=inf, l=6: rightmost Re = -6.000000000
+ok   E tensor -l: first solution, D=inf, l=10: rightmost Re = -10.000000000
+ok   E vector 1-l: first solution, D=inf, l=2: rightmost Re = -1.000000000
+ok   E vector 1-l: first solution, D=inf, l=3: rightmost Re = -2.000000000
+ok   E vector 1-l: first solution, D=inf, l=4: rightmost Re = -3.000000000
+ok   E vector 1-l: first solution, D=inf, l=6: rightmost Re = -5.000000000
+ok   E vector 1-l: first solution, D=inf, l=10: rightmost Re = -9.000000000
+     second solution, tensor, l=2, D=inf, rightmost Re: -1.793023483
+     omega (first solution) from the even-class Im part: ['0.000000000', '3.822135905']
+--- part F
+ok   F1 d_t(-t)^-nu F = (-t)^-nu (1/t)(-nu - omega d_theta - 2 w d_w) F   (nu term present)
+ok   F2 the printed ds = (ct)^-1(-omega d_theta - 2 w d_w) omits the -nu term (expected to differ)
+ok   F3 e^{i theta} = (-t)^(-i omega) at t = -0.7
+FAIL F3b same function: (-t)^-lam h = (-t)^-(lam - i omega) e^{i theta} h  (rate goes DOWN by i omega)
+ok   F4 sinh(Phi/sqrt2) has odd harmonics, cosh even (Phi odd)
+FAILED: ['F3b same function: (-t)^-lam h = (-t)^-(lam - i omega) e^{i theta} h  (rate goes DOWN by i omega)']
