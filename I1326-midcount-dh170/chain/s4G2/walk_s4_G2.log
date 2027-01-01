@@ -1,0 +1,15 @@
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s4G2/s4_5.25_G2.txt.pre in/states/s4_4_G2.txt in/states/s4_4.5_G2.txt in/states/s4_5_G2.txt d=5.25 cmin=-1.5
+start at D 5.25 period 1.046046246092880e+01
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period solve chain/s4G2/s4_5.25_G2.txt.pre chain/s4G2/s4_5.25_G2.txt
+chain/s4G2/s4_5.25_G2.txt.pre D 5.25 start period 1.0460462460928804205e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 307, 307, 328, 349, 370, 328, 349, 370, 370, 349, 349, 328, 328, 328, 328, 307, 307, 307, 307]
+  it 0 residual 9.09e-2 (points 9.1e-2 series 2.9e-2) -> 1.18e-1 step 0.106 of 2.83e0 dh -2.076e-1 period 1.0416510352495789994e+01 next 2.5e0 dh -1.6e-1  steps 1425 400 s
+  it 1 residual 1.18e-1 (points 1.2e-1 series 2.6e-2) -> 1.14e-1 step 0.043 of 3.51e0 dh -1.157e-1 period 1.0406629181308781142e+01 next 3.4e0 dh -1.1e-1  steps 1345 364 s
+  it 2 residual 1.14e-1 (points 1.1e-1 series 2.5e-2) -> 1.14e-1 step 0.001 of 2.87e1 dh +3.593e-2 period 1.0406676100193141825e+01 next 2.9e1 dh +3.6e-2  steps 1391 747 s
+  it 3 residual 1.14e-1 (points 1.1e-1 series 2.5e-2) -> 1.14e-1 step 0.000 of 7.08e1 dh +2.827e-1 period 1.0406751023336955219e+01 next 7.1e1 dh +2.8e-1  steps 1393 800 s
+# killed: residual not falling
+# D 5.25 rc 1 2361 s 13:52 UTC
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s4G2/s4_5.125_G2.txt.pre in/states/s4_4_G2.txt in/states/s4_4.5_G2.txt in/states/s4_5_G2.txt d=5.125 cmin=-1.5
+start at D 5.125 period 1.080243681590564e+01
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period solve chain/s4G2/s4_5.125_G2.txt.pre chain/s4G2/s4_5.125_G2.txt
+chain/s4G2/s4_5.125_G2.txt.pre D 5.125 start period 1.0802436815905640561e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 307, 328, 328, 349, 370, 349, 370, 370, 370, 349, 349, 349, 328, 328, 328, 328, 307, 307, 307]
+  it 0 residual 3.41e-2 (points 3.4e-2 series 1.1e-2) -> 3.14e-2 step 0.094 of 1.60e0 dh -1.989e-1 period 1.0765242123622867859e+01 next 7.5e-1 dh -7.7e-2  steps 1285 665 s

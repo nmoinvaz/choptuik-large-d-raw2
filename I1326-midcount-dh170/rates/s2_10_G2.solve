@@ -1,0 +1,7 @@
+rates/all/s2_10_G1.txt D 10 start period 3.2262121566562426621e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [244, 244, 202, 223, 223, 223, 244, 244, 244, 244, 244, 244, 244, 244, 244, 244, 244, 244, 244, 244]
+  it 0 residual 1.10e0 (points 8.2e-13 series 1.1e0) -> 7.46e-1 step 0.322 of 9.31e-1 dh -2.972e-14 period 3.2262121566562235093e+00 next 6.3e-1 dh -2.0e-14  steps 742 132 s
+  it 1 residual 7.46e-1 (points 5.5e-13 series 7.5e-1) -> 3.91e-1 step 0.475 of 6.31e-1 dh -2.015e-14 period 3.2262121566562043565e+00 next 3.3e-1 dh -1.1e-14  steps 737 93 s
+  it 2 residual 3.91e-1 (points 2.9e-13 series 3.9e-1) -> 3.68e-2 step 0.906 of 3.31e-1 dh -1.057e-14 period 3.2262121566561852037e+00 next 3.1e-2 dh -9.9e-16  steps 735 84 s
+  it 3 residual 3.68e-2 (points 2.7e-14 series 3.7e-2) -> 4.09e-15 step 1.000 of 3.12e-2 dh -9.947e-16 period 3.2262121566561832143e+00 next 3.7e-15 dh -1.8e-23  steps 735 95 s
+  it 4 residual 4.09e-15 (points 2.3e-23 series 4.1e-15) -> 2.57e-28 step 1.000 of 3.72e-15 dh -1.850e-23 period 3.2262121566561832143e+00 next 1.7e-24 dh +8.4e-27  steps 735 133 s frozen
+SOLVED D 10 period 3.22621215665618321429157e+00 rates/all/s2_10_G2.txt 544 s

@@ -1,0 +1,26 @@
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1/s3_7_G1.txt.pre in/states/s3_4_G1.txt in/states/s3_6_G1.txt d=7.0
+
+thread '<unnamed>' (376570) panicked at src/main.rs:294:5:
+predict refused: the shifted series would diverge (sum of absolute terms 0.939 > 0.8 at c -1, d -1.659336046532262)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1/s3_6.5_G1.txt.pre in/states/s3_4_G1.txt in/states/s3_6_G1.txt d=6.5
+
+thread '<unnamed>' (376893) panicked at src/main.rs:294:5:
+predict refused: the shifted series would diverge (sum of absolute terms 0.857 > 0.8 at c -1, d -1.3500186418187223)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1/s3_6.25_G1.txt.pre in/states/s3_4_G1.txt in/states/s3_6_G1.txt d=6.25
+
+thread '<unnamed>' (376968) panicked at src/main.rs:294:5:
+predict refused: the shifted series would diverge (sum of absolute terms 0.819 > 0.8 at c -1, d -1.2029003975441814)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1/s3_6.125_G1.txt.pre in/states/s3_4_G1.txt in/states/s3_6_G1.txt d=6.125
+
+thread '<unnamed>' (377033) panicked at src/main.rs:294:5:
+predict refused: the shifted series would diverge (sum of absolute terms 0.864 > 0.8 at c -1, d -1.3749653636961299)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1/s3_6.0625_G1.txt.pre in/states/s3_4_G1.txt in/states/s3_6_G1.txt d=6.0625
+
+thread '<unnamed>' (377090) panicked at src/main.rs:294:5:
+predict refused: the shifted series would diverge (sum of absolute terms 0.851 > 0.8 at c -1, d -1.3249693425738926)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+# STOP at D 6.0: step below 0.0625

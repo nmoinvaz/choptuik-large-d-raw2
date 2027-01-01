@@ -1,0 +1,71 @@
+# rates rates/all/s2_9_G1 rc 0 15:22
+# rates rates/all/s2_10_G1 rc 0 15:23
+# rates rates/all/s2_12_G1 rc 0 15:24
+# rates rates/all/s2_14_G1 rc 0 15:25
+# rates rates/all/s2_16_G1 rc 0 15:25
+# rates rates/all/s3_10_G1 rc 0 15:27
+# rates rates/all/s3_12_G1 rc 0 15:28
+QUEUEDONE
+# regrid rates/all/s2_10_G2 rc 0 545 s 15:39 SOLVED D 10 period 3.22621215665618321429157e+00 rates/all/s
+# rates rates/all/s2_10_G2 rc 0 15:42
+# regrid rates/all/s2_12_G2 rc 1 861 s 15:57 NOT SOLVED D 12 period 2.90255922803231235885388e+00 rates/a
+# rates rates/all/s2_12_G2 rc 0 15:58
+# regrid rates/all/s2_14_G2 rc 1 761 s 16:11 NOT SOLVED D 14 period 2.68495967183668144515549e+00 rates/a
+# rates rates/all/s2_14_G2 rc 0 16:13
+# regrid rates/all/s2_16_G2 rc 101 1 s 16:13 
+# regrid rates/all/s3_10_G2 rc 0 185 s 16:16 SOLVED D 10 period 3.91137025250307128369173e+00 rates/all/s
+# rates rates/all/s2_12_G4 rc 0 16:18
+# center rates/all/s2_10_G5 rc 0 45 s 16:19 SOLVED D 10 period 3.22621215665624242044053e+00 rates/all/s
+# center rates/all/s2_14_G4 rc 0 80 s 16:19 SOLVED D 14 period 2.68495967183662625069387e+00 rates/all/s
+# rates rates/all/s2_14_G4 rc 0 16:20
+# rates rates/all/s2_10_G5 rc 0 16:20
+# center rates/all/s2_16_G4 rc 0 61 s 16:21 SOLVED D 16 period 2.52788126453686992016419e+00 rates/all/s
+# rates rates/all/s2_16_G4 rc 0 16:21
+# center rates/all/s2_12_G5 rc 0 81 s 16:21 SOLVED D 12 period 2.90255922803225361302929e+00 rates/all/s
+# center rates/all/s3_10_G4 rc 0 47 s 16:22 SOLVED D 10 period 3.91137025250328204817532e+00 rates/all/s
+# rates rates/all/s2_12_G5 rc 0 16:22
+# rates rates/all/s3_10_G4 rc 0 16:23
+# center rates/all/s3_10_G5 rc 0 52 s 16:23 SOLVED D 10 period 3.91137025250324792920759e+00 rates/all/s
+# center rates/all/s3_12_G4 rc 0 83 s 16:24 SOLVED D 12 period 3.39624595024972032309139e+00 rates/all/s
+# rates rates/all/s3_10_G5 rc 0 16:25
+CENTERDONE G5
+# rates rates/all/s3_12_G4 rc 0 16:25
+# vary rates/all/s2_12_G6 rc 0 44 s 16:26 SOLVED D 12 period 2.90255922803253164380646e+00 rates/all/s
+# center rates/all/s2_9_G4 rc 0 33 s 16:26 SOLVED D 9 period 3.45665126449549540945592e+00 rates/all/s2
+# rates rates/all/s2_9_G4 rc 0 16:26
+CENTERDONE G4
+# rates rates/all/s2_12_G6 rc 0 16:26
+VARYDONE G6
+# vary rates/all/s2_12_G7 rc 0 33 s 16:27 SOLVED D 12 period 2.90255922803225362452407e+00 rates/all/s
+# rates rates/all/s2_12_G7 rc 0 16:27
+VARYDONE G7
+# vary rates/all/s2_12_G8 rc 1 348 s 16:33 
+VARYDONE G8
+CENTERDONE G4
+# vary rates/all/s2_9_G6 rc 0 37 s 16:35 SOLVED D 9 period 3.45665126449547426851472e+00 rates/all/s2
+# rates rates/all/s2_9_G6 rc 0 16:36
+VARYDONE G6
+CENTERDONE G4
+# vary rates/all/s2_14_G6 rc 0 86 s 16:37 SOLVED D 14 period 2.68495967183891027448995e+00 rates/all/s
+# rates rates/all/s2_14_G6 rc 0 16:38
+VARYDONE G6
+CENTERDONE G4
+# vary rates/all/s2_16_G6 rc 0 74 s 16:39 SOLVED D 16 period 2.52788126454003492890630e+00 rates/all/s
+# rates rates/all/s2_16_G6 rc 0 16:40
+VARYDONE G6
+CENTERDONE G4
+# vary rates/all/s3_10_G6 rc 0 50 s 16:41 SOLVED D 10 period 3.91137025250307891009269e+00 rates/all/s
+# rates rates/all/s3_10_G6 rc 0 16:42
+VARYDONE G6
+CENTERDONE G4
+# vary rates/all/s3_12_G6 rc 0 87 s 16:43 SOLVED D 12 period 3.39624595024417771380472e+00 rates/all/s
+# rates rates/all/s3_12_G6 rc 0 16:44
+VARYDONE G6
+# rates rates/all/s3_14_G1 rc 0 16:44
+# center rates/all/s3_14_G4 rc 0 66 s 16:46 SOLVED D 14 period 3.06030597663275279828275e+00 rates/all/s
+# rates rates/all/s3_14_G4 rc 0 16:46
+CENTERDONE G4
+# vary rates/all/s3_14_G6 rc 0 86 s 16:48 SOLVED D 14 period 3.06030597675085561912536e+00 rates/all/s
+# rates rates/all/s3_14_G6 rc 0 16:48
+VARYDONE G6
+FULLSETDONE
