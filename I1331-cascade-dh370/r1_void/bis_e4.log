@@ -1,0 +1,66 @@
+ends dispersal horizon
+it 0 1.5649999999999999 dispersal s_lo 5.46 s_hi 5.72
+it 1 1.5725 horizon s_lo 5.46 s_hi 6.46
+it 2 1.5687500000000001 dispersal s_lo 5.56 s_hi 6.46
+it 3 1.5706250000000002 horizon s_lo 5.56 s_hi 6.18
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: overflow encountered in exp
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in matmul
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in multiply
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in subtract
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: invalid value encountered in subtract
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+/home/nathan/Source/out-cascade/work/proto.py:7: RuntimeWarning: invalid value encountered in divide
+  out0,p0,G,gb=f.rhs(y[:M],True); R=math.exp(-s); g1=gb[-1]; return np.r_[out0,2*R/g1,G[0]*R/g1],(gb/G).min()
+it 4 1.5696875000000001 dispersal s_lo 5.64 s_hi 6.18
+it 5 1.5701562500000001 dispersal s_lo 5.88 s_hi 6.18
+it 6 1.5703906250000002 horizon s_lo 5.88 s_hi 5.92
+it 7 1.5702734375 horizon s_lo 5.88 s_hi 5.88
+it 8 1.5702148437500001 dispersal s_lo 5.94 s_hi 5.88
+it 9 1.5702441406250001 dispersal s_lo 6.02 s_hi 5.88
+it 10 1.5702587890625002 horizon s_lo 6.02 s_hi 5.82
+it 11 1.57025146484375 horizon s_lo 6.02 s_hi 5.80
+it 12 1.5702478027343751 horizon s_lo 6.02 s_hi 5.82
+it 13 1.5702459716796877 dispersal s_lo 6.08 s_hi 5.82
+it 14 1.5702468872070314 horizon s_lo 6.08 s_hi 5.82
+it 15 1.5702464294433596 horizon s_lo 6.08 s_hi 5.80
+it 16 1.5702462005615236 dispersal s_lo 6.06 s_hi 5.80
+it 17 1.5702463150024415 horizon s_lo 6.06 s_hi 5.80
+it 18 1.5702462577819825 horizon s_lo 6.06 s_hi 5.80
+it 19 1.5702462291717532 horizon s_lo 6.06 s_hi 5.80
+it 20 1.5702462148666383 horizon s_lo 6.06 s_hi 5.80
+it 21 1.5702462077140811 dispersal s_lo 6.06 s_hi 5.80
+it 22 1.5702462112903597 horizon s_lo 6.06 s_hi 5.78
+it 23 1.5702462095022205 dispersal s_lo 6.08 s_hi 5.78
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: overflow encountered in multiply
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: invalid value encountered in add
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+/home/nathan/Source/out-cascade/in/flow/dsf.py:16: RuntimeWarning: invalid value encountered in matmul
+  n=f.n; one=Z.ndim==1; h=Z if one else Z[:,0]; p=f.Lp@Z; p0=p if one else p[:,0]; X=f.X
+it 24 1.5702462103962902 dispersal s_lo 6.08 s_hi 5.78
+it 25 1.5702462108433251 horizon s_lo 6.08 s_hi 5.80
+it 26 1.5702462106198076 horizon s_lo 6.08 s_hi 5.80
+it 27 1.5702462105080488 horizon s_lo 6.08 s_hi 5.78
+it 28 1.5702462104521695 horizon s_lo 6.08 s_hi 5.78
+it 29 1.5702462104242298 dispersal s_lo 6.08 s_hi 5.78
+it 30 1.5702462104381998 dispersal s_lo 6.06 s_hi 5.78
+it 31 1.5702462104451846 horizon s_lo 6.06 s_hi 5.78
+it 32 1.5702462104416921 horizon s_lo 6.06 s_hi 5.78
+it 33 1.5702462104399459 dispersal s_lo 6.08 s_hi 5.78
+it 34 1.570246210440819 horizon s_lo 6.08 s_hi 5.78
+it 35 1.5702462104403825 horizon s_lo 6.08 s_hi 5.78
+it 36 1.5702462104401642 horizon s_lo 6.08 s_hi 5.80
+it 37 1.5702462104400552 horizon s_lo 6.08 s_hi 5.80
+it 38 1.5702462104400006 horizon s_lo 6.08 s_hi 5.78
+it 39 1.5702462104399733 horizon s_lo 6.08 s_hi 5.78
+it 40 1.5702462104399597 horizon s_lo 6.08 s_hi 5.78
+it 41 1.5702462104399528 horizon s_lo 6.08 s_hi 5.78
+it 42 1.5702462104399495 horizon s_lo 6.08 s_hi 5.78
+it 43 1.5702462104399477 horizon s_lo 6.08 s_hi 5.80
+it 44 1.5702462104399468 dispersal s_lo 6.08 s_hi 5.80
+it 45 1.5702462104399473 horizon s_lo 6.08 s_hi 5.80
+it 46 1.5702462104399471 dispersal s_lo 6.08 s_hi 5.80

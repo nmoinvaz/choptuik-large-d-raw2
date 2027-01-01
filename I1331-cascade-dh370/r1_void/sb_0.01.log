@@ -1,0 +1,57 @@
+ends dispersal horizon
+it 0 1.6000000000000001 horizon s_lo 2.96 s_hi 3.80
+it 1 1.3 dispersal s_lo 3.36 s_hi 3.80
+it 2 1.4500000000000002 horizon s_lo 3.36 s_hi 5.26
+it 3 1.375 dispersal s_lo 3.62 s_hi 5.26
+it 4 1.4125000000000001 dispersal s_lo 3.98 s_hi 5.26
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: overflow encountered in exp
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in matmul
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in multiply
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in subtract
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: invalid value encountered in subtract
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+/home/nathan/Source/out-cascade/work/proto.py:7: RuntimeWarning: invalid value encountered in divide
+  out0,p0,G,gb=f.rhs(y[:M],True); R=math.exp(-s); g1=gb[-1]; return np.r_[out0,2*R/g1,G[0]*R/g1],(gb/G).min()
+it 5 1.4312500000000001 dispersal s_lo 4.38 s_hi 5.26
+it 6 1.4406250000000003 horizon s_lo 4.38 s_hi 5.66
+it 7 1.4359375000000001 dispersal s_lo 4.54 s_hi 5.66
+it 8 1.4382812500000002 horizon s_lo 4.54 s_hi 4.90
+it 9 1.4371093750000001 horizon s_lo 4.54 s_hi 4.60
+it 10 1.4365234375 dispersal s_lo 4.64 s_hi 4.60
+it 11 1.4368164062500002 horizon s_lo 4.64 s_hi 4.54
+it 12 1.4366699218750001 horizon s_lo 4.64 s_hi 4.52
+it 13 1.4365966796875 dispersal s_lo 4.70 s_hi 4.52
+it 14 1.4366333007812502 dispersal s_lo 4.72 s_hi 4.52
+it 15 1.4366516113281251 dispersal s_lo 4.74 s_hi 4.52
+it 16 1.4366607666015625 dispersal s_lo 4.76 s_hi 4.52
+it 17 1.4366653442382813 horizon s_lo 4.76 s_hi 4.52
+it 18 1.4366630554199218 dispersal s_lo 4.78 s_hi 4.52
+it 19 1.4366641998291017 dispersal s_lo 4.78 s_hi 4.52
+it 20 1.4366647720336916 horizon s_lo 4.78 s_hi 4.50
+it 21 1.4366644859313966 horizon s_lo 4.78 s_hi 4.50
+it 22 1.436664342880249 dispersal s_lo 4.78 s_hi 4.50
+it 23 1.4366644144058229 dispersal s_lo 4.80 s_hi 4.50
+it 24 1.4366644501686099 dispersal s_lo 4.80 s_hi 4.50
+it 25 1.4366644680500031 dispersal s_lo 4.80 s_hi 4.50
+it 26 1.4366644769906998 dispersal s_lo 4.80 s_hi 4.50
+it 27 1.4366644814610483 dispersal s_lo 4.80 s_hi 4.50
+it 28 1.4366644836962226 horizon s_lo 4.80 s_hi 4.50
+it 29 1.4366644825786354 horizon s_lo 4.80 s_hi 4.50
+it 30 1.4366644820198418 horizon s_lo 4.80 s_hi 4.50
+it 31 1.436664481740445 horizon s_lo 4.80 s_hi 4.50
+it 32 1.4366644816007468 dispersal s_lo 4.80 s_hi 4.50
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: overflow encountered in multiply
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+/home/nathan/Source/out-cascade/in/flow/dsf.py:16: RuntimeWarning: invalid value encountered in matmul
+  n=f.n; one=Z.ndim==1; h=Z if one else Z[:,0]; p=f.Lp@Z; p0=p if one else p[:,0]; X=f.X
+it 33 1.4366644816705958 horizon s_lo 4.80 s_hi 4.50
+it 34 1.4366644816356713 dispersal s_lo 4.80 s_hi 4.50
+it 35 1.4366644816531335 dispersal s_lo 4.80 s_hi 4.50
+it 36 1.4366644816618646 horizon s_lo 4.80 s_hi 4.50
+it 37 1.4366644816574992 horizon s_lo 4.80 s_hi 4.50
+it 38 1.4366644816553165 dispersal s_lo 4.80 s_hi 4.50
+it 39 1.4366644816564078 horizon s_lo 4.80 s_hi 4.50

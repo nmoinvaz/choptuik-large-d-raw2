@@ -1,0 +1,62 @@
+ends dispersal horizon
+it 0 1.5649999999999999 dispersal s_lo 4.50 s_hi 4.38
+it 1 1.5974999999999999 horizon s_lo 4.50 s_hi 4.84
+it 2 1.5812499999999998 horizon s_lo 4.50 s_hi 5.26
+it 3 1.5731249999999999 horizon s_lo 4.50 s_hi 5.86
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: overflow encountered in exp
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in matmul
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in multiply
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in subtract
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: invalid value encountered in subtract
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+/home/nathan/Source/out-cascade/work/proto.py:7: RuntimeWarning: invalid value encountered in divide
+  out0,p0,G,gb=f.rhs(y[:M],True); R=math.exp(-s); g1=gb[-1]; return np.r_[out0,2*R/g1,G[0]*R/g1],(gb/G).min()
+it 4 1.5690624999999998 dispersal s_lo 4.64 s_hi 5.86
+it 5 1.5710937499999997 horizon s_lo 4.64 s_hi 5.10
+it 6 1.5700781249999998 horizon s_lo 4.64 s_hi 4.74
+it 7 1.5695703124999998 horizon s_lo 4.64 s_hi 4.68
+it 8 1.5693164062499998 dispersal s_lo 4.70 s_hi 4.68
+it 9 1.5694433593749997 dispersal s_lo 4.78 s_hi 4.68
+it 10 1.5695068359374997 horizon s_lo 4.78 s_hi 4.62
+it 11 1.5694750976562497 dispersal s_lo 4.82 s_hi 4.62
+it 12 1.5694909667968746 horizon s_lo 4.82 s_hi 4.60
+it 13 1.5694830322265623 dispersal s_lo 4.82 s_hi 4.60
+it 14 1.5694869995117184 dispersal s_lo 4.84 s_hi 4.60
+it 15 1.5694889831542964 dispersal s_lo 4.86 s_hi 4.60
+it 16 1.5694899749755855 dispersal s_lo 4.86 s_hi 4.60
+it 17 1.5694904708862301 horizon s_lo 4.86 s_hi 4.58
+it 18 1.5694902229309078 horizon s_lo 4.86 s_hi 4.58
+it 19 1.5694900989532465 dispersal s_lo 4.86 s_hi 4.58
+it 20 1.5694901609420771 horizon s_lo 4.86 s_hi 4.58
+it 21 1.5694901299476618 dispersal s_lo 4.88 s_hi 4.58
+it 22 1.5694901454448695 horizon s_lo 4.88 s_hi 4.58
+it 23 1.5694901376962656 horizon s_lo 4.88 s_hi 4.58
+it 24 1.5694901338219638 horizon s_lo 4.88 s_hi 4.58
+it 25 1.5694901318848129 dispersal s_lo 4.88 s_hi 4.58
+it 26 1.5694901328533883 dispersal s_lo 4.86 s_hi 4.58
+it 27 1.5694901333376761 dispersal s_lo 4.88 s_hi 4.58
+it 28 1.5694901335798199 dispersal s_lo 4.88 s_hi 4.58
+it 29 1.5694901337008917 horizon s_lo 4.88 s_hi 4.58
+it 30 1.5694901336403557 dispersal s_lo 4.88 s_hi 4.58
+it 31 1.5694901336706237 horizon s_lo 4.88 s_hi 4.58
+it 32 1.5694901336554898 horizon s_lo 4.88 s_hi 4.58
+it 33 1.5694901336479228 dispersal s_lo 4.88 s_hi 4.58
+it 34 1.5694901336517062 dispersal s_lo 4.86 s_hi 4.58
+it 35 1.569490133653598 horizon s_lo 4.86 s_hi 4.58
+it 36 1.5694901336526521 dispersal s_lo 4.88 s_hi 4.58
+it 37 1.5694901336531251 dispersal s_lo 4.88 s_hi 4.58
+it 38 1.5694901336533615 horizon s_lo 4.88 s_hi 4.58
+it 39 1.5694901336532432 dispersal s_lo 4.88 s_hi 4.58
+it 40 1.5694901336533023 horizon s_lo 4.88 s_hi 4.58
+it 41 1.5694901336532727 horizon s_lo 4.88 s_hi 4.58
+it 42 1.5694901336532578 dispersal s_lo 4.88 s_hi 4.58
+it 43 1.5694901336532654 dispersal s_lo 4.88 s_hi 4.58
+it 44 1.5694901336532689 dispersal s_lo 4.88 s_hi 4.58
+it 45 1.5694901336532707 horizon s_lo 4.88 s_hi 4.58
+it 46 1.5694901336532698 horizon s_lo 4.88 s_hi 4.58
+it 47 1.5694901336532694 horizon s_lo 4.88 s_hi 4.58
+it 48 1.5694901336532692 dispersal s_lo 4.88 s_hi 4.58

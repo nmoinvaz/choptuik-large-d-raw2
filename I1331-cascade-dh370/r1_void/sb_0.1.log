@@ -1,0 +1,6 @@
+ends horizon horizon
+Traceback (most recent call last):
+  File "/home/nathan/Source/out-cascade/work/bisect3.py", line 10, in <module>
+    assert elo.out!=ehi.out and elo.out in('horizon','dispersal') and ehi.out in('horizon','dispersal')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

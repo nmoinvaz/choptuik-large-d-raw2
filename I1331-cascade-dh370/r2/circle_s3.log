@@ -1,0 +1,34 @@
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: overflow encountered in exp
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in matmul
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in multiply
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:17: RuntimeWarning: invalid value encountered in subtract
+  lg=f.Q@(p0*p0); G=np.exp(2*0+lg); gb=f.P2@G; g1=gb[-1]; d=f.DX@Z; d0=d if one else d[:,0]; a=(gb-X*g1)/2; q=f.sh; di=f.DXi@Z; m=a[q]<0;
+/home/nathan/Source/out-cascade/in/flow/dsf.py:20: RuntimeWarning: invalid value encountered in subtract
+  d0=d if one else d[:,0]; b=(n-1)*G-n/2*gb; src=p0*b/n; N_=src+a*d0; out0=2*N_/g1
+a 0.000 dispersal s 2.76 min g 0.478 tau 0.21489  4.2s
+a 0.262 dispersal s 2.80 min g 0.478 tau 0.21492  2.0s
+a 0.524 dispersal s 2.84 min g 0.478 tau 0.21201  1.6s
+a 0.785 dispersal s 2.90 min g 0.478 tau 0.20671  1.8s
+a 1.047 dispersal s 3.04 min g 0.478 tau 0.20034  1.6s
+a 1.309 dispersal s 3.30 min g 0.478 tau 0.18839  2.5s
+a 1.571 horizon   s 3.32 min g 0.033 tau 0.13923  1.6s
+a 1.833 horizon   s 2.88 min g 0.050 tau 0.13794  1.2s
+a 2.094 horizon   s 2.76 min g 0.041 tau 0.13750  1.3s
+a 2.356 horizon   s 2.70 min g 0.033 tau 0.13719  1.2s
+a 2.618 horizon   s 2.66 min g 0.036 tau 0.13698  1.1s
+a 2.880 horizon   s 2.64 min g 0.041 tau 0.13686  1.2s
+a 3.142 horizon   s 2.64 min g 0.045 tau 0.13683  1.0s
+a 3.403 horizon   s 2.66 min g 0.047 tau 0.13688  1.0s
+a 3.665 horizon   s 2.72 min g 0.033 tau 0.13702  1.1s
+a 3.927 horizon   s 2.78 min g 0.044 tau 0.13725  1.1s
+a 4.189 horizon   s 2.90 min g 0.046 tau 0.13758  1.2s
+a 4.451 horizon   s 3.16 min g 0.037 tau 0.13809  1.3s
+a 4.712 horizon   s 3.34 min g 0.044 tau 0.14120  1.6s
+a 4.974 dispersal s 2.98 min g 0.478 tau 0.18932  1.9s
+a 5.236 dispersal s 2.86 min g 0.478 tau 0.20075  1.8s
+a 5.498 dispersal s 2.80 min g 0.478 tau 0.20775  1.2s
+a 5.760 dispersal s 2.78 min g 0.478 tau 0.21278  1.0s
+a 6.021 dispersal s 2.76 min g 0.478 tau 0.21461  1.0s
