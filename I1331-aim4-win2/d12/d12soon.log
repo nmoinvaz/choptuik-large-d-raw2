@@ -1,0 +1,51 @@
+grid_s1_m1_e1e-4_J100 lo float same
+grid_s1_m1_e1e-4_J100 hi float same
+grid_s1_m1_e1e-4_J120 lo float same
+grid_s1_m1_e1e-4_J120 hi float same
+s1_e0_J80 lo dd same
+s1_e0_J80 hi dd same
+s1_m1_e1e-4 lo dd same
+s1_m1_e1e-4 hi dd same
+s1_m1_e1e-4_J80 lo dd same
+s1_m1_e1e-4_J80 hi dd DIFFERS: 21 zeros against 20, disperse against collapse, start True
+s2_e0 lo dd same
+s2_e0 hi dd same
+s2_m1_e1e-2 lo dd same
+s2_m1_e1e-2 hi dd same
+s2_m1_e1e-2_J80 lo dd same
+s2_m1_e1e-2_J80 hi dd same
+s2_m1_e1e-3 lo dd same
+s2_m1_e1e-3 hi dd same
+s2_m1_e1e-3_J80 lo dd same
+s2_m1_e1e-3_J80 hi dd same
+s2_m1_e1e-3_T0.891236 lo float DIFFERS: 10 zeros against 9, disperse against disperse, start True
+s2_m1_e1e-3_T0.891236 hi float DIFFERS: 18 zeros against 15, collapse against collapse, start True
+s2_m2_e1e-2 lo dd same
+s2_m2_e1e-2 hi dd same
+s2_m2_e1e-2_J80 lo dd same
+s2_m2_e1e-2_J80 hi dd same
+s2_m2_e1e-2_T0.814262 lo float DIFFERS: 20 zeros against 16, disperse against disperse, start True
+s2_m2_e1e-2_T0.814262 hi float DIFFERS: 19 zeros against 15, collapse against collapse, start True
+s2_m2_e1e-3 lo dd same
+s2_m2_e1e-3 hi dd same
+s2_m2_e1e-3_J100 lo dd same
+s2_m2_e1e-3_J100 hi dd same
+s2_m2_e1e-3_J80 lo dd same
+s2_m2_e1e-3_J80 hi dd same
+s2_m2_e1e-3_T0.840651 lo float DIFFERS: 18 zeros against 13, disperse against disperse, start True
+s2_m2_e1e-3_T0.840651 hi float DIFFERS: 19 zeros against 14, collapse against collapse, start True
+s2_m2_e1e-4 lo dd same
+s2_m2_e1e-4 hi dd same
+s2_m2_e1e-4_J80 lo dd same
+s2_m2_e1e-4_J80 hi dd same
+stay_e0 lo float same
+stay_e0 hi float same
+stay_m1_e1e-4 lo float same
+stay_m1_e1e-4 hi float same
+stay_m1_e1e-5 lo float same
+stay_m1_e1e-5 hi float same
+stay_m2_e1e-4 lo float same
+stay_m2_e1e-4 hi float same
+stay_m2_e1e-5 lo float same
+stay_m2_e1e-5 hi float same
+50 runs, 7 differ

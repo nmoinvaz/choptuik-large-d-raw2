@@ -1,0 +1,12 @@
+# solution 2, mode 2, eps +1e-03, J 160, domain times 1, initial data to 1.3; top = largest 2m/r of the whole run, last = at its end
+                      p outcome      u_end    top    last   last s zeros  gap ratios
+ -3.000000000000000e-02 disperse  1.059923  0.527  0.0000  9.1e-04     3  0.033 58.306
+ -1.000000000000000e-02 disperse  0.835264  0.540  0.0000  9.2e-04     3  0.169 6.080
+ -3.000000000000000e-03 disperse  0.644998  0.546  0.0000  9.3e-04     3  0.151 2.612
+ -1.000000000000000e-03 disperse  0.518121  0.548  0.0000  9.3e-04     3  0.125 0.744
+ -3.000000000000000e-04 disperse  0.370171  0.549  0.0000  7.7e-04     1  
+ -1.000000000000000e-04 disperse  0.263141  0.549  0.0000  5.9e-05     2  0.379
+ -8.000000000000001e-05 collapse  0.201137  0.800  0.7965  1.9e-02     1  
+ -5.000000000000000e-05 collapse  0.176681  0.804  0.7852  4.8e-02     0  
+  0.000000000000000e+00 collapse  0.168998  0.803  0.7907  5.3e-02     0  
+--margin=1.8 passes the wide state of solution 2: at most 1.77
