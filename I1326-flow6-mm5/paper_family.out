@@ -1,0 +1,74 @@
+FAIL  values.tex is what make_values.py writes
+FAIL  the figures are what plot_figures.py draws
+ok    every macro of values.tex is used 
+ok    41 macros in values.tex
+ok    App. A's curve, cone and half turns reproduce the first row of limit_second.csv (k/n 0.005, F 65.670)
+ok    the limit step 8/(C^2)'(0)
+ok    (C^2)'(0) = 4.2215 at the limit shape
+ok    reversals
+ok    limit step in the text
+ok    limits of F
+ok    F - 16x - 4 at x = 5
+ok    agreement of the two programs
+ok    range of k/n where F is compared
+ok    crossings
+ok    the fit and the law
+ok    root mean square of the ten misses 0.139%
+ok    where the law fails
+ok    orders
+ok    orders {'1': 60, '2': 45, '3': 45, '4': 45, '5': 45, '6': 45, '7': 42}
+ok    the second branch
+ok    residual
+ok    open rows
+ok    singular point
+ok    parts in 10^9
+ok    growing modes [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21]
+ok    the rate 2 in every solution
+ok    all other modes swing
+ok    turns from solution to solution 0.960 to 0.996
+ok    search off the list
+ok    the periods of the abstract
+ok    growing modes at D = 4
+ok    even steps
+ok    literature
+ok    the light-ray coordinates at low D
+ok    known rates
+ok    meetings
+ok    solves next to the meetings
+ok    derived exponent
+ok    collapses at D = 12
+ok    nonspherical perturbations
+ok    no climbing solutions
+ok    counts of the list
+ok    1 to 50 and every fifth to 100 are in the table
+ok    the phase numbers of 110 and 125
+ok    the second program
+ok    why the higher solutions differ
+ok    terms of the series
+ok    the map of the phase
+ok    the count at finite D
+ok    false roots
+ok    the second program's start
+ok    the law's limit is open
+ok    forecast of modes
+ok    cause of the meeting
+ok    forecast tops
+ok    withdrawn solves
+ok    the waves of Fig. 4
+ok    the steps and the static solution's perturbation
+ok    the scaling law at low D
+ok    half turns
+FAIL  the table of programs against solutions_all_D.csv
+FAIL  the five at D = 4
+ok    published period
+ok    in the text: $k/(D-2)\le0.2$
+ok    in the text: to $10^{-6}$ or better for the others
+ok    in the text: $1.6439$, by extrapolation from $D\le200$
+ok    in the text: $D-2=1000$
+ok    in the text: one part in $10^8$
+ok    in the text: for 8 to 10 and by one for 11
+ok    in the text: $1\%$
+ok    in the text: solutions 1 to 11 at $D=\infty$
+ok    every number of two digits or more is covered 
+ok    every reference is cited and defined 
+FAIL: 4

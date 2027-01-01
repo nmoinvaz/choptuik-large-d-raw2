@@ -1,0 +1,5 @@
+x/start_6.txt D 6 start period 8.5701191590128509290e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 230, 230, 230, 230, 230, 230, 230, 247, 247, 264, 230, 247, 264, 264, 264, 247, 247, 247, 247]
+  it 0 residual 9.01e-2 (points 3.0e-8 series 9.0e-2) -> 2.13e-4 step 1.000 of 7.41e-2 dh -4.193e-5 period 8.5700352904738659929e+00 next 2.8e-4 dh -8.5e-6  steps 699 21 s
+  it 1 residual 2.13e-4 (points 8.4e-9 series 2.1e-4) -> 3.52e-8 step 1.000 of 2.80e-4 dh +4.194e-5 period 8.5701191629638848384e+00 next 1.1e-7 dh -2.1e-9  steps 697 19 s
+  it 2 residual 3.52e-8 (points 8.4e-9 series 3.5e-8) -> 1.31e-14 step 1.000 of 1.07e-7 dh -2.020e-9 period 8.5701191589247282210e+00 next 8.5e-15 dh -5.6e-16  steps 697 19 s frozen
+SOLVED D 6 period 8.57011915892472822104067e+00 x/g1_6.txt 60 s

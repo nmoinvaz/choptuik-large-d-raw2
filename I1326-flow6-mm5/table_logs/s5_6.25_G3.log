@@ -1,0 +1,3 @@
+sol/s5_6.25_G2.txt D 6.25 start period 9.8186308576630695364e+00 pieces 24 Spec { n0: 28, nn: 36, nf: 26, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 64 } rtol 1e-14 cfl 5 fine 0.45 unknowns [357, 357, 357, 357, 332, 332, 332, 332, 332, 332, 357, 357, 382, 382, 382, 357, 382, 382, 382, 382, 382, 382, 357, 357]
+  it 0 residual 6.76e-7 (points 8.0e-14 series 6.8e-7) -> 1.87e-19 step 1.000 of 6.81e-7 dh +3.938e-14 period 9.8186308576631482911e+00 next 4.4e-18 dh +2.2e-18  steps 1264 90 s
+SOLVED D 6.25 period 9.81863085766314829109532e+00 sol/s5_6.25_G3.txt 95 s

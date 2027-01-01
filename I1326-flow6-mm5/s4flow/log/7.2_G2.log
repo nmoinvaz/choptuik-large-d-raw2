@@ -1,0 +1,3 @@
+x/g1_7.2.txt D 7.2 start period 6.6583051267044868298e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [286, 286, 286, 286, 265, 265, 265, 286, 286, 286, 286, 307, 265, 265, 286, 286, 307, 286, 286, 286]
+  it 0 residual 7.48e-5 (points 2.1e-12 series 7.5e-5) -> 3.53e-15 step 1.000 of 7.20e-5 dh -2.278e-13 period 6.6583051267040311361e+00 next 3.5e-15 dh -9.5e-20  steps 944 112 s
+SOLVED D 7.2 period 6.65830512670403113614445e+00 x/g2_7.2.txt 117 s

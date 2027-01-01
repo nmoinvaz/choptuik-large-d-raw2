@@ -1,0 +1,38 @@
+ok    values.tex is what make_values.py writes
+ok    lowest and highest D
+ok    maximum ('3.755725', '3.46677169') (lowD_max.py), highest solved point (3.76, 3.466763117758122)
+ok    published: 237, of them 12 above 5e-6, 21.0 to 27.0, at most 2.01e-03
+ok    Table 3 of EEGJ: 258 rows, 31 at a D of ours; 27 to 4.25 within 2.57e-06; above {4.5: 9.615546482746549e-06, 4.75: 4.7558604664464916e-05, 5.0: 5.9055373336078574e-05, 5.5: 0.0005134235742526624}; later paper at 5.75 and 6: 4.9e-07, 2.2e-07
+ok    the maximum as Ref. EEGJ gives it (their Eq. (70): 3.755726, 3.466772, each to 1e-6)
+ok    factors 31.36, 5.18; digits 4.00, 1.43
+ok    limit 1.643893745125357513722869 +- 5.92e-24, F 2.7154, 20 solves, 12 fits
+ok    direct solves at D = infinity, harmonics to ['41', '61']: 7.9e-36 apart; minus the fit 4.1e-25
+ok    proved interval contains it
+ok    first correction 10.37528563
+ok    later solves agree
+ok    rate: all, 21 readings, a1 3.032452167583, a2 -34.38129953, -a1/4 = -0.7581130419, constant 1.97e-24
+ok    lowest D with an exponent 3.00000975
+ok    Choptuik against Gundlach: 155 dimensions, 74.0 to 228.13125, 4.09e-12; 3.5e-08 at 253, 0.049 at 259.9
+ok    largest pivots {50: 494600.0, 100: 10550000000000.0, 200: 1.195e+28, 246: 6.374e+44}, {50: 23.13, 100: 406.1, 200: 1564.0, 246: 875.0}
+ok    weak harmonics, Gundlach over Choptuik - 1: [0.118, 0.112, 0.068, 0.067, 0.066]
+ok    weak harmonics at 50 and 245.6, Gundlach over Choptuik: {50: [0.12090117379780385, 0.004714608190906159], 246: [16.930091185410333, 100791.11905065713]}
+ok    starts from distant dimensions (SECOND_ORDER.md)
+ok    both forms at D 263.6: off by {'Choptuik': '4.35e-7', 'Gundlach': '6.67e-12'}
+ok    radius of the light-cone series at D 68 (LIT_GAPS_DSS.md 2.1)
+ok    orders 130 and 135 (LARGE_D_BASICS.md, D3)
+ok    third form: 134 dimensions, 3.00621875 to 140.0, 4.66e-10; above 3.047 6.33e-13; the others start at 3.00621875
+ok    D = 4 against 80 digits
+ok    solutions and values of the fit inside the enclosures
+ok    points in time
+ok    the exponent's range
+ok    growth 2^97 at D = 100
+ok    theorems ['choptuik_identity', 'gundlach_identity'] stand in MomentumConstraint.lean
+ok    Bland's extrapolation (notes/REF_CHECK.md)
+ok    solver ranges {'RT': (3.00000558527, 60.93043), 'Choptuik tilted': (3.0425, 3.043), 'Choptuik': (3.04315, 73.265722), 'Gundlach': (74.0, 100000.0), 'fit': (217.13125, 5656.85424949)}
+ok    held-out solves against the fit
+ok    least q: 11 dimensions from 4.5, n - 1 + min q at least 0.420; at D 4 (-1.8122, -0.812209)
+ok    orders at the light cone
+ok    rounding in powers of 1 - x^2 (LARGE_D_INNER.md 2 and 4)
+ok    the ranges proved in the math paper
+ok    no uncovered number of three or more digits: []
+PASS

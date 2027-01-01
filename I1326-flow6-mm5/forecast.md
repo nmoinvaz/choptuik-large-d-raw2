@@ -62,3 +62,13 @@ The first run of forecast.py stopped: D 7.5 has no stored row for solution 6. It
 - Solutions 1 to 5 at D 4 (ident/probe.py): size 2.187 4.103 5.889 7.690 9.465; half turns J on the cone 0.63 1.95 3.30 4.70 6.10.
 - Forecast for solution 6: size 11.24, J 7.50, period 22.24; solution 7 would have size 13.0, J 8.9.
 - F changes sign twice per period in solutions 1 to 5 alike, so the count of reversals cannot tell them apart.
+
+## 06:23, acceptance at D 4
+
+- 9 threads after the walk: about 30 minutes. Period 22.39 on the first grid (from D 4.05 at 22.0190). |G2 - G3| 1e-9.
+
+## 07:02, moved starts at D 5 on the second grid
+
+- About 15 minutes. Both return to 16.4794094695 within 1e-11.
+
+Score 07:06: D 4 period 22.3917254830, |G2 - G3| 1.8e-12 (forecast 1e-9). Size 11.236 (11.24), J 7.501 (7.50), period forecast of 22.24 is 0.7 % low; the task's 22.4 is 0.04 % high.

@@ -1,0 +1,6 @@
+sol/dn3_6.txt D 6 start period 1.0462992000000000000e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-12 fine 0.45 unknowns [307, 307, 307, 307, 307, 286, 286, 307, 307, 307, 328, 349, 328, 328, 349, 349, 328, 328, 328, 307]
+  it 0 residual 6.09e-4 (points 6.1e-4 series 5.9e-5) -> 4.12e-6 step 1.000 of 1.61e-3 dh +1.614e-3 period 1.0466220741078055812e+01 next 4.9e-5 dh -4.9e-5  steps 1460 53 s
+  it 1 residual 4.12e-6 (points 4.1e-6 series 5.2e-8) -> 5.31e-9 step 1.000 of 6.34e-5 dh -6.341e-5 period 1.0466093927974459768e+01 next 6.3e-8 dh -5.5e-8  steps 1460 58 s frozen
+  it 2 residual 5.31e-9 (points 5.3e-9 series 9.2e-10) -> 2.69e-14 step 1.000 of 6.30e-8 dh -5.791e-8 period 1.0466093812155614726e+01 next 3.9e-12 dh -3.9e-12  steps 1460 47 s frozen
+  it 3 residual 2.69e-14 (points 2.7e-14 series 2.0e-15) -> 1.97e-23 step 1.000 of 3.92e-12 dh -3.917e-12 period 1.0466093812147779777e+01 next 1.1e-18 dh -8.0e-19  steps 1460 44 s frozen
+SOLVED D 6 period 1.04660938121477797770017e+01 sol/s5_6_G2b.txt 205 s

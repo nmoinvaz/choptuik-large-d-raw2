@@ -1,0 +1,3 @@
+x/g1_5.39.txt D 5.39 start period 1.0032947817229787712e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [307, 307, 307, 307, 307, 307, 307, 307, 328, 349, 307, 328, 349, 349, 349, 328, 328, 328, 307, 307]
+  it 0 residual 2.65e-7 (points 7.5e-11 series 2.6e-7) -> 7.37e-17 step 1.000 of 2.67e-7 dh -3.985e-11 period 1.0032947817150096738e+01 next 1.1e-16 dh +6.7e-19  steps 1220 71 s
+SOLVED D 5.39 period 1.00329478171500967375584e+01 x/g2_5.39.txt 74 s

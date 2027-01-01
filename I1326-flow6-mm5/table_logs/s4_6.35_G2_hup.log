@@ -1,0 +1,5 @@
+s4/sol/g2_6.35.txt D 6.35 start period 7.9051737843441284359e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [286, 286, 286, 286, 286, 286, 286, 286, 286, 307, 307, 286, 286, 307, 307, 307, 307, 307, 307, 286]
+  it 0 residual 4.42e-4 (points 4.4e-4 series 1.4e-4) -> 3.33e-7 step 1.000 of 3.95e-3 dh -3.947e-3 period 7.8972807360400848102e+00 next 2.5e-6 dh -2.5e-6  steps 1022 38 s
+  it 1 residual 3.33e-7 (points 3.3e-7 series 6.4e-8) -> 5.77e-12 step 1.000 of 2.54e-6 dh -2.476e-6 period 7.8972757842938204229e+00 next 2.5e-11 dh +2.5e-11  steps 1022 34 s frozen
+       same matrix: residual 7.68e-17 period 7.8972757843441292732e+00 next 4.2e-16
+SOLVED D 6.35 period 7.89727578434412927316660e+00 s4/sol/x_6.35_up.txt 74 s

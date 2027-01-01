@@ -1,0 +1,3 @@
+sol/s6_7_G2.txt D 7 start period 9.6538211838532594866e+00 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 2.5 fine 0.45 unknowns [307, 307, 307, 307, 286, 286, 286, 286, 286, 286, 286, 307, 307, 328, 286, 307, 328, 328, 328, 307]
+  it 0 residual 1.73e-14 (points 1.7e-14 series 1.4e-17) -> 3.14e-24 step 1.000 of 1.18e-12 dh -7.550e-13 period 9.6538211838517495392e+00 next 2.6e-14 dh -8.8e-16  steps 2518 104 s
+SOLVED D 7 period 9.65382118385174953915946e+00 sol/x_7_cfl.txt 108 s

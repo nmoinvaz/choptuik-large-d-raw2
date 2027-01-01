@@ -1,0 +1,6 @@
+sol/s2_4_G1.txt D 4 start period 7.7040085225124426134e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 264, 264, 264, 281, 298, 298, 281, 298, 298, 298, 298, 281, 281, 264, 264, 264, 264, 247, 247]
+  it 0 residual 1.08e-3 (points 1.1e-3 series 1.1e-4) -> 2.03e-6 step 1.000 of 3.85e-3 dh -3.848e-3 period 7.6963126043744576883e+00 next 3.4e-6 dh -2.0e-6  steps 698 31 s
+  it 1 residual 2.03e-6 (points 2.0e-6 series 1.4e-8) -> 2.09e-11 step 1.000 of 3.42e-6 dh -2.041e-6 period 7.6963085224914119782e+00 next 3.6e-11 dh +1.1e-11  steps 698 21 s frozen
+       same matrix: residual 3.17e-16 period 7.6963085225124430097e+00 next 3.4e-16
+       same matrix: residual 3.87e-21 period 7.6963085225124426133e+00 next 1.0e-20
+SOLVED D 4 period 7.69630852251244261330676e+00 x.txt 53 s

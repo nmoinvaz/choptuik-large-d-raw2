@@ -1,0 +1,5 @@
+x/start_5.39.txt D 5.39 start period 1.0032947816387045137e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 247, 247, 247, 264, 281, 247, 264, 281, 281, 281, 264, 264, 264, 247, 247]
+  it 0 residual 5.99e-2 (points 5.9e-8 series 6.0e-2) -> 5.80e-5 step 1.000 of 4.74e-2 dh +4.690e-5 period 1.0033041611252989214e+01 next 3.2e-4 dh -1.3e-5  steps 765 26 s
+  it 1 residual 5.80e-5 (points 3.4e-9 series 5.8e-5) -> 3.75e-8 step 1.000 of 3.21e-4 dh -4.693e-5 period 1.0032947748408197746e+01 next 1.0e-7 dh +3.4e-8  steps 766 23 s
+  it 2 residual 3.75e-8 (points 3.4e-9 series 3.7e-8) -> 2.33e-15 step 1.000 of 1.00e-7 dh +3.441e-8 period 1.0032947817229787712e+01 next 4.2e-15 dh +3.6e-15  steps 766 23 s frozen
+SOLVED D 5.39 period 1.00329478172297877116845e+01 x/g1_5.39.txt 73 s
