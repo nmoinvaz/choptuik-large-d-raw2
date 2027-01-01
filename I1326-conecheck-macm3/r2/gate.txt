@@ -1,0 +1,12 @@
+$ gate.py r1/known.jsonl 8 161 84 7.927955356294 within 
+ok   D 8 M 161 cone 84 (within): 7.9279553589863, minus stored +2.69e-09, solved True, tail ratio 49672.06185830446
+exit 0
+$ gate.py r1/known.jsonl 8 161 84 7.927955356294 within --mutate=shift
+FAIL D 8 M 161 cone 84 (within): 7.9279553589863, minus stored +1.00e-06, solved True, tail ratio 49672.06185830446
+exit 1
+$ gate.py r2/control.jsonl 8 161 60 7.927955356294 differs 
+ok   D 8 M 161 cone 60 (differs): 7.9279563607864, minus stored +1.00e-06, solved True, tail ratio 59066.58327343203
+exit 0
+$ gate.py r2/control.jsonl 8 161 60 7.927955356294 differs --mutate=shift
+FAIL D 8 M 161 cone 60 (differs): 7.9279563607864, minus stored +0.00e+00, solved True, tail ratio 59066.58327343203
+exit 1
