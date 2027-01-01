@@ -1,0 +1,13 @@
+  D 4: |residue - 1/sqrt(D-1)| 8.4e-02 on grid 1, 8.0e-02 on grid 2, 7.7e-02 on grid 3
+  D 4.5: |residue - 1/sqrt(D-1)| 6.3e-02 on grid 2, 6.3e-02 on grid 3
+  D 5: |residue - 1/sqrt(D-1)| 5.2e-02 on grid 1, 5.3e-02 on grid 2, 5.3e-02 on grid 3
+  D 6: |residue - 1/sqrt(D-1)| 3.8e-02 on grid 1, 3.9e-02 on grid 2
+  D 7: |residue - 1/sqrt(D-1)| 3.0e-02 on grid 1, 3.0e-02 on grid 2
+FAIL F1: largest |residue - 1/sqrt(D-1)| on the finest grid 7.7e-02, at D 4 grid 3, 12 states
+  D 4: largest |K6/Kk - 1| 0.24 % (solution 3, grid 2), against solutions [2, 3, 4]
+  D 4.5: largest |K6/Kk - 1| 0.16 % (solution 3, grid 3), against solutions [3, 4]
+  D 5: largest |K6/Kk - 1| 0.09 % (solution 4, grid 1), against solutions [3, 4]
+  D 6: largest |K6/Kk - 1| 0.11 % (solution 3, grid 2), against solutions [3, 4, 5]
+  D 7: largest |K6/Kk - 1| 0.33 % (solution 3, grid 2), against solutions [3, 5]
+PASS F2: largest |K6/Kk - 1| 0.33 %, at D 7 against solution 3
+PASS F3: area - 2 arcoth sqrt(3) at D 4: grid 1 -6.70e-06, grid 2 -6.70e-06, grid 3 -6.70e-06

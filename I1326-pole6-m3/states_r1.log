@@ -1,0 +1,41 @@
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 203, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ~~^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/pole6/solver/newmath/reversal_panels.py", line 120, in read_one
+    S = R.from_rt(Q, st)
+  File "/Users/nathan/Worktrees/choptuik-large-d/pole6/solver/newmath/reversal.py", line 209, in from_rt
+    c = Q.cone_rt(st)
+  File "/Users/nathan/Worktrees/choptuik-large-d/pole6/solver/newmath/quiet_interval.py", line 174, in cone_rt
+    assert abs(w.mean() - Delta / (4 * np.pi)) < 1e-9, (w.mean(), Delta / (4 * np.pi))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (np.float64(0.27237704808557417), np.float64(0.2723770419937079))
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/nathan/Worktrees/choptuik-large-d/pole6/solver/newmath/reversal_panels.py", line 332, in <module>
+    sys.exit(states(*ARGS[1:4]) if what == "states" else check() if what == "check" else table() if what == "table" else plot() if what == "plot" else __doc__)
+             ~~~~~~^^^^^^^^^^^^
+  File "/Users/nathan/Worktrees/choptuik-large-d/pole6/solver/newmath/reversal_panels.py", line 166, in states
+    got = list(pool.map(read_one, [(*key, path, binary) for key, path in sorted(jobs.items())]))
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 617, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+AssertionError: (np.float64(0.27237704808557417), np.float64(0.2723770419937079))

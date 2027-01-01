@@ -1,0 +1,16 @@
+solution=3 D=4 grid=2 half_period=5.6624861727 delta=0.18048308 delta_error=2.2849889e-06 strength=1.0033171 strength_error=0.0038140397 reach=16.164436 delta_fraction=0.18057151 strength_fraction=1.0106672 rate_after=4.1059811 rate_before=3.2797643 K_s=1.1471677 area=1.3154964 area_miss=-0.00146
+solution=3 D=4 grid=3 half_period=5.6624861727 delta=0.18047913 delta_error=6.7909589e-07 strength=0.9981436 strength_error=0.00029703501 reach=22.991629 delta_fraction=0.18053988 strength_fraction=1.0104588 rate_after=4.1059811 rate_before=3.2797643 K_s=1.1471426 area=1.3154964 area_miss=-0.00146
+solution=4 D=4 grid=1 half_period=7.5057595260 delta=0.16921319 delta_error=5.0447095e-05 strength=1.0212806 strength_error=0.010168768 reach=10.018547 delta_fraction=0.16940149 strength_fraction=1.017123 rate_after=4.4594097 rate_before=3.4385217 K_s=1.1476763 area=1.317218 area_miss=0.00026
+solution=4 D=4 grid=2 half_period=7.5057595259 delta=0.16921485 delta_error=2.4203479e-06 strength=1.0042608 strength_error=0.0039043482 reach=15.41843 delta_fraction=0.16928949 strength_fraction=1.0101749 rate_after=4.459407 rate_before=3.4385217 K_s=1.1476872 area=1.317218 area_miss=0.00026
+solution=5 D=6.25 grid=2 half_period=4.9093154288 delta=0.2793638 delta_error=1.4640026e-06 strength=0.99993648 strength_error=0.00059848408 reach=18.825689 delta_fraction=0.27940413 strength_fraction=1.0042502 rate_after=2.0584023 rate_before=1.8860167 K_s=1.2612108 area=0.94105528 area_miss=0.00542
+solution=5 D=6.25 grid=3 half_period=4.9093154288 delta=0.27936369 delta_error=6.3254332e-07 strength=0.999969 strength_error=0.0002996439 reach=24.204456 delta_fraction=0.27938642 strength_fraction=1.0029385 rate_after=2.0584023 rate_before=1.8860167 K_s=1.2612103 area=0.94105528 area_miss=0.00542
+solution=5 D=7 grid=2 half_period=4.1391430926 delta=0.28853099 delta_error=1.4402318e-06 strength=0.99992418 strength_error=0.00054801453 reach=17.346828 delta_fraction=0.28857745 strength_fraction=1.0043009 rate_after=1.8717393 rate_before=1.7564591 K_s=1.281474 area=0.88107578 area_miss=0.0141
+solution=5 D=7 grid=3 half_period=4.1391430926 delta=0.28853094 delta_error=5.3348315e-07 strength=0.99998629 strength_error=0.00022780155 reach=24.373389 delta_fraction=0.28854536 strength_fraction=1.0020659 rate_after=1.8717393 rate_before=1.7564591 K_s=1.2814738 area=0.88107578 area_miss=0.0141
+PASS solution 3 D 4 grid 2: delta 0.18048308 against 0.18047982 (+1.8e-05), K_s 1.147168 against 1.147147
+PASS solution 3 D 4 grid 3: delta 0.18047913 against 0.18047982 (-3.8e-06), K_s 1.147143 against 1.147147
+PASS solution 4 D 4 grid 1: delta 0.16921319 against 0.16921120 (+1.2e-05), K_s 1.147676 against 1.147663
+PASS solution 4 D 4 grid 2: delta 0.16921485 against 0.16921120 (+2.2e-05), K_s 1.147687 against 1.147663
+PASS solution 5 D 6.25 grid 2: delta 0.27936380 against 0.27936392 (-4.3e-07), K_s 1.261211 against 1.261211
+PASS solution 5 D 6.25 grid 3: delta 0.27936369 against 0.27936392 (-8.2e-07), K_s 1.261210 against 1.261211
+PASS solution 5 D 7 grid 2: delta 0.28853099 against 0.28853115 (-5.5e-07), K_s 1.281474 against 1.281475
+PASS solution 5 D 7 grid 3: delta 0.28853094 against 0.28853115 (-7.3e-07), K_s 1.281474 against 1.281475
