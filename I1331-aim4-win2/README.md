@@ -14,6 +14,7 @@ notes/AIM_TUNE_D4.md.
 | `float/` | the float64 borders the double-double runs start from |
 | `plus/` | borders and outcome-against-p tables with ε > 0, and the bisections that found the false split |
 | `d12/` | the D = 12 borders with ε < 0 |
+| `mode3/` | float64 bisections of the mode 3, ε = +10⁻⁴ split: horizon threshold (`bh`), data margin (`m`), cut width (`k`), and the two sides compared |
 | `solution3/` | starts on solution 3, not solved |
 | `void/` | rounds that failed for a fault of the method or were replaced, each described in `forecast.md`; not used by any number |
 | `scripts/` | the shell and Python scripts of the runs and side checks; paths in them are those of the machine |

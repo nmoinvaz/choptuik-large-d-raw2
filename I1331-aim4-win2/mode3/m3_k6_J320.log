@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\nathan\Source\out-aim4\sides.py", line 16, in <module>
+    assert a['why'] != 'collapse' and b['why'] == 'collapse', (a['why'], b['why'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('disperse', 'late')
