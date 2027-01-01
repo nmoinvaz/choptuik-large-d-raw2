@@ -1,0 +1,13 @@
+== s1
+pass  phi differs by 4.4e-14 of its largest value at 408 radii up to R1 (bar 1e-07); R1 0.460494726374352, stored 0.460855573608403 (stored too large by +0.078%)
+compare exit 0
+== s2
+pass  phi differs by 2.1e-14 of its largest value at 406 radii up to R1 (bar 1e-07); R1 0.440453669416552, stored 0.443409911285886 (stored too large by +0.671%)
+compare exit 0
+Traceback (most recent call last):
+  File "C:\Users\nathan\Source\out-aim3\reach_test.py", line 4, in <module>
+    sys.path.insert(0, sys.argv[1])
+                       ~~~~~~~~^^^
+IndexError: list index out of range
+s1_D12.npz: two-step R1 0.4608555736084781, stored R1 0.4608555736084031
+s2_D12.npz: two-step R1 0.44340991128565294, stored R1 0.44340991128588614
