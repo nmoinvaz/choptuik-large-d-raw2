@@ -29,3 +29,8 @@ The first run of forecast.py stopped: D 7.5 has no stored row for solution 6. It
 
 - The walk reached D 5.85 in 36 minutes. D 5.8 stalled and then solved with damped steps. Newton now has 30 steps and the goal 1e-13 (its floor is 1e-15 near D 6).
 - Time left for D 5.8 to 4: 18 points or more at 2 to 4 minutes, 40 to 90 minutes.
+
+## 04:20, walk restarted
+
+- Four nodes: 2 of 5 steps of 0.1 ran away below D 5.6; 28 pieces and a smaller largest step did not help. Five nodes, steps of 0.05 growing after two successes.
+- Time: 28 points from D 5.4 to 4 at 2.5 minutes, about 70 minutes.

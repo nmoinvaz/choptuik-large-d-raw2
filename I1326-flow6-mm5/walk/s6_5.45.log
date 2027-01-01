@@ -1,0 +1,14 @@
+walk/s6_5.45_start.txt D 5.45 start period 1.4460801458201147976e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [298, 281, 281, 281, 281, 264, 264, 264, 264, 264, 264, 264, 281, 298, 315, 298, 315, 315, 298, 298]
+  it 0 residual 3.35e-4 (points 3.3e-4 series 1.1e-4) -> 1.58e-2 step 0.500 of 8.85e-2 dh -1.223e-3 period 1.4459578628361246936e+01 next 5.8e-2 dh -1.7e-3  steps 1091 17 s
+  it 1 residual 1.58e-2 (points 1.6e-2 series 6.6e-5) -> 1.37e-2 step 0.500 of 5.97e-2 dh +5.668e-5 period 1.4459635307735438804e+01 next 1.9e-2 dh -1.2e-3  steps 1076 17 s
+  it 2 residual 1.37e-2 (points 1.4e-2 series 8.2e-5) -> 6.86e-3 step 0.500 of 1.20e-2 dh -1.791e-3 period 1.4457844076107364578e+01 next 6.6e-3 dh -9.8e-4  steps 1076 16 s
+  it 3 residual 6.86e-3 (points 6.9e-3 series 4.2e-5) -> 3.57e-3 step 0.500 of 1.29e-2 dh -1.260e-3 period 1.4456583939149737693e+01 next 7.8e-3 dh -7.0e-4  steps 1078 16 s
+  it 4 residual 3.57e-3 (points 3.6e-3 series 2.1e-5) -> 6.10e-4 step 1.000 of 1.11e-2 dh -8.536e-4 period 1.4454876723842051122e+01 next 2.4e-3 dh -1.1e-4  steps 1075 15 s
+  it 5 residual 6.10e-4 (points 6.1e-4 series 4.8e-6) -> 7.77e-5 step 1.000 of 3.93e-3 dh +2.088e-3 period 1.4459051824315712049e+01 next 1.3e-3 dh +1.3e-3  steps 1073 17 s
+  it 6 residual 7.77e-5 (points 7.8e-5 series 1.9e-7) -> 2.51e-7 step 1.000 of 8.49e-4 dh +8.491e-4 period 1.4460750037468794679e+01 next 4.8e-5 dh +4.8e-5  steps 1073 18 s
+  it 7 residual 2.51e-7 (points 2.5e-7 series 2.2e-8) -> 1.13e-8 step 1.000 of 5.51e-5 dh +4.973e-5 period 1.4460849496866704148e+01 next 3.6e-7 dh -3.6e-7  steps 1073 18 s frozen
+       same matrix: residual 1.04e-10 period 1.4460848768410179631e+01 next 2.1e-9
+       same matrix: residual 1.18e-12 period 1.4460848767832223140e+01 next 6.4e-11
+       same matrix: residual 3.04e-14 period 1.4460848767908758510e+01 next 8.3e-13
+       same matrix: residual 3.96e-16 period 1.4460848767907775634e+01 next 1.1e-14
+SOLVED D 5.45 period 1.44608487679077756336881e+01 walk/s6_5.45.txt 135 s

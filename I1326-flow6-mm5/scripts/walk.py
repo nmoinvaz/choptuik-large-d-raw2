@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""walk.py THREADS LOWEST_D: solution 6 downward in D on the first grid, each D from the polynomial through the four nearest solved ones.
+"""walk.py THREADS LOWEST_D: solution 6 downward in D on the first grid, each D from the polynomial through the five nearest solved ones.
 
-State: walk/points.csv (rerun to resume). A step is halved when the predicted start's residual is above 1e-2 or Newton does not end
+State: walk/points.csv (rerun to resume). A step doubles (up to 0.1) after two successes. It is halved when the predicted start's residual is above 1e-2 or Newton does not end
 in SOLVED. It stops when a period misses its prediction by more than --miss (default 2e-3), or when the step falls below 0.01."""
 import csv, os, subprocess, sys, time
 from decimal import Decimal as Dec
@@ -9,7 +9,8 @@ from decimal import Decimal as Dec
 O = "/Users/nathan/Source/out-flow6"
 P = O + "/bin/flow_period"
 G1 = "n0=20 nn=24 nf=18 k=50".split()
-STEP, SMALL = Dec("0.1"), Dec("0.01")
+STEP, SMALL = Dec("0.1"), Dec("0.005")
+NODES = 5
 STOPS = [Dec(v) for v in ("7", "6", "5", "4.5", "4")]
 FIELDS = ["D", "period", "start_period", "miss", "start_residual", "points_residual", "series_residual", "iterations", "seconds", "nodes", "pieces", "file"]
 
@@ -47,7 +48,7 @@ def solve(th, start, out, log, d, pieces):
     """(period, start period, start residual, points, series, iterations) or (None, why)"""
     cmd = ["nice", "-n", "10", P, "solve", start, out, f"d={d}", *G1, "it=30", "tol=1e-13"] + ([f"pieces={pieces}"] if pieces else [])
     p = subprocess.Popen(cmd, cwd=O, env=env(th), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-    first, its, res = None, 0, None
+    first, its, res, r0 = None, 0, None, None
     with open(log, "w") as f:
         for line in p.stdout:
             f.write(line)
@@ -62,10 +63,10 @@ def solve(th, start, out, log, d, pieces):
                         p.kill()
                         p.wait()
                         return None, f"start residual {res[0]}"
-            if line.startswith("  it ") and float(line.split(" of ")[1].split()[0]) > 1:
+            if line.startswith("  it ") and (float(line.split(" of ")[1].split()[0]) > 1 or float(line.split()[3]) > 30 * float(res[0])):
                 p.kill()
                 p.wait()
-                return None, "Newton's step above 1: it runs away"
+                return None, "it runs away: step above 1 or residual 30 times the start's"
             if line.startswith("SOLVED"):
                 first = line.split()[4]
     p.wait()
@@ -78,14 +79,14 @@ def main():
     th, low = int(sys.argv[1]), Dec(sys.argv[2])
     miss_max = next((float(a.split("=")[1]) for a in sys.argv if a.startswith("--miss=")), 2e-3)
     rows = points()
-    step, pieces = STEP, None
+    step, pieces, good = Dec(next((a.split("=")[1] for a in sys.argv if a.startswith("--step=")), STEP)), None, 0
     while True:
         last = min(Dec(r["D"]) for r in rows)
         if last <= low:
             say("DONE", last)
             return
         d = max([last - step, low] + [s for s in STOPS if s < last])
-        near = sorted(rows, key=lambda r: abs(Dec(r["D"]) - d))[:4]
+        near = sorted(rows, key=lambda r: abs(Dec(r["D"]) - d))[:NODES]
         tag = f"walk/s6_{d.normalize():f}"
         t0 = time.time()
         q = subprocess.run(["nice", "-n", "10", P, "predict", tag + "_start.txt", *[r["file"] for r in near], f"d={d}", "cmin=-2"], cwd=O, env=env(th), capture_output=True, text=True)
@@ -95,7 +96,7 @@ def main():
             r = solve(th, tag + "_start.txt", tag + ".txt", O + "/" + tag + ".log", d, pieces)
         if r[0] is None:
             say("HALVE", f"D {d}", f"step {d - last}", r[1])
-            step = (last - d) / 2
+            step, good = (last - d) / 2, 0
             if step < SMALL:
                 say("STOP step below 0.01 at D", d)
                 sys.exit(1)
@@ -110,7 +111,9 @@ def main():
             sys.exit(1)
         rows.append(row)
         save(rows)
-        step = min(STEP, step * 2)
+        good += 1
+        if good >= 2:
+            step, good = min(STEP, step * 2), 0
 
 
 main()

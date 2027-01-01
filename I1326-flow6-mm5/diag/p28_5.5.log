@@ -1,0 +1,17 @@
+diag/s6_5.5_start.txt D 5.5 start period 1.4253725563848201982e+01 pieces 28 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [281, 281, 281, 281, 281, 264, 264, 264, 264, 264, 264, 264, 264, 264, 264, 264, 264, 281, 298, 315, 315, 298, 315, 315, 315, 298, 298, 298]
+  it 0 residual 5.47e-4 (points 5.5e-4 series 1.0e-4) -> 3.95e-2 step 0.500 of 2.14e-1 dh -1.538e-3 period 1.4252187112795756752e+01 next 1.3e-1 dh -3.6e-3  steps 1159 33 s
+  it 1 residual 3.95e-2 (points 3.9e-2 series 1.3e-4) -> 3.05e-2 step 0.250 of 1.10e-1 dh -3.406e-3 period 1.4250484198304039745e+01 next 8.5e-2 dh -2.5e-3  steps 1139 37 s
+  it 2 residual 3.05e-2 (points 3.0e-2 series 1.1e-4) -> 1.80e-2 step 0.500 of 7.21e-2 dh -4.116e-3 period 1.4246368324016477725e+01 next 2.9e-2 dh -3.7e-3  steps 1124 34 s
+  it 3 residual 1.80e-2 (points 1.8e-2 series 7.6e-5) -> 5.76e-3 step 1.000 of 4.41e-2 dh -5.482e-3 period 1.4235403560831131283e+01 next 1.3e-2 dh -3.5e-3  steps 1120 32 s
+  it 4 residual 5.76e-3 (points 5.8e-3 series 1.7e-5) -> 5.08e-3 step 0.125 of 1.31e-1 dh -1.312e-1 period 1.4202598311994770239e+01 next 7.4e-2 dh -7.4e-2  steps 1117 38 s
+  it 5 residual 5.08e-3 (points 5.1e-3 series 1.6e-5) -> 3.89e-3 step 0.250 of 1.01e-1 dh -1.013e-1 period 1.4151956910436127087e+01 next 4.7e-2 dh -4.7e-2  steps 1110 35 s
+  it 6 residual 3.89e-3 (points 3.9e-3 series 1.6e-5) -> 2.96e-3 step 0.250 of 1.08e-1 dh -1.083e-1 period 1.4097805132129013282e+01 next 6.8e-2 dh -6.8e-2  steps 1106 36 s
+  it 7 residual 2.96e-3 (points 3.0e-3 series 2.1e-5) -> 2.26e-3 step 0.250 of 1.26e-1 dh -1.258e-1 period 1.4034888231738812081e+01 next 7.6e-2 dh -7.6e-2  steps 1113 33 s
+  it 8 residual 2.26e-3 (points 2.3e-3 series 3.3e-5) -> 2.66e-3 step 0.500 of 1.26e-1 dh -1.256e-1 period 1.3909302696684370680e+01 next 8.2e-2 dh +8.2e-2  steps 1105 34 s
+  it 9 residual 2.66e-3 (points 2.7e-3 series 8.4e-5) -> 2.73e-3 step 1.000 of 6.96e-2 dh -6.959e-2 period 1.3770130082753709006e+01 next 1.4e-2 dh -1.4e-2  steps 1099 34 s
+  it 10 residual 2.73e-3 (points 2.7e-3 series 8.7e-5) -> 4.72e-3 step 0.500 of 1.53e-1 dh -1.526e-1 period 1.3617577499220774219e+01 next 2.4e-3 dh +6.5e-4  steps 1093 33 s
+  it 11 residual 4.72e-3 (points 4.7e-3 series 1.5e-4) -> 4.75e-3 step 0.500 of 1.20e-1 dh -1.197e-1 period 1.3497841475223083587e+01 next 7.5e-2 dh -7.5e-2  steps 1083 32 s
+  it 12 residual 4.75e-3 (points 4.8e-3 series 1.3e-4) -> 1.11e-2 step 0.500 of 2.33e-1 dh -2.332e-1 period 1.3264594183525622905e+01 next 1.0e-1 dh +1.0e-1  steps 1069 43 s
+  it 13 residual 1.11e-2 (points 1.1e-2 series 2.9e-4) -> 1.48e-2 step 1.000 of 1.42e-1 dh -1.416e-1 period 1.2981430747019196439e+01 next 2.5e-2 dh -2.5e-2  steps 1053 31 s
+  it 14 residual 1.48e-2 (points 1.5e-2 series 3.2e-4) -> 2.61e-2 step 0.453 of 3.31e-1 dh -3.310e-1 period 1.2681430747019196440e+01 next 6.0e-2 dh -6.0e-2  steps 1028 32 s
+Terminated: 15             RAYON_NUM_THREADS=$th nice -n 10 "$P" "$@"

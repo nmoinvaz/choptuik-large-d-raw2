@@ -4,3 +4,6 @@ walk/s6_5.7_start.txt D 5.7 start period 1.3460223846114789052e+01 pieces 20 Spe
   it 2 residual 7.44e-5 (points 7.4e-5 series 1.8e-5) -> 3.73e-5 step 0.500 of 5.41e-4 dh -7.270e-5 period 1.3460037388608934456e+01 next 3.7e-4 dh -2.9e-5  steps 1058 20 s
   it 3 residual 3.73e-5 (points 3.7e-5 series 9.1e-6) -> 2.94e-6 step 1.000 of 6.22e-4 dh -1.861e-5 period 1.3460000172530330668e+01 next 1.4e-4 dh +2.2e-6  steps 1058 18 s
   it 4 residual 2.94e-6 (points 2.9e-6 series 3.6e-9) -> 1.54e-7 step 1.000 of 1.72e-4 dh +1.053e-4 period 1.3460210770339001032e+01 next 1.7e-7 dh +3.6e-8  steps 1057 18 s
+  it 5 residual 1.54e-7 (points 1.5e-7 series 3.0e-10) -> 2.57e-13 step 1.000 of 1.74e-7 dh +2.324e-8 period 1.3460210816817773031e+01 next 7.7e-11 dh -7.7e-11  steps 1057 17 s frozen
+       same matrix: residual 9.02e-17 period 1.3460210816664771954e+01 next 2.6e-14
+SOLVED D 5.7 period 1.34602108166647719541185e+01 walk/s6_5.7.txt 114 s
