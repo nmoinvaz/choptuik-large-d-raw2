@@ -1,0 +1,64 @@
+solve on M 96 from period 3.4488978546305602
+start: max|res| 1.709e-1 period 3.4488978546305602 -1.147e-16  (1 s)
+  factors  (3 s)
+  solve: 2 products, last change 3.0e-10, period -3.423e-3, largest field 4.3e-1  (5 s)
+  solve: 2 products, last change 3.5e-10, period -2.163e-5, largest field 6.3e-3  (8 s)
+it 1 lambda 1: max|res| 5.910e-4 max|step| 3.358e-2 period 3.4454744849062018 +3.455e-17  (8 s)
+  factors  (10 s)
+  solve: 2 products, last change 1.3e-10, period -2.208e-5, largest field 6.6e-3  (12 s)
+  solve: 2 products, last change 1.0e-10, period -4.913e-10, largest field 7.7e-7  (16 s)
+it 2 lambda 1: max|res| 1.206e-7 max|step| 5.095e-4 period 3.4454524027196332 +1.311e-16  (16 s)
+  factors  (19 s)
+  solve: 2 products, last change 3.1e-10, period -4.913e-10, largest field 7.7e-7  (21 s)
+  solve: 2 products, last change 3.2e-10, period -2.706e-19, largest field 4.6e-15  (24 s)
+it 3 lambda 1: max|res| 4.424e-16 max|step| 4.652e-8 period 3.4454524022283319 -1.804e-16  (24 s)
+  factors  (27 s)
+  solve: 2 products, last change 1.6e-10, period -2.706e-19, largest field 4.6e-15  (30 s)
+  solve: 2 products, last change 2.0e-10, period -2.520e-27, largest field 3.1e-24  (33 s)
+it 4 lambda 1: max|res| 2.712e-27 max|step| 2.392e-16 period 3.4454524022283319 -1.807e-16  (33 s)
+stop: TolDz
+converged period 3.4454524022283319 -1.806568e-16 max|res| 2.712e-27 after 4 steps
+solve on M 96 from period 3.4420069498261032
+start: max|res| 1.701e-1 period 3.4420069498261032 +1.975e-16  (1 s)
+  factors  (5 s)
+  solve: 2 products, last change 1.9e-10, period +3.468e-3, largest field 4.2e-1  (7 s)
+  solve: 2 products, last change 1.7e-10, period -2.340e-5, largest field 7.5e-3  (10 s)
+it 1 lambda 1: max|res| 5.740e-4 max|step| 3.253e-2 period 3.4454753088033425 -4.242e-17  (10 s)
+  factors  (13 s)
+  solve: 2 products, last change 1.2e-10, period -2.291e-5, largest field 7.2e-3  (15 s)
+  solve: 2 products, last change 1.0e-10, period -5.179e-10, largest field 8.2e-7  (17 s)
+it 2 lambda 1: max|res| 1.414e-7 max|step| 5.532e-4 period 3.4454524027462319 +2.085e-16  (17 s)
+  factors  (19 s)
+  solve: 2 products, last change 1.4e-10, period -5.179e-10, largest field 8.2e-7  (21 s)
+  solve: 2 products, last change 1.1e-10, period -3.074e-19, largest field 5.4e-15  (24 s)
+it 3 lambda 1: max|res| 4.977e-16 max|step| 4.841e-8 period 3.4454524022283319 -1.804e-16  (24 s)
+  factors  (27 s)
+  solve: 2 products, last change 1.2e-10, period -3.074e-19, largest field 5.4e-15  (29 s)
+  solve: 2 products, last change 1.8e-10, period +1.640e-28, largest field 5.5e-24  (33 s)
+it 4 lambda 1: max|res| 1.365e-27 max|step| 2.788e-16 period 3.4454524022283319 -1.807e-16  (33 s)
+stop: TolDz
+converged period 3.4454524022283319 -1.806625e-16 max|res| 1.365e-27 after 4 steps
+solve on M 128 from period 3.4488978546305602
+start: max|res| 1.710e-1 period 3.4488978546305602 -1.147e-16  (2 s)
+  factors  (8 s)
+  solve: 2 products, last change 5.6e-10, period -3.423e-3, largest field 4.3e-1  (12 s)
+  solve: 2 products, last change 9.3e-10, period -2.163e-5, largest field 6.3e-3  (18 s)
+it 1 lambda 1: max|res| 5.921e-4 max|step| 3.366e-2 period 3.4454744855569759 -1.278e-17  (18 s)
+  factors  (24 s)
+  solve: 2 products, last change 6.5e-10, period -2.208e-5, largest field 6.6e-3  (28 s)
+  solve: 2 products, last change 6.5e-10, period -4.912e-10, largest field 7.7e-7  (33 s)
+it 2 lambda 1: max|res| 1.216e-7 max|step| 5.102e-4 period 3.4454524027190372 -9.036e-17  (33 s)
+  factors  (38 s)
+  solve: 2 products, last change 4.6e-10, period -4.912e-10, largest field 7.7e-7  (41 s)
+  solve: 2 products, last change 3.6e-10, period -2.712e-19, largest field 4.6e-15  (46 s)
+it 3 lambda 1: max|res| 4.448e-16 max|step| 4.634e-8 period 3.4454524022278212 -5.086e-17  (46 s)
+  factors  (50 s)
+  solve: 2 products, last change 8.3e-10, period -2.712e-19, largest field 4.6e-15  (53 s)
+  solve: 2 products, last change 7.8e-10, period +3.841e-27, largest field 2.4e-23  (58 s)
+it 4 lambda 1: max|res| 4.400e-27 max|step| 2.387e-16 period 3.4454524022278212 -5.113e-17  (58 s)
+stop: TolDz
+converged period 3.4454524022278212 -5.113307e-17 max|res| 4.400e-27 after 4 steps
+trial same grid from 3.4488978546305602: 3.4454524022283319 -1.806568e-16
+trial same grid from 3.4420069498261032: 3.4454524022283319 -1.806625e-16
+trial finer grid from 3.4488978546305602: 3.4454524022278212 -5.113307e-17
+confirm: accepted; the two starts differ by 5.736e-21, the finer grid by 5.106e-13

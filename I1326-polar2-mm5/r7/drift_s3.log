@@ -1,0 +1,4 @@
+M 320 S 48 map 0.003 steps 16 refine 0:8,1:4,-1:4,-2:2 stages 5 threads 3 mutate none move 0 scale 0 unknowns 30817
+linear: f64 solve leaves 3.3e6 of a right side of size 1
+weak: sigma 2.201e-18 8.870e-18 8.561e-17; per residual of 2-norm 1 the period moves 8.546e11, along the three weakest 8.536e11 6.148e9 1.523e10
+drift: period moves 3.221e13 per unit of residual at worst, 8.546e11 for random signs; this state's residual moves it by 1.7e-1; solve 3.221e13 agrees

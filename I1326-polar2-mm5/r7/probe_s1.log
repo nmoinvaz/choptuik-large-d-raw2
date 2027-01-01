@@ -1,0 +1,19 @@
+M 96 S 32 map 0.1 steps 6 refine none stages 5 threads 1 mutate none move 0 scale 0 unknowns 6209
+  factors  (6 s)
+  solve: 2 products, last change 7.4e-11, period +8.726e-13, largest field 5.4e-5  (8 s)
+probe: max|r| 1.348e-4, step: largest field 5.351e-5
+probe: e 1e-0: max|r(z + e dz) - (1 - e) r| 8.312e-11  (10 s)
+probe: e 1e-1: max|r(z + e dz) - (1 - e) r| 8.312e-13  (11 s)
+probe: e 1e-2: max|r(z + e dz) - (1 - e) r| 8.312e-15  (12 s)
+probe: e 1e-3: max|r(z + e dz) - (1 - e) r| 8.312e-17  (14 s)
+probe: e 1e-4: max|r(z + e dz) - (1 - e) r| 8.312e-19  (15 s)
+probe: e 1e-5: max|r(z + e dz) - (1 - e) r| 8.312e-21  (17 s)
+probe: e 1e-6: max|r(z + e dz) - (1 - e) r| 8.312e-23  (18 s)
+probe: e 1e-7: max|r(z + e dz) - (1 - e) r| 8.307e-25  (20 s)
+probe: e 1e-8: max|r(z + e dz) - (1 - e) r| 8.450e-27  (21 s)
+probe: e 1e-9: max|r(z + e dz) - (1 - e) r| 1.760e-27  (23 s)
+probe: e 1e-10: max|r(z + e dz) - (1 - e) r| 1.288e-27  (24 s)
+probe: e 1e-11: max|r(z + e dz) - (1 - e) r| 1.768e-27  (25 s)
+probe: e 1e-12: max|r(z + e dz) - (1 - e) r| 1.909e-27  (27 s)
+probe: the rest falls as e^2.00: the step is Newton's
+probe: largest e tried with the rest below e max|r|: 1e0

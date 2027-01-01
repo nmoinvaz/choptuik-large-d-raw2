@@ -1,0 +1,12 @@
+solution 1: drift at most 1.6e+05, own residual moves the period by 2.4e-27
+solution 1: period 3.4454524023278 on 4 grids, last change 9.9e-11, from the flow program +1.0e-10
+    M 96, start moved by -0.001: +0.0e+00
+    M 96, start moved by +0.001: +0.0e+00
+solution 2: drift at most 8.3e+11, own residual moves the period by 1.7e-18
+solution 2: period 7.6963086225142 on 4 grids, last change 1.0e-07, from the flow program +1.0e-07
+    M 224, start moved by -0.001: +3.2e-13
+    M 224, start moved by +0.001: -3.2e-13
+FAIL solution 1: grids differ
+FAIL solution 1: differs from the flow program
+FAIL solution 2: grids differ
+FAIL solution 2: differs from the flow program

@@ -1,0 +1,7 @@
+M 320 S 48 map 0.003 steps 16 refine 0:8,1:4,-1:4,-2:2 stages 5 threads 2 mutate none move -0.001 scale -0.001 unknowns 30817
+start: max|res| 5.061e3 period 11.313654050408893 -2.831e-16  (31 s)
+  factors  (216 s)
+  solve: 12 products, last change 3.5e-11, period -1.730e-1, largest field 1.5e4  (553 s)
+  solve: 11 products, last change 1.9e-12, period +4.513e2, largest field 1.3e8  (886 s)
+stop: Refused
+NOT converged period 11.313654050408893 -2.831118e-16 max|res| 5.061e3 momentum 5.236e-9 tail 9.256e-8 max|ln a^2| 0.793 a^2(cone) 1.989 seconds 886

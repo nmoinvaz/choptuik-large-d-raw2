@@ -1,0 +1,2 @@
+/Users/nathan/Worktrees/choptuik-large-d/polar2/solver/newmath/polar_period/target/release/polar_period /Users/nathan/Source/out-second5/rust/r2/m320_0.003.ops /Users/nathan/Source/out-second5/rust/r2/s3_start.txt /Users/nathan/Source/out-second5/rust/r2/s3_M320.state --threads 3 --maxit 20 --steps 16 --refine 0:8,1:4,-1:4,-2:2 --weight field > /Users/nathan/Source/out-second5/rust/r2/s3_M320.log
+  it 7 lambda 0.027985698250603326: max|res| 1.006e-1 max|step| 9.996e1 period 11.325023420026342 +2.640e-16  (3073 s)

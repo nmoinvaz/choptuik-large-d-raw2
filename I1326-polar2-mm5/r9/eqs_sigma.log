@@ -1,0 +1,11 @@
+ok    tt equation: a_r/a = (1-a^2)/(2r) + r(Phi^2+Pi^2)/2
+ok    rr equation: alpha_r/alpha = a_r/a + (a^2-1)/r
+ok    tr equation: a_t = r alpha Phi Pi
+ok    box phi = 0 is Pi_t = (r^2 alpha Phi / a)_r / r^2
+ok    v equation: Phi_t = (b Pi)_r
+ok    U equation: Pi_t = (r^2 b Phi)_r / r^2
+FAIL  sigma: ln(alpha a)_r = r (Phi^2 + Pi^2)
+      remainder: z*(z**2*v(tau, z)**2 + U(tau, z)**2)*exp(tau)/10000
+ok    beta: (z b)_z = g is the rr minus the tt equation
+ok    momentum: lambda_tau + 2 y lambda_y - y b v U = 0 is a_t = r alpha Phi Pi
+checks failed: 1

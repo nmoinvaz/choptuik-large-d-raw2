@@ -1,0 +1,20 @@
+M 288 S 32 map 0.01 steps 16 refine 0:8,1:4,-1:4,-2:2 stages 5 threads 3 mutate none move 0 scale 0 unknowns 18497
+start: max|res| 1.036e-8 period 7.6963095344048051 +3.501e-16  (13 s)
+  factors  (76 s)
+  solve: 5 products, last change 2.9e-10, period -1.011e-6, largest field 6.3e-4  (137 s)
+  solve: 5 products, last change 1.1e-12, period -9.488e-10, largest field 2.0e-6  (211 s)
+it 1 lambda 1: max|res| 4.850e-9 max|step| 4.556e-5 period 7.6963085234667199 -3.935e-16  (211 s)
+  factors  (281 s)
+  solve: 5 products, last change 9.8e-12, period -9.525e-10, largest field 2.0e-6  (350 s)
+  solve: 5 products, last change 6.6e-11, period -1.948e-15, largest field 3.9e-12  (418 s)
+it 2 lambda 1: max|res| 9.180e-14 max|step| 2.293e-7 period 7.6963085225142311 -4.204e-16  (418 s)
+  factors  (482 s)
+  solve: 5 products, last change 2.4e-14, period -1.948e-15, largest field 3.9e-12  (541 s)
+  solve: 5 products, last change 3.5e-10, period +3.846e-18, largest field 7.7e-15  (611 s)
+it 3 lambda 1: max|res| 7.656e-24 max|step| 4.602e-13 period 7.6963085225142285 +2.966e-16  (611 s)
+  factors  (676 s)
+  solve: 5 products, last change 3.2e-10, period +3.846e-18, largest field 7.7e-15  (737 s)
+  solve: 5 products, last change 5.6e-10, period +6.621e-19, largest field 1.1e-15  (811 s)
+it 4 lambda 1: max|res| 1.029e-23 max|step| 8.982e-16 period 7.6963085225142285 +3.004e-16  (811 s)
+stop: Floor { cut: 0.7441471448813971, dz: 7.705557246903419e-15 }
+converged period 7.6963085225142285 +3.004037e-16 max|res| 1.029e-23 momentum 1.098e-20 tail 8.111e-13 max|ln a^2| 0.797 a^2(cone) 1.913 seconds 811

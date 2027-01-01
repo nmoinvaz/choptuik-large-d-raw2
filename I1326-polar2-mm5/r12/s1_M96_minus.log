@@ -1,0 +1,20 @@
+M 96 S 32 map 0.1 steps 6 refine none stages 5 threads 1 mutate none move -0.001 scale -0.001 unknowns 6209
+start: max|res| 1.701e-1 period 3.4420069498261032 +1.978e-16  (1 s)
+  factors  (3 s)
+  solve: 2 products, last change 2.4e-10, period +3.468e-3, largest field 4.2e-1  (6 s)
+  solve: 2 products, last change 1.2e-10, period -2.340e-5, largest field 7.5e-3  (9 s)
+it 1 lambda 1: max|res| 5.740e-4 max|step| 3.253e-2 period 3.4454753088033425 -4.242e-17  (9 s)
+  factors  (12 s)
+  solve: 2 products, last change 1.0e-10, period -2.291e-5, largest field 7.2e-3  (14 s)
+  solve: 2 products, last change 9.1e-11, period -5.179e-10, largest field 8.2e-7  (18 s)
+it 2 lambda 1: max|res| 1.414e-7 max|step| 5.532e-4 period 3.4454524027462319 +2.085e-16  (18 s)
+  factors  (21 s)
+  solve: 2 products, last change 9.5e-11, period -5.179e-10, largest field 8.2e-7  (24 s)
+  solve: 2 products, last change 9.8e-11, period -3.074e-19, largest field 5.4e-15  (27 s)
+it 3 lambda 1: max|res| 4.977e-16 max|step| 4.841e-8 period 3.4454524022283319 -1.804e-16  (27 s)
+  factors  (30 s)
+  solve: 2 products, last change 1.1e-10, period -3.074e-19, largest field 5.4e-15  (33 s)
+  solve: 2 products, last change 2.1e-10, period -3.824e-29, largest field 6.0e-24  (36 s)
+it 4 lambda 1: max|res| 1.861e-27 max|step| 2.788e-16 period 3.4454524022283319 -1.807e-16  (36 s)
+stop: TolDz
+converged period 3.4454524022283319 -1.806625e-16 max|res| 1.861e-27 momentum 2.122e-13 tail 1.854e-12 max|ln a^2| 0.761 a^2(cone) 1.503 seconds 36

@@ -1,0 +1,8 @@
+/Users/nathan/Source/out-second5/rust/polar_period_b3 /Users/nathan/Source/out-second5/rust/r4/m192_0.01.ops /Users/nathan/Source/out-second5/rust/r4/s2_M192.state /dev/null --threads 3 --steps 16 --refine 0:8,1:4,-1:4,-2:2 > /Users/nathan/Source/out-second5/rust/r4/s2_M192_drift.log
+  drift: period moves 1.021e10 per unit of residual at worst, 3.530e8 for random signs; this state's residual moves it by -1.8e-21; solve 1.021e10 agrees
+/Users/nathan/Source/out-second5/rust/polar_period_b3 /Users/nathan/Source/out-second5/rust/r4/m224_0.01.ops /Users/nathan/Source/out-second5/rust/r4/s2_M224.state /dev/null --threads 3 --steps 16 --refine 0:8,1:4,-1:4,-2:2 > /Users/nathan/Source/out-second5/rust/r4/s2_M224_drift.log
+  drift: period moves 1.343e11 per unit of residual at worst, 4.835e9 for random signs; this state's residual moves it by 3.8e-19; solve 1.343e11 agrees
+/Users/nathan/Source/out-second5/rust/polar_period_b3 /Users/nathan/Source/out-second5/rust/r4/m256_0.01.ops /Users/nathan/Source/out-second5/rust/r4/s2_M256.state /dev/null --threads 3 --steps 16 --refine 0:8,1:4,-1:4,-2:2 > /Users/nathan/Source/out-second5/rust/r4/s2_M256_drift.log
+  drift: period moves 1.169e11 per unit of residual at worst, 4.178e9 for random signs; this state's residual moves it by 8.1e-19; solve 1.169e11 agrees
+/Users/nathan/Source/out-second5/rust/polar_period_b3 /Users/nathan/Source/out-second5/rust/r4/m288_0.01.ops /Users/nathan/Source/out-second5/rust/r4/s2_M288.state /dev/null --threads 3 --steps 16 --refine 0:8,1:4,-1:4,-2:2 > /Users/nathan/Source/out-second5/rust/r4/s2_M288_drift.log
+  drift: period moves 8.267e11 per unit of residual at worst, 3.018e10 for random signs; this state's residual moves it by 1.7e-18; solve 8.267e11 agrees

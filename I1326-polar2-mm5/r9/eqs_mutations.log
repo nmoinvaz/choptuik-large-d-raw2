@@ -1,0 +1,6 @@
+ucoef exit 1 : FAIL  U equation: Pi_t = (r^2 b Phi)_r / r^2
+vcoef exit 1 : FAIL  v equation: Phi_t = (b Pi)_r
+sigma exit 1 : FAIL  sigma: ln(alpha a)_r = r (Phi^2 + Pi^2)
+beta exit 1 : FAIL  beta: (z b)_z = g is the rr minus the tt equation
+momentum exit 1 : FAIL  momentum: lambda_tau + 2 y lambda_y - y b v U = 0 is a_t = r alpha Phi Pi
+action exit 1 : FAIL  tt equation: a_r/a = (1-a^2)/(2r) + r(Phi^2+Pi^2)/2

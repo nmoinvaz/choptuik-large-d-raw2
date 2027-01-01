@@ -1,0 +1,5 @@
+bad --mutate none
+polar_period OPS START OUT [options]
+polar_period confirm OPS FINER STATE [options]
+options: --steps n --refine k:f,... --threads n --move s --scale s --maxit n --tol x --rtol x
+         --damp natural|residual --halvings n --weight none|field --mutate ucoef|vcoef|adjoint|step
