@@ -1,0 +1,55 @@
+{
+ "solution": 3,
+ "D": 3.9,
+ "from": 3,
+ "doff": 0.0,
+ "program": "double-double",
+ "solves": {
+  "20:24:1e-12:up": {
+   "status": "converged",
+   "h": 5.840185641104314,
+   "h_digits": "5.8401856411043131845",
+   "residual": 2.82e-14,
+   "steps": 3,
+   "pieces": 20,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "up",
+   "seconds": 198.6,
+   "from_D": 3.9,
+   "from_solution": "state"
+  },
+  "20:24:1e-12:down": {
+   "status": "converged",
+   "h": 5.8401856411043065,
+   "h_digits": "5.840185641104306201",
+   "residual": 1.89e-14,
+   "steps": 3,
+   "pieces": 20,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "down",
+   "seconds": 194.7,
+   "from_D": 3.9,
+   "from_solution": "state"
+  },
+  "24:28:3e-13:up": {
+   "status": "converged",
+   "h": 5.840185641117554,
+   "h_digits": "5.840185641117553773",
+   "residual": 1.25e-14,
+   "steps": 3,
+   "pieces": 24,
+   "n": 28,
+   "rtol": 3e-13,
+   "start": "up",
+   "seconds": 315.3,
+   "from_D": 3.9,
+   "from_solution": "solution"
+  }
+ },
+ "tried": [
+  "state"
+ ],
+ "h_state": 5.840185641116056
+}

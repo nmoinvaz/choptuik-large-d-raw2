@@ -1,0 +1,5 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\s1_D4.start D 4 start period 3.4420069498255929665e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 247, 264, 264, 247, 230, 247, 247, 247, 264, 264, 264, 247, 247, 247, 247]
+  it 0 residual 1.16e-3 (points 3.4e-4 series 1.2e-3) -> 2.55e-7 step 1.000 of 1.72e-3 dh +1.723e-3 period 3.4454530912952026332e+00 next 7.8e-7 dh -3.5e-7  steps 388 27 s
+  it 1 residual 2.55e-7 (points 1.8e-7 series 2.5e-7) -> 3.95e-13 step 1.000 of 7.81e-7 dh -3.445e-7 period 3.4454524022259509201e+00 next 1.3e-12 dh +9.7e-13  steps 388 25 s frozen
+       same matrix: residual 1.15e-18 period 3.4454524022278857814e+00 next 3.8e-18
+SOLVED D 4 period 3.44545240222788578137685e+00 C:/Users/nathan/Source/out-flowcheck/dd3\s1_D4.down20.sol 53 s

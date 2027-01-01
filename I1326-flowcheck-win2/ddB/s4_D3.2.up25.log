@@ -1,0 +1,5 @@
+C:/Users/nathan/Source/out-flowcheck/ddB\s4_D3.2.start D 3.2 start period 1.9926889960078785869e+01 pieces 25 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [383, 400, 434, 502, 536, 587, 587, 587, 587, 536, 536, 502, 502, 502, 468, 451, 434, 434, 417, 400, 400, 383, 383, 383, 366]
+
+thread 'main' (30064) panicked at src\main.rs:448:53:
+the start cannot be evolved
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

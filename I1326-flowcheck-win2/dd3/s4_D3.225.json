@@ -1,0 +1,32 @@
+{
+ "solution": 4,
+ "D": 3.225,
+ "from": 4,
+ "doff": 0.0,
+ "program": "double-double",
+ "solves": {
+  "25:24:1e-12:down": {
+   "status": "stopped",
+   "error": "C:/Users/nathan/Source/out-flowcheck/dd3\\s4_D3.225.start D 3.225 start period 1.9702531509149340486e+01 pieces 25 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol",
+   "steps": 0,
+   "pieces": 25,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "down",
+   "from_D": 3.225,
+   "from_solution": "state"
+  },
+  "25:24:1e-12:up": {
+   "status": "stopped",
+   "error": "C:/Users/nathan/Source/out-flowcheck/dd3\\s4_D3.225.start D 3.225 start period 1.9741976016675164992e+01 pieces 25 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol",
+   "steps": 0,
+   "pieces": 25,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "up",
+   "from_D": 3.225,
+   "from_solution": "state"
+  }
+ },
+ "h_state": 9.861126881456126
+}

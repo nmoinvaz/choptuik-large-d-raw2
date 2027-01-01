@@ -1,0 +1,12 @@
+C:/Users/nathan/Source/out-flowcheck/bump\s3_D5_bump.start D 5 start period 8.5414695928176858075e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 247, 264, 264, 281, 247, 264, 281, 281, 281, 264, 264, 247, 247, 247, 247]
+  it 0 residual 2.76e-1 (points 3.6e-2 series 2.8e-1) -> 1.64e-1 step 0.402 of 3.74e-1 dh -4.368e-2 period 8.5063905190802553540e+00 next 2.2e-1 dh -4.8e-2  steps 689 99 s
+  it 1 residual 1.64e-1 (points 6.7e-2 series 1.6e-1) -> 8.49e-2 step 0.500 of 2.25e-1 dh -2.828e-2 period 8.4781138664654686476e+00 next 7.8e-2 dh +1.2e-2  steps 734 128 s
+  it 2 residual 8.49e-2 (points 8.5e-2 series 8.2e-2) -> 1.64e-1 step 0.313 of 9.58e-1 dh +5.884e-2 period 8.5149851077145742649e+00 next 4.6e-1 dh +4.1e-2  steps 742 93 s
+  it 3 residual 1.64e-1 (points 1.6e-1 series 5.6e-2) -> 2.69e-1 step 0.496 of 6.05e-1 dh +1.671e-2 period 8.5315548304178361013e+00 next 2.5e-1 dh +7.6e-3  steps 758 112 s
+  it 4 residual 2.69e-1 (points 2.7e-1 series 2.8e-2) -> 1.13e-1 step 0.877 of 3.42e-1 dh -1.245e-2 period 8.5097073370465583558e+00 next 6.8e-2 dh +1.7e-2  steps 807 109 s
+  it 5 residual 1.13e-1 (points 1.1e-1 series 3.5e-3) -> 8.41e-3 step 1.000 of 7.77e-2 dh +1.523e-2 period 8.5401691279832755562e+00 next 3.0e-2 dh +5.4e-4  steps 751 128 s
+  it 6 residual 8.41e-3 (points 8.4e-3 series 3.7e-5) -> 1.68e-3 step 1.000 of 3.50e-2 dh +4.109e-4 period 8.5409909199359577771e+00 next 7.1e-3 dh +2.3e-4  steps 749 118 s
+  it 7 residual 1.68e-3 (points 1.7e-3 series 9.5e-6) -> 6.00e-5 step 1.000 of 6.82e-3 dh +2.370e-4 period 8.5414649194443691474e+00 next 9.4e-5 dh +2.3e-6  steps 749 82 s
+  it 8 residual 6.00e-5 (points 6.0e-5 series 3.7e-7) -> 6.82e-9 step 1.000 of 9.36e-5 dh +2.337e-6 period 8.5414695936154547607e+00 next 7.8e-9 dh +8.2e-11  steps 749 68 s frozen
+       same matrix: residual 1.65e-13 period 8.5414695937795511183e+00 next 9.9e-14
+SOLVED D 5 period 8.54146959377955111833142e+00 C:/Users/nathan/Source/out-flowcheck/bump\s3_D5_bump.sol 956 s

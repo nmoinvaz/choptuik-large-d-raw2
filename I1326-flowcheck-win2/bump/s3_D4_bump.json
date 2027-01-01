@@ -1,0 +1,23 @@
+{
+ "solution": 3,
+ "D": 4.0,
+ "from": 3,
+ "doff": 0.0,
+ "program": "double-double",
+ "h_state": 5.662486172721211,
+ "solves": {
+  "20:24:1e-12:bump": {
+   "status": "stopped",
+   "h": 5.646950308079227,
+   "h_digits": "5.646950308079227779",
+   "residual": 0.665,
+   "steps": 7,
+   "pieces": 20,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "bump",
+   "h_start": 5.662486172721211,
+   "seconds": 1500.7
+  }
+ }
+}

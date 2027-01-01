@@ -1,0 +1,39 @@
+{
+ "solution": 4,
+ "D": 7.5,
+ "from": 4,
+ "doff": 0.0,
+ "program": "double-double",
+ "solves": {
+  "20:24:1e-12:up": {
+   "status": "error",
+   "error": "note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "steps": 0,
+   "pieces": 20,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "up",
+   "seconds": 2.0,
+   "from_D": 7.5,
+   "from_solution": "state",
+   "earlier_seconds": 2.0
+  },
+  "20:24:1e-12:down": {
+   "status": "error",
+   "error": "note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "steps": 0,
+   "pieces": 20,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "down",
+   "seconds": 2.1,
+   "from_D": 7.5,
+   "from_solution": "state",
+   "earlier_seconds": 2.1
+  }
+ },
+ "tried": [
+  "state"
+ ],
+ "h_state": 3.1608585173786503
+}

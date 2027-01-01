@@ -1,0 +1,3 @@
+C:/Users/nathan/Source/out-flowcheck/bump\s3_D5_small.start D 5 start period 8.5414695928176858075e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 247, 264, 264, 281, 247, 264, 281, 281, 281, 264, 264, 247, 247, 247, 247]
+  it 0 residual 2.80e-1 (points 2.3e-3 series 2.8e-1) -> 1.86e-1 step 0.335 of 4.48e-1 dh +5.155e-3 period 8.5449207417226547457e+00 next 3.4e-1 dh +1.7e-3  steps 722 158 s
+  it 1 residual 1.86e-1 (points 2.3e-2 series 1.9e-1) -> 1.48e-1 step 0.208 of 7.23e-1 dh +7.440e-3 period 8.5480099455779372938e+00 next 3.8e-1 dh +4.8e-3  steps 742 131 s

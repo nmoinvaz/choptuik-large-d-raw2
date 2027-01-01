@@ -1,0 +1,8 @@
+C:/Users/nathan/Source/out-flowcheck/bump\s3_D4_bump.start D 4 start period 1.1324972345442422039e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [281, 281, 281, 298, 315, 332, 349, 332, 349, 349, 332, 332, 315, 298, 298, 298, 281, 281, 281, 281]
+  it 0 residual 8.24e-2 (points 8.1e-2 series 8.2e-2) -> 8.24e-2 step 0.000 of 5.41e1 dh +3.747e0 period 1.1325621664134588492e+01 next 5.4e1 dh +3.7e0  steps 975 237 s
+  it 1 residual 8.24e-2 (points 8.1e-2 series 8.2e-2) -> 8.24e-2 step 0.000 of 9.85e1 dh +7.132e0 period 1.1325960992185971526e+01 next 9.9e1 dh +7.1e0  steps 974 221 s
+  it 2 residual 8.24e-2 (points 8.1e-2 series 8.2e-2) -> 8.24e-2 step 0.000 of 1.96e2 dh +1.457e1 period 1.1326135002722870354e+01 next 2.0e2 dh +1.5e1  steps 975 227 s
+  it 3 residual 8.24e-2 (points 8.1e-2 series 8.2e-2) -> 8.24e-2 step 0.000 of 4.37e2 dh +3.286e1 period 1.1326311396681703625e+01 next 4.4e2 dh +3.3e1  steps 975 248 s
+  it 4 residual 8.24e-2 (points 8.1e-2 series 8.2e-2) -> 6.22e-1 step 0.000 of 1.36e3 dh -1.039e2 period 1.1280503436067765161e+01 next 2.5e2 dh -2.0e1  steps 903 154 s
+  it 5 residual 6.22e-1 (points 6.2e-1 series 8.2e-2) -> 6.70e-1 step 0.005 of 6.44e1 dh +4.840e-1 period 1.1285013707888423606e+01 next 6.4e1 dh +4.8e-1  steps 940 163 s
+  it 6 residual 6.70e-1 (points 6.7e-1 series 8.2e-2) -> 6.65e-1 step 0.005 of 5.61e1 dh +8.302e-1 period 1.1293900616158455558e+01 next 5.6e1 dh +8.3e-1  steps 923 192 s

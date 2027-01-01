@@ -1,0 +1,17 @@
+solution,D,program,M,h_state,h_paper,h_paper_err,pieces_a,n_a,h_a_up,h_a_down,res_a_up,res_a_down,pieces_b,n_b,h_b_up,res_b_up,gain,seconds,spread,counted,why_not,h_flow,diff,differs
+4,3.2,double-double,192,9.953491488550842,9.953491488551,3.40e-11,25,24,,,,,29,28,,,,180,,no,not run,,,
+4,3.25,double-double,192,9.76852815295726,9.7685281529575,3.60e-09,25,24,,,,,29,28,,,,182,,no,not run,,,
+4,3.3,double-double,192,9.58444552996844,9.5844455299685,1.35e-10,24,24,,,,,28,28,,,,178,,no,not run,,,
+4,3.35,double-double,160,9.403721340574014,9.4037213405375,4.00e-11,24,24,,,,,28,28,,,,172,,no,not run,,,
+5,6,double-double,128,5.232995972422399,5.2329959735365,3.30e-08,20,24,,,4.61e-01,7.26e-02,24,28,5.233046906059454788,1.56e-16,,1925,,no,"no solve: first grid, start up, first grid, start down",,,
+5,6.125,double-double,128,5.066496090615551,5.066473202284,1.05e-08,20,24,,,3.36e-01,6.90e-01,24,28,,4.87e-01,,2399,,no,"no solve: first grid, start up, first grid, start down, second grid",,,
+5,6.25,double-double,128,4.909315437859386,4.9093154376085,3.95e-10,20,24,,,1.20e-01,4.32e+00,24,28,4.9093154288310838767,9.32e-15,,3212,,no,"no solve: first grid, start up, first grid, start down",,,
+5,6.35,double-double,128,4.790114858443063,4.790114858443,4.50e-09,20,24,4.7901144893763970671,4.79011448937644356045,7.72e-16,1.32e-15,24,28,,1.22e-01,,1014,4.65e-14,no,no solve: second grid,,,
+5,6.4205,double-double,128,4.709434044560697,4.7094340445605,1.50e-09,20,24,,,3.40e-02,1.56e-01,24,28,,2.16e-03,,1917,,no,"no solve: first grid, start up, first grid, start down, second grid",,,
+5,6.5,double-double,128,4.621659010052633,4.621658552277,8.00e-10,20,24,,,1.40e-01,1.42e-01,24,28,,1.06e-01,,937,,no,"no solve: first grid, start up, first grid, start down, second grid",,,
+5,6.6,double-double,128,4.515876019366185,4.515876019366,3.55e-09,20,24,,,7.75e-02,2.39e-01,24,28,,9.53e-02,,1597,,no,"no solve: first grid, start up, first grid, start down, second grid",,,
+5,6.7,double-double,128,4.414997865275802,4.414997865276,2.40e-09,20,24,4.4149970839620931557,,1.07e-16,9.16e-02,24,28,4.41499708393930994955,3.78e-19,,1173,2.28e-11,no,"no solve: first grid, start down",,,
+5,6.7947,double-double,128,4.323744570901155,4.323744570901,7.00e-10,20,24,,,7.88e-02,7.44e-02,24,28,,2.88e-02,,1061,,no,"no solve: first grid, start up, first grid, start down, second grid",,,
+5,6.9,double-double,96,4.226889106809244,,,20,24,4.22688664686108959495,4.22688664686112639425,1.00e-16,4.30e-17,24,28,4.2268866468347645347,1.73e-16,,1245,2.64e-11,yes,,4.2268866468347645347,-2.460e-06,no stored error
+5,7,double-double,128,4.139143092011835,4.139143092012,1.50e-08,20,24,,4.1391430926435013987,1.80e+00,5.09e-17,24,28,,8.08e-02,,1403,,no,"no solve: first grid, start up, second grid",,,
+5,7.5,double-double,96,3.7543934170474795,3.7543934170475,1.00e-09,20,24,,,4.10e-02,2.64e-01,24,28,,1.58e-01,,1245,,no,"no solve: first grid, start up, first grid, start down, second grid",,,

@@ -1,0 +1,7 @@
+C:/Users/nathan/Source/out-flowcheck/ddB\s5_D6.start D 6 start period 1.0455525952899953868e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 230, 230, 247, 247, 247, 264, 281, 264, 264, 281, 281, 264, 264, 264, 247]
+  it 0 residual 7.92e-2 (points 7.1e-4 series 7.9e-2) -> 7.42e-2 step 0.062 of 1.98e-1 dh +3.740e-3 period 1.0455993510128867067e+01 next 1.9e-1 dh +3.6e-3  steps 865 66 s
+  it 1 residual 7.42e-2 (points 6.5e-4 series 7.4e-2) -> 7.27e-2 step 0.021 of 4.56e-1 dh +7.641e-3 period 1.0456307939439253369e+01 next 4.5e-1 dh +7.5e-3  steps 860 68 s
+  it 2 residual 7.27e-2 (points 6.5e-4 series 7.3e-2) -> 7.26e-2 step 0.001 of 2.19e0 dh +3.359e-2 period 1.0456379932316464843e+01 next 2.2e0 dh +3.4e-2  steps 860 72 s
+  it 3 residual 7.26e-2 (points 6.5e-4 series 7.3e-2) -> 7.26e-2 step 0.000 of 8.47e0 dh +1.277e-1 period 1.0456415282678953690e+01 next 8.5e0 dh +1.3e-1  steps 859 77 s
+  it 4 residual 7.26e-2 (points 6.5e-4 series 7.3e-2) -> 7.26e-2 step 0.000 of 2.49e1 dh -3.723e-1 period 1.0456380232641215415e+01 next 2.5e1 dh -3.7e-1  steps 860 75 s
+NOT SOLVED D 6 period 1.04563802326412154146317e+01 C:/Users/nathan/Source/out-flowcheck/ddB\s5_D6.down20.sol 361 s

@@ -1,0 +1,14 @@
+C:/Users/nathan/Source/out-flowcheck/ddB\s5_D7.start D 7 start period 8.2700078978396468869e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 247, 230, 247, 247, 247, 247, 247, 247]
+  it 0 residual 1.18e-1 (points 4.5e-4 series 1.2e-1) -> 5.92e-2 step 0.500 of 1.07e-1 dh -4.701e-3 period 8.2653071811000164557e+00 next 5.4e-2 dh -2.4e-3  steps 720 44 s
+  it 1 residual 5.92e-2 (points 3.5e-3 series 5.9e-2) -> 2.96e-2 step 0.500 of 5.38e-2 dh -2.268e-3 period 8.2630390422875599990e+00 next 3.4e-2 dh -1.1e-3  steps 730 45 s
+  it 2 residual 2.96e-2 (points 2.1e-3 series 3.0e-2) -> 7.15e-3 step 1.000 of 7.79e-2 dh -9.925e-4 period 8.2610540978010494449e+00 next 1.8e-2 dh +1.0e-4  steps 712 42 s
+  it 3 residual 7.15e-3 (points 7.2e-3 series 6.1e-5) -> 5.52e-3 step 1.000 of 7.06e-2 dh +7.547e-3 period 8.2761486945256905390e+00 next 2.4e-2 dh +3.7e-3  steps 748 41 s
+  it 4 residual 5.52e-3 (points 5.5e-3 series 4.9e-5) -> 1.31e-3 step 1.000 of 2.45e-2 dh -1.817e-3 period 8.2725145079574910909e+00 next 6.3e-3 dh +6.3e-3  steps 753 42 s
+  it 5 residual 1.31e-3 (points 1.3e-3 series 5.2e-6) -> 3.49e-5 step 1.000 of 2.94e-3 dh +1.595e-3 period 8.2757039140137473007e+00 next 8.5e-4 dh +3.7e-4  steps 763 43 s
+  it 6 residual 3.49e-5 (points 3.5e-5 series 7.2e-6) -> 1.90e-6 step 1.000 of 1.40e-3 dh +1.398e-3 period 8.2785007849795401827e+00 next 8.6e-5 dh -8.6e-5  steps 765 44 s
+  it 7 residual 1.90e-6 (points 1.9e-6 series 3.4e-8) -> 7.73e-9 step 1.000 of 1.07e-4 dh -1.071e-4 period 8.2782865857036978228e+00 next 1.9e-7 dh -1.9e-7  steps 765 42 s frozen
+       same matrix: residual 3.36e-11 period 8.2782862007044655891e+00 next 8.1e-9
+       same matrix: residual 1.48e-12 period 8.2782861853220700588e+00 next 4.3e-11
+       same matrix: residual 9.95e-15 period 8.2782861852853422003e+00 next 8.3e-13
+       same matrix: residual 5.09e-17 period 8.2782861852870027974e+00 next 7.4e-15
+SOLVED D 7 period 8.27828618528700279737308e+00 C:/Users/nathan/Source/out-flowcheck/ddB\s5_D7.down20.sol 354 s

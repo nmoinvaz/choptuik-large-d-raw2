@@ -1,0 +1,23 @@
+{
+ "solution": 3,
+ "D": 4.0,
+ "from": 3,
+ "doff": 0.0,
+ "program": "double-double",
+ "h_state": 5.662486172721211,
+ "solves": {
+  "20:24:1e-12:times": {
+   "status": "stalled",
+   "h": 5.659770870879683,
+   "h_digits": "5.6597708708796826075",
+   "residual": 0.265,
+   "steps": 3,
+   "pieces": 20,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "times",
+   "h_start": 5.662486172721211,
+   "seconds": 830.4
+  }
+ }
+}

@@ -1,0 +1,8 @@
+C:/Users/nathan/Source/out-flowcheck/bump\s3_D5_times.start D 5 start period 8.5414695928176858075e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 247, 264, 264, 281, 247, 264, 281, 281, 281, 264, 264, 247, 247, 247, 247]
+  it 0 residual 2.82e-1 (points 3.6e-2 series 2.8e-1) -> 2.47e-1 step 0.125 of 2.71e-1 dh +4.338e-2 period 8.5523148145674571958e+00 next 2.5e-1 dh +4.0e-2  steps 720 105 s
+  it 1 residual 2.47e-1 (points 3.1e-2 series 2.5e-1) -> 2.38e-1 step 0.039 of 9.66e-1 dh +9.969e-2 period 8.5600538869772417495e+00 next 9.5e-1 dh +9.5e-2  steps 710 128 s
+  it 2 residual 2.38e-1 (points 3.1e-2 series 2.4e-1) -> 2.35e-1 step 0.012 of 1.61e0 dh -6.852e-2 period 8.5584586497198686586e+00 next 1.6e0 dh -6.8e-2  steps 708 100 s
+  it 3 residual 2.35e-1 (points 3.1e-2 series 2.3e-1) -> 2.35e-1 step 0.001 of 3.79e0 dh -3.283e-1 period 8.5576472110147566467e+00 next 3.8e0 dh -3.3e-1  steps 710 128 s
+  it 4 residual 2.35e-1 (points 3.1e-2 series 2.3e-1) -> 2.34e-1 step 0.000 of 1.12e1 dh -9.689e-1 period 8.5572404479908261947e+00 next 1.1e1 dh -9.7e-1  steps 710 118 s
+  it 5 residual 2.34e-1 (points 3.1e-2 series 2.3e-1) -> 2.34e-1 step 0.000 of 3.93e2 dh -3.400e1 period 8.5570378978623432264e+00 next 3.9e2 dh -3.4e1  steps 708 164 s
+NOT SOLVED D 5 period 8.55703789786234322643693e+00 C:/Users/nathan/Source/out-flowcheck/bump\s3_D5_times.sol 748 s

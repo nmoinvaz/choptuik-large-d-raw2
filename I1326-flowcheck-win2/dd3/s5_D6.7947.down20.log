@@ -1,0 +1,16 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\s5_D6.7.up20.sol D 6.7947 start period 8.6388416526605076893e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 264, 230, 247, 264, 264, 247, 247, 247]
+  it 0 residual 2.06e-2 (points 2.1e-2 series 3.3e-3) -> 1.14e-2 step 0.500 of 8.41e-2 dh -6.574e-4 period 8.6381842682766300739e+00 next 5.4e-2 dh -9.9e-3  steps 739 45 s
+  it 1 residual 1.14e-2 (points 1.1e-2 series 1.6e-3) -> 1.02e-2 step 0.125 of 1.08e-1 dh -4.684e-2 period 8.6264739569221253823e+00 next 9.9e-2 dh -4.4e-2  steps 741 48 s
+  it 2 residual 1.02e-2 (points 1.0e-2 series 1.4e-3) -> 9.06e-3 step 0.125 of 1.00e-1 dh -4.602e-2 period 8.6149683872965285989e+00 next 8.8e-2 dh -4.1e-2  steps 749 48 s
+  it 3 residual 9.06e-3 (points 9.1e-3 series 1.2e-3) -> 3.12e-3 step 1.000 of 4.50e-2 dh -7.371e-3 period 8.6002260918476235433e+00 next 1.4e-2 dh +2.0e-3  steps 762 40 s
+  it 4 residual 3.12e-3 (points 3.1e-3 series 3.7e-5) -> 1.60e-3 step 0.500 of 3.06e-2 dh +3.055e-2 period 8.6307807394249052761e+00 next 2.1e-2 dh +2.1e-2  steps 757 44 s
+  it 5 residual 1.60e-3 (points 1.6e-3 series 2.0e-5) -> 1.13e-3 step 0.500 of 2.77e-2 dh +2.070e-2 period 8.6514788917005370030e+00 next 1.4e-2 dh +1.2e-2  steps 758 44 s
+  it 6 residual 1.13e-3 (points 1.1e-3 series 1.4e-5) -> 2.72e-4 step 1.000 of 1.15e-2 dh +6.562e-3 period 8.6646034932724488442e+00 next 2.8e-3 dh -2.8e-3  steps 756 41 s
+  it 7 residual 2.72e-4 (points 2.7e-4 series 7.4e-6) -> 9.95e-5 step 1.000 of 1.17e-2 dh -1.166e-2 period 8.6412764602563798454e+00 next 3.0e-3 dh +3.0e-3  steps 757 41 s
+  it 8 residual 9.95e-5 (points 9.9e-5 series 4.3e-6) -> 1.08e-6 step 1.000 of 3.04e-3 dh +3.043e-3 period 8.6473621797211600210e+00 next 7.3e-5 dh +7.3e-5  steps 757 42 s
+  it 9 residual 1.08e-6 (points 1.1e-6 series 9.9e-7) -> 1.37e-9 step 1.000 of 6.26e-5 dh +6.262e-5 period 8.6474874139029680307e+00 next 5.6e-7 dh -5.6e-7  steps 757 40 s frozen
+       same matrix: residual 2.46e-11 period 8.6474862867152067269e+00 next 4.6e-9
+       same matrix: residual 1.33e-13 period 8.6474862959411607051e+00 next 2.2e-11
+       same matrix: residual 9.90e-16 period 8.6474862958980771129e+00 next 1.1e-13
+       same matrix: residual 1.61e-17 period 8.6474862958979553853e+00 next 2.1e-15
+SOLVED D 6.7947 period 8.64748629589795538533802e+00 C:/Users/nathan/Source/out-flowcheck/dd3\s5_D6.7947.down20.sol 438 s

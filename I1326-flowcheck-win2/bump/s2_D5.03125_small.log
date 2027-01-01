@@ -1,0 +1,5 @@
+C:/Users/nathan/Source/out-flowcheck/bump\s2_D5.03125_small.start D 5.031250000000006 start period 5.8751400916320459800e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 247, 247, 247, 230, 230, 247, 247, 247, 247, 247, 247, 230, 230, 230]
+  it 0 residual 2.01e-1 (points 1.8e-3 series 2.0e-1) -> 9.12e-4 step 1.000 of 2.00e-1 dh +1.416e-5 period 5.8751684138368939499e+00 next 1.1e-3 dh -1.4e-5  steps 493 61 s
+  it 1 residual 9.12e-4 (points 8.2e-6 series 9.1e-4) -> 7.54e-9 step 1.000 of 1.08e-3 dh -1.416e-5 period 5.8751400864434325516e+00 next 4.0e-8 dh +2.6e-9  steps 493 56 s
+  it 2 residual 7.54e-9 (points 7.5e-9 series 6.5e-9) -> 1.60e-15 step 1.000 of 4.03e-8 dh +2.594e-9 period 5.8751400916320346526e+00 next 3.4e-15 dh +1.4e-16  steps 493 75 s frozen
+SOLVED D 5.031250000000006 period 5.87514009163203465261247e+00 C:/Users/nathan/Source/out-flowcheck/bump\s2_D5.03125_small.sol 194 s

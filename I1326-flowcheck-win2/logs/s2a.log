@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\choptuik-flowcheck\solver\newmath\flow_check.py", line 516, in <module>
+    sys.exit(run(*args))
+             ~~~^^^^^^^
+  File "D:\choptuik-flowcheck\solver\newmath\flow_check.py", line 367, in run
+    queue, running = jobs(flowdir, which), {}
+                     ~~~~^^^^^^^^^^^^^^^^
+  File "D:\choptuik-flowcheck\solver\newmath\flow_check.py", line 349, in jobs
+    stored = paper()
+  File "D:\choptuik-flowcheck\solver\newmath\flow_check.py", line 70, in paper
+    out[int(r["solution"]), float(r["D"])] = (float(r["Delta"]) / 2, float(r["error"]) / 2 if r["error"] else math.nan)
+                                                                     ~~~~~^^^^^^^^^^^^
+ValueError: could not convert string to float: 'open'
+exit 1

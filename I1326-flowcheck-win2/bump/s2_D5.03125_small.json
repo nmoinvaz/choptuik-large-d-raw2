@@ -1,0 +1,23 @@
+{
+ "solution": 2,
+ "D": 5.03125,
+ "from": 2,
+ "doff": 0.0,
+ "program": "double-double",
+ "h_state": 2.937570045816023,
+ "solves": {
+  "20:24:1e-12:small": {
+   "status": "converged",
+   "h": 2.937570045816017,
+   "h_digits": "2.9375700458160173263",
+   "residual": 1.6e-15,
+   "steps": 3,
+   "pieces": 20,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "small",
+   "h_start": 2.937570045816023,
+   "seconds": 196.2
+  }
+ }
+}

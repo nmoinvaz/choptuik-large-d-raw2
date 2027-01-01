@@ -1,0 +1,12 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\s3_D7.start D 7 start period 5.5522873433589440429e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [230, 213, 213, 213, 213, 213, 213, 213, 230, 230, 230, 196, 213, 213, 230, 230, 230, 230, 230, 230]
+  it 0 residual 3.87e-1 (points 2.5e-4 series 3.9e-1) -> 2.10e-1 step 0.457 of 3.28e-1 dh +5.868e-3 period 5.5576479358060851576e+00 next 1.3e-1 dh +6.1e-3  steps 467 38 s
+  it 1 residual 2.10e-1 (points 1.3e-4 series 2.1e-1) -> 1.89e-1 step 0.099 of 3.77e-1 dh -3.770e-1 period 5.4826479358060851649e+00 next 1.3e-1 dh +1.3e-2  steps 471 36 s
+  it 2 residual 1.89e-1 (points 7.2e-4 series 1.9e-1) -> 9.36e-2 step 0.500 of 1.49e-1 dh +1.491e-1 period 5.6317556274252773698e+00 next 8.5e-2 dh -8.5e-2  steps 469 32 s
+  it 3 residual 9.36e-2 (points 2.2e-3 series 9.4e-2) -> 4.70e-2 step 0.500 of 9.98e-2 dh -1.599e-2 period 5.6157654415046205389e+00 next 4.9e-2 dh +2.7e-2  steps 473 25 s
+  it 4 residual 4.70e-2 (points 2.2e-3 series 4.7e-2) -> 3.70e-2 step 0.214 of 3.50e-1 dh -3.503e-1 period 5.4657654415046205273e+00 next 1.0e-1 dh -1.0e-1  steps 475 28 s
+  it 5 residual 3.70e-2 (points 2.3e-3 series 3.7e-2) -> 1.84e-2 step 0.500 of 6.90e-2 dh +6.902e-2 period 5.5347877112281723579e+00 next 2.3e-2 dh +2.3e-2  steps 482 26 s
+  it 6 residual 1.84e-2 (points 1.2e-3 series 1.8e-2) -> 3.15e-4 step 1.000 of 2.67e-2 dh +6.148e-3 period 5.5470839157359699716e+00 next 9.0e-4 dh -4.5e-4  steps 482 26 s
+  it 7 residual 3.15e-4 (points 1.1e-4 series 3.1e-4) -> 1.37e-6 step 1.000 of 8.48e-4 dh -1.712e-4 period 5.5467414578611647051e+00 next 4.4e-6 dh -4.3e-7  steps 460 28 s
+  it 8 residual 1.37e-6 (points 1.4e-6 series 1.1e-6) -> 1.66e-11 step 1.000 of 4.40e-6 dh -4.349e-7 period 5.5467405880952922538e+00 next 3.0e-11 dh +4.6e-12  steps 460 28 s frozen
+       same matrix: residual 1.12e-16 period 5.5467405881045453038e+00 next 5.9e-16
+SOLVED D 7 period 5.54674058810454530376600e+00 C:/Users/nathan/Source/out-flowcheck/dd3\s3_D7.up20.sol 272 s

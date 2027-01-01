@@ -1,0 +1,39 @@
+best of the two programs
+  solution 1: 1 of 1 states counted, 1 with a stored value; |h flow - h stored| median 2.46e-15, largest 2.46e-15 at D 4; 0 differ by more than the two errors, 0 have no stored error, 0 no stored value
+  solution 2: 27 of 28 states counted, 27 with a stored value; |h flow - h stored| median 1.80e-15, largest 3.41e-10 at D 3.34375; 0 differ by more than the two errors, 13 have no stored error, 0 no stored value
+  solution 3: 41 of 44 states counted, 40 with a stored value; |h flow - h stored| median 2.49e-13, largest 5.29e-09 at D 3.3; 1 differ by more than the two errors, 0 have no stored error, 1 no stored value
+  solution 4: 25 of 34 states counted, 23 with a stored value; |h flow - h stored| median 2.12e-12, largest 1.97e-08 at D 5.08; 1 differ by more than the two errors, 0 have no stored error, 2 no stored value
+  solution 5: 11 of 12 states counted, 10 with a stored value; |h flow - h stored| median 2.98e-07, largest 5.09e-05 at D 6; 9 differ by more than the two errors, 0 have no stored error, 1 no stored value
+float64 alone
+  solution 1: 1 of 1 states counted, 1 with a stored value; |h flow - h stored| median 2.92e-14, largest 2.92e-14 at D 4; 0 differ by more than the two errors, 0 have no stored error, 0 no stored value
+  solution 2: 27 of 28 states counted, 27 with a stored value; |h flow - h stored| median 9.65e-09, largest 1.52e-07 at D 5.73125; 6 differ by more than the two errors, 13 have no stored error, 0 no stored value
+double-double alone
+  solution 1: 1 of 1 states counted, 1 with a stored value; |h flow - h stored| median 2.46e-15, largest 2.46e-15 at D 4; 0 differ by more than the two errors, 0 have no stored error, 0 no stored value
+  solution 2: 27 of 28 states counted, 27 with a stored value; |h flow - h stored| median 1.80e-15, largest 3.41e-10 at D 3.34375; 0 differ by more than the two errors, 13 have no stored error, 0 no stored value
+  solution 3: 41 of 44 states counted, 40 with a stored value; |h flow - h stored| median 2.49e-13, largest 5.29e-09 at D 3.3; 1 differ by more than the two errors, 0 have no stored error, 1 no stored value
+  solution 4: 25 of 33 states counted, 23 with a stored value; |h flow - h stored| median 2.12e-12, largest 1.97e-08 at D 5.08; 1 differ by more than the two errors, 0 have no stored error, 2 no stored value
+  solution 5: 11 of 12 states counted, 10 with a stored value; |h flow - h stored| median 2.98e-07, largest 5.09e-05 at D 6; 9 differ by more than the two errors, 0 have no stored error, 1 no stored value
+both programs count 28 states: they differ by at most 1.52e-07 in h, at solution 2 D 5.73125
+the counted states
+  float64: 28 rows; largest |up - down| 3.98e-08, largest |second grid - first| 1.87e-07, largest residual 1.8e-09; seconds of the three solves median 209, largest 1415
+  double-double: 105 rows; largest |up - down| 2.35e-11, largest |second grid - first| 3.66e-08, largest residual 1.1e-13; seconds of the three solves median 864, largest 7408
+  solution 1: counted from D 4 to 4; not counted at D none
+  solution 2: counted from D 3.33438 to 5.93125; not counted at D 3.43125
+  solution 3: counted from D 3.3 to 7.9; not counted at D 3.2, 3.22, 3.26
+  solution 4: counted from D 3.6 to 7; not counted at D 3.2, 3.225, 3.25, 3.3, 3.35, 3.4, 3.45, 3.5, 7.5
+  solution 5: counted from D 6 to 7; not counted at D 7.5
+moved starts
+  double-double, solution 2 D 4, H bumped or scaled: 3 of 3 solve, h - h of the unchanged start -4.4e-16 to +6.2e-15
+  double-double, solution 2 D 5.03125, H bumped or scaled: 3 of 3 solve, h - h of the unchanged start -4.4e-16 to +1.3e-15
+  double-double, solution 3 D 4, H bumped or scaled: 1 of 3 solve, h - h of the unchanged start +8.9e-16 to +8.9e-16; not: bump stopped, times stopped
+  double-double, solution 3 D 5, H bumped or scaled: 2 of 3 solve, h - h of the unchanged start -2.7e-15 to +0.0e+00; not: times stalled
+  double-double, solution 4 D 4, H bumped or scaled: 0 of 3 solve, none; not: bump stopped, small stopped, times stopped
+  double-double, solution 4 D 5, H bumped or scaled: 1 of 3 solve, h - h of the unchanged start +0.0e+00 to +0.0e+00; not: bump stopped, times stalled
+  float64, solution 2 D 4, h moved by 0.1 % or not at all: 9 of 9 solve, h - h stored -2.1e-10 to +5.6e-10
+  float64, solution 2 D 4, H bumped or scaled: 2 of 3 solve, h - h stored -1.3e-10 to -2.6e-11; not: bump diverged
+  float64, solution 2 D 5.03125, h moved by 0.1 % or not at all: 9 of 9 solve, h - h stored -3.5e-09 to +1.7e-08
+  float64, solution 2 D 5.03125, H bumped or scaled: 3 of 3 solve, h - h stored -4.0e-09 to +3.3e-09
+  float64, solution 3 D 4, h moved by 0.1 % or not at all: 9 of 9 solve, h - h stored -8.6e-07 to +2.0e-06
+  float64, solution 3 D 4, H bumped or scaled: 1 of 3 solve, h - h stored -3.6e-07 to -3.6e-07; not: bump diverged, times diverged
+  float64, solution 3 D 5, h moved by 0.1 % or not at all: 4 of 9 solve, h - h stored -1.6e-04 to -4.8e-05; not: down stalled, kept stalled, up stalled, up stalled, up stalled
+  float64, solution 3 D 5, H bumped or scaled: 0 of 3 solve, none; not: bump diverged, small stalled, times diverged

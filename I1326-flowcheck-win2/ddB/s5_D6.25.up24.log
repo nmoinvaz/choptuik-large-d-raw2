@@ -1,0 +1,12 @@
+C:/Users/nathan/Source/out-flowcheck/ddB\s5_D6.25.start D 6.25 start period 9.8284495065944915727e+00 pieces 24 Spec { n0: 22, nn: 28, nf: 20, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 3e-13 cfl 5 fine 0.45 unknowns [275, 275, 275, 275, 256, 256, 256, 256, 256, 256, 275, 275, 294, 294, 294, 275, 294, 294, 294, 294, 294, 294, 275, 275]
+  it 0 residual 1.22e-1 (points 5.1e-4 series 1.2e-1) -> 9.16e-2 step 0.250 of 1.24e-1 dh -9.793e-4 period 9.8279598554932663233e+00 next 1.1e-1 dh -1.2e-3  steps 965 90 s
+  it 1 residual 9.16e-2 (points 1.3e-3 series 9.2e-2) -> 4.58e-2 step 0.500 of 1.15e-1 dh +6.364e-4 period 9.8285962975919991077e+00 next 4.8e-2 dh +7.4e-4  steps 949 85 s
+  it 2 residual 4.58e-2 (points 6.3e-3 series 4.6e-2) -> 2.29e-2 step 0.500 of 4.22e-2 dh -3.514e-4 period 9.8282449461331827129e+00 next 3.1e-2 dh +8.9e-4  steps 991 81 s
+  it 3 residual 2.29e-2 (points 3.5e-3 series 2.3e-2) -> 1.15e-2 step 0.500 of 5.54e-2 dh +3.471e-3 period 9.8317162746429033570e+00 next 3.0e-2 dh +2.2e-3  steps 984 79 s
+  it 4 residual 1.15e-2 (points 2.8e-3 series 1.1e-2) -> 5.73e-3 step 0.500 of 5.77e-2 dh +3.651e-4 period 9.8320813728448861680e+00 next 3.8e-2 dh -3.6e-4  steps 991 84 s
+  it 5 residual 5.73e-3 (points 4.1e-3 series 5.7e-3) -> 6.77e-3 step 1.000 of 4.68e-2 dh -1.274e-3 period 9.8295343293858734845e+00 next 2.3e-2 dh -1.7e-3  steps 986 80 s
+  it 6 residual 6.77e-3 (points 6.8e-3 series 1.2e-5) -> 9.01e-4 step 1.000 of 2.05e-2 dh -5.694e-3 period 9.8181456001038326893e+00 next 1.3e-3 dh +2.5e-4  steps 989 78 s
+  it 7 residual 9.01e-4 (points 9.0e-4 series 2.6e-6) -> 1.39e-5 step 1.000 of 1.33e-3 dh +2.462e-4 period 9.8186380706661300980e+00 next 1.1e-5 dh -3.5e-6  steps 989 78 s
+  it 8 residual 1.39e-5 (points 1.4e-5 series 1.3e-8) -> 2.03e-10 step 1.000 of 1.14e-5 dh -3.606e-6 period 9.8186308584806033513e+00 next 7.2e-10 dh -4.1e-10  steps 989 80 s frozen
+       same matrix: residual 9.32e-15 period 9.8186308576621677534e+00 next 4.3e-14
+SOLVED D 6.25 period 9.81863085766216775339861e+00 C:/Users/nathan/Source/out-flowcheck/ddB\s5_D6.25.up24.sol 746 s

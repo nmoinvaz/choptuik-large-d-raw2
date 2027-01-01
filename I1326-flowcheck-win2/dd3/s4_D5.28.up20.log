@@ -1,0 +1,6 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\s4_D5.28.start D 5.28 start period 1.0347851135151738350e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 247, 247, 264, 281, 281, 264, 281, 281, 281, 281, 281, 264, 264, 264, 247]
+  it 0 residual 8.56e-2 (points 8.0e-4 series 8.6e-2) -> 9.08e-5 step 1.000 of 6.54e-2 dh -4.931e-4 period 1.0346865012422462023e+01 next 4.2e-3 dh +4.8e-4  steps 821 64 s
+  it 1 residual 9.08e-5 (points 6.2e-5 series 9.1e-5) -> 5.98e-5 step 1.000 of 5.28e-3 dh -4.847e-3 period 1.0337170572144969978e+01 next 1.8e-4 dh +1.8e-4  steps 823 63 s
+  it 2 residual 5.98e-5 (points 6.0e-5 series 4.8e-7) -> 2.04e-8 step 1.000 of 1.71e-4 dh +1.715e-4 period 1.0337513538604069995e+01 next 8.8e-8 dh +4.9e-8  steps 823 62 s
+  it 3 residual 2.04e-8 (points 2.0e-8 series 2.2e-9) -> 1.97e-14 step 1.000 of 8.84e-8 dh +4.858e-8 period 1.0337513635772693341e+01 next 7.8e-14 dh +1.6e-14  steps 823 54 s frozen
+SOLVED D 5.28 period 1.03375136357726933407307e+01 C:/Users/nathan/Source/out-flowcheck/dd3\s4_D5.28.up20.sol 246 s

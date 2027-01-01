@@ -1,0 +1,9 @@
+C:/Users/nathan/Source/out-flowcheck/ddB\s5_D6.9.start D 6.9 start period 8.4622319918321065122e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 230, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 247, 230, 247, 247, 247, 247, 247, 247]
+  it 0 residual 6.53e-2 (points 4.7e-4 series 6.5e-2) -> 4.13e-4 step 1.000 of 6.85e-2 dh -2.773e-3 period 8.4566852174327693364e+00 next 1.9e-2 dh +4.9e-5  steps 733 46 s
+  it 1 residual 4.13e-4 (points 4.1e-4 series 3.7e-4) -> 3.78e-4 step 1.000 of 1.41e-2 dh -1.744e-3 period 8.4531979773931851809e+00 next 2.1e-3 dh +3.5e-4  steps 729 46 s
+  it 2 residual 3.78e-4 (points 3.8e-4 series 7.4e-5) -> 1.03e-5 step 1.000 of 2.18e-3 dh +3.150e-4 period 8.4538279021235810219e+00 next 4.0e-5 dh -3.5e-5  steps 729 42 s
+  it 3 residual 1.03e-5 (points 1.0e-5 series 1.4e-7) -> 3.79e-9 step 1.000 of 3.94e-5 dh -2.708e-5 period 8.4537737420509570087e+00 next 2.2e-7 dh -2.2e-7  steps 729 39 s frozen
+       same matrix: residual 1.30e-11 period 8.4537732936468267884e+00 next 5.3e-10
+       same matrix: residual 8.94e-14 period 8.4537732937109073923e+00 next 5.6e-12
+       same matrix: residual 1.00e-16 period 8.4537732937221791899e+00 next 2.5e-14
+SOLVED D 6.9 period 8.45377329372217918987730e+00 C:/Users/nathan/Source/out-flowcheck/ddB\s5_D6.9.up20.sol 178 s

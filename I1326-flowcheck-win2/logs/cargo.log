@@ -1,0 +1,25 @@
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded multidouble v10.9.0
+   Compiling crossbeam-utils v0.8.23
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crossbeam-deque v0.8.8
+   Compiling rayon-core v1.13.0
+   Compiling either v1.19.0
+   Compiling rayon v1.12.0
+   Compiling multidouble v10.9.0
+   Compiling flow_period v0.1.0 (C:\Users\nathan\Source\out-flowcheck\flow5src\solver\newmath\flow_period)
+warning: field `gb` is never read
+  --> src\flow.rs:11:9
+   |
+ 7 | pub struct Stage {
+   |            ----- field in this struct
+...
+11 |     pub gb: Vec<DD>,
+   |         ^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `flow_period` (bin "flow_period") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 1m 34s
+exit 0

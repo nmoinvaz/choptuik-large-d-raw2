@@ -1,0 +1,41 @@
+{
+ "solution": 4,
+ "D": 3.45,
+ "from": 4,
+ "doff": 0.0,
+ "program": "double-double",
+ "solves": {
+  "23:24:1e-12:up": {
+   "status": "crawling",
+   "h": 9.120800245614339,
+   "h_digits": "9.120800245614338313",
+   "residual": 2.58,
+   "steps": 2,
+   "pieces": 23,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "up",
+   "seconds": 1170.4,
+   "from_D": 3.45,
+   "from_solution": "state"
+  },
+  "23:24:1e-12:down": {
+   "status": "crawling",
+   "h": 9.097413023421112,
+   "h_digits": "9.097413023421111005",
+   "residual": 2.59,
+   "steps": 2,
+   "pieces": 23,
+   "n": 24,
+   "rtol": 1e-12,
+   "start": "down",
+   "seconds": 1128.3,
+   "from_D": 3.45,
+   "from_solution": "state"
+  }
+ },
+ "tried": [
+  "state"
+ ],
+ "h_state": 9.05680953107078
+}

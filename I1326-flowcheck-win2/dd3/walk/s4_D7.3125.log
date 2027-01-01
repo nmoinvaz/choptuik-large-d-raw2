@@ -1,0 +1,10 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\walk\s4_D7.3125.from D 7.3125 start period 6.5296904583393463853e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [230, 230, 213, 213, 213, 213, 230, 230, 230, 230, 247, 213, 230, 230, 230, 230, 230, 230, 230, 230]
+  it 0 residual 3.04e-2 (points 3.0e-2 series 1.7e-2) -> 4.88e-3 step 1.000 of 1.23e-1 dh +1.227e-1 period 6.7750735277839419901e+00 next 4.0e-2 dh -1.0e-2  steps 595 34 s
+  it 1 residual 4.88e-3 (points 4.9e-3 series 1.2e-3) -> 5.49e-3 step 0.250 of 2.58e-1 dh +2.021e-1 period 6.8761099223842345934e+00 next 1.6e-1 dh +7.9e-2  steps 598 41 s
+  it 2 residual 5.49e-3 (points 5.5e-3 series 9.3e-4) -> 8.66e-3 step 0.250 of 1.78e-1 dh +1.233e-2 period 6.8822766039121093533e+00 next 1.4e-1 dh +1.4e-2  steps 579 43 s
+  it 3 residual 8.66e-3 (points 8.7e-3 series 9.7e-4) -> 2.04e-2 step 0.214 of 3.51e-1 dh +1.650e-2 period 6.8893358238292074862e+00 next 2.9e-1 dh +1.3e-2  steps 561 36 s
+  it 4 residual 2.04e-2 (points 2.0e-2 series 7.9e-4) -> 2.79e-2 step 0.101 of 7.40e-1 dh +8.917e-3 period 6.8911442094529347308e+00 next 6.9e-1 dh +7.3e-3  steps 571 38 s
+  it 5 residual 2.79e-2 (points 2.8e-2 series 7.2e-4) -> 5.03e-2 step 0.065 of 2.30e0 dh -8.658e-3 period 6.8900141459217985603e+00 next 2.2e0 dh -8.7e-3  steps 605 46 s
+  it 6 residual 5.03e-2 (points 5.0e-2 series 6.8e-4) -> 1.22e-1 step 0.038 of 7.81e0 dh -2.276e-2 period 6.8882657357871051453e+00 next 7.5e0 dh -2.2e-2  steps 604 47 s
+  it 7 residual 1.22e-1 (points 1.2e-1 series 6.7e-4) -> 2.21e-1 step 0.021 of 1.46e1 dh -8.128e-3 period 6.8879322842933738137e+00 next 1.4e1 dh -7.8e-3  steps 660 68 s
+  it 8 residual 2.21e-1 (points 2.2e-1 series 6.6e-4) -> 3.17e-1 step 0.017 of 1.75e1 dh -2.132e-3 period 6.8878591060938430945e+00 next 1.7e1 dh -2.3e-3  steps 681 82 s

@@ -1,0 +1,11 @@
+C:/Users/nathan/Source/out-flowcheck/ddB\s5_D6.7.start D 6.7 start period 8.8388257262821550760e+00 pieces 24 Spec { n0: 22, nn: 28, nf: 20, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 3e-13 cfl 5 fine 0.45 unknowns [275, 275, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 275, 275, 294, 256, 275, 275, 294, 294, 275, 275, 275, 275]
+  it 0 residual 9.37e-2 (points 4.2e-4 series 9.4e-2) -> 4.68e-2 step 0.500 of 7.02e-2 dh +4.156e-4 period 8.8392412950751114769e+00 next 3.5e-2 dh +1.2e-4  steps 891 72 s
+  it 1 residual 4.68e-2 (points 1.5e-3 series 4.7e-2) -> 2.34e-2 step 0.500 of 4.32e-2 dh +1.592e-4 period 8.8394004862479704661e+00 next 3.1e-2 dh -3.3e-5  steps 893 72 s
+  it 2 residual 2.34e-2 (points 1.5e-3 series 2.3e-2) -> 1.17e-2 step 0.500 of 3.08e-2 dh -2.830e-4 period 8.8391174882904592001e+00 next 1.1e-2 dh -1.4e-4  steps 897 73 s
+  it 3 residual 1.17e-2 (points 1.2e-3 series 1.2e-2) -> 5.85e-3 step 0.500 of 9.60e-3 dh -1.481e-4 period 8.8389693892046469430e+00 next 5.4e-3 dh -9.9e-5  steps 896 68 s
+  it 4 residual 5.85e-3 (points 6.0e-4 series 5.9e-3) -> 9.82e-5 step 1.000 of 9.48e-3 dh -2.419e-4 period 8.8384855567628119679e+00 next 3.3e-3 dh -2.2e-4  steps 891 68 s
+  it 5 residual 9.82e-5 (points 9.8e-5 series 1.2e-6) -> 1.17e-5 step 1.000 of 4.48e-3 dh -4.482e-3 period 8.8295216299293797855e+00 next 2.5e-4 dh +2.5e-4  steps 893 65 s
+  it 6 residual 1.17e-5 (points 1.2e-5 series 7.5e-7) -> 9.18e-9 step 1.000 of 2.36e-4 dh +2.361e-4 period 8.8299938420859883557e+00 next 1.6e-7 dh +1.6e-7  steps 893 65 s
+  it 7 residual 9.18e-9 (points 9.2e-9 series 6.9e-9) -> 3.17e-14 step 1.000 of 1.64e-7 dh +1.629e-7 period 8.8299941678767918838e+00 next 1.0e-12 dh +9.1e-13  steps 893 62 s frozen
+       same matrix: residual 3.78e-19 period 8.8299941678786198991e+00 next 1.3e-17
+SOLVED D 6.7 period 8.82999416787861989905877e+00 C:/Users/nathan/Source/out-flowcheck/ddB\s5_D6.7.up24.sol 553 s

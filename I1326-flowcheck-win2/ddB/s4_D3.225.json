@@ -1,0 +1,20 @@
+{
+ "solution": 4,
+ "D": 3.225,
+ "from": 4,
+ "doff": 0.0,
+ "program": "double-double",
+ "solves": {
+  "29:28:3e-13:up": {
+   "status": "error",
+   "error": "note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "steps": 0,
+   "pieces": 29,
+   "n": 28,
+   "rtol": 3e-13,
+   "start": "up",
+   "seconds": 70.1
+  }
+ },
+ "h_state": 9.861126881456126
+}

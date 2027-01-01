@@ -1,0 +1,12 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\s2_D3.73125.down20.sol.from D 3.73125 start period 8.2547361344713690257e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [264, 264, 264, 281, 281, 298, 315, 298, 315, 315, 315, 315, 298, 298, 281, 281, 264, 264, 264, 264]
+  it 0 residual 2.69e-1 (points 2.7e-1 series 6.8e-3) -> 3.14e-1 step 0.125 of 2.40e0 dh +2.450e-1 period 8.3159457251665590991e+00 next 2.0e0 dh +2.2e-1  steps 649 57 s
+  it 1 residual 3.14e-1 (points 3.1e-1 series 6.2e-3) -> 2.88e-1 step 0.308 of 9.74e-1 dh +2.015e-1 period 8.4400608821138477579e+00 next 5.7e-1 dh +1.3e-1  steps 698 58 s
+  it 2 residual 2.88e-1 (points 2.9e-1 series 5.9e-3) -> 2.10e-1 step 0.307 of 9.77e-1 dh -4.835e-2 period 8.4103559574985496959e+00 next 7.4e-1 dh -3.0e-2  steps 816 66 s
+  it 3 residual 2.10e-1 (points 2.1e-1 series 5.0e-3) -> 1.41e-1 step 0.339 of 8.86e-1 dh -3.299e-2 period 8.3880080528061110731e+00 next 5.2e-1 dh -2.3e-2  steps 860 73 s
+  it 4 residual 1.41e-1 (points 1.4e-1 series 4.6e-3) -> 9.84e-2 step 0.661 of 4.54e-1 dh -3.552e-2 period 8.3410876454774528267e+00 next 2.0e-1 dh -1.6e-2  steps 866 67 s
+  it 5 residual 9.83e-2 (points 9.8e-2 series 2.5e-3) -> 3.67e-2 step 1.000 of 1.94e-1 dh -2.964e-2 period 8.2818119071343248268e+00 next 3.1e-2 dh -5.5e-3  steps 828 77 s
+  it 6 residual 3.67e-2 (points 3.7e-2 series 1.0e-3) -> 8.38e-4 step 1.000 of 2.98e-2 dh -8.939e-3 period 8.2639340572460668514e+00 next 8.6e-4 dh -4.2e-4  steps 813 78 s
+  it 7 residual 8.38e-4 (points 8.4e-4 series 2.8e-5) -> 1.62e-6 step 1.000 of 9.03e-4 dh -4.662e-4 period 8.2630017522440618481e+00 next 2.2e-6 dh -1.3e-6  steps 834 77 s
+  it 8 residual 1.62e-6 (points 1.6e-6 series 3.6e-8) -> 1.22e-11 step 1.000 of 2.23e-6 dh -1.309e-6 period 8.2629991335007040750e+00 next 2.1e-11 dh -1.3e-11  steps 834 70 s frozen
+       same matrix: residual 2.18e-16 period 8.2629991334747541716e+00 next 4.1e-16
+SOLVED D 3.73125 period 8.26299913347475417164691e+00 C:/Users/nathan/Source/out-flowcheck/dd3\s2_D3.73125.down20.sol 644 s

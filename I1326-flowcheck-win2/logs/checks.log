@@ -1,0 +1,80 @@
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py check
+PASS 148 rows, 133 counted: counted, spread, diff and differs follow from the solves in the row
+PASS the stored periods are those of hp/data/solutions_all_D.csv at 9201ea0a5 (141 rows have one)
+PASS rows per solution {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}, listed states from D 3.2 to 8 {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}
+PASS controls: 7 of 7 wrong starts solve and are reported as different
+PASS 133 of 133 counted periods left both moved starts by more than half the move
+PASS flow_check_differ.csv has a row for each of the 15 states that differ or have no stored value
+exit 0
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py check --mutate=shift
+FAIL 148 rows, 133 counted: counted, spread, diff and differs follow from the solves in the row; wrong for [('1', '4')]
+PASS the stored periods are those of hp/data/solutions_all_D.csv at 9201ea0a5 (141 rows have one)
+PASS rows per solution {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}, listed states from D 3.2 to 8 {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}
+PASS controls: 7 of 7 wrong starts solve and are reported as different
+PASS 133 of 133 counted periods left both moved starts by more than half the move
+PASS flow_check_differ.csv has a row for each of the 15 states that differ or have no stored value
+exit 1
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py check --mutate=drop
+PASS 146 rows, 131 counted: counted, spread, diff and differs follow from the solves in the row
+PASS the stored periods are those of hp/data/solutions_all_D.csv at 9201ea0a5 (139 rows have one)
+FAIL rows per solution {1: 0, 2: 28, 3: 44, 4: 34, 5: 12}, listed states from D 3.2 to 8 {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}
+PASS controls: 7 of 7 wrong starts solve and are reported as different
+PASS 131 of 131 counted periods left both moved starts by more than half the move
+PASS flow_check_differ.csv has a row for each of the 15 states that differ or have no stored value
+exit 1
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py check --mutate=stored
+FAIL 148 rows, 133 counted: counted, spread, diff and differs follow from the solves in the row; wrong for [('1', '4')]
+FAIL the stored periods are those of hp/data/solutions_all_D.csv at 9201ea0a5 (141 rows have one)
+PASS rows per solution {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}, listed states from D 3.2 to 8 {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}
+PASS controls: 7 of 7 wrong starts solve and are reported as different
+PASS 133 of 133 counted periods left both moved starts by more than half the move
+PASS flow_check_differ.csv has a row for each of the 15 states that differ or have no stored value
+exit 1
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py check --mutate=keep
+PASS 148 rows, 133 counted: counted, spread, diff and differs follow from the solves in the row
+PASS the stored periods are those of hp/data/solutions_all_D.csv at 9201ea0a5 (141 rows have one)
+PASS rows per solution {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}, listed states from D 3.2 to 8 {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}
+PASS controls: 7 of 7 wrong starts solve and are reported as different
+FAIL 132 of 133 counted periods left both moved starts by more than half the move
+PASS flow_check_differ.csv has a row for each of the 15 states that differ or have no stored value
+exit 1
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py check --mutate=same
+PASS 148 rows, 133 counted: counted, spread, diff and differs follow from the solves in the row
+PASS the stored periods are those of hp/data/solutions_all_D.csv at 9201ea0a5 (141 rows have one)
+PASS rows per solution {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}, listed states from D 3.2 to 8 {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}
+FAIL controls: 6 of 7 wrong starts solve and are reported as different
+PASS 133 of 133 counted periods left both moved starts by more than half the move
+PASS flow_check_differ.csv has a row for each of the 15 states that differ or have no stored value
+exit 1
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py check --mutate=differ
+PASS 148 rows, 133 counted: counted, spread, diff and differs follow from the solves in the row
+PASS the stored periods are those of hp/data/solutions_all_D.csv at 9201ea0a5 (141 rows have one)
+PASS rows per solution {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}, listed states from D 3.2 to 8 {1: 1, 2: 28, 3: 44, 4: 34, 5: 12}
+PASS controls: 7 of 7 wrong starts solve and are reported as different
+PASS 133 of 133 counted periods left both moved starts by more than half the move
+FAIL flow_check_differ.csv has a row for each of the 15 states that differ or have no stored value; not matched: [('3', '3.32452')]
+exit 1
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py plot --check
+flow_check.svg matches the CSV
+exit 0
+== C:/Users/nathan/Source/out-flowcheck/venv/Scripts/python.exe -B solver/newmath/flow_check.py plot --check --mutate=svg
+flow_check.svg is out of date
+exit 1
+== /d/choptuik-lowd28/venv/Scripts/python.exe -B wrap_prose.py --since origin/main
+0 of 445 files gained prose lines over 120 since origin/main
+exit 0
+== /d/choptuik-lowd28/venv/Scripts/python.exe -B proof_status_lint.py
+proof_status_lint: 0 lines listed, 59 results in the reference
+exit 0
+== /d/choptuik-lowd28/venv/Scripts/python.exe -B check_links.py
+4000 links checked, 0 broken (40 in quoted proposal text, also resolved from the root); 0 split table rows
+exit 0
+== /d/choptuik-lowd28/venv/Scripts/python.exe -B make_doc_index.py check
+check: pass
+exit 0
+== /d/choptuik-lowd28/venv/Scripts/python.exe -B check_csv_makers.py
+1394 tracked CSVs: 1293 named by a script, 178 covered by the registry (78 by both), 157 registry rows
+exit 0
+== /d/choptuik-lowd28/venv/Scripts/python.exe -B check_la_sites.py
+check_la_sites: 408 files (380 under solver/proof, 28 outside it), 3638 sites, 3638 exempt (132 in the 30 files of the claim of #1159, 3506 outside it), 0 left, 0 stale exemptions, 0 false premises
+exit 0

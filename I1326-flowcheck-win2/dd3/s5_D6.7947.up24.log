@@ -1,0 +1,14 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\s5_D6.9.up20.sol D 6.7947 start period 8.6561366309441123107e+00 pieces 24 Spec { n0: 22, nn: 28, nf: 20, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 3e-13 cfl 5 fine 0.45 unknowns [275, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 275, 275, 275, 256, 256, 275, 275, 275, 275, 275, 275, 275]
+  it 0 residual 1.66e-2 (points 1.7e-2 series 2.9e-3) -> 8.74e-3 step 1.000 of 6.83e-2 dh -5.978e-2 period 8.5365744550592151930e+00 next 1.8e-2 dh -6.8e-3  steps 834 67 s
+  it 1 residual 8.74e-3 (points 8.7e-3 series 5.8e-4) -> 4.45e-3 step 0.500 of 3.25e-2 dh +1.199e-2 period 8.5485642685478602183e+00 next 1.6e-2 dh +1.0e-2  steps 861 65 s
+  it 2 residual 4.45e-3 (points 4.4e-3 series 3.0e-4) -> 3.36e-3 step 0.250 of 3.74e-2 dh +3.744e-2 period 8.5672847835566108953e+00 next 3.0e-2 dh +3.0e-2  steps 876 70 s
+  it 3 residual 3.36e-3 (points 3.4e-3 series 2.2e-4) -> 1.72e-3 step 0.500 of 4.69e-2 dh +4.686e-2 period 8.6141420604461504593e+00 next 3.0e-2 dh +3.0e-2  steps 881 65 s
+  it 4 residual 1.72e-3 (points 1.7e-3 series 1.5e-4) -> 8.95e-4 step 0.500 of 3.53e-2 dh +3.533e-2 period 8.6494692834376936161e+00 next 1.3e-2 dh +1.3e-2  steps 890 64 s
+  it 5 residual 8.95e-4 (points 9.0e-4 series 1.5e-4) -> 4.81e-4 step 0.500 of 5.89e-3 dh +4.653e-3 period 8.6541223483438605940e+00 next 3.6e-3 dh +8.9e-4  steps 891 66 s
+  it 6 residual 4.81e-4 (points 4.8e-4 series 8.1e-5) -> 4.02e-5 step 1.000 of 4.65e-3 dh -2.411e-3 period 8.6493001544816670999e+00 next 1.3e-3 dh -1.3e-3  steps 893 64 s
+  it 7 residual 4.02e-5 (points 4.0e-5 series 1.1e-6) -> 1.02e-6 step 1.000 of 9.22e-4 dh -9.216e-4 period 8.6474570358448964005e+00 next 1.3e-5 dh +1.2e-5  steps 892 63 s
+  it 8 residual 1.02e-6 (points 1.0e-6 series 4.1e-7) -> 6.30e-10 step 1.000 of 1.47e-5 dh +1.469e-5 period 8.6474864067777474921e+00 next 5.5e-8 dh -5.5e-8  steps 892 60 s frozen
+       same matrix: residual 8.53e-13 period 8.6474862958702983091e+00 next 4.3e-11
+       same matrix: residual 3.60e-15 period 8.6474862958511215046e+00 next 1.7e-13
+       same matrix: residual 2.65e-18 period 8.6474862958514621075e+00 next 1.3e-16
+SOLVED D 6.7947 period 8.64748629585146210747684e+00 C:/Users/nathan/Source/out-flowcheck/dd3\s5_D6.7947.up24.sol 598 s

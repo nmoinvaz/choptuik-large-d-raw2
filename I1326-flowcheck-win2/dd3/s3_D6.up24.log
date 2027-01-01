@@ -1,0 +1,5 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\s3_D6.up20.sol D 6 start period 6.7014651425093738369e+00 pieces 24 Spec { n0: 22, nn: 28, nf: 20, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 3e-13 cfl 5 fine 0.45 unknowns [256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 275, 275, 275, 256, 256, 275, 275, 275, 275, 275, 275, 256, 256, 256]
+  it 0 residual 3.09e-4 (points 3.1e-4 series 9.6e-5) -> 1.70e-7 step 1.000 of 3.35e-3 dh -3.346e-3 period 6.6947727202679984370e+00 next 1.2e-6 dh -1.2e-6  steps 700 63 s
+  it 1 residual 1.70e-7 (points 1.7e-7 series 2.6e-8) -> 3.86e-13 step 1.000 of 1.18e-6 dh -1.174e-6 period 6.6947703721297488803e+00 next 3.4e-12 dh +2.6e-12  steps 700 54 s frozen
+       same matrix: residual 3.50e-18 period 6.6947703721349133894e+00 next 2.3e-17
+SOLVED D 6 period 6.69477037213491338944778e+00 C:/Users/nathan/Source/out-flowcheck/dd3\s3_D6.up24.sol 121 s

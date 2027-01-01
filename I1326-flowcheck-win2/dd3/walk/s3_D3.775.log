@@ -1,0 +1,5 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\walk\s3_D3.775.from D 3.775 start period 1.2152274576843040757e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [281, 298, 298, 315, 349, 383, 366, 383, 383, 366, 349, 332, 332, 315, 315, 315, 298, 298, 298, 281]
+  it 0 residual 1.73e0 (points 1.7e0 series 1.6e-3) -> 1.57e0 step 0.103 of 2.91e0 dh -9.765e-2 period 1.2132133447637769314e+01 next 2.3e0 dh -8.5e-2  steps 1004 102 s
+  it 1 residual 1.57e0 (points 1.6e0 series 2.9e-3) -> 1.44e0 step 0.100 of 3.00e0 dh -5.579e-2 period 1.2120978740226002469e+01 next 2.6e0 dh -4.8e-2  steps 1000 108 s
+  it 2 residual 1.44e0 (points 1.4e0 series 3.6e-3) -> 1.43e0 step 0.010 of 1.47e1 dh +1.644e-1 period 1.2124338338352351037e+01 next 1.5e1 dh +1.6e-1  steps 1089 116 s
+  it 3 residual 1.43e0 (points 1.4e0 series 3.6e-3) -> 1.42e0 step 0.004 of 3.74e1 dh +5.355e-1 period 1.2128630469925325946e+01 next 3.7e1 dh +5.3e-1  steps 1142 138 s

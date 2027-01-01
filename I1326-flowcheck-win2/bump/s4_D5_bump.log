@@ -1,0 +1,13 @@
+C:/Users/nathan/Source/out-flowcheck/bump\s4_D5_bump.start D 5 start period 1.1169551950887269598e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [264, 247, 247, 247, 247, 247, 264, 281, 298, 298, 298, 298, 298, 298, 281, 281, 281, 264, 264, 264]
+  it 0 residual 5.93e-2 (points 5.9e-2 series 4.2e-2) -> 1.07e-1 step 0.012 of 2.56e1 dh +5.868e-1 period 1.1183281094444751207e+01 next 2.5e1 dh +5.6e-1  steps 867 155 s
+  it 1 residual 1.07e-1 (points 1.1e-1 series 4.2e-2) -> 4.60e-1 step 0.029 of 1.04e1 dh -7.100e-1 period 1.1142194424245664284e+01 next 8.4e0 dh -2.8e-1  steps 826 166 s
+  it 2 residual 4.60e-1 (points 4.6e-1 series 4.0e-2) -> 4.67e-1 step 0.004 of 8.22e1 dh +1.415e0 period 1.1152530617351322496e+01 next 8.1e1 dh +1.4e0  steps 842 136 s
+  it 3 residual 4.67e-1 (points 4.7e-1 series 4.0e-2) -> 4.70e-1 step 0.002 of 1.97e2 dh +2.225e0 period 1.1159299513570523409e+01 next 2.0e2 dh +2.2e0  steps 894 94 s
+  it 4 residual 4.70e-1 (points 4.7e-1 series 4.0e-2) -> 4.71e-1 step 0.002 of 1.53e2 dh +4.543e0 period 1.1177055514996212448e+01 next 1.5e2 dh +4.5e0  steps 906 149 s
+  it 5 residual 4.71e-1 (points 4.7e-1 series 4.0e-2) -> 4.71e-1 step 0.001 of 5.84e2 dh -3.842e-1 period 1.1176661092864918198e+01 next 5.8e2 dh -3.8e-1  steps 975 171 s
+  it 6 residual 4.71e-1 (points 4.7e-1 series 4.0e-2) -> 4.70e-1 step 0.002 of 1.56e2 dh +1.762e0 period 1.1183459794943371488e+01 next 1.6e2 dh +1.8e0  steps 973 109 s
+  it 7 residual 4.70e-1 (points 4.7e-1 series 4.0e-2) -> 4.70e-1 step 0.001 of 2.16e2 dh +2.327e0 period 1.1186698157436656063e+01 next 2.2e2 dh +2.3e0  steps 1022 97 s
+  it 8 residual 4.70e-1 (points 4.7e-1 series 4.0e-2) -> 4.70e-1 step 0.000 of 5.14e2 dh +3.997e0 period 1.1187864461146289006e+01 next 5.1e2 dh +4.0e0  steps 1034 99 s
+  it 9 residual 4.70e-1 (points 4.7e-1 series 4.0e-2) -> 4.70e-1 step 0.000 of 2.57e3 dh +1.660e1 period 1.1188107045251693224e+01 next 2.6e3 dh +1.7e1  steps 965 91 s
+  it 10 residual 4.70e-1 (points 4.7e-1 series 4.0e-2) -> 4.70e-1 step 0.000 of 1.07e4 dh +6.902e1 period 1.1188167371892493968e+01 next 1.1e4 dh +6.9e1  steps 965 92 s
+  it 11 residual 4.70e-1 (points 4.7e-1 series 4.0e-2) -> 4.70e-1 step 0.000 of 3.47e4 dh +2.238e2 period 1.1188197616679742219e+01 next 3.5e4 dh +2.2e2  steps 965 96 s

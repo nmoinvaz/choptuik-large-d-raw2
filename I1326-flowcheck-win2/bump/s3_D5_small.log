@@ -1,0 +1,7 @@
+C:/Users/nathan/Source/out-flowcheck/bump\s3_D5_small.start D 5 start period 8.5414695928176858075e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [247, 247, 247, 247, 247, 247, 264, 264, 281, 247, 264, 281, 281, 281, 264, 264, 247, 247, 247, 247]
+  it 0 residual 2.80e-1 (points 3.6e-3 series 2.8e-1) -> 1.07e-2 step 1.000 of 1.55e-1 dh -2.525e-3 period 8.5364186461572113065e+00 next 5.6e-2 dh -3.5e-3  steps 719 106 s
+  it 1 residual 1.07e-2 (points 2.1e-4 series 1.1e-2) -> 6.58e-4 step 1.000 of 5.59e-2 dh +2.336e-3 period 8.5410914308688458932e+00 next 1.3e-3 dh +1.7e-4  steps 728 127 s
+  it 2 residual 6.58e-4 (points 2.5e-4 series 6.6e-4) -> 1.76e-7 step 1.000 of 1.28e-3 dh +1.888e-4 period 8.5414690021677769645e+00 next 1.3e-6 dh +3.0e-7  steps 727 84 s
+  it 3 residual 1.76e-7 (points 1.8e-7 series 1.2e-7) -> 2.63e-12 step 1.000 of 1.26e-6 dh +2.958e-7 period 8.5414695937787293097e+00 next 1.3e-11 dh +4.1e-13  steps 727 122 s frozen
+       same matrix: residual 2.60e-17 period 8.5414695937795565966e+00 next 6.1e-17
+SOLVED D 5 period 8.54146959377955659659543e+00 C:/Users/nathan/Source/out-flowcheck/bump\s3_D5_small.sol 450 s

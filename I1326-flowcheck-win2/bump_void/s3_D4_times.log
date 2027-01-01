@@ -1,0 +1,4 @@
+C:/Users/nathan/Source/out-flowcheck/bump\s3_D4_times.start D 4 start period 1.1324972345442422039e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [281, 281, 281, 298, 315, 332, 349, 332, 349, 349, 332, 332, 315, 298, 298, 298, 281, 281, 281, 281]
+  it 0 residual 8.23e-2 (points 3.6e-2 series 8.2e-2) -> 2.65e-1 step 0.058 of 5.15e0 dh -4.152e-2 period 1.1320138798680473130e+01 next 3.7e0 dh +3.9e-3  steps 956 249 s
+  it 1 residual 2.65e-1 (points 2.7e-1 series 7.7e-2) -> 2.65e-1 step 0.004 of 9.36e0 dh -4.381e-2 period 1.1319787537653474036e+01 next 9.3e0 dh -4.4e-2  steps 1037 265 s
+  it 2 residual 2.65e-1 (points 2.6e-1 series 7.7e-2) -> 2.65e-1 step 0.001 of 2.40e1 dh -1.571e-1 period 1.1319541741759365215e+01 next 2.4e1 dh -1.6e-1  steps 1034 234 s

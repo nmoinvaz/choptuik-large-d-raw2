@@ -1,0 +1,8 @@
+C:/Users/nathan/Source/out-flowcheck/dd3\s4_D3.6.start D 3.6 start period 1.7171757521875569325e+01 pieces 22 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-12 cfl 5 fine 0.45 unknowns [332, 332, 349, 383, 417, 451, 451, 468, 468, 434, 434, 417, 400, 400, 383, 383, 366, 349, 349, 332, 332, 332]
+  it 0 residual 1.59e-1 (points 1.6e-1 series 3.4e-2) -> 4.75e-2 step 1.000 of 1.03e-1 dh -8.756e-3 period 1.7154245681398531586e+01 next 4.7e-2 dh +3.2e-4  steps 1503 248 s
+  it 1 residual 4.75e-2 (points 4.8e-2 series 2.5e-5) -> 4.33e-3 step 1.000 of 4.34e-2 dh +1.097e-4 period 1.7154465088070656696e+01 next 2.7e-3 dh +7.2e-5  steps 1556 258 s
+  it 2 residual 4.33e-3 (points 4.3e-3 series 2.1e-5) -> 1.34e-5 step 1.000 of 2.86e-3 dh +6.890e-5 period 1.7154602880601063172e+01 next 2.5e-5 dh +1.9e-8  steps 1565 231 s
+  it 3 residual 1.34e-5 (points 1.3e-5 series 9.8e-8) -> 9.15e-10 step 1.000 of 2.49e-5 dh +1.908e-8 period 1.7154602918769076588e+01 next 1.6e-9 dh +2.4e-11  steps 1565 211 s frozen
+       same matrix: residual 1.81e-13 period 1.7154602918817427279e+01 next 5.2e-13
+       same matrix: residual 1.00e-17 period 1.7154602918817427238e+01 next 1.3e-17
+SOLVED D 3.6 period 1.71546029188174272380316e+01 C:/Users/nathan/Source/out-flowcheck/dd3\s4_D3.6.up22.sol 977 s
