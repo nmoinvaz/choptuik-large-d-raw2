@@ -57,3 +57,16 @@ the ends separate by 13.31 (+-0.3) per half echo.
 ## Score of F6 (2027-01-01 07:40 UTC)
 J = 100 took about 65 min (forecast 80).  Distance to solution 1 4.1e-5 (forecast under 2e-4); ends separate by 13.28
 (forecast 13.31 +-0.1); p* -3.3335408e-4, 1.9e-8 from J = 80 (forecast within 2e-8).
+
+## F9, the known case through aim_tune.py (written 2027-01-01 08:02 UTC, after the solution 2 runs)
+Solution 1 plus 1e-2 of its growing mode, times 1 + p, J = 60 and 80.  About 15 and 35 min.  Result: on solution 1 from the
+first or second zero, distance 1e-2 (J = 60) and 4e-4 (J = 80), ends separating by 13.31 (J = 80 within 1%).
+
+## F9b (2027-01-01 08:06 UTC)
+eps = 1e-2 of solution 1's mode makes a black hole at once: the continued mode is 12 times larger at the cone than inside.
+Replaced by eps = 1e-4 and eps = 0.  eps = 0 has a known threshold: |p*| under 3e-5 (the reference states are good to a few 1e-6).
+
+## F10, every border again with time counted from the last zero (written 2027-01-01 08:50 UTC)
+The pair of s1_m1_e1e-4_J80 that read 13.02 now separates by 13.33 at every zero.  26 borders, 8 processes: about 70 min.
+Result: half echoes, distances and p* (to 1e-8 relative) as before; every J >= 80 growth within 1% of 13.31; the turned runs
+find no border; the held-end runs show no half echo of solution 1.

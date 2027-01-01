@@ -1,57 +1,74 @@
       solution 1: gap ratio 0.3028, (T - u) |d phi/du| 0.81224 (homogeneous collapse 0.2132), Delta 2.389186416 on the grid against 2.389188554 stored
       solution 2: gap ratio 0.2343, (T - u) |d phi/du| 0.90593 (homogeneous collapse 0.2132), Delta 2.902560456 on the grid against 2.902559228 stored
-pass  12 runs of kind tuned
-      s2_e0: largest 2m/r 0.0771 below (disperse), 0.6051 above (collapse)
+pass  15 runs of kind tuned
+      s1_e0_J80: largest 2m/r 0.0548 below (disperse), 0.7153 above (collapse)
+      s1_e0_J80: ends share 18 zeros; longest stretch on solution 1: 0 and 0 half echoes
+pass  s1_e0_J80: the ends separate by 13.32 per half echo over 10 zeros on it, one step at most 0.14 off (solution 1's growing mode 13.31, +0.09%), bar 1 %
+      s1_m1_e1e-4: largest 2m/r 0.0555 below (disperse), 0.7463 above (late)
+      s1_m1_e1e-4: ends share 18 zeros; longest stretch on solution 1: 0 and 0 half echoes
+      s1_m1_e1e-4: the ends separate by 13.66 per half echo over 9 zeros on it, one step at most 0.07 off (solution 1's growing mode 13.31, +2.62%)
+      s1_m1_e1e-4_J80: largest 2m/r 0.0559 below (disperse), 0.7717 above (collapse)
+      s1_m1_e1e-4_J80: ends share 18 zeros; longest stretch on solution 1: 0 and 0 half echoes
+pass  s1_m1_e1e-4_J80: the ends separate by 13.33 per half echo over 9 zeros on it, one step at most 0.02 off (solution 1's growing mode 13.31, +0.15%), bar 1 %
+      s2_e0: largest 2m/r 0.0771 below (disperse), 0.6712 above (late)
       s2_e0: ends share 17 zeros; longest stretch on solution 1: 0 and 0 half echoes
-      s2_e0: the ends separate by 13.61 per half echo over 10 zeros on it, one step at most 0.28 off (solution 1's growing mode 13.31, +2.20%)
-      s2_m1_e1e-2: largest 2m/r 0.0692 below (disperse), 0.6046 above (collapse)
+      s2_e0: the ends separate by 13.66 per half echo over 10 zeros on it, one step at most 0.14 off (solution 1's growing mode 13.31, +2.58%)
+      s2_m1_e1e-2: largest 2m/r 0.0692 below (disperse), 0.5874 above (collapse)
       s2_m1_e1e-2: ends share 18 zeros; longest stretch on solution 1: 0 and 0 half echoes
-      s2_m1_e1e-2: the ends separate by 13.64 per half echo over 10 zeros on it, one step at most 0.24 off (solution 1's growing mode 13.31, +2.48%)
-      s2_m1_e1e-2_J80: largest 2m/r 0.0693 below (disperse), 0.7691 above (disperse)
+      s2_m1_e1e-2: the ends separate by 13.66 per half echo over 10 zeros on it, one step at most 0.10 off (solution 1's growing mode 13.31, +2.65%)
+      s2_m1_e1e-2_J80: largest 2m/r 0.0693 below (disperse), 0.7160 above (late)
       s2_m1_e1e-2_J80: ends share 18 zeros; longest stretch on solution 1: 0 and 0 half echoes
-pass  s2_m1_e1e-2_J80: the ends separate by 13.35 per half echo over 10 zeros on it, one step at most 1.82 off (solution 1's growing mode 13.31, +0.30%), bar 1 %
-      s2_m1_e1e-3: largest 2m/r 0.0764 below (disperse), 0.7115 above (late)
+pass  s2_m1_e1e-2_J80: the ends separate by 13.34 per half echo over 10 zeros on it, one step at most 0.22 off (solution 1's growing mode 13.31, +0.21%), bar 1 %
+      s2_m1_e1e-3: largest 2m/r 0.0764 below (disperse), 0.7138 above (collapse)
       s2_m1_e1e-3: ends share 17 zeros; longest stretch on solution 1: 0 and 0 half echoes
-      s2_m1_e1e-3: the ends separate by 13.62 per half echo over 9 zeros on it, one step at most 0.83 off (solution 1's growing mode 13.31, +2.31%)
-      s2_m1_e1e-3_J80: largest 2m/r 0.0764 below (disperse), 0.5552 above (collapse)
+      s2_m1_e1e-3: the ends separate by 13.64 per half echo over 9 zeros on it, one step at most 0.12 off (solution 1's growing mode 13.31, +2.50%)
+      s2_m1_e1e-3_J80: largest 2m/r 0.0764 below (disperse), 0.7421 above (late)
       s2_m1_e1e-3_J80: ends share 18 zeros; longest stretch on solution 1: 0 and 0 half echoes
-pass  s2_m1_e1e-3_J80: the ends separate by 13.28 per half echo over 10 zeros on it, one step at most 0.63 off (solution 1's growing mode 13.31, -0.22%), bar 1 %
-      s2_m2_e1e-2: largest 2m/r 0.0738 below (disperse), 0.6006 above (late)
+pass  s2_m1_e1e-3_J80: the ends separate by 13.32 per half echo over 10 zeros on it, one step at most 0.20 off (solution 1's growing mode 13.31, +0.03%), bar 1 %
+      s2_m2_e1e-2: largest 2m/r 0.0738 below (disperse), 0.7583 above (collapse)
       s2_m2_e1e-2: ends share 16 zeros; longest stretch on solution 1: 0 and 0 half echoes
-      s2_m2_e1e-2: the ends separate by 13.72 per half echo over 9 zeros on it, one step at most 0.94 off (solution 1's growing mode 13.31, +3.09%)
-      s2_m2_e1e-2_J80: largest 2m/r 0.0737 below (disperse), 0.6290 above (collapse)
+      s2_m2_e1e-2: the ends separate by 13.77 per half echo over 9 zeros on it, one step at most 0.99 off (solution 1's growing mode 13.31, +3.45%)
+      s2_m2_e1e-2_J80: largest 2m/r 0.0737 below (disperse), 0.6891 above (collapse)
       s2_m2_e1e-2_J80: ends share 17 zeros; longest stretch on solution 1: 0 and 0 half echoes
-pass  s2_m2_e1e-2_J80: the ends separate by 13.32 per half echo over 10 zeros on it, one step at most 0.57 off (solution 1's growing mode 13.31, +0.04%), bar 1 %
-      s2_m2_e1e-3: largest 2m/r 0.0770 below (disperse), 0.5085 above (late)
+pass  s2_m2_e1e-2_J80: the ends separate by 13.35 per half echo over 10 zeros on it, one step at most 0.24 off (solution 1's growing mode 13.31, +0.27%), bar 1 %
+      s2_m2_e1e-3: largest 2m/r 0.0770 below (disperse), 0.6271 above (collapse)
       s2_m2_e1e-3: ends share 17 zeros; longest stretch on solution 1: 0 and 0 half echoes
-      s2_m2_e1e-3: the ends separate by 13.71 per half echo over 10 zeros on it, one step at most 2.72 off (solution 1's growing mode 13.31, +2.96%)
-      s2_m2_e1e-3_J100: largest 2m/r 0.0770 below (disperse), 0.7350 above (late)
+      s2_m2_e1e-3: the ends separate by 13.71 per half echo over 10 zeros on it, one step at most 2.40 off (solution 1's growing mode 13.31, +2.99%)
+      s2_m2_e1e-3_J100: largest 2m/r 0.0770 below (disperse), 0.8024 above (collapse)
       s2_m2_e1e-3_J100: ends share 17 zeros; longest stretch on solution 1: 0 and 0 half echoes
-pass  s2_m2_e1e-3_J100: the ends separate by 13.28 per half echo over 10 zeros on it, one step at most 0.16 off (solution 1's growing mode 13.31, -0.22%), bar 1 %
-      s2_m2_e1e-3_J80: largest 2m/r 0.0770 below (disperse), 0.7531 above (late)
+pass  s2_m2_e1e-3_J100: the ends separate by 13.32 per half echo over 10 zeros on it, one step at most 0.10 off (solution 1's growing mode 13.31, +0.06%), bar 1 %
+      s2_m2_e1e-3_J80: largest 2m/r 0.0770 below (disperse), 0.7784 above (disperse)
       s2_m2_e1e-3_J80: ends share 17 zeros; longest stretch on solution 1: 0 and 0 half echoes
-pass  s2_m2_e1e-3_J80: the ends separate by 13.30 per half echo over 10 zeros on it, one step at most 0.29 off (solution 1's growing mode 13.31, -0.10%), bar 1 %
-      s2_m2_e1e-4: largest 2m/r 0.0771 below (disperse), 0.5488 above (collapse)
+pass  s2_m2_e1e-3_J80: the ends separate by 13.33 per half echo over 10 zeros on it, one step at most 0.07 off (solution 1's growing mode 13.31, +0.16%), bar 1 %
+      s2_m2_e1e-4: largest 2m/r 0.0771 below (disperse), 0.7213 above (late)
       s2_m2_e1e-4: ends share 15 zeros; longest stretch on solution 1: 0 and 0 half echoes
-      s2_m2_e1e-4: the ends separate by 13.99 per half echo over 4 zeros on it, one step at most 0.18 off (solution 1's growing mode 13.31, +5.07%)
-      s2_m2_e1e-4_J80: largest 2m/r 0.0771 below (disperse), 0.6644 above (collapse)
+      s2_m2_e1e-4: the ends separate by 13.98 per half echo over 4 zeros on it, one step at most 0.17 off (solution 1's growing mode 13.31, +5.01%)
+      s2_m2_e1e-4_J80: largest 2m/r 0.0771 below (disperse), 0.7258 above (collapse)
       s2_m2_e1e-4_J80: ends share 16 zeros; longest stretch on solution 1: 0 and 0 half echoes
-pass  s2_m2_e1e-4_J80: the ends separate by 13.37 per half echo over 10 zeros on it, one step at most 2.16 off (solution 1's growing mode 13.31, +0.45%), bar 1 %
-pass  growth measured on 6 runs of J >= 80 (bar: 4)
+pass  s2_m2_e1e-4_J80: the ends separate by 13.36 per half echo over 10 zeros on it, one step at most 1.01 off (solution 1's growing mode 13.31, +0.36%), bar 1 %
+pass  3 runs of the known case, starts on and next to solution 1 (bar: 3)
+pass  s1_e0_J80: the strength of a start on solution 1 is -3.77e-06 (bar 3e-5)
+pass  growth measured on 8 runs of J >= 80 (bar: 4)
       solution 1: the reference of J = 60 differs from the first by 3.56e-07 inside the cone
       solution 2: the reference of J = 60 differs from the first by 5.00e-08 inside the cone
-      mode 1, eps 0.001: p* of J = 60 and J = 80 differ by 0.015%
-      mode 1, eps 0.01: p* of J = 60 and J = 80 differ by 0.130%
-      mode 2, eps 0.0001: p* of J = 60 and J = 80 differ by 0.082%
-      mode 2, eps 0.001: p* of J = 60 and J = 80 differ by 0.042%
-      mode 2, eps 0.001: p* of J = 80 and J = 100 differ by 0.006%
-      mode 2, eps 0.01: p* of J = 60 and J = 80 differ by 0.063%
+      start on solution 1, mode 1, eps 0.0001: p* of J = 60 and J = 80 differ by 721.583% (-1.302912e-03, -1.585856e-04)
+      start on solution 1, mode 1, eps 0.0001: p* of J = 80 and J = 100 differ by 36.159% (-1.585856e-04, -2.484055e-04)
+      start on solution 1, mode 1, eps 0.0001: p* of J = 100 and J = 120 differ by 1.817% (-2.484055e-04, -2.530018e-04)
+      start on solution 2, mode 1, eps 0.001: p* of J = 60 and J = 80 differ by 0.015% (-2.922806e-03, -2.923257e-03)
+      start on solution 2, mode 1, eps 0.01: p* of J = 60 and J = 80 differ by 0.130% (-3.224124e-02, -3.219945e-02)
+      start on solution 2, mode 2, eps 0.0001: p* of J = 60 and J = 80 differ by 0.082% (-1.471723e-05, -1.472925e-05)
+      start on solution 2, mode 2, eps 0.001: p* of J = 60 and J = 80 differ by 0.042% (-3.334743e-04, -3.333347e-04)
+      start on solution 2, mode 2, eps 0.001: p* of J = 80 and J = 100 differ by 0.006% (-3.333347e-04, -3.333541e-04)
+      start on solution 2, mode 2, eps 0.01: p* of J = 60 and J = 80 differ by 0.063% (-6.921070e-03, -6.925467e-03)
+      s1_e0_J80: p -3.773229001917e-06; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 6 10 14 18
+      s1_m1_e1e-4: p -1.302912164101e-03; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 7 10 14 18
+      s1_m1_e1e-4_J80: p -1.585855715897e-04; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 7 10 14 18
       s2_e0: p -5.656549999822e-06; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 5 9 12 17
       s2_m1_e1e-2: p -3.224123853877e-02; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 6 10 13 18
       s2_m1_e1e-2_J80: p -3.219945090910e-02; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 6 10 13 18
       s2_m1_e1e-3: p -2.922805514057e-03; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 6 9 13 17
       s2_m1_e1e-3_J80: p -2.923256832723e-03; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 6 9 13 18
-      s2_m2_e1e-2: p -6.921070337260e-03; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 5 9 12 16
+      s2_m2_e1e-2: p -6.921070337260e-03; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 5 8 12 16
       s2_m2_e1e-2_J80: p -6.925466677752e-03; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 5 9 12 17
       s2_m2_e1e-3: p -3.334743151203e-04; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 5 9 12 17
       s2_m2_e1e-3_J100: p -3.333540773767e-04; zeros shared at bracket widths 1e-9, 1e-13, 1e-17, 1e-22: 5 9 12 17

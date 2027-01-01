@@ -1,0 +1,9 @@
+grid_s1_m1_e1e-4_J120: width 1.6e-05 zeros 5 5 shared 3 [40 s]
+grid_s1_m1_e1e-4_J120: width 4.9e-07 zeros 7 6 shared 4 [60 s]
+grid_s1_m1_e1e-4_J120: width 1.5e-08 zeros 8 7 shared 5 [85 s]
+grid_s1_m1_e1e-4_J120: width 4.8e-10 zeros 9 7 shared 6 [105 s]
+grid_s1_m1_e1e-4_J120: width 1.5e-11 zeros 9 8 shared 6 [130 s]
+grid_s1_m1_e1e-4_J120: width 4.7e-13 zeros 9 8 shared 6 [160 s]
+grid_s1_m1_e1e-4_J120: width 1.5e-14 zeros 9 8 shared 7 [183 s]
+grid_s1_m1_e1e-4_J120 lo: p -0.0002530017943508938 disperse at u 1.020706860, 11 zeros
+grid_s1_m1_e1e-4_J120 hi: p -0.0002530017943499843 late at u 1.020661659, 8 zeros
