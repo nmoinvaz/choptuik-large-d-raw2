@@ -1,0 +1,7 @@
+lo 0.00087069091796875 side -1: fade, 5 peaks, b - w(1) >= 0.000 | echo 2.9026 2.9025 2.9032 2.8251 | peaks 0.07666 0.07553 0.07215 0.06922 0.05698
+hi 0.0008709326171875 side 1: collapse, 6 peaks, b - w(1) >= 0.000 | echo 2.9026 2.9025 2.9032 2.8251 | peaks 0.07666 0.07553 0.07215 0.06922 0.05698 0.40941
+  round: width 6.04e-08 lo 0.0008707513427734375 [02:03:05 UTC]
+  round: width 1.51e-08 lo 0.0008707966613769531 [02:08:58 UTC]
+  round: width 3.78e-09 lo 0.000870804214477539 [02:15:12 UTC]
+/home/nathan/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-go9m4_sx', '/mp-s9p8685d', '/mp-t4ftx8wp', '/mp-_k7h_je5', '/mp-3ucho03g'}
+  warnings.warn(

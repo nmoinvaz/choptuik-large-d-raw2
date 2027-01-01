@@ -43,3 +43,5 @@ Round 4 (from 2026-12-31 02:15 UTC), solution 1's data, aimed edge `--aim=1 --ai
   (`scripts/r4_step3.sh`; `one_strength.py fix ... --ref=.0545 --band=.02 --limit=5e-12 --tol=1e-20`). The ends fade and collapse, each holds 16 half echoes.
 - `audit_table.md` is `one_strength_audit.py` over this folder: the sides of the two final ends of every stored bisection (18 of 24 void).
 - r43: solution 2's three families, p = 0 and +-1e-9 (`scripts/r4_step4.sh`).
+
+r65 to r69 (2026-12-31 to 2027-01-01): end point bisection at p = 0, traced runs, notes/WHICH_SOLUTION.md 12.9.

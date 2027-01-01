@@ -283,3 +283,14 @@ Ladder on c: |p - p*| = 1e-15 and 3e-16 at both ends (r62 lo_d1e-15 and hi_d1e-1
 | 3 runs per side on c fit the slope within .06 of 1.10 on each side (60%) | 4 runs per side: 1.1625 ± .0651 (below, +.062 from 1.10) and 1.0587 ± .0446 (above, -.041); leave-one-out half ranges are spreads over runs | mixed: above hit, below .002 outside .06, inside its own half range |
 | narrowed a stays at least 3 decades on the uniform state (70%) | five decades (rc within the table of section 12.2) | hit |
 | same-p run at J 60 shows the stay (not forecast; added to test the grid) | four shared peaks, then fades with b .5000, no stay (p* moves with J) | not a test of the stay |
+
+## 2027-01-01 01:43 UTC: t5's reading (the stay is the center of a collapse, p tunes the aim); written while the leaving-size runs go
+Setting: p = 0 (fade side in p, not tuned), the end point shift ushift is bisected on c (aim 2, template extended, --flat=1e-5); the test of t5 with p far on the collapsing side cannot be run as specified (see the scans below).
+- t5's forecast: the critical run of the end point stays on the uniform collapse for decades, with leaving size against |ushift - ushift*| of slope 1.10. Mine: 70%, slope 1.10 within .15 on each side (the p tests gave 1.16 and 1.06).
+- Scan at p = 1e-6 (collapse side): mine, 60%, some shift between -1e-3 and +3e-2 gives a fade, so the end point alone tunes the end. (Written after the scans and after seeing them, so not a forecast: none of the shifts fades; the negative ones end "past u*" at -3e-3.)
+- Solution 1's data with the same test (p = 0, ushift bisected): stays on solution 1 for more half echoes than c stays on solution 2 (16 or more), then leaves to the uniform collapse, 50%.
+
+## 2027-01-01 02:30 UTC: scores for t5's reading
+- t5's forecast (the critical end point run stays on the uniform collapse for decades, slope 1.10 per side): the stay holds (about 3 decades of s at distance 1e-8 from ushift*, rc .2096 to .2187, b .5123 to .5136, peak .0073 to .0080); the slopes are .99 (fade end) and 1.33 (collapse end) over one decade, 0.59 and 0.79 over four decades. Partly met: stay yes, slope 1.10 not pinned. Mine (70%, within .15 on each side): missed on the collapse side (1.33).
+- Scan at p = 1e-6 on the collapse side, fade by some shift: mine 60%, missed: no shift from -3e-3 to +3e-2 fades.
+- Solution 1's data with the same test: not bisected, no score.
