@@ -1,0 +1,23 @@
+  blocks, 1/condition (bound 1e-12): 0: 1e-11, 1: 5e-08, 2: 1e-09, 3: 2e-09 with a shift of 136
+  it 1: step 3.06e-14  dw -1.39e-15  damping 1  Delta 4.1948531404163  457.7 s  factors 88.6 s (LU 79.9), 5.03 GB and 0.18 of columns, 5 passes to 1e-34 in 96.4 s, small system 244 with condition 3e+16 (bound 4e+27), 244 weak columns in quad-double 6 passes to 2e-63 in 178 s, smallest singular value about 8e-44, residual of the whole system 4e-41, the last of 1 sweeps changed the step by 7e-22
+  Newton floor reached at step 1: step 3.1e-14, max|F| 2.0e-29 to 1.6e-26, a cut of 0.0
+D 16.2 M 105 N 43+43+43+90 uend 1.3 u0 0.0747 bend n1: Delta 4.1948531404163  start off by -4.4e-15    1 steps (1 LU), last 3e-14, residual 2e-26 (floor 2e-58)  tails N 1e-33 M 2e-16  cone 0.524 to 1.030  473 s, 8.5 GB  factors 88.6 s (LU 79.9), 5.03 GB and 0.18 of columns, 5 passes to 1e-34 in 96.4 s, small system 244 with condition 3e+16 (bound 4e+27), 244 weak columns in quad-double 6 passes to 2e-63 in 178 s, smallest singular value about 8e-44, residual of the whole system 4e-41, the last of 1 sweeps changed the step by 7e-22, at the cone the last coefficients are 5e-52, 5.7e-09 of that value
+      476.42 real       546.66 user        60.88 sys
+          8511881216  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             7392536  page reclaims
+                 770  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                7575  voluntary context switches
+             1427628  involuntary context switches
+       5637438755233  instructions retired
+       1685110119380  cycles elapsed
+          8522505008  peak memory footprint
+rc 0
