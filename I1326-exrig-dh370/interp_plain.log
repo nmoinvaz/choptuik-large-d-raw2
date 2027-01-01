@@ -1,0 +1,14 @@
+A. planted: |V - V~|_2, delta, alpha, bound delta tau e^(alpha tau), bound / actual
+   m =  1: 8.937e+00  5.313e+00  8.000  1.585e+04  1.77e+03
+   m =  2: 1.088e+01  5.876e+00  8.000  1.752e+04  1.61e+03
+   m =  4: 2.547e+00  2.171e+00  8.000  6.476e+03  2.54e+03
+   m =  8: 9.865e-01  6.007e-01  8.000  1.791e+03  1.82e+03
+   m = 16: 2.701e-01  1.537e-01  8.000  4.583e+02  1.70e+03
+B. float64 orbit s2_n100_h2.npz, group 4 of 35, tau = 0.03727, nc = 40
+   m = 1: largest column sum of B - B~ over 8 m + 1 times 1.399e+00 (of |B| 4.728e+02; |L| 3.52e+02)
+   m = 2: largest column sum of B - B~ over 8 m + 1 times 3.667e-01 (of |B| 4.728e+02; |L| 3.52e+02)
+   m = 4: largest column sum of B - B~ over 8 m + 1 times 9.230e-02 (of |B| 4.728e+02; |L| 3.52e+02)
+   window matrix, 2 against 4 steps: largest relative entry difference 5.460e-06 (degrees below 16)
+   window matrix, 4 against 8 steps: largest relative entry difference 3.585e-07 (degrees below 16)
+   window matrix, 8 against 16 steps: largest relative entry difference 2.300e-08 (degrees below 16)
+PASS

@@ -1,0 +1,22 @@
+OK   E1 stage 0: coefficient of p_1 residual 0
+OK   E1 stage 0: no later unknown, no derivative of p_1 later []
+FAIL E2, E3 stage 0: matrix of (c_1, r_2) difference [[0, 0], [exp(c0(t)), 0]]
+OK   E2 stage 0: no later unknown later []
+OK   E2 stage 0: new unknowns not differentiated 
+OK   E3 stage 0: no later unknown later []
+OK   E3 stage 0: new unknowns not differentiated 
+OK   E1 stage 1: coefficient of p_2 residual 0
+OK   E1 stage 1: no later unknown, no derivative of p_2 later []
+FAIL E2, E3 stage 1: matrix of (c_2, r_3) difference [[0, 0], [2*exp(c0(t)), 0]]
+OK   E2 stage 1: no later unknown later []
+OK   E2 stage 1: new unknowns not differentiated 
+OK   E3 stage 1: no later unknown later []
+OK   E3 stage 1: new unknowns not differentiated 
+OK   E1 stage 2: coefficient of p_3 residual 0
+OK   E1 stage 2: no later unknown, no derivative of p_3 later []
+FAIL E2, E3 stage 2: matrix of (c_3, r_4) difference [[0, 0], [3*exp(c0(t)), 0]]
+OK   E2 stage 2: no later unknown later []
+OK   E2 stage 2: new unknowns not differentiated 
+OK   E3 stage 2: no later unknown later []
+OK   E3 stage 2: new unknowns not differentiated 
+FAIL: E2, E3 stage 0: matrix of (c_1, r_2), E2, E3 stage 1: matrix of (c_2, r_3), E2, E3 stage 2: matrix of (c_3, r_4)

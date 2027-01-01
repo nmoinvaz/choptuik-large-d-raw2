@@ -1,0 +1,21 @@
+/home/nathan/Worktrees/choptuik-large-d/exrig/solver/rt/exgaps_tpart.py:155: RuntimeWarning: overflow encountered in exp
+  tight = max(np.exp(eta_m * n) * 1.0 / np.cosh(eta_m * n) for n in (50, 200, 1000, 4000))
+/home/nathan/Worktrees/choptuik-large-d/exrig/solver/rt/exgaps_tpart.py:155: RuntimeWarning: overflow encountered in cosh
+  tight = max(np.exp(eta_m * n) * 1.0 / np.cosh(eta_m * n) for n in (50, 200, 1000, 4000))
+/home/nathan/Worktrees/choptuik-large-d/exrig/solver/rt/exgaps_tpart.py:155: RuntimeWarning: invalid value encountered in scalar divide
+  tight = max(np.exp(eta_m * n) * 1.0 / np.cosh(eta_m * n) for n in (50, 200, 1000, 4000))
+B-bar(1, 1) on 1823 cells, 20 parts (a subset: controls only): at x = 1 largest 1.218711e-02 (part 448, window 113), smallest 8.114e-03; over all cells largest 1.218711e-02
+lower bound of the same norm from random v on the float64 orbit: 5.770606e+02; b / lower bound = 0.00
+X2 = sup over the orbit of |x_bar_tt|_(l1, eta*) (q + W) <= 2.291802e+04; second differences at random points give at least 1.144863e+04
+| groups | b (enclosed) | c_D | c_conv | c_T | 2L/rho | 2 c_T L | X2 | K2 total | K2 allowed | allowed / total | largest b allowed |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+B. eta_m = 0.21633: c_D 5.1139e+06, c_conv 1.5103e+03; single-term value 1.2449e+03; Cauchy route (mid ellipse) 6.6448e+07
+   random functions: |D1 f|_(eta*) / (c_D sup) at most 0.002, |f|_(eta*) / (c_conv sup) at most 0.004
+   Bernstein factor: T_n alone has |c_n| e^(eta_m n) / sup = 2.0000, the bound uses 2.0
+| 140 | 1.2187e-02 | 5.1139e+06 | 1.5103e+03 | 5.1139e+06 | 1.36e+11 | 3.91e+11 | 2.29e+04 | 5.28e+11 | 1.09e+12 | 2.06 | 4.845e+03 |
+B. eta_m = 0.21566: c_D 2.0754e+07, c_conv 3.0170e+03; single-term value 2.4897e+03; Cauchy route (mid ellipse) 2.6604e+08
+   random functions: |D1 f|_(eta*) / (c_D sup) at most 0.001, |f|_(eta*) / (c_conv sup) at most 0.003
+   Bernstein factor: T_n alone has |c_n| e^(eta_m n) / sup = 2.0000, the bound uses 2.0
+| 280 | 1.2187e-02 | 2.0754e+07 | 3.0170e+03 | 2.0754e+07 | 4.16e+09 | 2.73e+11 | 2.29e+04 | 2.77e+11 | 3.20e+12 | 11.57 | 7.385e+04 |
+the closing test holds at both
+FAIL: b below the float lower bound

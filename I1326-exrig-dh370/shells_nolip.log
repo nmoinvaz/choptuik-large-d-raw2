@@ -1,0 +1,6 @@
+1 replica equals Shells.bound bit for bit: False
+2 table: largest error |re, im - exact| / |T_n| 8.15e-17 (allowed 2.22e-16 (2^-52))
+3 pointwise: largest (float - exact) / (g sum |m||T|) = 1.276e-02 (must be below 1/2), g = 2.398e-14
+4 dominance: 431 of 4800 samples above the bound, smallest relative gap -4.795e-01
+  4 s
+FAIL: dominance

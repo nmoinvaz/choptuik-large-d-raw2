@@ -1,0 +1,7 @@
+FAIL A  (r E3)_u + 2 r_v E5 = 0 modulo E1, E2  residual -c01*exp(2*c00) + 4*c11*r00*r01
+OK   B1 E1 -> -E1
+OK   B2 E2 -> E2
+FAIL B3 E3 -> -E4  residual -4*c10*r10
+FAIL B4 E4 -> -E3  residual 4*c01*r01
+OK   B5 E5 -> -E5
+FAIL: A  (r E3)_u + 2 r_v E5 = 0 modulo E1, E2, B3 E3 -> -E4, B4 E4 -> -E3
