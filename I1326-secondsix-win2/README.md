@@ -8,3 +8,5 @@ The starting states are the ones flow_period saved, in the folders I1326-flow-mm
 
 - `runs/`: one record (`.json`) and one final state (`.state.npz`) per solve.
 - `logs/`: what each command printed.
+- `runs_alone/`: the -0.1 % starts of solutions 1, 2 and 4, each run alone.
+- `early/`: solution 4 on cone degrees 24 and 32, from an earlier state of the program.

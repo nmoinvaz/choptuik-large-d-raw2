@@ -1,0 +1,15 @@
+s2_4_G3 N 36: S 24 h 3.8481542612571 unknowns 5371 points 184..256 steps 270..1759, rays outward at 10 interfaces (4 s to set up)
+s2_4_G3_N36c40_m-0.001_b0:
+  it 0 residual 9.06e-04 -> 2.20e-13 step 3.8e-03 held corrected 5x next/this 5.3e-02 dh +3.84e-03 period 7.6962858737063 drift 1.9e+08 weak 4 smallest 2.0e-09 J 75 s
+  it 1 residual 2.20e-13 -> 1.00e-14 step 1.1e-05 corrected 4x next/this 1.9e-02 dh +1.14e-05 period 7.6963086990439 drift 1.9e+08 weak 4 smallest 2.0e-09 26 s
+  it 2 residual 1.00e-14 -> 2.31e-16 step 1.5e-07 corrected 3x next/this 1.5e-02 dh -8.56e-08 period 7.6963085281644 drift 1.9e+08 weak 4 smallest 2.0e-09 20 s
+  it 3 residual 2.31e-16 -> 1.42e-16 step 2.8e-09 corrected 2x next/this 2.1e-02 dh -2.82e-09 period 7.6963085225296 drift 1.9e+08 weak 4 smallest 2.0e-09 16 s
+  it 4 residual 1.42e-16 -> 3.41e-16 step 6.2e-11 corrected 1x next/this 3.4e-02 dh -5.24e-12 period 7.6963085225192 drift 1.9e+08 weak 4 smallest 2.0e-09 10 s
+  it 5 residual 3.41e-16 -> 2.08e-17 step 2.3e-12 corrected 1x next/this 3.6e-02 dh +4.59e-13 period 7.6963085225201 drift 1.9e+08 weak 4 smallest 2.0e-09 10 s
+  it 6 residual 2.08e-17 -> 1.55e-16 step 6.4e-14 corrected 0x next/this 4.2e-02 dh +2.25e-14 period 7.6963085225201 drift 1.9e+08 weak 4 smallest 2.0e-09 5 s
+  it 7 residual 1.55e-16 -> 8.76e-18 step 3.8e-15 corrected 0x next/this 1.9e-02 dh +1.84e-16 period 7.6963085225201 drift 1.9e+08 weak 4 smallest 2.0e-09 5 s
+  it 8 residual 8.76e-18 -> 1.35e-19 step 5.6e-17 corrected 0x next/this 1.4e-02 dh -2.54e-17 period 7.6963085225201 drift 1.9e+08 weak 4 smallest 2.0e-09 5 s
+  drift 1.9e+08 in h per unit of residual; times the last residual 1.3e-19: 2.6e-11; the next step would move h by -2.2e-19; 0.58 GB at most
+converged: period 7.6963085225201; nearest stored solution 2 (7.6963085225140), +6.12e-12  (178 s)
+PASS
+exit 0 17:51
