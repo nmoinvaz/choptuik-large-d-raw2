@@ -1,0 +1,9 @@
+wrote /Users/nathan/Source/out-sph4/r1/ctl_s/I1326-whole-d-dh170_at_s2_D4_M96_p_nq800.npz D 4 Delta 7.696308522514 c0_miss 1.1e-07, a and c between the nodes 8.0e-10
+[     6 s]   [FAIL] I1326-whole-d-dh170_at_s2_D4_M96_p_nq800.npz: background equations tt 1.2e-01 tr 7.5e-17 rr 1.4e-01 thth 4.7e-17 F 9.7e-17 W 1.9e-01 (bar 1e-5), half-period defect 0.0e+00
+[     6 s] 1 FAILED
+mutate=p bg exit 1
+wrote /Users/nathan/Source/out-sph4/r1/ctl_s/I1326-whole-d-dh170_at_s2_D4_M96_norm_nq800.npz D 4 Delta 7.696308522514 c0_miss 1.1e-07, a and c between the nodes 8.0e-10
+[     6 s]   [FAIL] I1326-whole-d-dh170_at_s2_D4_M96_norm_nq800.npz: background equations tt 2.2e-04 tr 7.9e-17 rr 3.3e-04 thth 4.7e-17 F 9.8e-17 W 9.6e-08 (bar 1e-5), half-period defect 0.0e+00
+[     6 s] 1 FAILED
+mutate=norm bg exit 1
+2027-01-01 16:11:22 end

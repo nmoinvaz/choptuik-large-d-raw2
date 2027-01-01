@@ -1,0 +1,25 @@
+2027-01-01 16:01:15 start
+wrote /Users/nathan/Source/out-sph4/r1/bg512/I1326-whole-d-dh170_at_s2_D4_M96_nq800.npz D 4 Delta 7.696308522514 c0_miss 1.1e-07, a and c between the nodes 8.0e-10
+      128.17 real       127.19 user         0.65 sys
+           714604544  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               68108  page reclaims
+                  92  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 502  voluntary context switches
+               19747  involuntary context switches
+       1685949829818  instructions retired
+        376531224740  cycles elapsed
+           701940744  peak memory footprint
+sample exit 0
+[     5 s]   [ok] I1326-whole-d-dh170_at_s2_D4_M96_nq800.npz: background equations tt 5.9e-08 tr 7.5e-17 rr 2.8e-07 thth 4.7e-17 F 9.7e-17 W 9.6e-08 (bar 1e-5), half-period defect 0.0e+00
+[     5 s] PASS
+bg exit 0
+2027-01-01 16:03:29 end
