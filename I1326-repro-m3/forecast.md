@@ -32,7 +32,7 @@ Added 19:18 UTC (before the runs with --cuts in the script; 30-120 min):
 Added 19:43 UTC:
 - solution 4 at N 288 from the data, second grid, 60-100 min: agrees with N 256 within 1e-7: 45%; within 1e-5: 65%.
 
-## Scores, written 2027-01-01 21:55 UTC
+## Scores, written 2027-01-01 21:49 UTC
 
 | forecast | chance | outcome |
 |---|---|---|
@@ -53,3 +53,13 @@ Added 19:43 UTC:
 | (19:43) N 288 agrees with N 256 | 45 % to 1e-7 | not decided: neither converged |
 
 The forecasts for solution 4 and for float64 were too high. Newton's convergence from the data was worse than forecast on every hard case.
+
+Added 21:51 UTC (solution 2 on finer grids, 5-10 min):
+- N 176 and N 200: cone radius within 2e-10 of the file at N 200: 70%; period within 2e-9 of 7.6963085225: 85%.
+
+Added 21:57 UTC. Scores of the 21:51 entry: radius within 2e-10 at N 200: no (1.6e-9); period within 2e-9: no (-6.1e-9).
+- solution 2 in double-double on N 152, 176, 200 (5-10 min): the three periods agree within 2e-10: 75%; within 1e-9 of 7.6963085225: 60%;
+  cone radius within 2e-10 of the file at N 200: 60%.
+
+Scores, 22:02 UTC, of the double-double entry: the three periods agree within 2e-10: yes (1e-11); within 1e-9 of the file: yes
+(1e-11 at N 152, 5e-13 at N 200); cone radius within 2e-10 at N 200: yes (7e-12).
