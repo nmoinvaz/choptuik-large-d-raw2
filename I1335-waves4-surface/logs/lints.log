@@ -1,0 +1,24 @@
+== wrap_prose.py --since origin/main
+0 of 443 files gained prose lines over 120 since origin/main
+exit 0
+== proof_status_lint.py
+proof_status_lint: 0 lines listed, 59 results in the reference
+exit 0
+== check_links.py
+4011 links checked, 0 broken (40 in quoted proposal text, also resolved from the root); 0 split table rows
+exit 0
+== make_doc_index.py write
+wrote notes\README.md (247 notes) and SOFTWARE.md's folder list
+exit 0
+== make_doc_index.py check
+check: pass
+exit 0
+== check_csv_makers.py
+1401 tracked CSVs: 1300 named by a script, 178 covered by the registry (78 by both), 157 registry rows
+exit 0
+== solver/proof/check_la_sites.py
+check_la_sites: 408 files (380 under solver/proof, 28 outside it), 3638 sites, 3638 exempt (132 in the 30 files of the claim of #1159, 3506 outside it), 0 left, 0 stale exemptions, 0 false premises
+exit 0
+== plot --check
+ok   waves_higher.svg: 19 dots match the CSVs, four named ring-end lines
+exit 0

@@ -92,3 +92,7 @@ the wave down (F12). F9 was not run: the l = 8 runs on solution 4 gave way to th
 ## F13: half time step and half inner edge at l = 32, D 4.2 (written 2027-01-01 08:15 UTC, runs started 07:55)
 
 Forecast: cfl 0.1 and x_min 1e-4 each leave -0.0633 within 0.002 (damping 1000, 0.0089). About 1 h a run.
+
+Score of F12 (2027-01-01 09:03 UTC): right. D 3.97 +0.074, D 4.0 -0.213, end 3.978.
+
+Score of F13 (2027-01-01 09:09 UTC): right on the rate: -0.0626 (cfl 0.1) and -0.0652 (x_min 1e-4) against -0.0633. The frequency moves from 0.079 to 0.099 with the half step.

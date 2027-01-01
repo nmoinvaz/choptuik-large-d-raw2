@@ -1,0 +1,15 @@
+== known, solution 3 D 4.1
+ok   s3 s3_D4.1_l16_dxi0.0075.csv: l 16 +0.181559 0.050120i against +0.1816 0.0501i, difference 4.6e-05 (bar 1e-03)
+exit 0
+== score
+4 rings alone, between two rings of the table growth ends at D 16  4.3532 4.3479 -0.0053 yes
+4 rings alone, between two rings of the table growth ends at D 32  4.1848 4.1834 -0.0014 yes
+4 shift of solution 3 growth ends at D 16  4.2132 4.3479 +0.1347 no
+4 shift of solution 3 growth ends at D 32  4.1016 4.1834 +0.0818 no
+exit 0
+== agree D 4.2 l 16
+FAIL s4_D4.2_nq3600 l 16: second program +0.355464 0.201478i (degree 256: +0.352759 0.130582i, 6400 steps: +0.356205 0.186086i, smooth), ring_waves dxi 0.00750 +0.354067 0.200865i, difference 1.5e-03 (bar 5e-03)
+exit 1
+== plot --check
+ok   waves_higher.svg: 19 dots match the CSVs, four named ring-end lines
+exit 0
