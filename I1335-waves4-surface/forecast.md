@@ -51,3 +51,15 @@ The ring formula on solution 3's stored rings gives +0.27 at D 3.95 and crosses 
 
 The distances of solution 3's ends from its ring end fall by 0.61 from l = 16 to 32, so l = 8 would end 0.47 above 3.870, near D 4.34. Forecast: D 4.22 between +0.05 and +0.3, D 4.34 within 0.05 of zero,
 D 4.5 negative. About 1 h a run.
+
+## F8: states between (written 2027-01-01 03:21 UTC)
+
+From the straight lines through the states already run: solution 3, l = 64, D 3.97 is within 0.03 of zero; solution 4, l = 16, D 4.35 is within 0.03 of zero on both grids; solution 3, l = 8, D 4.4 is within
+0.02 of zero. Each chain takes 1 to 2.5 h: a solve, a sample and the runs.
+
+Score of F4 (l = 32 part): the end is 4.182 to 4.183 on two grids with damping 1000, next to forecast A's 4.185. Score of F5: right, +0.297 and -0.063. Score of F6: D 3.95 is +0.175, below the range;
+D 4.0 is -0.276, below the range; the end from these two is near 3.969, outside 3.975 to 3.995.
+
+## F9: solution 4 at l = 8, damping 1000 (written 2027-01-01 03:53 UTC)
+
+From F1: the rings alone, read beyond their table, give 4.676 and the shift of solution 3, extrapolated, gives 4.396. Neither is scored. Forecast: l = 8 still grows at D 4.4 and stops between 4.4 and 4.6. About 10 min a run.
