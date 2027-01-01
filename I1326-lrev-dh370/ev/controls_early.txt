@@ -1,0 +1,100 @@
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py chain --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261
+part 522: B-bar over the true profile of DN v: q in [13.1083, 554.1985], W in [3.0264, 5439.7285]
+PASS chain
+exit 0
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py chain --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --mutate=sign
+FAIL: a Volterra link has a negative source or coefficient
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py chain --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --mutate=sign2
+part 522: B-bar over the true profile of DN v: q in [13.1083, 554.1985], W in [-4912.2301, 2.4792]
+FAIL: the chain lies below the true profile of the derivative at some xi
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py run --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --n 500 --per 10 --mutate=smallell
+FAIL: the transported ellipse is not inside 1.2 times the ellipse
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py run --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --n 500 --per 10 --mutate=sign
+group 261: parts 522..523, 20 steps of h 2.329415e-04, N 500, eta_m 0.2156637, g1 0.938895653, read point of xi = 1 at most 0.999998261943, slope - 1 at most 1.250e-05, room 1.738e-06
+inclusion of the transported set at 3 steps, 3 dilations, 401 boundary points: 0 points outside, largest excess -1.507e-11
+FAIL: a Volterra link has a negative source or coefficient
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py run --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --n 500 --per 10 --mutate=sign2
+group 261: parts 522..523, 20 steps of h 2.329415e-04, N 500, eta_m 0.2156637, g1 0.938895653, read point of xi = 1 at most 0.999998261943, slope - 1 at most 1.250e-05, room 1.738e-06
+inclusion of the transported set at 3 steps, 3 dilations, 401 boundary points: 0 points outside, largest excess -1.507e-11
+FAIL: a Volterra link has a negative source or coefficient
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py run --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --n 500 --per 10 --mutate=smallell
+group 261: parts 522..523, 20 steps of h 2.329415e-04, N 500, eta_m 0.2156637, g1 0.938895653, read point of xi = 1 at most 1.000083592917, slope - 1 at most 9.785e-05, room -8.359e-05
+inclusion of the transported set at 3 steps, 3 dilations, 401 boundary points: 0 points outside, largest excess -9.332e-06
+FAIL: the ellipse grows too fast: the read point of xi = 1 is 1.000083592917, not below 1
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py run --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --n 500 --per 10 --mutate=smallell
+group 261: parts 522..523, 20 steps of h 2.329415e-04, N 500, eta_m 0.2156637, g1 0.938895653, read point of xi = 1 at most 0.999985767920, slope - 1 at most 8.260e-16, room 1.423e-05
+inclusion of the transported set at 3 steps, 3 dilations, 401 boundary points: 603 points outside, largest excess 1.249e-05
+FAIL: the transported ellipse is not inside the set read
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py sets --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --parts 0,100,270,522
+ 522  0.225000    1.01776    1.01838    1.00489    1.00938    1.01864    1.02161
+ 522  0.230000    1.01767    1.01617    1.00373    1.00934    1.01863    1.02151
+PASS sets
+exit 0
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py sets --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --parts 0,100,270,522 --mutate=prof99
+ 522  0.225000    1.00758    1.00819    0.99484    0.99929    1.00845    1.01139
+ 522  0.230000    1.00749    1.00601    0.99369    0.99925    1.00845    1.01129
+FAIL: a stored profile is below the float orbit's function on an ellipse not larger than eta_a = 0.22
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py chain --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --mutate=drop
+  link dZ    over the true profile of dZ: min 1.8584 at xi 0.005, median 5.562
+  link dM    over the true profile of dM: min 1.4171 at xi 0.005, median 50.114
+FAIL: the links ['dch'] lie below the true derivatives of their functions
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py chain --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261
+  link dZ    over the true profile of dZ: min 1.8924 at xi 0.005, median 6.351
+  link dM    over the true profile of dM: min 1.4324 at xi 0.005, median 57.545
+PASS chain
+exit 0
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py ball --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --save /home/nathan/Source/out-lrev/log/rec261_n500.npz --amp 1e4
+part 522, amp 10000 (delta is amp times the largest multiple of a random series inside the tube), raise 1: min over 5 trials and 200 shells of B-bar / true profile of DN(x0 + delta) v = 2.3857
+PASS ball
+exit 0
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py ball --orbit /home/nathan/Source/out-lrev/data/I1326-exist2/s2_n80_h3.npz --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --save /home/nathan/Source/out-lrev/log/rec261_n500.npz --mutate=coefscale
+part 522, amp 1 (delta is amp times the largest multiple of a random series inside the tube), raise 1: min over 5 trials and 200 shells of B-bar / true profile of DN(x0 + delta) v = 0.0050
+FAIL: B-bar with the raised coefficients lies below the true derivative at a state of the ball
+exit 1
+
+$ nice -n 10 /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py run --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --n 500 --per 10 --floor 2.43
+run 1: top 8.809734e+03, 5 s
+run 2: L 9.023106e+03, largest r2 / 2 rec 0.522739, 9 s
+PASS run
+exit 0
+
+$ nice -n 10 /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py run --exist2 /home/nathan/Source/out-lrev/data/I1326-exist2 --ichi /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4/ichi_float.npy --group 261 --n 500 --per 10 --floor 2e4
+run 1: top 8.809734e+03, 4 s
+run 2: L 9.023106e+03, largest r2 / 2 rec 0.522739, 7 s
+FAIL: L 9.0231e+03 is below the lower bound 2.0000e+04
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py conv --logs /home/nathan/Source/out-lrev/log --theirs /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4 --group 261
+   differences 743.0 331.1 157.0, last ratio 2.108, continuum value 7828.3
+continuum values, mine over theirs - 1: +0.0006
+PASS conv
+exit 0
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/rt/l_review.py conv --logs /home/nathan/Source/out-lrev/log --theirs /home/nathan/Source/out-lrev/data/I1326-lcert-dh370/r4 --group 135
+group 135 theirs, per: per=10 L=392.9 per=20 L=376.9 per=40 L=369.5 per=80 L=365.9
+   differences 16.0 7.4 3.6, last ratio 2.043, continuum value 362.4
+continuum values, mine over theirs - 1: -0.0012
+exit 0
+
