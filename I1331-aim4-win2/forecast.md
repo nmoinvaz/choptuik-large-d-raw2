@@ -83,3 +83,7 @@ Scored 12:46 UTC: held at T met (solution 1 at zeros 5 to 10, lost at 11); held 
 15:03 UTC: p_m2_J240 missed: zeros 7 to 9 disturbed (gap ratios 0.01, 2.3, 7.8).  p_m2_J320, 1.5 to 2 h.  Forecast: the disturbance is resolution, and J 320 holds solution 1 (ratio within 0.01, distance under 0.1) from zero 4 for at least 5 half periods.
 
 15:33 UTC, scores.  p_m2e3_J160 (data to 1.75, cuts twice as wide): missed, its ends separate by 108.17 per half period (bar 100.15 within 2 %) though it holds solution 1 for its 12 shared zeros.  Moved to void/wide160 with the other J 160 runs of that setting; p_m2e3_J240 takes its place.  p_m2e3_J240, n_m2e3_J240_wide, n_m2_J240, s1_m1_J240, n_m2e3_J240, n_m3_J240, s1_e0_J240: met.
+
+16:05 UTC, score.  n_e0_J240 (forecast: repeats the J 160 ratios 0.162, 0.158 at zeros 7, 8 to 0.002): missed.  Zeros 6 to 8 have gap ratios 0.017, 1.29, 8.09 (an extra pair of zeros), then 0.176, 0.239, 0.191.
+
+18:49 UTC, score.  p_m2_J320 (forecast: the J 240 disturbance is gone and it holds solution 1 from zero 4 for 5 half periods or more): met.  Zeros 4 to 10, gap ratios 0.170 to 0.180.
