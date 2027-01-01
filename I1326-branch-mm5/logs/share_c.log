@@ -1,0 +1,12 @@
+2027-01-01 23:21:22 start 3
+solution 2 M 13: 71: 0.2179 78: 0.3203 85: 0.3974
+solution 1 M 13: 71: 0.4246 78: 0.4019 85: 0.3269
+solution 1 M 17: 71: 0.4246 78: 0.4019 85: 0.3269
+solution 2 M 17: 71: 0.2179 78: 0.3203 85: 0.3974
+solution 3 M 13: 131: 0.4326 144: 0.3824 157: 0.3436
+solution 4 M 13: 131: 0.4294 144: 0.4646 157: 0.4841
+solution 3 M 17: 131: 0.4326 144: 0.3823 157: 0.3435
+solution 5 M 13: 131: 0.5223 144: 0.5064 157: 0.4820
+Terminated: 15             nice -n 10 /Users/nathan/Source/venv-1326k/bin/python miss_share.py run /Users/nathan/Source/out-branch/law/states data/miss_share.csv --keep=/Users/nathan/Source/out-branch/share_r2 --procs=$1
+exit 143
+2027-01-01 23:38:40

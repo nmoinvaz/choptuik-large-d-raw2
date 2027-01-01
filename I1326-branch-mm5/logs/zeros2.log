@@ -1,0 +1,18 @@
+Waiting for a line matching 'zeros done' in logs/zeros.log
+logs/zeros.log has a line matching 'zeros done', after 14m41s at 23:02 UTC
+  2027-01-01 23:02:17 zeros done
+2027-01-01 23:02:17 data/miss_zeros_J140_M13.csv --J=140
+J 140 M 13: 2 points added to the loop's 288 steps
+J 140 M 13: zero from 8: number 8.009532 ln size 0.043616, last move 5.7e-10, sense -1
+J 140 M 13: zero from 9: number 9.008422 ln size 0.121200, last move 2.2e-09, sense -1
+J 140 M 13: zero from 10: number 9.993015 ln size 0.186314, last move 7.7e-09, sense -1
+winding -3.0000 over 290 steps, largest phase step 1.555; 3 zeros found: ok
+exit 0
+2027-01-01 23:11:34 /Users/nathan/Source/out-branch/zeros_short.csv --J=100 --mutate=short
+J 100 M 13: 0 points added to the loop's 208 steps
+J 100 M 13: zero from 8: number 8.009480 ln size 0.043673, last move 2.6e-10, sense -1
+J 100 M 13: zero from 9: number 9.007193 ln size 0.120344, last move 8.8e-10, sense -1
+J 100 M 13: zero from 10: number 9.974224 ln size 0.184937, last move 7.0e-12, sense -1
+winding -2.0000 over 208 steps, largest phase step 1.676; 3 zeros found: FAIL
+exit 1
+2027-01-01 23:19:48 zeros2 done

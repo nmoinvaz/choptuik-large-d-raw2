@@ -1,0 +1,47 @@
+(3.0, 0.0): the planted program without a plant file gives the same digits: True
+  times 1.1    distance 0.1: starts 149, stored 64, planted 44, other 6, failed 35; from the planted root itself it stays: True
+  times 1.3    distance 0.3: starts 149, stored 74, planted 36, other 6, failed 33; from the planted root itself it stays: True
+  times 2      distance 1: starts 149, stored 77, planted 31, other 7, failed 34; from the planted root itself it stays: True
+  times 4      distance 3: starts 149, stored 98, planted 8, other 8, failed 35; from the planted root itself it stays: True
+  times -1     distance 2: starts 149, stored 88, planted 12, other 20, failed 29; from the planted root itself it stays: True
+  each turned  distance 0.103: starts 149, stored 74, planted 40, other 5, failed 30; from the planted root itself it stays: True
+(1.5, 1.2): the planted program without a plant file gives the same digits: True
+  times 1.1    distance 0.1: starts 149, stored 46, planted 69, other 18, failed 16; from the planted root itself it stays: True
+  times 1.3    distance 0.3: starts 149, stored 56, planted 61, other 17, failed 15; from the planted root itself it stays: True
+  times 2      distance 1: starts 149, stored 81, planted 37, other 7, failed 24; from the planted root itself it stays: True
+  times 4      distance 3: starts 149, stored 103, planted 16, other 6, failed 24; from the planted root itself it stays: True
+  times -1     distance 2: starts 149, stored 97, planted 19, other 16, failed 17; from the planted root itself it stays: True
+  each turned  distance 0.0898: starts 149, stored 92, planted 37, other 2, failed 18; from the planted root itself it stays: True
+(4.5, -1.2): the planted program without a plant file gives the same digits: True
+  times 1.1    distance 0.1: starts 149, stored 51, planted 49, other 7, failed 42; from the planted root itself it stays: True
+  times 1.3    distance 0.3: starts 149, stored 62, planted 41, other 6, failed 40; from the planted root itself it stays: True
+  times 2      distance 1: starts 149, stored 88, planted 17, other 7, failed 37; from the planted root itself it stays: True
+  times 4      distance 3: starts 149, stored 104, planted 1, other 9, failed 35; from the planted root itself it stays: True
+  times -1     distance 2: starts 149, stored 88, planted 8, other 16, failed 37; from the planted root itself it stays: True
+  each turned  distance 0.11: starts 149, stored 78, planted 25, other 9, failed 37; from the planted root itself it stays: True
+ok
+exit 0
+(3.0, 0.0): the planted program without a plant file gives the same digits: True
+  times 1.1    distance 0.1: starts 17, stored 14, planted 0, other 0, failed 3; from the planted root itself it stays: False
+  times 1.3    distance 0.3: starts 17, stored 14, planted 0, other 0, failed 3; from the planted root itself it stays: False
+  times 2      distance 1: starts 17, stored 14, planted 0, other 0, failed 3; from the planted root itself it stays: False
+  times 4      distance 3: starts 17, stored 14, planted 0, other 0, failed 3; from the planted root itself it stays: False
+  times -1     distance 2: starts 17, stored 14, planted 0, other 0, failed 3; from the planted root itself it stays: False
+  each turned  distance 0.103: starts 17, stored 14, planted 0, other 0, failed 3; from the planted root itself it stays: False
+(1.5, 1.2): the planted program without a plant file gives the same digits: True
+  times 1.1    distance 0.1: starts 17, stored 16, planted 0, other 0, failed 1; from the planted root itself it stays: False
+  times 1.3    distance 0.3: starts 17, stored 16, planted 0, other 0, failed 1; from the planted root itself it stays: False
+  times 2      distance 1: starts 17, stored 16, planted 0, other 0, failed 1; from the planted root itself it stays: False
+  times 4      distance 3: starts 17, stored 16, planted 0, other 0, failed 1; from the planted root itself it stays: False
+  times -1     distance 2: starts 17, stored 16, planted 0, other 0, failed 1; from the planted root itself it stays: False
+  each turned  distance 0.0898: starts 17, stored 16, planted 0, other 0, failed 1; from the planted root itself it stays: False
+(4.5, -1.2): the planted program without a plant file gives the same digits: True
+  times 1.1    distance 0.1: starts 17, stored 12, planted 0, other 1, failed 4; from the planted root itself it stays: False
+  times 1.3    distance 0.3: starts 17, stored 12, planted 0, other 1, failed 4; from the planted root itself it stays: False
+  times 2      distance 1: starts 17, stored 12, planted 0, other 1, failed 4; from the planted root itself it stays: False
+  times 4      distance 3: starts 17, stored 12, planted 0, other 1, failed 4; from the planted root itself it stays: False
+  times -1     distance 2: starts 17, stored 12, planted 0, other 1, failed 4; from the planted root itself it stays: False
+  each turned  distance 0.11: starts 17, stored 12, planted 0, other 1, failed 4; from the planted root itself it stays: False
+FAIL: 21
+mutate exit 1
+plant done
