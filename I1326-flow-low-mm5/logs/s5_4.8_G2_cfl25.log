@@ -1,0 +1,3 @@
+sol/s5_4.8_G2.txt D 4.8 start period 1.4643679070383174416e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 2.5 fine 0.45 unknowns [370, 370, 349, 349, 349, 349, 328, 328, 349, 349, 391, 412, 433, 412, 433, 412, 412, 391, 391, 370]
+  it 0 residual 2.68e-16 (points 2.7e-16 series 5.1e-21) -> 3.01e-28 step 1.000 of 4.23e-15 dh +2.912e-15 period 1.4643679070383180239e+01 next 2.0e-17 dh -4.0e-19  steps 3447 98 s
+SOLVED D 4.8 period 1.46436790703831802391745e+01 sol/x9.txt 102 s
