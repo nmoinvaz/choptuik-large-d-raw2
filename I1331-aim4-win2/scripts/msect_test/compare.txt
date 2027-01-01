@@ -1,0 +1,9 @@
+== compare f160-serial f160-side
+bit-identical: 20 runs, 18 bracket steps
+exit 0
+== compare f160-serial f160-swap
+differ in: lo, hi, steps, bracket, lo.npz:p, lo.npz:p_text, lo.npz:end, lo.npz:record, lo.npz:u, lo.npz:s, lo.npz:gap, lo.npz:peak, lo.npz:S, hi.npz:p, hi.npz:p_text, hi.npz:why, hi.npz:end, hi.npz:record, hi.npz:u, hi.npz:s, hi.npz:gap, hi.npz:peak, hi.npz:S
+exit 1
+== compare dd80-serial dd80-side
+bit-identical: 10 runs, 8 bracket steps
+exit 0

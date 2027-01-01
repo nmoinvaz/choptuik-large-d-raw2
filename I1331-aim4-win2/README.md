@@ -2,7 +2,7 @@
 
 Machine: win2 (desktop-pc, Windows 11).
 Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1331
-Code: branch `wip/i1331-aim4` of choptuik-large-d, `solver/matter/aim_tune_d4.py` (docstring: the method),
+Code: branches `wip/i1331-aim4` and, for the J = 320 runs after it, `wip/i1331-aim4b` of choptuik-large-d, `solver/matter/aim_tune_d4.py` (docstring: the method),
 notes/AIM_TUNE_D4.md.
 
 ## Layout
@@ -33,6 +33,12 @@ From `solver/matter/`, with `SOL` the folder `I1326-flow-low-mm5/sol` of this re
     python3 aim_tune_d4.py refs --in=SOL --out=REFS --J=240
     python3 aim_tune_d4.py border --refs=REFS/refs_J240.npz --J=160 --name=NAME --out=RUNS --sol=2 --mode=2 --eps=-1e-3 --dd --mid=P --width=1e-13 --tol=1e-28
     python3 aim_tune_d4.py table --dir=runs --refs=refs/refs_J240.npz,refs/refs_J160.npz --field=n_m2e3_J160
+
+`p_m3_J320` is on cuts four times as wide (`--J=320 --mode=3 --eps=1e-4 --margin=1.75 --cut=2.2`).  Its first 20 bisection
+steps are in `runs/r6_p_m3_J320.log` (`scripts/dd320.sh`); a low-memory stop of the machine ended that process, and
+`scripts/msect.py` went on from its last bracket.  msect.py runs three bisection levels side by side along the serial
+path: `scripts/msect_test/compare.txt` shows it bit-identical to `border` on two cases, and different with its control
+`--mutate=swap`.  Its runs have the key `resumed` in `border.json`, and their bracket rows start where it did.
 
 `p_*` runs add `--margin=1.75 --cut=1.1`.  `--mid` is the float64 border, which the same command without `--dd`, `--mid=0 --width=1e-6` and `--tol` finds.
 `--dd` needs multidouble and gmpy2.
