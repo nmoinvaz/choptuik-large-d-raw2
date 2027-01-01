@@ -1,0 +1,87 @@
+cause,row,command,cwd,now,last_line_before
+missing raw or input file,3,python3 raw_sources.py check,hp,fails,raw_sources: git ls-tree origin/main in /home/nathan/Worktrees/choptuik-large-d/checks3-run/hp/../../choptuik-large-d-raw failed: fatal: cannot change to '/home/nathan/Worktrees/choptuik-large-d/check
+missing raw or input file,8,python3 join2_band.py --selftest,solver/factored_s,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/states/release_ls_h31_D300.0000.npz'
+missing raw or input file,12,python3 far_inverse.py check,solver/inner_conv,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-89low/states/u_13_90_60.npz'
+missing raw or input file,13,python3 far_weighted.py check,solver/inner_conv,fails,check needs --state=S/u_13_90_100.npz (S also holds u_13_90_200.npz and m33_33_90_100.npz)
+missing raw or input file,15,python3 far_weighted_whole.py check,solver/inner_conv,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_conv/../../../out-89hb/raw0/I89-low-dh370/states/u_13_90_100.npz'
+missing raw or input file,19,python3 mode_finite_dd.py check,solver/inner_conv,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/rawpush-rt3/I1326-ninth-mm5/newton/nodes/s3b/s3_D24.4812_M33_J160_a0.08.txt'
+missing raw or input file,21,python3 nk_box_numbers.py check,solver/inner_conv,fails,the run folders on macmini-m5-pro.
+missing raw or input file,23,python3 nk_box_second_table.py --parts=centre_hi.json.gz:box3:3 --start=21/5000 --out=data/nk_box_second_wide.csv --check,solver/inner_conv,fails,"data/nk_box_second_wide.csv: DIFFERS from the records, 0 rows"
+missing raw or input file,27,python3 growth_mp.py check 7,solver/inner_pert,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_pert/data/first_order_hier_M7_xi0.2.json'
+missing raw or input file,29,python3 complex_amp_jac.py check,solver/inner_stokes,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_stokes/../../../choptuik-large-d-raw/I363-r12-sprite/R5K4/sector_R5_K4_0.jsonl
+missing raw or input file,31,python3 part2.py selftest,solver/lowd_law,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/results/delta_table.csv'
+missing raw or input file,55,python3 mode_reaction.py check,solver/newmath,fails,states of s2 D 18.058: []
+missing raw or input file,56,python3 mode_tones_finite.py check,solver/newmath,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-fintones/states_inf/n2.txt'
+missing raw or input file,60,python3 why_two.py check,solver/newmath,fails,FileNotFoundError: [Errno 2] No such file or directory: 'None/lift1231_D5.0000_M96.npz'
+missing raw or input file,61,python3 b3_chain_check.py check,solver/proof,fails,"106 reads of 64 records by 58 links: 1 mismatches, 2 waived"
+missing raw or input file,64,python3 j1_h2_M3.py check,solver/proof,fails,"=> FAILED: no stored actual Z1 for M = 1, u* = 0.0092 under /home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/../../../choptuik-large-d-raw/I364-sprite: give the raw-data clone with --r"
+missing raw or input file,65,python3 j1_h2_M3.py check --M=1,solver/proof,fails,"=> FAILED: no stored actual Z1 for M = 1, u* = 0.0092 under /home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/../../../choptuik-large-d-raw/I364-sprite: give the raw-data clone with --r"
+missing raw or input file,66,python3 j1_h2_M3.py check --M=3,solver/proof,fails,"=> FAILED: no stored actual Z1 for M = 3, u* = 0.0081 under /home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/../../../choptuik-large-d-raw/I364-sprite: give the raw-data clone with --r"
+missing raw or input file,67,python3 j1_h2_path_M3.py check,solver/proof,fails,"=> FAILED: (b) x_end below the actual |Z1| at M = 3, u* = 0.0081"
+missing raw or input file,71,python3 lemma6b1_cover.py check --tag=_repro,solver/proof,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/lemma6b1_runs_repro/ray.json'
+missing raw or input file,72,python3 lemma6b1_cover_M.py check,solver/proof,fails,"LEMMA 6b_1 CHECK: FAIL (13 failures: ['ray.json: other design or box', 'row 0: no run', 'row 1: no run', 'row 2: no run', 'row 3: no run'])"
+missing raw or input file,73,python3 lemma6b1_cover_M.py check --M=3,solver/proof,fails,"LEMMA 6b_1 CHECK: FAIL (13 failures: ['ray.json: other design or box', 'row 0: no run', 'row 1: no run', 'row 2: no run', 'row 3: no run'])"
+missing raw or input file,78,python3 route3_late.py --check tables_K13_J800.json,solver/proof,fails,FileNotFoundError: [Errno 2] No such file or directory: 'tables_K13_J800.json'
+missing raw or input file,79,python3 start_cover_lemmas_M.py check,solver/proof,fails,RAW/I38-macm3/lemma6b1_runs_M5_cert/ray.json is raw output: pass --raw=<root of the choptuik-large-d-raw clone>
+missing raw or input file,81,python3 theorem_A_sets_M.py --selftest,solver/proof,fails,RAW/I38-macm3/lemma6b1_runs_M5_cert/ray.json is raw output: pass --raw=<root of the choptuik-large-d-raw clone>
+"missing package, build or third-party input",7,python3 solver/cauchy/outer_patch.py check --fast,.,fails,"/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/cauchy/outer_fast/target/release/outerfast is not built: cargo build --release --locked, in /home/nathan/Worktrees/choptuik-large-d/checks3-r"
+"missing package, build or third-party input",37,python3 solver/matter/axi_tests.py --check,.,fails,FileNotFoundError: [Errno 2] No such file or directory: '--check'
+"missing package, build or third-party input",49,python3 cascade.py --check,solver/newmath,fails,"set CASCADE_FLOW (the flow program's folder), FLOW_REPO (this repository) and FLOW_STATES (the solved states)"
+"missing package, build or third-party input",50,python3 cascade_aim.py --check,solver/newmath,fails,"set CASCADE_FLOW (the flow program's folder), FLOW_REPO (this repository) and FLOW_STATES (the solved states)"
+"missing package, build or third-party input",51,python3 cascade_aim.py check,solver/newmath,fails,"set CASCADE_FLOW (the flow program's folder), FLOW_REPO (this repository) and FLOW_STATES (the solved states)"
+"missing package, build or third-party input",53,python3 ../flow_period.py selftest,solver/newmath/flow_period,fails,FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/newmath/flow_period/target/release/flow_period'
+"missing package, build or third-party input",58,python3 solver/newmath/size_curves.py --b18=1807.10342.pdf --gbh=2404.15839.pdf --check,.,fails,FileNotFoundError: [Errno 2] No such file or directory: '1807.10342.pdf'
+needs arguments,4,python3 gen_react.py --check,lean/review,passes,AssertionError
+needs arguments,11,python3 solver/inner_conv/box_code_review.py selftest,.,fails,IndexError: list index out of range
+needs arguments,14,python3 far_weighted_defect.py check,solver/inner_conv,fails,KeyError: 'fields'
+needs arguments,16,python3 large_d_rates.py check,solver/inner_conv,fails,IndexError: list index out of range
+needs arguments,17,python3 large_d_series.py check,solver/inner_conv,fails,IndexError: list index out of range
+needs arguments,18,python3 mode_box.py check,solver/inner_conv,fails,IndexError: list index out of range
+needs arguments,22,python3 nk_box_record.py --check,solver/inner_conv,fails,"ValueError: not enough values to unpack (expected 4, got 0)"
+needs arguments,25,python3 solver/inner_conv/review_points_89.py check,.,fails,IndexError: list index out of range
+needs arguments,26,python3 solver/inner_conv/six_poly.py --check --write --main=main.csv,.,fails,FileNotFoundError: [Errno 2] No such file or directory: 'main.csv'
+needs arguments,40,python3 complex_imag.py check,solver/matter,fails,IndexError: list index out of range
+needs arguments,41,python3 ell_b12rs.py check,solver/matter,fails,IndexError: list index out of range
+needs arguments,42,python3 ell_fastm.py check,solver/matter,fails,IndexError: list index out of range
+needs arguments,47,python3 one_strength.py check,solver/matter,fails,KeyError: 'cone'
+needs arguments,52,python3 cone_match.py check,solver/newmath,fails,KeyError: 'd5'
+needs arguments,54,python3 front_slope.py check,solver/newmath,fails,IndexError: list index out of range
+needs arguments,57,python3 ring_map.py check,solver/newmath,fails,KeyError: 'out'
+needs arguments,63,python3 b7_adjoint.py check,solver/proof,fails,KeyError: 'adj'
+needs arguments,68,python3 jarc_cert.py check,solver/proof,fails,REFUSED: --rec=record.jsonl is needed
+needs arguments,74,python3 m7_zero_mp.py check,solver/proof,fails,KeyError: 'zero'
+needs arguments,75,python3 m7_zero_mp.py check --out,solver/proof,fails,KeyError: 'zero'
+needs arguments,77,python3 route3_late.py --check,solver/proof,fails,IndexError: list index out of range
+needs arguments,80,python3 theorem_A_sets_M.py --M=7 --selftest,solver/proof,fails,AssertionError: M = 7 needs --cert and --ray
+needs arguments,85,python3 series_digits.py --check,solver,passes,IndexError: list index out of range
+usage line or prose that does not run as written,0,python3 m_wall.py --selftest,hp/i1153,no longer read as a command,unknown command --selftest
+usage line or prose that does not run as written,2,python3 published_table3.py --check,hp,no longer read as a command,FileNotFoundError: [Errno 2] No such file or directory: '--check'
+usage line or prose that does not run as written,9,python3 rich_family.py check --kind arc3 --data,solver/independent_second_zero,"names its input, so left out",IndexError: list index out of range
+usage line or prose that does not run as written,20,python3 nk_box_numbers.py --check,solver/inner_conv,no longer read as a command,the run folders on macmini-m5-pro.
+usage line or prose that does not run as written,24,python3 review_box_tau.py selftest,solver/inner_conv,"names its input, so left out","ValueError: not enough values to unpack (expected 5, got 0)"
+usage line or prose that does not run as written,28,python3 complex_amp.py check,solver/inner_stokes,no longer read as a command,IndexError: list index out of range
+usage line or prose that does not run as written,32,python3 axi_compare.py --check,solver/matter,fails,both must fail.
+usage line or prose that does not run as written,33,python3 axi_converge.py --check,solver/matter,passes,--check compares with the stored table and does not write. --stored judges the stored table without running anything.
+usage line or prose that does not run as written,35,python3 axi_growth.py check solver/matter/data/axi_growth.csv solver/matter/data/axi_growth_runs.csv,solver/matter,fails,FileNotFoundError: [Errno 2] No such file or directory: 'solver/matter/data/axi_growth.csv'
+usage line or prose that does not run as written,36,python3 axi_rates.py --check,solver/matter,passes,solver/matter/data/axi_eps0.01_D3.8_rates.csv.
+usage line or prose that does not run as written,38,python3 axi_thresholds.py --check,solver/matter,passes,rows of eps = 0.1 and 0.5 and --mutate=round divides by the round p* of the pulse moved by 1 %; both must fail.
+usage line or prose that does not run as written,39,python3 compare_published_matter.py --check,solver/matter,no longer read as a command,"tenth digit to the first row's ours before the comparison, which must then fail."
+usage line or prose that does not run as written,59,python3 wave_lobes.py check --out=solver/newmath/wave_lobes_checks.csv,solver/newmath,passes,FileNotFoundError: [Errno 2] No such file or directory: 'solver/newmath/wave_lobes_checks.csv'
+usage line or prose that does not run as written,62,python3 b7_M3.py check,solver/proof,passes,KeyError: 'adj'
+usage line or prose that does not run as written,70,"python3 lemma6b1_cover.py check --drop=j,k",solver/proof,"names its input, so left out",ValueError: invalid literal for int() with base 10: 'j'
+usage line or prose that does not run as written,76,python3 route3_abs.py --check,solver/proof,"names its input, so left out",IndexError: list index out of range
+usage line or prose that does not run as written,82,python3 algfit.py check,solver/quadform,fails,"1963, IEEE Trans. Autom. Control 8, 56."
+usage line or prose that does not run as written,83,python3 rt_low.py check,solver/rt,fails,"I1326-low5-mm5 in the second repository; it exits 1 when a point fails, and the file holds the others."
+data or machine moved on,1,python3 hp/parts_quoted.py --selftest,.,passes,"selftest: README's 1.684955205949 found 2x, 8.46e-11 as 8.46×10⁻¹¹ found 0x, the absent number 0x: FAIL"
+data or machine moved on,48,python3 plot_one_strength.py --check,solver/matter,passes,"FAIL: 52 points, the stored picture is another one"
+documented exit 1,5,python3 proof_status_lint.py --selftest,.,fails,"selftest: all 3 planted lines are listed (exit 1, as on any listed line)"
+documented exit 1,6,python3 readme_bars.py --selftest,.,fails,selftest: the planted bar is listed
+documented exit 1,34,python3 axi_growth.py check data/axi_growth.csv data/axi_growth_runs.csv,solver/matter,fails,FAIL 5 of 8 comparisons agree
+documented exit 1,44,python3 near_tuned.py check,solver/matter,fails,10 bars missed
+documented exit 1,45,python3 near_tuned.py check --part=ab,solver/matter,fails,2 conditions missed or batches absent
+documented exit 1,46,python3 near_tuned.py check --part=step,solver/matter,fails,2 bars of the step test missed
+documented exit 1,69,"python3 lemma6b1_cover.py check --drop=5,6",solver/proof,fails,"LEMMA 6b_1 CHECK: FAIL (3 failures: ['tile (5, 7): agreement point not in the meeting set', 'tile (6, 5): meeting set not connected', 'point (|u| = 128.8, arg = phi_5,6) not covered without tile (5, 6"
+documented exit 1,84,python3 solver/rt/rt_mpsolve.py --selftest --inner gcr --precond lu_f64,.,fails,FAIL
+real failure,10,python3 pade_second_zero.py --selftest,solver/inner_amp,fails,selftest: FAIL
+real failure,30,python3 inner_nb.py check 1 3 5 7,solver/inner_stokes,fails,FAIL
+real failure,43,python3 ell_orth.py selftest,solver/matter,fails,selftest (mutate none): FAIL

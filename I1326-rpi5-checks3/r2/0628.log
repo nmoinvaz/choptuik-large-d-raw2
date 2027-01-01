@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/b7_M3.py", line 773, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/b7_M3.py", line 712, in main
+    adj, bx = json.load(open(OPTS["adj"])), json.load(open(OPTS["box"]))
+                             ~~~~^^^^^^^
+KeyError: 'adj'

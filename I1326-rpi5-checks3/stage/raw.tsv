@@ -1,0 +1,20 @@
+raw_sources	1	8	hp	raw_sources: git ls-tree origin/main in /home/nathan/Source/out-checks3/stage/tree/hp/../../choptuik-large-d-raw2 failed: fatal: not a git repository (or any of the parent directories): .git
+join2	0	15	solver/factored_s	selftest: PASS mutate=none
+far_inverse	0	36	solver/inner_conv	svmin D 60 rho 0.04: |F| 6.3e-16, smallest 1.52e-11 (want |F| < 1e-12 and 1.0e-11 to 2.2e-11): ok
+far_weighted	0	129	solver/inner_conv	ok   l1 recursion 0.9450 against the stored 0.9353 (D 100, J 84; allowed -0.5% to +3%)
+far_weighted_whole	0	192	solver/inner_conv	exit 0
+mode_finite_dd	0	5	solver/inner_conv	PASS
+nk_second	0	0	solver/inner_conv	data/nk_box_second_wide.csv: matches the records, 3 rows
+complex_amp_jac	1	7	solver/inner_stokes	FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-checks3/stage/tree/solver/inner_stokes/../../../choptuik-large-d-raw/I363-r12-sprite/R12K4/sector_R12_K4_1.jsonl'
+part2	0	1	solver/lowd_law	recovered Delta0: 1.699999991465955 truth 1.7
+mode_reaction	1	0	solver/newmath	states of s2 D 18.058: ['/home/nathan/Source/out-checks3/stage/fin/states/s2_D18.058_M25_J160_a0.08.txt', '/home/nathan/Source/out-checks3/stage/fin/states/s2_D18.058_M33_J160_a0.08.txt', '/home/nathan/Source/out-checks3/stage/fin/states/s2_D18.058_M
+mode_tones	1	1	solver/newmath	FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-checks3/stage/fin/states_inf_inf/n2.txt'
+why_two	1	112	solver/newmath	numpy._core._exceptions._ArrayMemoryError: Unable to allocate 17.5 KiB for an array with shape (34, 33) and data type complex128
+b3_chain	0	0	solver/proof	106 reads of 64 records by 58 links: 0 mismatches, 3 waived
+j1_h2	0	6	solver/proof	=> all checks pass
+j1_h2_M1	0	7	solver/proof	=> all checks pass
+j1_h2_M3	0	10	solver/proof	=> all checks pass
+j1_h2_path	0	122	solver/proof	=> all checks pass
+start_cover	1	0	solver/proof	FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-checks3/stage/choptuik-large-d-raw/I184-macm3/lemma6a_M5_sub1e-18_phat.json'
+thm_A	1	1	solver/proof	FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-checks3/stage/choptuik-large-d-raw/I103-macm3/A_M2_6a_M5_sub1e-18.json'
+raw exit done 2027-01-01 05:41

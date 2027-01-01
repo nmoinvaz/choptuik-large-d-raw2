@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_conv/review_box_tau.py", line 396, in <module>
+    elif ARGV and ARGV[0] == "selftest": sys.exit(selftest(ARGV[1:]))
+                                                  ~~~~~~~~^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_conv/review_box_tau.py", line 373, in selftest
+    n13, n0, ell, d210, d300 = argv[:5]; me = os.path.abspath(__file__); opt = ["--rho=1/36", "--Jc=130", "--Mc=121", "--M2=161", "--dN=80", "--dL=130", "--xsum=small", "--ell=3,5,8,12,16,20,25,30,35", "--tol=1e-14", "--errv=weighted"]
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 5, got 0)

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/matter/complex_imag.py", line 703, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/matter/complex_imag.py", line 605, in main
+    bg = Background(pos[1], us=float(o.get("us", "0")), ks_series=int(o.get("ks", "100")))
+                    ~~~^^^
+IndexError: list index out of range

@@ -1,0 +1,23 @@
+Algebraic approximants of Delta(D) fitted to points: sum_k A_k(eps) Delta^k = 0, eps = 1 / (D - 2).
+
+Degree 1 in Delta is a rational function [L/M] (A_1 of degree 0: a polynomial), degree 2 the quadratic approximant
+P Delta^2 + Q Delta + R = 0 with degrees (p, q, r) (notes/QUADRATIC_FORMULA.md). One code path fits every class: a
+linearized weighted least squares (the smallest eigenvector of the normal matrix, reweighted by 1 / |dE/dDelta|),
+then Gauss-Newton on the misfit in Delta itself, in ball arithmetic (python-flint, 1024 bits by default).
+
+    cd solver/quadform && python3 algfit.py selftest [--mutate=coef]
+    cd solver/quadform && python3 algfit.py A --data=T_cut|T_pow|T_pole|T_pole7|real [--mutate=root|shift] [--out=F]
+    cd solver/quadform && python3 algfit.py B --data=... [--out=F]
+    cd solver/quadform && python3 algfit.py C --data=... [--out=F]
+
+Every command takes --table=DIR, a folder with a delta_all.csv (and a delta_replaced.csv, if the table had one) to read
+instead of hp/data's, so that a result made on an earlier table can be made again.
+
+A, B and C are the three experiments of notes/QUADRATIC_FORMULA.md 2, whose criteria were fixed before the real points
+were fitted. The plants go through the same path on the real D grid with noise N(0, sigma). Exit 1 when a selftest or a
+mutation's expected verdict is not met.
+
+Methods: quadratic approximants, Shafer 1974, SIAM J. Numer. Anal. 11, 447 (as cited in
+solver/inner_amp/pade_chord_arc.py); the reweighted linear least squares for rational fits, Sanathanan and Koerner
+1963, IEEE Trans. Autom. Control 8, 56.
+

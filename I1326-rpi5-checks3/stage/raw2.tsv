@@ -1,0 +1,8 @@
+raw_sources	0	2	hp	verify: 230 registered paths, 0 problems, 62 unregistered folders listed
+complex_amp_jac	0	54	solver/inner_stokes	PASS x = 9i (x 0.0000+8.9900j): worst |exact - FD|/tol 0.02; diagonal entries differ by 2.4e-06; FD h 1e-6 vs 1e-7 differ by 1.7e-04 of the row max; |J| entries 7.17e-01..3.64e+04  (16 s)
+start_cover	0	1	solver/proof	START COVER LEMMAS (M = 5, mutation None): COVERED
+thm_A	0	1	solver/proof	SELFTEST (M = 5): PASS
+mode_reaction	0	166	solver/newmath	PASS
+mode_tones	0	38	solver/newmath	[   38 s] all checks passed
+why_two	143	121	solver/newmath	  [ok] l = 1, g = 0: the first program's rate: lambda +0.721559 +0.000000i against 0.721559+0.000000j, converged True, bar 2e-04
+raw2 exit done 2027-01-01 05:49

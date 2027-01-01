@@ -1,0 +1,6 @@
+mpmath backend python
+pade exit=1
+ell exit=1
+selftest 2: the eta = 0 chord2 plant at ZLOC against NearPlant at ZLOC, sigma_0..31: max |diff| 1.1e-15 (pass = 0)
+P2 noisy states, floor 3e-5: |root - r| [3.2240876635114546e-13, 3.228528555609955e-13], between seeds 4.440892098500626e-16 (each <= 1e-8) ok
+P3 det M (floor 0) on the two noisy states: roots [2.244904895360934, 2.2449116035003907]; between seeds 6.708139456801376e-06 (> 1e-5: the planted ladder scatters det M) FAIL

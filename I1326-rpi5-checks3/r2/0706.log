@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/m7_zero_mp.py", line 382, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/m7_zero_mp.py", line 378, in main
+    return {"run": run, "check": check, "compare": compare, "structure": structure}[argv[0]](o)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/proof/m7_zero_mp.py", line 248, in check
+    with open(o["zero"]) as fh:
+              ~^^^^^^^^
+KeyError: 'zero'

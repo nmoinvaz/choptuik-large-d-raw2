@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_amp/pade_second_zero.py", line 54, in <module>
+    import pade_second_set as ss                                           # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_amp/pade_second_set.py", line 53, in <module>
+    import pade_twin_end as te                                             # noqa: E402  (sets pg.KM = 31)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_amp/pade_twin_end.py", line 45, in <module>
+    import pade_twin_size as tz                                            # noqa: E402  (sets pg.KM = 31)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_amp/pade_twin_size.py", line 56, in <module>
+    import pade_twin_count as tc                                           # noqa: E402  (sets pg.KM = 31)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_amp/pade_twin_count.py", line 45, in <module>
+    import la                                                              # noqa: E402     correctly rounded log and pow, double-double fits
+    ^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks3-run/solver/inner_amp/../proof/la.py", line 48, in <module>
+    from flint import acb, arb, ctx
+ModuleNotFoundError: No module named 'flint'

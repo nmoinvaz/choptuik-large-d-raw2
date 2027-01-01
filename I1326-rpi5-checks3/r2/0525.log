@@ -1,0 +1,10 @@
+solution 2 at D 4: T 7.6963085218+0.0000000000j, dT/dD -2.09547084-0.00000000j
+  period of solution 2 at D 4 against the stored one                             7.4e-10  (bar 3e-06)  ok
+  Newton at D = 4.01: the last step                                              6.9e-08  (bar 1e-04)  ok
+  Newton at D = 3.99: the last step                                              5.7e-08  (bar 1e-04)  ok
+  Newton at D = 4.00+0.01j: the last step                                        2.1e-08  (bar 1e-04)  ok
+  Newton at D = 4.00-0.01j: the last step                                        1.9e-08  (bar 1e-04)  ok
+  dT/dD along the real direction less the tangent's                              3.0e-05  (bar 3e-04)  ok
+  dT/dD along the imaginary direction less the tangent's                         3.0e-05  (bar 3e-04)  ok
+  Cauchy-Riemann: their mean less the tangent's                                  5.8e-09  (bar 2e-06)  ok
+  T(conj D) less conj T(D)                                                       2.5e-12  (bar 1e-07)  ok

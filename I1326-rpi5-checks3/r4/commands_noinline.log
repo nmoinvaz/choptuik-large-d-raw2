@@ -1,0 +1,6 @@
+control-pass: exit 0, reported pass, expected pass
+control-fail: exit 1, reported fail, expected fail
+FAIL not collected: ('python3 solver/tool.py check', '.')
+FAIL not collected: ('python3 solver/tool.py selftest', '.')
+FAIL collected though not planted: ('python3 tool.py check', 'solver')
+selftest: 3 failures (mutate=noinline)
