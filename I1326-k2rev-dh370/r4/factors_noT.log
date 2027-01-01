@@ -1,0 +1,32 @@
+140 groups: c_T 2.8302e+07, K2 1.3613e+11 (note 2.30e+12), allowed 1.0877e+12, 4 S^2 K2 eps = 0.1252
+    S                                                x2.827 brings the product to 1   [computed, float64 (exmat run), no enclosure]
+    eps                                               x7.99 brings the product to 1   [computed, ball arithmetic residual times L: an estimate]
+    L                                                 x7.99 brings the product to 1   [estimate: float64 cone_ball on E_eta_star]
+    rho (2L/rho term only)                          x0.1252 brings the product to 1   [estimate]
+    c_D                                              x3.431 brings the product to 1   [computed, float64, closed-form tail]
+    b (c_conv b)                                     x1.536 brings the product to 1   [enclosed at the stored orbit (chain u2), conditional on the ray reading]
+    c_conv                                           x1.536 brings the product to 1   [computed, closed form]
+    X2                                           x4.152e+07 brings the product to 1   [enclosed at the stored orbit, not over the ball]
+    with L on E_eta_m taken as 1.16982 L (extrapolation of the flow to xi_m): product 2.4550
+280 groups: c_T 6.7083e+07, K2 4.1550e+09 (note 8.85e+11), allowed 2.4579e+12, 4 S^2 K2 eps = 0.0017
+    S                                                x24.32 brings the product to 1   [computed, float64 (exmat run), no enclosure]
+    eps                                              x591.6 brings the product to 1   [computed, ball arithmetic residual times L: an estimate]
+    L                                                x591.6 brings the product to 1   [estimate: float64 cone_ball on E_eta_star]
+    rho (2L/rho term only)                         x0.00169 brings the product to 1   [estimate]
+    c_D                                              x9.999 brings the product to 1   [computed, float64, closed-form tail]
+    b (c_conv b)                                     x5.031 brings the product to 1   [enclosed at the stored orbit (chain u2), conditional on the ray reading]
+    c_conv                                           x5.031 brings the product to 1   [computed, closed form]
+    X2                                           x1.071e+08 brings the product to 1   [enclosed at the stored orbit, not over the ball]
+    with L on E_eta_m taken as 1.06987 L (extrapolation of the flow to xi_m): product 0.3853
+FAIL 140 groups: K2 equals the note's to 1% -9.41e-01
+FAIL 280 groups: K2 equals the note's to 1% -9.95e-01
+280 groups with S plus the rounding margin of its sums (2.079e+06): 4 S^2 K2 eps = 5.761
+280 groups, the rounded S, eps of the note's table: 4 S^2 K2 eps = 0.2764
+280 groups, S = 4.556e5 with the matrix run's eps: 4 S^2 K2 eps = 0.2767
+280 groups, S, eps of the matrix run: 4 S^2 K2 eps = 0.3603
+ok   280 groups: S = 4.556e5 gives the 0.277 of the closing table 0.2767
+ok   280 groups: the product with S plus its margin is above 1, as the matrix note says 5.761
+ok   280 groups: the product is below 1 0.0017
+FAIL 140 groups: the product is above 1, as the note says 0.1252
+FAIL: 140 groups: K2 equals the note's to 1%, 280 groups: K2 equals the note's to 1%, 140 groups: the product is above 1, as the note says
+exit 1

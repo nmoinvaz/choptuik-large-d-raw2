@@ -1,0 +1,14 @@
+group 274 of 280: steps x1 interp: L 6.568759e+03 (+0.000e+00 against x1 interp), closes True, 0.0 s
+ok   x1 interp: the ball closes
+group 274 of 280: steps x1 inward: L 6.521487e+03 (-7.196e-03 against x1 interp), closes True, 0.0 s
+FAIL x1 inward: L at least the interpolated one -7.20e-03
+group 274 of 280: steps x2 interp: L 6.595549e+03 (+4.078e-03 against x1 interp), closes True, 0.0 s
+ok   x2 interp: the ball closes
+group 274 of 280: steps x2 inward: L 6.548246e+03 (-3.123e-03 against x1 interp), closes True, 0.0 s
+FAIL x2 inward: L at least the interpolated one -7.17e-03
+group 274 of 280: steps x4 interp: L 6.601403e+03 (+4.969e-03 against x1 interp), closes True, 0.1 s
+ok   x4 interp: the ball closes
+group 274 of 280: steps x4 inward: L 6.554193e+03 (-2.218e-03 against x1 interp), closes True, 0.1 s
+FAIL x4 inward: L at least the interpolated one -7.15e-03
+FAIL: x1 inward: L at least the interpolated one, x2 inward: L at least the interpolated one, x4 inward: L at least the interpolated one
+exit 1

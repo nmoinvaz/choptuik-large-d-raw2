@@ -1,0 +1,10 @@
+140 groups: r 5.623e-07 of rho 5.623e-07; L 3.82729e+04 (group 137, csv 3.8274e+04); all close True; largest relative raise 1.017e+00 (group 3), margin to 1e-6: 9.828e-07; xi_m - 1 6.858e-03, d ln P / d xi 22.87 (fine 22.88), L_m / L about 1.16982; 8 s
+280 groups: r 3.162e-06 of rho 3.162e-06; L 6.56876e+03 (group 274, csv 6.5690e+03); all close True; largest relative raise 1.262e+00 (group 6), margin to 1e-6: 7.927e-07; xi_m - 1 3.429e-03, d ln P / d xi 19.69 (fine 19.70), L_m / L about 1.06987; 7 s
+ok   140 groups: every group closes
+FAIL 140 groups: the raise at r stays below the inflation 1e-6 of b 1.017e+00
+ok   140 groups: L equals data/exist2_ball.csv to 1e-3 -2.87e-05
+ok   280 groups: every group closes
+FAIL 280 groups: the raise at r stays below the inflation 1e-6 of b 1.262e+00
+ok   280 groups: L equals data/exist2_ball.csv to 1e-3 -3.66e-05
+FAIL: 140 groups: the raise at r stays below the inflation 1e-6 of b, 280 groups: the raise at r stays below the inflation 1e-6 of b
+exit 1

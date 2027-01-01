@@ -1,0 +1,8 @@
+trial 0: |fd| 2.866e+00, |fd - formula| / |fd| 1.19e+00
+trial 1: |fd| 2.798e+00, |fd - formula| / |fd| 3.19e-01
+trial 2: |fd| 1.554e+00, |fd - formula| / |fd| 7.65e-01
+trial 3: |fd| 4.031e+00, |fd - formula| / |fd| 3.32e-01
+FAIL D2F formula against central differences of DF worst 1.19e+00
+ok   T-T term is J Df(Phi) f(Phi), the second derivative of J Phi_tau in tau
+FAIL: D2F formula against central differences of DF
+exit 1
