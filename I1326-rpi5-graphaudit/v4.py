@@ -1,0 +1,21 @@
+TRUE = "L003 L004 L005 L006 L011 L013 L014 L015 L016 L018 L019 L021 L023 W001 W002 W003 W004 W005 W006 W007 W010"
+BAD = [
+ ("L007", "finding missing", "The row cites no finding, though the trap closing once per half echo on solution 1 is a stored result.",
+  "F1290, F1284", "", "", "current"),
+ ("L008", "finding missing", "The row cites no finding, though the two closed rays per half echo of solution 1 carry it.",
+  "F1300, F1290", "", "", "current"),
+ ("L009", "finding missing", "The row cites no finding, though the end of solution 1's rings near D 3.46 is a stored result.",
+  "F1300, F1318", "", "", "current"),
+ ("L012", "outdated", "It says each solution has as many pairs of light rings as its number, which is refuted: solutions 1 to 3 each have one pair more near D 3.",
+  "R107, F1304, F1355", "", "Near D 3.05 solution k has k pairs of light rings and closer to D 3 one more; each pair meets at its own D and goes on as a hidden ring, which tells where waves with many lobes stop growing.", "current"),
+ ("L017", "overclaims", "It says light never makes a full turn at D 4 and 5, but for the shell data at D 4, which the graph leaves out, it turns 2.07 pi, 1.04 turns.",
+  "F1322, notes/RING_THRESHOLD.md", "Just before a black hole forms, light circles more and more at 3.4 dimensions, but levels off near one turn at 4 and 5", "At D 3.4 light circles more and more as a collapse comes closer to the threshold; at D 4 and 5 it levels off near one turn, at most 1.04 (shell data at D 4).", "current"),
+ ("L022", "overclaims", "It says every pair of light rings, but the finding covers the pairs found for solutions 1 to 4.",
+  "F1356, F1379, R105", "Every pair of light rings found ends where light swings a whole number of times in half an echo", "Every pair of light rings found for solutions 1 to 4 ends at the D where light swings a whole number of times around its ring in half an echo.", "current"),
+ ("W008", "overclaims", "It calls a weak extra field a change of shape; a change of the solution itself with two highs already grows below D 3.973, not 3.551.",
+  "F1329, R059", "What happens to a weak extra wave on solution 1 as the dimension goes down", "As D falls a weak extra wave with few highs starts to grow first and finer ones later, all before the light rings appear; a change of the solution itself starts earlier.", "current"),
+ ("W009", "overclaims", "It calls a weak extra field a perturbation; for changes of the solution itself more than two highs still grow at D 3.55.",
+  "F1329, F1275, F1365", "", "On a weak extra wave on solution 1: below D 3.463 every number of highs grows, above it only a limited number.", "current"),
+ ("W011", "overclaims", "It says a wave without a ring hardly grows, which holds at D 3.5; at D 3.475, also without a ring, 16 lobes still grow at rate 0.29.",
+  "F1366, F1365, F1305", "", "A light ring holds a wave that grows there; above the end of the rings the wave leaks out through the light cone and grows less, 1.08 times per half echo at D 3.5.", "current"),
+]
