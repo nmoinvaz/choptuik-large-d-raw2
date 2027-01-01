@@ -1,0 +1,17 @@
+inputs | exit 0 | PASS inputs
+inputs_prof99 | exit 1 | FAIL: a certified profile lies below the float orbit's; part 0 link dF: recorded / computed - 1 = 2.962e-06, expected 1e-9; part 0 link dM: recorded / computed - 1 = 1.090e-05, expected 1e-9; part 0 link nw: recorded / computed - 
+inputs_prof99_Z | exit 1 | FAIL: a certified profile lies below the float orbit's; part 0 link nq: recorded / computed - 1 = 1.138e-04, expected 1e-9; part 0 link nw: recorded / computed - 1 = 2.027e-07, expected 1e-9; part 1 link nq: recorded / computed - 
+inputs_prof99_bh | exit 1 | FAIL: a certified profile lies below the float orbit's; part 0 link nq: recorded / computed - 1 = 1.176e-06, expected 1e-9; part 1 link nq: recorded / computed - 1 = 1.187e-06, expected 1e-9; part 2 link nq: recorded / computed - 
+inputs_volsign | exit 1 | FAIL: part 0: a Volterra link has a negative source or coefficient; part 1: a Volterra link has a negative source or coefficient; part 2: a Volterra link has a negative source or coefficient; part 3: a Volterra link has a negative
+run_smallell | exit 1 | FAIL: 3 groups do not close: 274, 20, 100
+run_volsign | exit 1 | FAIL: 3 groups do not close: 274, 20, 100
+run_once | exit 1 | FAIL: 3 groups do not close: 274, 20, 100
+run_ok | exit 0 | PASS run
+ics_0 | exit 0 | PASS run
+ics_1 | exit 0 | PASS run
+ics_2.5 | exit 0 | PASS run
+ics_3 | exit 0 | PASS run
+ics_5 | exit 1 | FAIL: 2 groups do not close: 274, 261
+ics_10 | exit 1 | FAIL: 2 groups do not close: 274, 261
+selftest | exit 0 | PASS selftest
+selftest_swap | exit 1 | FAIL: chain or raise_c differs from cone_ball

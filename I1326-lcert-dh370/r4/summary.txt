@@ -1,0 +1,75 @@
+== l280_per10
+rho 1e-07, radius of the ball 2 S eps 3.91e-19
+largest L 9.200988e+03 (group 261), smallest 3.9288e+02 (group 135), largest r2/(2 rec) 0.5214, eta_m 0.215664
+4 S^2 K2 eps with S = 5.199e+05: 0.5771
+K2 = 1.4185e+12: 2L/rho 1.8402e+11, 2 c_T L 1.2345e+12, X2 2.2918e+04, c_T 6.7083e+07
+the product is 1 at S = 6.844e+05 (L fixed) and at L = 1.594e+04 (S fixed)
+== l280_per20
+rho 1e-07, radius of the ball 2 S eps 3.91e-19
+largest L 8.457980e+03 (group 261), smallest 3.7686e+02 (group 135), largest r2/(2 rec) 0.5195, eta_m 0.215664
+4 S^2 K2 eps with S = 5.199e+05: 0.5305
+K2 = 1.3039e+12: 2L/rho 1.6916e+11, 2 c_T L 1.1348e+12, X2 2.2918e+04, c_T 6.7083e+07
+the product is 1 at S = 7.138e+05 (L fixed) and at L = 1.594e+04 (S fixed)
+== l280_per40
+rho 1e-07, radius of the ball 2 S eps 3.91e-19
+largest L 8.126925e+03 (group 261), smallest 3.6947e+02 (group 135), largest r2/(2 rec) 0.5187, eta_m 0.215664
+4 S^2 K2 eps with S = 5.199e+05: 0.5097
+K2 = 1.2529e+12: 2L/rho 1.6254e+11, 2 c_T L 1.0904e+12, X2 2.2918e+04, c_T 6.7083e+07
+the product is 1 at S = 7.282e+05 (L fixed) and at L = 1.594e+04 (S fixed)
+== l280_per80
+rho 1e-07, radius of the ball 2 S eps 3.91e-19
+largest L 7.969913e+03 (group 261), smallest 3.6586e+02 (group 135), largest r2/(2 rec) 0.5183, eta_m 0.215664
+4 S^2 K2 eps with S = 5.199e+05: 0.4999
+K2 = 1.2287e+12: 2L/rho 1.5940e+11, 2 c_T L 1.0693e+12, X2 2.2918e+04, c_T 6.7083e+07
+the product is 1 at S = 7.353e+05 (L fixed) and at L = 1.594e+04 (S fixed)
+== l280_ics25
+rho 1e-07, radius of the ball 2 S eps 3.91e-19
+largest L 1.111810e+04 (group 261), smallest 4.0062e+02 (group 133), largest r2/(2 rec) 0.7603, eta_m 0.215664
+4 S^2 K2 eps with S = 5.199e+05: 0.6974
+K2 = 1.7140e+12: 2L/rho 2.2236e+11, 2 c_T L 1.4917e+12, X2 2.2918e+04, c_T 6.7083e+07
+the product is 1 at S = 6.226e+05 (L fixed) and at L = 1.594e+04 (S fixed)
+== l280_rho1e-6
+rho 1e-06, radius of the ball 2 S eps 3.91e-19
+largest L 1.091872e+04 (group 261), smallest 3.9979e+02 (group 133), largest r2/(2 rec) 0.7323, eta_m 0.215664
+4 S^2 K2 eps with S = 5.199e+05: 0.6049
+K2 = 1.4868e+12: 2L/rho 2.1837e+10, 2 c_T L 1.4649e+12, X2 2.2918e+04, c_T 6.7083e+07
+the product is 1 at S = 6.685e+05 (L fixed) and at L = 1.805e+04 (S fixed)
+== l140_per10
+rho 1e-07, radius of the ball 2 S eps 1.77e-18
+largest L 7.143693e+04 (group 130), smallest 1.5506e+03 (group 63), largest r2/(2 rec) 0.6179, eta_m 0.216327
+4 S^2 K2 eps with S = 2.6e+05: 5.0310
+K2 = 5.4723e+12: 2L/rho 1.4287e+12, 2 c_T L 4.0436e+12, X2 2.2918e+04, c_T 2.8302e+07
+the product is 1 at S = 1.159e+05 (L fixed) and at L = 1.42e+04 (S fixed)
+== l280 at S = 5.199e5 per 40, L by group (worst 5)
+261,8.126925e+03,0.5160
+260,8.096586e+03,0.5158
+263,8.094780e+03,0.5163
+259,8.092510e+03,0.5156
+262,8.084686e+03,0.5161
+== L(274) per 40
+274,6.950167e+03,0.5183
+== L for groups 0 100 200 279
+0,5.919270e+03,0.5184
+100,4.364431e+02,0.5019
+200,7.999285e+02,0.5039
+279,6.258820e+03,0.5187
+== rho 3.162e-6
+47
+== sensitivity to the factor on the float 1/chi profile, per 10, groups 274 and 261 (group, L, r2/2rec, ok)
+ics 0: 274 7681.699132763591 0.5002368501173875 true;261 9024.314501303257 0.5002582473438019 true;
+ics 1: 274 7810.506803811525 0.5159141707377196 true;261 9157.559618255595 0.5139206195502884 true;
+ics 2.5: 274 9719.746288678542 0.7561283711784225 true;261 11118.10474324022 0.7219662213071055 true;
+ics 3: 274 11300.440864144128 0.961077212494849 true;261 12730.46935285978 0.8978146906892646 true;
+ics 5: 274 28988.30660052432 3.5077965726180516 false;261 30357.322255478433 3.0157479650322094 false;
+ics 10: 274 930314.2878947661 202.56160061533663 false;261 827254.2751801729 147.61452328585693 false;
+== L(274) and L(261) by step count
+l280_per10: 261 9200.98764911165;274 7852.586615582393;
+l280_per20: 261 8457.9802615932;274 7227.6532852965465;
+l280_per40: 261 8126.925233043031;274 6950.167063225044;
+l280_per80: 261 7969.912781654566;274 6818.06554748191;
+== timings (seconds per group, mean, and max)
+l280_per10: "mean 0.2718214285714289 max 0.35"
+l280_per20: "mean 0.7956428571428572 max 1.01"
+l280_per40: "mean 3.24092857142857 max 4.23"
+l280_per80: "mean 19.461785714285703 max 23.86"
+l140_per10: "mean 0.5577857142857143 max 0.72"
