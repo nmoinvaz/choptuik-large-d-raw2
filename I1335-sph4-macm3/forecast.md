@@ -26,3 +26,9 @@ From the stored lines at D = 3.93125 and 4.13125 (nonspherical_second_rows.csv, 
 
 - One scalar run, 14 vectors, x_min 0.0016, three checks: 1 to 2.5 h per l.
 - All scalar, vector and test runs with the 28-vector count: 6 to 9 h.
+
+## Added 16:18 UTC, before the queued runs
+
+First base tables (14 vectors, x_min 0.0016): l = 2 has +0.6064+0.620i and +0.2707+0.438i with M_t 1.0e-3 (at the bar),
+l = 3 has +0.4794+0.517i and +0.2656+0.143i kept.  Forecast: at x_min 0.0012 the l = 2 pair has M_t of 2e-4 to 5e-4 and is kept;
+the 28-vector runs add no kept mode with Re > 0.  About 30 to 80 min a run.
