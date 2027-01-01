@@ -1,0 +1,12 @@
+solution 3 D 3.8 terms 45: no ring from [ 0.18374455 -0.01466669]
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/ring4/solver/newmath/ring_map_fourth.py", line 37, in <module>
+    {"known": cmd_known}[ARGS[0]]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/ring4/solver/newmath/ring_map_fourth.py", line 33, in cmd_known
+    rm.cmd_above({(3, "last"): H}, os.path.abspath(os.path.join(KW["out"], "known_s3.csv")))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/ring4/solver/newmath/ring_map.py", line 790, in cmd_above
+    got = [solve(sol, D, z, 45)[0].real for z in pair]; found.append((D, np.array(got)))
+           ~~~~~~~~~~~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
