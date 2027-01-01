@@ -1,0 +1,9 @@
+q s3_m2_q-2e-5  exit 0 [257 s] 16:21
+q s3_m2_q-4.5e-5  exit 0 [282 s] 16:22
+q s3_m2_q-2.5e-5  exit 0 [201 s] 16:25
+q s3_m2_q-3.5e-5  exit 0 [210 s] 16:25
+q12 s3_m2_q-3e-5  exit 0 [209 s] 16:29
+q s3_m2_q-3e-5_J80  exit 0 [418 s] 16:32
+ctrl s3_m2_e1e-2_deep --step=0.02 exit 0 [352 s] 16:34
+ctrl s3_m2_n1e-2_deep --step=0.02 exit 0 [263 s] 16:36
+done

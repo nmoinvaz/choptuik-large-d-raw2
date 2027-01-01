@@ -41,3 +41,29 @@ Result: p* within 0.01 of 0 for e0 and the 1e-3 starts. Solution 3 itself is hel
 Margins 1.2 and 1.4 give the same float64 p* (borders_f64.txt). Time: five J 60 double-double runs of 1.5 h (to 15:00), then
 five on J 80 of 2.5 h (to 17:30). Result: every one of the five reaches solution 1 (85 %); the start on solution 3 holds
 it for 2 zeros; no start stays within 0.1 of solution 2 for more than one zero (70 %).
+
+## ctrl, q: 10^-2 starts, held end point, second number (written 15:11 UTC, before the runs)
+
+Time: 5 to 10 min a run on J 60 float64, two slots at first: done by 16:50. Result: the 10^-2 starts have borders, some of
+them far from 0 (75 %); with the end point held 2 % early no run shows solution 1 (85 %); the second number brings the
+closest pass to solution 2 below 0.1 (35 %).
+
+## Score so far (15:11 UTC)
+
+J 60 double-double, five starts: four reach solution 1 (forecast: all, 85 %); the one on solution 3 itself runs out of domain
+before it. Closest pass to solution 2 before solution 1: 0.14 at one zero (forecast: none within 0.1, 70 %). Time: 1.4 h a
+run against 1.5 h forecast.
+
+## Final score (17:18 UTC)
+
+| Forecast | Chance | Outcome |
+| :-- | --: | :-- |
+| every start goes to solution 1 in the end | 85 % | held for every 10^-3 start with a border; e0 on J 60 runs out of domain first |
+| a start passes solution 2 for less than one half period | 70 % | held: one zero at most, and only with a second number |
+| no start comes within 0.1 of solution 2 at any zero | 60 % | held with one tuned number (closest 0.14); a second number gives 0.044 |
+| solution 3 is held for 0 to 2 zeros (e0), 2 zeros (c1) | | missed: 3 zeros for e0; 1 zero for 10^-3 starts |
+| on solution 1 for 8 to 15 half periods on J 80 | | 7, 8 and 10 half periods: low end missed by one run |
+| the 10^-2 starts have borders, some far from 0 | 75 % | missed: only mode 1 with the minus sign has a bracket that parts |
+| end point held 2 % early shows no solution 1 | 85 % | held |
+| a second number brings the closest pass below 0.1 | 35 % | happened (0.044) |
+| time: J 80 double-double 2.5 h a run, done 17:30 | | 2.1 to 2.4 h, done 17:06 |

@@ -1,0 +1,23 @@
+ctrl s3_m1_n1e-2 --step=0.01 exit 0 [376 s] 15:15
+ctrl s3_m2_e1e-2 --step=0.01 exit 1 [6 s] 15:15
+ctrl s3_m2_n1e-2 --step=0.01 exit 1 [3 s] 15:15
+ctrl s3_m1_e1e-2 --step=0.01 exit 0 [564 s] 15:18
+ctrl s3_m1_e1e-3 --aim=0.845984 exit 0 [786 s] 15:28
+ctrl s3_m1_n1e-3 --aim=0.911187 exit 0 [842 s] 15:32
+q s3_m2_q3e-4  exit 0 [396 s] 15:39
+ctrl s3_m2_e1e-3 --aim=0.830739 exit 0 [823 s] 15:42
+q s3_m2_q-3e-4  exit 0 [334 s] 15:44
+q s3_m2_q3e-5  exit 0 [371 s] 15:48
+q s3_m2_q-3e-5  exit 0 [331 s] 15:50
+q s3_m2_q1e-4  exit 0 [504 s] 15:56
+q s3_m2_q-1e-4  exit 0 [445 s] 15:57
+q s3_m2_q3e-3  exit 0 [465 s] 16:04
+q s3_m2_q-3e-3  exit 0 [457 s] 16:05
+ctrl12 s3_m1_n1e-2 --step=0.01 exit 0 [400 s] 16:11
+ctrl12 s3_m1_e1e-2 --step=0.01 exit 0 [454 s] 16:12
+ctrl12 s3_m2_e1e-2 --step=0.01 exit 0 [467 s] 16:19
+ctrl12 s3_m2_n1e-2 --step=0.01 exit 0 [454 s] 16:19
+slot of s3_e0_J80 free (wait exit 0) 16:55
+slot of s3_m1_e1e-3_J80 free (wait exit 0) 16:58
+slot of s3_m2_e1e-3_J80 free (wait exit 0) 17:06
+done
