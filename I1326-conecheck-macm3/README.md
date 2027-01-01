@@ -11,4 +11,5 @@ code repository.
 - `tool/sched.py`, `r2/`: the control and the rows, 90 to 110 cone points, up to three solves at once.
 - `tool/gate.py`: the pass test of the known case and of the control.
 - `tool/table.py`: the table of stored and new periods.
+- `tool/back.sh`, `tool/back.py`: the return tests, into `r2/back_points.jsonl`.
 - `tool/rule.py`: the cone points needed, from the records of this repository.

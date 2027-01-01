@@ -93,7 +93,7 @@ with open(f"{out}/table.md", "w") as h:
     h.write("| " + " | ".join(names) + " |\n|" + "---|" * len(names) + "\n")
     h.writelines("| " + " | ".join(str(v) or "none" for v in r.values()) + " |\n" for r in table)
 print(open(f"{out}/table.md").read())
-counts = {t: sum(abs(float(r["difference"])) > t for r in table) for t in (1e-8, 1e-7, 1e-6)}
+counts = {t: sum(abs(float(r["new"]) - float(r["stored"]) + shift) > t for r in table) for t in (1e-8, 1e-7, 1e-6)}
 print(f"{len(table)} rows; moved by more than 1e-8: {counts[1e-8]}, 1e-7: {counts[1e-7]}, 1e-6: {counts[1e-6]}; stored error too small: "
       f"{sum(r['too_small'] not in ('no', 'no error stored') for r in table)} of {sum(bool(r['stored_error']) for r in table)}")
 if write and not shift:
