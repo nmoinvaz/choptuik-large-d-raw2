@@ -14,3 +14,6 @@
 
 ## all rows still marked fail, run again at 66ec5f85c, written 2027-01-01 03:29 UTC
 - 89 rows, one at a time: 12 to 20 min wall. The two must-fail --check rows and the start_cover_M2 selftests pass.
+
+Score: the rerun took about 15 min (forecast 12-20). The must-fail `--check` rows and the `start_cover_M2` selftests
+passed, as forecast.
