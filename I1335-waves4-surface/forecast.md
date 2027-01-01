@@ -34,3 +34,6 @@ Score of F3 (2027-01-01 00:20 UTC): wrong. With --xs=0.3 solution 3's D 4.1, l =
 
 l = 32 ends between D 4.1 and 4.2, near 4.19 (a line through +0.304 and -0.034): forecast A of F1 (4.185), not B (4.102). A grid of 0.006 moves the end by less than 0.005. The second program at degree 320
 finds the ring mode at D 4.2 near -0.034. Damping 1000 at l = 16: D 4.2 stays at +0.354 within 2e-3, D 4.3 at +0.132 within 0.01. About 1.5 h a run.
+
+Note on F4 (2027-01-01 00:39 UTC), after 5 to 7 iterations: damping 1000 leaves solution 3's D 4.1 (+0.18155) and D 4.2 (+0.3541) where damping 100 puts them and moves the other values far below. Forecast
+for damping 1000: l = 16 at D 4.4 near -0.12 (the ring formula gives -0.119), at D 4.5 near -0.38, so the end is near 4.35. Solution 3, l = 8: crosses zero between D 4.22 and 4.5. About 1 h a run.

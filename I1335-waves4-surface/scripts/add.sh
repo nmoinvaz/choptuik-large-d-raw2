@@ -14,3 +14,17 @@ addspec ()
     tag=D$7_l${l}_N${N}_nt${nt}_k$k;
     add ${p}_spec_$tag waves_higher.py spectrum $bg $l --out=$O/spec/$tag.csv --degrees=$N --nt=$nt --kappa=$k --top=16
 }
+ring () 
+{ 
+    p=$1;
+    bg=$2;
+    l=$3;
+    dxi=$4;
+    xmin=$5;
+    it=$6;
+    tag=$7;
+    shift 7;
+    b=$(basename $bg .npz);
+    n=${p}_${b}_l${l}_$tag;
+    add $n ring_waves.py rates $bg $l --cfl=0.2 --dxi=$dxi --nochecks --diss=1000 --xmin=$xmin --iters=$it --csv=$O/rw/${b}_l${l}_$tag.csv "$@"
+}
