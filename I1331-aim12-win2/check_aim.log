@@ -1,0 +1,14 @@
+      solution 1: gap ratio 0.3028, (T - u) |d phi/du| 0.81224 (homogeneous collapse 0.2132), Delta 2.389186416 on the grid against 2.389188554 stored
+      solution 2: gap ratio 0.2343, (T - u) |d phi/du| 0.90593 (homogeneous collapse 0.2132), Delta 2.902560456 on the grid against 2.902559228 stored
+pass  3 runs of kind aim
+FAIL  s2_m1_e1e-3_T0.891236: no bracket between quiet dispersal and a black hole or a pulse
+      s2_m1_e1e-3_T0.891236: largest 2m/r 0.6324 below (disperse), 0.7895 above (collapse)
+      s2_m1_e1e-3_T0.891236: ends share 9 zeros; longest stretch on solution 1: 0 and 0 half echoes
+FAIL  s2_m2_e1e-2_T0.814262: no bracket between quiet dispersal and a black hole or a pulse
+      s2_m2_e1e-2_T0.814262: largest 2m/r 0.6498 below (disperse), 0.7575 above (collapse)
+      s2_m2_e1e-2_T0.814262: ends share 10 zeros; longest stretch on solution 1: 0 and 0 half echoes
+FAIL  s2_m2_e1e-3_T0.840651: no bracket between quiet dispersal and a black hole or a pulse
+      s2_m2_e1e-3_T0.840651: largest 2m/r 0.6479 below (disperse), 0.7472 above (collapse)
+      s2_m2_e1e-3_T0.840651: ends share 8 zeros; longest stretch on solution 1: 0 and 0 half echoes
+FAIL  solution 1 held for 3 half echoes by both ends in 0 runs (bar: 2)
+4 missed

@@ -1,0 +1,11 @@
+s2_m1_e1e-3: width 3.1e-03 zeros 3 1 shared 0 [3 s]
+s2_m1_e1e-3: width 9.8e-05 zeros 5 2 shared 1 [5 s]
+s2_m1_e1e-3: width 3.1e-06 zeros 5 4 shared 2 [8 s]
+s2_m1_e1e-3: width 9.5e-08 zeros 6 5 shared 4 [13 s]
+s2_m1_e1e-3: width 3.0e-09 zeros 6 6 shared 5 [18 s]
+s2_m1_e1e-3: width 9.3e-11 zeros 6 6 shared 6 [24 s]
+s2_m1_e1e-3: width 2.9e-12 zeros 6 6 shared 6 [31 s]
+s2_m1_e1e-3: width 9.1e-14 zeros 6 6 shared 6 [38 s]
+s2_m1_e1e-3: width 2.8e-15 zeros 6 6 shared 6 [45 s]
+s2_m1_e1e-3 lo: p -0.0028183860166279833 disperse at u 1.149433328, 6 zeros
+s2_m1_e1e-3 hi: p -0.0028183860166272725 collapse at u 1.149431399, 6 zeros

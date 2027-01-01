@@ -1,0 +1,14 @@
+  round: width 4.00e-04 lo -0.0006000000000000001 [04:07:40 UTC]
+  round: width 8.00e-05 lo -0.00036 [04:07:42 UTC]
+  round: width 1.60e-05 lo -0.000296 [04:07:44 UTC]
+  round: width 3.20e-06 lo -0.0002896 [04:07:47 UTC]
+  round: width 6.40e-07 lo -0.00028896 [04:07:49 UTC]
+  round: width 1.28e-07 lo -0.000288704 [04:07:52 UTC]
+  round: width 2.56e-08 lo -0.0002886016 [04:07:54 UTC]
+  round: width 5.12e-09 lo -0.00028859648000000005 [04:07:56 UTC]
+  round: width 1.02e-09 lo -0.000288595456 [04:07:59 UTC]
+  round: width 2.05e-10 lo -0.00028859463680000003 [04:08:01 UTC]
+ray: p -0.00028859463680000003 width 2.0e-10 [27 s]
+  lo fade, 5 peaks, b - w(1) >= 0.000 | echo 2.3871 2.3688 2.1330 1.4183 | peaks 0.05433 0.05245 0.04348 0.02351 0.00988
+  hi collapse, 6 peaks, b - w(1) >= 0.000 | echo 2.3871 2.3689 2.1342 1.2551 | peaks 0.05433 0.05245 0.04348 0.02351 0.02807 0.40041
+  cone aimed at u* 0.757269327, r_c(0)/R1 0.999016, 6 common crossings

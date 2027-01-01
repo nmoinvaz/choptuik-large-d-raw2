@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Worktrees\choptuik-large-d\aim12\solver\matter\aim_tune.py", line 694, in <module>
+    sys.exit(main(sys.argv[1:]))
+             ~~~~^^^^^^^^^^^^^^
+  File "D:\Worktrees\choptuik-large-d\aim12\solver\matter\aim_tune.py", line 690, in main
+    return {"refs": refs, "border": border, "table": table, "check": check}[A[0]](kw)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "D:\Worktrees\choptuik-large-d\aim12\solver\matter\aim_tune.py", line 499, in border
+    side, r = one(p)
+              ~~~^^^
+  File "D:\Worktrees\choptuik-large-d\aim12\solver\matter\aim_tune.py", line 478, in one
+    raise RuntimeError(f"p {p!r}: the run ended in {r['why']}")
+RuntimeError: p -0.002499999999999962: the run ended in nan
