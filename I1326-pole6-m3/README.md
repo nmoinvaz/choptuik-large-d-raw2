@@ -11,3 +11,4 @@ read are those of choptuik-large-d-raw at c88f06e8e and of this repository at e9
 - states_r1.log: stopped on solution 1's M 96 state at D 3.5, which fails the clock check. states_r2.log: the full run.
   states_dim.log: its mutation.
 - check*.log, table.log: reversal_panels.py check with its mutations, and table.
+- clean_*.log: the same commands rerun from a fresh extraction of the two commits, before the report.
