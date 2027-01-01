@@ -1,0 +1,16 @@
+it 0 n 2 s 3.4455 a -1.134e-06 -6.999e-05 x 0.000000000000000000000000000000e+30 0.000000000000000000000000000000e+30
+it 1 n 2 s 3.4455 a +2.164e-07 +6.762e-05 x 1.134102155197914918812905279988e-6 6.998510476583001899478220231288e-5
+it 2 n 2 s 3.4455 a -2.355e-07 +1.492e-06 x 9.176823910009002772210015552723e-7 2.360229750878530289789902774089e-6
+it 3 n 3 s 5.1682 a -5.993e-09 -3.658e-06 x 1.153134841271844068526878919305e-6 8.677701096264859686031612959201e-7
+it 4 n 3 s 5.1682 a +1.377e-08 -2.698e-05 x 1.159128079385670566266920337675e-6 4.525737468144287720781698304562e-6
+it 5 n 3 s 5.1682 a +1.178e-07 -1.655e-03 x 1.145357978049991600194287203455e-6 3.150618381635941635126078267520e-5
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/cascade_dd/solver/newmath/cascade_dd.py", line 129, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/cascade_dd/solver/newmath/cascade_dd.py", line 123, in main
+    return cmd_tune(sys.argv[2:])
+  File "/home/nathan/Worktrees/choptuik-large-d/cascade_dd/solver/newmath/cascade_dd.py", line 110, in cmd_tune
+    a = [r["c"][i] / (-z["mult"][idx[i]]) ** n for i in range(len(idx))]
+         ~~~~~~^^^
+IndexError: list index out of range
