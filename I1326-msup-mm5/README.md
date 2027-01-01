@@ -15,7 +15,7 @@ Old pins are commit 25eb7f113. New pins are branch `wip/i1326-msup`. Each pair w
 | `rt_old/`, `rt_new/`, `rt_ctl/` | rtshoot cases, and `modes --mutate=coef` | `run_rt_cases.sh` |
 | `sm_old/`, `sm_new/` | sigmams known cases and mutations | `run_sm_cases.sh` |
 
-The old pin's `sm_old/` stops early where the new pin's results were already checked against the stored values.
+sm_old/ stops in mode_rate_centre; sm_old_eta/ holds the old pin's eta 7 and eta infinity runs.
 
 bisect/ holds the quad-double residual of sigma_ms at the old and new eta 7 states, built on several multishoot releases
 (scripts/bis.sh, scripts/bis2.sh, scripts/qd_cross.py).
