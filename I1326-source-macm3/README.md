@@ -13,5 +13,7 @@ Each round is `sh checks.sh`: the script's `--check`, plain and once with each `
 - `r3/`: `quad` failed by an assertion and not by a named check (`final_quad.log`, `final_plain.log`: after the fix).
 - `r4/`: the final script.  Plain exits 0 and each of the ten controls exits 1.  `write.log` of `r3/` is the run that
   wrote the table.
+- `r5/`: after the script began to refuse unknown arguments and the figure to give S/S0 (commit 8d3d4f439).  Plain and
+  `--check` exit 0, each of the ten controls exits 1, and the table is unchanged.
 
 `forecast.md`: no run was longer than 10 minutes, and no size of the source is forecast.
