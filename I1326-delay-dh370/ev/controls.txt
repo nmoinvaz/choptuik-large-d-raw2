@@ -34,3 +34,9 @@ PASS planted ray in a constant gb/g1 = 0.4: 0.0512933, exact ln(c/(c - X0)) = 0.
 delay_core check: passed
 exit 0
 
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/delay_core.py check
+PASS D 6.0: self-similar core of rate 1.2 ends on the static value 1/n = 0.25000 (got 0.25000), its C_max 0.25000 is above it
+PASS planted ray in a constant gb/g1 = 0.4: 0.0512933, exact ln(c/(c - X0)) = 0.0512933
+delay_core check: passed
+exit 0
+
