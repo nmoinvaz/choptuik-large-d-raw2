@@ -1,0 +1,10 @@
+check --mutate=cone 1
+check 0
+table --write 0
+check --mutate=solved 1
+queue a done
+check --mutate=phase 1
+queue c done
+check --mutate=drop 1
+check --mutate=shift 1
+queue b done

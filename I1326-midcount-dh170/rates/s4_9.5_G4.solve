@@ -1,0 +1,3 @@
+rates/all/s4_9.5_G1.txt D 9.5 start period 4.8324072847199678772e+00 pieces 20 Spec { n0: 26, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [219, 219, 219, 219, 219, 219, 219, 219, 219, 219, 219, 219, 202, 202, 219, 219, 219, 219, 219, 219]
+  it 0 residual 4.68e-15 (points 4.7e-15 series 1.3e-17) -> 1.77e-23 step 1.000 of 7.20e-14 dh -3.973e-14 period 4.8324072847198884189e+00 next 2.0e-21 dh +6.4e-23  steps 716 51 s
+SOLVED D 9.5 period 4.83240728471988841886354e+00 rates/all/s4_9.5_G4.txt 55 s

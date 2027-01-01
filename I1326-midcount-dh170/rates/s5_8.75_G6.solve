@@ -1,0 +1,4 @@
+rates/all/s5_8.75_G1.txt D 8.75 start period 6.1462580565466436093e+00 pieces 20 Spec { n0: 20, nn: 30, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [237, 237, 237, 237, 237, 237, 237, 237, 254, 254, 254, 220, 237, 254, 254, 254, 254, 254, 254, 254]
+  it 0 residual 6.60e-15 (points 6.6e-15 series 1.1e-17) -> 9.81e-18 step 1.000 of 2.22e-9 dh -1.197e-10 period 6.1462580563072850915e+00 next 7.6e-17 dh -3.8e-18  steps 734 80 s
+  it 1 residual 9.81e-18 (points 9.8e-18 series 3.5e-18) -> 4.58e-28 step 1.000 of 7.60e-17 dh -3.751e-18 period 6.1462580563072850840e+00 next 2.3e-19 dh -8.3e-21  steps 734 55 s frozen
+SOLVED D 8.75 period 6.14625805630728508403063e+00 rates/all/s5_8.75_G6.txt 142 s

@@ -1,0 +1,8 @@
+rates/all/s3_16_G1.txt D 16 start period 2.8233518878426263159e+00 pieces 20 Spec { n0: 20, nn: 30, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [186, 186, 203, 203, 203, 203, 203, 220, 220, 220, 220, 220, 220, 220, 220, 220, 220, 220, 220, 220]
+  it 0 residual 1.21e-12 (points 2.4e-13 series 1.2e-12) -> 2.05e-9 step 1.000 of 8.45e-4 dh +2.533e-11 period 2.8233518878932869797e+00 next 7.9e-8 dh -6.0e-13  steps 720 52 s
+  it 1 residual 2.05e-9 (points 4.4e-12 series 2.1e-9) -> 1.84e-17 step 1.000 of 7.95e-8 dh -6.033e-13 period 2.8233518878920804522e+00 next 1.1e-16 dh -2.7e-22  steps 720 46 s frozen
+       same matrix: residual 4.97e-26 period 2.8233518878920804522e+00 next 3.0e-17
+  it 2 residual 4.97e-26 (points 3.2e-28 series 5.0e-26) -> 2.49e-26 step 0.500 of 2.98e-17 dh +9.351e-23 period 2.8233518878920804522e+00 next 1.2e-17 dh +8.2e-23  steps 720 47 s frozen
+  it 3 residual 2.49e-26 (points 3.3e-28 series 2.5e-26) -> 2.38e-26 step 0.016 of 1.16e-17 dh +8.191e-23 period 2.8233518878920804522e+00 next 1.1e-18 dh +4.5e-23  steps 720 55 s frozen
+  it 4 residual 2.38e-26 (points 2.1e-28 series 2.4e-26) -> 2.47e-26 step 0.002 of 1.07e-18 dh +4.504e-23 period 2.8233518878920804522e+00 next 8.3e-17 dh -5.9e-23  steps 720 63 s frozen
+NOT SOLVED D 16 period 2.82335188789208045215613e+00 rates/all/s3_16_G6.txt 268 s

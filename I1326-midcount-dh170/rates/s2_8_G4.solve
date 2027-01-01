@@ -1,0 +1,3 @@
+rates/all/s2_8_G1.txt D 8 start period 3.7640916265690928496e+00 pieces 20 Spec { n0: 26, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [219, 219, 219, 185, 185, 202, 202, 202, 219, 219, 219, 219, 219, 219, 219, 219, 219, 219, 219, 219]
+  it 0 residual 1.51e-15 (points 1.5e-15 series 1.2e-17) -> 3.82e-21 step 1.000 of 2.17e-14 dh -1.610e-17 period 3.7640916265690928174e+00 next 4.4e-20 dh +1.4e-22  steps 556 61 s
+SOLVED D 8 period 3.76409162656909281740359e+00 rates/all/s2_8_G4.txt 65 s

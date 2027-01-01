@@ -1,0 +1,6 @@
+rates/all/s3_16_G1.txt D 16 start period 2.8233518878426263159e+00 pieces 20 Spec { n0: 26, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [168, 168, 185, 185, 185, 185, 185, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202, 202]
+  it 0 residual 1.08e-8 (points 1.1e-8 series 2.6e-14) -> 1.00e-10 step 1.000 of 1.05e-4 dh +3.990e-16 period 2.8233518878426271139e+00 next 9.4e-7 dh -2.6e-15  steps 748 67 s
+  it 1 residual 1.00e-10 (points 1.0e-10 series 3.2e-11) -> 2.53e-15 step 1.000 of 9.38e-7 dh -2.566e-15 period 2.8233518878426219816e+00 next 6.4e-15 dh -2.3e-22  steps 748 87 s frozen
+       same matrix: residual 2.45e-23 period 2.8233518878426219816e+00 next 3.4e-17
+       same matrix: residual 1.80e-25 period 2.8233518878426219816e+00 next 2.8e-18
+SOLVED D 16 period 2.82335188784262198161814e+00 rates/all/s3_16_G4.txt 160 s

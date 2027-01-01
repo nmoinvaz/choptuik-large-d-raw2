@@ -1,0 +1,16 @@
+rates/all/s2_18.895_G4.txt D 18.895 start period 2.3642317409364067205e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 162, 162, 162, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 116, 139]
+  it 0 residual 1.01e-5 (points 1.0e-5 series 1.5e-10) -> 1.05e-6 step 1.000 of 4.87e-2 dh -2.474e-13 period 2.3642317409359119349e+00 next 1.5e-5 dh +6.6e-15  steps 658 38 s
+  it 1 residual 1.05e-6 (points 6.3e-10 series 1.1e-6) -> 9.04e-14 step 1.000 of 1.47e-5 dh +6.649e-15 period 2.3642317409359252336e+00 next 1.3e-12 dh +2.6e-21  steps 658 25 s frozen
+       same matrix: residual 1.61e-20 period 2.3642317409359252337e+00 next 9.0e-17
+       same matrix: residual 1.14e-24 period 2.3642317409359252337e+00 next 1.4e-16
+  it 2 residual 1.14e-24 (points 4.1e-28 series 1.1e-24) -> 4.09e-27 step 1.000 of 1.40e-16 dh -1.752e-23 period 2.3642317409359252337e+00 next 1.0e-17 dh -3.9e-25  steps 658 26 s frozen
+       same matrix: residual 5.79e-27 period 2.3642317409359252337e+00 next 1.0e-16
+  it 3 residual 5.79e-27 (points 1.8e-29 series 5.8e-27) -> 5.37e-27 step 1.000 of 1.02e-16 dh +1.235e-23 period 2.3642317409359252337e+00 next 4.9e-17 dh -3.9e-24  steps 658 31 s frozen
+       same matrix: residual 7.42e-27 period 2.3642317409359252337e+00 next 3.8e-17
+  it 4 residual 7.42e-27 (points 1.2e-29 series 7.4e-27) -> 1.15e-26 step 0.500 of 3.79e-17 dh +1.156e-23 period 2.3642317409359252337e+00 next 1.2e-17 dh +2.3e-24  steps 658 32 s frozen
+  it 5 residual 1.15e-26 (points 2.0e-29 series 1.2e-26) -> 7.34e-27 step 0.031 of 1.19e-17 dh +2.252e-24 period 2.3642317409359252337e+00 next 8.8e-18 dh -3.0e-24  steps 658 32 s frozen
+  it 6 residual 7.34e-27 (points 1.6e-29 series 7.3e-27) -> 4.54e-27 step 0.250 of 8.85e-18 dh -2.979e-24 period 2.3642317409359252337e+00 next 3.8e-18 dh -2.0e-24  steps 658 29 s frozen
+  it 7 residual 4.54e-27 (points 1.0e-29 series 4.5e-27) -> 6.04e-27 step 0.016 of 3.81e-18 dh -1.955e-24 period 2.3642317409359252337e+00 next 1.5e-18 dh +1.4e-24  steps 658 33 s frozen
+  it 8 residual 6.04e-27 (points 2.3e-29 series 6.0e-27) -> 5.40e-27 step 0.250 of 1.46e-18 dh +1.404e-24 period 2.3642317409359252337e+00 next 5.9e-19 dh -3.4e-24  steps 658 32 s frozen
+  it 9 residual 5.40e-27 (points 2.3e-29 series 5.4e-27) -> 5.67e-27 step 0.002 of 5.85e-19 dh -3.381e-24 period 2.3642317409359252337e+00 next 4.0e-18 dh -1.3e-24  steps 658 32 s frozen
+NOT SOLVED D 18.895 period 2.36423174093592523365009e+00 rates/all/s2_18.895_G1.txt 317 s

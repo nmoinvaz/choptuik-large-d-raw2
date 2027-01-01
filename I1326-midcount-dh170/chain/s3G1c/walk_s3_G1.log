@@ -70,3 +70,82 @@ chain/s3G1c/s3_15.2656_G1.txt.pre D 15.265625 start period 2.9018281548044340762
   it 2 residual 2.37e0 (points 5.6e-7 series 2.4e0) -> 2.04e0 step 0.139 of 2.16e0 dh -3.352e-6 period 2.9018253672842438279e+00 next 1.9e0 dh -2.9e-6  steps 672 35 s
   it 3 residual 2.04e0 (points 4.8e-7 series 2.0e0) -> 1.71e0 step 0.161 of 1.86e0 dh -2.889e-6 period 2.9018244371660937770e+00 next 1.6e0 dh -2.4e-6  steps 673 35 s
   it 4 residual 1.71e0 (points 4.0e-7 series 1.7e0) -> 1.38e0 step 0.192 of 1.56e0 dh -2.425e-6 period 2.9018235065655512080e+00 next 1.3e0 dh -2.0e-6  steps 673 39 s
+  it 5 residual 1.38e0 (points 3.3e-7 series 1.4e0) -> 1.05e0 step 0.237 of 1.26e0 dh -1.960e-6 period 2.9018225754724981728e+00 next 9.6e-1 dh -1.5e-6  steps 672 44 s
+  it 6 residual 1.05e0 (points 2.5e-7 series 1.1e0) -> 7.26e-1 step 0.311 of 9.63e-1 dh -1.496e-6 period 2.9018216438705629261e+00 next 6.6e-1 dh -1.0e-6  steps 672 40 s
+  it 7 residual 7.26e-1 (points 1.7e-7 series 7.3e-1) -> 3.98e-1 step 0.452 of 6.63e-1 dh -1.031e-6 period 2.9018207117286354581e+00 next 3.6e-1 dh -5.6e-7  steps 672 42 s
+  it 8 residual 3.98e-1 (points 9.4e-8 series 4.0e-1) -> 6.93e-2 step 0.826 of 3.63e-1 dh -5.648e-7 period 2.9018197789643601049e+00 next 6.3e-2 dh -9.9e-8  steps 671 35 s
+  it 9 residual 6.93e-2 (points 1.6e-8 series 6.9e-2) -> 2.70e-8 step 1.000 of 6.33e-2 dh -9.859e-8 period 2.9018195817784063606e+00 next 1.1e-8 dh -4.9e-12  steps 671 34 s
+NOT SOLVED D 15.265625 period 2.90181958177840636061520e+00 chain/s3G1c/s3_15.2656_G1.txt 385 s
+# D 15.265625 rc 1 385 s 17:00 UTC
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1c/s3_15.2031_G1.txt.pre chain/s3G1up/s3_14.8906_G1.txt chain/s3G1c/s3_15.0156_G1.txt chain/s3G1c/s3_15.1406_G1.txt d=15.203125 cmin=-1.5
+start at D 15.203125 period 2.908914364150022e+00
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period solve chain/s3G1c/s3_15.2031_G1.txt.pre chain/s3G1c/s3_15.2031_G1.txt
+chain/s3G1c/s3_15.2031_G1.txt.pre D 15.203125 start period 2.9089143641500222926e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 162, 162, 179, 179, 179, 179, 196, 196, 196, 196]
+  it 0 residual 9.62e-1 (points 2.2e-7 series 9.6e-1) -> 6.33e-1 step 0.342 of 8.77e-1 dh -1.345e-6 period 2.9089134435894553504e+00 next 5.8e-1 dh -8.9e-7  steps 673 46 s
+  it 1 residual 6.33e-1 (points 1.5e-7 series 6.3e-1) -> 3.04e-1 step 0.520 of 5.77e-1 dh -8.855e-7 period 2.9089125224979465753e+00 next 2.8e-1 dh -4.3e-7  steps 673 33 s
+  it 2 residual 3.04e-1 (points 7.1e-8 series 3.0e-1) -> 5.25e-7 step 1.000 of 2.77e-1 dh -4.253e-7 period 2.9089116719376463506e+00 next 2.3e-7 dh -9.0e-11  steps 671 35 s
+  it 3 residual 5.25e-7 (points 5.5e-14 series 5.3e-7) -> 3.97e-16 step 1.000 of 2.30e-7 dh -8.988e-11 period 2.9089116717578795351e+00 next 4.4e-16 dh +8.3e-20  steps 671 34 s frozen
+       same matrix: residual 4.30e-25 period 2.9089116717578795353e+00 next 2.1e-18
+SOLVED D 15.203125 period 2.90891167175787953530684e+00 chain/s3G1c/s3_15.2031_G1.txt 154 s
+# D 15.203125 rc 0 155 s 17:03 UTC
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1c/s3_15.3281_G1.txt.pre chain/s3G1c/s3_15.0156_G1.txt chain/s3G1c/s3_15.1406_G1.txt chain/s3G1c/s3_15.2031_G1.txt d=15.328125 cmin=-1.5
+start at D 15.328125 period 2.894801047997373e+00
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period solve chain/s3G1c/s3_15.3281_G1.txt.pre chain/s3G1c/s3_15.3281_G1.txt
+chain/s3G1c/s3_15.3281_G1.txt.pre D 15.328125 start period 2.8948010479973729879e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 179, 179, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196]
+  it 0 residual 2.14e0 (points 4.2e-7 series 2.1e0) -> 1.81e0 step 0.154 of 1.95e0 dh -2.602e-6 period 2.8948002473917439060e+00 next 1.6e0 dh -2.2e-6  steps 670 66 s
+  it 1 residual 1.81e0 (points 3.6e-7 series 1.8e0) -> 1.48e0 step 0.182 of 1.65e0 dh -2.201e-6 period 2.8947994470029551982e+00 next 1.3e0 dh -1.8e-6  steps 669 40 s
+  it 2 residual 1.48e0 (points 2.9e-7 series 1.5e0) -> 1.15e0 step 0.222 of 1.35e0 dh -1.800e-6 period 2.8947986468350252829e+00 next 1.0e0 dh -1.4e-6  steps 668 40 s
+  it 3 residual 1.15e0 (points 2.3e-7 series 1.2e0) -> 8.24e-1 step 0.286 of 1.05e0 dh -1.400e-6 period 2.8947978468942683042e+00 next 7.5e-1 dh -1.0e-6  steps 668 34 s
+  it 4 residual 8.24e-1 (points 1.6e-7 series 8.2e-1) -> 4.94e-1 step 0.400 of 7.50e-1 dh -9.994e-7 period 2.8947970471920496928e+00 next 4.5e-1 dh -6.0e-7  steps 668 32 s
+  it 5 residual 4.94e-1 (points 9.8e-8 series 4.9e-1) -> 1.65e-1 step 0.667 of 4.50e-1 dh -5.993e-7 period 2.8947962477548927138e+00 next 1.5e-1 dh -2.0e-7  steps 667 34 s
+  it 6 residual 1.65e-1 (points 3.3e-8 series 1.6e-1) -> 1.33e-7 step 1.000 of 1.50e-1 dh -1.995e-7 period 2.8947958487288337536e+00 next 1.9e-7 dh +1.2e-11  steps 667 34 s
+  it 7 residual 1.33e-7 (points 5.1e-15 series 1.3e-7) -> 5.23e-17 step 1.000 of 1.86e-7 dh +1.227e-11 period 2.8947958487533796570e+00 next 5.3e-17 dh +2.3e-21  steps 667 33 s frozen
+       same matrix: residual 1.56e-26 period 2.8947958487533796570e+00 next 6.5e-18
+SOLVED D 15.328125 period 2.89479584875337965704009e+00 chain/s3G1c/s3_15.3281_G1.txt 319 s
+# D 15.328125 rc 0 320 s 17:08 UTC
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1c/s3_15.5781_G1.txt.pre chain/s3G1c/s3_15.1406_G1.txt chain/s3G1c/s3_15.2031_G1.txt chain/s3G1c/s3_15.3281_G1.txt d=15.578125 cmin=-1.5
+start at D 15.578125 period 2.867392640622155e+00
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period solve chain/s3G1c/s3_15.5781_G1.txt.pre chain/s3G1c/s3_15.5781_G1.txt
+chain/s3G1c/s3_15.5781_G1.txt.pre D 15.578125 start period 2.8673926406221554930e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 179, 179, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196]
+  it 0 residual 1.26e1 (points 2.2e-6 series 1.3e1) -> 1.22e1 step 0.026 of 1.16e1 dh -1.397e-5 period 2.8673919163674260674e+00 next 1.1e1 dh -1.4e-5  steps 678 41 s
+  it 1 residual 1.22e1 (points 2.2e-6 series 1.2e1) -> 1.19e1 step 0.027 of 1.13e1 dh -1.361e-5 period 2.8673911922355349934e+00 next 1.1e1 dh -1.3e-5  steps 678 32 s
+  it 2 residual 1.19e1 (points 2.1e-6 series 1.2e1) -> 1.16e1 step 0.027 of 1.10e1 dh -1.324e-5 period 2.8673904682265468377e+00 next 1.1e1 dh -1.3e-5  steps 677 31 s
+  it 3 residual 1.16e1 (points 2.1e-6 series 1.2e1) -> 1.13e1 step 0.028 of 1.07e1 dh -1.288e-5 period 2.8673897443405286635e+00 next 1.0e1 dh -1.3e-5  steps 677 32 s
+  it 4 residual 1.13e1 (points 2.0e-6 series 1.1e1) -> 1.09e1 step 0.029 of 1.04e1 dh -1.251e-5 period 2.8673890205775502478e+00 next 1.0e1 dh -1.2e-5  steps 677 33 s
+  it 5 residual 1.09e1 (points 1.9e-6 series 1.1e1) -> 1.06e1 step 0.030 of 1.01e1 dh -1.215e-5 period 2.8673882969376843234e+00 next 9.8e0 dh -1.2e-5  steps 677 32 s
+# killed: residual not falling
+# D 15.578125 rc 1 205 s 17:12 UTC
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1c/s3_15.4531_G1.txt.pre chain/s3G1c/s3_15.1406_G1.txt chain/s3G1c/s3_15.2031_G1.txt chain/s3G1c/s3_15.3281_G1.txt d=15.453125 cmin=-1.5
+start at D 15.453125 period 2.880956171708138e+00
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period solve chain/s3G1c/s3_15.4531_G1.txt.pre chain/s3G1c/s3_15.4531_G1.txt
+chain/s3G1c/s3_15.4531_G1.txt.pre D 15.453125 start period 2.8809561717081383096e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 179, 179, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196]
+  it 0 residual 3.09e0 (points 5.4e-7 series 3.1e0) -> 2.76e0 step 0.106 of 2.83e0 dh -3.351e-6 period 2.8809554610523516892e+00 next 2.5e0 dh -3.0e-6  steps 670 154 s
+  it 1 residual 2.76e0 (points 4.8e-7 series 2.8e0) -> 2.44e0 step 0.119 of 2.53e0 dh -2.995e-6 period 2.8809547505262994454e+00 next 2.2e0 dh -2.6e-6  steps 670 75 s
+  it 2 residual 2.44e0 (points 4.2e-7 series 2.4e0) -> 2.11e0 step 0.135 of 2.23e0 dh -2.639e-6 period 2.8809540401309691198e+00 next 1.9e0 dh -2.3e-6  steps 670 99 s
+  it 3 residual 2.11e0 (points 3.7e-7 series 2.1e0) -> 1.78e0 step 0.156 of 1.93e0 dh -2.283e-6 period 2.8809533298676526333e+00 next 1.6e0 dh -1.9e-6  steps 670 83 s
+  it 4 residual 1.78e0 (points 3.1e-7 series 1.8e0) -> 1.45e0 step 0.184 of 1.63e0 dh -1.928e-6 period 2.8809526197381144680e+00 next 1.3e0 dh -1.6e-6  steps 670 82 s
+  it 5 residual 1.45e0 (points 2.5e-7 series 1.5e0) -> 1.12e0 step 0.226 of 1.33e0 dh -1.573e-6 period 2.8809519097449116714e+00 next 1.0e0 dh -1.2e-6  steps 670 51 s
+  it 6 residual 1.12e0 (points 2.0e-7 series 1.1e0) -> 7.97e-1 step 0.292 of 1.03e0 dh -1.217e-6 period 2.8809511998920871049e+00 next 7.3e-1 dh -8.6e-7  steps 670 87 s
+  it 7 residual 7.97e-1 (points 1.4e-7 series 8.0e-1) -> 4.69e-1 step 0.412 of 7.29e-1 dh -8.622e-7 period 2.8809504901870040074e+00 next 4.3e-1 dh -5.1e-7  steps 670 67 s
+  it 8 residual 4.69e-1 (points 8.1e-8 series 4.7e-1) -> 1.41e-1 step 0.699 of 4.29e-1 dh -5.072e-7 period 2.8809497806473132817e+00 next 1.3e-1 dh -1.5e-7  steps 669 38 s
+  it 9 residual 1.41e-1 (points 2.4e-8 series 1.4e-1) -> 8.23e-8 step 1.000 of 1.29e-1 dh -1.524e-7 period 2.8809494759058957826e+00 next 1.0e-7 dh +5.6e-12  steps 669 86 s
+NOT SOLVED D 15.453125 period 2.88094947590589578258463e+00 chain/s3G1c/s3_15.4531_G1.txt 825 s
+# D 15.453125 rc 1 825 s 17:26 UTC
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1c/s3_15.3906_G1.txt.pre chain/s3G1c/s3_15.1406_G1.txt chain/s3G1c/s3_15.2031_G1.txt chain/s3G1c/s3_15.3281_G1.txt d=15.390625 cmin=-1.5
+start at D 15.390625 period 2.887841491985852e+00
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period solve chain/s3G1c/s3_15.3906_G1.txt.pre chain/s3G1c/s3_15.3906_G1.txt
+chain/s3G1c/s3_15.3906_G1.txt.pre D 15.390625 start period 2.8878414919858516670e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 179, 179, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196]
+  it 0 residual 9.43e-1 (points 1.6e-7 series 9.4e-1) -> 6.14e-1 step 0.349 of 8.59e-1 dh -1.010e-6 period 2.8878407871261203479e+00 next 5.6e-1 dh -6.6e-7  steps 669 68 s
+  it 1 residual 6.14e-1 (points 1.1e-7 series 6.1e-1) -> 2.85e-1 step 0.536 of 5.59e-1 dh -6.570e-7 period 2.8878400824182832349e+00 next 2.6e-1 dh -3.0e-7  steps 670 47 s
+  it 2 residual 2.85e-1 (points 4.9e-8 series 2.8e-1) -> 3.45e-7 step 1.000 of 2.59e-1 dh -3.045e-7 period 2.8878394733651397693e+00 next 3.9e-7 dh +2.2e-11  steps 669 51 s
+  it 3 residual 3.45e-7 (points 1.2e-14 series 3.4e-7) -> 1.72e-16 step 1.000 of 3.92e-7 dh +2.208e-11 period 2.8878394734092974756e+00 next 1.8e-16 dh +1.1e-20  steps 669 49 s frozen
+       same matrix: residual 1.09e-25 period 2.8878394734092974757e+00 next 3.4e-17
+  it 4 residual 1.09e-25 (points 4.2e-27 series 1.1e-25) -> 5.43e-26 step 0.500 of 3.44e-17 dh -1.533e-22 period 2.8878394734092974757e+00 next 5.5e-18 dh +5.0e-23  steps 669 39 s frozen
+  it 5 residual 5.43e-26 (points 4.1e-27 series 5.4e-26) -> 5.36e-26 step 0.016 of 5.47e-18 dh +4.993e-23 period 2.8878394734092974757e+00 next 3.3e-18 dh +4.9e-23  steps 669 37 s frozen
+  it 6 residual 5.36e-26 (points 3.5e-27 series 5.4e-26) -> 5.39e-26 step 0.002 of 3.33e-18 dh +4.906e-23 period 2.8878394734092974757e+00 next 1.8e-17 dh +1.3e-22  steps 669 73 s frozen
+NOT SOLVED D 15.390625 period 2.88783947340929747567087e+00 chain/s3G1c/s3_15.3906_G1.txt 374 s
+# D 15.390625 rc 1 375 s 17:33 UTC
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period predict chain/s3G1c/s3_15.3594_G1.txt.pre chain/s3G1c/s3_15.1406_G1.txt chain/s3G1c/s3_15.2031_G1.txt chain/s3G1c/s3_15.3281_G1.txt d=15.359375 cmin=-1.5
+start at D 15.359375 period 2.891310040808389e+00
+$ /home/nathan/Source/out-midcount/prog/target/release/flow_period solve chain/s3G1c/s3_15.3594_G1.txt.pre chain/s3G1c/s3_15.3594_G1.txt
+chain/s3G1c/s3_15.3594_G1.txt.pre D 15.359375 start period 2.8913100408083888329e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 179, 179, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196, 196]

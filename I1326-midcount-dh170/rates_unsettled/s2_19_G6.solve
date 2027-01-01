@@ -1,0 +1,12 @@
+rates/all/s2_19_G4.txt D 19 start period 2.3593014776584779092e+00 pieces 20 Spec { n0: 20, nn: 30, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [186, 186, 186, 186, 186, 203, 203, 203, 203, 203, 203, 203, 203, 203, 203, 203, 203, 203, 203, 157]
+  it 0 residual 2.22e-6 (points 2.2e-6 series 9.4e-11) -> 4.13e-5 step 0.012 of 2.60e1 dh +8.748e-10 period 2.3593014776786607478e+00 next 2.6e1 dh +8.6e-10  steps 687 49 s
+  it 1 residual 4.13e-5 (points 2.2e-6 series 4.1e-5) -> 8.21e-5 step 0.012 of 2.57e1 dh +8.580e-10 period 2.3593014776986997974e+00 next 2.5e1 dh +8.5e-10  steps 699 38 s
+  it 2 residual 8.21e-5 (points 2.2e-6 series 8.2e-5) -> 1.22e-4 step 0.012 of 2.54e1 dh +8.414e-10 period 2.3593014777185949970e+00 next 2.5e1 dh +8.3e-10  steps 703 38 s
+  it 3 residual 1.22e-4 (points 2.1e-6 series 1.2e-4) -> 1.62e-4 step 0.012 of 2.51e1 dh +8.250e-10 period 2.3593014777383462860e+00 next 2.5e1 dh +8.2e-10  steps 709 40 s
+  it 4 residual 1.62e-4 (points 2.1e-6 series 1.6e-4) -> 2.02e-4 step 0.012 of 2.47e1 dh +8.087e-10 period 2.3593014777579536044e+00 next 2.4e1 dh +8.0e-10  steps 711 41 s
+  it 5 residual 2.02e-4 (points 2.1e-6 series 2.0e-4) -> 2.40e-4 step 0.012 of 2.44e1 dh +7.925e-10 period 2.3593014777774168927e+00 next 2.4e1 dh +7.8e-10  steps 714 42 s
+  it 6 residual 2.40e-4 (points 2.1e-6 series 2.4e-4) -> 2.79e-4 step 0.012 of 2.41e1 dh +7.765e-10 period 2.3593014777967360922e+00 next 2.4e1 dh +7.7e-10  steps 716 50 s
+  it 7 residual 2.79e-4 (points 2.0e-6 series 2.8e-4) -> 3.17e-4 step 0.013 of 2.38e1 dh +7.607e-10 period 2.3593014778159111449e+00 next 2.4e1 dh +7.5e-10  steps 717 49 s
+  it 8 residual 3.17e-4 (points 2.0e-6 series 3.2e-4) -> 3.54e-4 step 0.013 of 2.35e1 dh +7.450e-10 period 2.3593014778349419934e+00 next 2.3e1 dh +7.4e-10  steps 721 43 s
+  it 9 residual 3.54e-4 (points 2.0e-6 series 3.5e-4) -> 3.91e-4 step 0.013 of 2.32e1 dh +7.295e-10 period 2.3593014778538285809e+00 next 2.3e1 dh +7.2e-10  steps 721 39 s
+NOT SOLVED D 19 period 2.35930147785382858087250e+00 rates/all/s2_19_G6.txt 433 s

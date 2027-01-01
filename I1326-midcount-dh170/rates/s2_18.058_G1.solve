@@ -1,0 +1,7 @@
+rates/all/s2_18.058_G4.txt D 18.058 start period 2.4057324629598616901e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 162, 162, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 139]
+  it 0 residual 1.83e-6 (points 1.8e-6 series 3.6e-13) -> 2.11e-7 step 1.000 of 1.69e-2 dh +9.592e-17 period 2.4057324629598618819e+00 next 7.8e-7 dh -1.8e-17  steps 665 38 s
+  it 1 residual 2.11e-7 (points 5.2e-11 series 2.1e-7) -> 5.42e-16 step 1.000 of 7.80e-7 dh -1.978e-17 period 2.4057324629598618424e+00 next 9.8e-16 dh -7.3e-23  steps 665 25 s frozen
+       same matrix: residual 9.65e-25 period 2.4057324629598618424e+00 next 1.3e-17
+       same matrix: residual 1.72e-26 period 2.4057324629598618424e+00 next 2.4e-17
+  it 2 residual 1.72e-26 (points 2.1e-29 series 1.7e-26) -> 2.55e-27 step 1.000 of 2.37e-17 dh -1.002e-23 period 2.4057324629598618424e+00 next 2.9e-18 dh +1.2e-24  steps 665 25 s frozen
+SOLVED D 18.058 period 2.40573246295986184235847e+00 rates/all/s2_18.058_G1.txt 93 s
