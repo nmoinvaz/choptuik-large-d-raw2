@@ -1,0 +1,8 @@
+13:02:08 start 2027-01-01 13:02:08 UTC: sm_eta1_D9_M32.npz, eta 1, D 9.0, M 32, 3520 unknowns before Delta, |F| 4.24e-29, Delta 1.027083320953239, mutation rate_steps
+13:02:08 (4) the gauge rate lambda_g = 0.824242706019437
+13:02:37     lam 0.823418463313418: sign +1 ln|det| -507.222857 pivots 9.46e-04..6.94e+00 (28.9 s)
+13:03:10     lam 0.825066948725457: sign +1 ln|det| -507.142257 pivots 9.47e-04..6.94e+00 (32.7 s)
+13:03:42     lam 0.816000278959243: sign +1 ln|det| -507.587196 pivots 9.39e-04..6.94e+00 (31.5 s)
+13:04:08     lam 0.832485133079632: sign +1 ln|det| -506.781190 pivots 8.91e-04..6.94e+00 (26.8 s)
+13:04:08     no sign change of det M within lambda_g (1 -+ 0.01): FAIL
+13:04:08 MODE CHECK (mutation rate_steps): FAIL

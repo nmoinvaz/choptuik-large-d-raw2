@@ -1,0 +1,52 @@
+resample: numpy, hpkernel.driver f94b9cf3b49a (/Users/nathan/Source/out-msup/venv-old/lib/python3.14/site-packages/hpkernel/driver.py)
+  M = 8 (N = 449, from lowDv_D3.7000_M48.npz): 24 outputs in 0 s
+  M = 16 (N = 897, from lowDv_D3.7000_M48.npz): 24 outputs in 1 s
+  M =   8 residual_hi              c0784369522b9446 DIFFERS from d0d1a342422607ea
+  M =   8 residual_lo              6c8e709361493d65 DIFFERS from bb26ceaba9507d40
+  M =   8 segs                     d80782a7a75be0c9 DIFFERS from dec101a9ad93e4d4
+  M =   8 series_centre_hi         ba676c8b655c5ffb DIFFERS from c1ec3b8f3b9eeba3
+  M =   8 series_centre_lo         d1cc68295f20fb54 DIFFERS from e74eeed03fae0be1
+  M =   8 series_horizon_hi        bc46a2b5dfe3bcb0 DIFFERS from c4301f55e40b3ca1
+  M =   8 series_horizon_lo        023b9b1dd4e83efb DIFFERS from 95db89146225ea05
+  M =   8 newton_dz_hi             be64dcafd441ba8b DIFFERS from a4ced474c309cb21
+  M =   8 newton_dz_lo             14685ef3efb82d8b DIFFERS from 2e2998cea8d12945
+  M =   8 newton_piv               e14cecf20ec4c518 DIFFERS from 53c9329a09563da4
+  M =   8 newton_chord_hi          dde361b28d66def4 DIFFERS from 0e758675d90dcbd0
+  M =   8 newton_chord_lo          d50b77f67d2eaabb DIFFERS from 64cb62a1b3626ea3
+  M =   8 newton_solve_t_hi        4b6a64369c53f5df DIFFERS from 3e7fbc2f73f9c488
+  M =   8 newton_solve_t_lo        adaecf114185f1d7 DIFFERS from 0879c64edd1b6382
+  M =   8 jacobian_f64             bbce86a6ea366c2a DIFFERS from e53eda49edb41ce7
+  M =   8 mixed_dz_hi              a0bdf04fb4c7ba6c DIFFERS from 667980f2b1aaa832
+  M =   8 mixed_dz_lo              5bf58abbcc91f164 DIFFERS from af0ebb6819bdd709
+  M =   8 mixed_F_hi               c0784369522b9446 DIFFERS from d0d1a342422607ea
+  M =   8 mixed_F_lo               6c8e709361493d65 DIFFERS from bb26ceaba9507d40
+  M =   8 mixed_piv                aa6d6ad503608f43 DIFFERS from 4c21bfa285177041
+  M =   8 mixed_chord_hi           78dd2e7cdf92bf19 DIFFERS from 234a2fec3c5fba02
+  M =   8 mixed_chord_lo           123b90a5bc78baed DIFFERS from 02ff9e482dba564b
+  M =   8 mixed_solve_t_hi         4d314d749906ee11 DIFFERS from 457759fe6f26304f
+  M =   8 mixed_solve_t_lo         d3c5578c1d4923d6 DIFFERS from 89949253c6597496
+  M =  16 residual_hi              108aa4fa475a19b4 DIFFERS from f8d266d7b360923f
+  M =  16 residual_lo              99f760b687f2699e DIFFERS from 744d95870f6634cd
+  M =  16 segs                     8fc25a5902cc355a DIFFERS from 36edc59189a84253
+  M =  16 series_centre_hi         c3d2a8675ba1d7ee DIFFERS from 8103b3b6c93adda5
+  M =  16 series_centre_lo         6c64836c72409205 DIFFERS from bc86eaee951a16f6
+  M =  16 series_horizon_hi        4ae078afc2a0a057 DIFFERS from 5b2ce0db4c881a70
+  M =  16 series_horizon_lo        1e39a0f6613aee42 DIFFERS from ea101feaa6826319
+  M =  16 newton_dz_hi             c44fd05e6c8f8b01 DIFFERS from 6f4c8388544a32ac
+  M =  16 newton_dz_lo             f9173f7c9ab3f61a DIFFERS from 915065ce5d1cffd5
+  M =  16 newton_piv               152487828a559318 DIFFERS from 80de31b099ffd3a6
+  M =  16 newton_chord_hi          e835f627e9ac2c6d DIFFERS from b72f49ac3e5ef18a
+  M =  16 newton_chord_lo          e8f5748e3b642eae DIFFERS from 89036f7255ca1c3b
+  M =  16 newton_solve_t_hi        4df04759349a0ae0 DIFFERS from 0a53532476155eb3
+  M =  16 newton_solve_t_lo        518a6cfe7363fff2 DIFFERS from d0cfcaf84ffc727f
+  M =  16 jacobian_f64             25b00f6d1232c506 DIFFERS from 4d56298864deac2f
+  M =  16 mixed_dz_hi              8e97ae93b3ce4b6c DIFFERS from 71046c7f89d8aafd
+  M =  16 mixed_dz_lo              de7fe4fbe1075b35 DIFFERS from 190710ddb7d62ccb
+  M =  16 mixed_F_hi               108aa4fa475a19b4 DIFFERS from f8d266d7b360923f
+  M =  16 mixed_F_lo               99f760b687f2699e DIFFERS from 744d95870f6634cd
+  M =  16 mixed_piv                bd2bccd567d03040 DIFFERS from aacb4801bbee7fbc
+  M =  16 mixed_chord_hi           6541dc236354767c DIFFERS from 522a8b7022929645
+  M =  16 mixed_chord_lo           8e1147dfe8451739 DIFFERS from 1076fb8c2b98d996
+  M =  16 mixed_solve_t_hi         838ae7e4372f4a54 DIFFERS from a6a7c68f527f037e
+  M =  16 mixed_solve_t_lo         5a6b9f1a9c99fa98 DIFFERS from 53cb10857806099b
+FAIL: 48 of 48 outputs differ

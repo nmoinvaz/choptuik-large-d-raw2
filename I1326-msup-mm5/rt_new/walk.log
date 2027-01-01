@@ -1,0 +1,17 @@
+[    0 s] D 3.99 M 32 kc 80 ks 80
+  Newton |F| 6.1e-3 3.6e-5 4.5e-7 7.3e-9 1.2e-10 2.7e-12 2.6e-14 6.9e-16 7.1e-18 9.4e-20 2.4e-21 2.8e-23 5.1e-25 1.2e-26 2.0e-28; Tol; 1 f64 Jacobians, 13 updates; 2017 unknowns, 1.3 s
+  theta_0 1.1e-2
+  prediction off by 8.9e-3; constraint 1.4e-8, top quarter of harmonics 6.9e-8, series ends: centre 2.6e-51, light cone 3.0e-42; constraint at x 0.4
+  the states moved to M 48, nodes [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+[    1 s] D 3.99 M 48 kc 80 ks 80
+  Newton |F| 1.2e-7 6.4e-15 1.7e-21 1.9e-27 1.1e-30; Tol; 1 f64 Jacobians, 2 updates; 3025 unknowns, 3.4 s
+  theta_0 4.7e-6
+  prediction off by 8.9e-3; constraint 6.0e-13, top quarter of harmonics 1.8e-11, series ends: centre 2.7e-51, light cone 3.5e-42; constraint at x 0.4
+  the states moved to M 64, nodes [0.07893972889140417, 0.18796555936651665, 0.2969913898416291, 0.4060172203167417, 0.5150430507918542, 0.6240688812669667, 0.7330947117420791, 0.8421205422171916]
+[    5 s] D 3.99 M 64 kc 80 ks 80
+  Newton |F| 5.0e-12 9.9e-24 2.4e-30; Tol; 1 f64 Jacobians, 1 updates; 4033 unknowns, 7.4 s
+  theta_0 3.5e-10
+  prediction off by 8.9e-3; constraint 2.1e-17, top quarter of harmonics 6.8e-15, series ends: centre 2.8e-55, light cone 2.7e-50; constraint at x 0.4060172203167417
+[   13 s] SOLVED D 3.99 Delta 3.44695582191085887615734055 next step 0.03125
+walk reached: 1 points, 0 steps refused
+exit 0

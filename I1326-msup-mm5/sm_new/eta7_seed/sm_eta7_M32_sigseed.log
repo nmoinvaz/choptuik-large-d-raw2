@@ -1,0 +1,14 @@
+13:04:09 start 2027-01-01 13:04:09 UTC: eta 7, D 4.0, M 32, K 21, kt 36, kc 80, ks 80, threads 2
+13:04:11 seed {'sigdss': 'sigdss_sol_ref_i631_kc39_eta7_D4.0000_eta7.0000.npy', 'kc_seed': 39, 'Delta_seed': 0.4598093635898312}: Delta 0.459809363590, |F| (single-step plan) 3.88e+36
+13:04:11 plan from the seed: 743 steps [7, 8, 11, 15, 18, 36, 42, 16, 10, 17, 18, 18, 26, 30, 35, 44, 60, 101, 100, 131] (0.4 s); |F| 1.41e-04
+13:05:45   newton 0 (dd): |F| 1.41e-04 -> 3.51e-09, lam 1, |dz| 1.7e-03, dDelta +1.89e-08, pivots 8.0e-04..3.3e+00 (93.1 s)
+13:05:45     re-planned: 526 steps
+13:06:48   newton 1 (dd): |F| 3.51e-09 -> 2.82e-16, lam 1, |dz| 1.9e-06, dDelta +1.57e-09, pivots 8.0e-04..3.3e+00 (156.0 s)
+13:06:48     re-planned: 369 steps
+13:07:32   newton 2 (dd): |F| 2.82e-16 -> 3.40e-30, lam 1, |dz| 4.7e-13, dDelta +6.43e-19, pivots 8.0e-04..3.3e+00 (200.7 s)
+13:07:32     re-planned: 233 steps
+13:07:32   newton 3: |F| 3.29e-30 converged, Delta 0.459809384011104
+13:07:33 plan from the solution: 233 steps (0.1 s); |F| 3.29e-30
+13:07:33   newton 0: |F| 3.29e-30 converged, Delta 0.459809384011104
+13:07:33 double-double: converged True, |F| 3.29e-30, Delta 0.4598093840111041234186738320681955, constraint 1.37e-14, tails 1.2e-73 5.3e-66
+13:07:33 done 2027-01-01 13:07:33 UTC (204.0 s)

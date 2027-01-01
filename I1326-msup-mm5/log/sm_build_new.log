@@ -1,0 +1,31 @@
+🍹 Building a mixed python/rust project
+🐍 Found CPython 3.14 at /Users/nathan/Source/out-msup/venv-new/bin/python
+🔗 Found pyo3 bindings
+📡 Using build options features from pyproject.toml
+💻 Using `MACOSX_DEPLOYMENT_TARGET=11.0` for aarch64-apple-darwin by default
+   Compiling sigmams v0.1.0 (/Users/nathan/Worktrees/choptuik-large-d/msup/matter/sigma_ms)
+    Finished `release` profile [optimized] target(s) in 2m 15s
+📦 Built wheel for CPython 3.14 to /Users/nathan/Source/out-msup/target_sm_new/wheels/sigmams-0.1.0-cp314-cp314-macosx_11_0_arm64.whl
+Processing /Users/nathan/Source/out-msup/target_sm_new/wheels/sigmams-0.1.0-cp314-cp314-macosx_11_0_arm64.whl
+Installing collected packages: sigmams
+Successfully installed sigmams-0.1.0
+sigmams neon /Users/nathan/Source/out-msup/site_sm_new/sigmams/__init__.py
+      137.44 real       219.47 user         3.92 sys
+          1315553280  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              644375  page reclaims
+               13852  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  18  messages sent
+                  43  messages received
+                   5  signals received
+                1703  voluntary context switches
+              126132  involuntary context switches
+            85401718  instructions retired
+            43269266  cycles elapsed
+             2523616  peak memory footprint
+build exit 0

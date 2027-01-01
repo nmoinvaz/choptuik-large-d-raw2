@@ -1,0 +1,22 @@
+/Users/nathan/Source/out-msup/venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: divide by zero encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/out-msup/venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: overflow encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/Users/nathan/Source/out-msup/venv/lib/python3.14/site-packages/numpy/linalg/_linalg.py:2366: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+complex LU vs numpy slogdet (n = 7, 40, 129): max error 8.7e-13
+  series truncation (solution): centre 1.9e-69 (ratio 0.101 at 0.02), horizon 4.1e-42 (ratio 0.390 at 0.3)
+--mutate=dmat: the complex kernel's dmat[0, 1] moved one ulp up (checks 2 and 5 must fail)
+D 9.0: M 48, kfreeze None, |F| 3.3e-31; omega 2.410237; lam_g = 1 + <c1> = 0.667332062933
+  lam 1.7: hp sign -1 ln|det| -466.902939626684 (T s) | cx ln|det| -466.902939626685 arg -3.142e+00 (T s): d ln -2.3e-13, sign ok
+  M(1.7): 368640 of 4460544 entries differ from hpkernel's in a bit, max |M_cx - M_hp| = 3.5e-13 (max |M| 1.5e+01), max |Im M_cx| = 0.0e+00: FAIL; control (cx one ulp above 1.7): 368640 differ, fires
+  real zero near gauge value 0.667332062933: 0.667332062933 (diff -7.9e-15)
+  6. lambda 1.7+0.0i: blocked ln|det| -466.9029396266847, unblocked -466.9029396266847; four floats equal 4 of 4: pass
+  6. lambda 0.9+0.4i: blocked ln|det| -560.0941860913447, unblocked -560.0941860913447; four floats equal 4 of 4: pass
+  6. lambda 2.5-1.1i: blocked ln|det| -372.126667979622, unblocked -372.126667979622; four floats equal 4 of 4: pass
+  6. lambda 0.6673320629332508+0.05i: blocked ln|det| -589.8542467884074, unblocked -589.8542467884074; four floats equal 4 of 4: pass
+  6. control (blocked one ulp above), lambda 1.7+0.0i: blocked ln|det| -466.90293962668454, unblocked -466.9029396266847; four floats equal 2 of 4
+  6. pivots at lambda 1.7+0.0i: 0 ln|u_kk|, 0 arg u_kk, 0 rows of 2112 differ: pass
+  6. control (blocked one ulp above), pivots at lambda 1.7+0.0i: 93 ln|u_kk|, 0 arg u_kk, 0 rows of 2112 differ
+FAIL: check 2: the matrices at 1.7 differ
+1 failed

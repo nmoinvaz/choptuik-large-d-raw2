@@ -1,0 +1,31 @@
+   Compiling crossbeam-utils v0.8.23
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crossbeam-deque v0.8.8
+   Compiling rayon-core v1.13.0
+   Compiling either v1.19.0
+   Compiling rayon v1.12.0
+   Compiling multidouble v10.11.0
+   Compiling multisolver v0.12.0
+   Compiling multishoot v15.0.0
+   Compiling hpkernel v0.1.0 (/Users/nathan/Source/out-msup/base/hp)
+    Finished `dev-o1` profile [optimized] target(s) in 6m 18s
+  Executable unittests src/lib.rs (target/dev-o1/build/hpkernel/637246f79a900aa5/out/_hpkernel-637246f79a900aa5)
+      378.27 real       630.79 user        12.35 sys
+          3499425792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1890891  page reclaims
+                8841  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                  27  signals received
+                 699  voluntary context switches
+              185934  involuntary context switches
+           508931134  instructions retired
+           407682682  cycles elapsed
+            12305248  peak memory footprint
+build exit 0

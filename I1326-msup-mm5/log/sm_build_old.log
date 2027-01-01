@@ -1,0 +1,61 @@
+🍹 Building a mixed python/rust project
+🐍 Found CPython 3.14 at /Users/nathan/Source/out-msup/venv-old/bin/python
+🔗 Found pyo3 bindings
+📡 Using build options features from pyproject.toml
+💻 Using `MACOSX_DEPLOYMENT_TARGET=11.0` for aarch64-apple-darwin by default
+   Compiling target-lexicon v0.13.5
+   Compiling autocfg v1.5.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling proc-macro2 v1.0.107
+   Compiling pyo3-build-config v0.30.1
+   Compiling unicode-ident v1.0.27
+   Compiling crossbeam-epoch v0.9.21
+   Compiling quote v1.0.47
+   Compiling pyo3-ffi v0.30.1
+   Compiling num-traits v0.2.19
+   Compiling crossbeam-deque v0.8.8
+   Compiling rayon-core v1.13.0
+   Compiling libc v0.2.191
+   Compiling pyo3-macros-backend v0.30.1
+   Compiling syn v3.0.9
+   Compiling pyo3 v0.30.1
+   Compiling matrixmultiply v0.3.11
+   Compiling heck v0.5.0
+   Compiling rawpointer v0.2.1
+   Compiling either v1.19.0
+   Compiling rayon v1.12.0
+   Compiling pyo3-macros v0.30.1
+   Compiling num-integer v0.1.47
+   Compiling num-complex v0.4.6
+   Compiling numpy v0.30.0
+   Compiling once_cell v1.21.4
+   Compiling ndarray v0.17.2
+   Compiling multidouble v4.2.1
+   Compiling rustc-hash v2.1.3
+   Compiling multishoot v1.2.2
+   Compiling sigmams v0.1.0 (/Users/nathan/Source/out-msup/base/matter/sigma_ms)
+    Finished `release` profile [optimized] target(s) in 7m 43s
+📦 Built wheel for CPython 3.14 to /Users/nathan/Source/out-msup/target_sm_old/wheels/sigmams-0.1.0-cp314-cp314-macosx_11_0_arm64.whl
+Processing /Users/nathan/Source/out-msup/target_sm_old/wheels/sigmams-0.1.0-cp314-cp314-macosx_11_0_arm64.whl
+Installing collected packages: sigmams
+Successfully installed sigmams-0.1.0
+sigmams neon /Users/nathan/Source/out-msup/site_sm_old/sigmams/__init__.py
+      465.14 real       517.50 user        17.44 sys
+          7780581376  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             4296298  page reclaims
+                6762  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                  72  signals received
+                1957  voluntary context switches
+              206605  involuntary context switches
+            81041899  instructions retired
+            46703610  cycles elapsed
+             2474440  peak memory footprint
+build exit 0

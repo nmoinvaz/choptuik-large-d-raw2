@@ -1,0 +1,35 @@
+  M = 32 (N = 1793, from lowDv_D3.7000_M48.npz, plan given, sha 58045ac1806c7238; input given, this machine's input sha 45a3907043cbce9e): 12 jet outputs in T s
+  M = 48 (N = 2689, from lowDv_D3.7000_M48.npz, plan given, sha 74a6203d3b5b1d6c; input given, this machine's input sha 3ea9b762941f6ae2): 12 jet outputs in T s
+  M = 64 (N = 3585, from lowDv_D3.7000_M64.npz, plan given, sha eca8c3d3ad476d76; input given, this machine's input sha b517e36067313555): 4 jet outputs in T s
+  M =  32 input: this machine's 45a3907043cbce9e, the reference's 45a3907043cbce9e (the same)
+  M =  48 input: this machine's 3ea9b762941f6ae2, the reference's 3ea9b762941f6ae2 (the same)
+  M =  64 input: this machine's b517e36067313555, the reference's b517e36067313555 (the same)
+  M =  32 jet_dd_n8_hi       746e075ecbee3ee3 DIFFERS from 5fde2a3b5b8f2b9d
+  M =  32 jet_dd_n8_lo       e66fc401b50e5de4 DIFFERS from 6548f40631222784
+  M =  32 jet_qd_n8_0        746e075ecbee3ee3 DIFFERS from 5fde2a3b5b8f2b9d
+  M =  32 jet_qd_n8_1        76af7edb5d482e10 DIFFERS from a482a9cf606cb07d
+  M =  32 jet_qd_n8_2        9bd63f963e3e97e4 DIFFERS from d682ce132ebb45b3
+  M =  32 jet_qd_n8_3        d422c9d6372121b1 DIFFERS from 5f68136e66db1d15
+  M =  32 jet_dd_n20_hi      b4d8ad2b099eb565 DIFFERS from 0725bc75174fad4d
+  M =  32 jet_dd_n20_lo      2677cf7122cc700a DIFFERS from cbe3d17aa360102d
+  M =  32 jet_qd_n20_0       b4d8ad2b099eb565 DIFFERS from 0725bc75174fad4d
+  M =  32 jet_qd_n20_1       d6434c5bbcc3dd4f DIFFERS from 211c7d5d96e71999
+  M =  32 jet_qd_n20_2       0790430ddb94548d DIFFERS from 9afcdcb02e2b7464
+  M =  32 jet_qd_n20_3       789fb740c9f1cddc DIFFERS from 6f4f6da134c8007d
+  M =  48 jet_dd_n8_hi       68b2cf6f1f44cd6b DIFFERS from 9d92c9f6e40b9dfb
+  M =  48 jet_dd_n8_lo       9051ed9384ce95df DIFFERS from db0202462c050503
+  M =  48 jet_qd_n8_0        21b5349e9bdf9097 DIFFERS from 56f65bb0c4bfed20
+  M =  48 jet_qd_n8_1        ce9122fe2cba4a94 DIFFERS from 4ab4cec3b5fb82f2
+  M =  48 jet_qd_n8_2        6545cc4a823322f5 DIFFERS from 6f210a027695160b
+  M =  48 jet_qd_n8_3        d347555d3181576a DIFFERS from 21022ed084292f26
+  M =  48 jet_dd_n20_hi      3fbcd1c9f160d949 DIFFERS from a7b0b8f7bffe8c0a
+  M =  48 jet_dd_n20_lo      ca926876685817eb DIFFERS from a76cd7e9d618bdeb
+  M =  48 jet_qd_n20_0       db2326c027cfa204 DIFFERS from a9b917c09f256e22
+  M =  48 jet_qd_n20_1       98ae6ffcb15b7767 DIFFERS from 8d86c38851c71bb1
+  M =  48 jet_qd_n20_2       ff9a260d2956d1d7 DIFFERS from 0328f729635a3aff
+  M =  48 jet_qd_n20_3       5c637096dc2d14d3 DIFFERS from 586dd77588195542
+  M =  64 jet_dd_n8_hi       957aa7ee5b918133 DIFFERS from 5061b2a930d74612
+  M =  64 jet_dd_n8_lo       f22e46a376406ce1 DIFFERS from 7df4a848c3766bf0
+  M =  64 jet_dd_n20_hi      58e7ee0bd1e79ccc DIFFERS from 9840b95f9b13e5ab
+  M =  64 jet_dd_n20_lo      ee66153ccedc5049 DIFFERS from e1d0fb8aa31e827a
+FAIL: 28 of 28 outputs differ

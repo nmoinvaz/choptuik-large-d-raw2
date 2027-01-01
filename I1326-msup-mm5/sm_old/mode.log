@@ -1,0 +1,12 @@
+13:00:43 start 2027-01-01 13:00:43 UTC: sm_eta1_D9_M32.npz, eta 1, D 9.0, M 32, 3520 unknowns before Delta, |F| 4.24e-29, Delta 1.027083320953239
+13:01:10 M(0): 27.3 s
+13:01:27 (1) M(0) against the Jacobian's leading block: largest difference 0.00e+00, largest entry 2.62e+00 (ratio 0.0e+00 <= 1e-28), largest imaginary part 0.0e+00 (0): PASS
+13:01:27 (3) the tau-translation mode: |M(0) v|_2 7.13e-10, |M(0)|_F 9.38e+01, |v|_2 7.50e+01, ratio 1.01e-13 (<= 1e-9): PASS
+13:02:54 (2) dM/dlambda at 1.7: central difference against the complex rate, largest difference 1.62e-11, largest entry 3.20e-01 (ratio 5.1e-11 <= 1e-7): PASS (86.9 s)
+13:02:54 (4) the gauge rate lambda_g = 0.824242706019437
+13:03:27     lam 0.823418463313418: sign +1 ln|det| -684.661340 pivots 3.85e-07..6.94e+00 (32.6 s)
+13:03:58     lam 0.825066948725457: sign -1 ln|det| -684.372345 pivots 3.89e-07..6.94e+00 (31.9 s)
+13:04:26     lam 0.824242706019437: sign +1 ln|det| -715.091598 pivots 2.04e-20..6.94e+00 (27.9 s)
+13:04:54     lam 0.824242706019488: sign -1 ln|det| -708.035361 pivots 2.36e-17..6.94e+00 (27.2 s)
+13:04:54     det M changes sign between lambda_g +0.00e+00 and lambda_g +5.04e-14 (both <= 1e-10 in size), 4 determinants: PASS
+13:04:54 MODE CHECK: PASS

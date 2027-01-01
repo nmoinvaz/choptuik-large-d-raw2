@@ -1,0 +1,7 @@
+modes: D 4 M 32 mu 0.1683070789634500 Delta 3.44545240222782124653388040
+  plans: order 60 at 1e-38, 11 steps; the coarser, order 50 at 1e-34, 12 steps
+  scan 0.7 ln|det| 584.481698006 sign -
+  scan 0.75 ln|det| 632.439962876 sign +
+  scan 0.8 ln|det| 682.461031352 sign +
+  3 values, 28.6 s, ratio to a coarser plan within 1.3e-2 of 1
+exit 0

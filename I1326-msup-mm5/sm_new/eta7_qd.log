@@ -1,0 +1,13 @@
+13:07:33 start 2027-01-01 13:07:33 UTC: eta 7, D 4.0, M 32, K 21, kt 36, kc 80, ks 80, threads 2
+13:07:33 seed {'src': 'sm_eta7_M32.npz', 'eta_src': '7', 'M_src': 32}: Delta 0.459809384011, |F| (single-step plan) 1.39e+17
+13:07:33 plan from the seed: 233 steps [3, 4, 5, 6, 7, 13, 18, 10, 7, 11, 10, 9, 11, 10, 9, 10, 14, 23, 23, 30] (0.1 s); |F| 3.20e-31
+13:07:33   newton 0: |F| 3.20e-31 converged, Delta 0.459809384011104
+13:07:33 plan from the solution: 233 steps (0.1 s); |F| 3.20e-31
+13:07:33   newton 0: |F| 3.20e-31 converged, Delta 0.459809384011104
+13:07:33 double-double: converged True, |F| 3.20e-31, Delta 0.4598093840111041234186738320679644, constraint 1.37e-14, tails 1.2e-73 5.3e-66
+13:07:39   newton_qd 0: |F| 5.15e-31 -> 4.48e-41, max |dz| 9.39e-28, dDelta +1.18e-31 (5.0 s)
+13:07:45   newton_qd 1: |F| 4.48e-41 -> 6.11e-50, max |dz| 1.88e-35, dDelta -1.13e-40 (11.2 s)
+13:07:52   newton_qd 2: |F| 6.11e-50 -> 1.00e-58, max |dz| 2.54e-44, dDelta +8.53e-50 (17.5 s)
+13:07:58   newton_qd 3: |F| 1.00e-58 converged
+13:07:59 quad-double: |F| 1.00e-58, Delta 0.459809384011104123418673832068082213920915752423709152602446, minus dd 1.17816e-31
+13:07:59 done 2027-01-01 13:07:59 UTC (25.7 s)
