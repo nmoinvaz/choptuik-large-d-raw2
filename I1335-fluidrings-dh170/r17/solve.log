@@ -1,0 +1,8 @@
+k = 0.333333: y = z_s/sqrt(k) = 0.86115261851204, z_s = 0.49718669611127, R0 = 8.901323277782, x_s = 0.8086689563183
+  sonic point w, v, z, q = 0.1749673438518, 0.1124394013881, 0.4971866961113, 1.8614267225711
+PASS defect at the root -2.47e-14 (matching at z = 0.05, centre series of 12 terms)
+PASS sonic point against the closed forms of Koike, Hara and Adachi: q_s 4.4e-16, q_s w_s 6.7e-16
+PASS root against the arb solver (fluid_css_solve.py, same equations, 128 bits): dy 2.8e-14, dR0 3.0e-12
+1 rows into fluid_rings_solve.csv
+all checks passed
+exit 0

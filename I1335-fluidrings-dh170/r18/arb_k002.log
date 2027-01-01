@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/fluidring/solver/matter/fluid_css_solve.py", line 95, in <module>
+    r, x = refine(p, which, lo, hi, za, digits=digits, log=lambda s: print(s, flush=True))
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/fluidring/solver/matter/fluid_css_solve.py", line 34, in refine
+    raise ValueError('no sign change in the bracket: %s %s' % (fl.str(5), fh.str(5)))
+ValueError: no sign change in the bracket: [-1.2433e+101 +/- 3.20e+96] [-1.2366e+101 +/- 2.35e+96]
+exit 1

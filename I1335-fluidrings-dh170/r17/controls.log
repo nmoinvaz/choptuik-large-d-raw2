@@ -1,0 +1,12 @@
+PASS flat space: 0 level points of V = 1/x^2 - 1 (none expected)
+PASS flat space: angle and turning point against acos(1/sqrt(1+E^2)) and 1/sqrt(1+E^2): worst 8.2e-12
+PASS flat space: a ray with large E sweeps 1.56746 on each side, pi/2 = 1.57080
+PASS flat space: Hamilton equations against the effective potential, difference 1.1e-11
+PASS static black hole: 1 level point(s), hump at r = 3.000000000 M, V = 0.037037037037 (1/27 = 0.037037037037)
+PASS static black hole: a ray at rest at the level point stays (moves 1.3e-12 in sigma = 20)
+PASS static black hole: a ray at rest 0.3% outside it leaves (moves 21.36 in sigma = 400)
+PASS planted ripple: 7 level points, kinds ['dip', 'hump', 'dip', 'hump']
+PASS planted ripple: a ray at rest beside the dip stays near it (largest excursion 0.038 of r)
+PASS planted ripple: a ray at rest beside the hump leaves (moves 24.28 of r)
+all checks passed
+exit 0

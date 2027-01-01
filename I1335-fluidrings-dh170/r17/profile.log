@@ -1,0 +1,9 @@
+PASS q from the constraint against q integrated along the trajectory: 3.1e-13
+PASS V finite and x increasing along the profile
+PASS the profile ends on the similarity light cone at x_c = 3.1442507265 (z = 1, V = 6.0e-16)
+PASS lapse at the center 1.00000297 (normalized to 1)
+k = 0.333333: 0 level point(s) of V on 0 < x < x_c = 3.144251; largest dV/d ln x = -1.836653
+  largest 2m/r on the profile 0.477628 at r/s = 0.62832
+700 rows into fluid_rings_profile.csv
+all checks passed
+exit 0

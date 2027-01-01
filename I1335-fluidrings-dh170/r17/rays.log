@@ -1,0 +1,13 @@
+PASS angle of a ray from x_c*0.9 in and out: effective potential against the Hamilton equations, worst relative difference 1.6e-09
+k = 0.333333: most turns before light leaves through the cone: 1.095677 at E = 3.23635 (turning point r/s = 0.43953); E -> infinity gives 0.5020, E -> 0 gives 4.71e-04
+  0 level point(s); largest dV/d ln x = -1.8367
+80 rows into fluid_rings_rays.csv
+6 rows into fluid_rings_rays_check.csv
+  at rest at r/s = 0.9433: reaches the cone after sigma = 5.5379, monotone outward True
+PASS ray at rest at r/s = 0.943 leaves monotonically
+  at rest at r/s = 1.8866: reaches the cone after sigma = 7.3942, monotone outward True
+PASS ray at rest at r/s = 1.887 leaves monotonically
+  at rest at r/s = 2.8298: reaches the cone after sigma = 5.5880, monotone outward True
+PASS ray at rest at r/s = 2.830 leaves monotonically
+all checks passed
+exit 0
