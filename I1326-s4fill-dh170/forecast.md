@@ -53,3 +53,9 @@ A point whose best start has max|F| above 1.5e-6 is not started; it waits for it
 | D 5.9 | 8.78377708152 | SOLVED 23:07 UTC, 8.78378546742 (+8.4e-6), constraint 1.3e-12 | miss (start was weak, Delta moved by 8e-6 in the solve) |
 | D 6.1 | 8.36631820197 | NOT SOLVED 23:27 UTC (start max\|F\| 9.3e-7, weak step 6.3e-1) | miss |
 | D 6.65 | 7.40356415033 | SOLVED 01:17 UTC after 2 h 2 min, 7.40356682305 (+2.7e-6), constraint 1.9e-14 | period miss; time 2x the forecast |
+
+## Forecast at 03:42 UTC for the last 1 h 45 min
+
+D 6.35, fresh start, `--accept=2e-6 --iter=8`: SOLVED with the stage 1e-12 or 1e-19 kept by 04:50 UTC, period within 2e-6 of the polynomial through its neighbors: 40% likely.
+D 7.4 and D 6.5 resumes: SOLVED by 04:15 UTC, 70%. D 7.2 (started 00:00 at the default settings): SOLVED or NOT SOLVED by 04:00 UTC.
+Solution 5 (stage 4) and solution 3 (stage 5) will not be started: there is no time for a 100 min solve.
