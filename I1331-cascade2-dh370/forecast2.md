@@ -45,3 +45,26 @@ homogeneous stretch (clock --expect_hom), class P has none. Search: six x2 per r
 - The class changes once inside the bracket (85%); x2* is below 1e-8 in size (65%), since the plain solve leaves about 1e-11 of mode 2 in the start.
 - The runs nearest x2* stay near solution 2 no longer than 3 half periods (at most 4 extrema of solution 2's ±2.9 kind, 80%) and end later than s 10 (60%).
 - No oscillation of half period 1.7227 in any of them (80%), and no third kind of end (neither of the two classes) (70%).
+
+## Addendum 4 (2027-01-01 04:00 UTC), after the x2 search
+
+The search ended with class N for every x2 <= -2.65e-5, class P runs among them only as shorter stretches (x2 = -3.44e-5, 16 runs
+of 15.8 to 17.5 in s_end with slope -0.395), so the class of the search is not a change of kind. The change of kind is between
+x2 = -2.6e-5 (2 extrema, slope -0.40) and -1.4e-5 (3 extrema, third -3.40, slope +0.42). Scan of six x2 in that interval at b = 0:
+- The end goes from slope -0.40 to a run with three extrema in one interval narrower than 6e-6 (70%).
+- The largest s_end in the scan is at the change, not at either end (40%).
+- No half period of 1.7227 (85%).
+- A third kind of end (neither slope -0.40, +0.42 nor central horizon with slope below -3) in some run (25%).
+
+## Scored, Addendum 4 (04:08 UTC), and Addendum 5
+
+The scan x2 = -2.5e-5 to -1.5e-5 gave (`cascade_aim_x2scan.csv`): 2 extrema and slope -0.40 (lo) at -2.5e-5 and -2.2e-5; -2.0e-5 slope
+-0.47; -1.8e-5 lo slope -0.73, hi 3 extrema (third -4.92) slope +0.28; -1.65e-5 and -1.5e-5 three extrema (third -4.1, -3.6) slope +0.40.
+One change of the sign of the end, inside (-2.0e-5, -1.65e-5): right (70%). Largest s_end at the change: no (21.1 at -1.5e-5, 17.9 at -2.5e-5): wrong
+(40%). No half period 1.7227: to be read. Third kind of end: the slope -0.73 run (not within 0.03 of 0.40 and not below -3): right (25%).
+
+Addendum 5 (04:10): scan of x2 = -1.95e-5, -1.9e-5, -1.85e-5, -1.78e-5, -1.75e-5, -1.7e-5.
+- The two sides of x1 end with opposite signs of the slope at some x2 in the scan (60%).
+- The largest number of extrema in the scan is 3, none has 4 (75%).
+- At least one run stays on solution 2 for 3 or more half periods (third extremum within 2.5 to 3.3 in size) (25%).
+- No half period 1.7227 in any (85%).
