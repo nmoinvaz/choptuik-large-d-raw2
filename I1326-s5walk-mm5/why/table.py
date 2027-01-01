@@ -6,8 +6,9 @@ printed error or more. 2: from one start, --prior=1e-4 prints an error 90 to 110
 for the 1e-6 ones (check 2 must fail)."""
 import re
 import sys
+from pathlib import Path
 
-W = "/Users/nathan/Source/out-s5walk"
+W = Path(__file__).resolve().parents[1]
 RIGHT = 10.4660938122
 runs = [("stored, fast", "mm/run/fast/6"), ("period only, fast", "why/mu_fast"),
         ("period+fields, fast", "why/secant_fast"), ("stored, exact", "why/stored_exact"), ("period+fields, exact", "why/secant_exact"),
