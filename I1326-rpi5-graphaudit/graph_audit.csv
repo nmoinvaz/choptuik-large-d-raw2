@@ -29,3 +29,33 @@ F003,true,,,,,current
 F004,true,,,,,current
 F005,overclaims,"Every flip and almost to the center go further than the finding, which covers depths 0.24 to 0.92 and says the core departs.",F1364 R070,"The flips of solution 4 lie on one straight line from the light cone inward, but not at the center",At depths from 0.24 to 0.92 inside the light cone the flip of solution 4 lies on one straight line whose slope follows from D alone; the core departs from it.,current
 F006,overclaims,"A miss that changes sign near D 5.2 does not make the formula exact there, which the cited finding does not say.",F1358,"The miss of the flip formula changes sign near D = 5.2 in solutions 2, 3 and 4",,current
+F007,true,,,,,current
+F008,true,,,,,current
+F009,true,,,,,current
+F010,true,,,,,current
+F011,true,,,,,current
+C001,true,,,,,current
+C002,true,,,,,current
+C003,true,,,,,current
+G001,overclaims,"It states 2n - 1 growing disturbances for every solution n, but that is solved for n = 1 to 11 only and is a conjecture beyond; the row also cites the superseded F1096.","F1167, F1244, F1108, R033",,"At infinite D every growth rate of a solution is the rate of a weak field on it plus 2, and solutions 1 to 11 have 1, 3, 5 and so on to 21 growing disturbances.",current
+G002,true,,,,,current
+G003,true,,,,,current
+G004,overclaims,"The 0.1 % at solution 11 comes from a bend recipe added after solution 11 was solved, so it is not a forecast; 'every solution' is shown for 8 to 11 only.","F1245, F1244, solver/newmath/plot_chain_forecast.py",,"The growth dots of solutions 8 to 11 bend the same way, a little more each time, and the bend of solutions 8 to 10 carried on gives solution 11 to 0.1 % of a step, checked after it was solved.",current
+G005,true,,,,,current
+G006,true,,,,,current
+G007,true,,,,,current
+G008,true,,,,,current
+G009,true,,,,,current
+G010,true,,,,,current
+G011,true,,,,,current
+G012,overclaims,"It says the lowest dots of every solution from 2 to 10 meet at 0.116 to 0.138, but solution 8 is followed only to D 60.7, before its meeting.",F1283,,"On the scale solution number over D - 2 the two lowest growth dots of solutions 2 to 7, 9 and 10 meet at nearly the same place, 0.116 to 0.138.",current
+G013,true,,,,,current
+G014,overclaims,'Within 0.025' holds for solutions 2 to 6 as drawn; over solutions 2 to 12 and 15 the miss is up to 0.064.,"F1265, R038",,"All growth dots of solutions 2 to 6 but the front one are the tones of the solution with its echo averaged out, and adding the echo back as a small correction brings them within 0.025.",current
+G015,overclaims,"It says the dots lie on a straight line at their real frequencies, but the chain is bent by a few percent of a step.","F1245, G004",At their real frequencies the growth dots climb one gently bent line,"At their real frequencies the growth dots lie close to a straight line, bent by a few percent of a step; the closed curve comes only from folding.",current
+G016,true,,,,,current
+G017,overclaims,It says the forecast was made before the solve; the finding and the note say only that it was stored before it was scored.,"F1265, notes/MODE_TONES.md",,"A forecast from the averaged echo alone, stored before it was scored, hits the nine well solved dots of solution 20 within 1.3 % of a step.",current
+G018,true,,,,,current
+G019,true,,,,,current
+G020,true,,,,,current
+G021,true,,,,,current
+G023,cannot tell,"No finding or note states that the gaps in average growth shrink as 1/number, and none carries the one-curve reading of rows 1 and 2.","notes/CHAIN_FINITE_D.md, solver/newmath/chain_finite_rates.csv",,,current
