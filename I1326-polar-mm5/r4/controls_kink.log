@@ -1,0 +1,19 @@
+plain                  period 3.4454524022283 momentum 2.0e-13
+enrich 1.5 +0.001      period 3.4454524043814 momentum 2.2e-13
+enrich 1.5 -0.001      period 3.4454524043814 momentum 2.2e-13
+enrich 1.5 +0.02       period 3.4454524043814 momentum 2.2e-13
+enrich 1.5             largest distance from the smooth period 2.2e-09
+enrich 1.629 +0.001    period 3.4454524040995 momentum 2.2e-13
+enrich 1.629 -0.001    period 3.4454524040995 momentum 2.2e-13
+enrich 1.629 +0.02     period 3.4454524040995 momentum 2.2e-13
+enrich 1.629           largest distance from the smooth period 1.9e-09
+enrich 1.70 +0.001     period 3.4454524039736 momentum 2.2e-13
+enrich 1.70 -0.001     period 3.4454524039736 momentum 2.2e-13
+enrich 1.70 +0.02      period 3.4454524039736 momentum 2.2e-13
+enrich 1.70            largest distance from the smooth period 1.7e-09
+beyond 1.2,24 +0.001   period 3.4454524022285 momentum 2.0e-13
+beyond 1.2,24 -0.001   period 3.4454524022285 momentum 2.0e-13
+beyond 1.2,24 +0.02    period 3.4454524022285 momentum 2.0e-13
+beyond 1.2,24          largest distance from the smooth period 1.8e-13
+the control did not fire: enrich 1.5, enrich 1.629, enrich 1.70, beyond 1.2,24
+exit 1

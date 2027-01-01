@@ -1,0 +1,31 @@
+M 160 S 32 map 0.03 steps 8 stages 5 threads 5 mutate none move 0 scale 0 unknowns 10305
+linear: residual 3.39e-03 for solution 7.99e+10; reduced singular values 2.44e+00 ... 3.18e-11 2.99e-12 5.05e-13
+  weak direction: U 2.63e-02 at y 0.0000, v -4.92e-01 at y 0.0000, dh 6.54e-05
+  weak direction: U -1.11e-01 at y 0.0000, v 2.47e-01 at y 0.0008, dh -1.21e-04
+start: max|res| 1.603e-02 max|step| 1.061e+00 period 7.696308000000000149  (6 s)
+it 1 lambda 0.5 new J: max|res| 1.802e-01 max|step| 1.061e+00 next 7.844e-01 period 7.6938891619355241 -3.365e-16  (9 s)
+linear: residual 2.24e-02 for solution 9.76e+10; reduced singular values 2.44e+00 ... 2.59e-11 2.42e-12 2.88e-13
+  weak direction: U -2.98e-02 at y 0.0000, v 5.02e-01 at y 0.0000, dh -8.69e-05
+  weak direction: U 9.04e-02 at y 0.0000, v -2.61e-01 at y 0.0006, dh 1.67e-04
+it 2 lambda 0.5 new J: max|res| 5.030e-01 max|step| 1.546e+00 next 1.116e+00 period 7.6884310436257115 +3.548e-16  (18 s)
+linear: residual 1.70e-02 for solution 1.57e+11; reduced singular values 2.43e+00 ... 1.51e-11 1.59e-12 1.70e-13
+  weak direction: U -1.20e-02 at y 0.0000, v 4.76e-01 at y 0.0000, dh -4.59e-05
+  weak direction: U -1.07e-01 at y 0.0000, v 2.53e-01 at y 0.0006, dh -2.50e-04
+it 3 lambda 0.5 new J: max|res| 1.191e+00 max|step| 2.160e+00 next 1.877e+00 period 7.6811965031248306 +1.700e-16  (27 s)
+linear: residual 1.63e-02 for solution 9.69e+10; reduced singular values 2.42e+00 ... 7.82e-12 1.42e-12 1.31e-13
+  weak direction: U 2.71e-02 at y 0.0000, v -4.87e-01 at y 0.0000, dh 6.58e-05
+  weak direction: U -1.20e-01 at y 0.0000, v 2.66e-01 at y 0.0007, dh -1.71e-04
+it 4 lambda 1 new J: max|res| 7.655e-01 max|step| 1.183e+00 next 8.718e-01 period 7.6870488183723076 +1.457e-16  (34 s)
+linear: residual 2.50e-02 for solution 1.70e+11; reduced singular values 2.44e+00 ... 1.31e-12 2.26e-13 6.45e-15
+  weak direction: U 1.52e-02 at y 0.0000, v 3.88e-01 at y 0.0000, dh -2.70e-04
+  weak direction: U 9.36e-02 at y 0.0000, v -2.14e-01 at y 0.0014, dh 6.22e-03
+it 5 lambda 0.125 new J: max|res| 2.140e+01 max|step| 1.146e+01 next 4.490e+00 period 7.660588868585223 -1.735e-16  (46 s)
+linear: residual 8.37e-02 for solution 1.36e+12; reduced singular values 2.41e+00 ... 3.19e-12 1.06e-12 3.20e-15
+  weak direction: U -2.24e-02 at y 0.0000, v 4.36e-01 at y 0.0000, dh -2.26e-04
+  weak direction: U -5.88e-02 at y 0.0000, v 2.29e-01 at y 0.0012, dh -5.82e-03
+it 6 lambda 0.00390625 new J: max|res| 2.132e+01 max|step| 3.481e+01 next 3.476e+01 period 7.657969035510102 +7.633e-17  (67 s)
+linear: residual 4.80e-02 for solution 5.56e+11; reduced singular values 2.41e+00 ... 2.85e-12 1.10e-12 8.28e-15
+  weak direction: U -2.33e-02 at y 0.0000, v 4.36e-01 at y 0.0000, dh -2.39e-04
+  weak direction: U 6.16e-02 at y 0.0000, v -2.30e-01 at y 0.0012, dh 5.68e-03
+no descent; floor max|step| 1.486e+01
+NOT converged period 7.657969035510102 +7.632783e-17 max|res| 2.132e+01 momentum 4.070e-09 tail 8.629e-07 max|ln a^2| 0.799 a^2(cone) 1.911 seconds 92

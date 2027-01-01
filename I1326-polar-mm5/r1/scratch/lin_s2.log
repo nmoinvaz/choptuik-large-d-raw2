@@ -1,0 +1,6 @@
+M 224 S 32 map 0.01 steps 16 refine 0:8,1:4,-1:4,-2:2 stages 5 threads 4 mutate none move 0 scale 0 unknowns 14401
+linear: residual 1.59e-01 for solution 7.28e+10; reduced singular values 4.73e+02 ... 4.17e-09 4.97e-10 1.13e-12
+  weak direction: U 2.93e-01 at y 0.0000, v 1.90e-02 at y 0.0002, dh -3.90e-03
+  weak direction: U -1.48e-01 at y 0.0003, v 7.70e-02 at y 0.0005, dh -5.28e-02
+start: max|res| 7.929e-08 max|step| 9.469e-08 period 7.6963085845804988239  (30 s)
+NOT converged period 7.6963085845804988 +5.035912e-17 max|res| 7.929e-08 momentum 1.655e-16 tail 2.243e-13 max|ln a^2| 0.797 a^2(cone) 1.913 seconds 30

@@ -1,0 +1,5 @@
+M 80 S 32 map 0.1 steps 6 refine none stages 5 threads 2 mutate none move 0 scale 0 unknowns 5185
+start: max|res| 1.191e-06 max|step| 7.059e-06 period 3.4454523238474665803  (2 s)
+it 1 lambda 1 new J: max|res| 2.441e-11 max|step| 7.059e-06 next 1.205e-11 period 3.4454524019685082 -1.639e-16  (3 s)
+it 2 lambda 1 chord: max|res| 9.139e-17 max|step| 1.205e-11 next 1.592e-17 period 3.4454524019684869 +8.563e-17  (3 s)
+converged period 3.4454524019684869 +8.563444e-17 max|res| 9.139e-17 momentum 2.765e-11 tail 4.266e-10 max|ln a^2| 0.761 a^2(cone) 1.503 seconds 3

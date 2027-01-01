@@ -1,0 +1,6 @@
+M 256 S 48 map 0.01 steps 16 refine 0:8,1:4,-1:4,-2:2 stages 5 threads 5 mutate none move 0 scale 0 unknowns 24673
+start: max|res| 2.562e+01 max|step| 1.386e+01 period 11.324972000000000705  (46 s)
+it 1 lambda 0.03125 new J: max|res| 2.247e+01 max|step| 1.386e+01 next 1.135e+01 period 11.325309351907702 -1.746e-16  (95 s)
+it 2 lambda 0.03125 new J: max|res| 4.710e+01 max|step| 1.589e+01 next 1.506e+00 period 11.323487234093708 -3.387e-16  (191 s)
+it 3 lambda 0.25 new J: max|res| 1.070e+02 max|step| 3.003e+00 next 1.810e+00 period 11.323723857914471 -5.749e-16  (264 s)
+it 4 lambda 0.5 new J: max|res| 2.890e+02 max|step| 1.916e+00 next 1.328e+00 period 11.323886287704829 +8.061e-16  (338 s)

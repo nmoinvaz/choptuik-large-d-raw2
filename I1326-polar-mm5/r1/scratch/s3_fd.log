@@ -1,0 +1,10 @@
+M 224 S 48 map 0.01 steps 16 stages 5 threads 5 mutate none move 0 scale 0 unknowns 21601
+difference 1: |dr/eps + r| 4.198e+03 of |r| 1.017e+02
+difference 0.1: |dr/eps + r| 3.154e+02 of |r| 1.017e+02
+difference 0.01: |dr/eps + r| 3.068e+01 of |r| 1.017e+02
+difference 0.001: |dr/eps + r| 3.059e+00 of |r| 1.017e+02
+difference 1e-05: |dr/eps + r| 3.058e-02 of |r| 1.017e+02
+difference 1e-07: |dr/eps + r| 3.052e-04 of |r| 1.017e+02
+difference 1e-09: |dr/eps + r| 8.240e-06 of |r| 1.017e+02
+start: max|res| 1.017e+02 max|step| 9.575e+02 period 11.324972000000000705  (82 s)
+NOT converged period 11.324972000000001 +0.000000e+00 max|res| 1.017e+02 momentum 1.416e-03 tail 4.865e-02 max|ln a^2| 0.794 a^2(cone) 1.991 seconds 82

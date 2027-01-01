@@ -1,0 +1,20 @@
+Pausing jobs above 20% CPU while nice runs
+  Paused 7043 at 167% CPU: polar /Users/nathan/Source/out-second5/r4/m224_0.0…4,-1:4,-2:2 --tol 1e-9 --move 0.001 --scale 0.001
+/Users/nathan/Source/venv-1326k/bin/python /Users/nathan/Worktrees/choptuik-large-d/second5/solver/newmath/polar_period/start.py /Users/nathan/Source/out-second5/in/flow/s1_4_G3.txt /Users/nathan/Source/out-second5/r4/s1_start.txt --M 96 --S 32 --map=0.1
+/Users/nathan/Source/venv-1326k/bin/python /Users/nathan/Worktrees/choptuik-large-d/second5/solver/newmath/polar_period/ops.py --M 64 --stages 5 --map=0.1 /Users/nathan/Source/out-second5/r4/m64_0.1.ops
+/Users/nathan/Source/out-second5/polar /Users/nathan/Source/out-second5/r4/m64_0.1.ops /Users/nathan/Source/out-second5/r4/s1_start.txt /Users/nathan/Source/out-second5/r4/s1_M64.state --threads 2 --maxit 20 --steps 6 --tol 1e-10 > /Users/nathan/Source/out-second5/r4/s1_M64.log
+  converged period 3.4454523238474666 +2.515841e-17 max|res| 2.825e-14 momentum 7.550e-09 tail 8.754e-08 max|ln a^2| 0.761 a^2(cone) 1.503 seconds 2
+/Users/nathan/Source/venv-1326k/bin/python /Users/nathan/Worktrees/choptuik-large-d/second5/solver/newmath/polar_period/ops.py --M 80 --stages 5 --map=0.1 /Users/nathan/Source/out-second5/r4/m80_0.1.ops
+/Users/nathan/Source/out-second5/polar /Users/nathan/Source/out-second5/r4/m80_0.1.ops /Users/nathan/Source/out-second5/r4/s1_M64.state /Users/nathan/Source/out-second5/r4/s1_M80.state --threads 2 --maxit 20 --steps 6 --tol 1e-10 > /Users/nathan/Source/out-second5/r4/s1_M80.log
+  converged period 3.4454524019684869 +8.563444e-17 max|res| 9.139e-17 momentum 2.765e-11 tail 4.266e-10 max|ln a^2| 0.761 a^2(cone) 1.503 seconds 3
+/Users/nathan/Source/venv-1326k/bin/python /Users/nathan/Worktrees/choptuik-large-d/second5/solver/newmath/polar_period/ops.py --M 96 --stages 5 --map=0.1 /Users/nathan/Source/out-second5/r4/m96_0.1.ops
+/Users/nathan/Source/out-second5/polar /Users/nathan/Source/out-second5/r4/m96_0.1.ops /Users/nathan/Source/out-second5/r4/s1_M64.state /Users/nathan/Source/out-second5/r4/s1_M96.state --threads 2 --maxit 20 --steps 6 --tol 1e-10 > /Users/nathan/Source/out-second5/r4/s1_M96.log
+  converged period 3.4454524022283319 -1.806589e-16 max|res| 8.759e-17 momentum 2.035e-13 tail 1.929e-12 max|ln a^2| 0.761 a^2(cone) 1.503 seconds 5
+/Users/nathan/Source/venv-1326k/bin/python /Users/nathan/Worktrees/choptuik-large-d/second5/solver/newmath/polar_period/ops.py --M 128 --stages 5 --map=0.1 /Users/nathan/Source/out-second5/r4/m128_0.1.ops
+/Users/nathan/Source/out-second5/polar /Users/nathan/Source/out-second5/r4/m128_0.1.ops /Users/nathan/Source/out-second5/r4/s1_M64.state /Users/nathan/Source/out-second5/r4/s1_M128.state --threads 2 --maxit 20 --steps 6 --tol 1e-10 > /Users/nathan/Source/out-second5/r4/s1_M128.log
+  converged period 3.4454524022278212 -5.113262e-17 max|res| 8.686e-17 momentum 9.821e-18 tail 2.321e-14 max|ln a^2| 0.761 a^2(cone) 1.503 seconds 11
+/Users/nathan/Source/out-second5/polar /Users/nathan/Source/out-second5/r4/m96_0.1.ops /Users/nathan/Source/out-second5/r4/s1_M96.state /Users/nathan/Source/out-second5/r4/s1_M96_plus.state --threads 2 --maxit 20 --steps 6 --tol 1e-10 --move 0.001 --scale 0.001 > /Users/nathan/Source/out-second5/r4/s1_M96_plus.log
+  converged period 3.4454524022283359 +1.891756e-16 max|res| 3.540e-13 momentum 1.947e-13 tail 2.018e-12 max|ln a^2| 0.761 a^2(cone) 1.503 seconds 10
+/Users/nathan/Source/out-second5/polar /Users/nathan/Source/out-second5/r4/m96_0.1.ops /Users/nathan/Source/out-second5/r4/s1_M96.state /Users/nathan/Source/out-second5/r4/s1_M96_minus.state --threads 2 --maxit 20 --steps 6 --tol 1e-10 --move -0.001 --scale -0.001 > /Users/nathan/Source/out-second5/r4/s1_M96_minus.log
+  converged period 3.4454524022283382 -1.237420e-16 max|res| 5.104e-13 momentum 2.122e-13 tail 1.839e-12 max|ln a^2| 0.761 a^2(cone) 1.503 seconds 11
+Resumed 1 process after 2m11s
