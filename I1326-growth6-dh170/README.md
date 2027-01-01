@@ -10,3 +10,9 @@ Code: solver/newmath/growth_low_d.py at branch wip/i1326-growth6 of choptuik-lar
   than one thread (the limit was not set in its shell); its numbers are valid, its time is not. `r2/void/` holds a run
   that was killed for that reason.
 - `forecast.md`: what was written before the runs. `an.py DIR PREFIX`: lists the real rates of each run.
+
+Contents: `in/` the solution files, `r1/` solution 5 at D 4 with shifts 0, 1e-3 and 1e-4, `r2/` solution 6 at D 6 and 7 on
+grids a to e and two files, `r3/` the runs with `--norm=1` (solution 6 at D 6 and 7, solution 5 at D 6.25 on grids a, b,
+d; the state is walk/M128/6.25.rts of I1326-low5-mm5), `multi/` the other program's output (multishoot 0cb39af and babe110),
+`forecast.md` (written before the runs, scored below it), `laneA.sh`, `laneS.sh`, `laneT.sh` the launchers, `an.py` the
+lister of real rates. `r2/void/` holds the log of a run that was started with several threads and killed.

@@ -54,3 +54,9 @@ N = joint_after * sigma_1 and a rate moves by N / (exp(lam h) h). The sink is th
 Forecast: s6_7 a sink 1.3, s6_6 a 0.6. For s5 D 6.25, grid b, h = 4.909, sigma_1 between 1e9.5 and 1e10.5 gives N between
 0.13 and 1.3 and a sink between 0.67 and 1.14: the rate 0.452826566 (multiplier 9.2, rate move 0.003 to 0.03) is lost on
 this grid, and the lowest rate that grid b settles is above 0.67.
+
+## Score of forecast 3 (06:5x UTC; r3/s5_6.25_b.log, state walk/M128/6.25.rts, period 9.81863088 as in the table)
+sigma_1 = 1e8.49, not 1e9.5 to 1e10.5: the guess was wrong by one to two orders. With it, C gives noise 0.0094 and a sink
+of 0.131, so the rate 0.452826566 should have been settled. The run gives 0.4890 in that place (+8 %), and 0.7168 where
+the table's run gave 0.7078. Forecast 3 (lost on this grid, sink above 0.67) is met in its outcome (the mode is lost) and
+missed in its cause: C does not explain it. Forecast 1 (A) is refuted by the numbers of section above.
