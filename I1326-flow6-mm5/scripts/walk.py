@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """walk.py THREADS LOWEST_D: solution 6 downward in D on the first grid, each D from the polynomial through the five nearest solved ones.
 
-State: walk/points.csv (rerun to resume). A step doubles (up to 0.1) after two successes. It is halved when the predicted start's residual is above 1e-2 or Newton does not end
+State: walk/points.csv (rerun to resume). A step doubles (up to 0.1, or --max=) after two successes. It is halved when the predicted start's residual is above 1e-2 or Newton does not end
 in SOLVED. It stops when a period misses its prediction by more than --miss (default 2e-3), or when the step falls below 0.01."""
 import csv, os, subprocess, sys, time
 from decimal import Decimal as Dec
@@ -11,6 +11,7 @@ P = O + "/bin/flow_period"
 G1 = "n0=20 nn=24 nf=18 k=50".split()
 STEP, SMALL = Dec("0.1"), Dec("0.005")
 NODES = 5
+LARGEST = Dec(next((a.split("=")[1] for a in sys.argv if a.startswith("--max=")), STEP))
 STOPS = [Dec(v) for v in ("7", "6", "5", "4.5", "4")]
 FIELDS = ["D", "period", "start_period", "miss", "start_residual", "points_residual", "series_residual", "iterations", "seconds", "nodes", "pieces", "file"]
 
@@ -113,7 +114,7 @@ def main():
         save(rows)
         good += 1
         if good >= 2:
-            step, good = min(STEP, step * 2), 0
+            step, good = min(LARGEST, step * 2), 0
 
 
 main()

@@ -10,7 +10,8 @@ one() { t=$1; shift; grep -q "^SOLVED" logs/$t.log 2>/dev/null && return; run $T
 one s6_${D}_G2 sol/s6_$D.txt sol/s6_${D}_G2.txt it=8 $G2 $T2
 one s6_${D}_G1_hup sol/s6_$D.txt sol/x_${D}_up.txt it=30 dh=$dh $T
 one s6_${D}_G1_hdn sol/s6_$D.txt sol/x_${D}_dn.txt it=30 dh=-$dh $T
-one s6_${D}_G2_cfl25 sol/s6_${D}_G2.txt sol/x_${D}_cfl.txt it=6 cfl=2.5 $T2
+# cfl 2.5 starts from the first grid: from the second grid's solution it sits at the floor and takes no full step
+one s6_${D}_G2_cfl25 sol/s6_$D.txt sol/x_${D}_cfl.txt it=8 $G2 cfl=2.5 $T2
 echo "constraint $(run $TH constraint sol/s6_${D}_G2.txt | tail -1)"
 RAYON_NUM_THREADS=1 $PY $W/solver/newmath/flow_period.py center sol/s6_${D}_G2.txt --bin=$P
 echo "ACCEPT RUNS DONE $D"

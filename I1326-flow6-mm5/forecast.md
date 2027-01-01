@@ -34,3 +34,25 @@ The first run of forecast.py stopped: D 7.5 has no stored row for solution 6. It
 
 - Four nodes: 2 of 5 steps of 0.1 ran away below D 5.6; 28 pieces and a smaller largest step did not help. Five nodes, steps of 0.05 growing after two successes.
 - Time: 28 points from D 5.4 to 4 at 2.5 minutes, about 70 minutes.
+
+## 04:39
+
+- Steps of 0.1 run away below D 5.3. Largest step 0.05 from here.
+
+## 04:48, acceptance at D 5
+
+- 3 threads beside the walk: about 8 minutes, as at D 6. The grids differ more: forecast |G1 - G2| about 3e-7 (4.5e-10 at D 7, 3.7e-8 at D 6).
+
+## 05:21
+
+- D 5: |G1 - G2| 1.6e-6, forecast 3e-7: missed by 5 times. Period 16.4794094695, forecast 16.4525 (-0.16 %). At D 4 expect |G1 - G2| about 1e-4.
+- cfl 2.5 at D 5 again from the first grid: about 13 minutes on 3 threads.
+
+## 05:30, third grid at D 5
+
+- 4 threads beside the walk on 5: about 10 minutes. Forecast |G2 - G3| 5e-9 (|G1 - G2| is 1.6e-6).
+
+## 05:36
+
+- Third grid at D 5: |G2 - G3| 2.1e-10, forecast 5e-9 (better by 24 times). Peak memory 0.25 GB a process.
+- Acceptance at D 4.5 (G2, G3, moved starts on G2, cfl 2.5) on 4 threads: about 35 minutes. Forecast |G2 - G3| 5e-9.

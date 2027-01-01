@@ -1,0 +1,9 @@
+walk/s6_5.15_start.txt D 5.15 start period 1.5775497993553368293e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [315, 298, 298, 298, 281, 281, 281, 281, 264, 264, 264, 281, 298, 315, 332, 332, 349, 332, 332, 315]
+  it 0 residual 5.16e-5 (points 5.2e-5 series 1.1e-5) -> 2.76e-5 step 0.500 of 9.10e-4 dh -4.167e-5 period 1.5775456322558375221e+01 next 1.7e-4 dh -2.0e-5  steps 1177 26 s
+  it 1 residual 2.76e-5 (points 2.8e-5 series 5.6e-6) -> 1.40e-5 step 0.500 of 3.01e-4 dh -1.924e-5 period 1.5775437081760391042e+01 next 2.0e-4 dh -9.7e-6  steps 1177 27 s
+  it 2 residual 1.40e-5 (points 1.4e-5 series 2.8e-6) -> 9.15e-7 step 1.000 of 2.79e-4 dh -9.921e-6 period 1.5775417239185756000e+01 next 3.8e-5 dh -5.7e-7  steps 1176 23 s
+  it 3 residual 9.15e-7 (points 9.1e-7 series 8.2e-9) -> 2.53e-8 step 1.000 of 5.84e-5 dh +4.184e-5 period 1.5775500927703056542e+01 next 1.6e-8 dh -8.6e-9  steps 1176 31 s frozen
+       same matrix: residual 7.11e-12 period 1.5775500910474761202e+01 next 3.7e-10
+       same matrix: residual 8.20e-14 period 1.5775500909728433944e+01 next 2.6e-13
+       same matrix: residual 2.81e-16 period 1.5775500909728654799e+01 next 6.4e-15
+SOLVED D 5.15 period 1.57755009097286547985966e+01 walk/s6_5.15.txt 110 s
