@@ -98,6 +98,14 @@ for lo, hi in bands:
     s = [r for _, r in recs if lo <= cone(r) / r["M"] < hi]
     if s:
         print(f"cone points / M in [{lo}, {hi}): {len(s)} records, {sum(r['tail_ratio'] < 1 for r in s)} with tail ratio < 1")
+groupsp = {"p below 8": lambda p: p is not None and p < 8, "p 8 to 25": lambda p: p is not None and 8 <= p < 25,
+           "p 25 and up": lambda p: p is not None and p >= 25, "p not measured": lambda p: p is None, "all": lambda p: True}
+for name, has in groupsp.items():
+    for lo in (0.3, 0.75, 0.8, 1.0):
+        s = [r["tail_ratio"] for key, r in recs if has(P.get(key)) and cone(r) >= lo * r["M"]]
+        if s:
+            print(f"{name}, cone points >= {lo} M: {len(s)} records, {sum(v >= 1 for v in s)} with tail ratio >= 1, largest {max(s):.1e}")
+print(f"p measured for {sum(P.get(key) is not None for key, _ in recs)} of {len(recs)} records")
 least = 0.5 if half else 1.0
 bad = [(key, r["M"], cone(r), r["tail_ratio"]) for key, r in recs if cone(r) >= least * r["M"] and r["tail_ratio"] >= 1]
 print(f"check: cone points >= {least} M gives tail ratio < 1: {'ok' if not bad else f'FAIL in {len(bad)} records'}")

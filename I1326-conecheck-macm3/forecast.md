@@ -59,3 +59,18 @@ rows, 90 for solutions 4 and 8; M + 8 only for rows that move.
 
 Control (r2/control.jsonl), scored 2026-12-31 21:31 UTC: 7.9279563607864, +1.00e-6 from the stored period (forecast:
 not within 1e-8, above 1e-7: right), 2456 s (forecast ends 22:30, ended 21:30), 11.7 GB peak.
+
+## Score (2027-01-01, from r2/main.log, r2/back.log and r2/table/table.csv)
+
+| what | forecast | came out |
+|---|---|---|
+| rows, thresholds 1e-8, 1e-7, 1e-6 (54 calls) | as in the first table | 49 right, 5 wrong |
+| 6 at D 8.5, moves > 1e-8 | yes | no, 5.5e-9 |
+| 6 at D 8.8, moves > 1e-8 | no | yes, 1.5e-8 |
+| 6 at D 9.7, moves > 1e-8 | no | yes, 8.5e-8 |
+| 4 at D 7, moves > 1e-8 and > 1e-7 | yes, yes | no, no, 7.7e-11 |
+| tail ratio of 6 at D 8.8 and 9.1 below 1, 8.25 doubtful | | all three below 1e-24 |
+| solution 6 at the stored M | ends 03:00 UTC | ended 00:38 UTC |
+| all 18 rows at the stored M | ends 07:00 UTC | ended 01:08 UTC |
+| point and M steps | part of them before 12:00 UTC | all, ended 04:05 UTC |
+| peak of one solve (first forecast) | under 16 GB | 17.4 GB, wrong |

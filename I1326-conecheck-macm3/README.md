@@ -13,3 +13,4 @@ code repository.
 - `tool/table.py`: the table of stored and new periods.
 - `tool/back.sh`, `tool/back.py`: the return tests, into `r2/back_points.jsonl`.
 - `tool/rule.py`: the cone points needed, from the records of this repository.
+- `r2/table/`: `table.py`'s output.  `r2/cone_rule.csv`, `.txt`, `_mutate.txt`: `rule.py`'s output and its control.

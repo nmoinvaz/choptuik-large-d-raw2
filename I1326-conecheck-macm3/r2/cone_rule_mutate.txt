@@ -1,0 +1,37 @@
+272 records, 146 pairs of point and M, 52 exponents
+cone points / M in [0, 0.5): 40 records, 24 with tail ratio < 1
+cone points / M in [0.5, 0.6): 12 records, 0 with tail ratio < 1
+cone points / M in [0.6, 0.7): 25 records, 4 with tail ratio < 1
+cone points / M in [0.7, 0.8): 75 records, 49 with tail ratio < 1
+cone points / M in [0.8, 0.9): 74 records, 65 with tail ratio < 1
+cone points / M in [0.9, 1.0): 23 records, 17 with tail ratio < 1
+cone points / M in [1.0, 9): 23 records, 23 with tail ratio < 1
+p below 8, cone points >= 0.3 M: 19 records, 0 with tail ratio >= 1, largest 1.5e-04
+p below 8, cone points >= 0.75 M: 6 records, 0 with tail ratio >= 1, largest 7.4e-22
+p below 8, cone points >= 0.8 M: 4 records, 0 with tail ratio >= 1, largest 3.9e-24
+p 8 to 25, cone points >= 0.3 M: 84 records, 18 with tail ratio >= 1, largest 2.4e+05
+p 8 to 25, cone points >= 0.75 M: 61 records, 0 with tail ratio >= 1, largest 4.0e-03
+p 8 to 25, cone points >= 0.8 M: 58 records, 0 with tail ratio >= 1, largest 4.0e-03
+p 8 to 25, cone points >= 1.0 M: 23 records, 0 with tail ratio >= 1, largest 1.5e-20
+p 25 and up, cone points >= 0.3 M: 62 records, 21 with tail ratio >= 1, largest 4.9e+02
+p 25 and up, cone points >= 0.75 M: 44 records, 7 with tail ratio >= 1, largest 4.4e+01
+p 25 and up, cone points >= 0.8 M: 28 records, 7 with tail ratio >= 1, largest 4.4e+01
+p not measured, cone points >= 0.3 M: 89 records, 44 with tail ratio >= 1, largest 1.9e+08
+p not measured, cone points >= 0.75 M: 50 records, 15 with tail ratio >= 1, largest 8.1e+04
+p not measured, cone points >= 0.8 M: 30 records, 8 with tail ratio >= 1, largest 7.2e+00
+all, cone points >= 0.3 M: 254 records, 83 with tail ratio >= 1, largest 1.9e+08
+all, cone points >= 0.75 M: 161 records, 22 with tail ratio >= 1, largest 8.1e+04
+all, cone points >= 0.8 M: 120 records, 15 with tail ratio >= 1, largest 4.4e+01
+all, cone points >= 1.0 M: 23 records, 0 with tail ratio >= 1, largest 1.5e-20
+p measured for 183 of 272 records
+check: cone points >= 0.5 M gives tail ratio < 1: FAIL in 74 records
+  D 8 7.9279 M 161 cone 84 ratio 5.0e+04
+  D 53.9674 1.9242 M 57 cone 36 ratio 1.6e+03
+  D 16.9 4.0275 M 97 cone 64 ratio 1.7e+01
+  D 16.2 4.1948 M 97 cone 64 ratio 1.4e+01
+  D 16.2 4.1948 M 105 cone 64 ratio 1.1e+03
+  D 16.2 4.1948 M 105 cone 71 ratio 3.2e+00
+  D 15.5 4.3821 M 105 cone 70 ratio 1.1e+03
+  D 15.5 4.3821 M 113 cone 70 ratio 6.7e+03
+  D 15.5 4.3821 M 113 cone 77 ratio 4.1e+01
+  D 14.3 4.7608 M 121 cone 92 ratio 1.1e+00
