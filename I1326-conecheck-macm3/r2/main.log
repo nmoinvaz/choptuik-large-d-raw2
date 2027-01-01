@@ -46,3 +46,44 @@
 2027-01-01 00:04:28 ROW solution 6 D 8.25: 7.5959790803037, minus stored -1.85e-07, stored error 4.6e-07, cone 110, moved
 2027-01-01 00:04:28 start s6_D9.1_base 9.1 105:26+26+25+25+25+25+106:1.2:0.0119:n1:0.7 from r6_D9.1_M105_N26+26+25+25+25+25+43_1.2_0.0119_n1.npz: 8.7 GB estimated, 2 threads, 1 running, 8.7 GB
 2027-01-01 00:04:28 start s4_D5.75_base 5.75 109:26+26+26+26+26+25+25+25+90:1.2:0.00148:n1:0.7 from p4_D5.75_M109_N26+26+26+26+26+25+25+25+41_1.2_0.00148_n1.npz: 8.5 GB estimated, 2 threads, 2 running, 17.2 GB
+2027-01-01 00:06:23 adopt s6_D9.1_base: process 99515, slot 1, 9.5 GB estimated
+2027-01-01 00:06:23 control_60 done before
+Waiting for process 99515 to exit
+2027-01-01 00:06:23 control: ok   D 8 M 161 cone 60 (differs): 7.9279563607864, minus stored +1.00e-06, solved True, tail ratio 59066.58327343203
+2027-01-01 00:06:23 s6_D8.8_base done before
+2027-01-01 00:06:23 done s6_D8.8_base: 6.9654645365282, minus stored -1.49e-08, last step 5e-27, tail ratio 2.3e-27, 2142 s, 12.5 GB
+2027-01-01 00:06:23 ROW solution 6 D 8.8: 6.9654645365282, minus stored -1.49e-08, stored error 1.5e-06, cone 110, moved
+2027-01-01 00:06:23 s6_D8.5_base done before
+2027-01-01 00:06:23 done s6_D8.5_base: 7.2938210770952, minus stored -5.55e-09, last step 4e-22, tail ratio 3.4e-28, 3168 s, 15.5 GB
+2027-01-01 00:06:23 ROW solution 6 D 8.5: 7.2938210770952, minus stored -5.55e-09, stored error 2.3e-07, cone 110, as stored
+2027-01-01 00:06:23 s6_D8.25_base done before
+2027-01-01 00:06:23 done s6_D8.25_base: 7.5959790803037, minus stored -1.85e-07, last step 2e-27, tail ratio 2.3e-25, 3937 s, 17.4 GB
+2027-01-01 00:06:23 ROW solution 6 D 8.25: 7.5959790803037, minus stored -1.85e-07, stored error 4.6e-07, cone 110, moved
+2027-01-01 00:06:23 s4_D7_base done before
+2027-01-01 00:06:23 done s4_D7_base: 6.9083101228514, minus stored +7.74e-11, last step 6e-41, tail ratio 1.8e-34, 309 s, 5.2 GB
+2027-01-01 00:06:23 ROW solution 4 D 7: 6.9083101228514, minus stored +7.74e-11, stored error 1.6e-07, cone 90, as stored
+2027-01-01 00:06:23 s4_D6.6_base done before
+2027-01-01 00:06:23 done s4_D6.6_base: 7.4810697942639, minus stored +1.90e-12, last step 8e-35, tail ratio 7.7e-38, 350 s, 5.0 GB
+2027-01-01 00:06:23 ROW solution 4 D 6.6: 7.4810697942639, minus stored +1.90e-12, stored error 1.4e-06, cone 90, as stored
+2027-01-01 00:06:23 s4_D7.5_base done before
+2027-01-01 00:06:23 done s4_D7.5_base: 6.3212927616284, minus stored -9.86e-11, last step 2e-40, tail ratio 3.5e-38, 270 s, 4.3 GB
+2027-01-01 00:06:23 ROW solution 4 D 7.5: 6.3212927616284, minus stored -9.86e-11, stored error 4.5e-08, cone 90, as stored
+2027-01-01 00:06:23 start s6_D9.7_base 9.7 89:24+24+24+24+23+106:1.2:0.0165:n1:0.7 from r6_D9.7_M89_N24+24+24+24+23+39_1.2_0.0165_n1.npz: 6.8 GB estimated, 2 threads, 2 running, 16.3 GB
+2027-01-01 00:06:23 s6_D10.5_base done before
+2027-01-01 00:06:23 done s6_D10.5_base: 5.6049122480225, minus stored -8.06e-09, last step 1e-25, tail ratio 6.4e-25, 634 s, 6.5 GB
+2027-01-01 00:06:23 ROW solution 6 D 10.5: 5.6049122480225, minus stored -8.06e-09, stored error None, cone 106, as stored
+2027-01-01 00:06:23 s6_D11_base done before
+2027-01-01 00:06:23 done s6_D11_base: 5.3168000783420, minus stored -6.28e-10, last step 5e-29, tail ratio 6.1e-21, 771 s, 5.3 GB
+2027-01-01 00:06:23 ROW solution 6 D 11: 5.3168000783420, minus stored -6.28e-10, stored error 1.8e-07, cone 106, as stored
+2027-01-01 00:06:23 s4_D8_base done before
+2027-01-01 00:06:23 done s4_D8_base: 5.8432962968898, minus stored +4.13e-10, last step 5e-34, tail ratio 4.4e-41, 260 s, 3.2 GB
+2027-01-01 00:06:23 ROW solution 4 D 8: 5.8432962968898, minus stored +4.13e-10, stored error 9.7e-09, cone 90, as stored
+2027-01-01 00:06:23 s4_D8.5_base done before
+2027-01-01 00:06:23 done s4_D8.5_base: 5.4476328363202, minus stored -2.38e-11, last step 3e-25, tail ratio 2.0e-39, 258 s, 3.5 GB
+2027-01-01 00:06:23 ROW solution 4 D 8.5: 5.4476328363202, minus stored -2.38e-11, stored error 1.4e-08, cone 90, as stored
+2027-01-01 00:06:23 s4_D10_base done before
+2027-01-01 00:06:23 done s4_D10_base: 4.5889315183128, minus stored -3.32e-11, last step 2e-22, tail ratio 2.2e-37, 178 s, 3.0 GB
+2027-01-01 00:06:23 ROW solution 4 D 10: 4.5889315183128, minus stored -3.32e-11, stored error 2e-09, cone 90, as stored
+2027-01-01 00:06:23 s4_D12_base done before
+2027-01-01 00:06:23 done s4_D12_base: 3.8811168056452, minus stored -3.27e-10, last step 1e-19, tail ratio 2.0e-36, 150 s, 2.9 GB
+2027-01-01 00:06:23 ROW solution 4 D 12: 3.8811168056452, minus stored -3.27e-10, stored error 3.4e-10, cone 90, as stored

@@ -1,11 +1,13 @@
-"""sched.py CODE RUNS SCRATCH [--until=YYYY-MM-DDTHH:MM] [--plan]
+"""sched.py CODE RUNS SCRATCH [--until=YYYY-MM-DDTHH:MM] [--adopt=TAG:PID:SLOT] [--plan]
 
 The control and the rows' solves (`log_chain.py solve ... --exact` of the code repository CODE), up to three at once,
 inside 18 GB by the estimate below and 6 threads.  RUNS takes each solve's record, log and state, SCRATCH the solver's
 --dir files (one folder for each running solve).  Each row: the stored M with CONE points on the light cone's piece,
 again from its own state when the last step is 1e-10 or more, and with 16 more cone points while the tail ratio is 1 or
 more.  Then, from that state, 10 % more points in the other pieces, and M + 8 when the period differs from the stored one
-by more than 1e-8 or by more than the stored error.  A solve whose log ends in `rc` is not repeated.  No solve starts
+by more than 1e-8 or by more than the stored error.  A job over 18 GB alone is not
+run, except that its M + 8 solve becomes M - 8.  --adopt takes over a solve that another sched.py started and that is
+still running.  A solve whose log ends in `rc` is not repeated.  No solve starts
 after --until (UTC).  Only one sched.py may use a SCRATCH at a time.  --plan lists the first solves and their memory estimates and runs nothing."""
 import datetime
 import fcntl
@@ -24,7 +26,7 @@ H = os.path.expanduser("~")
 TOOL = os.path.dirname(os.path.abspath(__file__))
 PY = f"{H}/Source/venv-1328s4/bin/python"
 L, P, I = f"{H}/Source/out-1326low6/st", f"{H}/Source/out-lowd28/st", f"{H}/Source/out-conecheck/in"
-LIMIT, THREADS = 18.0, 6
+LIMIT, THREADS, ALONE = 18.0, 6, 18.1
 
 # solution D M inner-pieces uend u0 cut stored-period start cone, in the order they run
 ROWS = f"""
@@ -57,9 +59,9 @@ for name in ("points_log_s4", "points_log_s6_s11"):
 
 
 def estimate(M, inner, cone):
-    """GB: the known case measured 16.5 against 17.6 from this"""
+    """GB: the solves above 10 GB measured 8 to 17 % over the formula, the largest 9 %"""
     pts = sum(map(int, inner.split("+")))
-    return 1.0 + 1.36 * 3.2e-8 * (M + 1) ** 2 * (29.5 * pts + cone * (cone + 1))
+    return 1.09 * (1.0 + 1.36 * 3.2e-8 * (M + 1) ** 2 * (29.5 * pts + cone * (cone + 1)))
 
 
 def job(tag, rank, D, M, inner, cone, ue, u0, cut, start, it, kind, row=None, out=None):
@@ -170,13 +172,22 @@ def finish(j, rc):
         more = dict(D=row["D"], cone=j["cone"], ue=row["ue"], u0=row["u0"], cut=row["cut"], start=state, it=3, row=row)
         rank = (lambda n: (2, -abs(move), n)) if moved else (lambda n: (3, row["rank"], n))
         if moved:
-            pending.append(job(f"s{row['k']}_D{row['D']}_mstep", rank(0), M=row["M"] + 8, inner=row["inner"], kind="mstep", **more))
+            M = row["M"] + (8 if estimate(row["M"] + 8, row["inner"], j["cone"]) <= ALONE else -8)
+            pending.append(job(f"s{row['k']}_D{row['D']}_mstep", rank(0), M=M, inner=row["inner"], kind="mstep", **more))
         grown = "+".join(str(math.ceil(int(v) * 1.1 - 1e-9)) for v in row["inner"].split("+"))
         pending.append(job(f"s{row['k']}_D{row['D']}_nstep", rank(1), M=row["M"], inner=grown, kind="nstep", **more))
         waiting6.discard(row["D"] + "_" + str(row["k"]))
         if row["k"] == 6 and not waiting6:
             say("SOL6 DONE: every row of solution 6 has its solve at the stored M")
 
+
+if "adopt" in kw:
+    tag, pid, slot = kw["adopt"].split(":")
+    j = next(j for j in pending if j["tag"] == tag)
+    pending.remove(j)
+    p = subprocess.Popen(["wait-arriba", "pid", pid], stdout=subprocess.DEVNULL)
+    running[p.pid] = dict(j, slot=int(slot), p=p)
+    say(f"adopt {tag}: process {pid}, slot {slot}, {j['gb']:.1f} GB estimated")
 
 while pending or running:
     pending.sort(key=lambda j: j["rank"])
@@ -187,9 +198,14 @@ while pending or running:
             say(f"{j['tag']} done before")
             finish(j, "before")
             continue
+        if j["gb"] > ALONE:
+            pending.remove(j)
+            say(f"not run: {j['tag']}, {j['gb']:.1f} GB estimated, over {LIMIT:.0f} GB")
+            waiting6.discard(j["row"]["D"] + "_" + str(j["row"]["k"]))
+            continue
         if until and now() > until:
             continue
-        fits = len(running) < 3 and sum(v["gb"] for v in running.values()) + j["gb"] <= LIMIT \
+        fits = len(running) < 3 and sum(v["gb"] for v in running.values()) + j["gb"] <= (LIMIT if running else ALONE) \
             and sum(v["threads"] for v in running.values()) + j["threads"] <= THREADS
         if fits and (top is None or j["gb"] + top["gb"] <= LIMIT):
             pending.remove(j)
@@ -210,5 +226,5 @@ while pending or running:
         print(f"rc {rc}", file=log)
     finish(j, rc)
 for j in pending:
-    say(f"not run: {j['tag']}")
+    say(f"not run: {j['tag']} {j['spec']}")
 say("ALL DONE")
