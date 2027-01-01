@@ -1,0 +1,4 @@
+cut sweep (row --frac, table --frac): solution 5 claim rays, max, median, break_over_core
+D 3.5 G2w10: 111 rays for frac 0.05, 0.2, 0.5; max 0.11001 median 0.00195 break 10.10
+D 3.7 G2:    98 rays for frac 0.05, 0.2, 0.5; max 0.05040 median 0.00074 break 6.305
+row lines (all rays incl. inside the core): D 3.5 123 (0.05) 125 (0.5); D 3.7 114 both
