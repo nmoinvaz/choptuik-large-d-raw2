@@ -1,0 +1,6 @@
+start 2027-01-01 14:13:08 waves_higher.py rates C:/Users/nathan/Source/out-waves56/bg/s6_4.7_nq6400.npz 16 --cfl=0.2 --dxi=0.01 --nochecks --diss=1000 --xmin=0.0002 --iters=12 --csv=C:/Users/nathan/Source/out-waves56/rw/s6_D4.7_l16_dxi0.01_diss1000.csv
+[   222 s] D 4.700 l 16: N 853 h 0.0100 x_min 0.0002 steps/half echo 3200 (implicit) T 8.9948 nk 1729
+[   533 s]   iter 1: +1.32434+0.000i  +1.29398+0.349i  +1.20711+0.070i  +1.20711-0.070i
+[   644 s]   iter 2: +0.21943+0.220i  +0.21943-0.220i  +0.19182+0.000i  +0.18005+0.349i
+[   781 s]   iter 3: +0.95155+0.349i  +0.91726+0.000i  +0.67812+0.315i  +0.67812-0.315i
+[   896 s]   iter 4: +0.42956-0.177i  +0.42956+0.177i  +0.42850-0.204i  +0.42850+0.204i
