@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/hp/held_fit.py", line 321, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/hp/held_fit.py", line 212, in main
+    from pinning import HeldFit
+  File "~/Worktrees/choptuik-large-d/checks2-run/hp/pinning.py", line 14, in <module>
+    from hpkernel.driver import dd_add, dd_from_mp, qd_axpy   # noqa: F401 (dd_add re-exported for scan_hp)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'hpkernel'

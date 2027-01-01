@@ -1,0 +1,11 @@
+PASS (5) and (6) on 126 rings from the stored averages: largest miss 1.6e-04 (bar 1e-3)
+PASS omega = 0 on every ring: largest 6e-04 (bar 1e-3)
+PASS solution 1: rings end at 3.46266 (stored 3.46268), bound 3.46389, estimate 3.46269 (+0.00001, bar 0.012)
+PASS solution 2: rings end at 3.74123 (stored 3.7412), bound 3.75900, estimate 3.74219 (+0.00099, bar 0.012)
+PASS solution 3: rings end at 3.87048 (stored 3.87042), bound 3.94754, estimate 3.88120 (+0.01078, bar 0.012)
+PASS solution 4: rings end at 3.92747 (stored none), bound 4.09348, estimate 3.93456 (+0.00708, bar 0.012)
+PASS solutions 3 and 4 from D 3.35 to 5: omega at xi 0.8 is 2 arcoth sqrt(D-1) within 3.4e-03 (bar 0.01)
+PASS the horizon meets the center at its singular time, 13 states: within 0.0036 of the way, slope within 0.040 of the derived one (bars 0.01, 0.05)
+PASS 32 rings stand in ring_end_rings.csv, ring_map_above.csv or ring_map_complex.csv too: largest difference 8.7e-08 in xi and 8.5e-06 of the trace (bars 1e-4, 0.02)
+PASS r/T of the ring at the reversal, polar slice, just above the end: 0.580, 0.734, 0.761, 0.789 (no common value: spread above 20 %)
+all checks passed

@@ -1,0 +1,15 @@
+D 3.7, uniform: Delta(128) - Delta(256) +3.23e-15; the uniform grid's own resolution error at M 128, |Delta(128) - Delta(96)|, 3.36e-11
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/hp/tau_map_gain.py", line 1079, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/hp/tau_map_gain.py", line 1074, in main
+    return dict(selftest=selftest, check=check, plan=plan_cmd, solve=solve_cmd, cost=cost_cmd, stored=stored,
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                report=report)[a.cmd](a)
+                ~~~~~~~~~~~~~~~~~~~~~^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/hp/tau_map_gain.py", line 660, in check
+    info = kernel_info()
+  File "~/Worktrees/choptuik-large-d/checks2-run/hp/tau_map_gain.py", line 186, in kernel_info
+    import hpkernel
+ModuleNotFoundError: No module named 'hpkernel'

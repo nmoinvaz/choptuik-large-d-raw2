@@ -1,0 +1,67 @@
+ Downloading crates ...
+  Downloaded target-lexicon v0.13.6
+  Downloaded multidouble v6.0.0
+🐍 Found CPython 3.14 at ~/Source/out-checks2/venv/bin/python
+🔗 Found pyo3 bindings
+   Compiling target-lexicon v0.13.6
+   Compiling autocfg v1.5.1
+   Compiling pyo3-build-config v0.30.1
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling crossbeam-utils v0.8.23
+   Compiling pyo3-ffi v0.30.1
+   Compiling num-traits v0.2.19
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crossbeam-deque v0.8.8
+   Compiling libc v0.2.191
+   Compiling pyo3-macros-backend v0.30.1
+   Compiling syn v3.0.10
+   Compiling pyo3 v0.30.1
+   Compiling matrixmultiply v0.3.11
+   Compiling rayon-core v1.13.0
+   Compiling heck v0.5.0
+   Compiling rawpointer v0.2.1
+   Compiling pyo3-macros v0.30.1
+   Compiling num-integer v0.1.47
+   Compiling num-complex v0.4.6
+   Compiling numpy v0.30.0
+   Compiling either v1.19.0
+   Compiling once_cell v1.21.4
+   Compiling rayon v1.12.0
+   Compiling ndarray v0.17.2
+   Compiling rustc-hash v2.1.3
+   Compiling multidouble v6.0.0
+   Compiling ellrs v0.1.0 (~/Source/out-checks2/ellrs-build)
+    Finished `release` profile [optimized] target(s) in 1m 43s
+📦 Built wheel for CPython 3.14 to ~/Source/out-checks2/ellrs-build/dist/ellrs-0.1.0-cp314-cp314-manylinux_2_34_aarch64.whl
+Processing ./dist/ellrs-0.1.0-cp314-cp314-manylinux_2_34_aarch64.whl
+Installing collected packages: ellrs
+Successfully installed ellrs-0.1.0
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+ellrs neon matrixmultiply ~/Source/out-checks2/venv/lib/python3.14/site-packages/ellrs/__init__.py
+	Command being timed: "timeout 590 bash build.sh"
+	User time (seconds): 78.50
+	System time (seconds): 6.34
+	Percent of CPU this job got: 80%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:45.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 588460
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4
+	Minor (reclaiming a frame) page faults: 1306135
+	Voluntary context switches: 3997
+	Involuntary context switches: 28466
+	Swaps: 0
+	File system inputs: 30520
+	File system outputs: 568224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

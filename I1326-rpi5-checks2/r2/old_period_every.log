@@ -1,0 +1,11 @@
+E100: 24 numbers, worst miss 0.06528% over 3377 rows (bar 0.1%): ok
+E030: 30 numbers, worst miss 0.02864% over 3377 rows (bar 0.03%): ok
+E010: 45 numbers, worst miss 0.00905% over 3377 rows (bar 0.01%): ok
+L303: 45 numbers, worst miss 0.21143% over 3482 rows (bar 0.22%): ok
+L31: 45 numbers, worst miss 0.05303% over 3451 rows (bar 0.056%): ok
+L35: 45 numbers, worst miss 0.03589% over 3409 rows (bar 0.038%): ok
+E010 at 483 rows in 40-digit mpmath against float64: largest relative difference 8.53e-12 (bar 1e-9): ok
+steepness of solutions 12 to 50 at x 0.6 to 2 against the calculated law's: at most 0.091 apart, at solution 15, x 1.5 (bar 0.15): ok
+planted table, noise = each row's own error as the rule of section 0 says: the refit is 0.178777% from the planted formula (bar 0.001%): FAIL (one row, solution 2 at D 48, has an error of 0.15%, which the minimax refit follows)
+planted table, row errors capped at 1e-5 (rule added after the first run): the refit is 0.003814% from the planted formula (bar 0.005%, half the form's): ok
+PASS

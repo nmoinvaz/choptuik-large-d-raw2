@@ -1,0 +1,41 @@
+R1 planted d: truth 0.17, fit 0.17179, relative error 0.011 ok
+R1 planted k: truth 6e-05, fit 5.8923e-05, relative error 0.018 ok
+R1 planted q3: truth 2.45, fit 2.4512, relative error 0.00051 ok
+R1 planted f0: truth 33, fit 32.328, error 0.67 deg ok
+R2 planted d: truth 0.17, fit 0.17121, relative error 0.0071 ok
+R2 planted k: truth 6e-05, fit 5.8847e-05, relative error 0.019 ok
+R2 planted q3: truth 2.45, fit 2.4512, relative error 0.00051 ok
+R2 planted f_lo: truth 20, fit 21.672, error 1.7 deg ok
+R2 planted f_hi: truth 50, fit 48.971, error 1 deg ok
+R1 stored d 0.30581216, refit 0.30581216 ok
+R1 stored k 5.634424e-05, refit 5.634424e-05 ok
+R1 stored q3 2.2604221, refit 2.2604221 ok
+R1 stored f0 21.328353, refit 21.328353 ok
+R1 stored n 12, refit 12 ok
+R1 stored rms_lnA 0.49525613, refit 0.49525613 ok
+R1 stored spread_q3 0.098458922, refit 0.098458922 ok
+R1 stored spread_f0 46.7149, refit 46.7149 ok
+R1 bar ab_share: 0.6667 against the stored 0.6667 (fails its limit 0.75) ok
+R1 bar p1_median: 0.8129 against the stored 0.8129 (fails its limit 0.3) ok
+R1 bar p1_share: 0.2667 against the stored 0.2667 (fails its limit 0.8) ok
+R1 bar dips: 10 against the stored 10 (fails its limit 3) ok
+R2 stored d 0.16759135, refit 0.16759135 ok
+R2 stored k 6.5244415e-05, refit 6.5244415e-05 ok
+R2 stored q3 2.2604221, refit 2.2604221 ok
+R2 stored f_lo 23.271497, refit 23.271497 ok
+R2 stored f_hi 54.482973, refit 54.482973 ok
+R2 stored w_c 2.95, refit 2.95 ok
+R2 stored w_w 0.1, refit 0.1 ok
+R2 stored n 12, refit 12 ok
+R2 stored n_lo 6, refit 6 ok
+R2 stored n_hi 6, refit 6 ok
+R2 stored rms_lnA 0.45559156, refit 0.45559156 ok
+R2 stored spread_q3 0.098458922, refit 0.098458922 ok
+R2 stored spread_f_lo 16.561407, refit 16.561407 ok
+R2 stored spread_f_hi 63.902793, refit 63.902793 ok
+R2 bar ab_share: 0.8333 against the stored 0.8333 (passes its limit 0.75) ok
+R2 bar p1_median: 0.4303 against the stored 0.4303 (fails its limit 0.3) ok
+R2 bar p1_share: 0.9667 against the stored 0.9667 (passes its limit 0.8) ok
+R2 bar dips: 2 against the stored 2 (passes its limit 3) ok
+extrapolated features of solutions 3, 4, 5 from D <= 21 (14 sets): worst |ln m3| 0.21, |ln m1| 0.049, |chi| 1.7 deg ok
+check passed

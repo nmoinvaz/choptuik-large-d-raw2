@@ -1,0 +1,71 @@
+start 2027-01-01 01:43
+control-pass: exit 0, reported pass, expected pass
+control-fail: exit 1, reported fail, expected fail
+1/49 not run here: time limit     -9   331.4   .: python3 check_numbers.py --selftest
+2/49 pass                         0    0.5     hp: python3 formula_refit.py --selftest
+3/49 pass                         0    0.9     hp: python3 mode_qd.py selftest
+4/49 missing package: rustkernel  1    1.3     hp: python3 modecount_f64.py --check
+5/49 missing package: hpkernel    1    0.3     hp: python3 tau_map_gain.py check
+6/49 pass                         0    3.3     .: python3 hp/taylor_discs.py --selftest
+7/49 pass                         0    1.5     lean: python3 review/gen_react.py --src=../solver/newmath/mode_reaction_R.txt --check
+8/49 pass                         0    0.2     .: python3 relations.py check
+9/49 pass                         0    1.5     .: python3 relations.py selftest
+10/49 pass                         0    0.7     .: python3 solver/cauchy/horizon_rule.py check
+11/49 pass                         0    10.5    solver: python3 formula.py check
+12/49 pass                         0    10.5    solver: python3 formula.py check --file=data/formula_q11_uniform.json --digits=12
+13/49 pass                         0    10.5    solver: python3 formula.py check --file=data/formula_q24.json
+14/49 pass                         0    0.7     solver/harmony/stokes: python3 fit_eps_laws.py selftest
+15/49 pass                         0    6.2     solver/inner_amp: python3 pade_chord_arc.py selftest
+16/49 pass                         0    11.0    solver/inner_amp: python3 pade_far_poles.py --selftest
+17/49 pass                         0    6.2     solver/inner_amp: python3 pade_farend.py selftest
+18/49 pass                         0    23.4    solver/inner_amp: python3 pade_farend_w.py selftest
+19/49 pass                         0    1.2     solver/inner_amp: python3 pade_geometry.py selftest
+20/49 pass                         0    8.8     solver/inner_amp: python3 pade_second_ring.py --selftest
+21/49 pass                         0    6.4     solver/inner_amp: python3 pade_second_set.py --selftest
+22/49 fail                         1    8.6     solver/inner_amp: python3 pade_second_zero.py --selftest
+23/49 pass                         0    24.6    solver/inner_amp: python3 pade_twin_count.py --selftest
+24/49 pass                         0    17.3    solver/inner_amp: python3 pade_twin_end.py --selftest
+25/49 pass                         0    29.6    solver/inner_amp: python3 pade_twin_near.py --selftest
+26/49 pass                         0    91.2    solver/inner_amp: python3 pade_twin_peak.py --selftest
+27/49 pass                         0    58.0    solver/inner_amp: python3 pade_twin_size.py --selftest
+28/49 pass                         0    0.3     solver/inner_conv: python3 finite_dd_meeting.py selftest
+29/49 pass                         0    6.1     solver/inner_conv: python3 miss_map.py check data/miss_map.csv
+30/49 pass                         0    8.9     solver/inner_conv: python3 mode_hlu.py check
+31/49 pass                         0    4.6     solver/inner_conv: python3 phase_split.py check
+32/49 pass                         0    7.4     solver/inner_conv: python3 step_dip.py check
+33/49 pass                         0    2.4     .: python3 solver/lowd_form/pulse_forms.py selftest
+34/49 pass                         0    0.4     .: python3 solver/lowd_form/scaling.py selftest
+35/49 fail                         1    0.6     solver/matter: python3 ell_b12rs.py selftest
+36/49 pass                         0    0.3     .: python3 solver/newmath/chain_finite.py check
+37/49 pass                         0    0.2     solver/newmath: python3 flow_period.py check
+38/49 fail                         1    0.2     solver/newmath/flow_period: python3 ../flow_period.py selftest
+39/49 pass                         0    0.2     .: python3 solver/newmath/hidden_horizon.py check
+40/49 pass                         0    25.5    solver/newmath: python3 miss_shapes.py check
+41/49 fail                         1    3.9     solver/newmath: python3 period_all.py check
+42/49 fail                         1    2.9     solver/newmath: python3 period_every.py check
+43/49 pass                         0    0.1     .: python3 solver/newmath/plot_hidden_horizon.py --check
+44/49 pass                         0    0.3     solver/newmath: python3 plot_pair_pull.py --check
+45/49 pass                         0    0.1     solver/newmath: python3 ring_map_ends_plot.py --out=ring_map_ends.svg --check
+46/49 pass                         0    0.5     solver/newmath: python3 ring_map_fourth.py selftest
+47/49 pass                         0    0.3     solver/proof: python3 fit_audit.py --selftest
+48/49 pass                         0    3.3     solver/proof: python3 float64_audit.py --selftest
+49/49 pass                         0    0.3     solver/rt: python3 cone_extrap.py --selftest
+791 commands, 208 left out, 42 run by CI with the same arguments
+      9  cannot run as written
+     59  control fired
+      2  control silent
+     95  fail
+     60  left out: an argument the text does not give
+     14  left out: build
+      2  left out: long by its text
+    119  left out: raw data or an input file
+      3  left out: script not in the repository
+     10  left out: workflow loop, its values are not expanded
+      1  missing package: hpkernel
+      1  missing package: rustkernel
+      1  not run here: memory limit
+     19  not run here: time limit
+    396  pass
+table: ~/Source/out-checks2/r2/table37.csv
+run exit 0
+end 2027-01-01 01:56

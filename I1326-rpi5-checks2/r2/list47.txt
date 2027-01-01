@@ -1,0 +1,258 @@
+## inline code | notes/HELD_HARMONICS.md | also  | 
+   hp $ python3 held_fit.py check
+   last: harmonic-5 cosine coefficient (the control: it must move the column by s_5a times the plant).
+   doc: cd hp && python3 held_fit.py check RAWDIR FIT.json [--mutate=jet]
+## docstring | hp/i1107/negn_pin.py | also  | 
+   hp/i1107 $ python3 negn_pin.py --check
+   last: negn_pin.py: error: argument --check: expected one argument
+   doc: --check STATE --shift X: one pinned solve at a stored state with Delta = Delta(state) + X, judged by the bar; exit 0 if
+   doc: python3 negn_pin.py OUT --check OUT/pts/fix1_0004_z0.npz --shift 1e-4 --tag check
+## inline code | notes/STATIC_BALL.md | also  | 
+   solver/cauchy $ python3 ball_slice.py check
+   last: IndexError: list index out of range
+   doc: usage: ball_slice.py check STATE.txt.gz|STATE.npz D SOLUTION [--mutate=omega|cone]   the period against hp/data/solutions_all_D.csv, the Y and Z equations at points of the
+   doc: ball_slice.py selftest [--mutate=planted]            planted balls with known answers through the same code: r_c fixed passes, r_c tracking e^-tau and a wrong ball fail
+## docstring | solver/complexd/cut_jump.py | also  | 
+   solver/complexd $ python3 cut_jump.py --selftest
+   last: cut_jump.py: error: the following arguments are required: inputs, out
+   doc: usage: python3 cut_jump.py INPUTS OUTDIR [--mutate NAME | --selftest]
+## docstring | solver/independent_second_zero/rich_family.py | also  | 
+   solver/independent_second_zero $ python3 rich_family.py check --kind arc3 --data
+   last: IndexError: list index out of range
+   doc: python3 rich_family.py check --kind arc3 --data <dir with I82-win2's sigF_*.json> [--mutate=wrong_node]
+## inline code, script from the text | proof/A_all_box_code_review.md | also  | 
+   . $ python3 solver/inner_conv/box_code_review.py selftest
+   last: IndexError: list index out of range
+   doc: box_code_review.py selftest CENTRE.json WORKDIR      every check below and its mutation as processes, with the exit code each must give (about 15 minutes, one core, 3 GB)
+## docstring | solver/inner_conv/cut_second_review_check.py | also  | 
+   solver/inner_conv $ python3 cut_second_review_check.py selftest
+   last: cut_second_review_check.py selftest: error: the following arguments are required: --dir
+## inline code | proof/A_far_d100.md | also proof/A_far_weighted_join_review.md | 
+   solver/inner_conv $ python3 far_weighted_defect.py check
+   last: KeyError: 'fields'
+   doc: far_weighted_defect.py check --fields=F90.pkl --center=C.npz [--mutate=plain|sign|omega|norm]     X'(F(x0 + d) - F(x0)) = -d for a planted d, J 12, and G; a minute
+## docstring | solver/inner_conv/faulty_copies_89.py | also  | 
+   solver/inner_conv $ python3 faulty_copies_89.py --check
+   last: faulty_copies_89.py: error: the following arguments are required: --run, --box
+## inline code | notes/DERIVED_RATES.md | also  | 
+   solver/inner_conv $ python3 large_d_rates.py check
+   last: IndexError: list index out of range
+   doc: large_d_rates.py check STATE [--mutate=dropx|nometric]    the rates 0 and 1 and the front: lam_j = 0, j >= 1, and a1 of the front against solver/newmath/dot_slope.csv; exit 1 on a failure
+## inline code | notes/DERIVED_PERIOD.md | also  | 
+   solver/inner_conv $ python3 large_d_series.py check
+   last: IndexError: list index out of range
+   doc: large_d_series.py check STATE [--J=60 --M=21 --K=5] [--mutate=kinetic]            puts X_0 + ... + X_K e^K into the finite-D equations of conv_v.py: the residual in the powers below 20 and the first
+## inline code | notes/LOW_D_MATH.md | also  | 
+   solver/inner_conv $ python3 log_chain.py check
+   last: IndexError: list index out of range
+   doc: log_chain.py check STATE_AT_D12 [--mutate=lnc]     the tangent against differences of the residual
+## inline code | proof/A_all_modes_box.md | also proof/A_all_modes_multiplicity.md | 
+   solver/inner_conv $ python3 mode_box.py check
+   last: IndexError: list index out of range
+   doc: mode_box.py check FIELDS.npz J M                         K against the two known modes, lam = 0 and 1
+## docstring | solver/inner_conv/nk_box_numbers.py | also  | 
+   solver/inner_conv $ python3 nk_box_numbers.py --check
+   last: the run folders on macmini-m5-pro.
+   doc: nk_box_numbers.py check data SAMPLES1 [SAMPLES2 ...] [--boxes=4,5] [--raw=RAWDIR] [--mutate=nearest]
+   doc: nk_box_numbers.py extra POLY1 POLY2 POLY3 POLY4 POLY5 CENTER.json data/nk_box_extra.json [--check [--mutate=down]]
+   doc: nk_box_numbers.py extra --pair=45 POLY4 POLY5 data/nk_box_extra.json [--check [--mutate=down]]
+   doc: check: one SAMPLES folder each for the boxes from 1 on, or for the boxes --boxes names (--boxes=4,5: the folders of boxes 4 and 5). Every number of nk_box_numbers<n>.json that is in a sample is at lea
+## docstring | solver/inner_conv/nk_box_numbers.py | also  | 
+   solver/inner_conv $ python3 nk_box_numbers.py check
+   last: the run folders on macmini-m5-pro.
+   doc: nk_box_numbers.py check data SAMPLES1 [SAMPLES2 ...] [--boxes=4,5] [--raw=RAWDIR] [--mutate=nearest]
+   doc: nk_box_numbers.py extra POLY1 POLY2 POLY3 POLY4 POLY5 CENTER.json data/nk_box_extra.json [--check [--mutate=down]]
+   doc: nk_box_numbers.py extra --pair=45 POLY4 POLY5 data/nk_box_extra.json [--check [--mutate=down]]
+   doc: check: one SAMPLES folder each for the boxes from 1 on, or for the boxes --boxes names (--boxes=4,5: the folders of boxes 4 and 5). Every number of nk_box_numbers<n>.json that is in a sample is at lea
+## inline code | proof/A_all_box5_review.md | also solver/inner_conv/nk_box_record.py | 
+   solver/inner_conv $ python3 nk_box_record.py --check
+   last: ValueError: not enough values to unpack (expected 4, got 0)
+   doc: python3 nk_box_record.py n DIR N join.log --center=LOG --inverse0=LOG --code=DIR [--Jc=.. --Mc=.. --M2=.. --dN=.. --d1=..] [--check [--mutate=z]]
+   doc: --check writes nothing and exits 1 unless the stored record and rows are what the run gives; with --mutate=z, which alters the
+## docstring | solver/inner_conv/nk_box_second_table.py | also  | 
+   solver/inner_conv $ python3 nk_box_second_table.py --check
+   last: nk_box_second_table.py: error: the following arguments are required: --parts
+   doc: python3 nk_box_second_table.py --parts=CENTRE:DIR:CUT,... --out=data/nk_box_second.csv [--check]
+   doc: python3 nk_box_second_table.py --parts=CENTRE:DIR:CUT,... --start=21/5000 --out=data/nk_box_second_wide.csv [--check]
+## docstring | solver/inner_conv/review_box_tau.py | also proof/A_all_second_box_tau_review.md | 
+   solver/inner_conv $ python3 review_box_tau.py selftest
+   last: ValueError: not enough values to unpack (expected 5, got 0)
+   doc: review_box_tau.py selftest                                                                             runs every control of this file and prints the exit code each must give
+## inline code | proof/A_points_review.md | also  | 
+   . $ python3 solver/inner_conv/review_points_89.py check
+   last: IndexError: list index out of range
+   doc: review_points_89.py check CENTER.json LOG D J M M2 [--dump=COLS.npz] [--csv=FILE.csv] [--mutate=...]
+   doc: review_points_89.py check CENTER.json LOG 175 76 31 141 --dump=COLS.npz --csv=data/review_points_89.csv
+   doc: review_points_89.py check CENTER.json LOG 150 84 31 171 --csv=data/review_points_89.csv
+## docstring | solver/inner_conv/six_poly.py | also  | 
+   . $ python3 solver/inner_conv/six_poly.py --check --write --main=main.csv
+   last: FileNotFoundError: [Errno 2] No such file or directory: 'main.csv'
+   doc: python3 solver/inner_conv/six_poly.py --check [--main=CSV] [--only=held,table,direct] [--write=CSV] [--mutate=node]
+   doc: python3 solver/inner_conv/six_poly.py --check --write --main=main.csv          nodes_six_misses.csv (exit 1: the march rows of D 62 to 72)
+## docstring | solver/matter/axi_compare.py | also  | 
+   solver/matter $ python3 axi_compare.py --check
+   last: both must fail.
+## docstring | solver/matter/axi_converge.py | also  | 
+   solver/matter $ python3 axi_converge.py --check
+   last: --check compares with the stored table and does not write. --stored judges the stored table without running anything.
+   doc: python3 axi_converge.py BIN solver/matter/data/axi_converge.csv [--check] [--stored] [--mutate=coarse|cut]
+   doc: --check compares with the stored table and does not write.  --stored judges the stored table without running anything.
+## inline code | notes/AXI_COLLAPSE.md | also  | 
+   solver/matter $ python3 axi_growth.py check
+   last: and --mutate=pstar moves its p* by 0.01; both must fail.
+   doc: python3 axi_growth.py plot solver/matter/data/axi_growth.csv solver/matter/data/axi_growth.svg [--check]
+   doc: python3 axi_growth.py check solver/matter/data/axi_growth.csv solver/matter/data/axi_growth_runs.csv
+## docstring | solver/matter/axi_rates.py | also  | 
+   solver/matter $ python3 axi_rates.py --check
+   last: solver/matter/data/axi_eps0.01_D3.8_rates.csv.
+   doc: python3 axi_rates.py below WORK PROFILE.csv RATES.csv [--D ...] [--check] [--mutate=sign|delta]
+## inline code, script from the text | notes/AXI_COLLAPSE.md | also  | 
+   . $ python3 solver/matter/axi_tests.py --check
+   last: FileNotFoundError: [Errno 2] No such file or directory: '--check'
+   doc: python3 axi_tests.py BIN --check    run all and compare with the stored table instead of writing it
+## docstring | solver/matter/compare_published_matter.py | also  | 
+   solver/matter $ python3 compare_published_matter.py --check
+   last: tenth digit to the first row's ours before the comparison, which must then fail.
+   doc: python3 solver/matter/compare_published_matter.py RAW --check [--mutate=ours]
+## inline code | matter/COMPLEX_CRITICAL.md | also  | 
+   solver/matter $ python3 complex_imag.py check
+   last: IndexError: list index out of range
+   doc: python3 complex_imag.py check STATE.npz                     background reconstruction, series, lambda = 0 mode
+   doc: python3 complex_imag.py selftest                             the winding code on a synthetic g
+## inline code | matter/COMPLEX_IMAG_DD.md | also  | 
+   solver/matter $ python3 complex_imag_dd.py check
+   last: IndexError: list index out of range
+   doc: python3 complex_imag_dd.py check STATE.npz [--dd=N] [--tol=1e-20] [--K=32] [--out=F]
+   doc: python3 complex_imag_dd.py selftest            the banded LU against numpy and mpmath, with a mutated control
+## code block | solver/matter/SPEED_ELL1.md | also  | 
+   solver/matter $ python3 ell_b12rs.py check
+   last: IndexError: list index out of range
+   doc: python ell_b12rs.py check STUB.jsonl STATE.npy D LAMS [--mutate=nolam|harm] [--lu=scipy|native] [--threads=T[,T2..]]
+   doc: python ell_b12rs.py selftest [--mutate=nolam|harm]
+## docstring | solver/matter/ell_ddm.py | also  | 
+   solver/matter $ python3 ell_ddm.py check
+   last: ell_ddm.py: error: the following arguments are required: state, D, kc, lam
+   doc: python ell_ddm.py selftest [--mutate=slices|ops]
+   doc: python ell_ddm.py check|sshres|det|root ... [--mutate=lam|hionly]   (lam: tangents without lambda; hionly: every
+   doc: check and sshres take --Ks K --u0 U (default 30 and 0.04, the records' horizon series)
+## docstring | solver/matter/ell_eigs.py | also  | 
+   solver/matter $ python3 ell_eigs.py --check
+   last: ell_eigs.py: error: the following arguments are required: state, D, kc, lam1
+   doc: --eps is mode_matrix_c's relative differencing step. At k_c 47, D 17.5, check (a) gives 2.1e-6 at 1e-7 (roundoff,
+   doc: --check, on the state, before the rest (--check_only: the checks and the timings alone):
+## inline code | solver/matter/SPEED_ELL1.md | also  | 
+   solver/matter $ python3 ell_fastdd.py check
+   last: IndexError: list index out of range
+   doc: python ell_fastdd.py check STUB.jsonl STATE.npy D LAM [--mutate=nolam|jround] [--hybrid=1]
+   doc: python ell_fastdd.py selftest [--mutate=nolam|jround]
+## inline code | solver/matter/SPEED_ELL1.md | also  | 
+   solver/matter $ python3 ell_fastm.py check
+   last: IndexError: list index out of range
+   doc: python ell_fastm.py check STUB.jsonl STATE.npy D LAM [--blocks=0,1,12] [--basis=coef|jac|grid] [--mutate=nolam]
+   doc: python ell_fastm.py selftest [--mutate=nolam|coef|dcol]
+## inline code | notes/WHICH_SOLUTION.md | also  | 
+   solver/matter $ python3 one_strength.py check
+   last: KeyError: 'cone'
+   doc: one_strength.py check --in=DIR --cone=FILE [--mutate=floor|drop|noise]  (exit 1 on a missed bar)
+## inline code | notes/WHY_TWO_LOBES.md | also  | 
+   solver/newmath $ python3 cone_match.py check
+   last: KeyError: 'd5'
+   doc: python3 cone_match.py check --d5=STATE [--mutate=coupling|cone|parity|planted]   # controls; 1 with a mutation
+## inline code | proof/FRONT_SLOPE.md | also  | 
+   solver/newmath $ python3 front_slope.py check
+   last: IndexError: list index out of range
+   doc: front_slope.py check STATE [--J=44 --M=13 --s=0.6] [--mutate=r1|rE|g|gauge]     the two identities symbolically, a1 of STATE (solution 1) against the fit of
+## inline code | notes/RING_MAP.md | also  | 
+   solver/newmath $ python3 ring_map.py check
+   last: KeyError: 'out'
+   doc: ring_map.py check --raw=CLONE --out=DIR --waves=wave_lobes_rates.csv [--mutate=phase|neighbor|real]
+## docstring | solver/proof/b7_M3.py | also proof/B7_M3.md | 
+   solver/proof $ python3 b7_M3.py check
+   last: KeyError: 'adj'
+   doc: python3 b7_M3.py check  --M=3 --adj=adj.json --box=box.json    chi against n0_margin.py's scipy adjoint at the centre (not rigorous; exit 1 if a ball misses it)
+## inline code | proof/B_chain.md | also  | 
+   solver/proof $ python3 b7_adjoint.py check
+   last: KeyError: 'adj'
+   doc: python3 b7_adjoint.py check --adj=b7_adjoint_point.json                       chi vs a double-precision forward
+   doc: python3 b7_adjoint.py check --adj=... --mutate=transpose     uses [J_k]^-1 in place of [J_k]^-T: must FAIL
+## inline code, script from the text | proof/J_arc_review.md | also  | 
+   solver/proof $ python3 jarc_cert.py check
+   last: REFUSED: --rec=record.jsonl is needed
+   doc: python3 jarc_cert.py --M=3 --L0=82 --rec=lc_arc_record.jsonl [--box=uniq|m1:2e-6|B] [--check=chk.json] [--json=out.json]
+## docstring | solver/proof/lemma6b1_cover.py | also  | 
+   solver/proof $ python3 lemma6b1_cover.py check --drop=j,k
+   last: ValueError: invalid literal for int() with base 10: 'j'
+   doc: python3 lemma6b1_cover.py check [--json=out.json]     the gluing and covering checks over the saved runs
+   doc: python3 lemma6b1_cover.py check --drop=j,k            mutation test of the gluing check: tile (j, k) left out;
+## docstring | solver/proof/m9_pilot.py | also notes/P6_scope.md | 
+   solver/proof $ python3 m7_zero_mp.py check
+   last: KeyError: 'zero'
+   doc: --M=5 (or 3) runs run, check and structure on that M's system (certify_M.py's, from certify_M.START[M] by default);
+   doc: python3 m7_zero_mp.py check [--M=7] --zero=data/M7_zero_mp.json [--rho=0.2 --xi1=0.3 --mixed]
+## inline code | notes/P6_scope.md | also  | 
+   solver/proof $ python3 m7_zero_mp.py check --out
+   last: KeyError: 'zero'
+   doc: --M=5 (or 3) runs run, check and structure on that M's system (certify_M.py's, from certify_M.START[M] by default);
+   doc: python3 m7_zero_mp.py check [--M=7] --zero=data/M7_zero_mp.json [--rho=0.2 --xi1=0.3 --mixed]
+## docstring | solver/proof/route3_abs.py | also  | 
+   solver/proof $ python3 route3_abs.py --check
+   last: IndexError: list index out of range
+   doc: --check F [F17]           rule 3 (--mutate=abs_plant adds 3 x bound at four j: must fail): soundness of one step: tables below nu, bound >= table at nu = 7..13 (15, 17 from F17)
+## inline code | notes/P6_route3.md | also solver/proof/route3_late.py | 
+   solver/proof $ python3 route3_late.py --check
+   last: IndexError: list index out of range
+   doc: python3 route3_late.py --check F         the stages against the tables: every majorant at every nu = 3..11 and j <= 800, with the sizes
+   doc: --mutate=c2small (the same), --mutate=Asmall (A_k, B_k / 100 in B8+: --check), --mutate=Wsmall (Lemma W1's bound / 8: --verdict), --mutate=P2 (P_2 doubled in the exact q: rule 2), --mutate=lplant (3 x
+## inline code | notes/P6_route3.md | also  | 
+   solver/proof $ python3 route3_late.py --check tables_K13_J800.json
+   last: FileNotFoundError: [Errno 2] No such file or directory: 'tables_K13_J800.json'
+   doc: python3 route3_late.py --check F         the stages against the tables: every majorant at every nu = 3..11 and j <= 800, with the sizes
+   doc: --mutate=c2small (the same), --mutate=Asmall (A_k, B_k / 100 in B8+: --check), --mutate=Wsmall (Lemma W1's bound / 8: --verdict), --mutate=P2 (P_2 doubled in the exact q: rule 2), --mutate=lplant (3 x
+## inline code | notes/RT_FORMULATION.md | also solver/rt/rt_dd.py | 
+   solver/rt $ python3 rt_dd.py --check
+   last: rt_dd.py: error: argument --check: expected one argument
+   doc: python3 solver/rt/rt_dd.py --check STATE.npz [--D D] [--grid NtxN] [--horizon K] [--centre Kc]
+   doc: --check (the product's test, criteria written before the first run): at the state, resampled in f64 to --grid when
+## docstring | hp/i1153/m_wall.py | also  | 
+   hp/i1153 $ python3 m_wall.py --selftest
+   last: unknown command --selftest
+## docstring | hp/plan_auto_gain.py | also notes/LOW_D_SPEEDUP.md | 
+   hp $ python3 plan_auto_gain.py --check
+   last: plan_auto_gain.py: error: the following arguments are required: cmd
+   doc: cd hp && python3 plan_auto_gain.py planted [--check data/plan_auto/planted.txt] [--write F] [--mutate n]
+   doc: cd hp && python3 plan_auto_gain.py selftest
+## inline code, script from the text | proof/P5_scope.md | also  | 
+   solver/inner_stokes $ python3 complex_amp.py check
+   last: IndexError: list index out of range
+   doc: python3 complex_amp.py --M=3 check            the checks of #363 with their mutations (exit 1 on a failure)
+## docstring | solver/matter/axi_thresholds.py | also  | 
+   solver/matter $ python3 axi_thresholds.py --check
+   last: rows of eps = 0.1 and 0.5 and --mutate=round divides by the round p* of the pulse moved by 1 %; both must fail.
+## docstring | solver/newmath/wave_lobes.py | also  | 
+   solver/newmath $ python3 wave_lobes.py check --out=solver/newmath/wave_lobes_checks.csv
+   last: FileNotFoundError: [Errno 2] No such file or directory: 'solver/newmath/wave_lobes_checks.csv'
+   doc: wave_lobes.py check --out=solver/newmath/wave_lobes_checks.csv [--mutate=mass|phase]
+## inline code, script from the text | notes/QUADRATIC_FORMULA.md | also  | 
+   solver/quadform $ python3 algfit.py check
+   last: 1963, IEEE Trans. Autom. Control 8, 56.
+   doc: cd solver/quadform && python3 algfit.py selftest [--mutate=coef]
+## inline code, script from the text | notes/RT_FORMULATION.md | also  | 
+   solver/rt $ python3 rt_low.py check
+   last: I1326-low5-mm5 in the second repository; it exits 1 when a point fails, and the file holds the others.
+   doc: rt_low.py table OUT... [--write=CSV] [--series=CSV] [--mutate=jump|check|end|constraint]      the points that count; exit 1 if a check fails
+   doc: --mutate: jump moves one value by 1e-4, check moves one second value by 2e-6, end drops the last second setting, constraint raises one
+## docstring | solver/series_digits.py | also  | 
+   solver $ python3 series_digits.py --check
+   last: IndexError: list index out of range
+   doc: cd solver/data && python3 ../series_digits.py --check ../../notes/FORMULA_FORMS.md [--mutate=digit|unit|spread]
+   doc: cd solver/data && python3 ../series_digits.py --selftest [--mutate=planted|sign|budget]    exit 0 iff every criterion holds
+   doc: --check, per series (Delta: 11 values, gamma: 10 and the fixed 1/2):
+## inline code | proof/FORMAL.md | also lean/review/gen_react.py | 
+   lean/review $ python3 gen_react.py --check
+   last: AssertionError
+   doc: python3 review/gen_react.py --src=<mode_reaction_R.txt> --check    exit 0 when the file on disk is what the source gives
+   doc: --mutate=coef | drop | sign   changes one term of the output: --check exits 1
+## inline code | notes/CONNECTION_LAWS.md | also  | 
+   solver/inner_conv $ python3 miss_map.py check
+   last: IndexError: list index out of range
+   doc: miss_map.py check MAP.csv [--mutate=conj|shift]   each solution is the one point its cell circles; exit 1 otherwise

@@ -1,0 +1,48 @@
+cwd	command	state	detail
+hp	python3 held_fit.py check	arguments added in the note	not run: needs hpkernel
+hp/i1107	python3 negn_pin.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/cauchy	python3 ball_slice.py check	arguments added in the note	exit 0, controls 1
+solver/complexd	python3 cut_jump.py --selftest	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/independent_second_zero	python3 rich_family.py check --kind arc3 --data	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+.	python3 solver/inner_conv/box_code_review.py selftest	left: over the limits	3 GB, about 15 min
+solver/inner_conv	python3 cut_second_review_check.py selftest	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/inner_conv	python3 far_weighted_defect.py check	left: its input is not stored	F90.pkl of far_weighted_cert.py fields
+solver/inner_conv	python3 faulty_copies_89.py --check	left: the docstring gives no arguments	its argparse requires --run and --box
+solver/inner_conv	python3 large_d_rates.py check	no change: the same note already writes the full command	DERIVED_RATES.md
+solver/inner_conv	python3 large_d_series.py check	no change: the same note already writes the full command	DERIVED_PERIOD.md
+solver/inner_conv	python3 log_chain.py check	arguments added in the note	exit 0, control 1
+solver/inner_conv	python3 mode_box.py check	left: its input is not stored	field file of mode_box.py fields
+solver/inner_conv	python3 nk_box_numbers.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/inner_conv	python3 nk_box_numbers.py check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/inner_conv	python3 nk_box_record.py --check	left: the note names no inputs	box folder, three logs, code folder
+solver/inner_conv	python3 nk_box_second_table.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/inner_conv	python3 review_box_tau.py selftest	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+.	python3 solver/inner_conv/review_points_89.py check	left: over the limits	2956 s, 2.5 GB
+.	python3 solver/inner_conv/six_poly.py --check --write --main=main.csv	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/matter	python3 axi_compare.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/matter	python3 axi_converge.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/matter	python3 axi_growth.py check	arguments added in the note	exit 1 as the note says (5 of 8), control 1 (0 of 8)
+solver/matter	python3 axi_rates.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+.	python3 solver/matter/axi_tests.py --check	left: needs a built program	axi_tests.py BIN
+solver/matter	python3 compare_published_matter.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/matter	python3 complex_imag.py check	arguments added in the note	exit 0, control 0: no pass bar in check mode
+solver/matter	python3 complex_imag_dd.py check	arguments added in the note	exit 0, control 0: no pass bar in check mode
+solver/matter	python3 ell_b12rs.py check	no change: the same note already writes the full command	SPEED_ELL1.md
+solver/matter	python3 ell_ddm.py check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/matter	python3 ell_eigs.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/matter	python3 ell_fastdd.py check	arguments added in the note	exit 0, control 1
+solver/matter	python3 ell_fastm.py check	arguments added in the note	exit 0, control 1
+solver/matter	python3 one_strength.py check	no change: the same note already writes the full command	WHICH_SOLUTION.md
+solver/newmath	python3 cone_match.py check	arguments added in the note	exit 0, control 1
+solver/newmath	python3 front_slope.py check	no change: the same note already writes the full command	FRONT_SLOPE.md
+solver/newmath	python3 ring_map.py check	no change: the same note already writes the full command	RING_MAP.md
+solver/proof	python3 b7_M3.py check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/proof	python3 b7_adjoint.py check	no change: the same note already writes the full command	B_chain.md
+solver/proof	python3 jarc_cert.py check	not a command: a formula in backticks	J_arc_review.md
+solver/proof	python3 lemma6b1_cover.py check --drop=j,k	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/proof	python3 m7_zero_mp.py check	no change: the same note already writes the full command	P6_scope.md
+solver/proof	python3 m7_zero_mp.py check --out	no change: the same note already writes the full command	P6_scope.md
+solver/proof	python3 route3_abs.py --check	no note to mend: quoted in the script's docstring, whose usage lines give the form	
+solver/proof	python3 route3_late.py --check	no change: the same note already writes the full command	P6_route3.md
+solver/proof	python3 route3_late.py --check tables_K13_J800.json	no change: the same note already writes the full command	P6_route3.md
+solver/rt	python3 rt_dd.py --check	no change: the same note already writes the full command	RT_FORMULATION.md

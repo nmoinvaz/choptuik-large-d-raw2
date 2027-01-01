@@ -1,0 +1,18 @@
+ok   a6-11: a planted bend of the data's size helps in 1.00 of 10 seeds (bar 0.8)
+ok   a6-11: planted scatter helps in 0.00 of 10 seeds (bar 0.05)
+ok   a15-50: a planted bend of the data's size helps in 1.00 of 10 seeds (bar 0.8)
+ok   a15-50: planted scatter helps in 0.00 of 10 seeds (bar 0.05)
+ok   b: a planted bend of the data's size helps in 1.00 of 10 seeds (bar 0.8)
+ok   b: planted scatter helps in 0.00 of 10 seeds (bar 0.05)
+ok   f: a planted bend of the data's size helps in 1.00 of 10 seeds (bar 0.8)
+ok   f: planted scatter helps in 0.00 of 10 seeds (bar 0.05)
+ok   a6-11: the real table helps (3.1% to 0.00471%)
+ok   a6-11: with row labels shuffled it helps in 0.000 of 100 shuffles (bar 0.05)
+ok   a15-50: the real table helps (0.57% to 0.00852%)
+ok   a15-50: with row labels shuffled it helps in 0.000 of 100 shuffles (bar 0.05)
+ok   b: the real table helps (0.0616% to 0.00692%)
+ok   b: with row labels shuffled it helps in 0.000 of 100 shuffles (bar 0.05)
+second implementation, a6-11, v = 1/k, 274 values: worst rule 3.117%, worst bend 0.03867%; the first: rule 3.117%, bend 0.01383%
+ok (bar: the bend at most half the rule, the rule equal to the first's, the bend within a factor 3 of the first's)
+ok   the second implementation of entry a agrees
+PASS

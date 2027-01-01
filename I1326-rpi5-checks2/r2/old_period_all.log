@@ -1,0 +1,20 @@
+ok   A: the refit from the tables equals the stored 24 coefficients to 0.0e+00 (bar 1e-8)
+ok   A: the stored coefficients reproduce every row to 0.0080% (bar 0.02%)
+ok   A: worst left-out miss 0.00854% on the scan folds (loo15), bar 0.01%
+ok   A: worst on the confirmation folds 0.00730% (up), bar 0.01%
+ok   B01: the refit from the tables equals the stored 20 coefficients to 0.0e+00 (bar 1e-8)
+ok   B01: the stored coefficients reproduce every row to 0.1204% (bar 0.13%)
+ok   B01: worst left-out miss 0.07757% on the scan folds (loo4), bar 0.1%
+ok   B01: worst on the confirmation folds 0.07717% (up), bar 0.1%
+ok   B003: the refit from the tables equals the stored 31 coefficients to 0.0e+00 (bar 1e-8)
+ok   B003: the stored coefficients reproduce every row to 0.0094% (bar 0.03%)
+ok   B003: worst left-out miss 0.01052% on the scan folds (t1), bar 0.03%
+ok   B003: worst on the confirmation folds 0.02139% (far), bar 0.03%
+ok   planted table of A: refit within 1.26 propagated sigmas of the planted formula on a grid (bar 4), worst row 3.8 sigma (bar 5)
+ok   planted table of B01: refit within 1.04 propagated sigmas of the planted formula on a grid (bar 4), worst row 3.8 sigma (bar 5)
+ok   planted table of B003: refit within 1.15 propagated sigmas of the planted formula on a grid (bar 4), worst row 3.8 sigma (bar 5)
+ok   467 table rows from solutions_all_D.csv equal their source: 0 differ
+ok   the stored forecasts equal the code's values to 6.3e-07 (bar 2e-6, the CSV's 6 digits)
+ok   a second evaluation (plain lists and math, no numpy) of the stored coefficients equals the forecasts to 9.5e-07 (bar 2e-6)
+ok   the 4 rows the table marks suspect miss by 0.447% or more (bar: above 5 times 0.01%)
+PASS

@@ -1,0 +1,5 @@
+selftest R1: the poles-only d_P and nearest poles equal pade_record's bit for bit on 6 plants: True (largest difference 0.0e+00; pass = 0)
+selftest R2: radial curves equal ring_curve's bit for bit (64 positions x L 0.3, 0.6 x 2 mains): True; horizontal curves have A = Q - L exactly: True
+selftest R2: exact moments of horizontal and 30 deg segments against mpmath.quad at k = 0, 7, 15, 22, 31: max rel diff 2.4e-56 (pass < 1e-40)
+selftest R3: three point masses' moments against the mean of the tiny-segment limits at k = 0, 7, 15, 22, 31: max rel diff 8.7e-30 (pass < 1e-20)
+selftest: PASS

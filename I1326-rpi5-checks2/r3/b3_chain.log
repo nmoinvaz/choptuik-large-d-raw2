@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/b3_chain_check.py", line 574, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/b3_chain_check.py", line 570, in main
+    return dict(rvb7=cmd_rvb7, kframe=cmd_kframe, check=cmd_check, kappa=cmd_kappa, h8list=cmd_h8list, compare=cmd_compare, trace=cmd_trace)[CMD]()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/b3_chain_check.py", line 255, in cmd_check
+    ok, why = WAIVERS[(rule, link, rec)]({"link": link, "record": rec}, ctx)
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/b3_chain_check.py", line 92, in waiver_h8
+    cx = {r["L0"]: r for r in h8_list(MAP.load_json(os.path.join(raw, MAP.RAW_CX, "b8", "h8_cx_1.5e-9.json")))}
+                                      ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Worktrees/choptuik-large-d/checks2-run/solver/proof/b3_chain_map.py", line 157, in load_json
+    with open(p) as fh:
+         ~~~~^^^
+FileNotFoundError: [Errno 2] No such file or directory: '~/Source/choptuik-large-d-raw/I364-b7m3-cx-sprite/b8/h8_cx_1.5e-9.json'

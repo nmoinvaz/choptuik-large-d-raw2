@@ -1,0 +1,50 @@
+of37	status	exit	seconds	cwd	command	last_line
+1	not run here: time limit	-9	331.4	.	python3 check_numbers.py --selftest	selftest: 38 of 38 input mutations rejected (gamma_large_limit: the reading at the highest D moved by 1e-20; gamma_large_limit: 1e-12 log(n)/n^2 added to every reading; gamma_large_forecasts: each for
+1	pass	0	0.5	hp	python3 formula_refit.py --selftest	selftest: pass
+1	pass	0	0.9	hp	python3 mode_qd.py selftest	selftest: planted det (mpmath, 200 digits) sign -1 ln -54.849722004; qd -1 -54.849722004 (PASS); qd equilibrated -1 -54.849722004 (PASS); control update_dd +1 -20.167079025 (fires)
+1	missing package: rustkernel	1	1.3	hp	python3 modecount_f64.py --check	ModuleNotFoundError: No module named 'rustkernel'
+1	missing package: hpkernel	1	0.3	hp	python3 tau_map_gain.py check	ModuleNotFoundError: No module named 'hpkernel'
+1	pass	0	3.3	.	python3 hp/taylor_discs.py --selftest	selftest passed
+0	pass	0	1.5	lean	python3 review/gen_react.py --src=../solver/newmath/mode_reaction_R.txt --check	ok: file matches regeneration True; terms read back to the source's R1, R2 and linear in (f, w, a): True
+0	pass	0	0.2	.	python3 relations.py check	202 relations: PASS. No list of graphs found: only the form of their identifiers is checked
+0	pass	0	1.5	.	python3 relations.py selftest	11 mutations, without effect: none
+1	pass	0	0.7	.	python3 solver/cauchy/horizon_rule.py check	check passed
+1	pass	0	10.5	solver	python3 formula.py check	first 5 terms: Delta max err D>=10 8.8e-02, D>=20 4.4e-03; gamma 8.9e-02, 4.8e-03
+1	pass	0	10.5	solver	python3 formula.py check --file=data/formula_q11_uniform.json --digits=12	first 5 terms: Delta max err D>=10 8.8e-02, D>=20 4.4e-03; gamma 8.9e-02, 4.8e-03
+1	pass	0	10.5	solver	python3 formula.py check --file=data/formula_q24.json	first 5 terms: Delta max err D>=10 8.8e-02, D>=20 4.4e-03; gamma 8.9e-02, 4.8e-03
+1	pass	0	0.7	solver/harmony/stokes	python3 fit_eps_laws.py selftest	ok planted free exponent recovered by the scan over p best p = 1.200
+1	pass	0	6.2	solver/inner_amp	python3 pade_chord_arc.py selftest	selftest: PASS
+1	pass	0	11.0	solver/inner_amp	python3 pade_far_poles.py --selftest	selftest: PASS
+1	pass	0	6.2	solver/inner_amp	python3 pade_farend.py selftest	selftest: PASS
+1	pass	0	23.4	solver/inner_amp	python3 pade_farend_w.py selftest	selftest: PASS
+1	pass	0	1.2	solver/inner_amp	python3 pade_geometry.py selftest	selftest: PASS
+1	pass	0	8.8	solver/inner_amp	python3 pade_second_ring.py --selftest	selftest: PASS
+1	pass	0	6.4	solver/inner_amp	python3 pade_second_set.py --selftest	selftest: PASS
+1	fail	1	8.6	solver/inner_amp	python3 pade_second_zero.py --selftest	selftest: FAIL
+1	pass	0	24.6	solver/inner_amp	python3 pade_twin_count.py --selftest	selftest: PASS
+1	pass	0	17.3	solver/inner_amp	python3 pade_twin_end.py --selftest	selftest: PASS
+1	pass	0	29.6	solver/inner_amp	python3 pade_twin_near.py --selftest	selftest: PASS
+1	pass	0	91.2	solver/inner_amp	python3 pade_twin_peak.py --selftest	selftest: PASS
+1	pass	0	58.0	solver/inner_amp	python3 pade_twin_size.py --selftest	selftest: PASS
+1	pass	0	0.3	solver/inner_conv	python3 finite_dd_meeting.py selftest	PASS: the degree 3 zero is 0.0e+00 from the planted 38.8
+0	pass	0	6.1	solver/inner_conv	python3 miss_map.py check data/miss_map.csv	ok: 5 meeting points for solutions 1 to 5, 0 solves failed of 4949
+1	pass	0	8.9	solver/inner_conv	python3 mode_hlu.py check	PASS: largest difference over its limit 4.0e-02
+0	pass	0	4.6	solver/inner_conv	python3 phase_split.py check	ok solution 3 at D 9, 11, 16, 24 and 34, none of them fitted: largest miss of the period 0.443 % (solution 3, D 16), bar 0.5 %
+0	pass	0	7.4	solver/inner_conv	python3 step_dip.py check	ok crossing of k and k + 1, the law's D less the solved one: k 3 +12.0 %, k 5 +7.4 %, k 7 +5.4 %, k 10 +3.8 %
+1	pass	0	2.4	.	python3 solver/lowd_form/pulse_forms.py selftest	selftest PASS
+1	pass	0	0.4	.	python3 solver/lowd_form/scaling.py selftest	selftest PASS
+1	fail	1	0.6	solver/matter	python3 ell_b12rs.py selftest	AttributeError: module 'ellrs' has no attribute 'Block12'
+1	pass	0	0.3	.	python3 solver/newmath/chain_finite.py check	planted power series recovered: yes; real data 28 series, worst 4-term residual 5.46e-05 (k 3, m 0, omega), bar 1e-04
+0	pass	0	0.2	solver/newmath	python3 flow_period.py check	PASS
+0	fail	1	0.2	solver/newmath/flow_period	python3 ../flow_period.py selftest	FileNotFoundError: [Errno 2] No such file or directory: '~/Worktrees/choptuik-large-d/checks2-run/solver/newmath/flow_period/target/release/flow_period'
+0	pass	0	0.2	.	python3 solver/newmath/hidden_horizon.py check	all checks passed
+1	pass	0	25.5	solver/newmath	python3 miss_shapes.py check	PASS
+1	fail	1	3.9	solver/newmath	python3 period_all.py check	1 FAILED
+1	fail	1	2.9	solver/newmath	python3 period_every.py check	6 FAILED
+0	pass	0	0.1	.	python3 solver/newmath/plot_hidden_horizon.py --check	PASS 46 of 46 and 32 of 32 dots, 78 of 78 values found in the picture
+1	pass	0	0.3	solver/newmath	python3 plot_pair_pull.py --check	pair_pull.svg is current
+0	pass	0	0.1	solver/newmath	python3 ring_map_ends_plot.py --out=ring_map_ends.svg --check	check: marks at the D of their titles to 5.3e-05; 0 off by more than 2e-3
+0	pass	0	0.5	solver/newmath	python3 ring_map_fourth.py selftest	ok
+1	pass	0	0.3	solver/proof	python3 fit_audit.py --selftest	SELFTEST PASS
+1	pass	0	3.3	solver/proof	python3 float64_audit.py --selftest	SELFTEST PASS
+1	pass	0	0.3	solver/rt	python3 cone_extrap.py --selftest	PASS

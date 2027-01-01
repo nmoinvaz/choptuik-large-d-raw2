@@ -1,0 +1,2 @@
+ball_slice	solver/cauchy	python3 ball_slice.py check ~/Source/out-checks2/in/raw/I1326-lowd-mm5/series/s3/states/s3_D8.5_M33_J1000.txt.gz 8.5 3	1	20	1 FAILED
+ball_slice_control	solver/cauchy	python3 ball_slice.py check ~/Source/out-checks2/in/raw/I1326-lowd-mm5/series/s3/states/s3_D8.5_M33_J1000.txt.gz 8.5 3 --mutate=omega	1	20	1 FAILED

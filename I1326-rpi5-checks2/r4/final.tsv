@@ -1,0 +1,9 @@
+index_write	make_doc_index.py write	0	wrote notes/README.md (253 notes) and SOFTWARE.md's folder list
+wrap	wrap_prose.py --since origin/main	0	0 of 451 files gained prose lines over 120 since origin/main
+lint	proof_status_lint.py	0	proof_status_lint: 0 lines listed, 59 results in the reference
+links	check_links.py	0	4599 links checked, 0 broken (40 in quoted proposal text, also resolved from the root); 0 split table rows
+index	make_doc_index.py check	0	check: pass
+la_sites	check_la_sites.py	0	check_la_sites: 408 files (380 under solver/proof, 28 outside it), 3638 sites, 3638 exempt (132 in the 30 files of the claim of #1159, 3506 outside it), 0 left, 0 stale exemptions, 0 false premises
+csv_makers	check_csv_makers.py	0	1418 tracked CSVs: 1317 named by a script, 178 covered by the registry (78 by both), 157 registry rows
+relations	relations.py check	0	202 relations: PASS. No list of graphs found: only the form of their identifiers is checked
+numbers	check_numbers.py	0	3326 of 3326 checks pass

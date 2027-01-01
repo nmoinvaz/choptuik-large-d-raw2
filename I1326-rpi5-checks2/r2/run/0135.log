@@ -1,0 +1,10 @@
+ok   circles recover x0 + i y0 of a planted pair (residual 2.7e-94)
+ok   circles with one radius moved by 20% leave a residual of 0.1 or more (control; residual 1.54)
+ok   LOO rule picks n within 1 of 9 on a planted degree-9 polynomial (n = 9)
+ok   `noloo` takes n_max instead (n = 26)
+ok   hi/lo: misfit of an exact cubic 4.1 sigma, 11.6 sigma with `nohilo` (control: at least 2 times larger)
+ok   weights: a mixed-sigma window is recovered to 1.5e-16 weighted, 2.8e-10 with `noweights` (control)
+ok   P1 under A, mutate=none: consistent at both centers is True [True, True]
+ok   P1 under A, mutate=scramble: consistent at both centers is False [False, False]
+note P1 under A, mutate=noweights: ['consistent', 'consistent'] (sigma is the 1e-16 floor on every row at D >= 8, so the weights are uniform there; not a pass condition)
+selftest passed

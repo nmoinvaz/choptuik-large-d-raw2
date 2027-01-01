@@ -1,0 +1,2 @@
+ell_fastdd	solver/matter	python3 ell_fastdd.py check ~/Source/out-checks2/in/raw/I1102-mac/in/l1kc55F1025.jsonl ~/Source/out-checks2/in/raw/I1102-mac/in/sol_l1kc55F1025_D18.125000.npy 18.125 1.775 --hybrid=1	0	965	check: PASS
+ell_fastdd_control	solver/matter	python3 ell_fastdd.py check ~/Source/out-checks2/in/raw/I1102-mac/in/l1kc55F1025.jsonl ~/Source/out-checks2/in/raw/I1102-mac/in/sol_l1kc55F1025_D18.125000.npy 18.125 1.775 --hybrid=1 --mutate=nolam	1	908	check: FAIL

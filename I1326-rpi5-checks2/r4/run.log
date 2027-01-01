@@ -1,0 +1,26 @@
+control-pass: exit 0, reported pass, expected pass
+control-fail: exit 1, reported fail, expected fail
+1/5 missing package: hpkernel    1    0.3     hp: python3 held_fit.py check . data/held_fit.json
+2/5 fail                         1    0.2     solver/matter: python3 axi_growth.py check data/axi_growth.csv data/axi_growth_runs.csv
+3/5 pass                         0    17.7    solver/matter: python3 ell_b12rs.py selftest
+4/5 control fired                1    17.7    solver/matter: python3 ell_b12rs.py selftest --mutate=harm
+5/5 control fired                1    18.0    solver/matter: python3 ell_b12rs.py selftest --mutate=nolam
+793 commands, 214 left out, 42 run by CI with the same arguments
+      9  cannot run as written
+     59  control fired
+      2  control silent
+     89  fail
+     60  left out: an argument the text does not give
+     14  left out: build
+      3  left out: long by its text
+    124  left out: raw data or an input file
+      3  left out: script not in the repository
+     10  left out: workflow loop, its values are not expanded
+      2  missing package: hpkernel
+      1  missing package: rustkernel
+      1  not run here: memory limit
+     19  not run here: time limit
+    397  pass
+table: ~/Worktrees/choptuik-large-d/checks2/data/check_commands.csv
+run exit 0
+end 2027-01-01 03:21:02

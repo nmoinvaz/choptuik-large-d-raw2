@@ -1,0 +1,4 @@
+D 18.125 k_c 55: |F| 2.7708713248e-10 (record 2.7637952785e-10), steps 2209 (record 2209): the record system
+block 12 at lambda 1.775 (mutate nolam): max |fast - DDEll| / max |DDEll| = 2.079e+02 (<= 1e-20) FAIL; times: fast 361.1 s, DDEll 479.3 s, ratio 1.33
+hybrid: with this block 12 +1 -449.081508847327, with DDEll's +1 -884.979210808836, |d ln| 4.36e+02 (<= 1e-8) FAIL
+check: FAIL
