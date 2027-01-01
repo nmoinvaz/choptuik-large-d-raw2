@@ -88,3 +88,7 @@ Score of F10: D 4.35 solved in 40 min, sooner than said. l = 16 there is +0.014 
 
 Score of F8 (2027-01-01 07:58 UTC): solution 4 at D 4.35 right (+0.014, -0.006). Solution 3, l = 8, D 4.4 wrong: -0.069, not within 0.02. Solution 3, l = 64, D 3.97: +0.007 at damping 1000, but that damping takes
 the wave down (F12). F9 was not run: the l = 8 runs on solution 4 gave way to the l = 64 runs.
+
+## F13: half time step and half inner edge at l = 32, D 4.2 (written 2027-01-01 08:15 UTC, runs started 07:55)
+
+Forecast: cfl 0.1 and x_min 1e-4 each leave -0.0633 within 0.002 (damping 1000, 0.0089). About 1 h a run.
