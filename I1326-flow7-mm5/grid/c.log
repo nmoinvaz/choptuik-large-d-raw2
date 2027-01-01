@@ -1,0 +1,6 @@
+s925.txt D 9.25 start period 7.3129839433920000000e+00 pieces 40 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230, 213, 213, 213, 213, 213, 230, 230, 230, 230, 230, 230, 230, 230, 247, 247, 213, 213, 230, 230, 230, 230, 230, 247, 247]
+  it 0 residual 1.62e-3 (points 1.6e-3 series 6.3e-4) -> 7.91e-4 step 0.500 of 2.32e-2 dh -2.321e-2 period 7.2897786049160515265e+00 next 1.6e-2 dh -1.6e-2  steps 921 29 s
+  it 1 residual 7.91e-4 (points 7.9e-4 series 6.0e-4) -> 6.84e-4 step 0.500 of 1.97e-2 dh -1.973e-2 period 7.2700524230956794684e+00 next 1.3e-2 dh -1.3e-2  steps 926 29 s
+  it 2 residual 6.84e-4 (points 3.8e-4 series 6.8e-4) -> 5.67e-4 step 0.500 of 1.11e-2 dh -1.113e-2 period 7.2589200894037014179e+00 next 6.0e-3 dh -6.0e-3  steps 920 29 s
+  it 3 residual 5.67e-4 (points 1.8e-4 series 5.7e-4) -> 4.27e-4 step 0.500 of 6.56e-3 dh -3.110e-3 period 7.2558097127447174878e+00 next 3.5e-3 dh -2.9e-3  steps 915 30 s
+  it 4 residual 4.27e-4 (points 8.1e-5 series 4.3e-4) -> 3.21e-4 step 0.500 of 8.28e-3 dh +1.485e-3 period 7.2572946850700184621e+00 next 4.1e-3 dh -1.5e-3  steps 918 29 s

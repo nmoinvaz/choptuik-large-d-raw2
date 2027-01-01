@@ -1,0 +1,14 @@
+./start.txt D 5.7813 start period 1.5219144206627786111e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [298, 298, 298, 281, 281, 281, 281, 264, 264, 264, 264, 264, 264, 264, 264, 281, 315, 298, 315, 315]
+  it 0 residual 7.48e-4 (points 7.5e-4 series 2.2e-5) -> 3.41e-3 step 0.500 of 4.97e-2 dh -7.180e-3 period 1.5211963726203358517e+01 next 6.0e-3 dh -2.5e-3  steps 1166 31 s
+  it 1 residual 3.41e-3 (points 3.4e-3 series 5.0e-5) -> 1.95e-3 step 1.000 of 2.34e-2 dh +3.785e-3 period 1.5219533134797646047e+01 next 3.6e-3 dh +3.6e-3  steps 1169 34 s
+  it 2 residual 1.95e-3 (points 1.9e-3 series 4.3e-5) -> 9.89e-4 step 0.500 of 3.86e-2 dh -3.856e-2 period 1.5180975795426322916e+01 next 1.7e-3 dh +1.3e-4  steps 1166 32 s
+  it 3 residual 9.89e-4 (points 9.9e-4 series 2.2e-5) -> 1.10e-4 step 1.000 of 9.14e-3 dh -7.162e-3 period 1.5166652434650294794e+01 next 2.4e-3 dh +8.4e-4  steps 1165 32 s
+  it 4 residual 1.10e-4 (points 1.1e-4 series 3.2e-6) -> 1.60e-4 step 1.000 of 1.07e-2 dh +1.071e-2 period 1.5188065889979057619e+01 next 4.1e-3 dh -4.1e-3  steps 1166 37 s
+  it 5 residual 1.60e-4 (points 1.6e-4 series 1.4e-6) -> 1.40e-4 step 0.125 of 8.51e-4 dh -1.425e-4 period 1.5188030258630450965e+01 next 7.9e-4 dh -1.7e-4  steps 1166 36 s
+  it 6 residual 1.40e-4 (points 1.4e-4 series 1.2e-6) -> 1.22e-4 step 0.125 of 1.57e-3 dh -9.373e-4 period 1.5187795930994589605e+01 next 1.4e-3 dh -8.8e-4  steps 1166 27 s
+  it 7 residual 1.22e-4 (points 1.2e-4 series 1.1e-6) -> 9.34e-5 step 0.250 of 2.46e-3 dh -1.883e-3 period 1.5186854398099684661e+01 next 2.1e-3 dh -1.7e-3  steps 1167 25 s
+  it 8 residual 9.34e-5 (points 9.3e-5 series 8.3e-7) -> 6.77e-5 step 0.500 of 4.78e-3 dh -4.365e-3 period 1.5182489822255690491e+01 next 1.3e-3 dh -1.1e-3  steps 1167 27 s
+  it 9 residual 6.77e-5 (points 6.8e-5 series 5.9e-7) -> 5.26e-5 step 0.500 of 4.62e-3 dh -4.520e-3 period 1.5177969892212283466e+01 next 2.0e-3 dh -1.9e-3  steps 1167 36 s
+  it 10 residual 5.26e-5 (points 5.3e-5 series 4.7e-7) -> 4.80e-5 step 0.500 of 4.98e-3 dh -4.904e-3 period 1.5173065965378453534e+01 next 2.0e-3 dh -2.0e-3  steps 1166 35 s
+  it 11 residual 4.80e-5 (points 4.8e-5 series 4.6e-7) -> 4.72e-5 step 0.500 of 5.24e-3 dh -5.237e-3 period 1.5167829461318441763e+01 next 2.1e-3 dh -2.0e-3  steps 1165 32 s
+NOT SOLVED D 5.7813 period 1.51678294613184417630582e+01 ./trial.txt 386 s

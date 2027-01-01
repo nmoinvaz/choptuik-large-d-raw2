@@ -53,3 +53,18 @@ done within 40 minutes.
 ## 12:48 UTC, pilot of the mode count: solution 7 at D 6 (G2 state), count=32, 3 threads
 Forecast: done within 30 min, with 13 settled real positive rates above the cone's rate (2k - 1 for k = 7), as at D 4.
 Odds 0.6.
+
+## 12:51 UTC, mode count at D 6 on G3 (count=32, 3 threads)
+Pilot on G2 took 164 s: 14 real positive rates, 13 above the largest. Forecast: G3 has the same 14, each within 1e-6; the complex
+pairs do not agree between the grids. Done within 12 min.
+
+## 12:57 UTC, scoring the mode counts at D 6
+- G2: 13 above the cone's rate, 164 s (held).
+- G3: the same, largest difference 1.1e-8 (held, bar 1e-6), complex pairs not shared (held), 314 s (held).
+
+## 13:34 UTC, walk on grid W (n0 20, nn 28, nf 22), 7 threads
+Forecast: the first step (D 5.7525) converges in 6 Newton steps or fewer (odds 0.7); D 5 solved by 15:15 (odds 0.65);
+D 4.5 by 16:30 (0.45); D 4 by 18:00 (0.25). Period at D 5 within 1.2 % x 2.658 of 16.47940946966 + 2.658 = 19.137.
+
+## 14:56 UTC, walk on W with tol 1e-9
+At 14:56 the walk is at D 5.3499 (17.272824). Forecast: D 5 solved by 16:00 (odds 0.7); D 4.5 by 17:40 (0.35); D 4 by 18:40 (0.1).

@@ -1,0 +1,6 @@
+sol/s7_5.9568_G1.txt D 5.9568 start period 1.4468762032814078754e+01 pieces 20 Spec { n0: 20, nn: 28, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [346, 346, 325, 325, 325, 304, 304, 304, 304, 304, 283, 283, 283, 283, 304, 325, 346, 325, 346, 367]
+  it 0 residual 1.52e-10 (points 1.5e-10 series 2.3e-13) -> 8.38e-8 step 1.000 of 1.27e-4 dh +5.208e-5 period 1.4468866202563786964e+01 next 1.5e-5 dh +1.1e-5  steps 1427 75 s
+  it 1 residual 8.38e-8 (points 8.4e-8 series 1.1e-9) -> 1.11e-13 step 1.000 of 2.48e-7 dh -2.482e-7 period 1.4468865706169492542e+01 next 2.7e-8 dh -2.0e-8  steps 1427 73 s frozen
+       same matrix: residual 2.05e-14 period 1.4468865665876880188e+01 next 2.3e-9
+  it 2 residual 2.05e-14 (points 2.1e-14 series 3.6e-16) -> 1.78e-17 step 1.000 of 2.11e-9 dh +1.530e-9 period 1.4468865668937319416e+01 next 1.8e-12 dh +5.1e-14  steps 1427 66 s frozen
+SOLVED D 5.9568 period 1.44688656689373194160812e+01 t/seed_5.9568.out 218 s
