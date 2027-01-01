@@ -1,0 +1,13 @@
+s5_4_G2 N 32: S 20 h 9.3440832139505 unknowns 6066 points 256..416 steps 582..9784, rays outward at 29 interfaces (4 s to set up)
+s5_4_G2_N32c32_m0_b0:
+  it 0 residual 4.86e-09 -> 2.02e-17 step 6.9e-07 corrected 1x next/this 1.9e-01 dh -2.75e-07 period 18.6881658781949 drift 4.6e+17 weak 28 smallest 3.2e-15 J 139 s
+  it 1 residual 2.02e-17 -> 2.14e-18 step 1.0e-07 corrected 1x next/this 7.9e-01 dh +1.03e-07 period 18.6881660845244 drift 4.6e+17 weak 28 smallest 3.2e-15 23 s
+  it 2 residual 2.14e-18 -> 2.08e-17 step 6.1e-07 corrected 1x next/this 5.4e-04 dh +1.70e-07 period 18.6881664247687 drift 3.2e+19 weak 34 smallest 3.2e-15 J 140 s
+  it 3 residual 2.08e-17 -> 8.61e-15 step 2.5e-10 corrected 0x next/this 2.4e-01 dh +1.40e-10 period 18.6881664250485 drift 3.2e+19 weak 34 smallest 3.2e-15 11 s
+  it 4 residual 8.61e-15 -> 2.00e-15 step 5.6e-11 corrected 0x next/this 2.3e-01 dh +3.78e-11 period 18.6881664251242 drift 3.2e+19 weak 34 smallest 3.2e-15 10 s
+  it 5 residual 2.00e-15 -> 4.47e-16 step 1.2e-11 corrected 0x next/this 7.3e-01 dh -1.01e-11 period 18.6881664251039 drift 3.2e+19 weak 34 smallest 3.2e-15 11 s
+  it 6 residual 4.47e-16 -> 2.48e-22 step 2.7e-12 corrected 0x next/this 1.5e+00 dh -3.53e-13 period 18.6881664251032 drift 1.0e+19 weak 9 smallest 2.8e-15 J 93 s
+  drift 1.0e+19 in h per unit of residual; times the last residual 2.5e-22: 2.5e-03; the next step would move h by -2.2e-12; 1.02 GB at most
+floor: period 18.6881664251032; nearest stored solution 5 (18.6881664279010), -2.80e-09  (439 s)
+FAIL
+exit 1 16:05

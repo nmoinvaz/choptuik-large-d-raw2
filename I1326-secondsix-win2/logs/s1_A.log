@@ -1,0 +1,19 @@
+s1_4_G3 N 32: S 24 h 1.7227262011139 unknowns 4117 points 160..192 steps 129..401, rays outward at 0 interfaces (3 s to set up)
+s1_4_G3_N32c32_m0.001_b0:
+  it 0 residual 2.83e-04 -> 1.27e-07 step 1.7e-03 corrected 0x next/this 8.7e-03 dh -1.72e-03 period 3.4454529742359 drift 2.4e+04 weak 0 smallest 2.1e-05 J 9 s
+  it 1 residual 1.27e-07 -> 2.19e-10 step 6.2e-07 corrected 0x next/this 1.8e-03 dh -2.85e-07 period 3.4454524039192 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  it 2 residual 2.19e-10 -> 1.38e-12 step 1.7e-09 corrected 0x next/this 5.5e-03 dh -6.95e-10 period 3.4454524025295 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  it 3 residual 1.38e-12 -> 7.14e-15 step 1.2e-11 corrected 0x next/this 4.4e-03 dh -2.32e-12 period 3.4454524025249 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  it 4 residual 7.14e-15 -> 5.08e-17 step 5.9e-14 corrected 0x next/this 4.4e-03 dh -5.01e-15 period 3.4454524025249 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  drift 2.4e+04 in h per unit of residual; times the last residual 5.1e-17: 1.2e-12; the next step would move h by 7.8e-18; 0.36 GB at most
+converged: period 3.4454524025249; nearest stored solution 1 (3.4454524022278), +2.97e-10  (17 s)
+s1_4_G3_N32c32_m-0.001_b0:
+  it 0 residual 2.83e-04 -> 3.81e-07 step 1.7e-03 corrected 0x next/this 2.6e-02 dh +1.72e-03 period 3.4454506872453 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  it 1 residual 3.81e-07 -> 6.55e-10 step 1.8e-06 corrected 0x next/this 1.8e-03 dh +8.56e-07 period 3.4454523983604 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  it 2 residual 6.55e-10 -> 4.18e-12 step 5.0e-09 corrected 0x next/this 5.5e-03 dh +2.08e-09 period 3.4454524025110 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  it 3 residual 4.18e-12 -> 2.20e-14 step 3.6e-11 corrected 0x next/this 4.4e-03 dh +6.94e-12 period 3.4454524025249 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  it 4 residual 2.20e-14 -> 1.34e-16 step 1.7e-13 corrected 0x next/this 4.0e-03 dh +1.50e-14 period 3.4454524025249 drift 2.4e+04 weak 0 smallest 2.1e-05 2 s
+  drift 2.4e+04 in h per unit of residual; times the last residual 1.3e-16: 3.2e-12; the next step would move h by -2.3e-17; 0.36 GB at most
+converged: period 3.4454524025249; nearest stored solution 1 (3.4454524022278), +2.97e-10  (10 s)
+PASS
+exit 0 15:10

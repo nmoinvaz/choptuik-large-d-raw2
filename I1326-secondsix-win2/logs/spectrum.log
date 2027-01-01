@@ -1,0 +1,18 @@
+$ family_referee.py spectrum s4_4_G2.txt --mutate=none
+s4_4_G2 piece 9 N 28, shared points from outer: unknowns 275, rays outward up to 0.0025, largest rate 8.31, rates above 3: 12
+s4_4_G2 piece 9 N 28, shared points from upwind: unknowns 275, rays outward up to 0.0025, largest rate 2.67, rates above 3: 0
+s4_4_G2 piece 9 N 40, shared points from outer: unknowns 383, rays outward up to 0.0025, largest rate 16.35, rates above 3: 25
+s4_4_G2 piece 9 N 40, shared points from upwind: unknowns 383, rays outward up to 0.0025, largest rate 2.67, rates above 3: 0
+s4_4_G2 piece 9 N 52, shared points from outer: unknowns 491, rays outward up to 0.0025, largest rate 27.33, rates above 3: 34
+s4_4_G2 piece 9 N 52, shared points from upwind: unknowns 491, rays outward up to 0.0025, largest rate 2.67, rates above 3: 0
+PASS
+exit 0
+$ family_referee.py spectrum s4_4_G2.txt --mutate=inward
+s4_4_G2 piece 9 N 28, shared points from outer: unknowns 275, rays outward up to 0.0025, largest rate 8.31, rates above 3: 12
+s4_4_G2 piece 9 N 28, shared points from upwind: unknowns 275, rays outward up to 0.0025, largest rate 8.31, rates above 3: 12
+s4_4_G2 piece 9 N 40, shared points from outer: unknowns 383, rays outward up to 0.0025, largest rate 16.35, rates above 3: 25
+s4_4_G2 piece 9 N 40, shared points from upwind: unknowns 383, rays outward up to 0.0025, largest rate 16.35, rates above 3: 25
+s4_4_G2 piece 9 N 52, shared points from outer: unknowns 491, rays outward up to 0.0025, largest rate 27.33, rates above 3: 34
+s4_4_G2 piece 9 N 52, shared points from upwind: unknowns 491, rays outward up to 0.0025, largest rate 27.33, rates above 3: 34
+FAIL
+exit 1

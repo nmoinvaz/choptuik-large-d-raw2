@@ -1,0 +1,130 @@
+$ family_referee.py solve C:/Users/nathan/Source/out-secondsix/in/I1326-flow-low-mm5/sol/s1_4_G3.txt --out=C:/Users/nathan/Source/out-secondsix/runs --procs=4 --bump=0.001
+s1_4_G3 N 32: S 24 h 1.7227262011139 unknowns 4117 points 160..192 steps 129..401, rays outward at 0 interfaces (3 s to set up)
+s1_4_G3_N32c32_m0_b0.001:
+  it 0 residual 2.27e-03 -> 9.85e-07 step 1.5e-03 corrected 0x next/this 9.1e-03 dh -5.03e-06 period 3.4454423346976 drift 2.4e+04 weak 0 smallest 2.1e-05 J 6 s
+  it 1 residual 9.85e-07 -> 8.71e-09 step 1.3e-05 corrected 0x next/this 6.2e-03 dh +5.07e-06 period 3.4454524774925 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  it 2 residual 8.71e-09 -> 9.07e-11 step 8.6e-08 corrected 0x next/this 4.5e-03 dh -3.76e-08 period 3.4454524022108 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  it 3 residual 9.07e-11 -> 7.24e-13 step 4.6e-10 corrected 0x next/this 4.1e-03 dh +1.57e-10 period 3.4454524025242 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  it 4 residual 7.24e-13 -> 4.77e-15 step 2.9e-12 corrected 0x next/this 4.0e-03 dh +3.47e-13 period 3.4454524025249 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  it 5 residual 4.77e-15 -> 2.07e-17 step 1.2e-14 corrected 0x next/this 5.0e-03 dh -8.55e-16 period 3.4454524025249 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  drift 2.4e+04 in h per unit of residual; times the last residual 2.1e-17: 4.9e-13; the next step would move h by -4.0e-18; 0.37 GB at most
+converged: period 3.4454524025249; nearest stored solution 1 (3.4454524022278), +2.97e-10  (11 s)
+PASS
+exit 0 17:11
+$ family_referee.py solve C:/Users/nathan/Source/out-secondsix/in/I1326-flow-low-mm5/sol/s2_4_G3.txt --out=C:/Users/nathan/Source/out-secondsix/runs --procs=4 --bump=0.001
+s2_4_G3 N 32: S 24 h 3.8481542612571 unknowns 4675 points 160..224 steps 212..1380, rays outward at 10 interfaces (4 s to set up)
+s2_4_G3_N32c32_m0_b0.001:
+  it 0 residual 3.64e-03 -> 5.21e-11 step 2.7e-03 held corrected 7x next/this 3.3e-01 dh -1.01e-03 period 7.6943452369491 drift 9.6e+07 weak 2 smallest 5.6e-09 J 33 s
+  it 1 residual 5.21e-11 -> 2.09e-13 step 9.8e-04 corrected 3x next/this 4.4e-03 dh +9.77e-04 period 7.6962995205700 drift 9.8e+07 weak 2 smallest 5.5e-09 J 24 s
+  it 2 residual 2.09e-13 -> 6.04e-15 step 4.5e-06 corrected 2x next/this 8.8e-03 dh +4.46e-06 period 7.6963084427278 drift 9.8e+07 weak 2 smallest 5.5e-09 6 s
+  it 3 residual 6.04e-15 -> 5.24e-17 step 3.9e-08 corrected 2x next/this 8.8e-03 dh +3.95e-08 period 7.6963085216872 drift 9.8e+07 weak 2 smallest 5.5e-09 7 s
+  it 4 residual 5.24e-17 -> 2.66e-16 step 3.5e-10 corrected 1x next/this 8.8e-03 dh +3.47e-10 period 7.6963085223814 drift 9.8e+07 weak 2 smallest 5.5e-09 5 s
+  it 5 residual 2.66e-16 -> 1.55e-15 step 3.0e-12 corrected 0x next/this 8.8e-03 dh +3.04e-12 period 7.6963085223875 drift 9.8e+07 weak 2 smallest 5.5e-09 2 s
+  it 6 residual 1.55e-15 -> 1.19e-17 step 2.7e-14 corrected 0x next/this 5.6e-03 dh +2.71e-14 period 7.6963085223875 drift 9.8e+07 weak 2 smallest 5.5e-09 2 s
+  it 7 residual 1.19e-17 -> 8.17e-20 step 1.5e-16 corrected 0x next/this 5.0e-03 dh +1.48e-16 period 7.6963085223875 drift 9.8e+07 weak 2 smallest 5.5e-09 2 s
+  drift 9.8e+07 in h per unit of residual; times the last residual 8.2e-20: 8.0e-12; the next step would move h by 7.2e-19; 0.62 GB at most
+converged: period 7.6963085223875; nearest stored solution 2 (7.6963085225140), -1.26e-10  (84 s)
+PASS
+exit 0 17:12
+$ family_referee.py solve C:/Users/nathan/Source/out-secondsix/in/I1326-flow-low-mm5/sol/s2_4_G3.txt --out=C:/Users/nathan/Source/out-secondsix/runs --procs=4 --mutate=source --move=0.001
+s2_4_G3 N 32: S 24 h 3.8481542612571 unknowns 4675 points 160..224 steps 212..1380, rays outward at 10 interfaces (3 s to set up)
+s2_4_G3_N32c32_m0.001_b0_source:
+  it 0 residual 8.76e-04 -> 7.43e-12 step 4.1e-03 held corrected 5x next/this 5.3e-01 dh -4.14e-03 period 7.6957175209136 drift 1.0e+08 weak 2 smallest 5.5e-09 J 25 s
+  it 1 residual 7.43e-12 -> 5.33e-15 step 1.8e-04 corrected 2x next/this 7.5e-04 dh -1.75e-04 period 7.6953674475659 drift 9.9e+07 weak 2 smallest 5.5e-09 J 19 s
+  it 2 residual 5.33e-15 -> 1.20e-15 step 1.3e-07 corrected 1x next/this 1.5e-03 dh +1.31e-07 period 7.6953677100638 drift 9.9e+07 weak 2 smallest 5.5e-09 4 s
+  it 3 residual 1.20e-15 -> 1.73e-18 step 2.0e-10 corrected 1x next/this 1.5e-03 dh -1.95e-10 period 7.6953677096735 drift 9.9e+07 weak 2 smallest 5.5e-09 4 s
+  it 4 residual 1.73e-18 -> 2.99e-17 step 2.9e-13 corrected 0x next/this 1.5e-03 dh +2.89e-13 period 7.6953677096741 drift 9.9e+07 weak 2 smallest 5.5e-09 2 s
+  it 5 residual 2.99e-17 -> 4.64e-20 step 4.3e-16 corrected 0x next/this 9.5e-04 dh -4.33e-16 period 7.6953677096741 drift 9.9e+07 weak 2 smallest 5.5e-09 2 s
+  drift 9.9e+07 in h per unit of residual; times the last residual 4.6e-20: 4.6e-12; the next step would move h by 4.1e-19; 0.62 GB at most
+converged: period 7.6953677096741; nearest stored solution 2 (7.6963085225140), -9.41e-04  (58 s)
+FAIL
+exit 1 17:13
+$ family_referee.py solve C:/Users/nathan/Source/out-secondsix/in/I1326-flow-low-mm5/sol/s1_4_G3.txt --out=C:/Users/nathan/Source/out-secondsix/runs --procs=4 --solution=2 --move=0.001 --tag=_neighbor
+s1_4_G3 N 32: S 24 h 1.7227262011139 unknowns 4117 points 160..192 steps 129..401, rays outward at 0 interfaces (3 s to set up)
+s1_4_G3_N32c32_m0.001_b0_neighbor:
+  it 0 residual 2.83e-04 -> 1.27e-07 step 1.7e-03 corrected 0x next/this 8.7e-03 dh -1.72e-03 period 3.4454529742359 drift 2.4e+04 weak 0 smallest 2.1e-05 J 6 s
+  it 1 residual 1.27e-07 -> 2.19e-10 step 6.2e-07 corrected 0x next/this 1.8e-03 dh -2.85e-07 period 3.4454524039192 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  it 2 residual 2.19e-10 -> 1.38e-12 step 1.7e-09 corrected 0x next/this 5.5e-03 dh -6.95e-10 period 3.4454524025295 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  it 3 residual 1.38e-12 -> 7.14e-15 step 1.2e-11 corrected 0x next/this 4.4e-03 dh -2.32e-12 period 3.4454524025249 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  it 4 residual 7.14e-15 -> 5.08e-17 step 5.9e-14 corrected 0x next/this 4.4e-03 dh -5.01e-15 period 3.4454524025249 drift 2.4e+04 weak 0 smallest 2.1e-05 1 s
+  drift 2.4e+04 in h per unit of residual; times the last residual 5.1e-17: 1.2e-12; the next step would move h by 7.8e-18; 0.37 GB at most
+converged: period 3.4454524025249; nearest stored solution 1 (3.4454524022278), +2.97e-10; asked for solution 2: this is not it  (10 s)
+FAIL
+exit 1 17:14
+$ family_referee.py solve C:/Users/nathan/Source/out-secondsix/in/I1326-flow-low-mm5/sol/s2_4_G3.txt --out=C:/Users/nathan/Source/out-secondsix/runs --procs=4 --N=20 --move=0.001
+s2_4_G3 N 20: S 24 h 3.8481542612571 unknowns 3163 points 112..152 steps 80..519, rays outward at 10 interfaces (2 s to set up)
+s2_4_G3_N20c32_m0.001_b0:
+  it 0 residual 9.00e-04 -> 7.67e-13 step 3.8e-03 held corrected 5x next/this 6.8e-02 dh -3.83e-03 period 7.6963463028744 drift 1.0e+08 weak 2 smallest 6.7e-09 J 6 s
+  it 1 residual 7.67e-13 -> 8.22e-15 step 1.9e-05 corrected 4x next/this 1.7e-02 dh -1.88e-05 period 7.6963086606875 drift 1.0e+08 weak 2 smallest 6.7e-09 2 s
+  it 2 residual 8.22e-15 -> 1.65e-16 step 2.5e-07 corrected 3x next/this 1.5e-02 dh -1.36e-07 period 7.6963083874489 drift 1.0e+08 weak 2 smallest 6.7e-09 2 s
+  it 3 residual 1.65e-16 -> 1.41e-16 step 4.6e-09 corrected 2x next/this 1.4e-02 dh +4.61e-09 period 7.6963083966633 drift 1.0e+08 weak 2 smallest 6.7e-09 1 s
+  it 4 residual 1.41e-16 -> 6.00e-16 step 5.2e-11 corrected 1x next/this 1.8e-02 dh +1.94e-11 period 7.6963083967022 drift 1.0e+08 weak 2 smallest 6.7e-09 1 s
+  it 5 residual 6.00e-16 -> 1.03e-15 step 1.1e-12 corrected 0x next/this 1.2e-02 dh -1.10e-12 period 7.6963083967000 drift 1.0e+08 weak 2 smallest 6.7e-09 0 s
+  it 6 residual 1.03e-15 -> 3.21e-17 step 1.2e-14 corrected 0x next/this 1.4e-02 dh -2.14e-15 period 7.6963083967000 drift 1.0e+08 weak 2 smallest 6.7e-09 0 s
+  it 7 residual 3.21e-17 -> 2.26e-19 step 1.5e-16 corrected 0x next/this 3.4e-03 dh +1.47e-16 period 7.6963083967000 drift 1.0e+08 weak 2 smallest 6.7e-09 0 s
+  drift 1.0e+08 in h per unit of residual; times the last residual 2.3e-19: 2.2e-11; the next step would move h by -1.3e-19; 0.24 GB at most
+converged: period 7.6963083967000; nearest stored solution 2 (7.6963085225140), -1.26e-07  (14 s)
+FAIL
+exit 1 17:14
+$ family_referee.py kernel
+double-double exp: largest relative error 3.8e-32
+double-double a * b: largest relative error 1.7e-32
+double-double a + b: largest relative error 9.7e-33
+double-double 1 / b: largest relative error 1.1e-32
+strong field: rays outward at 2 of 6 interfaces
+the rate at the end differs from the steps' derivative by 5.7e-09
+f64 kernel against numpy: 4.2e-15 (at most 1e-11)
+double-double against f64: 1.9e-15 (at most 1e-11)
+f64 tangent against double-double: 9.5e-15 (at most 1e-10)
+tangent against a difference of double-double runs: 8.7e-14 (at most 1e-10)
+seven tangents in lanes against one at a time: 0.0e+00 (at most 1e-14)
+tangent against a difference, rays both ways: 9.7e-13 (at most 1e-09)
+time derivative against a difference: 1.2e-13 (at most 1e-09)
+PASS
+exit 0 17:14
+$ family_referee.py kernel --mutate=source
+double-double exp: largest relative error 3.8e-32
+double-double a * b: largest relative error 1.7e-32
+double-double a + b: largest relative error 9.7e-33
+double-double 1 / b: largest relative error 1.1e-32
+strong field: rays outward at 2 of 6 interfaces
+the rate at the end differs from the steps' derivative by 5.8e-09
+f64 kernel against numpy: 1.7e-07 (at most 1e-11)
+double-double against f64: 1.7e-15 (at most 1e-11)
+f64 tangent against double-double: 1.0e-14 (at most 1e-10)
+tangent against a difference of double-double runs: 7.9e-14 (at most 1e-10)
+seven tangents in lanes against one at a time: 0.0e+00 (at most 1e-14)
+tangent against a difference, rays both ways: 1.1e-12 (at most 1e-09)
+time derivative against a difference: 1.2e-13 (at most 1e-09)
+FAIL
+exit 1 17:14
+$ family_referee.py solve C:/Users/nathan/Source/out-secondsix/in/I1326-flow-low-mm5/sol/s2_4_G3.txt --out=C:/Users/nathan/Source/out-secondsix/runs --procs=4 --Nc=24 --move=0.001
+s2_4_G3 N 32: S 24 h 3.8481542612571 unknowns 4483 points 152..216 steps 212..1380, rays outward at 10 interfaces (3 s to set up)
+s2_4_G3_N32c24_m0.001_b0:
+  it 0 residual 9.10e-04 -> 1.37e-12 step 3.8e-03 held corrected 5x next/this 5.7e-02 dh -3.84e-03 period 7.6963359127105 drift 2.6e+07 weak 2 smallest 2.1e-08 J 23 s
+  it 1 residual 1.37e-12 -> 1.94e-14 step 1.4e-05 corrected 4x next/this 1.7e-02 dh -1.36e-05 period 7.6963087182427 drift 2.6e+07 weak 2 smallest 2.1e-08 9 s
+  it 2 residual 1.94e-14 -> 2.75e-16 step 1.7e-07 corrected 3x next/this 1.2e-02 dh -1.00e-07 period 7.6963085168812 drift 2.6e+07 weak 2 smallest 2.1e-08 7 s
+  it 3 residual 2.75e-16 -> 1.21e-16 step 2.7e-09 corrected 2x next/this 1.3e-02 dh +2.74e-09 period 7.6963085223672 drift 2.6e+07 weak 2 smallest 2.1e-08 5 s
+  it 4 residual 1.21e-16 -> 2.89e-16 step 2.7e-11 corrected 1x next/this 1.6e-02 dh +9.72e-12 period 7.6963085223867 drift 2.6e+07 weak 2 smallest 2.1e-08 3 s
+  it 5 residual 2.89e-16 -> 6.34e-16 step 5.2e-13 corrected 0x next/this 1.0e-02 dh -5.23e-13 period 7.6963085223857 drift 2.6e+07 weak 2 smallest 2.1e-08 2 s
+  it 6 residual 6.34e-16 -> 1.15e-17 step 4.9e-15 corrected 0x next/this 1.0e-02 dh -3.71e-16 period 7.6963085223857 drift 2.6e+07 weak 2 smallest 2.1e-08 2 s
+  it 7 residual 1.15e-17 -> 6.89e-20 step 4.8e-17 corrected 0x next/this 3.4e-03 dh +4.85e-17 period 7.6963085223857 drift 2.6e+07 weak 2 smallest 2.1e-08 2 s
+  drift 2.6e+07 in h per unit of residual; times the last residual 6.9e-20: 1.8e-12; the next step would move h by -3.0e-20; 0.42 GB at most
+converged: period 7.6963085223857; nearest stored solution 2 (7.6963085225140), -1.28e-10  (54 s)
+PASS
+exit 0 17:15
+$ family_referee.py solve C:/Users/nathan/Source/out-secondsix/in/I1326-flow-low-mm5/sol/s2_4_G3.txt --out=C:/Users/nathan/Source/out-secondsix/runs --procs=4 --cfl=2 --move=0.001 --tag=_cfl2
+s2_4_G3 N 32: S 24 h 3.8481542612571 unknowns 4675 points 160..224 steps 423..2760, rays outward at 10 interfaces (4 s to set up)
+s2_4_G3_N32c32_m0.001_b0_cfl2:
+  it 0 residual 9.10e-04 -> 5.13e-13 step 3.8e-03 held corrected 5x next/this 5.5e-02 dh -3.84e-03 period 7.6963340818664 drift 1.0e+08 weak 2 smallest 5.5e-09 J 52 s
+  it 1 residual 5.13e-13 -> 5.68e-15 step 1.3e-05 corrected 4x next/this 1.7e-02 dh -1.27e-05 period 7.6963086881610 drift 1.0e+08 weak 2 smallest 5.5e-09 19 s
+  it 2 residual 5.68e-15 -> 1.11e-16 step 1.7e-07 corrected 3x next/this 1.5e-02 dh -8.58e-08 period 7.6963085160174 drift 1.0e+08 weak 2 smallest 5.5e-09 15 s
+  it 3 residual 1.11e-16 -> 1.02e-16 step 3.2e-09 corrected 2x next/this 1.4e-02 dh +3.17e-09 period 7.6963085223669 drift 1.0e+08 weak 2 smallest 5.5e-09 11 s
+  it 4 residual 1.02e-16 -> 4.17e-16 step 3.6e-11 corrected 1x next/this 1.8e-02 dh +1.11e-11 period 7.6963085223892 drift 1.0e+08 weak 2 smallest 5.5e-09 7 s
+  it 5 residual 4.17e-16 -> 8.61e-16 step 7.7e-13 corrected 0x next/this 1.2e-02 dh -7.66e-13 period 7.6963085223877 drift 1.0e+08 weak 2 smallest 5.5e-09 4 s
+  it 6 residual 8.61e-16 -> 2.35e-17 step 8.2e-15 corrected 0x next/this 1.4e-02 dh -9.22e-16 period 7.6963085223877 drift 1.0e+08 weak 2 smallest 5.5e-09 4 s
+  it 7 residual 2.35e-17 -> 1.66e-19 step 1.0e-16 corrected 0x next/this 3.8e-03 dh +1.02e-16 period 7.6963085223877 drift 1.0e+08 weak 2 smallest 5.5e-09 4 s
+  drift 1.0e+08 in h per unit of residual; times the last residual 1.7e-19: 1.6e-11; the next step would move h by -1.2e-19; 0.45 GB at most
+converged: period 7.6963085223877; nearest stored solution 2 (7.6963085225140), -1.26e-10  (119 s)
+PASS
+exit 0 17:17
