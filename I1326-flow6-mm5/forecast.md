@@ -56,3 +56,9 @@ The first run of forecast.py stopped: D 7.5 has no stored row for solution 6. It
 
 - Third grid at D 5: |G2 - G3| 2.1e-10, forecast 5e-9 (better by 24 times). Peak memory 0.25 GB a process.
 - Acceptance at D 4.5 (G2, G3, moved starts on G2, cfl 2.5) on 4 threads: about 35 minutes. Forecast |G2 - G3| 5e-9.
+
+## 05:51, identity at D 4 (written before solution 6 is solved there)
+
+- Solutions 1 to 5 at D 4 (ident/probe.py): size 2.187 4.103 5.889 7.690 9.465; half turns J on the cone 0.63 1.95 3.30 4.70 6.10.
+- Forecast for solution 6: size 11.24, J 7.50, period 22.24; solution 7 would have size 13.0, J 8.9.
+- F changes sign twice per period in solutions 1 to 5 alike, so the count of reversals cannot tell them apart.
