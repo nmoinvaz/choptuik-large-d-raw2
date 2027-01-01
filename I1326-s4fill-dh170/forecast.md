@@ -43,3 +43,13 @@ Another job on this machine (`out-ring4`, 4 logical CPUs) and the desktop indexe
 Solution 4 points 5.7 and 6.1 SOLVED by 00:45 UTC (periods within 2e-6 of the polynomial through their neighbors).
 By the 05:29 UTC cap I expect 6 to 8 more solution 4 points beyond 5.7 and 6.1 (6.2, 6.35, 6.5, 6.65, 6.8, 7 first); stage 4 and 5 will not be reached in full.
 A point whose best start has max|F| above 1.5e-6 is not started; it waits for its neighbors.
+
+## Scored (D 5.7, 5.8, 5.9, 6.1, 6.65)
+
+| Point | Forecast period | Result | Score |
+|---|---|---|---|
+| D 5.7 | 9.24158819485 | SOLVED 23:50 UTC, 9.24158835249 (+1.6e-7), constraint 4.2e-12 | hit |
+| D 5.8 | 9.00754764327 | SOLVED, 9.00754671975 (-9.2e-7), constraint 2.3e-12 | hit within 1e-6 |
+| D 5.9 | 8.78377708152 | SOLVED 23:07 UTC, 8.78378546742 (+8.4e-6), constraint 1.3e-12 | miss (start was weak, Delta moved by 8e-6 in the solve) |
+| D 6.1 | 8.36631820197 | NOT SOLVED 23:27 UTC (start max\|F\| 9.3e-7, weak step 6.3e-1) | miss |
+| D 6.65 | 7.40356415033 | SOLVED 01:17 UTC after 2 h 2 min, 7.40356682305 (+2.7e-6), constraint 1.9e-14 | period miss; time 2x the forecast |

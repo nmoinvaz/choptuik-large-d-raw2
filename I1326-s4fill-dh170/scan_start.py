@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""scan_start.py OUT SOL D [--exclude=D,D] [--solved=1] [--truth=STATE] [--near=1/D,D,ln] [--best=FILE]
+"""scan_start.py OUT SOL D [--exclude=D,D] [--solved=1] [--truth=STATE] [--near=1/D,D,ln] [--best=FILE] [--ns=6,7,8,9] [--tapers=16,32,64]
 
 Variants of the start at D (states by nearness in D, 1/D or ln(D - 2); n states; --by; --taper), each scored by `rtshoot resid` (max|F|, constraint)
 without the answer; with --truth the period's distance from the truth's is printed too.  Writes the variants to OUT/scan/<SOL>_<D>/.
@@ -22,7 +22,7 @@ if "truth" in opt:
     truth = float(re.search(r"Delta ([0-9.]+)", r)[1])
 dist = {"D": lambda x: abs(x - D), "1/D": lambda x: abs(1 / x - 1 / D), "ln": lambda x: abs(math.log(x - 2) - math.log(D - 2))}
 rows = []
-for near, n, by, taper in itertools.product(opt.get("near", "1/D,D,ln").split(","), (6, 7, 8, 9), ("1/D", "eps"), (16, 32, 64)):
+for near, n, by, taper in itertools.product(opt.get("near", "1/D,D,ln").split(","), [int(x) for x in opt.get("ns", "6,7,8,9").split(",")], ("1/D", "eps"), [int(x) for x in opt.get("tapers", "16,32,64").split(",")]):
     sel = sorted(pool, key=lambda s: dist[near](s[0]))[:n]
     if len(sel) < n: continue
     f = f"{d}/{near.replace('/', '')}_{n}_{by.replace('/', '')}_{taper}.rts"
