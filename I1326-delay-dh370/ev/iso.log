@@ -1,0 +1,34 @@
+D 3.5 L 0.8: rate max 11.036 at clock 1.6923, core C 0.70894 at X 0.8836, lag 1.5771
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:108: RuntimeWarning: overflow encountered in exp
+  G = np.exp(g.lnG @ (p * p))
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:109: RuntimeWarning: invalid value encountered in matmul
+  return p, G, g.P2 @ G
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:180: RuntimeWarning: invalid value encountered in multiply
+  a = (Gb - g.X * Gb[-1]) / 2
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:180: RuntimeWarning: invalid value encountered in subtract
+  a = (Gb - g.X * Gb[-1]) / 2
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:181: RuntimeWarning: invalid value encountered in subtract
+  return np.append((p / n * ((n - 1) * G - n / 2 * Gb) + a * g.outward(H, a)) / R, -Gb[-1] / 2)
+D 3.5 L 1.15: rate max 21.095 at clock 2.1022, core C 0.74425 at X 0.8865, lag 1.9898
+/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/integrate/_ivp/rk.py:684: RuntimeWarning: invalid value encountered in dot
+  err5 = np.dot(K.T, self.E5) / scale
+/home/nathan/Source/venv-1326k/lib/python3.14/site-packages/scipy/integrate/_ivp/rk.py:685: RuntimeWarning: invalid value encountered in dot
+  err3 = np.dot(K.T, self.E3) / scale
+D 3.5 L 1.5: rate max 39.768 at clock 2.4047, core C 0.74839 at X 0.1568, lag 1.4779
+D 3.5 L 2.0: rate max 96.328 at clock 2.3884, core C 0.73212 at X 0.0219, lag 0.9679
+D 4.0 L 0.8: rate max 5.248 at clock 1.5143, core C 0.51712 at X 0.8858, lag 1.4021
+D 4.0 L 1.15: rate max 8.733 at clock 1.7728, core C 0.53207 at X 0.3129, lag 1.0934
+D 4.0 L 1.5: rate max 14.389 at clock 1.9933, core C 0.53881 at X 0.1326, lag 1.0326
+D 4.0 L 2.0: rate max 28.985 at clock 2.2082, core C 0.53407 at X 0.0405, lag 0.9128
+D 5.0 L 0.8: the run left the grid (rate max 99.6, core C 1.09e-14), no row
+D 5.0 L 1.15: rate max 4.261 at clock 1.6625, core C 0.33957 at X 0.4591, lag 1.1552
+D 5.0 L 1.5: rate max 6.097 at clock 1.8586, core C 0.34277 at X 0.2194, lag 1.0585
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:108: RuntimeWarning: overflow encountered in multiply
+  G = np.exp(g.lnG @ (p * p))
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:108: RuntimeWarning: invalid value encountered in matmul
+  G = np.exp(g.lnG @ (p * p))
+D 5.0 L 2.0: rate max 10.129 at clock 2.1156, core C 0.34257 at X 0.0878, lag 0.9987
+D 6.0 L 0.8: the run left the grid (rate max 444, core C 4.88e-15), no row
+D 6.0 L 1.15: rate max 3.109 at clock 1.6713, core C 0.25052 at X 0.8858, lag 1.5607
+D 6.0 L 1.5: rate max 4.135 at clock 1.8626, core C 0.25168 at X 0.3687, lag 1.2613
+D 6.0 L 2.0: rate max 6.213 at clock 2.1214, core C 0.25234 at X 0.1581, lag 1.1797

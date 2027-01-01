@@ -1,0 +1,18 @@
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/delay_core.py check
+PASS D 6.0: self-similar core of rate 1.2 ends on the static value 1/n = 0.25000 (got 0.25000), its C_max 0.25000 is above it
+FAIL planted ray in a constant gb/g1 = 0.4: 0.0513130, exact ln(c/(c - X0)) = 0.0512933
+delay_core check: FAILED
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/delay_core.py check --mutate=n
+FAIL D 6.0: self-similar core of rate 1.2 ends on the static value 1/n = 0.25000 (got 0.24390), its C_max 0.24390 is above it
+FAIL planted ray in a constant gb/g1 = 0.4: 0.0513130, exact ln(c/(c - X0)) = 0.0512933
+delay_core check: FAILED
+exit 1
+
+$ /home/nathan/Source/venv-1326k/bin/python solver/newmath/delay_core.py check --tab=/home/nathan/Source/out-shellD/tab
+PASS s4_5_G2: F max after the reversal 2.653 against reversal_core.csv max_after 2.643 (+0.4%, bar 3%)
+PASS s5_6_G2: F max after the reversal 2.153 against reversal_core.csv max_after 2.144 (+0.4%, bar 3%)
+delay_core check: FAILED
+exit 1
+

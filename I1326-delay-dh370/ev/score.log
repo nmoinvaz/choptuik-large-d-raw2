@@ -1,0 +1,29 @@
+bar 0.05 in clock; lag = mean over solutions 3 to 6 (spread is the range over solutions)
+D     lag mean  spread   ray (lead 3)  iso lag L=0.8/1.15/1.5/2 (lead 2)   F-max time minus arrival (lead 1)
+3.5   1.2929   0.0076   0.62          1.58/1.99/1.48/0.97             1.35
+4.0   1.2840   0.0132   3.81/3.82/3.82  1.40/1.09/1.03/0.91             1.43/1.41/1.30/1.40
+5.0   1.2318   0.0177   4.28/4.28/4.26  1.16/1.06/1.00                  1.48/1.49/1.49
+6.0   1.2553   0.0037   4.95/5.10/5.32  1.56/1.26/1.18                  1.59/1.58/1.57
+
+what varies with the solution at one D (range over solutions 3 to 6, relative to the mean; F markers where F max is inside the window):
+D     n   lag      C_peak   F max    F max - arrival   h
+3.5   2     0.6%     0.1%     -       -               22.7%
+4.0   4     1.0%     0.3%    15.4%     9.2%             65.7%
+5.0   3     1.4%     0.0%     5.4%     0.3%             38.4%
+6.0   3     0.3%     0.1%     4.9%     1.4%             36.3%
+
+the lag as a shell radius: r_shell(peak)/r_core = exp(-lag e^w), e^w = (s+1)/(s-1), the far-inside shell r ~ R^(1+e^w)
+3.5   e^w 4.4415  lag e^w 5.742  ratio 0.0032 = 1/312
+4.0   e^w 3.7321  lag e^w 4.792  ratio 0.0083 = 1/121
+5.0   e^w 3.0000  lag e^w 3.695  ratio 0.0248 = 1/40
+6.0   e^w 2.6180  lag e^w 3.286  ratio 0.0374 = 1/27
+
+lead 4, constants of the exact reversal against the mean lag (miss = constant - lag):
+D     lag     w       1/n     ln2/n   clock at d=w   2 x clock   ln s
+3.5   1.2929  1.4910  0.6667  0.4621  0.6155  1.2311  0.4581   misses +0.198 -0.626 -0.831 -0.677 -0.062 -0.835
+4.0   1.2840  1.3170  0.5000  0.3466  0.4689  0.9378  0.5493   misses +0.033 -0.784 -0.937 -0.815 -0.346 -0.735
+5.0   1.2318  1.0986  0.3333  0.2310  0.3183  0.6365  0.6931   misses -0.133 -0.898 -1.001 -0.914 -0.595 -0.539
+6.0   1.2553  0.9624  0.2500  0.1733  0.2411  0.4822  0.8047   misses -0.293 -1.005 -1.082 -1.014 -0.773 -0.451
+misses the bar: lead 1, F turns round: time from arrival to F max
+misses the bar: lead 2, the isolated bounce
+misses the bar: lead 3, the light ray

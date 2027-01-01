@@ -1,0 +1,118 @@
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:108: RuntimeWarning: overflow encountered in exp
+  G = np.exp(g.lnG @ (p * p))
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:109: RuntimeWarning: invalid value encountered in matmul
+  return p, G, g.P2 @ G
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:180: RuntimeWarning: invalid value encountered in multiply
+  a = (Gb - g.X * Gb[-1]) / 2
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:180: RuntimeWarning: invalid value encountered in subtract
+  a = (Gb - g.X * Gb[-1]) / 2
+/home/nathan/Worktrees/choptuik-large-d/i1326-delay/solver/newmath/center_flow.py:181: RuntimeWarning: invalid value encountered in subtract
+  return np.append((p / n * ((n - 1) * G - n / 2 * Gb) + a * g.outward(H, a)) / R, -Gb[-1] / 2)
+D 4.0 kappa 1.7320508075688772 L 1.15 R0 23.33606458094271 shell ln r 1.6188932201986688 ln X shell at start -1.5311067798013311
+l0 0.8085232804198921
+horizon
+u 0.0500 clock 0.8212 omega 1.02973 Cmax 0.51920 Xmax 5.5008e-02 R 2.3043e+01
+u 0.0986 clock 0.8337 omega 1.06033 Cmax 0.51864 Xmax 5.3218e-02 R 2.2756e+01
+u 0.1457 clock 0.8462 omega 1.09185 Cmax 0.51804 Xmax 5.2642e-02 R 2.2474e+01
+u 0.1915 clock 0.8585 omega 1.12431 Cmax 0.51737 Xmax 5.1155e-02 R 2.2198e+01
+u 0.2360 clock 0.8708 omega 1.15773 Cmax 0.51665 Xmax 5.0402e-02 R 2.1926e+01
+u 0.2792 clock 0.8831 omega 1.19214 Cmax 0.51584 Xmax 4.9486e-02 R 2.1660e+01
+u 0.3211 clock 0.8952 omega 1.22758 Cmax 0.51497 Xmax 4.8439e-02 R 2.1398e+01
+u 0.3618 clock 0.9073 omega 1.26406 Cmax 0.51403 Xmax 4.7298e-02 R 2.1140e+01
+u 0.4014 clock 0.9194 omega 1.30163 Cmax 0.51301 Xmax 4.6101e-02 R 2.0887e+01
+u 0.4398 clock 0.9314 omega 1.34031 Cmax 0.51190 Xmax 4.4886e-02 R 2.0638e+01
+u 0.4771 clock 0.9433 omega 1.38014 Cmax 0.51068 Xmax 4.3686e-02 R 2.0393e+01
+u 0.5133 clock 0.9552 omega 1.42116 Cmax 0.50935 Xmax 4.2534e-02 R 2.0152e+01
+u 0.5485 clock 0.9670 omega 1.46338 Cmax 0.50791 Xmax 4.1457e-02 R 1.9915e+01
+u 0.5827 clock 0.9789 omega 1.50686 Cmax 0.50640 Xmax 4.1457e-02 R 1.9681e+01
+u 0.6159 clock 0.9906 omega 1.55163 Cmax 0.50479 Xmax 3.9625e-02 R 1.9451e+01
+u 0.6481 clock 1.0024 omega 1.59772 Cmax 0.50307 Xmax 3.8904e-02 R 1.9224e+01
+u 0.6794 clock 1.0141 omega 1.64517 Cmax 0.50119 Xmax 3.8029e-02 R 1.9001e+01
+u 0.7098 clock 1.0257 omega 1.69404 Cmax 0.49916 Xmax 3.7347e-02 R 1.8780e+01
+u 0.7393 clock 1.0374 omega 1.74434 Cmax 0.49696 Xmax 3.6568e-02 R 1.8563e+01
+u 0.7680 clock 1.0490 omega 1.79614 Cmax 0.49462 Xmax 3.5719e-02 R 1.8348e+01
+u 0.7958 clock 1.0606 omega 1.84947 Cmax 0.49214 Xmax 3.4828e-02 R 1.8137e+01
+u 0.8228 clock 1.0721 omega 1.90437 Cmax 0.48951 Xmax 3.3922e-02 R 1.7928e+01
+u 0.8491 clock 1.0837 omega 1.96090 Cmax 0.48670 Xmax 3.3027e-02 R 1.7722e+01
+u 0.8746 clock 1.0952 omega 2.01909 Cmax 0.48448 Xmax 1.0000e+00 R 1.7519e+01
+u 0.8993 clock 1.1067 omega 2.07900 Cmax 0.48540 Xmax 1.0000e+00 R 1.7319e+01
+u 0.9234 clock 1.1183 omega 2.14068 Cmax 0.48629 Xmax 1.0000e+00 R 1.7120e+01
+u 0.9468 clock 1.1297 omega 2.20418 Cmax 0.48714 Xmax 1.0000e+00 R 1.6925e+01
+u 0.9694 clock 1.1412 omega 2.26955 Cmax 0.48796 Xmax 1.0000e+00 R 1.6732e+01
+u 0.9915 clock 1.1527 omega 2.33685 Cmax 0.48873 Xmax 1.0000e+00 R 1.6541e+01
+u 1.0129 clock 1.1642 omega 2.40612 Cmax 0.48948 Xmax 1.0000e+00 R 1.6352e+01
+u 1.0336 clock 1.1756 omega 2.47743 Cmax 0.49020 Xmax 1.0000e+00 R 1.6166e+01
+u 1.0538 clock 1.1871 omega 2.55082 Cmax 0.49089 Xmax 1.0000e+00 R 1.5982e+01
+u 1.0734 clock 1.1985 omega 2.62637 Cmax 0.49156 Xmax 1.0000e+00 R 1.5800e+01
+u 1.0925 clock 1.2100 omega 2.70413 Cmax 0.49221 Xmax 1.0000e+00 R 1.5620e+01
+u 1.1110 clock 1.2214 omega 2.78415 Cmax 0.49283 Xmax 1.0000e+00 R 1.5443e+01
+u 1.1289 clock 1.2328 omega 2.86651 Cmax 0.49344 Xmax 1.0000e+00 R 1.5267e+01
+u 1.1464 clock 1.2443 omega 2.95126 Cmax 0.49403 Xmax 1.0000e+00 R 1.5093e+01
+u 1.1633 clock 1.2557 omega 3.03847 Cmax 0.49461 Xmax 1.0000e+00 R 1.4922e+01
+u 1.1798 clock 1.2672 omega 3.12819 Cmax 0.49517 Xmax 1.0000e+00 R 1.4752e+01
+u 1.1957 clock 1.2786 omega 3.22051 Cmax 0.49572 Xmax 1.0000e+00 R 1.4584e+01
+u 1.2113 clock 1.2900 omega 3.31547 Cmax 0.49626 Xmax 1.0000e+00 R 1.4418e+01
+u 1.2263 clock 1.3015 omega 3.41314 Cmax 0.49680 Xmax 1.0000e+00 R 1.4254e+01
+u 1.2410 clock 1.3130 omega 3.51360 Cmax 0.49733 Xmax 1.0000e+00 R 1.4091e+01
+u 1.2552 clock 1.3244 omega 3.61689 Cmax 0.49785 Xmax 1.0000e+00 R 1.3931e+01
+u 1.2691 clock 1.3359 omega 3.72309 Cmax 0.49837 Xmax 1.0000e+00 R 1.3772e+01
+u 1.2825 clock 1.3474 omega 3.83226 Cmax 0.49890 Xmax 1.0000e+00 R 1.3615e+01
+u 1.2955 clock 1.3589 omega 3.94446 Cmax 0.49942 Xmax 1.0000e+00 R 1.3459e+01
+u 1.3082 clock 1.3703 omega 4.05974 Cmax 0.49994 Xmax 1.0000e+00 R 1.3305e+01
+u 1.3205 clock 1.3819 omega 4.17816 Cmax 0.50046 Xmax 1.0000e+00 R 1.3153e+01
+u 1.3325 clock 1.3934 omega 4.29977 Cmax 0.50099 Xmax 1.0000e+00 R 1.3003e+01
+u 1.3441 clock 1.4049 omega 4.42462 Cmax 0.50152 Xmax 1.0000e+00 R 1.2854e+01
+u 1.3554 clock 1.4164 omega 4.55273 Cmax 0.50207 Xmax 1.0000e+00 R 1.2706e+01
+u 1.3664 clock 1.4280 omega 4.68416 Cmax 0.50261 Xmax 1.0000e+00 R 1.2560e+01
+u 1.3771 clock 1.4396 omega 4.81891 Cmax 0.50317 Xmax 1.0000e+00 R 1.2415e+01
+u 1.3875 clock 1.4512 omega 4.95700 Cmax 0.50374 Xmax 9.6547e-01 R 1.2272e+01
+u 1.3975 clock 1.4628 omega 5.09842 Cmax 0.50436 Xmax 8.8183e-01 R 1.2131e+01
+u 1.4073 clock 1.4744 omega 5.24317 Cmax 0.50502 Xmax 8.1255e-01 R 1.1990e+01
+u 1.4169 clock 1.4861 omega 5.39121 Cmax 0.50573 Xmax 7.4216e-01 R 1.1851e+01
+u 1.4262 clock 1.4978 omega 5.54247 Cmax 0.50650 Xmax 6.7901e-01 R 1.1714e+01
+u 1.4352 clock 1.5095 omega 5.69687 Cmax 0.50731 Xmax 6.3186e-01 R 1.1577e+01
+u 1.4440 clock 1.5212 omega 5.85431 Cmax 0.50818 Xmax 5.8222e-01 R 1.1442e+01
+u 1.4525 clock 1.5330 omega 6.01463 Cmax 0.50910 Xmax 5.2831e-01 R 1.1308e+01
+u 1.4608 clock 1.5448 omega 6.17763 Cmax 0.51008 Xmax 4.9117e-01 R 1.1175e+01
+u 1.4689 clock 1.5567 omega 6.34309 Cmax 0.51110 Xmax 4.4540e-01 R 1.1044e+01
+u 1.4768 clock 1.5686 omega 6.51070 Cmax 0.51217 Xmax 4.2200e-01 R 1.0913e+01
+u 1.4845 clock 1.5805 omega 6.68009 Cmax 0.51328 Xmax 3.8591e-01 R 1.0783e+01
+u 1.4919 clock 1.5925 omega 6.85082 Cmax 0.51443 Xmax 3.6544e-01 R 1.0655e+01
+u 1.4992 clock 1.6046 omega 7.02234 Cmax 0.51562 Xmax 3.4599e-01 R 1.0527e+01
+u 1.5064 clock 1.6167 omega 7.19399 Cmax 0.51682 Xmax 3.2925e-01 R 1.0400e+01
+u 1.5133 clock 1.6290 omega 7.36498 Cmax 0.51805 Xmax 3.2054e-01 R 1.0273e+01
+u 1.5201 clock 1.6413 omega 7.53437 Cmax 0.51929 Xmax 3.1195e-01 R 1.0148e+01
+u 1.5267 clock 1.6537 omega 7.70102 Cmax 0.52054 Xmax 3.0371e-01 R 1.0023e+01
+u 1.5332 clock 1.6662 omega 7.86358 Cmax 0.52179 Xmax 2.9600e-01 R 9.8981e+00
+u 1.5396 clock 1.6788 omega 8.02042 Cmax 0.52305 Xmax 2.9124e-01 R 9.7738e+00
+u 1.5458 clock 1.6916 omega 8.16960 Cmax 0.52432 Xmax 2.9124e-01 R 9.6496e+00
+u 1.5519 clock 1.7046 omega 8.30877 Cmax 0.52559 Xmax 2.9124e-01 R 9.5255e+00
+u 1.5580 clock 1.7177 omega 8.43515 Cmax 0.52686 Xmax 2.8991e-01 R 9.4012e+00
+u 1.5639 clock 1.7310 omega 8.54535 Cmax 0.52814 Xmax 2.8991e-01 R 9.2765e+00
+u 1.5697 clock 1.7446 omega 8.63527 Cmax 0.52943 Xmax 2.9691e-01 R 9.1513e+00
+u 1.5755 clock 1.7585 omega 8.69994 Cmax 0.53073 Xmax 3.0461e-01 R 9.0250e+00
+u 1.5813 clock 1.7728 omega 8.73323 Cmax 0.53207 Xmax 3.1286e-01 R 8.8975e+00
+u 1.5870 clock 1.7874 omega 8.72759 Cmax 0.53343 Xmax 3.2146e-01 R 8.7682e+00
+u 1.5927 clock 1.8025 omega 8.67353 Cmax 0.53485 Xmax 3.3874e-01 R 8.6366e+00
+u 1.5985 clock 1.8182 omega 8.55902 Cmax 0.53635 Xmax 3.5440e-01 R 8.5018e+00
+u 1.6043 clock 1.8347 omega 8.36844 Cmax 0.53795 Xmax 3.8683e-01 R 8.3630e+00
+u 1.6103 clock 1.8521 omega 8.08103 Cmax 0.53970 Xmax 4.1736e-01 R 8.2186e+00
+u 1.6165 clock 1.8708 omega 7.66816 Cmax 0.54169 Xmax 4.7528e-01 R 8.0667e+00
+u 1.6230 clock 1.8911 omega 7.08834 Cmax 0.54400 Xmax 5.4175e-01 R 7.9043e+00
+u 1.6301 clock 1.9139 omega 6.27695 Cmax 0.54683 Xmax 6.2379e-01 R 7.7262e+00
+u 1.6380 clock 1.9406 omega 5.12113 Cmax 0.55051 Xmax 7.6237e-01 R 7.5228e+00
+u 1.6478 clock 1.9746 omega 3.38153 Cmax 0.55595 Xmax 9.8069e-01 R 7.2715e+00
+u 1.6626 clock 2.0282 omega 0.30161 Cmax 0.56605 Xmax 1.0000e+00 R 6.8916e+00
+u 1.8284 clock 2.6254 omega -6.48476 Cmax 0.79776 Xmax 1.0000e+00 R 3.7928e+00
+u 1.8361 clock 2.6526 omega -6.32314 Cmax 0.81584 Xmax 1.0000e+00 R 3.6910e+00
+u 1.8440 clock 2.6808 omega -6.16310 Cmax 0.83550 Xmax 1.0000e+00 R 3.5885e+00
+u 1.8521 clock 2.7100 omega -6.00517 Cmax 0.85699 Xmax 1.0000e+00 R 3.4850e+00
+u 1.8604 clock 2.7405 omega -5.84977 Cmax 0.88056 Xmax 1.0000e+00 R 3.3805e+00
+u 1.8690 clock 2.7723 omega -5.69726 Cmax 0.90655 Xmax 1.0000e+00 R 3.2748e+00
+u 1.8778 clock 2.8056 omega -5.54788 Cmax 0.93539 Xmax 1.0000e+00 R 3.1674e+00
+u 1.8868 clock 2.8414 omega -5.40184 Cmax 0.96821 Xmax 1.0000e+00 R 3.0561e+00
+u 1.8893 clock 2.8537 omega -5.36199 Cmax 0.98000 Xmax 1.0000e+00 R 3.0188e+00
+
+real	0m2.473s
+user	0m2.377s
+sys	0m0.076s
