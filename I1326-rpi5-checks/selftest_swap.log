@@ -1,0 +1,5 @@
+control-pass: exit 1, reported fail, expected pass
+control-fail: exit 0, reported pass, expected fail
+FAIL runner control control-pass
+FAIL runner control control-fail
+selftest: 2 failures (mutate=swap)

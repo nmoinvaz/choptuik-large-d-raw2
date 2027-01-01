@@ -1,0 +1,29 @@
+E0 fast mode e^(-n Phi): Phi(0.7) = -0.02; per unit of n between nodes 0.3 and 0.7 1.137, 0.4 and 0.7 0.8091; at the last node 0.7 0.02 (|e^(-n Phi(0.7))| = 1 at n = 0 and grows this slowly)
+E0 mass mode x^-(n-1): per unit of n at 0.7 0.3567 (G^3: 1.07); G = 0.7^-(D-3) is 1.85e+36 at D 237.13 and 1.2e+37 at D 242.36
+S1 x C_x = C q: PASS
+S1 x B_x = (n-1)(1-B) - q B: PASS
+S1 G = (n-1) C (1 - B), c = C B: PASS
+S2 chi solves x B' + (n-1+q) B = 0: PASS
+S2 chi(x_K) = 1: PASS
+S2 B_s + mu chi solves B's equation when B_s does: PASS
+S2 gain chi(x_K)/chi(1) = x_K^-(n-1) exp(int_{x_K}^1 q/t dt): PASS
+S3 hp's a-series squared and inverted equals B's series to order 4: PASS
+S3 hp's c-series times a^2 equals C's series to order 4: PASS
+S3 the split B_sl + gamma chi_hat is the forward recurrence's series (n 37, K 10, exact): PASS
+S3 the split's sum at u0 is the factored unknown B(x_K): PASS
+S3 the mass mode's series equals (1-u)^-(n-1) exp(int_0^u q/(1-s) ds): PASS
+S3 rounding: the split's sum is good to the working precision, the forward one is not: PASS  (G = 1.05e+37; error of the sum at u0 in 30 digits: forward 2.97e+5, split 9.78e-32)
+S4 leading order: delta c = -delta b, delta p = delta m (= -h F x^(1-n) beta0): PASS  P0 = -F(theta)*beta0(x, theta)
+S4 O(eps^0): x d(beta0)/dx = 0: PASS
+S4 O(eps): x d(beta1)/dx = -2 x^2 F^2 beta0, i.e. x beta' = -2 eps x^2 F^2 beta + O(eps^2): PASS  E2 at h^4: x*(2*x*F(theta)**2*beta0(x, theta) + Derivative(beta1(x, theta), x))
+S4 E2 has no h^1 or h^3 term: PASS
+S5 gain before: x_K^-(n-1) exp(eps F^2 (1 - x_K^2)) at O(eps): PASS
+S5 S4's transport gives S2's factor: PASS
+S6 Newton's step is affine invariant: T dy = dz: PASS
+S6 e_Delta^T (J T)^-1 = e_Delta^T J^-1 when T keeps Delta: PASS
+S6 a nonlinear change: the first iterate differs at second order in the start's error: PASS  phi(y1) - z1 = k/(4*sqrt(2)*k + 1) d^2 + O(d^3)
+S7 the truncated matching determinant is -(f C/A) det(y_reg, y_f): PASS
+S7 the continuum's (f = 1) is -(C/A) det(y_reg, y_f): PASS
+S8 the shadow's mean order m = k [1 - u0/(2-u0)] + (2k+2) u0/(1-u0): PASS
+S8 its variance v = (2k+2) u0/(1-u0)^2 - 2k u0/(2-u0)^2: PASS
+26 of 26 checks pass

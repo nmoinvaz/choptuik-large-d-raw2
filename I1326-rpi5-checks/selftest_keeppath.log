@@ -1,0 +1,4 @@
+control-pass: exit 0, reported pass, expected pass
+control-fail: exit 1, reported fail, expected fail
+FAIL a tree's folder stayed in the last line
+selftest: 1 failures (mutate=keeppath)

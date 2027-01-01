@@ -1,0 +1,108 @@
+rhs_lin: base against DSSEll.rhs 1.91e-16 (<= 1e-13), tangents against a central difference 8.57e-04 (<= 1e-7) FAIL
+rhs_lin_coef against rhs_lin on parity-respecting tangents 3.34e-16, rhs_lin_jac against rhs_lin_coef 2.78e-16 (<= 1e-13) ok
+M at lambda 0.0, coef tangents:
+  block  0: max |M_fast - M_cs| / max |M_cs| = 2.331e-15 (max |M_cs| 1.000e+00) ok
+  block  1: max |M_fast - M_cs| / max |M_cs| = 3.360e-15 (max |M_cs| 8.459e+00) ok
+  block  2: max |M_fast - M_cs| / max |M_cs| = 7.994e-15 (max |M_cs| 1.458e+00) ok
+  block  3: max |M_fast - M_cs| / max |M_cs| = 6.306e-15 (max |M_cs| 1.197e+00) ok
+  block  4: max |M_fast - M_cs| / max |M_cs| = 4.712e-15 (max |M_cs| 1.366e+00) ok
+  block  5: max |M_fast - M_cs| / max |M_cs| = 3.564e-15 (max |M_cs| 1.168e+00) ok
+  block  6: max |M_fast - M_cs| / max |M_cs| = 4.146e-15 (max |M_cs| 1.205e+00) ok
+  block  7: max |M_fast - M_cs| / max |M_cs| = 3.377e-15 (max |M_cs| 1.216e+00) ok
+  block  8: max |M_fast - M_cs| / max |M_cs| = 3.008e-15 (max |M_cs| 1.089e+00) ok
+  block  9: max |M_fast - M_cs| / max |M_cs| = 2.677e-15 (max |M_cs| 1.120e+00) ok
+  block 10: max |M_fast - M_cs| / max |M_cs| = 2.488e-15 (max |M_cs| 1.048e+00) ok
+  block 11: max |M_fast - M_cs| / max |M_cs| = 1.480e-15 (max |M_cs| 1.107e+00) ok
+  block 12: max |M_fast - M_cs| / max |M_cs| = 1.542e-15 (max |M_cs| 1.296e+00) ok
+  slogdet: fast +1 -20.457624969244, complex step +1 -20.457624969244, |d ln| 6.39e-14 ok
+M at lambda 0.0, jac tangents:
+  block  0: max |M_fast - M_cs| / max |M_cs| = 2.331e-15 (max |M_cs| 1.000e+00) ok
+  block  1: max |M_fast - M_cs| / max |M_cs| = 3.360e-15 (max |M_cs| 8.459e+00) ok
+  block  2: max |M_fast - M_cs| / max |M_cs| = 8.983e-15 (max |M_cs| 1.458e+00) ok
+  block  3: max |M_fast - M_cs| / max |M_cs| = 5.750e-15 (max |M_cs| 1.197e+00) ok
+  block  4: max |M_fast - M_cs| / max |M_cs| = 6.053e-15 (max |M_cs| 1.366e+00) ok
+  block  5: max |M_fast - M_cs| / max |M_cs| = 4.467e-15 (max |M_cs| 1.168e+00) ok
+  block  6: max |M_fast - M_cs| / max |M_cs| = 2.948e-15 (max |M_cs| 1.205e+00) ok
+  block  7: max |M_fast - M_cs| / max |M_cs| = 3.012e-15 (max |M_cs| 1.216e+00) ok
+  block  8: max |M_fast - M_cs| / max |M_cs| = 2.957e-15 (max |M_cs| 1.089e+00) ok
+  block  9: max |M_fast - M_cs| / max |M_cs| = 2.379e-15 (max |M_cs| 1.120e+00) ok
+  block 10: max |M_fast - M_cs| / max |M_cs| = 2.277e-15 (max |M_cs| 1.048e+00) ok
+  block 11: max |M_fast - M_cs| / max |M_cs| = 2.257e-15 (max |M_cs| 1.107e+00) ok
+  block 12: max |M_fast - M_cs| / max |M_cs| = 1.371e-15 (max |M_cs| 1.296e+00) ok
+  slogdet: fast +1 -20.457624969244, complex step +1 -20.457624969244, |d ln| 3.20e-14 ok
+M at lambda 0.0, grid tangents:
+  block  0: max |M_fast - M_cs| / max |M_cs| = 2.494e-15 (max |M_cs| 1.000e+00) ok
+  block  1: max |M_fast - M_cs| / max |M_cs| = 5.040e-15 (max |M_cs| 8.459e+00) ok
+  block  2: max |M_fast - M_cs| / max |M_cs| = 1.370e-15 (max |M_cs| 1.458e+00) ok
+  block  3: max |M_fast - M_cs| / max |M_cs| = 6.492e-16 (max |M_cs| 1.197e+00) ok
+  block  4: max |M_fast - M_cs| / max |M_cs| = 8.125e-16 (max |M_cs| 1.366e+00) ok
+  block  5: max |M_fast - M_cs| / max |M_cs| = 5.703e-16 (max |M_cs| 1.168e+00) ok
+  block  6: max |M_fast - M_cs| / max |M_cs| = 6.449e-16 (max |M_cs| 1.205e+00) ok
+  block  7: max |M_fast - M_cs| / max |M_cs| = 7.303e-16 (max |M_cs| 1.216e+00) ok
+  block  8: max |M_fast - M_cs| / max |M_cs| = 8.156e-16 (max |M_cs| 1.089e+00) ok
+  block  9: max |M_fast - M_cs| / max |M_cs| = 5.948e-16 (max |M_cs| 1.120e+00) ok
+  block 10: max |M_fast - M_cs| / max |M_cs| = 6.353e-16 (max |M_cs| 1.048e+00) ok
+  block 11: max |M_fast - M_cs| / max |M_cs| = 6.020e-16 (max |M_cs| 1.107e+00) ok
+  block 12: max |M_fast - M_cs| / max |M_cs| = 6.854e-16 (max |M_cs| 1.296e+00) ok
+  slogdet: fast +1 -20.457624969244, complex step +1 -20.457624969244, |d ln| 3.91e-14 ok
+M at lambda 0.9, coef tangents:
+  block  0: max |M_fast - M_cs| / max |M_cs| = 1.222e-03 (max |M_cs| 1.000e+00) FAIL
+  block  1: max |M_fast - M_cs| / max |M_cs| = 1.043e+00 (max |M_cs| 4.141e+00) FAIL
+  block  2: max |M_fast - M_cs| / max |M_cs| = 8.544e-01 (max |M_cs| 1.027e+00) FAIL
+  block  3: max |M_fast - M_cs| / max |M_cs| = 5.792e-01 (max |M_cs| 1.023e+00) FAIL
+  block  4: max |M_fast - M_cs| / max |M_cs| = 5.663e-01 (max |M_cs| 1.060e+00) FAIL
+  block  5: max |M_fast - M_cs| / max |M_cs| = 3.996e-01 (max |M_cs| 1.003e+00) FAIL
+  block  6: max |M_fast - M_cs| / max |M_cs| = 4.397e-01 (max |M_cs| 1.002e+00) FAIL
+  block  7: max |M_fast - M_cs| / max |M_cs| = 3.670e-01 (max |M_cs| 1.019e+00) FAIL
+  block  8: max |M_fast - M_cs| / max |M_cs| = 2.762e-01 (max |M_cs| 1.005e+00) FAIL
+  block  9: max |M_fast - M_cs| / max |M_cs| = 2.529e-01 (max |M_cs| 1.004e+00) FAIL
+  block 10: max |M_fast - M_cs| / max |M_cs| = 2.065e-01 (max |M_cs| 1.002e+00) FAIL
+  block 11: max |M_fast - M_cs| / max |M_cs| = 2.002e-01 (max |M_cs| 1.008e+00) FAIL
+  block 12: max |M_fast - M_cs| / max |M_cs| = 1.272e-01 (max |M_cs| 1.296e+00) FAIL
+  slogdet: fast +1 -20.175703137563, complex step +1 -108.545407907690, |d ln| 8.84e+01 FAIL
+M at lambda 0.9, jac tangents:
+  block  0: max |M_fast - M_cs| / max |M_cs| = 1.222e-03 (max |M_cs| 1.000e+00) FAIL
+  block  1: max |M_fast - M_cs| / max |M_cs| = 1.043e+00 (max |M_cs| 4.141e+00) FAIL
+  block  2: max |M_fast - M_cs| / max |M_cs| = 8.544e-01 (max |M_cs| 1.027e+00) FAIL
+  block  3: max |M_fast - M_cs| / max |M_cs| = 5.792e-01 (max |M_cs| 1.023e+00) FAIL
+  block  4: max |M_fast - M_cs| / max |M_cs| = 5.663e-01 (max |M_cs| 1.060e+00) FAIL
+  block  5: max |M_fast - M_cs| / max |M_cs| = 3.996e-01 (max |M_cs| 1.003e+00) FAIL
+  block  6: max |M_fast - M_cs| / max |M_cs| = 4.397e-01 (max |M_cs| 1.002e+00) FAIL
+  block  7: max |M_fast - M_cs| / max |M_cs| = 3.670e-01 (max |M_cs| 1.019e+00) FAIL
+  block  8: max |M_fast - M_cs| / max |M_cs| = 2.762e-01 (max |M_cs| 1.005e+00) FAIL
+  block  9: max |M_fast - M_cs| / max |M_cs| = 2.529e-01 (max |M_cs| 1.004e+00) FAIL
+  block 10: max |M_fast - M_cs| / max |M_cs| = 2.065e-01 (max |M_cs| 1.002e+00) FAIL
+  block 11: max |M_fast - M_cs| / max |M_cs| = 2.002e-01 (max |M_cs| 1.008e+00) FAIL
+  block 12: max |M_fast - M_cs| / max |M_cs| = 1.272e-01 (max |M_cs| 1.296e+00) FAIL
+  slogdet: fast +1 -20.175703137563, complex step +1 -108.545407907690, |d ln| 8.84e+01 FAIL
+M at lambda 0.9, grid tangents:
+  block  0: max |M_fast - M_cs| / max |M_cs| = 1.222e-03 (max |M_cs| 1.000e+00) FAIL
+  block  1: max |M_fast - M_cs| / max |M_cs| = 1.043e+00 (max |M_cs| 4.141e+00) FAIL
+  block  2: max |M_fast - M_cs| / max |M_cs| = 8.544e-01 (max |M_cs| 1.027e+00) FAIL
+  block  3: max |M_fast - M_cs| / max |M_cs| = 5.792e-01 (max |M_cs| 1.023e+00) FAIL
+  block  4: max |M_fast - M_cs| / max |M_cs| = 5.663e-01 (max |M_cs| 1.060e+00) FAIL
+  block  5: max |M_fast - M_cs| / max |M_cs| = 3.996e-01 (max |M_cs| 1.003e+00) FAIL
+  block  6: max |M_fast - M_cs| / max |M_cs| = 4.397e-01 (max |M_cs| 1.002e+00) FAIL
+  block  7: max |M_fast - M_cs| / max |M_cs| = 3.670e-01 (max |M_cs| 1.019e+00) FAIL
+  block  8: max |M_fast - M_cs| / max |M_cs| = 2.762e-01 (max |M_cs| 1.005e+00) FAIL
+  block  9: max |M_fast - M_cs| / max |M_cs| = 2.529e-01 (max |M_cs| 1.004e+00) FAIL
+  block 10: max |M_fast - M_cs| / max |M_cs| = 2.065e-01 (max |M_cs| 1.002e+00) FAIL
+  block 11: max |M_fast - M_cs| / max |M_cs| = 2.002e-01 (max |M_cs| 1.008e+00) FAIL
+  block 12: max |M_fast - M_cs| / max |M_cs| = 1.272e-01 (max |M_cs| 1.296e+00) FAIL
+  slogdet: fast +1 -20.175703137563, complex step +1 -108.545407907690, |d ln| 8.84e+01 FAIL
+J (jac tangents):
+  block  0: state columns 2.331e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  1: state columns 3.360e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  2: state columns 8.983e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  3: state columns 5.750e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  4: state columns 6.053e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  5: state columns 4.467e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  6: state columns 2.948e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  7: state columns 3.012e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  8: state columns 2.957e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block  9: state columns 2.379e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block 10: state columns 2.277e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block 11: state columns 2.257e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-12) ok
+  block 12: state columns 1.371e-15 (<= 1e-10), Delta column 0.000e+00 (<= 1e-10) ok
+  phase row: max |difference| 0.0e+00 ok
+selftest (mutate nolam): FAIL

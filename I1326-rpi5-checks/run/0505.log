@@ -1,0 +1,13 @@
+ok   plant : exit 0 (wanted 0)
+ok   plant --mutate=core: exit 1 (wanted 1)
+ok   plant --mutate=norm: exit 1 (wanted 1)
+ok   plant --mutate=levels: exit 1 (wanted 1)
+ok   light : exit 0 (wanted 0)
+ok   light --mutate=wave: exit 1 (wanted 1)
+ok   chain : exit 0 (wanted 0)
+ok   chain --mutate=conj: exit 1 (wanted 1)
+ok   chain --mutate=mirror: exit 1 (wanted 1)
+ok   split : exit 0 (wanted 0)
+ok   split --mutate=tail: exit 1 (wanted 1)
+ok   table : exit 0 (wanted 0)
+PASS

@@ -1,0 +1,25 @@
+mpmath 1.3.0, backend gmpy
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/check_numbers.py", line 6327, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/check_numbers.py", line 6273, in main
+    groups = [(fn.__name__, fn()) for fn in CHECKS]
+                            ~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/check_numbers.py", line 123, in run
+    return fn(*args, **kw)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/check_numbers.py", line 1008, in f64_dinf_range
+    rows, ok = final_fit.limit_range(D, y, s)
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/final_fit.py", line 120, in limit_range
+    c, chi = weighted_series(f(D[m]), y[m], 1 / s[m], k)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/final_fit.py", line 94, in weighted_series
+    c = la.lstsq(A * w[:, None], y * w, cov=False).x
+        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

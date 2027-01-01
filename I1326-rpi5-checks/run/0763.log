@@ -1,0 +1,9 @@
+turn: Q 0.099000 (planted 0.099000), dQ/dDelta -1.0000 (-1.0000): pass
+  from the exact slopes at 6 points: Q 0.11384 (planted 0.11210), spread 4.3e-03: pass
+  with every fifth point off by 1e-7 the spread of Q is 3.3e-03 against 7.0e-40: seen
+floor: Q 0.090000 (planted 0.090000), dQ/dDelta -0.0000 (0.0000): pass
+  from the exact slopes at 6 points: Q 0.09000 (planted 0.09000), spread 2.7e-32: pass
+  with every fifth point off by 1e-7 the spread of Q is 3.2e+00 against 3.4e-08: seen
+blow-up: Q 0.183667 (planted 0.183667), dQ/dDelta 0.3333 (0.3333): pass
+  from the exact slopes at 6 points: Q 0.17929 (planted 0.17930), spread 1.8e-04: pass
+  with every fifth point off by 1e-7 the spread of Q is 1.6e-03 against 4.4e-08: seen

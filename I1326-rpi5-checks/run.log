@@ -1,0 +1,592 @@
+control-pass: exit 0, reported pass, expected pass
+control-fail: exit 1, reported fail, expected fail
+1/573 pass                         0    0.7     .: python3 check_links.py --selftest
+2/573 pass                         0    48.4    .: python3 check_numbers.py --lowD-tilted --selftest
+3/573 pass                         0    0.1     .: python3 check_terms.py --selftest
+4/573 pass                         0    0.1     hp: python3 abort_replay.py --selftest
+5/573 pass                         0    0.1     hp: python3 chain_monitor.py --selftest
+6/573 fail                         1    56.5    .: python3 check_numbers.py --selftest
+7/573 pass                         0    0.5     hp: python3 crawl_probe.py selftest
+8/573 pass                         0    4.8     hp: python3 data_stamp.py selftest
+9/573 pass                         0    73.8    .: python3 hp/dd_parts.py check
+10/573 control fired                1    3.3     hp: python3 dd_parts.py check --mutate=source
+11/573 pass                         0    0.5     .: python3 hp/delta_nodes.py --check
+12/573 control fired                1    0.5     .: python3 hp/delta_nodes.py --check --mutate
+13/573 control fired                1    0.5     .: python3 hp/delta_nodes.py --check --mutate=swap
+14/573 pass                         0    0.3     hp: python3 delta_range.py --selftest
+15/573 pass                         0    1.4     hp: python3 err_classes.py check
+16/573 pass                         0    0.4     hp: python3 err_classes.py check --table=data/gamma_all.csv
+17/573 pass                         0    3.0     hp: python3 err_classes.py selftest
+18/573 pass                         0    0.1     hp: python3 export_mchange_floor.py selftest
+19/573 control fired                1    0.1     .: python3 hp/export_mchange_floor.py selftest --mutate=nogate
+20/573 pass                         0    100.6   .: python3 hp/checks_partial.py --selftest
+21/573 pass                         0    35.3    hp: python3 factored_horizon.py selftest
+22/573 pass                         0    1.5     hp: python3 factored_raise.py selftest
+23/573 control fired                1    34.2    hp: python3 factored_horizon.py selftest --mutate=sign
+24/573 pass                         0    0.2     .: python3 hp/find_lost_scans.py --selftest
+25/573 fail                         1    0.5     hp: python3 formula_refit.py --selftest
+26/573 pass                         0    0.2     hp: python3 freezing_cut.py --selftest
+27/573 pass                         0    0.3     hp: python3 freezing_cut_dd.py --selftest
+28/573 fail                         1    0.3     hp: python3 held_fit.py check
+29/573 pass                         0    0.5     hp: python3 horizon_radius.py selftest
+30/573 cannot run as written        2    0.4     hp/i1107: python3 negn_pin.py --check
+31/573 pass                         0    0.1     hp/i1153: python3 delta_csv.py --selftest
+32/573 fail                         2    0.3     hp/i1153: python3 m_wall.py --selftest
+33/573 pass                         0    0.1     hp/i1153: python3 p1_check.py --selftest
+34/573 pass                         0    0.1     hp/i1153: python3 p23_check.py --selftest
+35/573 pass                         0    0.1     hp/i1153: python3 p5_check.py --selftest
+36/573 pass                         0    0.1     hp/i1153: python3 replan_check.py --selftest
+37/573 pass                         0    0.1     hp/i1163: python3 -I step3.py --selftest
+38/573 pass                         0    0.2     hp/i1302: python3 chart_offset_score.py --selftest
+39/573 pass                         0    0.7     hp/i1302: python3 map_start.py --selftest
+40/573 pass                         0    0.2     hp/i1302: python3 seed_score.py --selftest
+41/573 pass                         0    0.2     hp/i1302: python3 stage2_score.py --selftest
+42/573 pass                         0    0.2     hp/i1302: python3 walk_s3.py --selftest
+43/573 pass                         0    0.5     hp: python3 import_precision.py --selftest
+44/573 pass                         0    2.4     hp: python3 kantorovich_log.py selftest
+45/573 control fired                1    0.8     hp: python3 kantorovich_log.py selftest --mutate nofloor
+46/573 pass                         0    0.2     hp: python3 kf21_rows.py --selftest
+47/573 pass                         0    0.1     hp: python3 ladder_8up_table.py --check
+48/573 pass                         0    0.2     hp: python3 ladder_pattern.py --selftest
+49/573 pass                         0    0.1     hp: python3 lowD_conv.py --selftest
+50/573 pass                         0    0.1     hp: python3 lowD_cost.py --selftest
+51/573 pass                         0    0.6     hp: python3 mode_matched_bracket.py selftest
+52/573 fail                         1    0.7     hp: python3 mode_qd.py selftest
+53/573 pass                         0    0.4     hp: python3 mode_scale.py selftest
+54/573 missing package: rustkernel  1    1.3     hp: python3 modecount_f64.py --check
+55/573 pass                         0    0.5     .: python3 hp/modecount_qdet.py --selftest
+56/573 pass                         0    0.2     hp: python3 modecount_test_zeros.py --selftest
+57/573 pass                         0    0.3     .: python3 hp/modecount_ulp_circle.py --selftest
+58/573 fail                         1    2.8     .: python3 hp/parts_quoted.py --selftest
+59/573 cannot run as written        2    0.3     hp: python3 plan_auto_gain.py --check
+60/573 pass                         0    0.3     hp: python3 plan_auto_gain.py selftest
+61/573 pass                         0    0.2     hp: python3 planted_dinf.py --selftest
+62/573 pass                         0    0.2     hp: python3 planted_dinf_w67.py selftest
+63/573 pass                         0    0.1     .: python3 hp/plot_spacing.py check
+64/573 fail                         1    0.1     hp: python3 published_table3.py --check
+65/573 pass                         0    0.1     .: python3 hp/raw_out.py --selftest
+66/573 fail                         1    0.1     hp: python3 raw_sources.py check
+67/573 pass                         0    0.1     hp: python3 raw_sources.py selftest
+68/573 pass                         0    0.6     .: python3 hp/review/rv2_fits.py selftest
+69/573 pass                         0    0.4     hp: python3 score_extrap_release.py --selftest
+70/573 pass                         0    176.3   hp/i1107: python3 negn_derive.py check 4
+71/573 pass                         0    0.4     .: python3 hp/small_svg.py check
+72/573 control fired                1    0.4     .: python3 hp/small_svg.py check --mutate=stale
+73/573 fail                         1    2.1     .: python3 hp/solution_sheets.py check
+74/573 pass                         0    0.3     hp: python3 step_spread.py --selftest
+75/573 missing package: hpkernel    1    0.3     hp: python3 tau_map_gain.py check
+76/573 pass                         0    3.0     hp: python3 tau_map_gain.py selftest
+77/573 fail                         1    0.4     .: python3 hp/taylor_discs.py --selftest
+78/573 pass                         0    0.2     hp: python3 wall_check.py --selftest
+79/573 fail                         1    0.6     lean/review: python3 gen_react.py --check
+80/573 pass                         0    0.1     lean: python3 review/make_mustfail_leanbind.py --check
+81/573 pass                         0    0.1     lean: python3 review/make_mustfail_leanbox.py --check
+82/573 pass                         0    0.1     lean: python3 review/make_mustfail_leanbox5.py --check
+83/573 pass                         0    0.1     lean: python3 review/make_mustfail_leancap.py --check
+84/573 pass                         0    0.2     lean: python3 review/make_mustfail_leancurv.py --check
+85/573 pass                         0    0.1     lean: python3 review/make_mustfail_leancurv2.py --check
+86/573 pass                         0    0.1     lean: python3 review/make_mustfail_leancurv3.py --check
+87/573 pass                         0    0.1     lean: python3 review/make_mustfail_leancurv4.py --check
+88/573 pass                         0    0.1     lean: python3 review/make_mustfail_leanhorizon.py --check
+89/573 pass                         0    0.1     lean: python3 review/make_mustfail_leanhorizon2.py --check
+90/573 pass                         0    0.1     lean: python3 review/make_mustfail_leanhorizon3.py --check
+91/573 pass                         0    0.2     lean: python3 review/make_mustfail_leanhyp.py --check
+92/573 fail                         1    0.1     lean: python3 review/make_mustfail_leanmap.py --check
+93/573 pass                         0    0.1     lean: python3 review/make_mustfail_leannk.py --check
+94/573 fail                         1    0.1     lean: python3 review/make_mustfail_leanreal.py --check
+95/573 pass                         0    0.1     lean: python3 review/make_mustfail_leansmooth.py --check
+96/573 pass                         0    0.1     lean: python3 review/make_mustfail_leanwide.py --check
+97/573 pass                         0    0.1     lean/review: python3 make_nkhypparity.py --check
+98/573 pass                         0    0.3     lean/tools: python3 gen_nk_box_numbers.py --check
+99/573 pass                         0    1.7     .: python3 lean/tools/gen_nk_box_numbers.py --selftest
+100/573 pass                         0    0.1     .: python3 lean/tools/gen_nk_centers.py --check
+101/573 pass                         0    0.1     lean/tools: python3 gen_nk_numbers.py --check
+102/573 pass                         0    0.6     .: python3 make_doc_index.py check
+103/573 pass                         0    0.1     .: python3 make_findings.py check
+104/573 control fired                1    0.1     .: python3 make_findings.py check --mutate=stale
+105/573 pass                         0    0.3     .: python3 make_findings.py selftest
+106/573 pass                         0    0.4     .: python3 matter/sigma_ms/fit_min.py --selftest
+107/573 pass                         0    0.2     .: python3 matter/sigma_ms/to_sigdss.py --selftest
+108/573 pass                         0    0.3     .: python3 numbers_diff.py --selftest
+109/573 pass                         0    0.4     paper/family: python3 make_values.py --check
+110/573 pass                         0    25.4    paper/family: python3 plot_figures.py --check
+111/573 pass                         0    0.1     paper/light: python3 make_values.py --check
+112/573 pass                         0    0.1     paper/light: python3 plot_figures.py --check
+113/573 pass                         0    0.6     paper/lowd: python3 make_values.py --check
+114/573 pass                         0    0.2     paper/lowd: python3 plot_figures.py --check
+115/573 pass                         0    0.1     paper/physics: python3 make_values.py --check
+116/573 not run here: time limit     -9   300.1   hp: python3 short_forms.py --selftest
+117/573 pass                         0    0.1     .: python3 proof/plot_series_cone.py --check
+118/573 pass                         0    0.1     .: python3 proof/plot_series_convergence.py --check
+119/573 pass                         0    124.6   .: python3 proof/series_edge.py --check
+120/573 fail                         1    4.5     .: python3 proof_status_lint.py --selftest
+121/573 pass                         0    0.2     .: python3 raw_check.py --selftest
+122/573 pass                         0    0.2     .: python3 raw_type_files.py check
+123/573 fail                         1    0.1     .: python3 readme_bars.py --selftest
+124/573 pass                         0    1.4     solver/basics: python3 derive.py check 3
+125/573 pass                         0    1.4     solver/basics: python3 derive.py check 5
+126/573 pass                         0    0.2     solver/beyond_lc: python3 toy_table.py --selftest
+127/573 fail                         1    0.2     solver/cauchy: python3 ball_slice.py check
+128/573 pass                         0    1.3     solver/cauchy: python3 ball_slice.py selftest
+129/573 pass                         0    0.3     solver/cauchy: python3 cone_states.py check
+130/573 pass                         0    9.9     .: python3 solver/cauchy/drift_core.py selftest
+131/573 pass                         0    0.3     .: python3 solver/cauchy/horizon_phase.py check
+132/573 fail                         1    0.4     .: python3 solver/cauchy/horizon_rule.py check
+133/573 pass                         0    138.7   solver/cauchy: python3 horizon_wave.py check
+134/573 pass                         0    163.2   .: python3 solver/cauchy/outer_patch.py check
+135/573 fail                         1    0.4     .: python3 solver/cauchy/outer_patch.py check --fast
+136/573 pass                         0    1.0     .: python3 solver/cauchy/plateau.py check
+137/573 control fired                1    0.9     solver/cauchy: python3 plateau.py check --mutate=grid
+138/573 control fired                1    1.0     solver/cauchy: python3 plateau.py check --mutate=rate
+139/573 control fired                1    1.0     solver/cauchy: python3 plateau.py check --mutate=window
+140/573 pass                         0    0.1     .: python3 solver/cauchy/plot_horizon_rule.py --check
+141/573 pass                         0    0.1     solver/complexd: python3 classify.py --selftest
+142/573 cannot run as written        2    0.3     solver/complexd: python3 cut_jump.py --selftest
+143/573 pass                         0    0.3     solver/complexd: python3 cut_scope.py --selftest
+144/573 pass                         0    0.2     solver/complexd: python3 formula_cont.py --selftest
+145/573 pass                         0    0.3     solver/complexd: python3 rho_extrap.py --selftest
+146/573 pass                         0    66.8    .: python3 solver/factored_horizon_sympy.py check
+147/573 control fired                1    67.8    .: python3 solver/factored_horizon_sympy.py check --mutate=sign
+148/573 pass                         0    24.9    solver/factored_s: python3 derive_s.py check 13
+149/573 pass                         0    24.0    solver/factored_s: python3 derive_s.py check 14
+150/573 fail                         1    0.4     solver/factored_s: python3 join2_band.py --selftest
+151/573 fail                         1    0.9     solver: python3 formula.py check
+152/573 fail                         1    0.9     solver: python3 formula.py check --file=data/formula_q11_uniform.json --digits=12
+153/573 fail                         1    0.9     solver: python3 formula.py check --file=data/formula_q24.json
+154/573 pass                         0    0.3     solver/harmony/brownian: python3 ks_det.py check
+155/573 pass                         0    103.2   solver/harmony/implosion: python3 euler_nonradial_checks.py check
+156/573 pass                         0    275.5   solver/harmony/implosion: python3 euler_nonradial_checks.py selftest
+157/573 pass                         0    24.8    solver/harmony/implosion: python3 euler_radial_checks.py check
+158/573 pass                         0    69.7    solver/harmony/implosion: python3 euler_radial_checks.py selftest
+159/573 pass                         0    0.8     solver/harmony/implosion: python3 implosion_table.py check
+160/573 pass                         0    0.2     solver/harmony/implosion: python3 implosion_table.py selftest
+161/573 pass                         0    5.0     solver/harmony/implosion/nr2: python3 lpath_controls.py selftest
+162/573 pass                         0    0.9     solver/harmony/magnetism: python3 wavemap_closed.py --check
+163/573 not run here: time limit     124  1500.0  .: python3 proof/check_series_convergence.py all --check
+164/573 not run here: time limit     124  1500.0  .: python3 solver/harmony/nlw/nlw_checks.py check
+165/573 pass                         0    1.8     solver/harmony/nlw: python3 nlw_checks.py selftest
+166/573 pass                         0    1.8     solver/harmony/stokes: python3 embedded_eps_n.py selftest
+167/573 fail                         1    0.4     solver/harmony/stokes: python3 fit_eps_laws.py selftest
+168/573 pass                         0    1.9     solver/harmony/stokes: python3 stokes_bp.py selftest
+169/573 pass                         0    0.3     solver/harmony/stokes: python3 stokes_series.py selftest
+170/573 fail                         1    0.3     solver/independent_second_zero: python3 rich_family.py check --kind arc3 --data
+171/573 pass                         0    0.1     solver/inner_amp: python3 log_compare.py --selftest
+172/573 fail                         1    1.2     solver/inner_amp: python3 pade_chord_arc.py selftest
+173/573 fail                         1    1.2     solver/inner_amp: python3 pade_far_poles.py --selftest
+174/573 fail                         1    4.9     solver/inner_amp: python3 pade_farend.py selftest
+175/573 fail                         1    0.9     solver/inner_amp: python3 pade_farend_w.py selftest
+176/573 fail                         1    0.9     solver/inner_amp: python3 pade_geometry.py selftest
+177/573 fail                         1    1.1     solver/inner_amp: python3 pade_second_ring.py --selftest
+178/573 fail                         1    1.1     solver/inner_amp: python3 pade_second_set.py --selftest
+179/573 fail                         1    0.5     solver/inner_amp: python3 pade_second_zero.py --selftest
+180/573 control fired                1    0.5     solver/inner_amp: python3 pade_second_zero.py --selftest --mutate=secmom
+181/573 pass                         0    2.9     solver/inner_amp: python3 pade_twin_arcz.py --selftest
+182/573 fail                         1    1.0     solver/inner_amp: python3 pade_twin_count.py --selftest
+183/573 fail                         1    1.1     solver/inner_amp: python3 pade_twin_end.py --selftest
+184/573 fail                         1    1.3     solver/inner_amp: python3 pade_twin_near.py --selftest
+185/573 fail                         1    0.6     solver/inner_amp: python3 pade_twin_peak.py --selftest
+186/573 fail                         1    1.0     solver/inner_amp: python3 pade_twin_size.py --selftest
+187/573 pass                         0    0.2     solver/inner_amp: python3 sigma_err_fit.py --selftest
+188/573 pass                         0    0.4     solver/inner_amp: python3 sigma_load.py --check
+189/573 fail                         1    0.2     .: python3 solver/inner_conv/box_code_review.py selftest
+190/573 pass                         0    1.7     solver/inner_conv: python3 c_change_89.py --selftest
+191/573 pass                         0    0.5     solver/inner_conv: python3 center_from_state.py --selftest
+192/573 control fired                1    0.5     solver/inner_conv: python3 center_from_state.py --selftest --mutate=nogauge
+193/573 pass                         0    5.2     solver/inner_conv: python3 conv.py check
+194/573 pass                         0    0.3     solver/inner_conv: python3 conv_center.py check
+195/573 pass                         0    0.5     solver/inner_conv: python3 conv_fast.py check
+196/573 pass                         0    0.2     solver/inner_conv: python3 conv_ladder.py check
+197/573 pass                         0    39.1    solver/inner_conv: python3 conv_mp.py check
+198/573 not run here: time limit     124  1500.0  solver/harmony/nlw: python3 -I nlw_checks.py check --fast
+199/573 not run here: memory limit   1    261.7   solver/inner_conv: python3 conv_table.py check
+200/573 pass                         0    102.8   solver/inner_conv: python3 conv_v.py check
+201/573 cannot run as written        2    0.3     solver/inner_conv: python3 cut_second_review_check.py selftest
+202/573 fail                         1    1.8     solver/inner_conv: python3 far_inverse.py check
+203/573 fail                         1    1.5     solver/inner_conv: python3 far_weighted.py check
+204/573 pass                         0    8.6     solver/inner_conv: python3 far_weighted_cert.py check
+205/573 fail                         1    1.8     solver/inner_conv: python3 far_weighted_defect.py check
+206/573 pass                         0    37.6    solver/inner_conv: python3 far_weighted_review.py check
+207/573 fail                         1    1.5     solver/inner_conv: python3 far_weighted_whole.py check
+208/573 cannot run as written        2    0.1     solver/inner_conv: python3 faulty_copies_89.py --check
+209/573 fail                         1    0.4     solver/inner_conv: python3 finite_dd_meeting.py selftest
+210/573 pass                         0    0.8     solver/inner_conv: python3 highlow_points.py --selftest
+211/573 pass                         0    0.1     solver/inner_conv: python3 j_rate.py --selftest
+212/573 pass                         0    2.3     solver/inner_conv: python3 ladder_law.py check
+213/573 pass                         0    6.2     solver/inner_conv: python3 ladder_law_center.py check
+214/573 pass                         0    35.3    solver/inner_conv: python3 ladder_law_resonance.py check
+215/573 pass                         0    6.3     solver/inner_conv: python3 ladder_law_tail.py check
+216/573 pass                         0    0.3     .: python3 solver/inner_conv/ladder_ten.py check solver/inner_conv/data/nodes_ten.csv
+217/573 fail                         1    0.5     solver/inner_conv: python3 large_d_rates.py check
+218/573 pass                         0    0.1     solver/inner_conv: python3 large_d_rates_collapse.py --check
+219/573 pass                         0    0.1     solver/inner_conv: python3 large_d_rates_plot.py --check
+220/573 pass                         0    0.2     solver/inner_conv: python3 large_d_rates_swing.py --check
+221/573 fail                         1    0.3     solver/inner_conv: python3 large_d_series.py check
+222/573 pass                         0    0.9     .: python3 solver/inner_conv/limit_center.py check
+223/573 pass                         0    21.6    solver/inner_conv: python3 limit_curve.py check
+224/573 pass                         0    1.9     solver/inner_conv: python3 limit_left.py check
+225/573 pass                         0    6.6     solver/inner_conv: python3 limit_miss.py check
+226/573 pass                         0    17.2    solver/inner_conv: python3 limit_next.py check
+227/573 pass                         0    299.2   solver/inner_conv: python3 conv_vmp.py check
+228/573 fail                         1    0.5     solver/inner_conv: python3 log_chain.py check
+229/573 fail                         1    5.8     solver/inner_conv: python3 miss_map.py check
+230/573 fail                         1    0.3     solver/inner_conv: python3 mode_box.py check
+231/573 pass                         0    47.7    solver/inner_conv: python3 mode_cut.py selftest
+232/573 pass                         0    0.5     .: python3 solver/inner_conv/mode_finite.py check
+233/573 fail                         1    0.5     solver/inner_conv: python3 mode_finite_dd.py check
+234/573 fail                         1    0.5     solver/inner_conv: python3 mode_hlu.py check
+235/573 pass                         0    0.5     solver/inner_conv: python3 mode_tail.py selftest
+236/573 pass                         0    0.4     solver/inner_conv: python3 nk_box_low_check.py selftest
+237/573 control fired                1    0.4     solver/inner_conv: python3 nk_box_low_check.py selftest --mutate=drope
+238/573 fail                         1    0.3     solver/inner_conv: python3 nk_box_numbers.py --check
+239/573 fail                         1    0.3     solver/inner_conv: python3 nk_box_numbers.py check
+240/573 fail                         1    0.2     solver/inner_conv: python3 nk_box_record.py --check
+241/573 control fired                1    0.2     solver/inner_conv: python3 nk_box_record.py --check --mutate=z
+242/573 pass                         0    0.4     solver/inner_conv: python3 nk_box_second_d200_sample.py selftest
+243/573 pass                         0    0.4     solver/inner_conv: python3 nk_box_second_point.py --selftest
+244/573 cannot run as written        2    0.1     solver/inner_conv: python3 nk_box_second_table.py --check
+245/573 fail                         1    0.1     solver/inner_conv: python3 nk_box_second_table.py --parts=centre_hi.json.gz:box3:3 --start=21/5000 --out=data/nk_box_second_wide.csv --check
+246/573 pass                         0    6.8     solver/inner_conv: python3 plot_large_d_period.py --check
+247/573 pass                         0    0.1     solver/inner_conv: python3 plot_second_branch.py --check
+248/573 pass                         0    0.1     .: python3 solver/inner_conv/plot_shift_rule.py check
+249/573 pass                         0    10.5    solver/inner_conv: python3 q_ball.py check
+250/573 pass                         0    5.7     solver/inner_conv: python3 review_block_join.py check
+251/573 fail                         1    0.2     solver/inner_conv: python3 review_box_tau.py selftest
+252/573 pass                         0    0.3     solver/inner_conv: python3 review_close_89.py selftest
+253/573 pass                         0    0.9     solver/inner_conv: python3 review_mode_tail.py selftest
+254/573 fail                         1    0.3     .: python3 solver/inner_conv/review_points_89.py check
+255/573 not run here: time limit     -9   300.1   solver/inner_conv: python3 limit_second.py check
+256/573 pass                         0    0.2     .: python3 solver/inner_conv/six_poly.py --check
+257/573 pass                         0    0.2     .: python3 solver/inner_conv/six_poly.py --check --only=held,direct
+258/573 fail                         1    0.2     .: python3 solver/inner_conv/six_poly.py --check --write --main=main.csv
+259/573 pass                         0    126.9   solver/inner_conv: python3 series_second.py selftest
+260/573 pass                         0    108.4   solver/inner_pert: python3 first_order_mp.py check --M=3 --rho=0.12
+261/573 fail                         1    0.8     solver/inner_pert: python3 growth_mp.py check 7
+262/573 pass                         0    52.0    solver/inner_pert: python3 l2_c2_review_num.py selftest
+263/573 pass                         0    84.3    solver/inner_pert: python3 l2_mode.py --check
+264/573 not run here: time limit     -9   300.1   solver/inner_pert: python3 first_order_mp.py check --M=5
+265/573 control fired                1    84.7    solver/inner_pert: python3 l2_mode.py --check --mutate=curv
+266/573 pass                         0    1.0     solver/inner_stokes: python3 argcount.py --selftest
+267/573 control fired                1    1.0     solver/inner_stokes: python3 argcount.py --selftest --mutate=conj
+268/573 control fired                1    0.9     solver/inner_stokes: python3 argcount.py --selftest --mutate=norecount
+269/573 control fired                1    0.9     solver/inner_stokes: python3 argcount.py --selftest --mutate=nosplit
+270/573 control fired                1    256.4   solver/inner_stokes: python3 complex_amp.py --M=3 --mutate=conj check
+271/573 not run here: time limit     -9   300.1   solver/inner_pert: python3 scalar_modes_eqs.py check
+272/573 fail                         1    0.7     solver/inner_stokes: python3 complex_amp.py check
+273/573 fail                         1    7.4     solver/inner_stokes: python3 complex_amp_jac.py check
+274/573 pass                         0    0.9     solver/inner_stokes: python3 complex_amp_winding.py selftest
+275/573 pass                         0    0.1     solver/inner_stokes: python3 gap_count.py selftest
+276/573 fail                         1    0.2     solver/inner_stokes: python3 hf_points.py selftest
+277/573 pass                         0    17.0    solver/inner_stokes: python3 hier_nb.py selftest
+278/573 control fired                1    16.5    solver/inner_stokes: python3 hier_nb.py selftest --mutate=radius
+279/573 pass                         0    20.2    solver/inner_stokes: python3 inner_nb.py check
+280/573 control fired                1    20.7    solver/inner_stokes: python3 inner_nb.py check --mutate=sign
+281/573 pass                         0    130.1   solver/inner_stokes: python3 complex_amp.py --M=3 check
+282/573 fail                         1    27.2    solver/inner_stokes: python3 inner_nb.py check 1 3 5 7
+283/573 pass                         0    1.4     .: python3 solver/inner_stokes/lateral_np.py check
+284/573 pass                         0    2.1     solver/inner_stokes: python3 sheetarc.py --selftest
+285/573 pass                         0    0.9     solver/inner_stokes: python3 sheetcount.py --selftest
+286/573 pass                         0    0.2     solver/inner_stokes: python3 zero_mp.py selftest
+287/573 pass                         0    2.4     solver/inner_stokes: python3 zeros_by_M.py check
+288/573 pass                         0    0.1     solver/lit: python3 cites_filter.py --selftest
+289/573 fail                         1    0.4     .: python3 solver/lowd_form/pulse_forms.py selftest
+290/573 fail                         1    0.5     .: python3 solver/lowd_form/scaling.py selftest
+291/573 fail                         1    0.8     solver/lowd_law: python3 part2.py selftest
+292/573 fail                         1    0.1     solver/matter: python3 axi_compare.py --check
+293/573 fail                         1    0.1     solver/matter: python3 axi_converge.py --check
+294/573 control fired                1    20.4    solver/inner_stokes: python3 inner_nb.py check 3 5 --mutate=sign
+295/573 fail                         1    0.2     solver/matter: python3 axi_growth.py check
+296/573 fail                         1    0.2     solver/matter: python3 axi_growth.py check solver/matter/data/axi_growth.csv solver/matter/data/axi_growth_runs.csv
+297/573 pass                         0    1.7     .: python3 solver/matter/axi_horizon.py check
+298/573 pass                         0    1.1     solver/matter: python3 axi_lowD.py compare data/axi_lowD_D3.4_nl9_per60_profile.csv data/axi_lowD_D3.4_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.4_nl9_compare.csv --factor 10 --to 9.14 --align --check
+299/573 pass                         0    0.3     solver/matter: python3 axi_lowD.py compare data/axi_lowD_D3.5_nl3_per60_profile.csv data/axi_lowD_D3.5_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.5_compare.csv --factor 10 --to 10.84 --check
+300/573 pass                         0    0.2     solver/matter: python3 axi_lowD.py echo data/axi_lowD_echo.csv 3.5=data/axi_round_D3.5_extrema.csv 3.4=data/axi_round_D3.4_extrema.csv --check
+301/573 pass                         0    0.3     solver/matter: python3 axi_lowD.py selftest
+302/573 fail                         1    0.2     solver/matter: python3 axi_rates.py --check
+303/573 pass                         0    0.2     solver/matter: python3 axi_shape.py selftest
+304/573 fail                         1    0.1     .: python3 solver/matter/axi_tests.py --check
+305/573 fail                         1    0.3     solver/matter: python3 axi_thresholds.py --check
+306/573 fail                         1    0.1     solver/matter: python3 compare_published_matter.py --check
+307/573 pass                         0    1.4     .: python3 solver/matter/complex_css.py selftest
+308/573 fail                         1    0.7     solver/matter: python3 complex_imag.py check
+309/573 pass                         0    0.7     .: python3 solver/matter/complex_imag.py selftest
+310/573 fail                         1    0.7     solver/matter: python3 complex_imag_dd.py check
+311/573 pass                         0    1.0     solver/matter: python3 complex_imag_dd.py selftest
+312/573 pass                         0    1.3     solver/matter: python3 css_count.py selftest
+313/573 pass                         0    0.1     solver/matter: python3 css_inf_count.py selftest
+314/573 pass                         0    26.4    solver/matter: python3 css_inner.py check
+315/573 pass                         0    20.9    solver/matter: python3 css_inner_pert.py check
+316/573 pass                         0    20.9    .: python3 solver/matter/css_inner_pert.py check 0
+317/573 pass                         0    51.4    solver/matter: python3 css_inner_pert.py check 0.5
+318/573 pass                         0    1.2     .: python3 solver/matter/css_kappa_crit.py selftest
+319/573 pass                         0    0.2     solver/matter: python3 d18_hybsign_prec.py --selftest
+320/573 pass                         0    0.2     solver/matter: python3 d18_secant.py selftest
+321/573 pass                         0    0.4     solver/matter: python3 ddnp.py selftest
+322/573 pass                         0    0.2     solver/matter: python3 ell1_roots.py selftest
+323/573 fail                         1    0.5     solver/matter: python3 ell_b12rs.py check
+324/573 fail                         1    0.6     solver/matter: python3 ell_b12rs.py selftest
+325/573 control fired                1    0.6     solver/matter: python3 ell_b12rs.py selftest --mutate=harm
+326/573 control fired                1    0.6     solver/matter: python3 ell_b12rs.py selftest --mutate=nolam
+327/573 pass                         0    15.6    solver/matter: python3 ell_collapse_dd.py selftest
+328/573 pass                         0    5.5     solver/matter: python3 ell_collapse_dd.py selftest --n=20000
+329/573 pass                         0    4.1     solver/matter: python3 ell_dd.py selftest
+330/573 cannot run as written        2    0.3     solver/matter: python3 ell_ddm.py check
+331/573 pass                         0    0.4     solver/matter: python3 ell_ddm.py selftest
+332/573 cannot run as written        2    0.6     solver/matter: python3 ell_eigs.py --check
+333/573 fail                         1    0.5     solver/matter: python3 ell_fastdd.py check
+334/573 pass                         0    26.6    solver/matter: python3 ell_fastdd.py selftest
+335/573 control fired                1    25.6    solver/matter: python3 ell_fastdd.py selftest --mutate=jround
+336/573 fail                         1    0.6     solver/matter: python3 ell_fastm.py check
+337/573 not run here: time limit     -9   300.1   .: python3 solver/matter/axi_eqs.py check
+338/573 pass                         0    137.8   solver/matter: python3 ell_fastm.py selftest
+339/573 fail                         1    1.3     solver/matter: python3 ell_orth.py selftest
+340/573 pass                         0    6.8     solver/matter: python3 ell_vac_dd.py selftest
+341/573 pass                         0    20.4    solver/matter: python3 fluid_css.py check
+342/573 pass                         0    0.2     solver/matter: python3 near_start.py check
+343/573 pass                         0    0.2     solver/matter: python3 near_start.py check --part=linear
+344/573 pass                         0    1.9     .: python3 solver/matter/near_start.py check --part=spectrum
+345/573 fail                         1    0.7     solver/matter: python3 near_tuned.py check
+346/573 fail                         1    0.8     solver/matter: python3 near_tuned.py check --part=ab
+347/573 pass                         0    0.7     solver/matter: python3 near_tuned.py check --part=control
+348/573 fail                         1    0.7     solver/matter: python3 near_tuned.py check --part=step
+349/573 fail                         1    0.3     solver/matter: python3 one_strength.py check
+350/573 pass                         0    0.8     solver/matter: python3 rt_shape.py check data/near_start_modes.csv
+351/573 pass                         0    4.1     solver/matter: python3 sigma_inner.py check
+352/573 pass                         0    1.4     solver/matter: python3 struct_css.py check
+353/573 control fired                1    142.2   solver/matter: python3 ell_fastm.py selftest --mutate=nolam
+354/573 pass                         0    52.6    solver/newmath: python3 center_shift.py check
+355/573 fail                         1    0.3     .: python3 solver/newmath/chain_finite.py check
+356/573 fail                         1    0.2     solver/newmath: python3 cone_match.py check
+357/573 pass                         0    0.2     .: python3 solver/newmath/dots_move.py --check
+358/573 control fired                1    0.2     .: python3 solver/newmath/dots_move.py --check --mutate=shift
+359/573 pass                         0    0.1     solver/newmath: python3 echo_lower.py check
+360/573 fail                         1    0.4     solver/newmath: python3 front_slope.py check
+361/573 control fired                1    0.4     solver/newmath: python3 front_slope.py check --mutate=r1
+362/573 pass                         0    8.1     solver/newmath: python3 integer_relations.py check
+363/573 control fired                1    10.2    solver/newmath: python3 integer_relations.py check --mutate=cap
+364/573 pass                         0    59.7    solver/newmath: python3 chain_bend.py check
+365/573 pass                         0    0.6     solver/newmath: python3 l2_line.py plot l2_line.csv --check
+366/573 control fired                1    25.8    solver/newmath: python3 integer_relations.py check --mutate=lastdigit
+367/573 pass                         0    0.8     .: python3 solver/newmath/light_movie_pair.py --check
+368/573 pass                         0    0.3     solver/newmath: python3 light_rays_higher_collapse.py --selftest
+369/573 pass                         0    0.7     .: python3 solver/newmath/locked_pairs.py check
+370/573 fail                         1    0.9     solver/newmath: python3 miss_shapes.py check
+371/573 fail                         1    0.5     solver/newmath: python3 mode_reaction.py check
+372/573 pass                         0    0.3     solver/newmath: python3 mode_tones.py check
+373/573 fail                         1    0.5     solver/newmath: python3 mode_tones_finite.py check
+374/573 pass                         0    0.1     .: python3 solver/newmath/no_echo_lower.py check
+375/573 pass                         0    9.1     solver/newmath: python3 no_echo_phase.py check
+376/573 pass                         0    27.1    solver/newmath: python3 no_echo_phase_D.py check
+377/573 pass                         0    38.2    .: python3 solver/newmath/mode_rule.py check
+378/573 fail                         1    0.4     solver/newmath: python3 period_all.py check
+379/573 fail                         1    1.9     solver/newmath: python3 period_every.py check
+380/573 pass                         0    0.1     solver/newmath: python3 plot_at_ring_end.py --check
+381/573 pass                         0    0.1     solver/newmath: python3 plot_dot_slope.py --check
+382/573 pass                         0    0.2     solver/newmath: python3 plot_light_rings_higher.py --check
+383/573 pass                         0    0.2     solver/newmath: python3 plot_locked_pairs.py --check
+384/573 pass                         0    0.1     solver/newmath: python3 plot_mode_reaction.py --check
+385/573 pass                         0    0.1     .: python3 solver/newmath/plot_mode_rule.py --check
+386/573 pass                         0    0.1     solver/newmath: python3 plot_nonspherical_second.py --check
+387/573 pass                         0    0.1     .: python3 solver/newmath/plot_out_of_round.py --check
+388/573 fail                         1    0.4     solver/newmath: python3 plot_pair_pull.py --check
+389/573 pass                         0    0.1     solver/newmath: python3 plot_pull_average.py --check
+390/573 pass                         0    0.5     solver/newmath: python3 plot_pull_strength.py --check
+391/573 pass                         0    0.3     solver/newmath: python3 plot_ring_end.py --check
+392/573 pass                         0    0.1     .: python3 solver/newmath/plot_ring_map.py --check
+393/573 pass                         0    0.1     .: python3 solver/newmath/plot_ring_resonance.py --check
+394/573 pass                         0    0.1     solver/newmath: python3 plot_ring_stay.py --check
+395/573 pass                         0    0.1     .: python3 solver/newmath/plot_ring_waves_cause.py --check
+396/573 pass                         0    0.8     solver/newmath: python3 plot_ring_waves_pulse.py --check
+397/573 pass                         0    0.1     solver/newmath: python3 plot_round_edges.py --check
+398/573 control fired                1    0.1     solver/newmath: python3 plot_scalar_waves.py --check --mutate=rate
+399/573 pass                         0    0.1     solver/newmath: python3 plot_turns_collapse.py --check
+400/573 pass                         0    0.1     solver/newmath: python3 plot_vector_waves.py --check
+401/573 pass                         0    0.1     solver/newmath: python3 plot_wave_lobes.py --check
+402/573 pass                         0    0.1     solver/newmath: python3 plot_wave_second.py --check
+403/573 pass                         0    0.1     solver/newmath: python3 plot_wave_vector.py --check
+404/573 pass                         0    8.0     solver/newmath: python3 one_law.py check
+405/573 pass                         0    0.3     solver/newmath: python3 plot_why_two.py --check
+406/573 pass                         0    1.2     solver/newmath: python3 plot_waves_higher.py --check
+407/573 control fired                1    0.1     solver/newmath: python3 plot_why_two.py --check --mutate=move
+408/573 pass                         0    0.3     .: python3 solver/newmath/reversal_push.py plot --check
+409/573 pass                         0    0.2     .: python3 solver/newmath/reversal_switch.py plot --check
+410/573 pass                         0    0.8     .: python3 solver/newmath/reversal_core.py plot --check
+411/573 fail                         1    0.5     solver/newmath: python3 ring_map.py check
+412/573 control fired                1    0.6     solver/newmath: python3 ring_map.py check --mutate=neighbor
+413/573 control fired                1    0.6     solver/newmath: python3 ring_map.py check --mutate=phase
+414/573 pass                         0    0.1     solver/newmath: python3 ring_threshold_draw.py --check
+415/573 control fired                1    0.6     solver/newmath: python3 ring_map.py check --mutate=real
+416/573 fail                         1    0.3     .: python3 solver/newmath/size_curves.py --b18=1807.10342.pdf --gbh=2404.15839.pdf --check
+417/573 fail                         1    444.5   solver/newmath: python3 wave_lobes.py check --out=solver/newmath/wave_lobes_checks.csv
+418/573 pass                         0    220.6   solver/newmath: python3 wave_second.py check
+419/573 fail                         1    0.3     solver/newmath: python3 why_two.py check
+420/573 control fired                1    0.3     solver/newmath: python3 why_two.py check --mutate=cone
+421/573 control fired                1    0.3     solver/newmath: python3 why_two.py check --mutate=coupling
+422/573 control fired                1    0.3     solver/newmath: python3 why_two.py check --mutate=split
+423/573 control fired                1    0.3     solver/newmath: python3 why_two.py check --mutate=start
+424/573 pass                         0    0.3     solver/newmath: python3 winding_pitchfork.py check
+425/573 pass                         0    0.8     solver/proof: python3 b1_ustar_M_routes.py selftest
+426/573 fail                         1    0.1     solver/proof: python3 b3_chain_check.py check
+427/573 pass                         0    1.7     solver/proof: python3 b5_bounds.py check
+428/573 pass                         0    6.2     solver/proof: python3 b5_label.py check
+429/573 pass                         0    6.1     solver/proof: python3 b5_label.py check --ZL=0.00850084
+430/573 control silent               0    6.1     solver/proof: python3 b5_label.py check --mutate=Ct2
+431/573 control silent               0    6.2     solver/proof: python3 b5_label.py check --mutate=scale
+432/573 fail                         1    0.5     solver/proof: python3 b7_M3.py check
+433/573 fail                         1    0.4     solver/proof: python3 b7_adjoint.py check
+434/573 not run here: time limit     -9   300.1   solver/proof: python3 b7_adjoint.py check --adj=b7_adjoint_point.json
+435/573 not run here: time limit     -9   300.0   solver/proof: python3 b7_adjoint.py check --adj=b7_adjoint_point.json --start=b7_box_point.json
+436/573 not run here: time limit     124  1500.0  solver/newmath: python3 round_edges.py check
+437/573 pass                         0    0.3     solver/proof: python3 b8_formal.py --check
+438/573 pass                         0    78.3    solver/proof: python3 b8_gain.py check
+439/573 not run here: time limit     -9   300.0   solver/proof: python3 b7_adjoint.py check --adj=b7_adjoint_point_mutT.json --start=b7_box_point.json --mutate=transpose
+440/573 pass                         0    0.4     solver/proof: python3 b8m3_h8.py selftest
+441/573 pass                         0    68.5    solver/proof: python3 b8m3_cert.py check
+442/573 pass                         0    70.5    solver/proof: python3 b8m3_lc.py check
+443/573 pass                         0    49.2    solver/proof: python3 b8m3_ref.py check
+444/573 pass                         0    0.5     solver/proof: python3 b8m3_sigma.py check
+445/573 pass                         0    0.4     solver/proof: python3 b8m_formal.py --check
+446/573 pass                         0    0.5     solver/proof: python3 b8m_formal.py 1 4 --check
+447/573 pass                         0    70.7    .: python3 solver/proof/b8m3_lc.py check --M=3
+448/573 pass                         0    0.4     solver/proof: python3 b8m_formal.py 3 4 --check
+449/573 pass                         0    11.9    solver/proof: python3 certify_M2_lohner.py selftest
+450/573 control fired                1    11.8    solver/proof: python3 certify_M2_lohner.py selftest --mutate=lin2
+451/573 pass                         0    3.7     solver/proof: python3 certify_M_sys.py selftest
+452/573 control fired                1    3.8     solver/proof: python3 certify_M_sys.py selftest --mutate=coupling
+453/573 control fired                1    12.0    solver/proof: python3 certify_M2_lohner.py selftest --mutate=psiR
+454/573 pass                         0    6.6     solver/proof: python3 det_ivp.py --selftest
+455/573 pass                         0    53.9    solver/proof: python3 detla.py --selftest
+456/573 pass                         0    5.1     solver/proof: python3 detla_audit.py selftest
+457/573 pass                         0    73.1    solver/proof: python3 check_la_sites.py --selftest
+458/573 pass                         0    0.1     solver/proof: python3 excited_echo_zeros_M3.py --check
+459/573 control fired                1    0.1     solver/proof: python3 excited_echo_zeros_M3.py --check --mutate=frame
+460/573 control fired                1    0.1     solver/proof: python3 excited_echo_zeros_M3.py --check --mutate=margin
+461/573 control fired                1    0.1     solver/proof: python3 excited_echo_zeros_M3.py --check --mutate=rho
+462/573 control fired                1    0.1     solver/proof: python3 excited_echo_zeros_M3.py --check --mutate=sha
+463/573 fail                         1    0.3     solver/proof: python3 fit_audit.py --selftest
+464/573 pass                         0    2.2     solver/proof: python3 flint_probe.py --selftest
+465/573 fail                         1    3.2     solver/proof: python3 float64_audit.py --selftest
+466/573 pass                         0    0.1     solver/proof: python3 float64_audit_anchors.py --selftest
+467/573 pass                         0    0.4     solver/proof: python3 float64_audit_stages.py --selftest
+468/573 pass                         0    2.7     solver/proof: python3 float64_audit_table.py --selftest
+469/573 pass                         0    13.6    solver/proof: python3 exact_sigma.py --check
+470/573 pass                         0    1.2     solver/proof: python3 gslow_svd.py --selftest
+471/573 pass                         0    1.0     solver/proof: python3 hj_probe.py check
+472/573 control fired                1    1.0     solver/proof: python3 hj_probe.py check --mutate=ustar
+473/573 pass                         0    99.5    .: python3 solver/proof/implosion_r_enclose.py selftest
+474/573 fail                         1    6.5     solver/proof: python3 j1_h2_M3.py check
+475/573 fail                         1    6.6     solver/proof: python3 j1_h2_M3.py check --M=1
+476/573 pass                         0    112.4   solver/proof: python3 j1_flow_M3.py check --M=1 --ustar=0.0081
+477/573 fail                         1    9.9     solver/proof: python3 j1_h2_M3.py check --M=3
+478/573 pass                         0    2.7     solver/proof: python3 j1_h2_second.py check
+479/573 pass                         0    1.5     solver/proof: python3 j1_labelflow_M3_rev.py check --M=3
+480/573 fail                         1    0.4     solver/proof: python3 jarc_cert.py check
+481/573 pass                         0    0.2     solver/proof: python3 jarc_check.py selftest
+482/573 pass                         0    10.8    .: python3 solver/proof/la.py --selftest
+483/573 pass                         0    1.0     solver/proof: python3 lc3_review.py check
+484/573 pass                         0    20.8    solver/proof: python3 lemma6_tube_box.py check --M=3
+485/573 pass                         0    0.4     solver/proof: python3 lemma6b1_cover.py check
+486/573 fail                         3    0.4     solver/proof: python3 lemma6b1_cover.py check --drop=5,6
+487/573 fail                         1    0.4     solver/proof: python3 lemma6b1_cover.py check --drop=j,k
+488/573 pass                         0    0.4     solver/proof: python3 lemma6b1_cover.py check --json=lemma6b1_check_1e-9.json
+489/573 fail                         1    0.4     solver/proof: python3 lemma6b1_cover.py check --tag=_repro
+490/573 fail                         3    1.7     solver/proof: python3 lemma6b1_cover_M.py check
+491/573 fail                         3    1.7     solver/proof: python3 lemma6b1_cover_M.py check --M=3
+492/573 fail                         1    0.4     solver/proof: python3 m7_zero_mp.py check
+493/573 fail                         1    0.4     solver/proof: python3 m7_zero_mp.py check --out
+494/573 fail                         1    123.4   solver/proof: python3 j1_h2_path_M3.py check
+495/573 not run here: time limit     -9   300.0   solver/proof: python3 m7_zero_mp.py check --zero=data/M7_zero_mp.json
+496/573 not run here: time limit     -9   300.0   solver/proof: python3 m7_zero_mp.py check --zero=data/M7_zero_mp.json --rho=0.2 --xi1=0.3 --mixed --mutate=shift --tilt=data/M7_zero_mp_check.json
+497/573 pass                         0    217.1   solver/proof: python3 n0_flow.py check
+498/573 not run here: time limit     -9   300.0   solver/proof: python3 m7_zero_mp.py check --zero=data/M7_zero_mp.json --rho=0.2 --xi1=0.3 --mixed --out=S/check.json
+499/573 pass                         0    3.7     solver/proof: python3 n0_held.py check
+500/573 pass                         0    3.8     solver/proof: python3 n0_held.py check --M=1
+501/573 pass                         0    136.6   solver/proof: python3 n0_inner.py check
+502/573 pass                         0    213.8   solver/proof: python3 n0_flow.py check --M=1
+503/573 control fired                1    107.7   solver/proof: python3 n0_inner.py check --mutate=sign
+504/573 pass                         0    34.4    solver/proof: python3 n0_margin.py check
+505/573 pass                         0    34.3    solver/proof: python3 n0_margin.py check --M=1
+506/573 not run here: time limit     -9   300.0   solver/proof: python3 n0_inner.py check --M=5
+507/573 control fired                1    104.3   solver/proof: python3 n0_margin.py check --M=3 --mutate=transpose
+508/573 pass                         0    223.0   .: python3 solver/proof/order3_borel.py check
+509/573 control fired                1    224.7   .: python3 solver/proof/order3_borel.py check --mutate=pfrac
+510/573 pass                         0    0.3     solver/proof: python3 prec_trace.py --selftest
+511/573 pass                         0    0.6     solver/proof/review_p2c: python3 p2c_b8_boot.py --check=closure_planted
+512/573 pass                         0    1.0     solver/proof/review_p2c: python3 p2c_b8_boot.py --check=gains
+513/573 pass                         0    1.2     solver/proof/review_p2c: python3 p2c_b8_boot.py --check=identities
+514/573 control fired                1    1.2     solver/proof/review_p2c: python3 p2c_b8_boot.py --check=identities --mutate=drop_rho2
+515/573 pass                         0    6.4     solver/proof/review_p2c: python3 p2c_b8_boot.py --check=instances --L0=73.89
+516/573 control fired                1    6.5     solver/proof/review_p2c: python3 p2c_b8_boot.py --check=instances --L0=73.89 --mutate=bound_W2
+517/573 pass                         0    0.6     solver/proof/review_p2c: python3 p2c_b8_boot.py --check=kernel
+518/573 control fired                1    0.6     solver/proof/review_p2c: python3 p2c_b8_boot.py --check=kernel --mutate=kappa
+519/573 pass                         0    16.1    solver/proof/review_p6: python3 head.py --check
+520/573 control fired                1    16.3    solver/proof/review_p6: python3 head.py --check --mutate=b7
+521/573 fail                         1    0.2     solver/proof: python3 route3_abs.py --check
+522/573 pass                         0    291.1   solver/proof: python3 prec_chain_check.py --selftest
+523/573 not run here: time limit     -9   300.0   solver/proof: python3 route3_bound.py --check --mutate=plant
+524/573 pass                         0    18.0    solver/proof: python3 route3_const_interval.py --check
+525/573 pass                         0    40.5    solver/proof: python3 route3_head.py --check
+526/573 control fired                1    40.0    solver/proof: python3 route3_head.py --check --mutate=gsmall
+527/573 control fired                1    39.9    solver/proof: python3 route3_head.py --check --mutate=plant
+528/573 control fired                1    40.1    solver/proof: python3 route3_head.py --check --mutate=plant 3
+529/573 fail                         1    0.4     solver/proof: python3 route3_late.py --check
+530/573 fail                         1    0.4     solver/proof: python3 route3_late.py --check tables_K13_J800.json
+531/573 fail                         1    3.2     solver/proof: python3 start_cover_M2.py --box=data/A_M_box_M3_1e-10.json --selftest
+532/573 fail                         1    0.4     solver/proof: python3 start_cover_M2.py --selftest
+533/573 fail                         1    0.4     solver/proof: python3 start_cover_lemmas_M.py check
+534/573 pass                         0    0.1     solver/proof: python3 step5_compare.py selftest
+535/573 pass                         0    0.1     solver/proof: python3 step5_inventory.py check
+536/573 pass                         0    0.1     solver/proof: python3 step5_inventory.py selftest
+537/573 pass                         0    0.7     solver/proof: python3 step5_run.py selftest
+538/573 fail                         1    0.5     solver/proof: python3 theorem_A_sets_M.py --M=7 --selftest
+539/573 fail                         1    0.5     solver/proof: python3 theorem_A_sets_M.py --selftest
+540/573 pass                         0    1.2     .: python3 solver/proof/wavemap_f1_enclose.py selftest
+541/573 fail                         1    0.3     solver/quadform: python3 algfit.py check
+542/573 pass                         0    0.3     solver/quadform: python3 algfit.py selftest
+543/573 pass                         0    0.3     solver/quadform: python3 formula.py check
+544/573 pass                         0    1.2     solver/rt: python3 cone_core.py --selftest
+545/573 fail                         1    0.3     solver/rt: python3 cone_extrap.py --selftest
+546/573 pass                         0    0.1     solver/rt: python3 plot_rt_nk_z.py --check
+547/573 pass                         0    0.2     .: python3 solver/rt/rt_angles.py --selftest
+548/573 pass                         0    0.3     .: python3 solver/rt/rt_angles.py --selftest --complement
+549/573 pass                         0    0.3     .: python3 solver/rt/rt_chords.py --selftest
+550/573 pass                         0    0.6     .: python3 solver/rt/rt_cond.py --selftest
+551/573 pass                         0    0.7     .: python3 solver/rt/rt_cond_mp.py --selftest
+552/573 pass                         0    2.3     .: python3 solver/rt/rt_cond_w1.py --selftest
+553/573 cannot run as written        2    0.5     solver/rt: python3 rt_dd.py --check
+554/573 pass                         0    0.9     solver/rt: python3 rt_held_map.py --selftest
+555/573 fail                         1    0.1     solver/rt: python3 rt_low.py check
+556/573 pass                         0    0.3     .: python3 solver/rt/rt_low_end.py --selftest
+557/573 not run here: time limit     -9   300.0   solver/proof: python3 route3_bound.py --check --mutate=psi
+558/573 pass                         0    5.1     .: python3 solver/rt/rt_mpsolve.py --selftest
+559/573 pass                         0    3.3     .: python3 solver/rt/rt_mpsolve.py --selftest --prod dd
+560/573 pass                         0    1.7     .: python3 solver/rt/rt_peak.py --selftest
+561/573 pass                         0    0.2     .: python3 solver/rt/rt_perturb.py --selftest
+562/573 pass                         0    0.2     .: python3 solver/rt/rt_rest.py --selftest
+563/573 pass                         0    0.3     .: python3 solver/rt/rt_shoot_modes.py check
+564/573 pass                         0    0.7     .: python3 solver/rt/rt_sizes.py --selftest
+565/573 pass                         0    0.5     .: python3 solver/rt/rt_turn.py --selftest
+566/573 pass                         0    0.4     solver/rt: python3 rt_values.py check
+567/573 pass                         0    0.4     .: python3 solver/rt/rt_xcount.py --selftest
+568/573 fail                         1    9.3     solver: python3 series_digits.py --check
+569/573 pass                         0    10.5    solver/data: python3 ../series_digits.py --check ../../notes/FORMULA_FORMS.md
+570/573 pass                         0    14.6    solver: python3 series_digits.py --selftest
+571/573 pass                         0    0.1     video: python3 voice.py selftest
+572/573 pass                         0    0.1     .: python3 wrap_prose.py --selftest
+573/573 fail                         1    45.7    .: python3 solver/rt/rt_mpsolve.py --selftest --inner gcr --precond lu_f64
+780 commands, 207 left out, 40 run by CI with the same arguments
+      9  cannot run as written
+     59  control fired
+      2  control silent
+    127  fail
+     59  left out: an argument the text does not give
+     14  left out: build
+      2  left out: long by its text
+    119  left out: raw data or an input file
+      3  left out: script not in the repository
+     10  left out: workflow loop, its values are not expanded
+      1  missing package: hpkernel
+      1  missing package: rustkernel
+      1  not run here: memory limit
+     18  not run here: time limit
+    355  pass
+table: /home/nathan/Source/out-checks/r1/results.csv

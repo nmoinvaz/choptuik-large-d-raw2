@@ -1,0 +1,6 @@
+planted 1 (symmetric, constant): e^I = 4.268024e+03, |exp(pi A)| = 4.268024e+03  ok
+planted 2 (theta-dependent, non-normal): e^I = 6.1344e+01 >= |M| = 6.1488e+00 (and within 1e3)  ok
+planted 3 (weighted, rows beyond J = 2): |P_>J M| = 1.046e+00 <= e^(-a (J+1) + I1) = 9.746e+01  ok
+planted 4 (Jordan block [[.5, 1e3], [0, .5]]): stability radius 2.499999e-04 (exact 2.499999e-04); weighted-norm tolerance 7.011e-05 <= radius, within 100  ok
+planted 5 ((*) is sharp for [[0.9, e], [e, 0]]): e = 0.3: radius 0.9908, (*) side 0.090 <= 0.1; e = 0.35: radius 1.0201 >= 1, (*) side 0.122 > 0.1  ok
+PASS selftest

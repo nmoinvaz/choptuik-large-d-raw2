@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/route3_late.py", line 995, in <module>
+    good = main()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/route3_late.py", line 983, in main
+    return run_check(args[0])
+                     ~~~~^^^
+IndexError: list index out of range

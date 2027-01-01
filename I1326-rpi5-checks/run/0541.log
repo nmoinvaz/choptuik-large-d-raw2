@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_all.py", line 778, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_all.py", line 770, in main
+    sys.exit(1 if cmd_check() else 0)
+                  ~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_all.py", line 666, in cmd_check
+    c = fit(D, st, allm)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_all.py", line 134, in fit
+    return la.lstsq(A, target(form, D.k[m], D.d[m], D.law[m]) * w, cov=False).x
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

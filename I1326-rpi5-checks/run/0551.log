@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/plot_pair_pull.py", line 65, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/plot_pair_pull.py", line 15, in main
+    for r in Q.runs():
+             ~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/pair_pull.py", line 112, in runs
+    c = [la.polyfit(x, part, deg) for part in ([z.real for z in up], [z.imag for z in up])]
+         ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/../proof/la.py", line 459, in polyfit
+    return lstsq(np.vander(x, deg + 1), y, cov=False, rtol=rtol, noise=noise).x
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

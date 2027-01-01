@@ -1,0 +1,3 @@
+selftest (a) banded n 80: ln|det| error 7.1e-15 (bar 1e-12), sign -1 vs exact -: OK
+selftest (b) planted ladder n 100: exact sign -1; dd signs [-1.0, -1.0, -1.0, -1.0, -1.0], float64 signs [-1.0, -1.0, -1.0, 1.0, 1.0]; dd equals exact at every variant: True; float64 misses at 2 of 5 (needed >= 1): OK
+selftest: PASS

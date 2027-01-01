@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/taylor_discs.py", line 1091, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/taylor_discs.py", line 1084, in main
+    sys.exit(selftest())
+             ~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/taylor_discs.py", line 1015, in selftest
+    (a, b), res0 = circles(Dj, R)
+                   ~~~~~~~^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/taylor_discs.py", line 336, in circles
+    sol = la.lstsq(X, R ** 2 - Dj ** 2, cov=False)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/../solver/proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/../solver/proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

@@ -1,0 +1,4 @@
+ok   Bal with no correction against limit_next.balance (complex path): 7.4e-09 (bar 1e-6)
+ok   an analytic center G0 + (G - G0)(1 + 0.6 S/(1 + 2S)^2): real-axis principal values and residues against the path above the poles: 4.4e-09 (bar 1e-6)
+ok   finite steps: the change of L per unit amplitude at 0.01 and 0.02: 0.4011-0.2153j and 0.4010-0.2153j; the full step is 0.453, of which 1% is not linear (bars 2%, 50%)
+PASS

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/box_code_review.py", line 341, in <module>
+    if cmd == "selftest": sys.exit(selftest())
+                                   ~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/box_code_review.py", line 280, in selftest
+    centre, work = os.path.abspath(args[1]), os.path.abspath(args[2]); os.makedirs(work, exist_ok=True); here = os.path.dirname(os.path.abspath(__file__)); me = os.path.join(here, "box_code_review.py")
+                                   ~~~~^^^
+IndexError: list index out of range

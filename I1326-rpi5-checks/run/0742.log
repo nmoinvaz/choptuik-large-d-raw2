@@ -1,0 +1,17 @@
+python-flint 0.9.0, FLINT 3.6.0, 320 bits
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/theorem_A_sets_M.py", line 222, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/theorem_A_sets_M.py", line 217, in main
+    sys.exit(0 if selftest(M, raw, cert, ray_path, six_a) else 1)
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/theorem_A_sets_M.py", line 202, in selftest
+    ok = verdict(M, raw, mut, quiet=True, cert=cert, ray_path=ray_path, six_a=six_a)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/theorem_A_sets_M.py", line 192, in verdict
+    ok, fails = check(M, raw, mutate, quiet, cert, ray_path, six_a)
+                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/theorem_A_sets_M.py", line 84, in check
+    assert M != 7 or (cert and ray_path), "M = 7 needs --cert and --ray"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: M = 7 needs --cert and --ray

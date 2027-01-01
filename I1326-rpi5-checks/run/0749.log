@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/rt/cone_extrap.py", line 122, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/rt/cone_extrap.py", line 102, in main
+    selftest(a.mutate)
+    ~~~~~~~~^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/rt/cone_extrap.py", line 79, in selftest
+    r2, r3 = fit(ns, ys, mutate)
+             ~~~^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/rt/cone_extrap.py", line 40, in fit
+    r2 = -la.polyfit(ns[-2:] - ns[-1], ys[-2:], 1)[0]
+          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/rt/../proof/la.py", line 459, in polyfit
+    return lstsq(np.vander(x, deg + 1), y, cov=False, rtol=rtol, noise=noise).x
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/rt/../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/rt/../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

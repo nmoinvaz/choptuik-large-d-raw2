@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_stokes/hf_points.py", line 227, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_stokes/hf_points.py", line 221, in main
+    return selftest(sys.argv[2:])
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_stokes/hf_points.py", line 183, in selftest
+    pool, _ = pool_of([o["seed"]], {})
+                       ~^^^^^^^^
+KeyError: 'seed'

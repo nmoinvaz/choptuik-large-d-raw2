@@ -1,0 +1,5 @@
+ok   L does not depend on the path's height or step: 1.8e-14 (bar 1e-8)
+ok   on limit_curve's F(0.1) the phase gives k back up to -3.5e-02 at k = 1e4 and -3.9e-03 at 1e6 (bar 2e-2, and a third of the first)
+ok   solved periods at k/n near 0.05, 0.1, 0.2: largest miss solution 5 1.02%, solution 8 0.42%, solution 11 0.21% (bar 1.5%)
+ok   the miss falls with the solution's number
+PASS

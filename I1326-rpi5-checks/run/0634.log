@@ -1,0 +1,12 @@
+ok   a caller's rcond is passed on, so a deliberate rank cut returns numpy's [1, 0], and the call is not audited
+FAIL without an rcond the call is numpy's own default (the same solution as numpy's, whichever numpy), and it is audited
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/fit_audit.py", line 224, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/fit_audit.py", line 205, in main
+    return selftest()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/fit_audit.py", line 157, in selftest
+    check(f"a planted Vandermonde fit 40 x 22 (cond {ROWS[0][2]:.0e}) shows a float64 error of {ROWS[0][3]:.0e}", ROWS[0][2] > 1e15 and ROWS[0][3] > 1e-3)
+                                                     ~~~~^^^
+IndexError: list index out of range

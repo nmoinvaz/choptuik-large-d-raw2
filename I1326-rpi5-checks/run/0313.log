@@ -1,0 +1,18 @@
+solution 10: 12 nodes, D >= 56; largest M step 1.3e-06, J step 8.0e-07
+  held out D 74: miss 3.66e-10
+  held out D 100: miss 2.42e-10
+  held out D 60: miss 9.32e-11
+  held out D 300: miss 1.51e-10
+  node D inf by the other 11: miss 3.20e-08
+  node D 2668.2 by the other 11: miss 1.60e-08
+  node D 682.33 by the other 11: miss 1.60e-08
+  node D 314.917 by the other 11: miss 1.60e-08
+  node D 186.746 by the other 11: miss 1.60e-08
+  node D 127.92 by the other 11: miss 1.60e-08
+  node D 96.5449 by the other 11: miss 1.60e-08
+  node D 78.3027 by the other 11: miss 1.60e-08
+  node D 67.2623 by the other 11: miss 1.60e-08
+  node D 60.6557 by the other 11: miss 1.60e-08
+  node D 57.1163 by the other 11: miss 1.60e-08
+  (the lowest node is left out of the second list: without it the polynomial would have to extrapolate)
+largest held-out miss 3.66e-10 at D 74, tolerance 1e-08: pass; largest leave-one-out miss 3.20e-08 at D inf

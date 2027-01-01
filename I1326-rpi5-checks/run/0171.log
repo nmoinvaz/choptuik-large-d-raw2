@@ -1,0 +1,8 @@
+ok   a 401-character finding is refused and nothing written: F1387: finding empty or over 400 characters
+ok   a refs entry that is no commit (43f19197) is refused and nothing written: F1387: refs entry '43f19197' is neither a URL nor a commit that resolves
+ok   a URL with no host (https:///) is refused and nothing written: F1387: refs entry 'https:///' is neither a URL nor a commit that resolves
+ok   a URL with a malformed host (https://[) is refused and nothing written: F1387: refs entry 'https://[' is neither a URL nor a commit that resolves
+ok   a valid row is appended as F1387, dated 2026-12-31, CRLF, FINDINGS.md rewritten
+ok   a raw entry must name a folder: hp taken, README.md refused
+ok   dates from 2026 on are valid, past 2026 too: [True, True, False, False, False]
+selftest: PASS

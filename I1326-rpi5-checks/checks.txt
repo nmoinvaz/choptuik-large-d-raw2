@@ -1,0 +1,14 @@
+| check | exit | decisive line |
+|---|---|---|
+| `check_numbers.py`, wrapped to skip what cannot import | 1 | `3304 of 3306 checks pass` |
+| `wrap_prose.py --since origin/main` | 0 | |
+| `check_links.py` | 0 | |
+| `proof_status_lint.py` | 0 | |
+| `check_terms.py` | 0 | |
+| `make_doc_index.py write`, then `check` | 0 | |
+| `check_csv_makers.py` | 0 | |
+| `solver/proof/check_la_sites.py` | 0 | `0 left, 0 stale exemptions, 0 false premises` |
+
+The two `check_numbers.py` failures are `float64_audit_fresh` counting 20 audit rows of three checks that return no
+items here, for want of multidouble 6.7.0: `f64_dinf_exact` (7), `f64_dinf_range` (7), `gamma_free_fit_la` (6). An
+earlier task's log on this machine has the same two. So `check_numbers.py` is not fully run here.

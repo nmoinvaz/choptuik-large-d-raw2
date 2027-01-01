@@ -1,0 +1,12 @@
+=== 2026-12-31 13:56:53  neB_kc39_D4.0000.npy: D 4.0, kc 39, Ks 60, N 120, unknowns 1581; |F| 2.2e-15; Delta 3.4454554892, omega 1.823615; lam_g = 1 + <c1> = 0.6138550105
+  full-grid resonances with Im an even multiple of omega (not poles in exact arithmetic), Re in (-1, 7), |Im| < 2.5 omega: [(-0.8416, -3.6472), (-0.8416, -0.0), (-0.8416, -0.0), (-0.8416, 3.6472), (-0.2277, -3.6472), (-0.2277, -0.0), (-0.2277, -0.0), (-0.2277, 3.6472), (0.3861, -3.6472), (0.3861, -0.0), (0.3861, -0.0), (0.3861, 3.6472)]
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/hp/modecount_f64.py", line 259, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/hp/modecount_f64.py", line 157, in main
+    check(S, z, D, lam_g, det_fn, log, tag)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/hp/modecount_f64.py", line 207, in check
+    from rustkernel import RustResidual
+ModuleNotFoundError: No module named 'rustkernel'

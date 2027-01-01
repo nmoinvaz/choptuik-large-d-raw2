@@ -1,0 +1,16 @@
+  distance, packed False, at least the known 27/2: True, expected True: ok
+  distance, packed False, within 1e-28 of it: True, expected True: ok
+  distance, packed True, at least the known 27/2: True, expected True: ok
+  distance, packed True, within 1e-28 of it: True, expected True: ok
+  distance, packed: the 10 absent positions add 1e-39: True, expected True: ok
+  theirs in mine: d 2, rt 5, r_max 10: True, expected True: ok
+  theirs in mine: d 8, rt 5: False, expected False: ok
+  theirs in mine: d 0, rt 10.5: False, expected False: ok
+  mine in theirs: d 2, rt 5, r_min 1: True, expected True: ok
+  mine in theirs: d 8, rt 5: False, expected False: ok
+  mine in theirs: d 0, rt 1.05: True, expected True: ok
+  box join: db 3, r_min 1 in the box's 2 to 10: True, expected True: ok
+  box join: db 11: False, expected False: ok
+  cone: e 1, m 3/2, rho 1: False, expected False: ok
+  cone: e 1, m 1/2, rho 1: True, expected True: ok
+selftest: PASS

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/harmony/stokes/fit_eps_laws.py", line 214, in <module>
+    sys.exit(0 if selftest() else 1)
+                  ~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/harmony/stokes/fit_eps_laws.py", line 74, in selftest
+    P, Pfit, res, cond = planted_bgp()
+                         ~~~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/harmony/stokes/fit_eps_laws.py", line 55, in planted_bgp
+    c, res, cond = fit_series(n, y, [2, 4, 6, 8, 10])
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/harmony/stokes/fit_eps_laws.py", line 37, in fit_series
+    return lsq(X, y)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/harmony/stokes/fit_eps_laws.py", line 29, in lsq
+    r = la.lstsq(X / s, y, cov=False)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/harmony/stokes/../../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/harmony/stokes/../../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

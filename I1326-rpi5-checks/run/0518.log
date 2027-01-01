@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/front_slope.py", line 354, in <module>
+    sys.exit(1 if check() else 0)
+                  ~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/front_slope.py", line 270, in check
+    path = ARGS[1]
+           ~~~~^^^
+IndexError: list index out of range

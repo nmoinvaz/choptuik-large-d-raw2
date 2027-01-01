@@ -1,0 +1,9 @@
+ok   the recursion of (I), (II) with E = 0, c = 1 is 2F1(1 + i w/2, 3/2 + i w/2; (n + 3)/2; n u): 4.5e-49 (bar 1e-20)
+ok   d ln(growing branch)/dS + w^2 w0' + w w1' is -23.999-0.096j at w = 10 and -24.000-0.048j at w = 20: real part the same, imaginary part halves (bars 0.1, 0.7, 0.15)
+ok   the cone coefficient of the growing branch against the WKB form (unit coefficient) times 1/(2 - nu), constant C: 4.7e-03 (bar 1e-2)
+ok   growing branch over its two-term WKB form is 1/(1 - S), S = nu z/2, at z = 0.1 and 0.3: 2.9e-03 (bar 5e-3)
+ok   tail_shift = 0.00500 against 2 w/n = 0.00500 at w = 5, n = 2000 (bar 2%)
+ok   a_k of limit_next is ln|K| - ln|tau| of the parts table at its 7 solutions: largest difference 7.3e-05 (bar 1e-3)
+ok   at D = infinity the term vanishes: 0.0e+00 (bar 1e-7)
+ok   solved periods of 5, 8, 11 at k/n near 0.05, 0.1, 0.2, largest miss with the term: 5: 1.07% (limit_next 1.02%), 8: 0.43% (limit_next 0.42%), 11: 0.20% (limit_next 0.21%) (bar 1.5%)
+PASS

@@ -1,0 +1,5 @@
+n = 1e+03: |f'' inner - f'' finite n| = 2.21e-01   |b' inner - b' finite n| = 2.00e-03
+n = 1e+04: |f'' inner - f'' finite n| = 2.18e-02   |b' inner - b' finite n| = 2.00e-04
+n = 1e+05: |f'' inner - f'' finite n| = 2.18e-03   |b' inner - b' finite n| = 2.00e-05
+kappa = 0, r0 0.10 r1 0.30: |f(0)| = 0.5019081944  omega = 3.9789695074  A = omega|f0| = 1.9970774009  (res 1.8e-12, True)
+kappa = 0, r0 0.10 r1 0.25: |f(0)| = 0.5019081944  omega = 3.9789695074  A = omega|f0| = 1.9970774009  (res 3.7e-12, True)

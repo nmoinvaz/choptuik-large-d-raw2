@@ -1,0 +1,12 @@
+ok   series_residual_bgp 
+ok   series_residual_normal 
+ok   forced_taylor_bgp 
+ok   forced_taylor_normal 
+ok   reduced_centre_position 
+ok   reduced_centre_height 
+ok   consistency_bgp 
+ok   consistency_normal 
+ok   control ser_den: at least one check fails (series_residual_bgp, reduced_centre_position, reduced_centre_height, consistency_bgp)
+ok   control tay_lin: at least one check fails (forced_taylor_bgp, reduced_centre_position, reduced_centre_height, consistency_bgp)
+ok   control nrm_ser: at least one check fails (series_residual_normal, consistency_normal)
+ok   control nrm_tay: at least one check fails (forced_taylor_normal, consistency_normal)

@@ -1,0 +1,11 @@
+usage: negn_pin.py [-h] [--series SERIES] [--kmax KMAX] [--src SRC] [--e0 E0]
+                   [--e_stop E_STOP] [--de DE] [--pdeg PDEG] [--jstep JSTEP]
+                   [--tau TAU] [--tau_free TAU_FREE] [--null_tol NULL_TOL]
+                   [--vis_bar VIS_BAR] [--tol TOL] [--facc FACC]
+                   [--dgain DGAIN] [--its ITS] [--halve HALVE]
+                   [--refresh REFRESH] [--procs PROCS] [--tag TAG] [--csv CSV]
+                   [--check CHECK] [--shift SHIFT]
+                   [--mutate_series MUTATE_SERIES] [--pin0] [--free_try]
+                   [--tau_f TAU_F] [--free_acc FREE_ACC] [--free_at FREE_AT]
+                   out
+negn_pin.py: error: argument --check: expected one argument

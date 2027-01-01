@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/newmath/mode_tones_finite.py", line 992, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/newmath/mode_tones_finite.py", line 976, in main
+    check_cmd()
+    ~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/newmath/mode_tones_finite.py", line 757, in check_cmd
+    bg = Bg(os.path.join(d.replace("states", "states_inf"), f"n{k}.txt"), 60, "inf")
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/newmath/mode_tones_finite.py", line 62, in __init__
+    st = MF.State(path, D=D)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/mode_finite.py", line 47, in __init__
+    data = open(path, "rb").read(); s.sha = hashlib.sha256(data).hexdigest()[:16]; t = data.split()
+           ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/nathan/Source/out-fintones/states_inf/n2.txt'

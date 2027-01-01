@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/cone_match.py", line 686, in <module>
+    sys.exit(check(kw.get("mutate"), kw["d5"]))
+                                     ~~^^^^^^
+KeyError: 'd5'

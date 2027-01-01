@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/lowd_form/pulse_forms.py", line 234, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/lowd_form/pulse_forms.py", line 174, in main
+    return 0 if selftest(mutate) else 1
+                ~~~~~~~~^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/lowd_form/pulse_forms.py", line 136, in selftest
+    ks, Fs, rem, _ = prony_remainder(f, 1)
+                     ~~~~~~~~~~~~~~~^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/lowd_form/pulse_forms.py", line 65, in prony_remainder
+    r, amp = prony(F[sel], nexp)
+             ~~~~~^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/lowd_form/pulse_forms.py", line 56, in prony
+    c = clstsq(A, -F[nexp:N])
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/lowd_form/pulse_forms.py", line 47, in clstsq
+    x = la.lstsq(Ar, np.r_[b.real, b.imag], cov=False).x
+        ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/lowd_form/../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/lowd_form/../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

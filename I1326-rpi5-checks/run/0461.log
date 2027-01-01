@@ -1,0 +1,11 @@
+{"kind": "check", "what": "background rhs vs css_inner.rhs", "kappa": 0.5, "maxdiff": 7.105427357601002e-15}
+{"kind": "check", "what": "series of the exact mode", "lam": [0.0, 0.0], "relerr_AB": 7.452369863927321e-28, "err_beta_scaled": 3.829835288120571e-29, "control_lam_plus_0p01_relerr": 3982698297.0319986, "ok": true}
+{"kind": "check", "what": "series of the exact mode", "lam": [1.0, 0.0], "relerr_AB": 7.231966759889343e-28, "err_beta_scaled": 1.7721069743172646e-27, "control_lam_plus_0p01_relerr": 2889106370.995073, "ok": true}
+{"kind": "check", "what": "series of the exact mode", "lam": [2.0, 0.0], "relerr_AB": 2.493173595063956e-28, "err_beta_scaled": 6.823234667491947e-26, "control_lam_plus_0p01_relerr": 15288924770.528824, "ok": true}
+{"kind": "check", "what": "series of the exact mode", "lam": [0.0, 3.5193422589960734], "relerr_AB": 4.7113992646205995e-27, "err_beta_scaled": 1.5353041029063937e-28, "control_lam_plus_0p01_relerr": 3777241036720.689, "ok": true}
+{"kind": "check", "what": "series of the exact mode", "lam": [0.0, -3.5193422589960734], "relerr_AB": 4.7113992646205995e-27, "err_beta_scaled": 1.5353041029063937e-28, "control_lam_plus_0p01_relerr": 3777241036720.689, "ok": true}
+{"kind": "check", "what": "smallest/largest singular value of M (1.5: control, must be large)", "lam": 0, "ratio": 4.555783289500234e-13, "ok": true}
+{"kind": "check", "what": "smallest/largest singular value of M (1.5: control, must be large)", "lam": 1, "ratio": 8.70906329434304e-13, "ok": true}
+{"kind": "check", "what": "smallest/largest singular value of M (1.5: control, must be large)", "lam": 2, "ratio": 5.378355370364404e-13, "ok": true}
+{"kind": "check", "what": "smallest/largest singular value of M (1.5: control, must be large)", "lam": 1.5, "ratio": 0.11108441441641359, "ok": true}
+check PASS

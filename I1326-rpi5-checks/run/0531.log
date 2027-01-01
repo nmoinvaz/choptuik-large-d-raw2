@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/miss_shapes.py", line 770, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/miss_shapes.py", line 764, in main
+    sys.exit(1 if cmd_check() else 0)
+                  ~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/miss_shapes.py", line 656, in cmd_check
+    E = entries()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/miss_shapes.py", line 323, in entries
+    return [build_a(), build_b(), build_c(), build_c(0.1, 4, "c2"), build_c3(), build_d(), build_e("cone_max", "e1"), build_e("cone_min", "e2"), build_e("u0", "e3"), build_f()]
+                       ~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/miss_shapes.py", line 219, in build_b
+    bc = fit_b(S, lo, hi)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/miss_shapes.py", line 204, in fit_b
+    return la.lstsq(A, yv, cov=False).x
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/../../solver/proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/../../solver/proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

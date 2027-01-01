@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_second_ring.py", line 637, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_second_ring.py", line 615, in main
+    sys.exit(0 if selftest(mut) else 1)
+                  ~~~~~~~~^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_second_ring.py", line 244, in selftest
+    main = ss.Main(wf, "arc", real[wf])
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_second_set.py", line 188, in __init__
+    self.base = F.FarPlant(wf, kind, real_sig)
+                ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_farend.py", line 129, in __init__
+    res = self.fit(real_sig, M)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_geometry.py", line 155, in fit
+    sol = (np.linalg.lstsq(Ar, br, rcond=None)[0] if FLOAT_FIT else la.lstsq(Ar, br, cov=False).x)
+                                                                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

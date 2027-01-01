@@ -1,0 +1,14 @@
+lean	python3 review/gen_react.py --src=../solver/newmath/mode_reaction_R.txt --check	0	1	ok: file matches regeneration True; terms read back to the source's R1, R2 and linear in (f, w, a): True
+lean	python3 review/gen_react.py --src=../solver/newmath/mode_reaction_R.txt --check --mutate=sign	1	2	FAIL: file matches regeneration False; terms read back to the source's R1, R2 and linear in (f, w, a): False
+.	python3 solver/matter/axi_growth.py check solver/matter/data/axi_growth.csv solver/matter/data/axi_growth_runs.csv	1	0	FAIL 5 of 8 comparisons agree
+solver/data	python3 ../series_digits.py --check ../../notes/FORMULA_FORMS.md	0	10	  gamma: tol 2.31e-09 (exact minimizer, max |series - data| on the fit points), tol/10 2.31e-10; rounding bound 2.30e-10, measured 7.48e-11 (D = 10.00); printed series against the data 2.31e-09
+solver/data	python3 ../series_digits.py --check ../../notes/FORMULA_FORMS.md --mutate=digit	1	11	  gamma: tol 2.31e-09 (exact minimizer, max |series - data| on the fit points), tol/10 2.31e-10; rounding bound 2.30e-10, measured 7.48e-11 (D = 10.00); printed series against the data 2.31e-09
+solver/inner_conv	python3 miss_map.py check data/miss_map.csv	0	6	ok: 5 meeting points for solutions 1 to 5, 0 solves failed of 4949
+solver/inner_conv	python3 miss_map.py check data/miss_map.csv --mutate=conj	1	6	FAIL: 6 meeting points for solutions 1 to 5, 0 solves failed of 4949
+solver/proof	python3 m7_zero_mp.py check --zero=data/M7_zero_mp.json	137	300	m7_zero_mp check: zero of data/M7_zero_mp.json (it 11, path rho 0.12, xi1 0.12) on path rho 0.2, xi1 0.3, mixed False; 2027-01-01 00:39:47 UTC
+solver/inner_stokes	python3 complex_amp.py --M=3 check	0	130	PASS 3 S_1 (late-order read) = sum sigma_k x^k at |x| = 1, M = 3: max relative difference over x = 1, i, -1, e^(i pi/3): 4.21e-05 (bar 1e-3: the fit's own spread plus M's truncation)
+.	python3 solver/newmath/wave_lobes.py check --out=solver/newmath/wave_lobes_checks.csv	0	403	ok   D = 3.475, l = 32, background from its neighbours against the stored state 1.016e-03 (bar 2e-03)
+hp	python3 plan_auto_gain.py planted --check data/plan_auto/planted.txt	0	24	  data/plan_auto/planted.txt: the same (122 lines, 122 recomputed)
+.	python3 solver/matter/axi_growth.py plot solver/matter/data/axi_growth.csv solver/matter/data/axi_growth.svg --check	0	0	ok   stored picture
+.	python3 solver/matter/axi_thresholds.py table solver/matter/data/axi_families_extrema.csv solver/matter/data/axi_families_thresholds.csv --check	0	1	ok   stored table
+.	python3 solver/matter/axi_thresholds.py table solver/matter/data/axi_families_extrema.csv solver/matter/data/axi_families_thresholds.csv --check --mutate=swap	1	0	FAIL stored table

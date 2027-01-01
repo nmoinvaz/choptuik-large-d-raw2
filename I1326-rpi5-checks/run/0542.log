@@ -1,0 +1,33 @@
+E100: 24 numbers, worst miss 2.41369% over 3417 rows (bar 0.1%): FAIL
+E030: 30 numbers, worst miss 0.63857% over 3417 rows (bar 0.03%): FAIL
+E010: 45 numbers, worst miss 0.37493% over 3417 rows (bar 0.01%): FAIL
+L303: 45 numbers, worst miss 3.55585% over 3534 rows (bar 0.22%): FAIL
+L31: 45 numbers, worst miss 43.04990% over 3503 rows (bar 0.056%): FAIL
+L35: 45 numbers, worst miss 15.08141% over 3454 rows (bar 0.038%): FAIL
+E010 at 489 rows in 40-digit mpmath against float64: largest relative difference 8.53e-12 (bar 1e-9): ok
+steepness of solutions 12 to 50 at x 0.6 to 2 against the calculated law's: at most 0.091 apart, at solution 15, x 1.5 (bar 0.15): ok
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_every.py", line 999, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_every.py", line 974, in main
+    return cmd_check()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_every.py", line 807, in cmd_check
+    dev0 = cmd_plant("E010", amp)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_every.py", line 759, in cmd_plant
+    co2, tm2 = fit(S, R2, R2.thin(), IT, True)
+               ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_every.py", line 254, in fit
+    return lawson(P, t, 20 if w0 is not None else it, exact, w0), tm
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_every.py", line 224, in lawson
+    co = solve(P * np.sqrt(w * len(t))[:, None], t * np.sqrt(w * len(t)))
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/period_every.py", line 222, in <lambda>
+    solve = (lambda A, b: la.lstsq(A, b, cov=False).x) if exact else (lambda A, b: np.linalg.lstsq(A, b, rcond=1e-13)[0])
+                          ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

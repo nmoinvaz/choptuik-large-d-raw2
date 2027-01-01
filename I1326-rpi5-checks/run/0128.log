@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/solution_sheets.py", line 1139, in <module>
+    sys.exit(check(options.get("mutate")))
+             ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/solution_sheets.py", line 1080, in check
+    real = real_tables()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/solution_sheets.py", line 244, in real_tables
+    for n, table in ((2, read_second()), (3, read_third())):
+                         ~~~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/hp/solution_sheets.py", line 76, in read_second
+    out.setdefault(D_key(r), (mp.mpf(r["Delta"]), mp.mpf(r["A"])))
+                                                  ~~~~~~^^^^^^^^
+  File "/home/nathan/Source/out-checks/venv/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 79, in __new__
+    v._mpf_ = mpf_pos(cls.mpf_convert_arg(val, prec, rounding), prec, rounding)
+                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/out-checks/venv/lib/python3.14/site-packages/mpmath/ctx_mp_python.py", line 86, in mpf_convert_arg
+    if isinstance(x, basestring): return from_str(x, prec, rounding)
+                                         ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/out-checks/venv/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1331, in from_str
+    man, exp = str_to_man_exp(x, base=10)
+               ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/nathan/Source/out-checks/venv/lib/python3.14/site-packages/mpmath/libmp/libmpf.py", line 1294, in str_to_man_exp
+    float(x)
+    ~~~~~^^^
+ValueError: could not convert string to float: ''

@@ -1,0 +1,6 @@
+ok   a registered path not in the tree is missing: ['I9-gone']; an overlay-0 lift not pinned: ['I9-b']
+ok   the unregistered lift folder and tilted folder are listed: [('I1153-x/m2', 'export_tilted_lowD', 'pilot/re-noded/half-node/horizon-node'), ('I9-b', 'export_lowD', 'lifts')]
+ok   add takes I9-b, after the other lifts (ok) and refuses a folder with no lift records, a duplicate, an absent path, an unpinned overlay 0 and a pattern for export_lowD (5 of 5)
+ok   overlay expands the pattern: ['I9-a', 'I9-d/sub', 'I9-gone', 'I7-f/rec.jsonl', 'I9-b', 'I9-c', 'I9-d']
+ok   a folder of the second repository is registered for export_lowD only and overlaid from there: ['I10-a']
+selftest: PASS

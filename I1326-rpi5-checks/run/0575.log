@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/newmath/ring_map.py", line 1333, in <module>
+    {"sample": cmd_sample, "interp": cmd_interp, "window": cmd_window, "rates": cmd_rates, "scan": cmd_scan, "ring": cmd_ring, "follow": cmd_follow, "complex": cmd_complex, "bridge": cmd_bridge, "low": cmd_low,
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     "beyond": cmd_beyond, "bend": cmd_bend, "growth": cmd_growth, "slope": cmd_slope, "above": cmd_above, "lower": cmd_lower, "check": cmd_check, "pairs": cmd_pairs, "shoot": cmd_shoot, "merger": cmd_merger, "map": cmd_map, "small": cmd_small, "smallnear": cmd_smallnear}[ARGS[0]]()
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/newmath/ring_map.py", line 1251, in cmd_check
+    os.makedirs(KW["out"], exist_ok=True); KW["terms"] = "90"; D = 3.5
+                ~~^^^^^^^
+KeyError: 'out'

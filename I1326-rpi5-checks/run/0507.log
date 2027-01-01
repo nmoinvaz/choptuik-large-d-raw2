@@ -1,0 +1,14 @@
+ok   delay: exit 0, wanted 0
+ok   delay --mutate=line: exit 1, wanted 1
+ok   delay --mutate=shift: exit 1, wanted 1
+ok   delay --mutate=shuffle: exit 1, wanted 1
+ok   curve: exit 0, wanted 0
+ok   curve --mutate=swap: exit 1, wanted 1
+ok   ends: exit 0, wanted 0
+ok   ends --mutate=tilt: exit 1, wanted 1
+ok   derive: exit 0, wanted 0
+ok   derive --mutate=row: exit 1, wanted 1
+ok   derive --mutate=planted: exit 1, wanted 1
+ok   forecast: exit 0, wanted 0
+ok   forecast --mutate=plant: exit 1, wanted 1
+PASS

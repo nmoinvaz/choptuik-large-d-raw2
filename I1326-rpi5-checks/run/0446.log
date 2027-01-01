@@ -1,0 +1,16 @@
+Thresholds and accumulation times of the out-of-round families at D = 4 against paper II (#1335).
+
+    python3 axi_thresholds.py collect solver/matter/data/axi_families_extrema.csv EPS=WORKDIR ...
+    python3 axi_thresholds.py table solver/matter/data/axi_families_extrema.csv
+                              solver/matter/data/axi_families_thresholds.csv [--check] [--mutate=swap|round]
+
+`collect` reads the histories below.csv and above.csv that axi_families.py left in each WORKDIR and lists the maxima
+and minima of the central field.  `table` takes p* from the bisection tables at 40 nodes per e-folding (axi_bisect.py),
+solver/matter/data/axi_bisect_eps0_per40.csv, solver/matter/data/axi_bisect_eps0.1_per40.csv,
+solver/matter/data/axi_bisect_eps0.5_per40.csv and solver/matter/data/axi_bisect_eps0.75_per40.csv (the last at outer
+radius 8; solver/matter/data/axi_bisect_eps0.75_r5.5_per40.csv is the run at 5.5), and u* from the third and fourth
+extremum of the run below the threshold with the round period, u4 + (u4 - u3) q / (1 - q), q = e^(-Delta/2): the same
+estimate for every family.  Each p* over the round one must be within 0.3 % of paper II's (arXiv:2404.15839) and each
+u* less the round one within 0.01 of theirs; at eps = 0.75, within their range.  --mutate=swap exchanges the published
+rows of eps = 0.1 and 0.5 and --mutate=round divides by the round p* of the pulse moved by 1 %; both must fail.
+

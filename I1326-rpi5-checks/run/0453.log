@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/matter/complex_imag_dd.py", line 715, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/matter/complex_imag_dd.py", line 656, in main
+    bg = ci.Background(pos[1], ks_series=int(o.get("ks", "100")))
+                       ~~~^^^
+IndexError: list index out of range

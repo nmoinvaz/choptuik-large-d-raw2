@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/log_chain.py", line 505, in <module>
+    if a[:1] == ["check"]: sys.exit(not check(a[1], kw.get("mutate")))
+                                              ~^^^
+IndexError: list index out of range

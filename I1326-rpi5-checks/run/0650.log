@@ -1,0 +1,4 @@
+M = 3: G = J_F(0) eigenvalues [2.237 +11.2786j 2.2176 +3.8876j 2.2176 -3.8876j 2.237 -11.2786j], |V||V^-1| = 2.3227
+   path bound at 0.0081 against the actual |Z1| (n0_inner.py): x_end {'P': 477031.2508, 'F': 3038288948.2451, 'C': 329.4807}, actual {}
+   E_vol = 18.673
+=> FAILED: no stored actual Z1 for M = 3, u* = 0.0081 under /home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/proof/../../../choptuik-large-d-raw/I364-sprite: give the raw-data clone with --raw=DIR

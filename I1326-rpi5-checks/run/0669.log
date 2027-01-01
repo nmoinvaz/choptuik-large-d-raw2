@@ -1,0 +1,6 @@
+C1 centre: ray.json's centre is the centre in force (2.726475886,1.015603095,0.144419478488,0.011087425887)
+G0: g0 = 257 is at least 1 / (R+ sin 0.4), R+ = 0.1^2, and lemma S holds at rp = 0.1 over the centre +- 1e-6, which contains the cover's box
+Lohner order: 12, 1 of 1 runs record it
+ray: 903 steps, 123 s; tiles glued: 183 (meeting sets: 579 polar rectangles, 461 links)
+C8: the bands of rows 0-11 run from b_0 = 276.40 to a_11 = 23.38, overlapping; A1 = {25 <= |u| <= 260}, u1 = max(u_out 260, g0 257): covered
+LEMMA 6b_1 CHECK: FAIL (13 failures: ['ray.json: other design or box', 'row 0: no run', 'row 1: no run', 'row 2: no run', 'row 3: no run'])

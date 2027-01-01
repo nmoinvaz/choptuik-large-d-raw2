@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/matter/ell_b12rs.py", line 252, in <module>
+    selftest()
+    ~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/matter/ell_b12rs.py", line 218, in selftest
+    R = RsB12(S, E)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/matter/ell_b12rs.py", line 101, in __init__
+    self.R = ellrs.Block12(float(S.n), float(S.L), int(S.N), [float(k) for k in S.kodd], int(S.Ks), float(S.u0),
+             ^^^^^^^^^^^^^
+AttributeError: module 'ellrs' has no attribute 'Block12'

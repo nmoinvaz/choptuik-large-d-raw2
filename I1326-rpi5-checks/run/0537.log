@@ -1,0 +1,13 @@
+ok   closed form against the loop integral, three cases: 6.2e-15
+ok   lam = r_m (r_j - r_m) puts N at r_m^2/2, indexes 2 to 20: 6.0e-14
+ok   index  2: 1 modes, largest miss 0.0011, 0.10 % of the range r^2/4 of the rates
+ok   index  3: 2 modes, largest miss 0.0027, 0.17 % of the range r^2/4 of the rates
+ok   index  4: 3 modes, largest miss 0.0060, 0.29 % of the range r^2/4 of the rates
+ok   index  5: 4 modes, largest miss 0.0096, 0.38 % of the range r^2/4 of the rates
+ok   index  6: 5 modes, largest miss 0.0138, 0.46 % of the range r^2/4 of the rates
+ok   index  7: 6 modes, largest miss 0.0187, 0.53 % of the range r^2/4 of the rates
+ok   index  8: 7 modes, largest miss 0.0236, 0.59 % of the range r^2/4 of the rates
+ok   index  9: 8 modes, largest miss 0.0292, 0.65 % of the range r^2/4 of the rates
+ok   index 10: 9 modes, largest miss 0.0351, 0.70 % of the range r^2/4 of the rates
+ok   index 15: 9 modes, largest miss 0.0736, 0.99 % of the range r^2/4 of the rates
+PASS

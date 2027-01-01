@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/hp/mode_qd.py", line 136, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/hp/mode_qd.py", line 111, in main
+    return selftest()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/hp/mode_qd.py", line 95, in selftest
+    A, (s0, l0) = planted()
+                  ~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/hp/mode_qd.py", line 89, in planted
+    if qd_logdet(A, z, z, z, control="update_dd")[0] != ref[0]:
+       ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: qd_logdet() got an unexpected keyword argument 'control'

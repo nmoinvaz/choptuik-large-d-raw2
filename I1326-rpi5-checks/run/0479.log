@@ -1,0 +1,6 @@
+usage: ell_eigs.py [-h] [--l L] [--kappa KAPPA] [--u0 U0] [--Ks KS] [--r R]
+                   [--N N] [--p P] [--lo LO] [--hi HI] [--dlam DLAM]
+                   [--out OUT] [--check] [--check_only] [--eps EPS] [--skip_b]
+                   [--no_polish_complex] [--mutate MUTATE]
+                   state D kc lam1
+ell_eigs.py: error: the following arguments are required: state, D, kc, lam1

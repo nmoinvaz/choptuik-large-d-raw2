@@ -1,0 +1,6 @@
+ok   fields: planted fields at the mapped angles: 6.7e-16 (bar 1e-14)
+ok   chart: planted chart at the mapped angles: 1.1e-15 (bar 1e-14)
+ok   S1: 289 unknowns (want 289), finite True, Delta bit for bit True
+ok   S2 values: chart_at against mpmath at 8 points: h 2.9e-16, h' 1.5e-16 of their largest (bar 1e-14)
+ok   S3: interp_dd against mpmath in blocks [0, 5, 11] at 4 points each: 3.2e-32 of the block's largest (bar 1e-26)
+selftest passed (mutate none)

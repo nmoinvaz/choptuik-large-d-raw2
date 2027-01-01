@@ -1,0 +1,6 @@
+    newton_mp it 0: max|F| 2.163e+00 -> 6.112e-33, 10 products to 1.9e-33, step 1, max|dz| 3.2e+00, 0.79 s (products 0.5 s, precond 0.2 s)
+    newton_mp it 1: max|F| 6.112e-33 -> 1.593e-57, 11 products to 3.2e-35, step 1, max|dz| 4.3e-15, 0.89 s (products 0.5 s, precond 0.2 s)
+    newton_mp it 2: max|F| 1.593e-57 -> 1.274e-57, 11 products to 8.9e-36, step 1, max|dz| 4.7e-39, 0.87 s (products 0.5 s, precond 0.2 s)
+    newton_mp it 3: max|F| 1.274e-57 -> 9.559e-58, 11 products to 1.3e-34, step 0.5, max|dz| 2.0e-40, 0.9 s (products 0.5 s, precond 0.2 s)
+planted L 1500 kappa 1e20 prec 192 inner fgmres precond lu_dd prod arb mutate None: error 2.46e-40 (< 1e-30: True), 4 Newton steps (<= 8: True), products [10, 11, 11, 11], f64 LU alone 8.03e+01 (> 1e-6: True); preconditioner 0.2 s, solve 3.5 s
+PASS

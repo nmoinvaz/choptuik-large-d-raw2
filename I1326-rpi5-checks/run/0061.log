@@ -1,0 +1,9 @@
+ok   planted pass: accepted True, expected True
+ok   series 1.7e-6 off: accepted False, expected False
+ok   series 1.0e-6 off: accepted True, expected True
+ok   not converged: accepted False, expected False
+ok   margin negative: accepted False, expected False
+ok   not below the closing: accepted False, expected False
+ok   own plan above the steps used: accepted False, expected False
+ok   M difference 2e-9: accepted False, expected False
+ok   one M missing: accepted False, expected False

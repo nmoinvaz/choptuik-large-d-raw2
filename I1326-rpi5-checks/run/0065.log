@@ -1,0 +1,8 @@
+ok   planted pass: accepted True, expected True
+ok   Delta 2e-10 off at M 320: accepted False, expected False
+ok   Delta 9e-11 off at M 320: accepted True, expected True
+ok   Delta 2e-11 off at M 384: accepted False, expected False
+ok   not converged: accepted False, expected False
+ok   margin negative: accepted False, expected False
+ok   not below the closing: accepted False, expected False
+ok   another M than the stored: accepted False, expected False

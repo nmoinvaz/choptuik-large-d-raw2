@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/size_curves.py", line 140, in <module>
+    curves, line = read_b18(kw["b18"], kw.get("mutate"))
+                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/size_curves.py", line 80, in read_b18
+    out = strokes(pdf, 10)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/newmath/size_curves.py", line 71, in strokes
+    reader = PdfReader(pdf)
+  File "/home/nathan/Source/out-checks/venv/lib/python3.14/site-packages/pypdf/_reader.py", line 168, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/nathan/Source/out-checks/venv/lib/python3.14/site-packages/pypdf/_reader.py", line 189, in _initialize_stream
+    with open(stream, "rb") as fh:
+         ~~~~^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '1807.10342.pdf'

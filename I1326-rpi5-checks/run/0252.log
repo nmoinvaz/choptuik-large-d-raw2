@@ -1,0 +1,24 @@
+selftest 1: DA2 [4,4,4] on the semi-classical chord density: error 0.0e+00 (pass < 1e-10)
+selftest 1, mutation sigma_18 x 1.01: error 7.8e-07 (must exceed 1e-10)
+selftest 2: DA2 ensemble on a non-semi-classical chord density: 1.399989+1.200035j against 1.400000+1.200000j, error 3.7e-05 (pass < 5e-3), spread 2.6e-04
+selftest 2, mutation sigma_k x 1.03^k (end moved to 1.03 P1): error 5.5e-02 (must exceed 5e-3)
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_farend.py", line 438, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_farend.py", line 429, in main
+    sys.exit(0 if selftest(mut) else 1)
+                  ~~~~~~~~^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_farend.py", line 300, in selftest
+    pl = FarPlant(1.0, "chord2", real, 1.85)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_farend.py", line 129, in __init__
+    res = self.fit(real_sig, M)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_geometry.py", line 155, in fit
+    sol = (np.linalg.lstsq(Ar, br, rcond=None)[0] if FLOAT_FIT else la.lstsq(Ar, br, cov=False).x)
+                                                                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

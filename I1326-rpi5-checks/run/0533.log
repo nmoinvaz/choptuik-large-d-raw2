@@ -1,0 +1,4 @@
+PASS  c0 = 1: S = 2^(lam - 1)/(sqrt(pi) Gamma(lam)), zeros at 0, -1, -2, ... only: largest relative difference 3.7e-71
+PASS  solution 3: a zero of S within 0.1 of each of the three tones of the rule: largest miss 0.0715
+PASS  solution 3: S has 2 zeros with Re lam' in [-2.5, 10] and Im lam' in [omega, 12] (k - 1 = 2): winding 2
+PASS check

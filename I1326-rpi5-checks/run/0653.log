@@ -1,0 +1,7 @@
+1. field_exact against b5_system.Model.f_eps (Phi', vt', eps = 1e-3, vt != 0): max rel diff 8.24e-55
+2. Jacobian blocks of z G0 against central differences of b5_system.f_0: largest excess of the difference over the bound 0.0e+00 (must be <= 1e-9), largest slack 2.9e-14
+3. R_Phi, R_C, T_F against b5_system at eps = 1e-40 on the series: max rel diff 2.9e-14 (bar 1e-5)
+4. the series' Phi', Q' against this code's field at |z| = 0.003: max rel diff 6.9e-28 (bar 1e-8)
+5. the code's fast-rate lower bound dmin against h'(s)/2 by finite differences at 5 cells: max rel gap 1.1e-02 (bar 0.05)
+6. gamma' to 0.00855 with c = 0.2301 lies in D (r_p = 0.110): True, largest U0 rho/(cos + sin) 0.9993
+=> all checks pass

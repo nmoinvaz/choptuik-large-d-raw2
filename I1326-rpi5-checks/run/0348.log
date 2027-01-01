@@ -1,0 +1,22 @@
+blocks  1 of  6, border 0: determinant 4.1e-16, solve 7.2e-16 (dense 7.8e-16), transposed 4.6e-13 (dense 2.3e-12)
+blocks  2 of  6, border 1: determinant 8.7e-16, solve 2.5e-15 (dense 2.0e-15), transposed 2.8e-13 (dense 3.0e-13)
+blocks  7 of  6, border 0: determinant 3.0e-14, solve 5.0e-14 (dense 3.1e-14), transposed 2.8e-11 (dense 7.9e-11)
+blocks  7 of  6, border 1: determinant 6.1e-15, solve 2.8e-14 (dense 2.5e-14), transposed 8.7e-12 (dense 2.8e-11)
+blocks 12 of 10, border 1: determinant 1.0e-13, solve 7.6e-13 (dense 5.1e-13), transposed 2.8e-10 (dense 1.1e-09)
+blocks 30 of  8, border 0: determinant 1.7e-13, solve 1.2e-10 (dense 9.6e-11), transposed 3.2e-08 (dense 8.7e-07)
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/mode_hlu.py", line 402, in <module>
+    sys.exit(check(next((a.split("=", 1)[1] for a in sys.argv[2:] if a.startswith("--mutate=")), "")))
+             ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/mode_hlu.py", line 323, in check
+    worst = max(worst, check_dd(mutate))
+                       ~~~~~~~~^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/mode_hlu.py", line 370, in check_dd
+    f, bordered = S.lu(z), S.lu(z, column=col, row=row)
+                  ~~~~^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/mode_hlu.py", line 269, in lu
+    return Factor(s, s.factor(z, column, row, keep))
+                     ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/mode_hlu.py", line 257, in factor
+    from multidouble import HessenbergCLu
+ImportError: cannot import name 'HessenbergCLu' from 'multidouble' (/home/nathan/Source/venv-1025/lib/python3.14/site-packages/multidouble/__init__.py)

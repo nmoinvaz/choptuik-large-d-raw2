@@ -1,0 +1,15 @@
+planted cubic: perturbed exact solves vs first-order theory, largest difference 7.3e-28 of largest dc 2.6e-14
+planted cases: unit rule 4 of 4, sig2 5 of 5, cell format 3 of 3
+the printed table: checks failing: none
+  Delta: tol 1.56e-08 (exact minimizer, max |series - data| on the fit points), tol/10 1.56e-09; rounding bound 1.45e-09, measured 3.48e-10 (D = 10.00); printed series against the data 1.56e-08
+  gamma: tol 2.31e-09 (exact minimizer, max |series - data| on the fit points), tol/10 2.31e-10; rounding bound 2.30e-10, measured 7.48e-11 (D = 10.00); printed series against the data 2.31e-09
+control 'digit': checks failing: bc (must be bc)
+control 'unit': checks failing: a (must be a)
+control 'spread': checks failing: d (must be d)
+one digit fewer on a single coefficient breaks (b): 21 of 21
+  criterion 1 planted cubic exact: PASS
+  criterion 2 first-order theory: PASS
+  criterion 3 unit rule, sig2, cell format: PASS
+  criterion 4 the printed table passes (a)-(d): PASS
+  criterion 5 controls fail the checks they target: PASS
+PASS: every criterion holds

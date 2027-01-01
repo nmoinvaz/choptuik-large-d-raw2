@@ -1,0 +1,9 @@
+control-pass: exit 0, reported pass, expected pass
+control-fail: exit 1, reported fail, expected fail
+FAIL not collected: ('python3 tool.py check --deep', 'solver')
+FAIL not collected: ('python3 tool.py selftest --mutate=a', 'solver')
+FAIL not collected: ('python3 tool.py selftest --mutate=b', 'solver')
+FAIL collected though not planted: ('python3 tool.py check --deep', 'other')
+FAIL collected though not planted: ('python3 tool.py selftest --mutate=a', 'other')
+FAIL collected though not planted: ('python3 tool.py selftest --mutate=b', 'other')
+selftest: 6 failures (mutate=nocd)

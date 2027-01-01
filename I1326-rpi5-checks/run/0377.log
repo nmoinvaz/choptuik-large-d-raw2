@@ -1,0 +1,18 @@
+ok   G^2 at lam 0.05 equals the brute-force maximum: (441.0, 441.0)
+ok   G^2 at lam 0.3 equals the brute-force maximum: (18.777777777777782, 18.777777777777782)
+ok   G^2 at lam 0.7 equals the brute-force maximum: (5.89795918367347, 5.89795918367347)
+ok   G^2 at lam 1.0 equals the brute-force maximum: (4.0, 4.0)
+ok   G^2 at lam 1.4 equals the brute-force maximum: (3.0204081632653064, 3.0204081632653073)
+ok   G^2 at lam 3.0 equals the brute-force maximum: (2.2222222222222223, 2.2222222222222228)
+ok   G^2 at lam 20.0 equals the brute-force maximum: (2.005, 2.005)
+300 sets, 199 close; largest margin / worst-map factor 0.7948 (0 sets with the margin above the worst map), 4 s
+ok   weighted solve of a planted system (cond 1e9) to 1e-5: 1.191151037396503e-08
+skip: marching controls need --center=C.npz
+ok   Cauchy constant: k (k - 1) t^(k-2) (1 - t)^2 <= 2 for k up to 1000: 2.0
+ok   |X'v| <= (1 + a)/(1 - a'') |X''v| on 600 random pairs: 0.881813475049609
+ok   random sets: the margin is never above the worst map's factor: (0.7948417957715863, 0)
+ok   random sets: at least 60 of them close: 199
+ok   a = b = c = d = 0, no outside defect: the margin is within a factor 2.5 of the worst map: (357.14250000035713, 357.14285714285717)
+ok   maps of the family with the defects scaled to 0.999 of the margin keep a fixed point inside the radius 2R/(1 - Z) (R scaled too): (0, 240)
+ok   the iteration finds a fixed point at a small defect and none at a huge one: (True, False)
+exit 0

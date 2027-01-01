@@ -1,0 +1,9 @@
+../../notes/FORMULA_FORMS.md: 21 coefficients read (control --mutate=digit)
+  (a) every printed value is the exact minimizer rounded to its unit: pass
+  (b) the bound of the printed units is at most tol/10: FAIL
+      Delta: bound 5.950e-09 exceeds tol/10 = 1.561e-09
+  (c) the measured rounding error is below tol/10: FAIL
+      Delta: measured error 4.652e-09 at D = 10.00 reaches tol/10 = 1.561e-09
+  (d) every spread equals the recomputed one to two digits: pass
+  Delta: tol 1.56e-08 (exact minimizer, max |series - data| on the fit points), tol/10 1.56e-09; rounding bound 5.95e-09, measured 4.65e-09 (D = 10.00); printed series against the data 1.56e-08
+  gamma: tol 2.31e-09 (exact minimizer, max |series - data| on the fit points), tol/10 2.31e-10; rounding bound 2.30e-10, measured 7.48e-11 (D = 10.00); printed series against the data 2.31e-09

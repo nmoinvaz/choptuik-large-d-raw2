@@ -1,0 +1,7 @@
+M = 1, K = 3: degrees (V, S, beta, c, Delta) of the orders: [(0, -1, -1, 0, 1), (2, 2, 2, 2, 3), (4, 4, 4, 4, 5), (6, 6, 6, 6, 7)]
+  top-degree coefficients vs the certified inner series (k <= 3): worst relative difference 3.68e-75
+  x = 0.6+0.3j, sum + c   : relative residual at n = [1000.0, 10000.0, 100000.0]: 7.46e-09, 7.47e-13, 7.47e-17; decay exponents 3.999, 4.000 (expected 4)
+  x = 0.6+0.3j, diff + b  : relative residual at n = [1000.0, 10000.0, 100000.0]: 1.58e-06, 1.58e-09, 1.58e-12; decay exponents 3.000, 3.000 (expected 3)
+  x = 1.7+0.9j, sum + c   : relative residual at n = [1000.0, 10000.0, 100000.0]: 2.41e-06, 2.44e-10, 2.44e-14; decay exponents 3.995, 3.999 (expected 4)
+  x = 1.7+0.9j, diff + b  : relative residual at n = [1000.0, 10000.0, 100000.0]: 1.56e-03, 1.61e-06, 1.62e-09; decay exponents 2.985, 2.998 (expected 3)
+CHECKS OK

@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/conv_table.py", line 196, in <module>
+    bad = check(kw.get("csv", os.path.join(HERE, "data", "conv_table.csv")), kw.get("mutate"))
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/conv_table.py", line 181, in check
+    s, x, rec = solve(m, j, a, step, s, x, mutate)
+                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/conv_table.py", line 47, in solve
+    s = ConvV(M, J, a, inverse(D, mutate)); x = s.lift(start, x0); t0 = time.time(); x, r, step = newton(s, x); calls = 1
+                                                                                                  ~~~~~~^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/conv_v.py", line 133, in newton
+    f, Jm = s.res(x, True); f0 = np.linalg.norm(f)
+            ~~~~~^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/conv_v.py", line 63, in res
+    uZZ, duZZ = up(ZZ, dZZ); Q, dQ, E, dE, uE, duE, X, dX, c, dc = val(), tan(v), val(), tan(v), val(), tan(v), val(), tan(v), val(), tan(v); c[0, s.L] = 1
+                                                                                                                       ~~~^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_conv/conv_v.py", line 43, in <lambda>
+    val = lambda: np.zeros((J + 1, N), complex); tan = lambda rows: np.zeros((J + 1, len(rows), n), complex) if T else None
+                                                                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 305. MiB for an array with shape (171, 19, 6157) and data type complex128

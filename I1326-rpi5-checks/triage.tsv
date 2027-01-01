@@ -1,0 +1,574 @@
+class	log	cwd	command	exit	reason
+cannot run as written	0048.log	hp	python3 held_fit.py check	1	quoted without its arguments
+cannot run as written	0052.log	hp/i1107	python3 negn_pin.py --check	2	quoted without its arguments
+cannot run as written	0195.log	solver/cauchy	python3 ball_slice.py check	1	quoted without its arguments
+cannot run as written	0211.log	solver/complexd	python3 cut_jump.py --selftest	2	quoted without its arguments
+cannot run as written	0248.log	solver/independent_second_zero	python3 rich_family.py check --kind arc3 --data	1	quoted without its arguments
+cannot run as written	0270.log	.	python3 solver/inner_conv/box_code_review.py selftest	1	quoted without its arguments
+cannot run as written	0286.log	solver/inner_conv	python3 cut_second_review_check.py selftest	2	quoted without its arguments
+cannot run as written	0295.log	solver/inner_conv	python3 far_weighted_defect.py check	1	quoted without its arguments
+cannot run as written	0301.log	solver/inner_conv	python3 faulty_copies_89.py --check	2	quoted without its arguments
+cannot run as written	0314.log	solver/inner_conv	python3 large_d_rates.py check	1	quoted without its arguments
+cannot run as written	0319.log	solver/inner_conv	python3 large_d_series.py check	1	quoted without its arguments
+cannot run as written	0329.log	solver/inner_conv	python3 log_chain.py check	1	quoted without its arguments
+cannot run as written	0335.log	solver/inner_conv	python3 mode_box.py check	1	quoted without its arguments
+cannot run as written	0357.log	solver/inner_conv	python3 nk_box_numbers.py --check	1	quoted without its arguments
+cannot run as written	0358.log	solver/inner_conv	python3 nk_box_numbers.py check	1	quoted without its arguments
+cannot run as written	0359.log	solver/inner_conv	python3 nk_box_record.py --check	1	quoted without its arguments
+cannot run as written	0366.log	solver/inner_conv	python3 nk_box_second_table.py --check	2	quoted without its arguments
+cannot run as written	0378.log	solver/inner_conv	python3 review_box_tau.py selftest	1	quoted without its arguments
+cannot run as written	0381.log	.	python3 solver/inner_conv/review_points_89.py check	1	quoted without its arguments
+cannot run as written	0389.log	.	python3 solver/inner_conv/six_poly.py --check --write --main=main.csv	1	quoted without its arguments
+cannot run as written	0431.log	solver/matter	python3 axi_compare.py --check	1	quoted without its arguments (a built program or raw data)
+cannot run as written	0432.log	solver/matter	python3 axi_converge.py --check	1	quoted without its arguments (a built program or raw data)
+cannot run as written	0435.log	solver/matter	python3 axi_growth.py check	1	quoted without its arguments (a built program or raw data)
+cannot run as written	0442.log	solver/matter	python3 axi_rates.py --check	1	quoted without its arguments (a built program or raw data)
+cannot run as written	0444.log	.	python3 solver/matter/axi_tests.py --check	1	quoted without its arguments (a built program or raw data)
+cannot run as written	0447.log	solver/matter	python3 compare_published_matter.py --check	1	quoted without its arguments (a built program or raw data)
+cannot run as written	0450.log	solver/matter	python3 complex_imag.py check	1	quoted without its arguments
+cannot run as written	0453.log	solver/matter	python3 complex_imag_dd.py check	1	quoted without its arguments
+cannot run as written	0468.log	solver/matter	python3 ell_b12rs.py check	1	quoted without its arguments
+cannot run as written	0477.log	solver/matter	python3 ell_ddm.py check	2	quoted without its arguments
+cannot run as written	0479.log	solver/matter	python3 ell_eigs.py --check	2	quoted without its arguments
+cannot run as written	0480.log	solver/matter	python3 ell_fastdd.py check	1	quoted without its arguments
+cannot run as written	0484.log	solver/matter	python3 ell_fastm.py check	1	quoted without its arguments
+cannot run as written	0500.log	solver/matter	python3 one_strength.py check	1	quoted without its arguments
+cannot run as written	0509.log	solver/newmath	python3 cone_match.py check	1	quoted without its arguments
+cannot run as written	0517.log	solver/newmath	python3 front_slope.py check	1	quoted without its arguments
+cannot run as written	0575.log	solver/newmath	python3 ring_map.py check	1	quoted without its arguments
+cannot run as written	0600.log	solver/proof	python3 b7_M3.py check	1	quoted without its arguments
+cannot run as written	0601.log	solver/proof	python3 b7_adjoint.py check	1	quoted without its arguments
+cannot run as written	0657.log	solver/proof	python3 jarc_cert.py check	1	quoted without its arguments
+cannot run as written	0666.log	solver/proof	python3 lemma6b1_cover.py check --drop=j,k	1	quoted without its arguments
+cannot run as written	0678.log	solver/proof	python3 m7_zero_mp.py check	1	quoted without its arguments; the full form runs past 300 s
+cannot run as written	0679.log	solver/proof	python3 m7_zero_mp.py check --out	1	quoted without its arguments; the full form runs past 300 s
+cannot run as written	0714.log	solver/proof	python3 route3_abs.py --check	1	quoted without its arguments
+cannot run as written	0725.log	solver/proof	python3 route3_late.py --check	1	quoted without its arguments
+cannot run as written	0728.log	solver/proof	python3 route3_late.py --check tables_K13_J800.json	1	quoted without its arguments
+cannot run as written	0757.log	solver/rt	python3 rt_dd.py --check	2	quoted without its arguments
+collector error	0056.log	hp/i1153	python3 m_wall.py --selftest	2	the docstring says score --selftest
+collector error	0102.log	hp	python3 plan_auto_gain.py --check	2	a flag taken without its mode and files; the documented full form passes
+collector error	0407.log	solver/inner_stokes	python3 complex_amp.py check	1	a word of the prose taken for a mode
+collector error	0446.log	solver/matter	python3 axi_thresholds.py --check	1	a flag taken without its mode and files; the documented full form passes
+collector error	0584.log	solver/newmath	python3 wave_lobes.py check --out=solver/newmath/wave_lobes_checks.csv	1	run from the script's folder; from the root it passes
+collector error	0745.log	solver/quadform	python3 algfit.py check	1	a word of the prose taken for a mode
+collector error	0762.log	solver/rt	python3 rt_low.py check	1	a word of the prose taken for a mode
+collector error	0775.log	solver	python3 series_digits.py --check	1	a flag taken without its mode and files; the documented full form passes
+control fired	0016.log	hp	python3 dd_parts.py check --mutate=source	1	
+control fired	0020.log	.	python3 hp/delta_nodes.py --check --mutate	1	
+control fired	0021.log	.	python3 hp/delta_nodes.py --check --mutate=swap	1	
+control fired	0027.log	.	python3 hp/export_mchange_floor.py selftest --mutate=nogate	1	
+control fired	0032.log	hp	python3 factored_horizon.py selftest --mutate=sign	1	
+control fired	0080.log	hp	python3 kantorovich_log.py selftest --mutate nofloor	1	
+control fired	0127.log	.	python3 hp/small_svg.py check --mutate=stale	1	
+control fired	0170.log	.	python3 make_findings.py check --mutate=stale	1	
+control fired	0206.log	solver/cauchy	python3 plateau.py check --mutate=grid	1	
+control fired	0207.log	solver/cauchy	python3 plateau.py check --mutate=rate	1	
+control fired	0208.log	solver/cauchy	python3 plateau.py check --mutate=window	1	
+control fired	0217.log	.	python3 solver/factored_horizon_sympy.py check --mutate=sign	1	
+control fired	0274.log	solver/inner_conv	python3 center_from_state.py --selftest --mutate=nogauge	1	
+control fired	0356.log	solver/inner_conv	python3 nk_box_low_check.py selftest --mutate=drope	1	
+control fired	0399.log	solver/inner_pert	python3 l2_mode.py --check --mutate=curv	1	
+control fired	0402.log	solver/inner_stokes	python3 argcount.py --selftest --mutate=conj	1	
+control fired	0403.log	solver/inner_stokes	python3 argcount.py --selftest --mutate=norecount	1	
+control fired	0404.log	solver/inner_stokes	python3 argcount.py --selftest --mutate=nosplit	1	
+control fired	0405.log	solver/inner_stokes	python3 complex_amp.py --M=3 --mutate=conj check	1	
+control fired	0413.log	solver/inner_stokes	python3 hier_nb.py selftest --mutate=radius	1	
+control fired	0415.log	solver/inner_stokes	python3 inner_nb.py check --mutate=sign	1	
+control fired	0417.log	solver/inner_stokes	python3 inner_nb.py check 3 5 --mutate=sign	1	
+control fired	0483.log	solver/matter	python3 ell_fastdd.py selftest --mutate=jround	1	
+control fired	0487.log	solver/matter	python3 ell_fastm.py selftest --mutate=nolam	1	
+control fired	0515.log	.	python3 solver/newmath/dots_move.py --check --mutate=shift	1	
+control fired	0521.log	solver/newmath	python3 integer_relations.py check --mutate=cap	1	
+control fired	0522.log	solver/newmath	python3 integer_relations.py check --mutate=lastdigit	1	
+control fired	0561.log	solver/newmath	python3 plot_scalar_waves.py --check --mutate=rate	1	
+control fired	0569.log	solver/newmath	python3 plot_why_two.py --check --mutate=move	1	
+control fired	0619.log	solver/proof	python3 certify_M2_lohner.py selftest --mutate=lin2	1	
+control fired	0620.log	solver/proof	python3 certify_M2_lohner.py selftest --mutate=psiR	1	
+control fired	0622.log	solver/proof	python3 certify_M_sys.py selftest --mutate=coupling	1	
+control fired	0629.log	solver/proof	python3 excited_echo_zeros_M3.py --check --mutate=frame	1	
+control fired	0630.log	solver/proof	python3 excited_echo_zeros_M3.py --check --mutate=margin	1	
+control fired	0631.log	solver/proof	python3 excited_echo_zeros_M3.py --check --mutate=rho	1	
+control fired	0632.log	solver/proof	python3 excited_echo_zeros_M3.py --check --mutate=sha	1	
+control fired	0645.log	solver/proof	python3 hj_probe.py check --mutate=ustar	1	
+control fired	0690.log	solver/proof	python3 n0_inner.py check --mutate=sign	1	
+control fired	0693.log	solver/proof	python3 n0_margin.py check --M=3 --mutate=transpose	1	
+control fired	0695.log	.	python3 solver/proof/order3_borel.py check --mutate=pfrac	1	
+control fired	0707.log	solver/proof/review_p2c	python3 p2c_b8_boot.py --check=identities --mutate=drop_rho2	1	
+control fired	0709.log	solver/proof/review_p2c	python3 p2c_b8_boot.py --check=instances --L0=73.89 --mutate=bound_W2	1	
+control fired	0711.log	solver/proof/review_p2c	python3 p2c_b8_boot.py --check=kernel --mutate=kappa	1	
+control fired	0713.log	solver/proof/review_p6	python3 head.py --check --mutate=b7	1	
+control fired	0722.log	solver/proof	python3 route3_head.py --check --mutate=gsmall	1	
+control fired	0723.log	solver/proof	python3 route3_head.py --check --mutate=plant	1	
+control fired	0724.log	solver/proof	python3 route3_head.py --check --mutate=plant 3	1	
+control fired, base fails too	0258.log	solver/inner_amp	python3 pade_second_zero.py --selftest --mutate=secmom	1	says nothing until the base command passes
+control fired, base fails too	0360.log	solver/inner_conv	python3 nk_box_record.py --check --mutate=z	1	says nothing until the base command passes
+control fired, base fails too	0471.log	solver/matter	python3 ell_b12rs.py selftest --mutate=harm	1	says nothing until the base command passes
+control fired, base fails too	0472.log	solver/matter	python3 ell_b12rs.py selftest --mutate=nolam	1	says nothing until the base command passes
+control fired, base fails too	0518.log	solver/newmath	python3 front_slope.py check --mutate=r1	1	says nothing until the base command passes
+control fired, base fails too	0576.log	solver/newmath	python3 ring_map.py check --mutate=neighbor	1	says nothing until the base command passes
+control fired, base fails too	0577.log	solver/newmath	python3 ring_map.py check --mutate=phase	1	says nothing until the base command passes
+control fired, base fails too	0578.log	solver/newmath	python3 ring_map.py check --mutate=real	1	says nothing until the base command passes
+control fired, base fails too	0588.log	solver/newmath	python3 why_two.py check --mutate=cone	1	says nothing until the base command passes
+control fired, base fails too	0589.log	solver/newmath	python3 why_two.py check --mutate=coupling	1	says nothing until the base command passes
+control fired, base fails too	0590.log	solver/newmath	python3 why_two.py check --mutate=split	1	says nothing until the base command passes
+control fired, base fails too	0591.log	solver/newmath	python3 why_two.py check --mutate=start	1	says nothing until the base command passes
+control, exit 0 by design	0598.log	solver/proof	python3 b5_label.py check --mutate=Ct2	0	prints that the mutation was caught
+control, exit 0 by design	0599.log	solver/proof	python3 b5_label.py check --mutate=scale	0	prints that the mutation was caught
+documented exit 1	0101.log	.	python3 hp/parts_quoted.py --selftest	1	notes/DD_PARTS.md says it fails once the README has the new digits
+documented exit 1	0187.log	.	python3 proof_status_lint.py --selftest	1	a listed planted line exits 1
+documented exit 1	0191.log	.	python3 readme_bars.py --selftest	1	the workflow expects exit 1
+documented exit 1	0436.log	solver/matter	python3 axi_growth.py check solver/matter/data/axi_growth.csv solver/matter/data/axi_growth_runs.csv	1	the note says 3 of 8 comparisons fail
+documented exit 1	0496.log	solver/matter	python3 near_tuned.py check	1	the note says these bars are missed
+documented exit 1	0497.log	solver/matter	python3 near_tuned.py check --part=ab	1	the note says these bars are missed
+documented exit 1	0499.log	solver/matter	python3 near_tuned.py check --part=step	1	the note says these bars are missed
+documented exit 1	0665.log	solver/proof	python3 lemma6b1_cover.py check --drop=5,6	3	--drop is the control
+documented exit 1	0765.log	.	python3 solver/rt/rt_mpsolve.py --selftest --inner gcr --precond lu_f64	1	the note says this variant exits 1
+machine-dependent	0416.log	solver/inner_stokes	python3 inner_nb.py check 1 3 5 7	1	M 7 ratio 30 on aarch64, bar 10 (raw I964-rpi5)
+machine-dependent	0488.log	solver/matter	python3 ell_orth.py selftest	1	planted case needs noise to scatter a root by 1e-5; 6.7e-06 here
+missing input	0108.log	hp	python3 published_table3.py --check	1	raw data or a file outside the repository
+missing input	0111.log	hp	python3 raw_sources.py check	1	raw data or an untracked result
+missing input	0221.log	solver/factored_s	python3 join2_band.py --selftest	1	a file outside the repository
+missing input	0288.log	solver/inner_conv	python3 far_inverse.py check	1	a file outside the repository
+missing input	0289.log	solver/inner_conv	python3 far_weighted.py check	1	a file outside the repository
+missing input	0300.log	solver/inner_conv	python3 far_weighted_whole.py check	1	a file outside the repository
+missing input	0347.log	solver/inner_conv	python3 mode_finite_dd.py check	1	a file outside the repository
+missing input	0370.log	solver/inner_conv	python3 nk_box_second_table.py --parts=centre_hi.json.gz:box3:3 --start=21/5000 --out=data/nk_box_second_wide.csv --check	1	the outputs of the documented step before it
+missing input	0395.log	solver/inner_pert	python3 growth_mp.py check 7	1	raw data or an untracked result
+missing input	0408.log	solver/inner_stokes	python3 complex_amp_jac.py check	1	raw data or an untracked result
+missing input	0430.log	solver/lowd_law	python3 part2.py selftest	1	raw data or an untracked result
+missing input	0532.log	solver/newmath	python3 mode_reaction.py check	1	raw data or an untracked result
+missing input	0536.log	solver/newmath	python3 mode_tones_finite.py check	1	a file outside the repository
+missing input	0583.log	.	python3 solver/newmath/size_curves.py --b18=1807.10342.pdf --gbh=2404.15839.pdf --check	1	a file outside the repository
+missing input	0586.log	solver/newmath	python3 why_two.py check	1	a file outside the repository
+missing input	0594.log	solver/proof	python3 b3_chain_check.py check	1	raw data or a file outside the repository
+missing input	0648.log	solver/proof	python3 j1_h2_M3.py check	1	raw data or an untracked result
+missing input	0649.log	solver/proof	python3 j1_h2_M3.py check --M=1	1	raw data or an untracked result
+missing input	0650.log	solver/proof	python3 j1_h2_M3.py check --M=3	1	raw data or an untracked result
+missing input	0652.log	solver/proof	python3 j1_h2_path_M3.py check	1	raw data or a file outside the repository
+missing input	0668.log	solver/proof	python3 lemma6b1_cover.py check --tag=_repro	1	the outputs of the documented step before it
+missing input	0669.log	solver/proof	python3 lemma6b1_cover_M.py check	3	the outputs of the documented step before it
+missing input	0670.log	solver/proof	python3 lemma6b1_cover_M.py check --M=3	3	the outputs of the documented step before it
+missing input	0733.log	solver/proof	python3 start_cover_lemmas_M.py check	1	raw data or a file outside the repository
+missing input	0742.log	solver/proof	python3 theorem_A_sets_M.py --M=7 --selftest	1	raw data or a file outside the repository
+missing input	0743.log	solver/proof	python3 theorem_A_sets_M.py --selftest	1	raw data or a file outside the repository
+missing package	0006.log	.	python3 check_numbers.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0041.log	hp	python3 formula_refit.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0092.log	hp	python3 mode_qd.py selftest	1	multidouble here is older than 6.7.0
+missing package	0094.log	hp	python3 modecount_f64.py --check	1	rustkernel
+missing package	0132.log	hp	python3 tau_map_gain.py check	1	hpkernel
+missing package	0135.log	.	python3 hp/taylor_discs.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0201.log	.	python3 solver/cauchy/horizon_rule.py check	1	multidouble here is older than 6.7.0
+missing package	0228.log	solver	python3 formula.py check	1	multidouble here is older than 6.7.0
+missing package	0229.log	solver	python3 formula.py check --file=data/formula_q11_uniform.json --digits=12	1	multidouble here is older than 6.7.0
+missing package	0230.log	solver	python3 formula.py check --file=data/formula_q24.json	1	multidouble here is older than 6.7.0
+missing package	0245.log	solver/harmony/stokes	python3 fit_eps_laws.py selftest	1	multidouble here is older than 6.7.0
+missing package	0250.log	solver/inner_amp	python3 pade_chord_arc.py selftest	1	multidouble here is older than 6.7.0
+missing package	0251.log	solver/inner_amp	python3 pade_far_poles.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0252.log	solver/inner_amp	python3 pade_farend.py selftest	1	multidouble here is older than 6.7.0
+missing package	0253.log	solver/inner_amp	python3 pade_farend_w.py selftest	1	multidouble here is older than 6.7.0
+missing package	0254.log	solver/inner_amp	python3 pade_geometry.py selftest	1	multidouble here is older than 6.7.0
+missing package	0255.log	solver/inner_amp	python3 pade_second_ring.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0256.log	solver/inner_amp	python3 pade_second_set.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0257.log	solver/inner_amp	python3 pade_second_zero.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0260.log	solver/inner_amp	python3 pade_twin_count.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0261.log	solver/inner_amp	python3 pade_twin_end.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0262.log	solver/inner_amp	python3 pade_twin_near.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0263.log	solver/inner_amp	python3 pade_twin_peak.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0265.log	solver/inner_amp	python3 pade_twin_size.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0302.log	solver/inner_conv	python3 finite_dd_meeting.py selftest	1	multidouble here is older than 6.7.0
+missing package	0348.log	solver/inner_conv	python3 mode_hlu.py check	1	multidouble here is older than 6.7.0
+missing package	0428.log	.	python3 solver/lowd_form/pulse_forms.py selftest	1	multidouble here is older than 6.7.0
+missing package	0429.log	.	python3 solver/lowd_form/scaling.py selftest	1	multidouble here is older than 6.7.0
+missing package	0470.log	solver/matter	python3 ell_b12rs.py selftest	1	the Rust kernel here is older
+missing package	0508.log	.	python3 solver/newmath/chain_finite.py check	1	multidouble here is older than 6.7.0
+missing package	0531.log	solver/newmath	python3 miss_shapes.py check	1	multidouble here is older than 6.7.0
+missing package	0541.log	solver/newmath	python3 period_all.py check	1	multidouble here is older than 6.7.0
+missing package	0542.log	solver/newmath	python3 period_every.py check	1	multidouble here is older than 6.7.0
+missing package	0551.log	solver/newmath	python3 plot_pair_pull.py --check	1	multidouble here is older than 6.7.0
+missing package	0634.log	solver/proof	python3 fit_audit.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0636.log	solver/proof	python3 float64_audit.py --selftest	1	multidouble here is older than 6.7.0
+missing package	0749.log	solver/rt	python3 cone_extrap.py --selftest	1	multidouble here is older than 6.7.0
+needs a build	0204.log	.	python3 solver/cauchy/outer_patch.py check --fast	1	cargo build
+over 2.5 GB	0281.log	solver/inner_conv	python3 conv_table.py check	1	
+over 300 s	0125.log	hp	python3 short_forms.py --selftest	-9	
+over 300 s	0183.log	.	python3 proof/check_series_convergence.py all --check	124	
+over 300 s	0241.log	.	python3 solver/harmony/nlw/nlw_checks.py check	124	
+over 300 s	0242.log	solver/harmony/nlw	python3 -I nlw_checks.py check --fast	124	
+over 300 s	0328.log	solver/inner_conv	python3 limit_second.py check	-9	
+over 300 s	0393.log	solver/inner_pert	python3 first_order_mp.py check --M=5	-9	
+over 300 s	0400.log	solver/inner_pert	python3 scalar_modes_eqs.py check	-9	
+over 300 s	0434.log	.	python3 solver/matter/axi_eqs.py check	-9	
+over 300 s	0582.log	solver/newmath	python3 round_edges.py check	124	
+over 300 s	0603.log	solver/proof	python3 b7_adjoint.py check --adj=b7_adjoint_point.json	-9	
+over 300 s	0604.log	solver/proof	python3 b7_adjoint.py check --adj=b7_adjoint_point.json --start=b7_box_point.json	-9	
+over 300 s	0605.log	solver/proof	python3 b7_adjoint.py check --adj=b7_adjoint_point_mutT.json --start=b7_box_point.json --mutate=transpose	-9	
+over 300 s	0680.log	solver/proof	python3 m7_zero_mp.py check --zero=data/M7_zero_mp.json	-9	
+over 300 s	0681.log	solver/proof	python3 m7_zero_mp.py check --zero=data/M7_zero_mp.json --rho=0.2 --xi1=0.3 --mixed --mutate=shift --tilt=data/M7_zero_mp_check.json	-9	
+over 300 s	0682.log	solver/proof	python3 m7_zero_mp.py check --zero=data/M7_zero_mp.json --rho=0.2 --xi1=0.3 --mixed --out=S/check.json	-9	
+over 300 s	0689.log	solver/proof	python3 n0_inner.py check --M=5	-9	
+over 300 s	0718.log	solver/proof	python3 route3_bound.py --check --mutate=plant	-9	
+over 300 s	0719.log	solver/proof	python3 route3_bound.py --check --mutate=psi	-9	
+pass	0003.log	.	python3 check_links.py --selftest	0	
+pass	0005.log	.	python3 check_numbers.py --lowD-tilted --selftest	0	
+pass	0007.log	.	python3 check_terms.py --selftest	0	
+pass	0008.log	hp	python3 abort_replay.py --selftest	0	
+pass	0009.log	hp	python3 chain_monitor.py --selftest	0	
+pass	0011.log	.	python3 hp/checks_partial.py --selftest	0	
+pass	0012.log	hp	python3 crawl_probe.py selftest	0	
+pass	0013.log	hp	python3 data_stamp.py selftest	0	
+pass	0014.log	.	python3 hp/dd_parts.py check	0	
+pass	0019.log	.	python3 hp/delta_nodes.py --check	0	
+pass	0022.log	hp	python3 delta_range.py --selftest	0	
+pass	0023.log	hp	python3 err_classes.py check	0	
+pass	0024.log	hp	python3 err_classes.py check --table=data/gamma_all.csv	0	
+pass	0025.log	hp	python3 err_classes.py selftest	0	
+pass	0026.log	hp	python3 export_mchange_floor.py selftest	0	
+pass	0031.log	hp	python3 factored_horizon.py selftest	0	
+pass	0033.log	hp	python3 factored_raise.py selftest	0	
+pass	0036.log	.	python3 hp/find_lost_scans.py --selftest	0	
+pass	0042.log	hp	python3 freezing_cut.py --selftest	0	
+pass	0043.log	hp	python3 freezing_cut_dd.py --selftest	0	
+pass	0050.log	hp	python3 horizon_radius.py selftest	0	
+pass	0051.log	hp/i1107	python3 negn_derive.py check 4	0	
+pass	0054.log	hp/i1153	python3 delta_csv.py --selftest	0	
+pass	0057.log	hp/i1153	python3 p1_check.py --selftest	0	
+pass	0059.log	hp/i1153	python3 p23_check.py --selftest	0	
+pass	0061.log	hp/i1153	python3 p5_check.py --selftest	0	
+pass	0065.log	hp/i1153	python3 replan_check.py --selftest	0	
+pass	0069.log	hp/i1163	python3 -I step3.py --selftest	0	
+pass	0070.log	hp/i1302	python3 chart_offset_score.py --selftest	0	
+pass	0071.log	hp/i1302	python3 map_start.py --selftest	0	
+pass	0072.log	hp/i1302	python3 seed_score.py --selftest	0	
+pass	0075.log	hp/i1302	python3 stage2_score.py --selftest	0	
+pass	0076.log	hp/i1302	python3 walk_s3.py --selftest	0	
+pass	0077.log	hp	python3 import_precision.py --selftest	0	
+pass	0078.log	hp	python3 kantorovich_log.py selftest	0	
+pass	0081.log	hp	python3 kf21_rows.py --selftest	0	
+pass	0085.log	hp	python3 ladder_8up_table.py --check	0	
+pass	0086.log	hp	python3 ladder_pattern.py --selftest	0	
+pass	0088.log	hp	python3 lowD_conv.py --selftest	0	
+pass	0089.log	hp	python3 lowD_cost.py --selftest	0	
+pass	0091.log	hp	python3 mode_matched_bracket.py selftest	0	
+pass	0093.log	hp	python3 mode_scale.py selftest	0	
+pass	0096.log	.	python3 hp/modecount_qdet.py --selftest	0	
+pass	0097.log	hp	python3 modecount_test_zeros.py --selftest	0	
+pass	0098.log	.	python3 hp/modecount_ulp_circle.py --selftest	0	
+pass	0103.log	hp	python3 plan_auto_gain.py selftest	0	
+pass	0104.log	hp	python3 planted_dinf.py --selftest	0	
+pass	0105.log	hp	python3 planted_dinf_w67.py selftest	0	
+pass	0106.log	.	python3 hp/plot_spacing.py check	0	
+pass	0110.log	.	python3 hp/raw_out.py --selftest	0	
+pass	0113.log	hp	python3 raw_sources.py selftest	0	
+pass	0118.log	.	python3 hp/review/rv2_fits.py selftest	0	
+pass	0119.log	hp	python3 score_extrap_release.py --selftest	0	
+pass	0126.log	.	python3 hp/small_svg.py check	0	
+pass	0131.log	hp	python3 step_spread.py --selftest	0	
+pass	0134.log	hp	python3 tau_map_gain.py selftest	0	
+pass	0142.log	hp	python3 wall_check.py --selftest	0	
+pass	0145.log	lean	python3 review/make_mustfail_leanbind.py --check	0	
+pass	0146.log	lean	python3 review/make_mustfail_leanbox.py --check	0	
+pass	0147.log	lean	python3 review/make_mustfail_leanbox5.py --check	0	
+pass	0148.log	lean	python3 review/make_mustfail_leancap.py --check	0	
+pass	0149.log	lean	python3 review/make_mustfail_leancurv.py --check	0	
+pass	0150.log	lean	python3 review/make_mustfail_leancurv2.py --check	0	
+pass	0151.log	lean	python3 review/make_mustfail_leancurv3.py --check	0	
+pass	0152.log	lean	python3 review/make_mustfail_leancurv4.py --check	0	
+pass	0153.log	lean	python3 review/make_mustfail_leanhorizon.py --check	0	
+pass	0154.log	lean	python3 review/make_mustfail_leanhorizon2.py --check	0	
+pass	0155.log	lean	python3 review/make_mustfail_leanhorizon3.py --check	0	
+pass	0156.log	lean	python3 review/make_mustfail_leanhyp.py --check	0	
+pass	0158.log	lean	python3 review/make_mustfail_leannk.py --check	0	
+pass	0160.log	lean	python3 review/make_mustfail_leansmooth.py --check	0	
+pass	0161.log	lean	python3 review/make_mustfail_leanwide.py --check	0	
+pass	0162.log	lean/review	python3 make_nkhypparity.py --check	0	
+pass	0163.log	lean/tools	python3 gen_nk_box_numbers.py --check	0	
+pass	0164.log	.	python3 lean/tools/gen_nk_box_numbers.py --selftest	0	
+pass	0165.log	.	python3 lean/tools/gen_nk_centers.py --check	0	
+pass	0166.log	lean/tools	python3 gen_nk_numbers.py --check	0	
+pass	0167.log	.	python3 make_doc_index.py check	0	
+pass	0169.log	.	python3 make_findings.py check	0	
+pass	0171.log	.	python3 make_findings.py selftest	0	
+pass	0173.log	.	python3 matter/sigma_ms/fit_min.py --selftest	0	
+pass	0174.log	.	python3 matter/sigma_ms/to_sigdss.py --selftest	0	
+pass	0175.log	.	python3 numbers_diff.py --selftest	0	
+pass	0176.log	paper/family	python3 make_values.py --check	0	
+pass	0177.log	paper/family	python3 plot_figures.py --check	0	
+pass	0178.log	paper/light	python3 make_values.py --check	0	
+pass	0179.log	paper/light	python3 plot_figures.py --check	0	
+pass	0180.log	paper/lowd	python3 make_values.py --check	0	
+pass	0181.log	paper/lowd	python3 plot_figures.py --check	0	
+pass	0182.log	paper/physics	python3 make_values.py --check	0	
+pass	0184.log	.	python3 proof/plot_series_cone.py --check	0	
+pass	0185.log	.	python3 proof/plot_series_convergence.py --check	0	
+pass	0186.log	.	python3 proof/series_edge.py --check	0	
+pass	0188.log	.	python3 raw_check.py --selftest	0	
+pass	0189.log	.	python3 raw_type_files.py check	0	
+pass	0192.log	solver/basics	python3 derive.py check 3	0	
+pass	0193.log	solver/basics	python3 derive.py check 5	0	
+pass	0194.log	solver/beyond_lc	python3 toy_table.py --selftest	0	
+pass	0197.log	solver/cauchy	python3 ball_slice.py selftest	0	
+pass	0198.log	solver/cauchy	python3 cone_states.py check	0	
+pass	0199.log	.	python3 solver/cauchy/drift_core.py selftest	0	
+pass	0200.log	.	python3 solver/cauchy/horizon_phase.py check	0	
+pass	0202.log	solver/cauchy	python3 horizon_wave.py check	0	
+pass	0203.log	.	python3 solver/cauchy/outer_patch.py check	0	
+pass	0205.log	.	python3 solver/cauchy/plateau.py check	0	
+pass	0209.log	.	python3 solver/cauchy/plot_horizon_rule.py --check	0	
+pass	0210.log	solver/complexd	python3 classify.py --selftest	0	
+pass	0212.log	solver/complexd	python3 cut_scope.py --selftest	0	
+pass	0213.log	solver/complexd	python3 formula_cont.py --selftest	0	
+pass	0214.log	solver/complexd	python3 rho_extrap.py --selftest	0	
+pass	0216.log	.	python3 solver/factored_horizon_sympy.py check	0	
+pass	0219.log	solver/factored_s	python3 derive_s.py check 13	0	
+pass	0220.log	solver/factored_s	python3 derive_s.py check 14	0	
+pass	0231.log	solver/harmony/brownian	python3 ks_det.py check	0	
+pass	0232.log	solver/harmony/implosion	python3 euler_nonradial_checks.py check	0	
+pass	0233.log	solver/harmony/implosion	python3 euler_nonradial_checks.py selftest	0	
+pass	0234.log	solver/harmony/implosion	python3 euler_radial_checks.py check	0	
+pass	0235.log	solver/harmony/implosion	python3 euler_radial_checks.py selftest	0	
+pass	0236.log	solver/harmony/implosion	python3 implosion_table.py check	0	
+pass	0237.log	solver/harmony/implosion	python3 implosion_table.py selftest	0	
+pass	0238.log	solver/harmony/implosion/nr2	python3 lpath_controls.py selftest	0	
+pass	0240.log	solver/harmony/magnetism	python3 wavemap_closed.py --check	0	
+pass	0243.log	solver/harmony/nlw	python3 nlw_checks.py selftest	0	
+pass	0244.log	solver/harmony/stokes	python3 embedded_eps_n.py selftest	0	
+pass	0246.log	solver/harmony/stokes	python3 stokes_bp.py selftest	0	
+pass	0247.log	solver/harmony/stokes	python3 stokes_series.py selftest	0	
+pass	0249.log	solver/inner_amp	python3 log_compare.py --selftest	0	
+pass	0259.log	solver/inner_amp	python3 pade_twin_arcz.py --selftest	0	
+pass	0266.log	solver/inner_amp	python3 sigma_err_fit.py --selftest	0	
+pass	0267.log	solver/inner_amp	python3 sigma_load.py --check	0	
+pass	0272.log	solver/inner_conv	python3 c_change_89.py --selftest	0	
+pass	0273.log	solver/inner_conv	python3 center_from_state.py --selftest	0	
+pass	0275.log	solver/inner_conv	python3 conv.py check	0	
+pass	0276.log	solver/inner_conv	python3 conv_center.py check	0	
+pass	0277.log	solver/inner_conv	python3 conv_fast.py check	0	
+pass	0278.log	solver/inner_conv	python3 conv_ladder.py check	0	
+pass	0279.log	solver/inner_conv	python3 conv_mp.py check	0	
+pass	0282.log	solver/inner_conv	python3 conv_v.py check	0	
+pass	0284.log	solver/inner_conv	python3 conv_vmp.py check	0	
+pass	0294.log	solver/inner_conv	python3 far_weighted_cert.py check	0	
+pass	0298.log	solver/inner_conv	python3 far_weighted_review.py check	0	
+pass	0303.log	solver/inner_conv	python3 highlow_points.py --selftest	0	
+pass	0304.log	solver/inner_conv	python3 j_rate.py --selftest	0	
+pass	0305.log	solver/inner_conv	python3 ladder_law.py check	0	
+pass	0306.log	solver/inner_conv	python3 ladder_law_center.py check	0	
+pass	0309.log	solver/inner_conv	python3 ladder_law_resonance.py check	0	
+pass	0311.log	solver/inner_conv	python3 ladder_law_tail.py check	0	
+pass	0313.log	.	python3 solver/inner_conv/ladder_ten.py check solver/inner_conv/data/nodes_ten.csv	0	
+pass	0316.log	solver/inner_conv	python3 large_d_rates_collapse.py --check	0	
+pass	0317.log	solver/inner_conv	python3 large_d_rates_plot.py --check	0	
+pass	0318.log	solver/inner_conv	python3 large_d_rates_swing.py --check	0	
+pass	0322.log	.	python3 solver/inner_conv/limit_center.py check	0	
+pass	0324.log	solver/inner_conv	python3 limit_curve.py check	0	
+pass	0325.log	solver/inner_conv	python3 limit_left.py check	0	
+pass	0326.log	solver/inner_conv	python3 limit_miss.py check	0	
+pass	0327.log	solver/inner_conv	python3 limit_next.py check	0	
+pass	0339.log	solver/inner_conv	python3 mode_cut.py selftest	0	
+pass	0345.log	.	python3 solver/inner_conv/mode_finite.py check	0	
+pass	0352.log	solver/inner_conv	python3 mode_tail.py selftest	0	
+pass	0355.log	solver/inner_conv	python3 nk_box_low_check.py selftest	0	
+pass	0362.log	solver/inner_conv	python3 nk_box_second_d200_sample.py selftest	0	
+pass	0365.log	solver/inner_conv	python3 nk_box_second_point.py --selftest	0	
+pass	0371.log	solver/inner_conv	python3 plot_large_d_period.py --check	0	
+pass	0372.log	solver/inner_conv	python3 plot_second_branch.py --check	0	
+pass	0373.log	.	python3 solver/inner_conv/plot_shift_rule.py check	0	
+pass	0376.log	solver/inner_conv	python3 q_ball.py check	0	
+pass	0377.log	solver/inner_conv	python3 review_block_join.py check	0	
+pass	0379.log	solver/inner_conv	python3 review_close_89.py selftest	0	
+pass	0380.log	solver/inner_conv	python3 review_mode_tail.py selftest	0	
+pass	0386.log	solver/inner_conv	python3 series_second.py selftest	0	
+pass	0387.log	.	python3 solver/inner_conv/six_poly.py --check	0	
+pass	0388.log	.	python3 solver/inner_conv/six_poly.py --check --only=held,direct	0	
+pass	0392.log	solver/inner_pert	python3 first_order_mp.py check --M=3 --rho=0.12	0	
+pass	0397.log	solver/inner_pert	python3 l2_c2_review_num.py selftest	0	
+pass	0398.log	solver/inner_pert	python3 l2_mode.py --check	0	
+pass	0401.log	solver/inner_stokes	python3 argcount.py --selftest	0	
+pass	0406.log	solver/inner_stokes	python3 complex_amp.py --M=3 check	0	
+pass	0409.log	solver/inner_stokes	python3 complex_amp_winding.py selftest	0	
+pass	0410.log	solver/inner_stokes	python3 gap_count.py selftest	0	
+pass	0412.log	solver/inner_stokes	python3 hier_nb.py selftest	0	
+pass	0414.log	solver/inner_stokes	python3 inner_nb.py check	0	
+pass	0418.log	.	python3 solver/inner_stokes/lateral_np.py check	0	
+pass	0419.log	solver/inner_stokes	python3 sheetarc.py --selftest	0	
+pass	0421.log	solver/inner_stokes	python3 sheetcount.py --selftest	0	
+pass	0422.log	solver/inner_stokes	python3 zero_mp.py selftest	0	
+pass	0423.log	solver/inner_stokes	python3 zeros_by_M.py check	0	
+pass	0424.log	solver/lit	python3 cites_filter.py --selftest	0	
+pass	0437.log	.	python3 solver/matter/axi_horizon.py check	0	
+pass	0438.log	solver/matter	python3 axi_lowD.py compare data/axi_lowD_D3.4_nl9_per60_profile.csv data/axi_lowD_D3.4_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.4_nl9_compare.csv --factor 10 --to 9.14 --align --check	0	
+pass	0439.log	solver/matter	python3 axi_lowD.py compare data/axi_lowD_D3.5_nl3_per60_profile.csv data/axi_lowD_D3.5_nl3_per60_eps0.001_profile.csv data/axi_lowD_D3.5_compare.csv --factor 10 --to 10.84 --check	0	
+pass	0440.log	solver/matter	python3 axi_lowD.py echo data/axi_lowD_echo.csv 3.5=data/axi_round_D3.5_extrema.csv 3.4=data/axi_round_D3.4_extrema.csv --check	0	
+pass	0441.log	solver/matter	python3 axi_lowD.py selftest	0	
+pass	0443.log	solver/matter	python3 axi_shape.py selftest	0	
+pass	0449.log	.	python3 solver/matter/complex_css.py selftest	0	
+pass	0452.log	.	python3 solver/matter/complex_imag.py selftest	0	
+pass	0455.log	solver/matter	python3 complex_imag_dd.py selftest	0	
+pass	0456.log	solver/matter	python3 css_count.py selftest	0	
+pass	0457.log	solver/matter	python3 css_inf_count.py selftest	0	
+pass	0458.log	solver/matter	python3 css_inner.py check	0	
+pass	0459.log	solver/matter	python3 css_inner_pert.py check	0	
+pass	0460.log	.	python3 solver/matter/css_inner_pert.py check 0	0	
+pass	0461.log	solver/matter	python3 css_inner_pert.py check 0.5	0	
+pass	0462.log	.	python3 solver/matter/css_kappa_crit.py selftest	0	
+pass	0463.log	solver/matter	python3 d18_hybsign_prec.py --selftest	0	
+pass	0464.log	solver/matter	python3 d18_secant.py selftest	0	
+pass	0466.log	solver/matter	python3 ddnp.py selftest	0	
+pass	0467.log	solver/matter	python3 ell1_roots.py selftest	0	
+pass	0474.log	solver/matter	python3 ell_collapse_dd.py selftest	0	
+pass	0475.log	solver/matter	python3 ell_collapse_dd.py selftest --n=20000	0	
+pass	0476.log	solver/matter	python3 ell_dd.py selftest	0	
+pass	0478.log	solver/matter	python3 ell_ddm.py selftest	0	
+pass	0482.log	solver/matter	python3 ell_fastdd.py selftest	0	
+pass	0486.log	solver/matter	python3 ell_fastm.py selftest	0	
+pass	0489.log	solver/matter	python3 ell_vac_dd.py selftest	0	
+pass	0491.log	solver/matter	python3 fluid_css.py check	0	
+pass	0493.log	solver/matter	python3 near_start.py check	0	
+pass	0494.log	solver/matter	python3 near_start.py check --part=linear	0	
+pass	0495.log	.	python3 solver/matter/near_start.py check --part=spectrum	0	
+pass	0498.log	solver/matter	python3 near_tuned.py check --part=control	0	
+pass	0502.log	solver/matter	python3 rt_shape.py check data/near_start_modes.csv	0	
+pass	0503.log	solver/matter	python3 sigma_inner.py check	0	
+pass	0504.log	solver/matter	python3 struct_css.py check	0	
+pass	0505.log	solver/newmath	python3 center_shift.py check	0	
+pass	0507.log	solver/newmath	python3 chain_bend.py check	0	
+pass	0514.log	.	python3 solver/newmath/dots_move.py --check	0	
+pass	0516.log	solver/newmath	python3 echo_lower.py check	0	
+pass	0520.log	solver/newmath	python3 integer_relations.py check	0	
+pass	0523.log	solver/newmath	python3 l2_line.py plot l2_line.csv --check	0	
+pass	0525.log	.	python3 solver/newmath/light_movie_pair.py --check	0	
+pass	0528.log	solver/newmath	python3 light_rays_higher_collapse.py --selftest	0	
+pass	0530.log	.	python3 solver/newmath/locked_pairs.py check	0	
+pass	0533.log	.	python3 solver/newmath/mode_rule.py check	0	
+pass	0534.log	solver/newmath	python3 mode_tones.py check	0	
+pass	0537.log	.	python3 solver/newmath/no_echo_lower.py check	0	
+pass	0538.log	solver/newmath	python3 no_echo_phase.py check	0	
+pass	0539.log	solver/newmath	python3 no_echo_phase_D.py check	0	
+pass	0540.log	solver/newmath	python3 one_law.py check	0	
+pass	0543.log	solver/newmath	python3 plot_at_ring_end.py --check	0	
+pass	0544.log	solver/newmath	python3 plot_dot_slope.py --check	0	
+pass	0545.log	solver/newmath	python3 plot_light_rings_higher.py --check	0	
+pass	0546.log	solver/newmath	python3 plot_locked_pairs.py --check	0	
+pass	0547.log	solver/newmath	python3 plot_mode_reaction.py --check	0	
+pass	0548.log	.	python3 solver/newmath/plot_mode_rule.py --check	0	
+pass	0549.log	solver/newmath	python3 plot_nonspherical_second.py --check	0	
+pass	0550.log	.	python3 solver/newmath/plot_out_of_round.py --check	0	
+pass	0552.log	solver/newmath	python3 plot_pull_average.py --check	0	
+pass	0553.log	solver/newmath	python3 plot_pull_strength.py --check	0	
+pass	0554.log	solver/newmath	python3 plot_ring_end.py --check	0	
+pass	0555.log	.	python3 solver/newmath/plot_ring_map.py --check	0	
+pass	0556.log	.	python3 solver/newmath/plot_ring_resonance.py --check	0	
+pass	0557.log	solver/newmath	python3 plot_ring_stay.py --check	0	
+pass	0558.log	.	python3 solver/newmath/plot_ring_waves_cause.py --check	0	
+pass	0559.log	solver/newmath	python3 plot_ring_waves_pulse.py --check	0	
+pass	0560.log	solver/newmath	python3 plot_round_edges.py --check	0	
+pass	0562.log	solver/newmath	python3 plot_turns_collapse.py --check	0	
+pass	0563.log	solver/newmath	python3 plot_vector_waves.py --check	0	
+pass	0564.log	solver/newmath	python3 plot_wave_lobes.py --check	0	
+pass	0565.log	solver/newmath	python3 plot_wave_second.py --check	0	
+pass	0566.log	solver/newmath	python3 plot_wave_vector.py --check	0	
+pass	0567.log	solver/newmath	python3 plot_waves_higher.py --check	0	
+pass	0568.log	solver/newmath	python3 plot_why_two.py --check	0	
+pass	0572.log	.	python3 solver/newmath/reversal_core.py plot --check	0	
+pass	0573.log	.	python3 solver/newmath/reversal_push.py plot --check	0	
+pass	0574.log	.	python3 solver/newmath/reversal_switch.py plot --check	0	
+pass	0581.log	solver/newmath	python3 ring_threshold_draw.py --check	0	
+pass	0585.log	solver/newmath	python3 wave_second.py check	0	
+pass	0592.log	solver/newmath	python3 winding_pitchfork.py check	0	
+pass	0593.log	solver/proof	python3 b1_ustar_M_routes.py selftest	0	
+pass	0595.log	solver/proof	python3 b5_bounds.py check	0	
+pass	0596.log	solver/proof	python3 b5_label.py check	0	
+pass	0597.log	solver/proof	python3 b5_label.py check --ZL=0.00850084	0	
+pass	0606.log	solver/proof	python3 b8_formal.py --check	0	
+pass	0607.log	solver/proof	python3 b8_gain.py check	0	
+pass	0608.log	solver/proof	python3 b8m3_cert.py check	0	
+pass	0609.log	solver/proof	python3 b8m3_h8.py selftest	0	
+pass	0610.log	solver/proof	python3 b8m3_lc.py check	0	
+pass	0611.log	.	python3 solver/proof/b8m3_lc.py check --M=3	0	
+pass	0612.log	solver/proof	python3 b8m3_ref.py check	0	
+pass	0614.log	solver/proof	python3 b8m3_sigma.py check	0	
+pass	0615.log	solver/proof	python3 b8m_formal.py --check	0	
+pass	0616.log	solver/proof	python3 b8m_formal.py 1 4 --check	0	
+pass	0617.log	solver/proof	python3 b8m_formal.py 3 4 --check	0	
+pass	0618.log	solver/proof	python3 certify_M2_lohner.py selftest	0	
+pass	0621.log	solver/proof	python3 certify_M_sys.py selftest	0	
+pass	0623.log	solver/proof	python3 check_la_sites.py --selftest	0	
+pass	0624.log	solver/proof	python3 det_ivp.py --selftest	0	
+pass	0625.log	solver/proof	python3 detla.py --selftest	0	
+pass	0626.log	solver/proof	python3 detla_audit.py selftest	0	
+pass	0627.log	solver/proof	python3 exact_sigma.py --check	0	
+pass	0628.log	solver/proof	python3 excited_echo_zeros_M3.py --check	0	
+pass	0635.log	solver/proof	python3 flint_probe.py --selftest	0	
+pass	0638.log	solver/proof	python3 float64_audit_anchors.py --selftest	0	
+pass	0640.log	solver/proof	python3 float64_audit_stages.py --selftest	0	
+pass	0641.log	solver/proof	python3 float64_audit_table.py --selftest	0	
+pass	0643.log	solver/proof	python3 gslow_svd.py --selftest	0	
+pass	0644.log	solver/proof	python3 hj_probe.py check	0	
+pass	0646.log	.	python3 solver/proof/implosion_r_enclose.py selftest	0	
+pass	0647.log	solver/proof	python3 j1_flow_M3.py check --M=1 --ustar=0.0081	0	
+pass	0653.log	solver/proof	python3 j1_h2_second.py check	0	
+pass	0655.log	solver/proof	python3 j1_labelflow_M3_rev.py check --M=3	0	
+pass	0659.log	solver/proof	python3 jarc_check.py selftest	0	
+pass	0661.log	.	python3 solver/proof/la.py --selftest	0	
+pass	0662.log	solver/proof	python3 lc3_review.py check	0	
+pass	0663.log	solver/proof	python3 lemma6_tube_box.py check --M=3	0	
+pass	0664.log	solver/proof	python3 lemma6b1_cover.py check	0	
+pass	0667.log	solver/proof	python3 lemma6b1_cover.py check --json=lemma6b1_check_1e-9.json	0	
+pass	0683.log	solver/proof	python3 n0_flow.py check	0	
+pass	0684.log	solver/proof	python3 n0_flow.py check --M=1	0	
+pass	0685.log	solver/proof	python3 n0_held.py check	0	
+pass	0686.log	solver/proof	python3 n0_held.py check --M=1	0	
+pass	0687.log	solver/proof	python3 n0_inner.py check	0	
+pass	0691.log	solver/proof	python3 n0_margin.py check	0	
+pass	0692.log	solver/proof	python3 n0_margin.py check --M=1	0	
+pass	0694.log	.	python3 solver/proof/order3_borel.py check	0	
+pass	0698.log	solver/proof	python3 prec_chain_check.py --selftest	0	
+pass	0699.log	solver/proof	python3 prec_trace.py --selftest	0	
+pass	0704.log	solver/proof/review_p2c	python3 p2c_b8_boot.py --check=closure_planted	0	
+pass	0705.log	solver/proof/review_p2c	python3 p2c_b8_boot.py --check=gains	0	
+pass	0706.log	solver/proof/review_p2c	python3 p2c_b8_boot.py --check=identities	0	
+pass	0708.log	solver/proof/review_p2c	python3 p2c_b8_boot.py --check=instances --L0=73.89	0	
+pass	0710.log	solver/proof/review_p2c	python3 p2c_b8_boot.py --check=kernel	0	
+pass	0712.log	solver/proof/review_p6	python3 head.py --check	0	
+pass	0720.log	solver/proof	python3 route3_const_interval.py --check	0	
+pass	0721.log	solver/proof	python3 route3_head.py --check	0	
+pass	0734.log	solver/proof	python3 step5_compare.py selftest	0	
+pass	0735.log	solver/proof	python3 step5_inventory.py check	0	
+pass	0736.log	solver/proof	python3 step5_inventory.py selftest	0	
+pass	0737.log	solver/proof	python3 step5_run.py selftest	0	
+pass	0744.log	.	python3 solver/proof/wavemap_f1_enclose.py selftest	0	
+pass	0746.log	solver/quadform	python3 algfit.py selftest	0	
+pass	0747.log	solver/quadform	python3 formula.py check	0	
+pass	0748.log	solver/rt	python3 cone_core.py --selftest	0	
+pass	0750.log	solver/rt	python3 plot_rt_nk_z.py --check	0	
+pass	0751.log	.	python3 solver/rt/rt_angles.py --selftest	0	
+pass	0752.log	.	python3 solver/rt/rt_angles.py --selftest --complement	0	
+pass	0753.log	.	python3 solver/rt/rt_chords.py --selftest	0	
+pass	0754.log	.	python3 solver/rt/rt_cond.py --selftest	0	
+pass	0755.log	.	python3 solver/rt/rt_cond_mp.py --selftest	0	
+pass	0756.log	.	python3 solver/rt/rt_cond_w1.py --selftest	0	
+pass	0761.log	solver/rt	python3 rt_held_map.py --selftest	0	
+pass	0763.log	.	python3 solver/rt/rt_low_end.py --selftest	0	
+pass	0764.log	.	python3 solver/rt/rt_mpsolve.py --selftest	0	
+pass	0766.log	.	python3 solver/rt/rt_mpsolve.py --selftest --prod dd	0	
+pass	0767.log	.	python3 solver/rt/rt_peak.py --selftest	0	
+pass	0768.log	.	python3 solver/rt/rt_perturb.py --selftest	0	
+pass	0769.log	.	python3 solver/rt/rt_rest.py --selftest	0	
+pass	0770.log	.	python3 solver/rt/rt_shoot_modes.py check	0	
+pass	0771.log	.	python3 solver/rt/rt_sizes.py --selftest	0	
+pass	0772.log	.	python3 solver/rt/rt_turn.py --selftest	0	
+pass	0773.log	solver/rt	python3 rt_values.py check	0	
+pass	0774.log	.	python3 solver/rt/rt_xcount.py --selftest	0	
+pass	0776.log	solver/data	python3 ../series_digits.py --check ../../notes/FORMULA_FORMS.md	0	
+pass	0777.log	solver	python3 series_digits.py --selftest	0	
+pass	0778.log	video	python3 voice.py selftest	0	
+pass	0779.log	.	python3 wrap_prose.py --selftest	0	
+real, fixed	0128.log	.	python3 hp/solution_sheets.py check	1	rows with an empty A; fixed in ffcb8675a
+real, proposed	0157.log	lean	python3 review/make_mustfail_leanmap.py --check	1	a hand-added block the generator does not write
+real, proposed	0159.log	lean	python3 review/make_mustfail_leanreal.py --check	1	4 theorems added without regenerating the must-fail copies
+real, proposed	0729.log	solver/proof	python3 start_cover_M2.py --box=data/A_M_box_M3_1e-10.json --selftest	1	fixed_point_M.py changed after the certificates recorded its hash
+real, proposed	0730.log	solver/proof	python3 start_cover_M2.py --selftest	1	fixed_point_M.py changed after the certificates recorded its hash
+text fixed	0143.log	lean/review	python3 gen_react.py --check	1	quoted without its arguments; now written out
+text fixed	0333.log	solver/inner_conv	python3 miss_map.py check	1	quoted without its arguments; now written out
+text fixed	0411.log	solver/inner_stokes	python3 hf_points.py selftest	1	needs --seed=GRID, now in the docstring and the note

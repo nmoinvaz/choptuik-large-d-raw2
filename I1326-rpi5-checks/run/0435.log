@@ -1,0 +1,29 @@
+Size of the distortion against tau in near-critical runs at D = 4, 3.9 and 3.8, and its picture (#1335).
+
+    python3 axi_growth.py collect solver/matter/data/axi_growth.csv solver/matter/data/axi_growth_runs.csv
+                          solver/matter/data/axi_growth_bisect.csv RUNDIR ...
+    python3 axi_growth.py plot solver/matter/data/axi_growth.csv solver/matter/data/axi_growth.svg [--check]
+    python3 axi_growth.py check solver/matter/data/axi_growth.csv solver/matter/data/axi_growth_runs.csv
+                          [--mutate=shift|pstar]
+
+RUNDIR is what axi_families.py left for one bisection (axi_bisect.py) of the pulse with eps = 0.75 ("prolate") or
+-0.75 ("oblate"), named FAMILY_nN_perP_nlL, with N = D - 2, P nodes per e-folding and L even angular degrees:
+
+    python3 axi_bisect.py BIN FAMILY_nN_perP_nlL.csv LO HI --rounds 26 --points 1 -- --n N --nl L --m L+L/2+1
+                          --eps EPS --rmax 64 --bh 0.99 --cfl 0.4 --per P --local 1   (24 rounds at P = 80)
+    python3 axi_families.py BIN FAMILY_nN_perP_nlL.csv RUNDIR RUNDIR/fits.csv RUNDIR/envelope.csv --min 3
+
+At D = 3.8 the prolate runs that disperse reach a compactness of 0.990, so those bisections take --bh 0.999 and 18
+rounds from a bracket 2e-5 wide.
+
+`collect` takes, every 0.25 in tau = -ln(u* - u), the largest size over x = r / (u* - u) <= 1 and over a quarter echo
+period to each side of psi_0, psi_2, psi_4, f_2 and f_4.  The first table holds those.  The second has one row per run:
+the closest amplitudes on the two sides of the threshold, where the black hole of the one above forms (u, its mass, and
+the radius r = (2 mass / 0.99)^(1 / (N - 1)) at which the compactness reached 0.99), and, if the two share enough extrema
+of the central field, p*, u*, the echo periods and the last tau.  The third holds every run of every bisection, which
+`collect` reads from RUNDIR.csv.
+
+`check` compares the resolutions of each family and D.  p* must agree to 1e-3, and max |psi_2| / |psi_0| and max
+|f_2| must agree to a tenth of their largest value over the tau both reach.  --mutate=shift moves one run by 1 in tau
+and --mutate=pstar moves its p* by 0.01; both must fail.
+

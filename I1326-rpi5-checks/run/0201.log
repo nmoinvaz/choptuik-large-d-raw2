@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/cauchy/horizon_rule.py", line 600, in <module>
+    sys.exit(main(sys.argv))
+             ~~~~^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/cauchy/horizon_rule.py", line 594, in main
+    return check(argv[2:])
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/cauchy/horizon_rule.py", line 478, in check
+    truth, got, err = planted(model)
+                      ~~~~~~~^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/cauchy/horizon_rule.py", line 453, in planted
+    got = fit(rows) if model == 1 else fit2(rows)
+          ~~~^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/cauchy/horizon_rule.py", line 212, in fit
+    q3, sq3 = fit_mean([r["q3"] for r in use])
+              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/cauchy/horizon_rule.py", line 205, in fit_mean
+    r = la.lstsq(np.ones((len(x), 1)), np.array(x), cov=True)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/cauchy/../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/cauchy/../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

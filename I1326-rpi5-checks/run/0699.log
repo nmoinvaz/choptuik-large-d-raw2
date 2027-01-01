@@ -1,0 +1,3 @@
+early: exit 1, 2 early reads, 3 low-precision constants
+set_first: exit 0, 0 early reads, 0 low-precision constants
+SELFTEST: PASS (the script that reads first is reported, the other is not)

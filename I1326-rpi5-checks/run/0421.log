@@ -1,0 +1,8 @@
+selftest old seed rule: found [], unresolved 1; the artifact shows: PASS
+selftest sheet L: planted [(0.12, 0.17, 1)]; found [(0.12, 0.17, 1)]; boundary winding 1.000; unresolved 0; points 286: PASS
+selftest sheet R: planted [(0.27, 0.22, -1)]; found [(0.27, 0.22, -1)]; boundary winding -1.000; unresolved 0; points 296: PASS
+selftest acceptance: point within the tolerance valued True, point beyond it valued False: PASS
+selftest loop that does not close: unresolved cells 1, broken edges [(((0.0, 0.3), (0.0, 0.1)), 'sheet break at A 0.0000000 wf 0.13333130: F_3 steps by 0.0947 over 6.1e-06')]: PASS
+selftest walk: reached True, end F_3 (-0.13-0.5j), L root (-0.13-0.5j), points rejected 2: PASS
+selftest refine: points walked 2, unresolved 0, zeros [(0.12, 0.17, 1)]: PASS
+selftest: PASS

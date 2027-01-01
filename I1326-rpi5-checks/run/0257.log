@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_second_zero.py", line 813, in <module>
+    main()
+    ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_second_zero.py", line 790, in main
+    sys.exit(0 if selftest(mut) else 1)
+                  ~~~~~~~~^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_second_zero.py", line 344, in selftest
+    rel, _ = tc.err_model(wf)
+             ~~~~~~~~~~~~^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/pade_twin_count.py", line 130, in err_model
+    b, a = polyfit(ks, y, 1)
+           ~~~~~~~^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/../proof/la.py", line 459, in polyfit
+    return lstsq(np.vander(x, deg + 1), y, cov=False, rtol=rtol, noise=noise).x
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run2/solver/inner_amp/../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt

@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/inner_conv/finite_dd_meeting.py", line 115, in <module>
+    sys.exit(selftest(kw.get("mutate", "")))
+             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/inner_conv/finite_dd_meeting.py", line 105, in selftest
+    z, _ = zeros(Dm, s, deg)
+           ~~~~~^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/inner_conv/finite_dd_meeting.py", line 63, in zeros
+    c = la.polyfit(np.asarray(D) - D0, np.asarray(s), deg)
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/inner_conv/../proof/la.py", line 459, in polyfit
+    return lstsq(np.vander(x, deg + 1), y, cov=False, rtol=rtol, noise=noise).x
+           ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/inner_conv/../proof/la.py", line 431, in lstsq
+    md = multidouble()
+  File "/home/nathan/Worktrees/choptuik-large-d/checks-run1/solver/inner_conv/../proof/la.py", line 357, in multidouble
+    raise ImportError(f"la: multidouble {'.'.join(map(str, got))} is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r "
+                      "requirements-dd.txt")
+ImportError: la: multidouble 5.1 is older than 6.7.0 (dd_inv, dd_lstsq, dd_eigh): pip install -r requirements-dd.txt
