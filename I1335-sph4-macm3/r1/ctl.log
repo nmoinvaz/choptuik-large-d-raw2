@@ -1,0 +1,23 @@
+ok    expected -0.017388 +0.537402i  nearest kept -0.017388 +0.537402i  miss 0.0e+00
+ok    expected -0.746778 +1.708102i  nearest kept -0.746778 +1.708102i  miss 0.0e+00
+score s1_l2 exit 0
+s1_l3 rates exit 0
+ok    expected -0.481049 +0.702303i  nearest kept -0.481049 +0.702303i  miss 0.0e+00
+score s1_l3 exit 0
+wrote /Users/nathan/Source/out-sph4/r1/s1bg/d4hm_shift_nq400.npz a - 1 and c scaled by 1.01
+ctl_shift rates exit 0
+FAIL  expected -0.017388 +0.537402i  nearest kept none  miss inf
+FAIL  expected -0.746778 +1.708102i  nearest kept none  miss inf
+ctl shiftbg score exit 1
+ctl_coupling rates exit 0
+FAIL  expected -0.017388 +0.537402i  nearest kept none  miss inf
+FAIL  expected -0.746778 +1.708102i  nearest kept none  miss inf
+ctl coupling score exit 1
+ctl_wrongl rates exit 0
+FAIL  expected -0.017388 +0.537402i  nearest kept none  miss inf
+FAIL  expected -0.746778 +1.708102i  nearest kept none  miss inf
+ctl wrongl score exit 1
+road none exit 0
+road shift exit 1
+road coupling exit 1
+2027-01-01 16:43:37 end
