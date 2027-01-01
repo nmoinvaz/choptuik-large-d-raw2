@@ -1,0 +1,50 @@
+== selftest
+null frame: omega 13.3579867749 against timelike 13.3579867749
+selftest: ok
+exit 0
+== selftest --mutate=sign
+null frame: omega 13.3579867749 against timelike 13.3579867749
+selftest: FAILED
+exit 1
+== selftest --mutate=null
+null frame: omega -13.3579867749 against timelike 13.3579867749
+selftest: FAILED
+exit 1
+== check --track=/home/nathan/Source/out-ringturn/track
+null frame: omega 13.3579867749 against timelike 13.3579867749
+selftest: ok
+PASS selftest
+PASS solution 4: the estimate reaches 0 at D 3.93478, the value of F1390 3.9346 to 0.002
+PASS solution 4: the crossing is +0.00757 from the end, bar 0.012
+PASS solution 4: the estimate at the table of D 3.93 is -0.0091, within 0.02 of 0
+PASS control, a planted D 3.9 for the end of solution 4: the estimate is -0.0664, outside 0.02
+PASS solution 5: the estimate at the end's table (D 3.9405) is +0.2117, and positive at all 9 tables
+PASS solution 6: the estimate at the end's table (D 3.936) is +0.8933, and positive at all 6 tables
+PASS the long fall: net +0.0691, +0.2103, +0.8001 for solutions 4, 5, 6
+PASS the other three parts together: -0.0808, +0.0007, +0.0933
+PASS the four parts add to the estimate: -0.0116, +0.2110, +0.8933
+PASS rate at D 4 of solution 4: peak, least, peak [4.4594, 1.4233, 3.4384] against center_rate.csv [4.4594, 1.4233, 3.4385]
+all checks passed
+exit 0
+== check --track=/home/nathan/Source/out-ringturn/track --mutate=sign
+FAILED
+exit 1
+== check --track=/home/nathan/Source/out-ringturn/track --mutate=planted
+FAILED
+exit 1
+== check --track=/home/nathan/Source/out-ringturn/track --mutate=rate
+FAILED
+exit 1
+== plot
+/home/nathan/Worktrees/choptuik-large-d/ringturn/solver/newmath/ring_turn.svg
+all checks passed
+exit 0
+== plot --check
+PASS 3 of 3 solutions in the picture, 19 points
+all checks passed
+exit 0
+== plot --check --mutate=drop
+FAIL 2 of 3 solutions in the picture, 13 points
+FAILED
+exit 1
+done
