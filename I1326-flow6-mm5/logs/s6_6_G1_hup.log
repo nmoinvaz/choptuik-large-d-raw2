@@ -1,0 +1,9 @@
+sol/s6_6.txt D 6 start period 1.2387439789248297051e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [264, 264, 264, 264, 247, 247, 247, 247, 247, 247, 247, 247, 264, 281, 298, 281, 298, 281, 281, 281]
+  it 0 residual 8.93e-4 (points 8.9e-4 series 2.2e-4) -> 1.64e-6 step 1.000 of 6.25e-3 dh -6.253e-3 period 1.2374934017739213708e+01 next 6.6e-5 dh -6.6e-5  steps 959 33 s
+  it 1 residual 1.64e-6 (points 1.6e-6 series 2.9e-8) -> 1.59e-6 step 1.000 of 4.70e-4 dh +1.630e-4 period 1.2375260022494643276e+01 next 2.5e-5 dh +2.5e-5  steps 959 33 s frozen
+       same matrix: residual 3.41e-8 period 1.2375310523760134649e+01 next 1.3e-4
+  it 2 residual 3.41e-8 (points 3.4e-8 series 1.6e-9) -> 4.04e-9 step 1.000 of 1.24e-4 dh -1.237e-4 period 1.2375063208162275338e+01 next 1.3e-7 dh +1.3e-7  steps 959 31 s frozen
+       same matrix: residual 5.50e-12 period 1.2375063473850499559e+01 next 1.6e-7
+  it 3 residual 5.50e-12 (points 5.5e-12 series 1.1e-12) -> 2.36e-14 step 1.000 of 1.58e-7 dh +1.577e-7 period 1.2375063789248086457e+01 next 1.0e-13 dh +1.0e-13  steps 959 32 s frozen
+       same matrix: residual 4.70e-20 period 1.2375063789248294498e+01 next 9.9e-16
+SOLVED D 6 period 1.23750637892482944977861e+01 sol/x_6_up.txt 133 s

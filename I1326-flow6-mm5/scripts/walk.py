@@ -45,7 +45,7 @@ def say(*a):
 
 def solve(th, start, out, log, d, pieces):
     """(period, start period, start residual, points, series, iterations) or (None, why)"""
-    cmd = ["nice", "-n", "10", P, "solve", start, out, f"d={d}", *G1, "it=12", "tol=1e-15"] + ([f"pieces={pieces}"] if pieces else [])
+    cmd = ["nice", "-n", "10", P, "solve", start, out, f"d={d}", *G1, "it=30", "tol=1e-13"] + ([f"pieces={pieces}"] if pieces else [])
     p = subprocess.Popen(cmd, cwd=O, env=env(th), stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     first, its, res = None, 0, None
     with open(log, "w") as f:
@@ -62,6 +62,10 @@ def solve(th, start, out, log, d, pieces):
                         p.kill()
                         p.wait()
                         return None, f"start residual {res[0]}"
+            if line.startswith("  it ") and float(line.split(" of ")[1].split()[0]) > 1:
+                p.kill()
+                p.wait()
+                return None, "Newton's step above 1: it runs away"
             if line.startswith("SOLVED"):
                 first = line.split()[4]
     p.wait()

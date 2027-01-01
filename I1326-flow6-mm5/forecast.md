@@ -24,3 +24,8 @@ The first run of forecast.py stopped: D 7.5 has no stored row for solution 6. It
 ## 03:30, score: acceptance at D 7
 
 - The second grid ended at its floor of steps (1e-14) and not at 1e-15, after 6 minutes. Its goal is now 1e-13.
+
+## 03:47, score: walk; and a new forecast
+
+- The walk reached D 5.85 in 36 minutes. D 5.8 stalled and then solved with damped steps. Newton now has 30 steps and the goal 1e-13 (its floor is 1e-15 near D 6).
+- Time left for D 5.8 to 4: 18 points or more at 2 to 4 minutes, 40 to 90 minutes.

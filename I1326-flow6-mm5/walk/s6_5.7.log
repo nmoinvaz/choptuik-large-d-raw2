@@ -1,0 +1,6 @@
+walk/s6_5.7_start.txt D 5.7 start period 1.3460223846114789052e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [281, 281, 264, 264, 264, 264, 264, 247, 247, 247, 247, 264, 281, 298, 315, 298, 298, 298, 298, 281]
+  it 0 residual 1.43e-4 (points 1.4e-4 series 4.9e-5) -> 1.12e-4 step 0.250 of 1.12e-2 dh -7.032e-4 period 1.3459872267074722529e+01 next 2.8e-3 dh -2.0e-4  steps 1058 20 s
+  it 1 residual 1.12e-4 (points 1.1e-4 series 3.6e-5) -> 7.44e-5 step 0.500 of 5.55e-3 dh +2.378e-4 period 1.3460110089394643480e+01 next 7.6e-4 dh -3.5e-7  steps 1058 21 s
+  it 2 residual 7.44e-5 (points 7.4e-5 series 1.8e-5) -> 3.73e-5 step 0.500 of 5.41e-4 dh -7.270e-5 period 1.3460037388608934456e+01 next 3.7e-4 dh -2.9e-5  steps 1058 20 s
+  it 3 residual 3.73e-5 (points 3.7e-5 series 9.1e-6) -> 2.94e-6 step 1.000 of 6.22e-4 dh -1.861e-5 period 1.3460000172530330668e+01 next 1.4e-4 dh +2.2e-6  steps 1058 18 s
+  it 4 residual 2.94e-6 (points 2.9e-6 series 3.6e-9) -> 1.54e-7 step 1.000 of 1.72e-4 dh +1.053e-4 period 1.3460210770339001032e+01 next 1.7e-7 dh +3.6e-8  steps 1057 18 s
