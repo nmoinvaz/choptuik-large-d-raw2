@@ -89,7 +89,8 @@ omega 12 at 0.83. Met: omega 12 at 0.83 (-2.784 against -2.78) and 0.85 (-2.980 
 
 - multidouble came from `D:/choptuik-lowd28/venv` (read only), not the commit `hp/pyproject.toml` pins.
 - The task named both `out-tailfac` and `out-flowcheck` for output; everything is in `out-tailfac`.
-- An earlier message quoted solution 8's tangent reading as (-3.77, +0.13). `notes/ARMS_APART.md` on main gives ln -3.685
+- An earlier message quoted solution 8's tangent reading as (-3.77, +0.13). `notes/ARMS_APART.md` on main gives ln
+  -3.685
   and 0.0232 turns (+0.146 radians).
 - Raw: `I1326-tailfac-win2/` in choptuik-large-d-raw2. choptuik-large-d-raw3 is cloned for later folders.
 
@@ -99,7 +100,8 @@ omega 12 at 0.83. Met: omega 12 at 0.83 (-2.784 against -2.78) and 0.85 (-2.980 
   when free, against 0.5525 for the five-wave resonance; its size is near 0.25 omega^1.5 within 21% up to 20.
 - **R263** (confirms): the held readings alone give ln|K| = 3.26 at omega 5.841 and 4.23 at 7.963, at -0.233 and -0.250
   turns.
-- **R265** (check its input): omega 9.996 at 0.91 as first tabled was wrong. With it removed, the table and a formula for
+- **R265** (check its input): omega 9.996 at 0.91 as first tabled was wrong. With it removed, the table and a formula
+  for
   K give periods of solutions 10 to 60 within 0.25%.
 - New: *Structure of the problem* | far part over F0 | shape | "It moves by less than 0.04 in ln over the top shapes." |
   property | numerical evidence | D = inf, omega 9.996 and 11.44, alpha^2 0.8 to 0.9 | 5.84 and 7.96 still move by
@@ -110,7 +112,8 @@ omega 12 at 0.83. Met: omega 12 at 0.83 (-2.784 against -2.78) and 0.85 (-2.980 
 
 ## Proposed findings row
 
-*numerical evidence*: held solves at fixed omega and shape give the tail's factor with no number from a solution; with it
+*numerical evidence*: held solves at fixed omega and shape give the tail's factor with no number from a solution; with
+it
 the balance gives the periods of solutions 10 to 60 within 0.25% (0.7 to 6% with the factor 1). At omega 11.4 and above
 long steps land on other roots, and at omega 12, alpha^2 0.83, 21 harmonics are too few.
 
