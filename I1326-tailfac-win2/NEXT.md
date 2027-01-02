@@ -2,42 +2,35 @@
 
 ## What runs
 
-`queue.py`, started detached through WMI, so it outlives the session that started it. It makes the held states still
-wanted at omega 11.4376 (alpha^2 0.85 to 0.91), 12 (0.85 to 0.91) and 12.4 (0.8 to 0.91), M 21, then a second J at
-11.4376.
+`walk.py`, started detached through WMI, so it outlives the session that started it. It walks held states up in alpha^2
+in small predicted steps, M 21: omega 11.4376 from 0.85 (J 420 and 460), omega 12 from 0.8 (J 360 and 420), all to 0.91.
 
-- Log: `queue.log` here. Each job's log, readings and state are in `q/w<omega>_a<alpha^2>_J<J>/`.
-- State: `venv/Scripts/python.exe queue.py --list` prints each job as done, failed, ready or waiting.
+- Log: `walk.log` here. Each line's states, readings and log are in `w<omega>_J<J>/`.
+- State: `venv/Scripts/python.exe walk.py --list` prints the highest good state of each line.
 - Start again (safe at any time, finished states are kept): from PowerShell
-  `Invoke-CimMethod Win32_Process -MethodName Create -Arguments @{CommandLine='conhost.exe --headless cmd.exe /c C:\Users\nathan\Source\out-tailfac\queue.cmd'}`
-  First check that no `queue.py` runs already. Remove a job's `FAILED` file to have it tried again.
+  `Invoke-CimMethod Win32_Process -MethodName Create -Arguments @{CommandLine='conhost.exe --headless cmd.exe /c C:\Users\nathan\Source\out-tailfac\walk.cmd'}`
+  First check that no `walk.py` runs already.
 - Stop: make a file `STOP` here; running solves finish, no new one starts.
-- Stop rules: no job starts after 2027-01-02 10:00 UTC; a job is ended after 4 h; a solve the ladder cannot finish
-  ends its job; a state whose `|Y_(0,1)/Y_(0,0)|` differs from its source's by more than 20% is set aside as `.wrong`.
+- Stop rules: a state off the family curve (`walk.py` TOL, PHASE) or a solve the ladder cannot finish halves the step;
+  a line ends when the step falls below 0.002; a step is ended after 1.5 h; none starts after 2027-01-02 10:00 UTC.
 - The code is `D:/Worktrees/choptuik-large-d/tailfac` (branch `wip/i1326-tailfac`). Keep the worktree while it runs.
-
-Four rounds started by hand (`r39`, `r40`, `r43`, `r44`) should end by about 07:00 UTC; the driver redoes what they
-leave out.
 
 ## How to read the result
 
-    sh push.sh "what was added"                 states, readings, logs and states.csv to raw2
-    sh retable.sh                               data/tailfac.csv and data/tailfac_series.csv in the worktree
+    sh retable.sh                               family check and data/tailfac*.csv in the worktree
+    sh push.sh "what was added"                 states, readings, logs and states.csv to raw2 (after retable.sh)
 
-`retable.sh` takes the rounds it names and `q/*/read_*.csv`. A reading at the top power swings with
-period pi/omega in ln S: quote the fitted value of the table, not a log line.
+`states.csv` lists the states on the family; `states_off_family.csv` lists the wrong roots. A reading at the top power
+swings with period pi/omega in ln S: quote the fitted value of `data/tailfac.csv`, not a log line.
 
 ## What is void
 
 - `r1`, `r2` readings (wrong formula).
-- `r28` states at omega 11.4376, and `r38` at alpha^2 0.85: a large step in alpha^2 landed on another family
-  (first-harmonic ratio 0.14 against 0.10). Not copied to raw2.
+- The states in `states_off_family.csv` (other roots), `queue.py` (long steps, which land on them) and `void/`.
+- omega 9.996 at alpha^2 0.91: J 340 and J 360 differ by 1.1 in ln; no value.
 
 ## What comes next
 
-1. Push the new states to raw2 after each omega (`push.sh`).
-2. Rebuild the table, run `tailfac.py balance` (periods of solutions 45 and 60 use omega 11.4376 to 12.4), commit the
-   CSVs.
-3. Finish `notes/TAILFAC.md`, the report and the repository checks (`wrap_prose.py --since origin/main`,
-   `proof_status_lint.py`, `check_links.py`, `make_doc_index.py check`, `check_csv_makers.py`,
-   `solver/proof/check_la_sites.py`).
+1. When a line has new good states: `retable.sh`, then from `solver/inner_conv` `tailfac.py balance --md=...`
+   (solutions 45 and 60 are carried past the table until omega 11.4376 and 12 reach alpha^2 0.86 or more).
+2. Commit the CSVs, update `notes/TAILFAC.md`, push to raw2.

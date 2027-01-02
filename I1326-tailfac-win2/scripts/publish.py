@@ -5,11 +5,12 @@ O = "C:/Users/nathan/Source/out-tailfac"
 R = f"{O}/raw2/I1326-tailfac-win2"
 VOID = re.compile(r"^(r1/|r28/.*11\.4376|r38/.*11\.4376_a0\.85)")
 rows = []
-for d in sorted(glob.glob(f"{O}/r[0-9]*"), key=lambda p: int(p.rsplit("r", 1)[1])):
+rounds = sorted(glob.glob(f"{O}/r[0-9]*"), key=lambda p: int(p.rsplit("r", 1)[1]))
+for d in rounds + sorted(glob.glob(f"{O}/w[0-9]*_J*")):
     r = os.path.basename(d)
     names = [os.path.basename(p) for p in glob.glob(f"{d}/*") if os.path.isfile(p)]
     for name in names:
-        if VOID.match(f"{r}/{name}"):
+        if name == "start.gz" or VOID.match(f"{r}/{name}"):
             continue
         # a state still being written has no row yet
         os.makedirs(f"{R}/{r}", exist_ok=True)
@@ -53,8 +54,8 @@ for name, keep in (("states.csv", False), ("states_off_family.csv", True)):
     with open(f"{R}/{name}", "w", newline="") as f:
         csv.writer(f, lineterminator="\n").writerows([["omega", "alpha2", "J", "M", "a", "re_g", "im_g", "file"]]
                                                       + [q for q in rows if off(q) == keep])
-shutil.copyfile(f"{O}/queue.py", f"{R}/scripts/queue.py")
-shutil.copyfile(f"{O}/queue.cmd", f"{R}/scripts/queue.cmd")
+for name in ("queue.py", "queue.cmd", "walk.py", "walk.cmd", "rat.py"):
+    shutil.copyfile(f"{O}/{name}", f"{R}/scripts/{name}")
 shutil.copyfile(f"{O}/NEXT.md", f"{R}/NEXT.md")
 shutil.copyfile(f"{O}/forecast.md", f"{R}/forecast.md")
 shutil.copyfile(f"{O}/publish.py", f"{R}/scripts/publish.py")

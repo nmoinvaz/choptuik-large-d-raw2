@@ -7,6 +7,7 @@ Code: `solver/inner_conv/tailfac.py` and `solver/inner_conv/ladder` on branch `w
 | folder | holds |
 | --- | --- |
 | `r*/` | one round of runs: kept states `w<omega>_a<alpha^2>_J<J>_M<M>.txt.gz` (the ladder program's text format, gzip), `states_*.csv`, `read_*.csv` (one reading per power) and `log_*.txt` |
+| `w<omega>_J<J>/` | states walked up in alpha^2 in small steps (`scripts/walk.py`), same files as a round |
 | `readings/` | the reading files the tables are made from |
 | `scripts/` | the shell wrappers that started the rounds |
 | `forecast.md` | forecasts written before each step, with the scores |
