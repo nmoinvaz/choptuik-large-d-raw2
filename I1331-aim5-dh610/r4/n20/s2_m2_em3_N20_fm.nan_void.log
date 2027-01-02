@@ -1,0 +1,36 @@
+q=0.9999 disp zeros=3 last2mr=0.0017 top=[0.537, 0.538, 0.028]
+q=1.0001 hole zeros=1 last2mr=1.0000 top=[0.553]
+q=1.0 hole zeros=1 last2mr=0.9971 top=[0.544]
+q=0.99995 disp zeros=3 last2mr=0.0073 top=[0.541, 0.543, 0.014]
+q=0.9999750000000001 disp zeros=3 last2mr=0.0263 top=[0.542, 0.546, 0.028]
+q=0.9999875 disp zeros=3 last2mr=0.0968 top=[0.543, 0.548, 0.105]
+q=0.99999375 hole zeros=1 last2mr=0.9567 top=[0.544]
+q=0.999990625 disp zeros=3 last2mr=0.1909 top=[0.543, 0.548, 0.204]
+q=0.9999921875 disp zeros=3 last2mr=0.3468 top=[0.543, 0.549, 0.355]
+q=0.99999296875 hole zeros=2 last2mr=1.0000 top=[0.544, 0.617]
+q=0.999992578125 disp zeros=3 last2mr=0.4397 top=[0.544, 0.549, 0.441]
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 596, in <module>
+    sys.exit(border_cmd(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 and not sys.argv[4].startswith("--") else None))
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 545, in border_cmd
+    hist, (ql, ra), (qh, rb) = bisect(start, lo, hi, N, cones, margin=cut, rough=arg("rough", 12, int), adaptive=0.7 if mutate == "adaptive" else None,
+                               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                           kick=(arg("kick_q", 0.0, float), 1, 1e-3) if mutate == "kick" else None, log=log,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                           width=arg("width", 0.0, float))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 269, in bisect
+    r, o = go(q, False)
+           ~~^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 255, in go
+    r = run(start, q, [], N, cone_ref=ref, margin=margin, adaptive=adaptive, kick=kick)
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 200, in run
+    Hz, t, u, ratio, top, flag = to_zero(seg, H, R0, adaptive=adaptive)
+                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 98, in to_zero
+    fc = seg.slope(seg.advance(H, c))
+                   ~~~~~~~~~~~^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 61, in advance
+    n = int(tau // s.dt)
+ValueError: cannot convert float NaN to integer

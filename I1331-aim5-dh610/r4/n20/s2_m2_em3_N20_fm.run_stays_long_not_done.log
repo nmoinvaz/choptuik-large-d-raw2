@@ -1,0 +1,28 @@
+q=0.99999197 disp zeros=3 last2mr=0.3111 top=[0.543, 0.549, 0.322]
+q=0.99999296 hole zeros=2 last2mr=0.9677 top=[0.544, 0.608]
+q=0.999992465 disp zeros=3 last2mr=0.4075 top=[0.543, 0.549, 0.411]
+q=0.9999927125000001 hole zeros=3 last2mr=1.0000 top=[0.544, 0.549, 0.486]
+q=0.9999925887500001 disp zeros=3 last2mr=0.4430 top=[0.544, 0.549, 0.444]
+q=0.9999926506250001 hole zeros=3 last2mr=1.0000 top=[0.544, 0.549, 0.464]
+q=0.9999926196875001 disp zeros=3 last2mr=0.4530 top=[0.544, 0.549, 0.453]
+q=0.99999263515625 disp zeros=3 last2mr=0.4582 top=[0.544, 0.549, 0.458]
+q=0.9999926428906251 disp zeros=3 last2mr=0.4608 top=[0.544, 0.549, 0.461]
+q=0.9999926467578126 disp zeros=3 last2mr=0.4621 top=[0.544, 0.549, 0.462]
+q=0.9999926486914064 disp zeros=3 last2mr=0.4628 top=[0.544, 0.549, 0.463]
+q=0.9999926496582032 disp zeros=3 last2mr=0.4632 top=[0.544, 0.549, 0.463]
+q=0.9999926501416017 disp zeros=3 last2mr=0.4633 top=[0.544, 0.549, 0.463]
+q=0.9999926503833009 long zeros=3 last2mr=0.9134 top=[0.544, 0.549, 0.464]
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 596, in <module>
+    sys.exit(border_cmd(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 and not sys.argv[4].startswith("--") else None))
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 545, in border_cmd
+    hist, (ql, ra), (qh, rb) = bisect(start, lo, hi, N, cones, margin=cut, rough=arg("rough", 12, int), adaptive=0.7 if mutate == "adaptive" else None,
+                               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                           kick=(arg("kick_q", 0.0, float), 1, 1e-3) if mutate == "kick" else None, log=log,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                           width=arg("width", 0.0, float))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 275, in bisect
+    raise RuntimeError(f"run stays long at q={q!r}")
+RuntimeError: run stays long at q=0.9999926503833009

@@ -1,0 +1,11 @@
+border between q_lo and q_hi, width 4.236e-35, p* = 2.121509989905e-08 (the double-double bisection's last bracket)
+difference of the two sides per zero: 0.00e+00 1.55e-03 1.95e-01
+successive ratios: 126.388  expected factors: 100.153
+lo disp zeros 8 gap ratios 0.35135 0.17858 0.17854 0.17857 0.17860 0.18063 0.32886
+hi hole zeros 3 gap ratios 0.35135 0.17830
+nearest ten runs on each side, last 2m/r:
+  disp 0.0015 0.0015 0.0015 0.0015 0.0015 0.0015 0.0015 0.0015 0.0015 0.0015
+  hole 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000 1.0000
+runs 74; zeros of the nearest ten: disp [8, 8, 8, 8, 8, 8, 8, 8, 8, 8] hole [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+mutate=kick: the check must fail, and it fails
+smooth growth of the difference (test 2): FAIL

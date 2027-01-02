@@ -1,0 +1,16 @@
+q=0.99999196 disp zeros=3 last2mr=0.3097 top=[0.543, 0.549, 0.321]
+q=0.99999197 disp zeros=3 last2mr=0.3111 top=[0.543, 0.549, 0.322]
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 596, in <module>
+    sys.exit(border_cmd(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 and not sys.argv[4].startswith("--") else None))
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 545, in border_cmd
+    hist, (ql, ra), (qh, rb) = bisect(start, lo, hi, N, cones, margin=cut, rough=arg("rough", 12, int), adaptive=0.7 if mutate == "adaptive" else None,
+                               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                           kick=(arg("kick_q", 0.0, float), 1, 1e-3) if mutate == "kick" else None, log=log,
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                           width=arg("width", 0.0, float))
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/aim5/solver/matter/border_second.py", line 264, in bisect
+    raise RuntimeError(f"the bracket does not hold a border: {oa} {ob}")
+RuntimeError: the bracket does not hold a border: disp disp
