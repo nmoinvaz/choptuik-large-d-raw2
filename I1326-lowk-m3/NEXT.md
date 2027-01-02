@@ -1,27 +1,30 @@
 # Next for I1326-lowk-m3 (machine macbook-air-m3, written 2027-01-02 06:05 UTC)
 
-## What runs
+## What runs (07:20 UTC)
 
-`~/Source/out-lowk/auto.py`, detached, with `caffeinate`. It waits for each solve, reads it into `readings.txt`, and
-pushes the NPZ, `readings.txt` and this file to this folder (`push.sh`). Three solves at once, one thread each:
+All detached; none needs a session.  `~/Source/out-lowk/auto.py` (process id in `auto.pid`, log `auto.log`) starts
+the queued solves, reads each finished one into `readings.txt` and pushes it here.  `caffeinate` keeps the machine up.
 
-| folder (under `~/Source/out-lowk/new`) | omega | l | J | log | wall time, estimate |
+| folder (under `~/Source/out-lowk/new`) | omega | l | J | log | done, estimate |
 |---|---|---|---|---|---|
-| w10.00_f (from solution 36) | 9.996 | 6.35 | 600 | h10h.log | done by 06:20 |
-| w10.00_g (from w10.00_f) | 9.996 | 6.5 | 600 | h10i.log | 20 to 30 min after a slot frees |
-| w10.00_h (from w10.00_g) | 9.996 | 6.8 | 700 | h10j.log | 30 to 45 min after that |
-| w11.44_e | 11.438 | 6.7 | 800 | h11g.log | done by 06:40 |
-| w11.44_f | 11.438 | 7.0 | 900 | h11h.log | done by 07:00 |
+| w10.00_g | 9.996 | 6.5 | 600 | h10i.log | 07:35 |
+| w10.00_h | 9.996 | 6.8 | 700 | h10j.log | 08:15 |
+| w11.44_e (direct.py, then after.sh) | 11.438 | 6.7 | 800 | w11.44_e/direct.log | 08:05 |
 
 This folder stays in choptuik-large-d-raw2.  New raw folders go to choptuik-large-d-raw3, cloned at
 `~/Source/choptuik-large-d-raw3`.
 
-Runner log: `~/Source/out-lowk/auto.log`. Process id: `auto.pid`.
+Restart the runner: `nohup ~/Source/venv-1274/bin/python ~/Source/out-lowk/auto.py >> ~/Source/out-lowk/auto.log 2>&1 &`.
+A solve whose NPZ exists is not run again.  One that failed is reported in `auto.log` and not retried.
 
-Restart: `nohup ~/Source/venv-1274/bin/python ~/Source/out-lowk/auto.py >> ~/Source/out-lowk/auto.log 2>&1 &`.
-A solve whose NPZ exists is not run again. One that failed is reported in `auto.log` and not retried.
+Stop rules: 30 Newton steps per solve, 20000 CPU seconds per process, and the runner ends everything at 12:00 UTC.
 
-Stop rules: 30 Newton steps per solve, 20000 CPU seconds per process, and everything ends at 12:00 UTC.
+## Solves that gave nothing
+
+- 11.438, l 6.7, J 800 with 5 fraction words (h11g.log, and diag/j800.log, a logged copy of it): the Newton step
+  stops falling near 0.02 after 6 steps.  A precision floor.  Rerun with 6 words, above.
+- 11.438, l 7.0, J 900 (h11h.log): ended by hand to free a thread.  Its first 6% step in |Y00| diverged, and it was
+  retrying with 3%.  It had not reached J 900 with a solved state.
 
 ## How to read a result
 
@@ -33,15 +36,15 @@ A good reading at these omega has ln_K flat (slope near 0) and turns_K near -0.2
 
 ## What is known
 
-- omega 9.996, l 6.5, J 600 (walked from solution 36): ln_K 13.72 +- 0.025, slope -1.6, turns +0.05. It does not look
-  like the other readings. J 480 gives 14.0 at its top 4 powers. Not to be quoted as ln K until explained.
+- 9.996, l 6.35, J 600, walked from solution 36: ln_K 4.6414 +- 0.0046 (scatter of the fit), turns -0.256, slope -0.15.
+  A normal reading, within the forecast for the walk being at fault (4.8 +- 0.3, turns -0.25 +- 0.02).
+- 9.996, l 6.5, J 600, first walk: ln_K 13.72, slope -1.6, turns +0.05.  Not a normal reading.  Do not quote it.
 - The J 332 and 445 solves, J 480 at 9.996 and J 600 at 11.438 only hold the state: S/S0 stays too large.
 
 ## What comes next
 
-1. Read w10.00_f (l 6.35). About 4.8 with turns -0.25 means the l 6.5 state is another branch: compare w10.00_g with
-   w10.00_e. A value above 7 means the fault is in the reading or the solve at this omega, not the walk.
-2. Read the two 11.438 solves. Same test: flat ln_K near 5.1 and turns -0.25.
-3. If both look like 9.996 l 6.5, solve omega 9.049 at l 6.4 by the same walk from its solution. The stored solve at
-   l 6.133 reads 4.52, so a different value there would put the fault in the walk.
-4. Score `forecast.md`. Its 4.80 and 5.13 are not yet confirmed.
+1. Compare w10.00_g (l 6.5, walked from l 6.35) with w10.00_e (l 6.5, first walk).  A normal reading near 4.7 means
+   the first walk went to another branch.  13.72 again means the state at l 6.5 is what it is, and the reading fails.
+2. Read w10.00_h (l 6.8).  With l 6.35 and 6.5 it gives the change of ln_K with l at omega 9.996.
+3. Read w11.44_e: ln_K near 5.1 and turns -0.25 would confirm the forecast at 11.438.
+4. Score `forecast.md`.
