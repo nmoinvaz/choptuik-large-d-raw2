@@ -1,0 +1,53 @@
+solution 1, newton: converged h 1.194594302470 (given 1.1945945), residual 8.790e-11
+solution 1, lm: converged h 1.194594302470 (given 1.1945945), residual 4.064e-13
+solution 1, coarse: stuck h 1.317848812342 (given 1.1945945), residual 3.544e-1
+solution 2, newton: converged h 1.451279687418 (given 1.4512795), residual 1.901e-11
+solution 2, lm: converged h 1.451279687418 (given 1.4512795), residual 4.729e-13
+solution 2, coarse: stuck h 1.481658998311 (given 1.4512795), residual 1.288e-2
+solution 3, newton: converged h 1.698125339041 (given 1.6981230), residual 2.207e-12
+solution 3, lm: converged h 1.698125339097 (given 1.6981230), residual 3.137e-12
+solution 3, coarse: stuck h 1.706453832275 (given 1.6981230), residual 1.021e-2
+solution 5, newton: converged h 2.180697862543 (given 2.1807210), residual 3.435e-13
+solution 5, lm: stuck h 2.180714110428 (given 2.1807210), residual 4.424e-7
+solution 5, coarse: stuck h 2.188152425266 (given 2.1807210), residual 9.648e-1
+near exit 0
+solution 1 x 1.001: converged h 1.722726201994, period off by 1.76e-09, sub 1 half 0, 2.2 s
+solution 1 x 0.999: converged h 1.722726201835, period off by 1.44e-09, sub 1 half 0, 2.6 s
+solution 2 x 1.001: converged h 3.848154261970, period off by 1.43e-09, sub 1 half 0, 19.5 s
+solution 2 x 0.999: converged h 3.848154261886, period off by 1.26e-09, sub 1 half 0, 19.9 s
+solution 3 x 0.999: converged h 5.662486169055, period off by -7.33e-09, sub 1 half 0, 53.9 s
+solution 3 x 1.001: converged h 5.662486169050, period off by -7.34e-09, sub 1 half 0, 54.5 s
+solution 4 x 1.001: converged h 7.505759535654, period off by 1.94e-08, sub 1 half 0, 116.9 s
+solution 4 x 0.999: converged h 7.505759535698, period off by 1.95e-08, sub 1 half 0, 176.3 s
+solution 6 x 1.001: stuck h 11.195878618015, period off by 3.18e-05, sub 1 half 0, 248.6 s
+solution 6 x 0.999: stuck h 11.195847799155, period off by -2.99e-05, sub 1 half 0, 230.7 s
+solution 5 x 1.001: stuck h 9.344036434218, period off by -9.36e-05, sub 1 half 0, 387.7 s
+solution 5 x 0.999: stuck h 9.344390517261, period off by 6.15e-04, sub 1 half 0, 394.1 s
+8 of 12 starts return
+known exit 1
+solution 1 h x 1 change 0.01: converged h 1.722726201836, 12.5 s
+solution 2 h x 1 change 0.01: converged h 3.848154262932, 27.3 s
+solution 3 h x 1 change 0.01: converged h 5.662486168772, 57.0 s
+solution 1 h x 1.03 change 0.01: converged h 1.722726201691, 9.6 s
+solution 4 h x 1 change 0.01: stuck h 7.473213271550, 72.6 s
+solution 5 h x 1 change 0.01: stuck h 9.423450177942, 85.2 s
+solution 3 h x 1.03 change 0.01: converged h 5.662486169751, 44.6 s
+solution 6 h x 1 change 0.01: stuck h 11.174396903851, 117.0 s
+solution 2 h x 1.03 change 0.01: converged h 3.848154262949, 85.3 s
+solution 1 h x 1.1 change 0.01: converged h 1.722726223217, 17.3 s
+solution 2 h x 1.1 change 0.01: converged h 3.848154263360, 53.9 s
+solution 4 h x 1.03 change 0.01: converged h 7.505759536224, 264.2 s
+solution 3 h x 1.1 change 0.01: stuck h 5.765159163213, 194.7 s
+solution 5 h x 1.03 change 0.01: time h 9.275793994013, 309.3 s
+solution 6 h x 1.03 change 0.01: time h 11.910420830288, 304.3 s
+solution 4 h x 1.1 change 0.01: time h 7.528632876798, 302.8 s
+solution 5 h x 1.1 change 0.01: stuck h 8.898385299829, 280.4 s
+solution 6 h x 1.1 change 0.01: time h 9.664203673564, 319.0 s
+solution 1: 3 of 3 starts reach it
+solution 2: 3 of 3 starts reach it
+solution 3: 2 of 3 starts reach it
+solution 4: 1 of 3 starts reach it
+solution 5: 0 of 3 starts reach it
+solution 6: 0 of 3 starts reach it
+basin exit 0
+exit 0
