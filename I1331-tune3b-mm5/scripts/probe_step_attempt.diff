@@ -1,0 +1,29 @@
+diff --git a/solver/newmath/tune_three.py b/solver/newmath/tune_three.py
+index 55934c4dd..01d2f94fb 100644
+--- a/solver/newmath/tune_three.py
++++ b/solver/newmath/tune_three.py
+@@ -270,6 +270,11 @@ class Case:
+         J[0][0] is kept up to date by the secant through the last two readings"""
+         g0 = self.growth(T)[0]
+         a = self.amplitudes(p, T, tag)
++        if (a is None or abs(a[0] * g0) > 1) and T > PIECES // 4:  # too far off to read here: bring the mode to zero at an earlier stage first
++            z = self.fastest(p, J, T - PIECES // 4, tol, tag)
++            if z is None:
++                return None
++            p, a = z[0], self.amplitudes(z[0], T, tag)
+         reach = 0.005  # the longest step in the stage amplitude: it grows while the secant's prediction holds
+         best, since = np.inf, 0
+         for _ in range(40):
+@@ -299,10 +304,10 @@ class Case:
+     def reduced(self, p, a, J, T, pool, tol, act):
+         """the response of the modes act to their numbers with the fastest mode held at zero, and how the first number has to
+         move with them, or None.  Measured on that surface and not taken from J, whose terms cancel there to one part in a thousand"""
+-        d = min(1e-5 / self.growth(T)[min(1, len(p) - 1)], 1e-6)
++        g = self.growth(T)
+ 
+         def one(j):
+-            q = list(p)
++            d, q = min(1e-5 / g[j], 1e-6), list(p)  # a step sized for a faster mode is lost in a slower one
+             q[j] += Decimal(d)
+             q[0] += Decimal(float(d * self.slope.get(j, -J[0][j] / J[0][0])))
+             z = self.fastest(q, J.copy(), T, tol, f"red{j}")

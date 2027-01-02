@@ -1,0 +1,17 @@
+eps 0.0702 runs 17 T 6 it 2 largest slow amplitude at the stage 3.034e-05  p -7.954410705e-02 +1.866094664e-03
+eps 0.0819 runs 18 T 6 it 2 largest slow amplitude at the stage 3.751e-05  p -9.311615822e-02 +2.570941242e-03
+eps 0.0936 runs 14 T 6 it 1 largest slow amplitude at the stage 2.869e-04  p -1.068212379e-01 +3.707415127e-03
+eps 0.1053 runs 10 T 6 it 1 largest slow amplitude at the stage 4.189e-06  p -1.206051414e-01 +4.614245392e-03
+eps 0.117 runs 10 T 6 it 1 largest slow amplitude at the stage 3.395e-06  p -1.345347843e-01 +5.905888010e-03
+b1: reached eps 0.117, 69 runs
+T 9 it 0 largest slow amplitude at the stage 3.333e-02  p -1.345175077e-01 +5.901537884e-03
+T 9 it 1 largest slow amplitude at the stage 6.585e-03  p -1.321570295e-01 -1.931188695e-02
+T 9 it 2 largest slow amplitude at the stage 1.975e-03  p -1.318067888e-01 -2.546178177e-02
+T 9 it 3 largest slow amplitude at the stage 8.175e-05  p -1.316735003e-01 -2.832492383e-02
+T 12 it 0 largest slow amplitude at the stage 1.024e-01  p -1.316338353e-01 -2.833491119e-02
+T 12: no step lowers the amplitudes
+T 10 it 0 largest slow amplitude at the stage 2.675e-02  p -1.316631685e-01 -2.832752530e-02
+T 10 it 1 largest slow amplitude at the stage 2.196e-02  p -1.313435814e-01 -5.652207484e-02
+T 10 it 2 largest slow amplitude at the stage 2.158e-02  p -1.312672204e-01 -5.122530756e-02
+Terminated: 15             $py solver/newmath/tune_three.py solve $n --from=$n --sol=2 --nk=$4 --shape=g0_10 --eps=0.117 --knobs=$5 --T=$6 $common
+chain b1 done 2027-01-02 01:30
