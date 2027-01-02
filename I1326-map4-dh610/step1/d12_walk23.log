@@ -1,0 +1,14 @@
+w23 1 param 0.01000 h 1.453748 A0 0.365803 s (3.899e-10, 5.996e-10) |s| 7.152e-10 it 8 jacs 1 sigK 1.421e-09 vrot 4.9e-02 ok 11 s
+w23 2 param 0.02300 h 1.456957 A0 0.367023 s (8.354e-10, 1.121e-09) |s| 1.398e-09 it 9 jacs 1 sigK 1.324e-09 vrot 4.7e-02 ok 16 s
+w23 3 param 0.03600 h 1.460166 A0 0.368244 s (1.248e-09, 1.383e-09) |s| 1.863e-09 it 11 jacs 1 sigK 1.257e-09 vrot 4.6e-02 ok 15 s
+w23 4 param 0.04900 h 1.463375 A0 0.369465 s (1.671e-09, 1.376e-09) |s| 2.164e-09 it 9 jacs 2 sigK 1.172e-09 vrot 4.3e-02 ok 28 s
+w23 5 param 0.06200 h 1.466584 A0 0.370686 s (2.166e-09, 1.007e-09) |s| 2.388e-09 it 18 jacs 3 sigK 6.818e-10 vrot 3.7e-02 ok 48 s
+w23 6 param 0.07500 h 1.469793 A0 0.371906 s (2.559e-09, 1.776e-09) |s| 3.115e-09 it 7 jacs 3 sigK nan vrot 4.3e-02 tryfail 61 s
+  retry with half the step
+w23 6 param 0.06850 h 1.468188 A0 0.371296 s (-1.669e-08, 4.719e-08) |s| 5.006e-08 it 6 jacs 3 sigK nan vrot 3.8e-02 diverged 43 s
+  retry with half the step
+w23 6 param 0.06525 h 1.467386 A0 0.370991 s (4.379e-08, -1.145e-07) |s| 1.226e-07 it 19 jacs 8 sigK nan vrot 3.4e-02 diverged 94 s
+  retry with half the step
+w23 6 param 0.06363 h 1.466985 A0 0.370838 s (-7.928e-08, 6.403e-08) |s| 1.019e-07 it 3 jacs 2 sigK nan vrot 3.3e-02 diverged 20 s
+  retry with half the step
+STOP: step below 0.001

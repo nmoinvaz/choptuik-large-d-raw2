@@ -1,0 +1,54 @@
+l2 1 param 0.25000 h 1.453030 A0 0.364864 s (2.933e-10, 7.075e-11) |s| 3.017e-10 it 6 jacs 1 sigK 1.495e-09 vrot 2.0e-01 ok 4 s
+l2 2 param 0.50000 h 1.454780 A0 0.364864 s (5.813e-10, 1.009e-10) |s| 5.900e-10 it 7 jacs 1 sigK 1.461e-09 vrot 2.6e-01 ok 5 s
+l2 3 param 0.75000 h 1.456530 A0 0.364864 s (8.688e-10, 7.898e-11) |s| 8.723e-10 it 7 jacs 1 sigK 1.426e-09 vrot 3.2e-01 ok 4 s
+l2 4 param 1.00000 h 1.458280 A0 0.364864 s (1.159e-09, 5.783e-12) |s| 1.159e-09 it 8 jacs 1 sigK 1.420e-09 vrot 3.3e-01 ok 5 s
+l2 5 param 0.39270 h 1.457747 A0 0.366241 s (1.008e-09, 5.456e-10) |s| 1.146e-09 it 13 jacs 1 sigK 1.276e-09 vrot 4.0e-01 ok 6 s
+l2 6 param 0.78540 h 1.456229 A0 0.367409 s (-5.498e-11, 5.518e-08) |s| 5.518e-08 it 5 jacs 3 sigK nan vrot 4.8e-01 diverged 16 s
+  retry with half the step
+l2 6 param 0.58905 h 1.457100 A0 0.366864 s (8.880e-10, 7.185e-10) |s| 1.142e-09 it 12 jacs 1 sigK 1.254e-09 vrot 1.5e-01 ok 12 s
+l2 7 param 0.78540 h 1.456229 A0 0.367409 s (7.434e-10, 8.451e-10) |s| 1.126e-09 it 16 jacs 1 sigK 1.226e-09 vrot 1.5e-01 ok 19 s
+l2 8 param 0.98175 h 1.455169 A0 0.367857 s (5.780e-10, 9.275e-10) |s| 1.093e-09 it 10 jacs 1 sigK 1.235e-09 vrot 1.2e-01 ok 8 s
+l2 9 param 1.17810 h 1.453958 A0 0.368190 s (3.955e-10, 9.814e-10) |s| 1.058e-09 it 9 jacs 1 sigK 1.234e-09 vrot 1.0e-01 ok 8 s
+l2 10 param 1.37445 h 1.452645 A0 0.368394 s (2.013e-10, 1.008e-09) |s| 1.028e-09 it 10 jacs 1 sigK 1.267e-09 vrot 1.1e-01 ok 9 s
+l2 11 param 1.57080 h 1.451280 A0 0.368464 s (-3.063e-14, 1.006e-09) |s| 1.006e-09 it 10 jacs 1 sigK 1.307e-09 vrot 1.2e-01 ok 8 s
+l2 12 param 1.76715 h 1.449914 A0 0.368394 s (-2.039e-10, 9.754e-10) |s| 9.965e-10 it 10 jacs 1 sigK 1.364e-09 vrot 1.3e-01 ok 9 s
+l2 13 param 1.96350 h 1.448601 A0 0.368190 s (-4.054e-10, 9.164e-10) |s| 1.002e-09 it 11 jacs 1 sigK 1.413e-09 vrot 1.3e-01 ok 9 s
+l2 14 param 2.15984 h 1.447391 A0 0.367857 s (-5.987e-10, 8.306e-10) |s| 1.024e-09 it 11 jacs 1 sigK 1.455e-09 vrot 1.3e-01 ok 9 s
+l2 15 param 2.35619 h 1.446330 A0 0.367409 s (-7.766e-10, 7.211e-10) |s| 1.060e-09 it 11 jacs 1 sigK 1.490e-09 vrot 1.3e-01 ok 9 s
+l2 16 param 2.55254 h 1.445459 A0 0.366864 s (-9.316e-10, 5.879e-10) |s| 1.102e-09 it 10 jacs 1 sigK 1.520e-09 vrot 1.1e-01 ok 9 s
+l2 17 param 2.74889 h 1.444812 A0 0.366241 s (-1.063e-09, 3.801e-10) |s| 1.129e-09 it 15 jacs 2 sigK 1.152e-09 vrot 1.3e-01 ok 15 s
+l2 18 param 2.94524 h 1.444414 A0 0.365566 s (-1.197e-09, -1.177e-10) |s| 1.203e-09 it 12 jacs 2 sigK 1.266e-09 vrot 1.5e+00 ok 13 s
+l2 19 param 3.14159 h 1.444280 A0 0.364864 s (2.081e-07, 1.908e-06) |s| 1.919e-06 it 4 jacs 2 sigK nan vrot 1.5e+00 diverged 10 s
+  retry with half the step
+l2 19 param 3.04342 h 1.444313 A0 0.365217 s (1.654e-07, -1.318e-08) |s| 1.660e-07 it 11 jacs 5 sigK nan vrot 1.3e+00 diverged 56 s
+  retry with half the step
+l2 19 param 2.99433 h 1.444355 A0 0.365392 s (-1.231e-09, -3.338e-10) |s| 1.275e-09 it 15 jacs 2 sigK 9.525e-10 vrot 1.2e+00 ok 35 s
+l2 20 param 3.04342 h 1.444313 A0 0.365217 s (2.135e-09, 4.653e-08) |s| 4.658e-08 it 22 jacs 9 sigK nan vrot 1.2e+00 diverged 138 s
+  retry with half the step
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/map4/solver/newmath/plane_map4.py", line 467, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/map4/solver/newmath/plane_map4.py", line 463, in main
+    return {"frame": cmd_frame, "amp": cmd_amp, "walk": cmd_walk, "loop": cmd_loop}[a.cmd](a)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/map4/solver/newmath/plane_map4.py", line 421, in cmd_loop
+    st, idx, lp, _ = follow(p, circ, 0.0, 2 * math.pi, 2 * math.pi / a.n, 2 * math.pi / a.n, a.dtau_min, a.label, csvp, sdir, idx,
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                            "loop", sig0=sig0)
+                            ^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/map4/solver/newmath/plane_map4.py", line 359, in follow
+    s, its, st, sigK = point(p, kind, label, idx + 1, t2, h, A0, csvp, sdir)
+                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/map4/solver/newmath/plane_map4.py", line 319, in point
+    s, its, st, rel = p.newton(h, A0)
+                      ~~~~~~~~^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/map4/solver/newmath/plane_map4.py", line 241, in newton
+    self.jac()
+    ~~~~~~~~^^
+  File "/home/nathan/Worktrees/choptuik-large-d/map4/solver/newmath/plane_map4.py", line 188, in jac
+    self.srv.cmd(f"jac {self.srv.dir}")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/map4/solver/newmath/period_scan4.py", line 63, in cmd
+    raise RuntimeError(f"{line!r}: {a or 'program ended'}")
+RuntimeError: 'jac d12/loop2/ls3162855': program ended
