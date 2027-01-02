@@ -18,3 +18,6 @@ Commands, from `solver/inner_conv` of the code repository (`MD` points at multid
 
 Void: `r1`, `r2` readings (wrong formula for tau), and the omega 11.4376 states of `r28` (one jump from alpha^2 0.8 to 0.87 landed
 on another solution), which are not copied.  `states.csv` lists every kept state with its file.
+
+**Off the family:** the states in `states_off_family.csv` converged to another root (a long step in alpha^2 or omega at
+omega 9.996 and above): their |Y_(0,1)/Y_(0,0)| is off the curve of the other omega. Do not use them.

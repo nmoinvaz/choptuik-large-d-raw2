@@ -42,6 +42,17 @@ for d in sorted(glob.glob(f"{O}/q/*")):
 rows = sorted(rows + qrows, key=lambda q: (float(q[0]), float(q[1]), int(q[3]), int(q[2])))
 with open(f"{R}/states.csv", "w", newline="") as f:
     csv.writer(f, lineterminator="\n").writerows([["omega", "alpha2", "J", "M", "a", "re_g", "im_g", "file"]] + rows)
+import math
+
+fam = "D:/Worktrees/choptuik-large-d/tailfac/solver/inner_conv/data/tailfac_family.csv"
+bad = [(float(r["omega"]), float(r["alpha2"]), int(r["J"]), int(r["M"]), float(r["ln_abs_g"]))
+       for r in csv.DictReader(open(fam)) if not int(r["in_family"])]
+off = lambda q: any((float(q[0]), float(q[1]), int(q[2]), int(q[3])) == b[:4]
+                    and abs(math.log(math.hypot(float(q[5]), float(q[6]))) - b[4]) < 0.02 for b in bad)
+for name, keep in (("states.csv", False), ("states_off_family.csv", True)):
+    with open(f"{R}/{name}", "w", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerows([["omega", "alpha2", "J", "M", "a", "re_g", "im_g", "file"]]
+                                                      + [q for q in rows if off(q) == keep])
 shutil.copyfile(f"{O}/queue.py", f"{R}/scripts/queue.py")
 shutil.copyfile(f"{O}/queue.cmd", f"{R}/scripts/queue.cmd")
 shutil.copyfile(f"{O}/NEXT.md", f"{R}/NEXT.md")
