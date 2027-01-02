@@ -1,24 +1,56 @@
-# top150: what to do with the result
+# top150: what runs, where to look, what comes next
 
-The solve of 150 straight from 100, 110, 125 failed at its second step (failed150/: fields 5.5e73, too large for the 4
-integer words).  The test of three states on the solved 125 (90, 100, 110) failed the
-gate too: center 2.1e-3.  137 from 80, 90, 100, 110, 125 took one Newton step (center 5.9e-4) and then overflowed 4 and 5 integer words
-(run/x137_first_runs.log).  chain.sh now goes on from that iterate in 8,7 words.  If that fails too it moves the files
-to failed137/ and goes over 130: 130 from 80..125, 137 from 90..130, 150 from 100..137.  J = order + 80 in all.
+```
+solved              walk.sh                                          then
+80 90 100 110 125 ──▶ 130 ──▶ 137 ──▶ checks 137 ──▶ 150 ──▶ checks 150 ──▶ checks 130
+                     each solve: from the five solved states below it, J = order + 80
+                     a solve fails  ──▶ same n with J = order + n - 25  ──▶ half the step in n
+```
+
+## What runs
+
+- `walk.sh` in this folder, detached (nohup, no terminal), 8 threads at nice 10, peak 11 to 14 GB.  It needs nobody.
+  The machine's system sleep is off.  (`chain.sh` was the runner until the switch; it stopped at the first failure.)
+- Log: `chain.log`.  The solver's own lines of the running solve: `up/x<n>.txt.log`, one line per Newton step.
+- A checkpoint after every Newton step: `up/x<n>.txt.part.it`.  Each finished stage goes to raw2, folder
+  I1326-top150-mm5.
+- Estimates, not measured: omega(130) about 13:00 UTC on 2 January, omega(137) about 19:00, checks of 137 by 04:00 on
+  the 3rd, omega(150) about noon on the 3rd, checks of 150 by midnight.  A failed solve costs 1 to 2 hours more.
+
+## Stop rule
+
+- One solve: tolerance 1e-20, at most 24 Newton steps, or an overflow of the fixed point.
+- A failed solve moves to `failed/<n>_from_<m>_more<J - order>/` and is not repeated.
+- The walk ends at "## chain done", or at "## chain stopped: ..." when a step in n below 4 fails with both J, when a
+  solver ends without a verdict (killed, out of memory), or when a new solve would start after 2027-01-06 12:00 UTC.
+- To stop it by hand: end walk.sh first, then its python, time and ladder processes.
+- To restart: `cd /Users/nathan/Source/out-top150 && nohup nice -n 10 ./walk.sh >> chain.log 2>&1 < /dev/null &`.
+  Solved states are skipped and a stopped solve goes on from its last step.  Check first that it is not running.
+
+## How to read the result
+
+- omega of solution n is line 2 of `up/n<n>_M105.txt` (first) and `up/n<n>_M113.txt` (the result).
+- Errors: the step in M (`_M113` less `_M105`) and the step in J (`_Jup` less `_M105`).
+- `chain.log` has "solution n done ..., high exit 0" when all tests pass: number by the turns of the phase within 0.1 of
+  n, step in M below 1e-5, step in J below 1e-6.
+
+## What comes next
+
+1. Compare omega with the dated forecasts: `forecast.md` here, and the one held back for after the result.
+2. Add the rows of `src/solver/inner_conv/data/ladder_inf_high.csv` (130, 137, 150) to the file of that name on
+   wip/i1326-top150, keeping the rows of 110 and 125.
+3. Add a line to notes/LADDER_LAW.md under "Solutions above 100".
+
+## What failed so far
+
+| solve | start | J - order | outcome |
+|---|---|---|---|
+| 150 | 100, 110, 125 | 0 | second step too large for 4 integer words |
+| 125 (test) | 90, 100, 110 | 0 | center of the first step 2.1e-3, not run further |
+| 137 | 80, 90, 100, 110, 125 | 80 | second step too large for 4, 5 and 7 integer words: a diverging step, not a word limit |
 
 The first step's center does not measure the start: at 125 the first step moved omega by 4e-6 while its start was off
-by 1.3e-4, and it took 17 steps.  Starts of 137 from different five states agree to 1e-4 (spread.py).
+by 1.3e-4, and it took 17 steps.  Starts of 137 from different five states agree to 1e-4 (`spread.py`).
 
-1. Compare omega with the dated forecasts: forecast.md here, and t5's own.
-2. The result for n (137, then 150) is omega on line 2 of up/nN_M113.txt.  The steps to M 113 (nN_M113 less nN_M105)
-   and to J + 20 (nN_Jup less nN_M105) are its errors in M and J.  chain.log has "solution N done ..., high exit 0" when
-   all tests pass (number by the turns of the phase within 0.1, step in M below 1e-5, step in J below 1e-6).
-3. Add the rows of src/solver/inner_conv/data/ladder_inf_high.csv for 137 and 150 to the file of that name on
-   wip/i1326-top150 (keep the rows of 110 and 125), and a line to notes/LADDER_LAW.md under "Solutions above 100".
-4. If the chain stopped: read chain.log, test125/x125.txt.log and up/*.log.  To go on: `nohup ./chain.sh >> chain.log
-   2>&1 < /dev/null &`.  A finished stage is skipped, a stopped solve goes on from up/*.part.it.  A Newton step that
-   grows from one step to the next after the third is divergence: do not rerun it unchanged.
-
-Code: src/ is solver/inner_conv of commit bfe9cdbf7 (branch wip/i1326-k500: main's ladder plus the iterate saved after
-each step, not merged).  bin/ladder sha256 1ca33ed2f792...; 8 threads at nice 10.
-Words 8,7 for the solves (150 takes 8,6 if 137's peak says 8,7 would pass 14 GB), 8,5 for the checks.
+Code: `src/` is solver/inner_conv of commit bfe9cdbf7 (branch wip/i1326-k500: main's ladder plus the iterate saved
+after each step, not merged).  `bin/ladder` sha256 1ca33ed2f792...  walk.sh uses 8 fraction and 5 integer words.

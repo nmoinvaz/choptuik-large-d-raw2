@@ -32,3 +32,7 @@
 ## 2027-01-02 04:31, after one Newton step at 137 (overflow at the second)
 - the omega forecasts stay: 137: 17.74507, 150: 18.48848
 - not a result: the iterate after that step has omega 17.744969, the start 17.745091
+
+## 2027-01-02 06:02, before any step at 130 was finished
+- omega(130) = 17.33045, within 5e-5 (the start from 80, 90, 100, 110, 125 has omega 17.330467)
+- omega(137) = 17.74507 and omega(150) = 18.48848 stay
