@@ -26,6 +26,25 @@ for sub, pattern in (("readings", f"{O}/readings/*.csv"), ("scripts", f"{O}/*.sh
     os.makedirs(f"{R}/{sub}", exist_ok=True)
     for p in glob.glob(pattern):
         shutil.copyfile(p, f"{R}/{sub}/{os.path.basename(p)}")
+qrows = []
+for d in sorted(glob.glob(f"{O}/q/*")):
+    r = "q/" + os.path.basename(d)
+    os.makedirs(f"{R}/{r}", exist_ok=True)
+    for p in glob.glob(f"{d}/*"):
+        # a state is copied once its row is written
+        if os.path.isfile(p) and not p.endswith((".wrong", ".partial")):
+            shutil.copyfile(p, f"{R}/{r}/{os.path.basename(p)}")
+    for table in glob.glob(f"{d}/states*.csv"):
+        for q in csv.DictReader(open(table)):
+            state = f"{r}/w{float(q['omega'])}_a{float(q['alpha2'])}_J{q['J']}_M{q['M']}.txt.gz"
+            if os.path.exists(f"{R}/{state}") and os.path.exists(f"{O}/{state}"):
+                qrows.append([q["omega"], q["alpha2"], q["J"], q["M"], q["a"], q["re_g"], q["im_g"], state])
+rows = sorted(rows + qrows, key=lambda q: (float(q[0]), float(q[1]), int(q[3]), int(q[2])))
+with open(f"{R}/states.csv", "w", newline="") as f:
+    csv.writer(f, lineterminator="\n").writerows([["omega", "alpha2", "J", "M", "a", "re_g", "im_g", "file"]] + rows)
+shutil.copyfile(f"{O}/queue.py", f"{R}/scripts/queue.py")
+shutil.copyfile(f"{O}/queue.cmd", f"{R}/scripts/queue.cmd")
+shutil.copyfile(f"{O}/NEXT.md", f"{R}/NEXT.md")
 shutil.copyfile(f"{O}/forecast.md", f"{R}/forecast.md")
 shutil.copyfile(f"{O}/publish.py", f"{R}/scripts/publish.py")
 print(len(rows), "states;", sum(1 for q in rows if int(q[3]) >= 21 and float(q[1]) >= 0.8), "with M >= 21 at alpha^2 >= 0.8")
