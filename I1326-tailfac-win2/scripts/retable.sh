@@ -1,0 +1,8 @@
+#!/bin/sh
+# the table, the series and the forecast from the reading files kept so far
+cd D:/Worktrees/choptuik-large-d/tailfac/solver/inner_conv
+O=C:/Users/nathan/Source/out-tailfac
+for f in $O/r17/read_*.csv $O/r18/read_*.csv $O/r19/read_*.csv $O/r20/read_*.csv $O/r21/read_*.csv $O/r22/read_*.csv $O/r23/read_*.csv $O/r27/read_*.csv $O/r28/read_w6*.csv $O/r28/read_w9*.csv $O/r29/read_*.csv $O/r30/read_*.csv $O/r31/read_*.csv $O/r26/read_*.csv $O/r25/read_*.csv $O/r24/read_*.csv; do
+  [ -f "$f" ] && cp "$f" "$O/readings/$(basename $(dirname $f))_$(basename $f)"
+done
+$O/venv/Scripts/python.exe tailfac.py table --md=D:/choptuik-lowd28/venv/Lib/site-packages $O/readings/*.csv > $O/table.txt

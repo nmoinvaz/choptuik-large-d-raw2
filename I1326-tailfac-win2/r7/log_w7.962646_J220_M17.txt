@@ -1,0 +1,37 @@
+  A 1.377108 ln|g| 117.06  107 s
+  A 2.697207 ln|g| 111.48  209 s
+  A 2.696967 ln|g| 111.48  295 s
+alpha2 0.2: power 221 S 0.1059 ln tau -0.9407 0.0672i  (297 s)
+  A 3.796742 ln|g| 103.72  131 s
+  A 3.795775 ln|g| 103.73  222 s
+alpha2 0.35: power 221 S 0.1092 ln tau -1.5227 -0.0867i  (225 s)
+  A 4.895748 ln|g| 93.08  112 s
+  A 4.893135 ln|g| 93.11  201 s
+  A 4.893144 ln|g| 93.11  288 s
+alpha2 0.5: power 221 S 0.1143 ln tau -2.0446 -0.2639i  (290 s)
+  A 6.160195 ln|g| 77.70  126 s
+  A 6.153627 ln|g| 77.79  217 s
+  A 6.153670 ln|g| 77.79  301 s
+alpha2 0.65: power 221 S 0.1225 ln tau -2.6393 -0.4283i  (304 s)
+  A 7.480777 ln|g| 58.88  128 s
+  A 7.881357 ln|g| 52.26  259 s
+  A 7.876468 ln|g| 52.34  412 s
+  A 7.876530 ln|g| 52.34  526 s
+alpha2 0.8: power 221 S 0.1417 ln tau -3.3129 -0.4690i  (529 s)
+  A 9.111053 ln|g| 29.51  246 s
+  A 9.091010 ln|g| 29.91  413 s
+  A 9.091364 ln|g| 29.90  538 s
+alpha2 0.87: power 221 S 0.1658 ln tau -3.6763 -0.5783i  (541 s)
+  A 9.816427 ln|g| 14.87  181 s
+  A 9.802060 ln|g| 15.20  297 s
+  A 9.802354 ln|g| 15.20  397 s
+Traceback (most recent call last):
+  File "D:\Worktrees\choptuik-large-d\tailfac\solver\inner_conv\tailfac.py", line 396, in <module>
+    t = subprocess.run(
+        ^^^^^^^^^^^^^^^
+        ["nice", "-n", "10", lc.EXE, f"{tmp}/in", f"{tmp}/out", "0", "1", threads, "30", OPT.get("tol", "1e-10")],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Worktrees\choptuik-large-d\tailfac\solver\inner_conv\tailfac.py", line 387, in chain
+    d, true = 2 * np.pi / w, 2 * np.pi / float(stored[n]["omega"])
+    ^^^^^^^
+IndexError: list index out of range

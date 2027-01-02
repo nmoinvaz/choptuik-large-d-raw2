@@ -1,0 +1,17 @@
+  A 1.402194 ln|g| 78.84  89 s
+Traceback (most recent call last):
+  File "D:\Worktrees\choptuik-large-d\tailfac\solver\inner_conv\tailfac.py", line 683, in <module>
+    chain(v[1], float(v[2]), int(v[3]), int(v[4]), [float(x) for x in v[5].split(",")],
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          float(OPT.get("size", 75)), OPT.get("threads", "1"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Worktrees\choptuik-large-d\tailfac\solver\inner_conv\tailfac.py", line 673, in chain
+    rows = record(out, w, alpha2, J, M, a, Y, g)
+  File "D:\Worktrees\choptuik-large-d\tailfac\solver\inner_conv\tailfac.py", line 200, in record
+    rows = readings(w, k, a, Y, g, mode_of(state_name(out, w, alpha2, J, M)))
+                                   ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Worktrees\choptuik-large-d\tailfac\solver\inner_conv\tailfac.py", line 104, in mode_of
+    k = law.brentq(lambda k: law.power(k) - (Y[0] ** 2).mean() / 4 / w**2, 1e-4, 0.99)
+  File "C:\Users\nathan\Source\out-tailfac\venv\Lib\site-packages\scipy\optimize\_zeros_py.py", line 858, in brentq
+    r = _zeros._brentq(f, a, b, xtol, rtol, maxiter, args, full_output, disp)
+ValueError: f(a) and f(b) must have different signs

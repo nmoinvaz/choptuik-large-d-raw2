@@ -1,0 +1,36 @@
+  A 0.938402 ln|g| 76.56  54 s
+  A 0.938397 ln|g| 76.56  98 s
+alpha2 0.05: power 301 S 0.0524 ln tau -0.1197 0.1300i  (101 s)
+  A 1.911880 ln|g| 72.98  65 s
+  A 1.978350 ln|g| 72.61  117 s
+  A 1.978326 ln|g| 72.61  159 s
+alpha2 0.2: power 301 S 0.0532 ln tau -0.6377 0.4929i  (161 s)
+  A 2.785052 ln|g| 67.08  62 s
+  A 2.784337 ln|g| 67.08  119 s
+alpha2 0.35: power 301 S 0.0544 ln tau -1.3727 0.6040i  (121 s)
+  A 3.591206 ln|g| 59.78  76 s
+  A 3.589265 ln|g| 59.80  134 s
+  A 3.589272 ln|g| 59.80  179 s
+alpha2 0.5: power 301 S 0.0559 ln tau -1.9403 0.4899i  (182 s)
+  A 4.518693 ln|g| 48.80  55 s
+  A 4.513788 ln|g| 48.86  105 s
+  A 4.513820 ln|g| 48.86  151 s
+alpha2 0.65: power 301 S 0.0587 ln tau -2.5118 0.3674i  (153 s)
+  A 5.487304 ln|g| 34.14  66 s
+  A 5.780883 ln|g| 29.64  129 s
+  A 5.777209 ln|g| 29.70  173 s
+  A 5.777256 ln|g| 29.70  217 s
+alpha2 0.8: power 301 S 0.0647 ln tau -3.2651 0.2224i  (219 s)
+  A 6.682751 ln|g| 11.83  72 s
+  A 6.667669 ln|g| 11.97  116 s
+  A 6.667942 ln|g| 11.92  158 s
+Traceback (most recent call last):
+  File "D:\Worktrees\choptuik-large-d\tailfac\solver\inner_conv\tailfac.py", line 396, in <module>
+    chain(v[1], float(v[2]), int(v[3]), int(v[4]), [float(x) for x in v[5].split(",")],
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          float(OPT.get("size", 75)), OPT.get("threads", "1"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Worktrees\choptuik-large-d\tailfac\solver\inner_conv\tailfac.py", line 387, in chain
+    t = rows[0][4]
+        ~~~~^^^
+IndexError: list index out of range
