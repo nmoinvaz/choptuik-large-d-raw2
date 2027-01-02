@@ -1,0 +1,8 @@
+/Users/nathan/Source/out-seven/walk/start.txt D 4.632 start period 2.1332268227148537874e+01 pieces 20 Spec { n0: 20, nn: 28, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [472, 451, 451, 430, 430, 409, 409, 388, 388, 367, 367, 367, 346, 346, 367, 409, 451, 514, 493, 493]
+  it 0 residual 3.27e-7 (points 3.3e-7 series 3.8e-8) -> 1.76e-12 step 1.000 of 5.38e-7 dh -2.293e-7 period 2.1332267768541833895e+01 next 8.5e-7 dh -2.9e-8  steps 2360 122 s
+  it 1 residual 1.76e-12 (points 1.8e-12 series 4.1e-14) -> 7.16e-12 step 0.500 of 1.39e-6 dh +7.176e-7 period 2.1332268486160085479e+01 next 2.6e-7 dh +1.7e-7  steps 2360 92 s frozen
+  it 2 residual 7.16e-12 (points 7.2e-12 series 3.5e-14) -> 1.39e-11 step 1.000 of 9.03e-7 dh -3.106e-7 period 2.1332267864890304428e+01 next 4.3e-7 dh +2.1e-7  steps 2360 104 s frozen
+       same matrix: residual 8.85e-12 period 2.1332268288584322243e+01 next 8.5e-8
+  it 3 residual 8.85e-12 (points 8.9e-12 series 1.6e-14) -> 4.82e-14 step 1.000 of 5.78e-8 dh -2.781e-8 period 2.1332268232968541936e+01 next 8.5e-9 dh -2.6e-9  steps 2360 110 s frozen
+       same matrix: residual 1.69e-14 period 2.1332268227752996994e+01 next 1.7e-9
+SOLVED D 4.632 period 2.13322682277529969940885e+01 /Users/nathan/Source/out-seven/walk/trial.txt 434 s

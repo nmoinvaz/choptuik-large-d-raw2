@@ -1,0 +1,13 @@
+/Users/nathan/Source/out-seven/walk/sol/s7_4.7668_W.txt D 4.7668 start period 2.0493804983683928924e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [475, 475, 454, 433, 433, 433, 412, 412, 391, 391, 391, 370, 370, 370, 391, 412, 475, 496, 496, 496]
+  it 0 residual 2.26e-4 (points 2.3e-4 series 3.5e-5) -> 3.86e-6 step 1.000 of 8.49e-4 dh -8.485e-4 period 2.0492107956028903605e+01 next 1.7e-4 dh +2.9e-5  steps 2370 164 s
+  it 1 residual 3.86e-6 (points 3.9e-6 series 3.2e-9) -> 3.56e-6 step 1.000 of 3.93e-4 dh -1.632e-4 period 2.0491781548461697807e+01 next 1.6e-5 dh +9.6e-6  steps 2410 166 s
+  it 2 residual 3.56e-6 (points 3.6e-6 series 3.6e-9) -> 3.22e-9 step 1.000 of 1.70e-5 dh +1.111e-5 period 2.0491803773743542712e+01 next 3.5e-6 dh +8.1e-7  steps 2410 159 s frozen
+       same matrix: residual 2.32e-9 period 2.0491805396778754853e+01 next 1.1e-6
+  it 3 residual 2.32e-9 (points 2.3e-9 series 5.9e-12) -> 1.11e-10 step 1.000 of 1.96e-6 dh +1.457e-7 period 2.0491805688213392971e+01 next 1.8e-6 dh -6.8e-7  steps 2410 130 s frozen
+       same matrix: residual 9.82e-11 period 2.0491804327244548013e+01 next 1.7e-6
+  it 4 residual 9.82e-11 (points 9.8e-11 series 2.0e-13) -> 2.51e-11 step 1.000 of 1.08e-6 dh -1.635e-7 period 2.0491804000257046611e+01 next 9.7e-7 dh +5.1e-7  steps 2410 134 s frozen
+       same matrix: residual 1.47e-11 period 2.0491805021141181711e+01 next 5.6e-8
+  it 5 residual 1.47e-11 (points 1.5e-11 series 9.7e-15) -> 5.01e-14 step 1.000 of 6.36e-8 dh -2.855e-8 period 2.0491804964031590370e+01 next 2.6e-8 dh +8.8e-9  steps 2410 144 s frozen
+       same matrix: residual 3.36e-14 period 2.0491804981677045438e+01 next 2.0e-8
+  it 6 residual 3.36e-14 (points 3.4e-14 series 8.0e-17) -> 2.03e-15 step 1.000 of 1.22e-8 dh -4.176e-9 period 2.0491804973326001398e+01 next 8.1e-10 dh +2.7e-10  steps 2410 149 s frozen
+SOLVED D 4.7668 period 2.04918049733260013981837e+01 /Users/nathan/Source/out-seven/walk/sol/s7_4.7668_G2_up.txt 1060 s

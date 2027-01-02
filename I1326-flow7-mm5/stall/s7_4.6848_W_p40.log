@@ -1,0 +1,7 @@
+start_4.6848_W.txt D 4.6848 start period 2.0997335939086714784e+01 pieces 40 Spec { n0: 20, nn: 28, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [472, 451, 451, 451, 451, 430, 430, 430, 409, 409, 409, 409, 388, 388, 388, 388, 388, 367, 367, 367, 367, 367, 367, 346, 346, 346, 346, 346, 367, 388, 409, 430, 451, 472, 493, 472, 472, 493, 472, 472]
+  it 0 residual 1.63e-6 (points 1.6e-6 series 5.8e-8) -> 8.16e-7 step 0.500 of 1.29e-6 dh +4.128e-8 period 2.0997335980366887702e+01 next 2.6e-7 dh +2.3e-8  steps 2419 127 s
+  it 1 residual 8.16e-7 (points 8.2e-7 series 2.9e-8) -> 6.12e-7 step 0.250 of 6.54e-7 dh +4.680e-8 period 2.0997336003768807554e+01 next 5.2e-7 dh +3.4e-8  steps 2419 156 s frozen
+  it 2 residual 6.12e-7 (points 6.1e-7 series 2.2e-8) -> 4.59e-7 step 0.250 of 1.25e-6 dh +1.186e-7 period 2.0997336063062542482e+01 next 9.7e-7 dh +8.3e-8  steps 2419 159 s frozen
+  it 3 residual 4.59e-7 (points 4.6e-7 series 1.6e-8) -> 4.57e-7 step 0.002 of 6.47e-7 dh -1.951e-7 period 2.0997336061538679939e+01 next 6.6e-7 dh -2.0e-7  steps 2419 175 s frozen
+NOT SOLVED D 4.6848 period 2.09973360615386799390780e+01 sol/s7_4.6848_W_p40.txt 622 s
+exit 1

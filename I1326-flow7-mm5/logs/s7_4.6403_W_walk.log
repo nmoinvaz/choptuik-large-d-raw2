@@ -1,0 +1,7 @@
+/Users/nathan/Source/out-seven/walk/start.txt D 4.6403 start period 2.1279104809407790014e+01 pieces 20 Spec { n0: 20, nn: 28, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [472, 451, 451, 430, 430, 409, 409, 388, 388, 367, 367, 367, 346, 346, 367, 409, 451, 493, 493, 493]
+  it 0 residual 2.72e-7 (points 2.7e-7 series 3.4e-8) -> 1.35e-11 step 1.000 of 1.14e-6 dh +5.921e-8 period 2.1279104927828470012e+01 next 1.1e-6 dh -3.4e-8  steps 2332 93 s
+  it 1 residual 1.35e-11 (points 1.4e-11 series 1.5e-13) -> 1.51e-11 step 1.000 of 1.24e-6 dh -1.537e-7 period 2.1279104620333210238e+01 next 1.7e-7 dh +9.3e-8  steps 2332 100 s frozen
+       same matrix: residual 2.05e-12 period 2.1279104806456187326e+01 next 1.5e-8
+  it 2 residual 2.05e-12 (points 2.1e-12 series 2.0e-14) -> 3.33e-15 step 1.000 of 1.52e-8 dh -7.138e-9 period 2.1279104792179230881e+01 next 1.6e-8 dh +7.8e-9  steps 2332 97 s frozen
+       same matrix: residual 1.91e-15 period 2.1279104807806013011e+01 next 1.3e-9
+SOLVED D 4.6403 period 2.12791048078060130109708e+01 /Users/nathan/Source/out-seven/walk/trial.txt 295 s

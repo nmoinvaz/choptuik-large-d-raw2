@@ -1,0 +1,24 @@
+/Users/nathan/Source/out-seven/walk/start.txt D 4.6183 start period 2.1420448821233106656e+01 pieces 20 Spec { n0: 20, nn: 28, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [472, 451, 451, 430, 430, 409, 409, 388, 388, 367, 367, 367, 367, 367, 367, 409, 451, 514, 493, 493]
+  it 0 residual 6.94e-7 (points 6.9e-7 series 3.4e-8) -> 5.25e-10 step 1.000 of 4.71e-6 dh -8.223e-7 period 2.1420447176544661457e+01 next 1.7e-5 dh -3.2e-6  steps 2422 123 s
+  it 1 residual 5.25e-10 (points 5.3e-10 series 1.1e-12) -> 2.43e-10 step 1.000 of 3.09e-6 dh -5.630e-7 period 2.1420446050501701922e+01 next 1.5e-6 dh +5.4e-7  steps 2422 118 s frozen
+       same matrix: residual 2.28e-10 period 2.1420447131067842723e+01 next 1.4e-6
+  it 2 residual 2.28e-10 (points 2.3e-10 series 5.0e-13) -> 3.16e-11 step 1.000 of 1.56e-6 dh +8.361e-7 period 2.1420448803260150515e+01 next 8.2e-8 dh +1.4e-8  steps 2422 64 s frozen
+       same matrix: residual 1.33e-12 period 2.1420448831207983924e+01 next 4.5e-8
+  it 3 residual 1.33e-12 (points 1.3e-12 series 5.9e-15) -> 5.47e-14 step 1.000 of 7.63e-8 dh +4.829e-8 period 2.1420448927793441815e+01 next 7.8e-8 dh -3.1e-8  steps 2422 63 s frozen
+       same matrix: residual 9.18e-14 period 2.1420448865119604187e+01 next 2.7e-8
+  it 4 residual 9.18e-14 (points 9.2e-14 series 3.6e-16) -> 1.04e-13 step 1.000 of 6.63e-8 dh +1.590e-8 period 2.1420448896910789588e+01 next 1.1e-7 dh -7.1e-8  steps 2422 66 s frozen
+       same matrix: residual 1.04e-13 period 2.1420448755222217161e+01 next 9.7e-8
+  it 5 residual 1.04e-13 (points 1.0e-13 series 5.1e-16) -> 2.83e-14 step 1.000 of 4.76e-8 dh +3.081e-8 period 2.1420448816850327199e+01 next 6.2e-9 dh +5.8e-10  steps 2422 66 s frozen
+       same matrix: residual 5.38e-15 period 2.1420448818003554554e+01 next 2.9e-9
+  it 6 residual 5.38e-15 (points 5.4e-15 series 2.7e-17) -> 2.35e-14 step 1.000 of 2.99e-8 dh -5.374e-9 period 2.1420448807256550870e+01 next 2.1e-7 dh -4.6e-8  steps 2422 67 s frozen
+       same matrix: residual 1.45e-12 period 2.1420448715540303692e+01 next 1.5e-6
+  it 7 residual 1.45e-12 (points 1.5e-12 series 3.4e-15) -> 2.57e-12 step 1.000 of 2.80e-7 dh +4.984e-8 period 2.1420448815214225613e+01 next 1.5e-7 dh +6.5e-11  steps 2422 66 s frozen
+       same matrix: residual 1.47e-12 period 2.1420448815345143603e+01 next 1.6e-8
+  it 8 residual 1.47e-12 (points 1.5e-12 series 9.3e-16) -> 1.90e-14 step 1.000 of 4.11e-8 dh -1.089e-8 period 2.1420448793570512859e+01 next 1.4e-7 dh +7.3e-8  steps 2422 64 s frozen
+       same matrix: residual 1.05e-13 period 2.1420448940423364454e+01 next 4.9e-7
+  it 9 residual 1.05e-13 (points 1.0e-13 series 5.3e-16) -> 6.91e-13 step 1.000 of 2.36e-7 dh -1.468e-7 period 2.1420448646852409860e+01 next 2.2e-7 dh +1.3e-7  steps 2422 64 s frozen
+       same matrix: residual 6.83e-13 period 2.1420448910382183144e+01 next 1.1e-7
+  it 10 residual 6.83e-13 (points 6.8e-13 series 3.1e-15) -> 1.19e-13 step 1.000 of 9.36e-8 dh -4.855e-8 period 2.1420448813277835290e+01 next 4.6e-8 dh +1.5e-8  steps 2422 63 s frozen
+       same matrix: residual 8.67e-14 period 2.1420448842750415626e+01 next 3.7e-8
+  it 11 residual 8.67e-14 (points 8.7e-14 series 2.0e-16) -> 7.01e-15 step 1.000 of 2.15e-8 dh -9.679e-9 period 2.1420448823391755391e+01 next 1.7e-9 dh -4.3e-10  steps 2422 65 s frozen
+SOLVED D 4.6183 period 2.14204488233917553912028e+01 /Users/nathan/Source/out-seven/walk/trial.txt 900 s

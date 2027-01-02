@@ -1,0 +1,70 @@
+603c603
+<                 if x2 < 1.0 - 0.5 * lam {
+---
+>                 if x2 < 1.0 - 0.5 * lam || std::env::var("FLOW_FULL").is_ok() {
+638c638
+<             if x2 >= 1.0 {
+---
+>             if x2 >= 1.0 && std::env::var("FLOW_FULL").is_err() {
+684a685,730
+>         }
+>         "probe" => {
+>             // along the Newton step d from the state u: e(l) = r(u + l d) - (1 - l) r(u). l^2 is curvature, l a wrong
+>             // Jacobian or linear solve, no dependence rounding noise
+>             let s = Sol::load(&a[1]);
+>             let (sp, fine, rtol) = (spec(s.sp), num("fine", 0.45), num("rtol", 1e-14));
+>             let mut p = s.turn(sp, s.dim, s.h, int("pieces", s.s()), fine, rtol);
+>             let mut fr = Vec::new();
+>             let maps = p.maps();
+>             let e0 = p.ends(&mut fr, false, rtol).expect("the state cannot be evolved");
+>             let r0 = p.residual(&maps, &e0);
+>             let l = p.linear(&maps, &e0, &fr);
+>             let (d, mut dh) = p.correct(&l, &r0);
+>             if kw.get("mutate") == Some(&"probe") {
+>                 dh = dh * f(1.1);
+>             }
+>             let nrm = |r: &[Vec<DD>]| r.iter().map(|v| big(v)).fold(0.0, f64::max);
+>             let size = nrm(&d).max(dh.hi.abs());
+>             let n = p.s();
+>             // what the linear solve leaves of J d + r, piece by piece
+>             let left: Vec<f64> = (0..n)
+>                 .map(|k| {
+>                     let (mm, m2) = (p.g[k].mm, p.g[(k + 1) % n].mm);
+>                     let a = mvd(m2, mm, &l.j[k], &d[k]);
+>                     let next = &d[(k + 1) % n];
+>                     (0..m2).map(|i| (a[i] + l.gh[k][i] * dh + r0[k][i] - if k + 1 < n { next[i] } else { -next[i] }).hi.abs()).fold(0.0, f64::max)
+>                 })
+>                 .collect();
+>             println!("probe D {} period {} residual {:.2e} step {size:.2e} dh {:+.2e}", (p.dim + f(2.0)).hi, (p.h * f(2.0)).to_sci(20), nrm(&r0), dh.hi);
+>             println!("linear solve leaves: pieces {:.1e} closure {:.1e}", left[..n - 1].iter().fold(0.0f64, |a, v| a.max(*v)), left[n - 1]);
+>             let (u0, h0) = (p.u.clone(), p.h);
+>             let mut at = |lam: f64, p: &mut Sol| -> Vec<Vec<DD>> {
+>                 for j in 0..n {
+>                     p.u[j] = u0[j].iter().zip(&d[j]).map(|(a, b)| *a + *b * f(lam)).collect();
+>                 }
+>                 p.h = h0 + dh * f(lam);
+>                 let e = p.ends(&mut fr, true, rtol).expect("evolve");
+>                 p.residual(&maps, &e)
+>             };
+>             println!("lambda |r| |e| |J^-1 e|/|d|");
+>             for lam in [1.0, 0.25, 0.0625, 1.0 / 64.0, 1.0 / 256.0, 1e-4, 1e-6, 1e-9, -1e-4, -1.0 / 64.0, -0.25] {
+>                 let r = at(lam, &mut p);
+>                 let e: Vec<Vec<DD>> = r.iter().zip(&r0).map(|(a, b)| a.iter().zip(b).map(|(a, b)| *a - *b * f(1.0 - lam)).collect()).collect();
+>                 let (c, ch) = p.correct(&l, &e);
+>                 println!("{lam:+.1e} {:.3e} {:.3e} {:.3e}", nrm(&r), nrm(&e), nrm(&c).max(ch.hi.abs()) / size);
+>             }
+685a732,745
+>         "res" => {
+>             // residual of a state, and where its clock puts the reversal
+>             let s = Sol::load(&a[1]);
+>             let (sp, fine, rtol) = (spec(s.sp), num("fine", 0.45), num("rtol", 1e-14));
+>             let c = s.clock();
+>             let p = s.turn(sp, s.dim, s.h, int("pieces", s.s()), fine, rtol);
+>             let mut fr = Vec::new();
+>             let maps = p.maps();
+>             let e = p.ends(&mut fr, false, rtol).expect("the state cannot be evolved");
+>             let r = p.residual(&maps, &e);
+>             let norm = r.iter().map(|v| big(v)).fold(0.0, f64::max);
+>             let jn: Vec<usize> = s.g.iter().map(|g| g.j).collect();
+>             println!("res D {} period {} residual {norm:.2e} reversal {:.15} zero_over_h {:.15} domains {jn:?}", (s.dim + f(2.0)).hi, (s.h * f(2.0)).to_sci(16), s.reversal(), c.zero / s.h.to_f64());
+>         }

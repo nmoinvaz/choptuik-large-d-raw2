@@ -1,0 +1,14 @@
+/Users/nathan/Source/out-seven/walk/start.txt D 4.6166 start period 2.1431428514519525209e+01 pieces 20 Spec { n0: 20, nn: 28, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [472, 451, 451, 430, 430, 409, 409, 388, 388, 388, 367, 367, 367, 367, 367, 409, 451, 514, 493, 493]
+  it 0 residual 5.00e-7 (points 5.0e-7 series 2.4e-8) -> 6.65e-12 step 1.000 of 5.83e-7 dh -1.513e-7 period 2.1431428211933121742e+01 next 5.1e-7 dh -1.6e-7  steps 2461 69 s
+  it 1 residual 6.65e-12 (points 6.7e-12 series 1.2e-14) -> 6.84e-11 step 1.000 of 2.37e-6 dh +1.529e-6 period 2.1431431270484982894e+01 next 6.3e-6 dh -4.2e-6  steps 2461 61 s frozen
+       same matrix: residual 1.58e-10 period 2.1431422789071995375e+01 next 1.2e-5
+  it 2 residual 1.58e-10 (points 1.6e-10 series 7.7e-13) -> 6.00e-10 step 1.000 of 6.87e-6 dh +4.398e-6 period 2.1431431584780181224e+01 next 2.8e-6 dh -1.5e-6  steps 2461 55 s frozen
+       same matrix: residual 3.71e-10 period 2.1431428508074827180e+01 next 3.4e-7
+  it 3 residual 3.71e-10 (points 3.7e-10 series 1.6e-12) -> 6.75e-13 step 1.000 of 2.06e-7 dh +1.501e-8 period 2.1431428538088674836e+01 next 7.5e-8 dh -1.6e-8  steps 2461 54 s frozen
+       same matrix: residual 6.77e-13 period 2.1431428506349784511e+01 next 1.4e-8
+  it 4 residual 6.77e-13 (points 6.8e-13 series 1.3e-15) -> 4.81e-15 step 1.000 of 1.82e-8 dh +1.091e-8 period 2.1431428528179243081e+01 next 1.8e-8 dh -7.5e-9  steps 2461 59 s frozen
+       same matrix: residual 5.51e-15 period 2.1431428513261666431e+01 next 2.6e-9
+  it 5 residual 5.51e-15 (points 5.5e-15 series 2.1e-17) -> 1.07e-14 step 1.000 of 2.70e-8 dh -1.226e-8 period 2.1431428488734324555e+01 next 3.0e-8 dh +1.5e-8  steps 2461 58 s frozen
+       same matrix: residual 1.05e-14 period 2.1431428519319822604e+01 next 6.6e-9
+  it 6 residual 1.05e-14 (points 1.0e-14 series 2.3e-17) -> 7.54e-16 step 1.000 of 7.48e-9 dh -3.890e-9 period 2.1431428511539085205e+01 next 2.2e-10 dh -4.4e-11  steps 2461 58 s frozen
+SOLVED D 4.6166 period 2.14314285115390852045272e+01 /Users/nathan/Source/out-seven/walk/trial.txt 418 s

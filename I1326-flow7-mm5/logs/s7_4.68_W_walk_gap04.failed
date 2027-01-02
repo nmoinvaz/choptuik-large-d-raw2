@@ -1,0 +1,6 @@
+/Users/nathan/Source/out-seven/walk/start.txt D 4.68 start period 2.1027469484809405817e+01 pieces 20 Spec { n0: 20, nn: 28, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [472, 451, 451, 430, 430, 409, 409, 388, 388, 367, 367, 367, 346, 346, 367, 409, 451, 493, 472, 472]
+  it 0 residual 2.28e-5 (points 2.3e-5 series 1.7e-5) -> 5.31e-3 step 0.125 of 6.37e-2 dh +9.761e-5 period 2.1027493887682740646e+01 next 5.0e-2 dh +3.9e-6  steps 2463 185 s
+  it 1 residual 5.31e-3 (points 5.3e-3 series 1.6e-5) -> 2.28e-2 step 0.500 of 5.51e-2 dh -5.797e-4 period 2.1026914226784537137e+01 next 3.7e-2 dh -3.5e-4  steps 2577 211 s
+  it 2 residual 2.28e-2 (points 2.3e-2 series 7.3e-5) -> 9.45e-3 step 1.000 of 4.56e-2 dh -5.517e-4 period 2.1025810787236135635e+01 next 1.8e-2 dh -9.1e-4  steps 2502 217 s
+  it 3 residual 9.45e-3 (points 9.4e-3 series 2.2e-4) -> 1.21e-2 step 0.062 of 2.24e-1 dh +2.222e-2 period 2.1028587673339397120e+01 next 1.6e-1 dh +1.5e-2  steps 2534 240 s
+  it 4 residual 1.21e-2 (points 1.2e-2 series 2.1e-4) -> 2.98e-2 step 0.024 of 7.96e-1 dh -3.967e-2 period 2.1026718956343685825e+01 next 2.9e-1 dh -1.2e-2  steps 2491 252 s

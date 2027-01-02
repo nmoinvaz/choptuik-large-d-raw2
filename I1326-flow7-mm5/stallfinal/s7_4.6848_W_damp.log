@@ -1,0 +1,7 @@
+/Users/nathan/Worktrees/choptuik-large-d-raw2/flow7/I1326-flow7-mm5/in/s7_4.6848_walk_start.txt D 4.6848 start period 2.0997335939086714784e+01 pieces 20 Spec { n0: 20, nn: 28, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [472, 451, 451, 430, 409, 409, 388, 388, 388, 367, 367, 367, 346, 346, 367, 409, 451, 493, 472, 472]
+  it 0 residual 1.63e-6 (points 1.6e-6 series 5.8e-8) -> 8.16e-7 step 0.500 of 1.30e-6 dh +2.225e-8 period 2.0997335961336304767e+01 next 2.8e-7 dh +1.4e-8  steps 2378 124 s
+  it 1 residual 8.16e-7 (points 8.2e-7 series 2.9e-8) -> 4.08e-7 step 0.500 of 4.45e-6 dh +8.557e-7 period 2.0997336817055838082e+01 next 2.7e-6 dh -6.1e-7  steps 2378 121 s frozen
+  it 2 residual 4.08e-7 (points 4.1e-7 series 1.5e-8) -> 3.82e-7 step 0.062 of 7.33e-6 dh -2.777e-8 period 2.0997336813584357081e+01 next 7.1e-6 dh -1.4e-8  steps 2378 112 s frozen
+  it 3 residual 3.82e-7 (points 3.8e-7 series 1.4e-8) -> 1.91e-7 step 0.500 of 4.02e-6 dh -7.872e-7 period 2.0997336026405891035e+01 next 2.9e-6 dh -3.4e-7  steps 2378 104 s frozen
+  it 4 residual 1.91e-7 (points 1.9e-7 series 6.8e-9) -> 1.91e-7 step 0.002 of 3.14e-6 dh -6.829e-7 period 2.0997336021070731914e+01 next 3.1e-6 dh -6.8e-7  steps 2378 108 s frozen
+NOT SOLVED D 4.6848 period 2.09973360210707319139848e+01 /Users/nathan/Source/out-seven/stallfinal/s7_4.6848_W_damp.txt 572 s

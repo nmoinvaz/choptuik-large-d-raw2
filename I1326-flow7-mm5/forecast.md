@@ -91,3 +91,51 @@ rate on both (0.75), agreeing within 1e-6 (0.8). Drift at D 5 between 1e21 and 1
 ## 17:51 UTC, scoring the D 5 mode count and drift
 17:41 entry: rates done by 18:05 HELD (17:46); 13 above the cone's rate on both grids HELD; agreement within 1e-6 HELD (2.0e-9);
 drift between 1e21 and 1e23 HELD (6.7e21).
+
+## 18:02 UTC, cause of the walk's stop at D 4.69, before any run
+Read first (not a forecast): the walk stopped after ONE failed solve (D 4.6848). Its step had shrunk from 0.022 to 0.0052 because
+every solve with 6 or more iterations multiplies the step by 0.7, and a failure below 0.01 ends the walk.
+Forecast: (a) the cause of the damped steps and of the failure is W's grid, not the branch: G2 solves D 4.6848 from the walk's own
+failed start (0.7). (b) G2 solves D 4.69 from W's state, and W's period there is within 1e-6 of G2's (0.75), further than 1e-8 (0.7).
+(c) The setting that matters: nn (0.35), k (0.3), n0 (0.15), none of them, the branch is that hard on every grid (0.2).
+(d) No fold: the branch goes on to D 4.5 (0.9).
+
+## 18:42 UTC, scoring the G2 solves and the line-search probe
+18:02 entry: (a) FAILED: G2 stalls from the walk's failed start too. (b) within 1e-6 HELD (W and G2 differ by 4.6e-9 at D 4.69);
+"further than 1e-8" FAILED; "G2 solves D 4.69" FAILED by the letter: it sits on the solution and creeps at its noise floor.
+Probe (stall/logs/probe_*.log): along the refused steps r(u + l d) - (1 - l) r(u) goes as l^2 down to a floor, so the Jacobian is
+exact; the failed start's full step is refused because the next correction is 1.2 times this one (curvature, not noise).
+Forecast: drift at D 4.69 within a factor 30 of D 5's 6.7e21 times e (0.7), that is no singular point there; the W solve at
+D 4.66 from states 0.03 and more above converges (0.6).
+
+## 20:01 UTC, the walk's failed start with 40 pieces and with full steps
+Forecast: 40 pieces solves D 4.6848 from that start (0.65), in at most 5 iterations (0.4). Full steps without the monotonicity
+test on 20 pieces converge too (0.4).
+
+## 20:19 UTC, scoring 40 pieces and full steps; main's second engine
+20:01 entry: 40 pieces solves FAILED (it refuses every damped step as 20 pieces does); full steps converge HELD (SOLVED, period
+20.9973359408, the start was 5e-9 off). So the cause is the damping test, not the grid, the pieces or the branch.
+Forecast: main's engine=multi solves from the same start (0.6).
+
+## 20:22 UTC, before the walk with the tenfold-fall rule (drop=10)
+The stall check (D 4.6848 from the failed start) solves under drop=10 (0.85); its noise floor may need the at_floor rule (0.4).
+The walk then reaches D 4.5 with no failed solve (0.7). G3 at D 4.5 solves from a start moved 0.001 in at most 30 iterations
+(0.75). The standing forecasts of the step (3.125 at D 4.5, 3.708 at D 4, each within 1.2 %) are t5's and stand.
+
+## 21:22 UTC, the walk restarted with states 0.01 apart
+At D 4.68 the predicted start's residual is 2.3e-5 from states 0.04 apart, 3.9e-6 from 0.015, 4.6e-7 from the newest four.
+Forecast: with --gap=0.01 no walk step fails down to D 4.5 (0.6).
+
+## 23:59 UTC, after the walk stopped at D 4.632; before the small-residual rule
+The restarted walk reached 4.632 (periods off their starts by 1e-9) and stopped at 4.6292: forecast "no failed step to 4.5"
+FAILED. Forecast: with a step also accepted under residual 1e-9, the 4.6292 start solves (0.6). The walk then reaches 4.5
+before 01:30 UTC (0.35). D 4 is not reached within the cap (0.9).
+
+## 01:27 UTC, D 4.69 not accepted (G2 solved, G3 not); before D 4.7668
+Forecast: D 4.7668 is accepted by G2 and G3 from starts moved 0.001 (0.6), with the step within 1.2 % of the rule (0.95).
+
+## 01:46 UTC, before the G3 reruns with full=1e-5
+Forecast: at least one of D 4.69 and D 4.7668 is accepted (0.65); both (0.45).
+
+## 03:18 UTC, score of the G3 reruns
+D 4.69 and D 4.7668 not accepted: G2 solved both, G3 solved neither, with or without full steps. "At least one accepted (0.65)" FAILED.

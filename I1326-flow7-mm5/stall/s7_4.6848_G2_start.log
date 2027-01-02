@@ -1,0 +1,22 @@
+start_4.6848_W.txt D 4.6848 start period 2.0997335939086714784e+01 pieces 20 Spec { n0: 26, nn: 30, nf: 22, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 60 } rtol 1e-14 cfl 5 fine 0.45 unknowns [496, 475, 475, 454, 433, 433, 412, 412, 412, 391, 391, 391, 370, 370, 391, 433, 475, 517, 517, 517]
+    residual 2e-9@-5.01 6e-9@-4.84 2e-9@-20.72 4e-9@-4.44 3e-9@-4.23 4e-9@-3.99 2e-9@-3.82 2e-9@-3.61 4e-9@-3.45 6e-10@b5 2e-8@b11 6e-8@b14 2e-8@-3.03 9e-8@-3.30 8e-7@-4.04 2e-6@-5.03 5e-7@-5.61 6e-8@-6.36 4e-9@-20.72 5e-9@-5.37
+    step     1e-7@-20.72 1e-7@-20.72 7e-8@-4.21 2e-7@-4.10 3e-7@-3.99 5e-7@-20.72 8e-7@-20.72 1e-6@-20.72 1e-6@-20.72 1e-6@-20.72 1e-6@-20.72 1e-6@-20.72 1e-6@-20.72 8e-7@-20.72 5e-7@-20.72 2e-7@-20.72 7e-8@-4.90 7e-8@-6.01 8e-8@-7.66 6e-8@-5.16
+    largest entry of each piece 3e0 3e0 3e0 3e0 3e0 3e0 3e0 3e0 2e0 3e0 3e0 3e0 3e0 4e0 6e0 6e0 4e0 3e0 3e0 3e0
+      step 1.0000: residual 1.725e-11 next step/step 1.1029 dh +4.076e-9
+      step 0.5000: residual 8.159e-7 next step/step 0.2167 dh +1.844e-8
+  it 0 residual 1.63e-6 (points 1.6e-6 series 5.8e-8) -> 8.16e-7 step 0.500 of 1.36e-6 dh +3.234e-8 period 2.0997335971429605698e+01 next 2.9e-7 dh +1.8e-8  steps 2413 187 s
+    residual 1e-9@-5.01 3e-9@-4.84 9e-10@-20.72 2e-9@-4.44 1e-9@-4.23 2e-9@-3.99 8e-10@-3.82 1e-9@-3.61 2e-9@-3.45 3e-10@b5 8e-9@b11 3e-8@b14 8e-9@-3.03 4e-8@-3.30 4e-7@-4.04 8e-7@-5.03 2e-7@-5.61 3e-8@-6.36 2e-9@-20.72 3e-9@-5.37
+    step     4e-6@-20.72 5e-6@-20.72 8e-6@-20.72 7e-6@-20.72 6e-6@-20.72 7e-6@-20.72 8e-6@-20.72 7e-6@-20.72 6e-6@-20.72 6e-6@-20.72 5e-6@-20.72 4e-6@-20.72 4e-6@-20.72 3e-6@-20.72 2e-6@-20.72 2e-6@-4.07 2e-6@-4.87 5e-6@-6.01 7e-6@-7.37 7e-6@-20.72
+    largest entry of each piece 3e0 3e0 3e0 3e0 3e0 3e0 3e0 3e0 2e0 3e0 3e0 3e0 3e0 4e0 6e0 6e0 4e0 3e0 3e0 3e0
+      step 1.0000: residual 5.554e-10 next step/step 9.3143 dh -2.614e-8
+      step 0.5000: residual 4.081e-7 next step/step 12.9234 dh -2.646e-7
+      step 0.2500: residual 6.119e-7 next step/step 8.8572 dh -1.964e-7
+      step 0.1250: residual 7.139e-7 next step/step 5.4957 dh -1.180e-7
+      step 0.0625: residual 7.649e-7 next step/step 3.3392 dh -6.496e-8
+      step 0.0312: residual 7.904e-7 next step/step 2.2369 dh -3.480e-8
+      step 0.0156: residual 8.031e-7 next step/step 1.6101 dh -1.952e-8
+      step 0.0078: residual 8.095e-7 next step/step 1.2941 dh -1.240e-8
+      step 0.0039: residual 8.127e-7 next step/step 1.1191 dh -7.232e-9
+  it 1 residual 8.16e-7 (points 8.2e-7 series 2.9e-8) -> 8.13e-7 step 0.002 of 8.01e-6 dh -4.248e-9 period 2.0997335971396418946e+01 next 9.0e-6 dh -7.2e-9  steps 2413 173 s frozen
+NOT SOLVED D 4.6848 period 2.09973359713964189455717e+01 sol/s7_4.6848_G2.txt 363 s
+exit 1

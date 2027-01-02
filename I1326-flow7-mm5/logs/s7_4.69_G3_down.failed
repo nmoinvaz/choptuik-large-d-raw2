@@ -1,0 +1,6 @@
+/Users/nathan/Source/out-seven/walk/sol/s7_4.69_W.txt D 4.69 start period 2.0963561442056969133e+01 pieces 24 Spec { n0: 28, nn: 36, nf: 26, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 64 } rtol 1e-14 cfl 5 fine 0.45 unknowns [582, 557, 557, 532, 532, 507, 507, 507, 482, 482, 457, 457, 457, 457, 432, 432, 432, 457, 507, 557, 582, 582, 607, 582]
+  it 0 residual 1.19e-4 (points 1.2e-4 series 1.8e-5) -> 2.62e-7 step 1.000 of 5.34e-4 dh +5.344e-4 period 2.0964630146105081221e+01 next 6.9e-5 dh -9.7e-6  steps 2696 204 s
+  it 1 residual 2.62e-7 (points 2.6e-7 series 3.3e-10) -> 1.22e-6 step 0.500 of 6.88e-4 dh +3.691e-4 period 2.0964999250196198565e+01 next 4.5e-4 dh +2.4e-4  steps 2696 229 s frozen
+  it 2 residual 1.22e-6 (points 1.2e-6 series 3.0e-9) -> 8.72e-9 step 1.000 of 3.64e-5 dh +6.003e-6 period 2.0965011256991196143e+01 next 5.1e-4 dh +2.8e-4  steps 2811 215 s
+  it 3 residual 8.72e-9 (points 8.7e-9 series 9.9e-12) -> 8.68e-9 step 0.002 of 2.99e-5 dh -1.856e-5 period 2.0965011111969941258e+01 next 3.0e-5 dh -1.9e-5  steps 2811 256 s
+NOT SOLVED D 4.69 period 2.09650111119699412583408e+01 /Users/nathan/Source/out-seven/walk/sol/s7_4.69_G3_down.txt 916 s
