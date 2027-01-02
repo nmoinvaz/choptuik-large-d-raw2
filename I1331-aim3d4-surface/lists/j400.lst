@@ -1,0 +1,3 @@
+s3_m2m_J400_g2.5_w6 refs/refs_w3_J480.npz --sol=3 --margin=2.5 --cut=3.3 --mid=0 --width=1e-3 --J=400 --mode=2 --eps=-1e-3
+s3_m3p_J400_g2.5_w6 refs/refs_w3_J480.npz --sol=3 --margin=2.5 --cut=3.3 --mid=0 --width=1e-3 --J=400 --mode=3 --eps=1e-3
+s3_e0_J400_g2.5_w6 refs/refs_w3_J480.npz --sol=3 --margin=2.5 --cut=3.3 --mid=0 --width=1e-3 --J=400 --mode=1 --eps=0

@@ -1,0 +1,24 @@
+      known-case searches whose ends never part, no borders: k1_e0_J240 k1_m1_J240_w6
+      k1_e0_J240_w6: p* -1.92e-09, solution 1 held for 2 zeros, the ends part by nan per half period (+nan%): does not pass
+      k1_e0_J320: p* 2.76e-10, solution 1 held for 5 zeros, the ends part by 100.23 per half period (-9.02%): does not pass
+      k1_e0_J320_w6: p* 5.80e-10, solution 1 held for 5 zeros, the ends part by 97.64 per half period (-11.37%): does not pass
+      k1_e0_J320_w8: p* 2.40e-10, solution 1 held for 4 zeros, the ends part by 104.57 per half period (-5.08%): does not pass
+      k1_e0_J480_w6: p* -1.74e-10, solution 1 held for 5 zeros, the ends part by 100.22 per half period (-9.03%): does not pass
+      k1_e0_J480_w8: p* -1.32e-10, solution 1 held for 5 zeros, the ends part by 100.27 per half period (-8.99%): does not pass
+      k1_m1_J240: p* -1.83e-03, solution 1 held for 5 zeros, the ends part by 100.99 per half period (-8.33%): does not pass
+      k1_m1_J320: p* -1.83e-03, solution 1 held for 5 zeros, the ends part by 100.11 per half period (-9.13%): does not pass
+      k1_m1_J320_w6: p* -1.83e-03, solution 1 held for 5 zeros, the ends part by 97.23 per half period (-11.74%): does not pass
+FAIL  the known case passes on 0 of 7 grids and widths:  (bar 3)
+      borders on grids and widths the known case does not pass, not judged: dd_s3_m2m_J240_g2.5 dd_s3_m2p_J240_g2.5_w6 dd_s3_m2p_J320_g2.5_w6 dd_s3_m3m_J240_g2.5 dd_s3_m3p_J320_g2.5_w8 s3_e0_J240_g2.5 s3_e0_J240_g2.5_w6 s3_e0_J320_g2.5 s3_m1m_J240_g1.35 s3_m1m_J320_g1.35 s3_m1m_J320_g1.75_w6 s3_m1m_J320_g2.5_w6 s3_m1p_J240_g2.5_w6 s3_m1p_J320_g2.5_w6 s3_m2m_J240_g2.5 s3_m2m_J320_g1.35 s3_m2m_J320_g1.75 s3_m2m_J320_g2.5 s3_m2p_J240_g2.5_w6 s3_m2p_J320_g2.5_w6 s3_m2p_J480_g2.5_w6 s3_m3m_J240_g2.5 s3_m3m_J240_g2.5_w6 s3_m3m_J320_g1.35 s3_m3m_J320_g1.75_w6 s3_m3m_J320_g2.5 s3_m3m_J320_g2.5_w6 s3_m3p_J320_g2.5_w8 s3_m3p_J480_g2.5_w8
+      51 border searches from solution 3: 0 borders judged, 21 whose ends never part (dd_s3_m1m_J240_g2.5_w6 dd_s3_m1p_J240_g2.5_w6 dd_s3_m1p_J320_g2.5_w6 s3_e0_J320_g2.5_w6 s3_m1m_J240_g2.5 s3_m1m_J240_g2.5_w6 s3_m1m_J240_g2.5_w6_L2 s3_m1p_J240_g2.5 s3_m1p_J320_g1.75_w6 s3_m1p_J320_g2.5_w45 s3_m2m_J240_g1.35 s3_m2m_J240_g2.5_w6 s3_m2m_J320_g1.75_w6 s3_m2m_J320_g2.5_w6 s3_m2p_J240_g2.5 s3_m2p_J320_g1.75_w6 s3_m3m_J240_g1.35 s3_m3p_J240_g2.5_w6 s3_m3p_J320_g1.75_w6 s3_m3p_J320_g2.5 s3_m3p_J320_g2.5_w6), 1 with no change of side (s3_e0_J320_g1.75_w6)
+FAIL  mode 1, eps -0.001: 0 of 0 borders hold solution 1 at 2 zeros in both ends and part within 5 % of its rate (bar 1)
+FAIL  mode 1, eps +0.001: 0 of 0 borders hold solution 1 at 2 zeros in both ends and part within 5 % of its rate (bar 1)
+FAIL  mode 2, eps -0.001: 0 of 0 borders hold solution 1 at 2 zeros in both ends and part within 5 % of its rate (bar 1)
+FAIL  mode 2, eps +0.001: 0 of 0 borders hold solution 1 at 2 zeros in both ends and part within 5 % of its rate (bar 1)
+FAIL  mode 3, eps -0.001: 0 of 0 borders hold solution 1 at 2 zeros in both ends and part within 5 % of its rate (bar 1)
+FAIL  mode 3, eps +0.001: 0 of 0 borders hold solution 1 at 2 zeros in both ends and part within 5 % of its rate (bar 1)
+pass  6 starts moved off solution 3 (bar 6)
+FAIL  data margins compared on 0 borders (bar 3)
+FAIL  grids compared on 0 borders (bar 3)
+9 missed
+exit 1

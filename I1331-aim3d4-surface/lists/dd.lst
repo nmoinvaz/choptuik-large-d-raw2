@@ -1,0 +1,3 @@
+dd_s3_m1p_J240_g2.5_w6 refs/refs_w3_J480.npz --sol=3 --mode=1 --eps=1e-3 --J=240 --margin=2.5 --cut=3.3 --dd --mid=-0.0009715508804092677 --width=1e-13 --tol=1e-28
+dd_s3_m1m_J240_g2.5_w6 refs/refs_w3_J480.npz --sol=3 --mode=1 --eps=-1e-3 --J=240 --margin=2.5 --cut=3.3 --dd --mid=0.0009174892961118532 --width=1e-13 --tol=1e-28
+dd_s3_m2p_J240_g2.5_w6 refs/refs_w3_J480.npz --sol=3 --mode=2 --eps=1e-3 --J=240 --margin=2.5 --cut=3.3 --dd --mid=-0.0002484925509124877 --width=1e-13 --tol=1e-28

@@ -1,0 +1,25 @@
+== probe_cone.py 1 480 1 3
+solution 1, J 480: at the zero the past light cone is at x = 0.6714 of the uncut domain
+   w 1: frame is 2.1194 of that domain, so the cone is at x = 0.3168 of the frame (3.157 cone radii)
+   w 3: frame is 6.3583 of that domain, so the cone is at x = 0.1056 of the frame (9.471 cone radii)
+exit 0
+== probe_cone.py 2 480 1 3
+solution 2, J 480: at the zero the past light cone is at x = 0.6865 of the uncut domain
+   w 1: frame is 0.7703 of that domain, so the cone is at x = 0.8913 of the frame (1.122 cone radii)
+   w 3: frame is 2.3108 of that domain, so the cone is at x = 0.2971 of the frame (3.366 cone radii)
+exit 0
+== probe_cone.py 3 480 1 3
+solution 3, J 480: at the zero the past light cone is at x = 0.7076 of the uncut domain
+   w 1: frame is 0.2406 of that domain, so the cone is at x = 2.9411 of the frame (0.340 cone radii)
+   w 3: frame is 0.7218 of that domain, so the cone is at x = 0.9804 of the frame (1.020 cone radii)
+exit 0
+== probe_aaa.py
+sol 3 slice 5: continued from 1.2 minus series at 1.3, 1.4, 1.45: 1.8e-11 2.6e-10 7.1e-10
+   at 1.6 1.8 2 2.5 3: phi -1.1513 -1.0731 -1.0050 -0.8683 -0.7665
+   from 1.4 minus from 1.3 -8.8e-10 -8.3e-09 -4.2e-08 -6.0e-07 -3.2e-06
+   series minus from 1.4   -1.0e-09 -2.0e-08 -1.5e-07 -3.7e-06 -2.6e-05
+sol 2 slice 6: continued from 1.2 minus series at 1.3, 1.4, 1.45: 3.9e-10 5.5e-09 1.5e-08
+   at 1.6 1.8 2 2.5 3: phi -0.5773 -0.5209 -0.4752 -0.3922 -0.3369
+   from 1.4 minus from 1.3 5.4e-10 6.7e-09 3.8e-08 5.4e-07 2.5e-06
+   series minus from 1.4   6.0e-10 1.7e-08 1.5e-07 3.9e-06 -1.5e-03
+exit 0
