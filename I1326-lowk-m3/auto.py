@@ -17,6 +17,7 @@ W, V = "9.995994", "11.437562"
 JOBS = [("w10.00_f", W, "6.35", 600, 332, f"{O}/in/states2/up/n36_M57.txt", "h10h"),
         ("w10.00_g", W, "6.5", 600, 332, f"{N}/w10.00_f/held_w10.00_l6.35_J332_M33.txt", "h10i"),
         ("w10.00_h", W, "6.8", 700, 332, f"{N}/w10.00_g/held_w10.00_l6.5_J332_M33.txt", "h10j"),
+        ("w10.00_i", W, "6.42", 600, 332, f"{N}/w10.00_f/held_w10.00_l6.35_J332_M33.txt", "h10k"),
         ("w11.44_e", V, "6.7", 800, 445, f"{N}/w11.44_b/held_w11.44_l6.7_J445_M33.txt", "h11g"),
         ("w11.44_f", V, "7.0", 900, 445, f"{N}/w11.44_c/held_w11.44_l6.7_J600_M33.txt", "h11h")]
 
@@ -72,7 +73,7 @@ def finish(j):
 def main():
     subprocess.Popen(["caffeinate", "-is", "-w", str(os.getpid())])
     open(f"{O}/auto.pid", "w").write(str(os.getpid()))
-    over, started = set(), {j[0] for j in JOBS if alive(j)}
+    over, started = set(), {j[0] for j in JOBS if os.path.exists(f"{N}/{j[0]}/pid")}
     while True:
         for j in JOBS:
             if j[0] in over:

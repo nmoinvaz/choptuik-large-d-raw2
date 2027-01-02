@@ -100,3 +100,9 @@ if J 600 reads that too, the forecast is refuted.
 the forecast of 4.80 and turns -0.25 is refuted for that solve.  J 480 reads 14.0 at its 4 top powers, 0.4 from J 600 at the
 same S.  Test: a solve at l 6.35 started from solution 36 itself (l 6.197), J 600, 15 to 20 min.  Forecast: if the walk to
 l 6.5 went to another state, l 6.35 reads 4.8 +- 0.3 with turns -0.25 +- 0.02; if it reads above 7 the fault is not the walk.
+
+## l 6.42 at omega 9.9960, J 600 (written 2027-01-02 07:25 UTC, before the run)
+
+l 6.35 reads 4.64 and l 6.5 reads 13.72 from both walks.  Done by 08:05.  If ln K reads 4.8 +- 0.5 here, what breaks
+the reading sets in sharply above 6.42.  If it reads near 9, the extra grows with the size term, and the formula lacks a
+term.  Forecast: 9 +- 2.
