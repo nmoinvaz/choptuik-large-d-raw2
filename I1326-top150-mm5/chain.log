@@ -7,3 +7,15 @@ solution 150 from [100, 110, 125]: M 105 J 1171 a 0.001518  start omega 18.48826
    no convergence, nothing written 
    1 steps, 1726 s, exit 1, peak 9.86 GB
 ## chain stopped: the solve from 100, 110, 125 at M 105 2027-01-02 03:12:05
+INDEX.md: 247 folders
+{"started":true,"status":"working","turn":4824}
+## test of the start on 125 2027-01-02 03:15:08
+solution 125 from [90, 100, 110]: M 97 J 1085 a 0.001802  start omega 17.027529 A 23.528451
+## test of the start on 125 2027-01-02 03:16:30
+solution 125 from [90, 100, 110]: M 97 J 1085 a 0.001802  start omega 17.027529 A 23.528451
+   fixed point of 8 fraction and 4 integer words
+   it 0  |R| 7.57e+03  step 7.22e+47  center 2.10e-03  d omega -3.69e-04  20 eliminations over 1141 decades, 1049.6 s  A 23.527587076676674  omega 17.027159382711318  fields to 3.4e+07
+   no convergence, nothing written 
+   1 steps, 1054 s, exit 1, peak 8.08 GB
+## test of the start on 125 from 90, 100, 110: |R| 7.57e+03 center 2.10e-03 d omega -3.69e-04 (125's own start: 1.94e+04 8.78e-05 -3.93e-06; failed 150: 1.78e+04 4.03e-03 -7.43e-04)
+## chain stopped: test of the start on 125 from 90, 100, 110: |R| 7.57e+03 center 2.10e-03 d omega -3.69e-04 (125's own start: 1.94e+04 8.78e-05 -3.93e-06; failed 150: 1.78e+04 4.03e-03 -7.43e-04), above the gate 2027-01-02 03:34:07

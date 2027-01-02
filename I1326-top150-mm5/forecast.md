@@ -11,3 +11,10 @@
 - time: 1200 s a step at 8 threads; first solve 14 steps (4.7 h), M step to 113 and J step to 1211 about 10 steps
   each (3.7 h each); 12 h in all
 - memory: 10 GB at M 105, 11 GB at M 113
+
+## 2027-01-02 03:15, before any step of the way over 137 (the solve from 100, 110, 125 straight to 150 failed)
+- omega(137) = 17.74507, within 5e-5 (Delta 0.354081)
+  - the start from 100, 110, 125 gives omega 17.745025; 90, 100, 110 land 5.8e-5 below the solved 125, with larger weights
+- omega(150) = 18.48848, unchanged
+- time: 1500 s a step; test of the start 0.4 h; 137 omega after about 17 steps (7 h), its checks 9 h more; 150 about
+  17 h after that; 34 h in all

@@ -1,14 +1,23 @@
 # top150: what to do with the result
 
+The solve of 150 straight from 100, 110, 125 failed at its second step (failed150/: fields 5.5e73, too large for the 4
+integer words).  chain.sh now tests the start on the solved 125, solves 137 from 100, 110, 125, then 150 from 110,
+125, 137.
+
 1. Compare omega with the dated forecasts: forecast.md here, and t5's own.
-2. The result is omega on line 2 of up/n150_M113.txt.  The steps to M 113 (n150_M113 less n150_M105) and to J + 40
-   (n150_Jup less n150_M105) are its errors in M and J.  chain.log ends with the row and "high exit 0" when all three
-   tests pass (number 150 by the turns of the phase, step in M below 1e-5, step in J below 1e-6).
-3. Add the row of src/solver/inner_conv/data/ladder_inf_high.csv to the file of that name on wip/i1326-top150, and a
-   line to notes/LADDER_LAW.md under "Solutions above 100".
-4. If the chain stopped: read chain.log and up/*.log, then `nohup ./chain.sh >> chain.log 2>&1 < /dev/null &`.
-   A finished stage is skipped, a stopped solve goes on from up/*.part.it.  A Newton step that grows from one step to
-   the next after the third is divergence: do not rerun it unchanged.
+2. The result for n (137, then 150) is omega on line 2 of up/nN_M113.txt.  The steps to M 113 (nN_M113 less nN_M105)
+   and to J + 40 (nN_Jup less nN_M105) are its errors in M and J.  chain.log has "solution N done ..., high exit 0" when
+   all tests pass (number by the turns of the phase within 0.1, step in M below 1e-5, step in J below 1e-6).
+3. Add the rows of src/solver/inner_conv/data/ladder_inf_high.csv for 137 and 150 to the file of that name on
+   wip/i1326-top150 (keep the rows of 110 and 125), and a line to notes/LADDER_LAW.md under "Solutions above 100".
+4. If the chain stopped: read chain.log, test125/x125.txt.log and up/*.log.  To go on: `nohup ./chain.sh >> chain.log
+   2>&1 < /dev/null &`.  A finished stage is skipped, a stopped solve goes on from up/*.part.it.  A Newton step that
+   grows from one step to the next after the third is divergence: do not rerun it unchanged.
+
+Gate on the test of the start: |R| <= 1.94e4 (125's own start) and center <= 1e-3.  |R| alone does not separate a
+good start from a bad one: the failed start of 150 had 1.78e4.  Its center step was 4.0e-3, against 8.0e-5 (110) and
+8.8e-5 (125).
 
 Code: src/ is solver/inner_conv of commit bfe9cdbf7 (branch wip/i1326-k500: main's ladder plus the iterate saved after
 each step, not merged).  bin/ladder sha256 1ca33ed2f792...; words 8,4; 8 threads at nice 10.
+150 takes 8,5 words if the largest fields of 110, 125, 137 trend to 1e65 or more at 150 (4 integer words hold 1e73.4).
