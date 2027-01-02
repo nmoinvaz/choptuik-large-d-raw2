@@ -1,0 +1,20 @@
+mode 0: middle rate 2.88153, from 2.86627 to 2.88237; the mode's own 2.87742
+mode 1: middle rate 1.74097, from 1.70032 to 1.75551; the mode's own 1.76137
+mode 2: middle rate 1.10779, from 1.06210 to 1.24267; the mode's own 1.11295
+rates exit 0
+cmp 0
+mode 0: middle rate 2.88153, from 2.86627 to 2.88237; the mode's own 1.76137
+mode 1: middle rate 1.74097, from 1.70032 to 1.75551; the mode's own 1.11295
+mode 2: middle rate 1.10779, from 1.06210 to 1.24267; the mode's own 2.87742
+mutate exit 1
+moved by 0.000001 then 1.5529880E-11: later by 3.8482, expected 3.8482
+moved by 1.5529880E-11 then 2.4117E-16: later by 3.8482, expected 3.8482
+moved by 2.4117E-16 then 3.7454E-21: later by 3.8482, expected 3.8481
+largest difference 0.0000
+spacing exit 0
+moved by 0.000001 then 1.5529880E-11: later by 3.8482, expected 6.2864
+moved by 1.5529880E-11 then 2.4117E-16: later by 3.8482, expected 6.2865
+moved by 2.4117E-16 then 3.7454E-21: later by 3.8482, expected 6.2864
+largest difference 2.4383
+spacing mutate exit 1
+m1t: 1 tuned, leaves at s 3.6878; mode 1 grows at 1.7622 over 8 stages (its own 1.1129: NO); the distance from 0.02 to 0.1 grows at 1.4085
