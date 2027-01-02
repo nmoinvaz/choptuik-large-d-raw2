@@ -11,3 +11,14 @@ Continue the solution 4 walk below 3.3: predict from the last four states (walk4
 
 Comes next: solution 4 at D 3.45 and 3.4 on n0 32 (G3: n0=32 nn=30 nf=22 k=60) from the G2 states sol/s4_3.45_G2.txt, sol/s4_3.4_G2.txt; then add rows to flow_period.csv (needs --keep from wip/i1326-five_max e7d33e938);
 solution 5 at D 3.45 is not settled (spread 7.8e-9 over n0 20/32/40; n0 26 off by 6.6e-7).
+
+## Moved starts of solution 5 (started 2027-01-02 06:05 UTC, task from t5)
+Running, detached (setsid): `moved.sh up` and `moved.sh dn` (one process each, 2 threads, 21600 CPU s cap per solve = 3 h wall), and `accept.sh`.
+- each lane solves s5 at D 3.4 on G1 (logs/s5_3.4_G1_up|dn.log, sol/ same name), then D 3.45 on n0 32 nn 30 nf 22 k 60 (s5_3.45_G3_up|dn), from the converged
+  state with h moved by +0.02 / -0.02 (period +-0.04). A finished solve (SOLVED in its log and a sol file) is not redone: rerun `setsid nohup ./moved.sh up ...`.
+- progress: `grep '  it ' logs/s5_3.4_G1_up.log | tail`; finished lines in logs/done.txt (`<name> rc=<code> <time>`).
+- `accept.sh` waits for the four `rc=` lines (wait-arriba on logs/done.txt), then runs collect.sh, `flow_period.py table` over this folder into
+  accepted_rows.txt (from the below35 worktree; it prints the accepted rows and exits 0, without --write it changes no csv), then the same over symlinked
+  logs with n0 >= 32 into accepted_rows_n0ge32.txt, then stage_raw.sh (push to raw2) and writes `accept done` to logs/done.txt. If it died, run it again.
+- read the result: a D is accepted when its line in accepted_rows.txt is a row of key=value, and not "not accepted yet". To put the rows in flow_period.csv run
+  the table with `write` (and the --keep of wip/i1326-five_max, e7d33e938, which this branch lacks): that is t5's step.

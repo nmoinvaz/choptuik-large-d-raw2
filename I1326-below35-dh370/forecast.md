@@ -99,3 +99,10 @@ F19 (written 04:58 UTC): s5 3.45 on n0 40 nn 36 nf 26 k 64 from the G4 state, 2 
 
 ## Result 06:01 UTC
 F19 refuted: s5 3.45 on n0 40 nn 36 nf 26 k 64: 22.77240904040084 (3804 s, 2 threads), +7.8e-9 above n0 32 nn 36, +2.8e-10 above G1. The periods are not ordered in n0 at 1e-8.
+
+## Moved starts of solution 5 (written 2027-01-02 06:25 UTC, before the runs)
+Task from t5: s5 at 3.4 on G1 (n0 20 nn 24 nf 18 k 50) and at 3.45 on n0 32 nn 30 nf 22 k 60 (G3's grid), each from the converged state with h moved by +0.02 and -0.02
+(period +-0.04); stop rule 3 hours of CPU per job. 2 jobs at a time, 2 threads each.
+F20: each moved start converges (residual under 1e-13) to the unmoved period within 1e-9 at 3.4 (G1 ...2104897) and within 1e-9 at 3.45 (G3 ...89710), in 6 to 12 Newton steps
+  (the start residual is around 1 to 10); time per solve 1 to 2 hours on 2 threads. If one climbs to another solution or fails, its log says NOT SOLVED and the table leaves that D unaccepted.
+F21: flow_period.py table then accepts s5 at 3.4 (grids G1 nn 24, G2/G3 nn 30, moved both sides) with error 2.6e-9, and at 3.45 with error 6.8e-7 over all logs (the n0 26 row), 7.8e-9 without it.
