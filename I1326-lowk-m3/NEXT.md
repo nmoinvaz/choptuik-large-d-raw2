@@ -1,14 +1,16 @@
 # Next for I1326-lowk-m3 (machine macbook-air-m3, written 2027-01-02 06:05 UTC)
 
-## What runs (08:07 UTC)
+## What runs (08:43 UTC)
 
-All detached; none needs a session.  `~/Source/out-lowk/auto.py` (process id in `auto.pid`, log `auto.log`) reads
-each finished queued solve into `readings.txt` and pushes it here.  `caffeinate` keeps the machine up.
+All detached; none needs a session.  `caffeinate` keeps the machine up.  Logs are under `~/Source/out-lowk`.
 
-| folder (under `~/Source/out-lowk/new`) | omega | l | J, harmonics | log | done, estimate |
+| folder (under `new`) | omega | l | J, harmonics | log | what happens at the end |
 |---|---|---|---|---|---|
-| w10.00_h | 9.996 | 6.8 | 700, 33 | h10j.log | 08:20 |
-| w10.00_m41 (by hand; process id in its `pid`) | 9.996 | 6.5 | 480, 41 | m41.log | 08:30 |
+| w10.00_m41 | 9.996 | 6.5 | 480, 41 | new/m41.log | `after_m41.sh` compares with 33, appends to `readings.txt`, pushes |
+| w10.00_h | 9.996 | 6.8 | 700, 33 | new/h10j.log | `auto.py` (id in `auto.pid`) reads it and pushes |
+
+Stop rules: 30 Newton steps a call; CPU time 6000 s (m41) and 20000 s (auto.py's solves); auto.py starts nothing after
+12:00 UTC.
 
 This folder stays in choptuik-large-d-raw2.  New raw folders go to choptuik-large-d-raw3, cloned at
 `~/Source/choptuik-large-d-raw3`.
@@ -42,10 +44,8 @@ A good reading at these omega has ln_K flat (slope near 0) and turns_K near -0.2
 
 ## What comes next
 
-1. ln_K at 9.996: l 6.35 reads 4.64, l 6.42 reads 4.80 (turns -0.25), l 6.5 reads 13.72, l 6.7 at 11.438 reads 29.8.
-   The reading breaks between l 6.42 (size 4.3) and 6.5 (size 9.6).  Why is not known.
-2. At l 6.35 and 6.42 ln_K arches by 0.25 over S/S0 0.52 to 0.72, so these cannot test an l term of 0.05.
-3. Compare w10.00_m41's J 480 coefficients Y_j0, j 440 to 479, with `new/w10.00_b`'s (33 harmonics).  Equal: the large
-   reading is not truncation.  Otherwise the l 6.5 readings are void.
-4. The l 6.8 reading (size 32) is expected to be broken too.
-5. The next step worth taking is a look at what the size term does between 4 and 10, not more solves at larger l.
+1. Read the block `# 41 against 33 harmonics` in `readings.txt`.  Exit 1 (they differ): the l 6.5 readings are void,
+   and l 6.35 and 6.42 need the same check.  Exit 0: too few harmonics is not the cause.
+2. ln_K at 9.996: l 6.35 reads 4.64, l 6.42 reads 4.80, l 6.5 reads 13.72; l 6.7 at 11.438 reads 29.8.
+3. At l 6.35 and 6.42 ln_K arches by 0.25 over S/S0 0.52 to 0.72, so these cannot test an l term of 0.05.
+4. At J 332 the states at l 6.5 are not resolved in harmonics; use J 600 states, or more harmonics, before larger l.

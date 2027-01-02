@@ -126,3 +126,6 @@ at l 6.5 is not truncation (p 0.9).  If they differ by more than 0.1, the l 6.5 
 
 The 9.996 readings at l 6.35 and 6.42 each arch by 0.25 in ln K over S/S0 0.52 to 0.72, and differ by 0.08 to 0.22 at
 the same S.  The +- of 0.005 there is the spread over fit choices and does not cover that.
+
+08:35 UTC, at J 332 (not where the forecast was made): 33 and 41 harmonics differ by up to 16 (relative) in |Y_j0|,
+j 292 to 331.  Those walk states are not resolved in harmonics.  J 480 still running.
