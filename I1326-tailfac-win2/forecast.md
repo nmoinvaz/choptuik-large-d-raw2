@@ -68,3 +68,4 @@ and 11.44 (-1.10) and carried to 12 (-0.95): 11.44 at 0.89 -3.41, at 0.90 -3.52;
 +-0.08.  11.44 reaches 0.89 by 08:20; 12 passes 0.83 by 08:20; 0.91 at 12 is not reached by 09:00.
 07:56 scored so far: 12 at 0.83 (M 29) ln|tau| -2.784 against -2.78: met.  12 did not pass 0.83 with M 21, which the
 forecast did not foresee.  11.44 at 0.87 -3.210.
+08:13 scored: 12 at 0.85 ln|tau| -2.980 against -2.93: met (0.05 of 0.08).
