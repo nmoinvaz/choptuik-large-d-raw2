@@ -95,3 +95,8 @@ keeps S/S0 <= 0.72, is empty or has 4 powers).  New solves: omega 9.996 l 6.5 J 
 J 800, l 7.0 J 900.  Top S/S0 about 0.55 to 0.6.  Time: 10 to 45 min each, 1 thread each, three at once.  Result: ln K at
 omega 9.996 l 6.5 is 4.80 +- 0.05 with turns -0.25 +- 0.01.  The J 480 solve reads 14.0 with turns +0.08 at its 4 top powers:
 if J 600 reads that too, the forecast is refuted.
+
+2027-01-02 05:28 UTC.  omega 9.996 l 6.5 J 600 reads ln K 13.72 +- 0.025, slope -1.6 per unit ln S, turns +0.05:
+the forecast of 4.80 and turns -0.25 is refuted for that solve.  J 480 reads 14.0 at its 4 top powers, 0.4 from J 600 at the
+same S.  Test: a solve at l 6.35 started from solution 36 itself (l 6.197), J 600, 15 to 20 min.  Forecast: if the walk to
+l 6.5 went to another state, l 6.35 reads 4.8 +- 0.3 with turns -0.25 +- 0.02; if it reads above 7 the fault is not the walk.
