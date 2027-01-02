@@ -22,3 +22,9 @@
 ## 2027-01-02 03:38, before any step at 137
 - the start is now from five states, 80, 90, 100, 110, 125 (omega 17.745091); the forecast of 03:15 stays
 - time: 137 omega about 7 h from now, its checks 9 h more, 150 about 17 h after that
+
+## 2027-01-02 03:37, before any step at 137 that reached the solver
+- J = order + 80 (137: 1155), not the bare order: the "J is 1171, not about 1300" of 02:32 was wrong
+- the omega forecasts stay: 137: 17.74507, 150: 18.48848
+- the "03:38" of the entry above was not read from a clock; the five-state run started then stopped at 03:35:06 for a
+  missing state 90

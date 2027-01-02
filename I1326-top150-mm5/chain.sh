@@ -44,7 +44,12 @@ solve() {
   s() { echo "## solution $n step $1 words $LADDER_WORDS threads 8"; now; }
   if [ ! -f up/n${n}_M105.txt ]; then
     s leap
-    $P leap up $n 105 --near=$near $X || fail "the solve of $n from $near at M 105"
+    if ! $P leap up $n 105 --near=$near --more=80 $X; then
+      grep -q 'too large for' up/x$n.txt.log && [ "$LADDER_WORDS" = 8,4 ] || fail "the solve of $n from $near at M 105"
+      export LADDER_WORDS=8,5
+      s leap
+      $P leap up $n 105 --near=$near --more=80 $X || fail "the solve of $n from $near at M 105 in 8,5 words"
+    fi
   fi
   J=$(head -1 up/n${n}_M105.txt | cut -d' ' -f2)
   say "top150: omega($n) first: $(head1 up/n${n}_M105.txt 2) (M 105, J $J, from $near), $(now) UTC. Checks in M and J follow."
@@ -57,25 +62,26 @@ solve() {
   publish "the step of $n to M 113"
   if [ ! -f up/n${n}_Jup.txt ]; then
     s Jup
-    $P again up $n 105 $((J + 40)) Jup $X || fail "the step of $n to J $((J + 40))"
+    $P again up $n 105 $((J + 20)) Jup $X || fail "the step of $n to J $((J + 20))"
   fi
   $P high up chain.log
   local rc=$?
   echo "## solution $n done $(now), high exit $rc"
   publish "the checks of $n in M and J"
-  say "top150: $n done $(now) UTC, tests exit $rc. M 113 omega $(head1 up/n${n}_M113.txt 2), M 105 J $J $(head1 up/n${n}_M105.txt 2), M 105 J $((J + 40)) $(head1 up/n${n}_Jup.txt 2). Row (solution,M,J,a,words,omega,Delta,A,step_M,step_J,number,seconds,threads): $(grep "^$n," src/solver/inner_conv/data/ladder_inf_high.csv)"
+  say "top150: $n done $(now) UTC, tests exit $rc. M 113 omega $(head1 up/n${n}_M113.txt 2), M 105 J $J $(head1 up/n${n}_M105.txt 2), M 105 J $((J + 20)) $(head1 up/n${n}_Jup.txt 2). Row (solution,M,J,a,words,omega,Delta,A,step_M,step_J,number,seconds,threads): $(grep "^$n," src/solver/inner_conv/data/ladder_inf_high.csv)"
 }
 
 # log10 of the largest fields of any step in these logs
 fields() { awk '/^it /{for (i = 1; i < NF; i++) if ($i == "fields" && $(i+1) == "to") { v = log($(i+2)) / log(10); if (v > m) m = v }} END { printf "%.1f", m }' "$@"; }
 
-# 4 integer words hold fields to 1e73.4; 150 takes 5 when the trend from 125 and 137 reaches 1e65
+# 4 integer words hold fields to 1e73.4; 150 takes 5 when 137's or 125's largest, plus the 6.8 decades from 110 to 125,
+# reach 1e65
 words150() {
   local a=56.2 b t
   b=$(fields up/*137*.txt.log)
-  t=$(awk -v a=$a -v b="$b" 'BEGIN { printf "%.1f", b + (b - a) * 13 / 12 }')
+  t=$(awk -v a=$a -v b="$b" 'BEGIN { printf "%.1f", (b > a ? b : a) + 6.8 }')
   if awk -v t="$t" 'BEGIN { exit !(t >= 65) }'; then export LADDER_WORDS=8,5; fi
-  local m="largest fields, log10: 110 49.4, 125 56.2, 137 $b; trend at 150 $t; words for 150: $LADDER_WORDS"
+  local m="largest fields, log10: 110 49.4, 125 56.2, 137 $b; taken for 150 $t; words for 150: $LADDER_WORDS"
   echo "## $m"
   say "top150: $m"
 }
