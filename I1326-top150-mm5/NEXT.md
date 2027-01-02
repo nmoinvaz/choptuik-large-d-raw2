@@ -2,10 +2,12 @@
 
 The solve of 150 straight from 100, 110, 125 failed at its second step (failed150/: fields 5.5e73, too large for the 4
 integer words).  The test of three states on the solved 125 (90, 100, 110) failed the
-gate too: center 2.1e-3.  chain.sh now solves 137 from 80, 90, 100, 110, 125, then 150 from 90, 100, 110, 125, 137:
-five states, as 110 and 125 were solved (center 8.0e-5, 8.8e-5).
-Both take J = order + 80 (1155 and about 1251): ln|g| about 95.  The bare rule is far too low here: the stored J
-steps follow |step in Delta| = e^(c - ln|g|) with c = 41 at 110 and 52 at 125 (data/ladder_inf_high.csv).
+gate too: center 2.1e-3.  137 from 80, 90, 100, 110, 125 took one Newton step (center 5.9e-4) and then overflowed 4 and 5 integer words
+(run/x137_first_runs.log).  chain.sh now goes on from that iterate in 8,7 words.  If that fails too it moves the files
+to failed137/ and goes over 130: 130 from 80..125, 137 from 90..130, 150 from 100..137.  J = order + 80 in all.
+
+The first step's center does not measure the start: at 125 the first step moved omega by 4e-6 while its start was off
+by 1.3e-4, and it took 17 steps.  Starts of 137 from different five states agree to 1e-4 (spread.py).
 
 1. Compare omega with the dated forecasts: forecast.md here, and t5's own.
 2. The result for n (137, then 150) is omega on line 2 of up/nN_M113.txt.  The steps to M 113 (nN_M113 less nN_M105)
@@ -17,9 +19,6 @@ steps follow |step in Delta| = e^(c - ln|g|) with c = 41 at 110 and 52 at 125 (d
    2>&1 < /dev/null &`.  A finished stage is skipped, a stopped solve goes on from up/*.part.it.  A Newton step that
    grows from one step to the next after the third is divergence: do not rerun it unchanged.
 
-Three states against five: the errors of omega and A at the start do not tell them apart, the first center step does.
-|R| does not either: the failed start of 150 had 1.78e4, below 125's 1.94e4.
-
 Code: src/ is solver/inner_conv of commit bfe9cdbf7 (branch wip/i1326-k500: main's ladder plus the iterate saved after
-each step, not merged).  bin/ladder sha256 1ca33ed2f792...; words 8,4; 8 threads at nice 10.
-150 takes 8,5 words if the largest fields of 110, 125, 137 trend to 1e65 or more at 150 (4 integer words hold 1e73.4).
+each step, not merged).  bin/ladder sha256 1ca33ed2f792...; 8 threads at nice 10.
+Words 8,7 for the solves (150 takes 8,6 if 137's peak says 8,7 would pass 14 GB), 8,5 for the checks.

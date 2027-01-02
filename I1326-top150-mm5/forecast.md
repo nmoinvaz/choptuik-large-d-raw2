@@ -28,3 +28,7 @@
 - the omega forecasts stay: 137: 17.74507, 150: 18.48848
 - the "03:38" of the entry above was not read from a clock; the five-state run started then stopped at 03:35:06 for a
   missing state 90
+
+## 2027-01-02 04:31, after one Newton step at 137 (overflow at the second)
+- the omega forecasts stay: 137: 17.74507, 150: 18.48848
+- not a result: the iterate after that step has omega 17.744969, the start 17.745091
