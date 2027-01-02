@@ -1,0 +1,5 @@
+start5.txt D 4 start period 1.8706854594328998911e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [417, 451, 434, 434, 434, 400, 400, 383, 383, 366, 349, 349, 332, 332, 315, 315, 315, 315, 332, 383]
+
+thread 'main' (4222504) panicked at src/main.rs:560:53:
+the start cannot be evolved
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

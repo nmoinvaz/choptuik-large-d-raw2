@@ -1,0 +1,12 @@
+fine4_M256_p20.txt D 4 start period 1.4996507532823300334e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [383, 400, 383, 400, 383, 366, 366, 349, 349, 332, 332, 315, 315, 298, 298, 298, 298, 298, 315, 349]
+  it 0 residual 4.77e-1 (points 2.7e-3 series 4.8e-1) -> 4.58e-1 step 0.042 of 7.22e0 dh -9.216e-3 period 1.4995741896876561982e+01 next 6.8e0 dh -8.8e-3  steps 1241 151 s
+  it 1 residual 4.58e-1 (points 2.6e-3 series 4.6e-1) -> 4.18e-1 step 0.087 of 3.46e0 dh -8.921e-3 period 1.4994197036114840254e+01 next 3.1e0 dh -8.2e-3  steps 1252 170 s
+  it 2 residual 4.18e-1 (points 2.4e-3 series 4.2e-1) -> 3.71e-1 step 0.112 of 2.67e0 dh -8.216e-3 period 1.4992352530653374270e+01 next 2.4e0 dh -7.3e-3  steps 1256 138 s
+  it 3 residual 3.71e-1 (points 2.3e-3 series 3.7e-1) -> 3.34e-1 step 0.101 of 2.97e0 dh -7.185e-3 period 1.4990902455723595453e+01 next 2.7e0 dh -6.5e-3  steps 1257 269 s
+  it 4 residual 3.34e-1 (points 2.1e-3 series 3.3e-1) -> 3.03e-1 step 0.093 of 3.23e0 dh -6.209e-3 period 1.4989749132832543070e+01 next 2.9e0 dh -5.6e-3  steps 1258 360 s
+  it 5 residual 3.03e-1 (points 1.9e-3 series 3.0e-1) -> 2.67e-1 step 0.117 of 2.57e0 dh -5.306e-3 period 1.4988512711715542311e+01 next 2.2e0 dh -4.7e-3  steps 1254 350 s
+  it 6 residual 2.67e-1 (points 1.7e-3 series 2.7e-1) -> 1.94e-1 step 0.274 of 1.09e0 dh -4.174e-3 period 1.4986224559852904398e+01 next 7.3e-1 dh -2.8e-3  steps 1254 345 s
+  it 7 residual 1.94e-1 (points 1.2e-3 series 1.9e-1) -> 1.63e-1 step 0.162 of 1.85e0 dh -1.385e-3 period 1.4985775149939419091e+01 next 1.6e0 dh -1.1e-3  steps 1250 317 s
+  it 8 residual 1.63e-1 (points 1.1e-3 series 1.6e-1) -> 1.37e-1 step 0.159 of 1.89e0 dh +6.251e-5 period 1.4985795044604301604e+01 next 1.6e0 dh +1.5e-4  steps 1248 292 s
+  it 9 residual 1.37e-1 (points 9.5e-4 series 1.4e-1) -> 1.10e-1 step 0.198 of 1.51e0 dh +1.383e-3 period 1.4986342664846605881e+01 next 1.2e0 dh +1.3e-3  steps 1243 300 s
+NOT SOLVED D 4 period 1.49863426648466058812785e+01 sol4_dn.txt 2706 s

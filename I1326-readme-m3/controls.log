@@ -1,0 +1,56 @@
+== --mutate=center
+FAIL solution 1, 128 points: from the center values alone the cone radius is off by 2.5e-04, the field on the cone by 9.7e-05, d(r phi)/dr there by 8.2e-05 (relative)
+FAIL solution 2, 128 points: from the center values alone the cone radius is off by 4.9e-04, the field on the cone by 1.3e-04, d(r phi)/dr there by 1.2e-04 (relative)
+FAIL solution 3, 128 points: from the center values alone the cone radius is off by 7.3e-04, the field on the cone by 1.4e-04, d(r phi)/dr there by 1.6e-04 (relative)
+FAIL solution 4, 128 points: from the center values alone the cone radius is off by 9.7e-04, the field on the cone by 1.5e-04, d(r phi)/dr there by 9.5e-04 (relative)
+FAIL solution 5, 192 points: from the center values alone the cone radius is off by 1.2e-03, the field on the cone by 1.6e-04, d(r phi)/dr there by 3.5e-04 (relative)
+FAIL solution 6, 192 points: from the center values alone the cone radius is off by 1.5e-03, the field on the cone by 1.6e-04, d(r phi)/dr there by 9.0e-04 (relative)
+exit 1
+== --mutate=sign
+FAIL solution 1, 128 points: from the center values alone the cone radius is off by 1.6e-01, the field on the cone by 2.4e-01, d(r phi)/dr there by 2.7e-01 (relative)
+FAIL solution 2, 128 points: from the center values alone the cone radius is off by 4.7e-01, the field on the cone by 4.5e-01, d(r phi)/dr there by 3.8e-01 (relative)
+FAIL solution 3, 128 points: from the center values alone the cone radius is off by 5.8e-01, the field on the cone by 4.2e-01, d(r phi)/dr there by 4.6e-01 (relative)
+FAIL solution 4, 128 points: from the center values alone the cone radius is off by 5.6e-01, the field on the cone by 3.2e-01, d(r phi)/dr there by 3.7e-01 (relative)
+FAIL solution 5, 192 points: from the center values alone the cone radius is off by 5.1e-01, the field on the cone by 2.4e-01, d(r phi)/dr there by 2.8e-01 (relative)
+FAIL solution 6, 192 points: from the center values alone the cone radius is off by 4.4e-01, the field on the cone by 1.8e-01, d(r phi)/dr there by 2.1e-01 (relative)
+exit 1
+== --mutate=cone
+FAIL solution 1, 128 points: from the center values alone the cone radius is off by 3.9e-07, the field on the cone by 1.0e-04, d(r phi)/dr there by 2.9e-04 (relative)
+FAIL solution 2, 128 points: from the center values alone the cone radius is off by 9.8e-07, the field on the cone by 1.0e-04, d(r phi)/dr there by 2.4e-04 (relative)
+FAIL solution 3, 128 points: from the center values alone the cone radius is off by 1.4e-06, the field on the cone by 1.0e-04, d(r phi)/dr there by 1.9e-04 (relative)
+FAIL solution 4, 128 points: from the center values alone the cone radius is off by 1.4e-05, the field on the cone by 1.0e-04, d(r phi)/dr there by 9.3e-04 (relative)
+FAIL solution 5, 192 points: from the center values alone the cone radius is off by 4.5e-06, the field on the cone by 1.0e-04, d(r phi)/dr there by 3.4e-04 (relative)
+FAIL solution 6, 192 points: from the center values alone the cone radius is off by 1.3e-05, the field on the cone by 1.0e-04, d(r phi)/dr there by 9.4e-04 (relative)
+exit 1
+== --mutate=radius
+FAIL solution 1, 128 points: from the center values alone the cone radius is off by 1.0e-04, the field on the cone by 1.0e-07, d(r phi)/dr there by 2.9e-07 (relative)
+FAIL solution 2, 128 points: from the center values alone the cone radius is off by 9.9e-05, the field on the cone by 2.8e-07, d(r phi)/dr there by 7.8e-07 (relative)
+FAIL solution 3, 128 points: from the center values alone the cone radius is off by 9.9e-05, the field on the cone by 7.8e-07, d(r phi)/dr there by 6.3e-05 (relative)
+FAIL solution 4, 128 points: from the center values alone the cone radius is off by 1.0e-04, the field on the cone by 1.1e-05, d(r phi)/dr there by 8.5e-04 (relative)
+FAIL solution 5, 192 points: from the center values alone the cone radius is off by 1.0e-04, the field on the cone by 2.1e-06, d(r phi)/dr there by 2.5e-04 (relative)
+FAIL solution 6, 192 points: from the center values alone the cone radius is off by 1.1e-04, the field on the cone by 8.3e-06, d(r phi)/dr there by 1.0e-03 (relative)
+exit 1
+== --mutate=equation
+FAIL solution 1, 128 points: from the center values alone the cone radius is off by 3.9e-07, the field on the cone by 1.0e-07, d(r phi)/dr there by 5.0e-01 (relative)
+FAIL solution 2, 128 points: from the center values alone the cone radius is off by 9.8e-07, the field on the cone by 2.8e-07, d(r phi)/dr there by 3.6e-01 (relative)
+FAIL solution 3, 128 points: from the center values alone the cone radius is off by 1.4e-06, the field on the cone by 7.8e-07, d(r phi)/dr there by 2.3e-01 (relative)
+FAIL solution 4, 128 points: from the center values alone the cone radius is off by 1.4e-05, the field on the cone by 1.1e-05, d(r phi)/dr there by 1.6e-01 (relative)
+FAIL solution 5, 192 points: from the center values alone the cone radius is off by 4.5e-06, the field on the cone by 2.1e-06, d(r phi)/dr there by 1.3e-01 (relative)
+FAIL solution 6, 192 points: from the center values alone the cone radius is off by 1.3e-05, the field on the cone by 8.3e-06, d(r phi)/dr there by 1.0e-01 (relative)
+exit 1
+== --period-off=1e-3
+FAIL solution 1, 128 points: from the center values alone the cone radius is off by 8.0e-04, the field on the cone by 1.7e-03, d(r phi)/dr there by 4.1e-03 (relative)
+FAIL solution 2, 128 points: from the center values alone the cone radius is off by 1.9e-03, the field on the cone by 1.7e-03, d(r phi)/dr there by 3.1e-03 (relative)
+FAIL solution 3, 128 points: from the center values alone the cone radius is off by 3.1e-03, the field on the cone by 1.6e-03, d(r phi)/dr there by 2.5e-03 (relative)
+FAIL solution 4, 128 points: from the center values alone the cone radius is off by 4.4e-03, the field on the cone by 1.6e-03, d(r phi)/dr there by 2.5e-03 (relative)
+FAIL solution 5, 192 points: from the center values alone the cone radius is off by 5.6e-03, the field on the cone by 1.6e-03, d(r phi)/dr there by 2.1e-03 (relative)
+FAIL solution 6, 192 points: from the center values alone the cone radius is off by 6.8e-03, the field on the cone by 1.5e-03, d(r phi)/dr there by 2.8e-03 (relative)
+exit 1
+== --period-off=1e-5
+ok   solution 1, 128 points: from the center values alone the cone radius is off by 7.7e-06, the field on the cone by 1.7e-05, d(r phi)/dr there by 4.1e-05 (relative)
+ok   solution 2, 128 points: from the center values alone the cone radius is off by 1.9e-05, the field on the cone by 1.7e-05, d(r phi)/dr there by 3.1e-05 (relative)
+ok   solution 3, 128 points: from the center values alone the cone radius is off by 3.0e-05, the field on the cone by 1.6e-05, d(r phi)/dr there by 8.4e-05 (relative)
+ok   solution 4, 128 points: from the center values alone the cone radius is off by 4.8e-05, the field on the cone by 2.6e-05, d(r phi)/dr there by 8.3e-04 (relative)
+FAIL solution 5, 192 points: from the center values alone the cone radius is off by 5.6e-05, the field on the cone by 1.7e-05, d(r phi)/dr there by 2.6e-04 (relative)
+FAIL solution 6, 192 points: from the center values alone the cone radius is off by 7.5e-05, the field on the cone by 2.2e-05, d(r phi)/dr there by 1.0e-03 (relative)
+exit 1

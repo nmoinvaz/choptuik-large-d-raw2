@@ -1,0 +1,6 @@
+start3.txt D 4 start period 1.1336297317788400723e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [332, 349, 332, 349, 349, 332, 332, 315, 315, 298, 298, 281, 281, 281, 281, 281, 281, 281, 298, 315]
+  it 0 residual 1.67e-1 (points 1.8e-3 series 1.7e-1) -> 2.66e-2 step 1.000 of 2.49e-1 dh -5.527e-3 period 1.1325243428443268684e+01 next 8.3e-2 dh -1.6e-4  steps 985 125 s
+  it 1 residual 2.66e-2 (points 5.8e-6 series 2.7e-2) -> 9.93e-4 step 1.000 of 8.36e-2 dh -1.357e-4 period 1.1324972051115334490e+01 next 1.4e-3 dh +1.5e-7  steps 984 111 s
+  it 2 residual 9.93e-4 (points 2.1e-8 series 9.9e-4) -> 2.39e-8 step 1.000 of 1.43e-3 dh +1.472e-7 period 1.1324972345423744228e+01 next 2.7e-8 dh +3.1e-14  steps 984 127 s
+  it 3 residual 2.39e-8 (points 2.5e-14 series 2.4e-8) -> 1.03e-22 step 1.000 of 2.73e-8 dh +3.082e-14 period 1.1324972345423805864e+01 next 1.1e-22 dh -3.2e-26  steps 984 107 s frozen
+SOLVED D 4 period 1.13249723454238058642698e+01 sol3_up.txt 476 s
