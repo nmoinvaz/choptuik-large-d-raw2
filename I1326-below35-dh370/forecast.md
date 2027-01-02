@@ -106,3 +106,5 @@ Task from t5: s5 at 3.4 on G1 (n0 20 nn 24 nf 18 k 50) and at 3.45 on n0 32 nn 3
 F20: each moved start converges (residual under 1e-13) to the unmoved period within 1e-9 at 3.4 (G1 ...2104897) and within 1e-9 at 3.45 (G3 ...89710), in 6 to 12 Newton steps
   (the start residual is around 1 to 10); time per solve 1 to 2 hours on 2 threads. If one climbs to another solution or fails, its log says NOT SOLVED and the table leaves that D unaccepted.
 F21: flow_period.py table then accepts s5 at 3.4 (grids G1 nn 24, G2/G3 nn 30, moved both sides) with error 2.6e-9, and at 3.45 with error 6.8e-7 over all logs (the n0 26 row), 7.8e-9 without it.
+
+Scored 2027-01-02 12:10 UTC: F20 confirmed at 3.4 (ends within 1.5e-17 of the unmoved G1; 3 steps, 1600 s). At 3.45 the moved starts converge in 3 steps but end 6.9e-8 above the unmoved G3 (not within 1e-9): refuted. F21: the table accepts both D (true); errors 2.6e-9 and 6.8e-7 (7.8e-8 without n0 26). Correction of F19's number: +7.8e-8.
