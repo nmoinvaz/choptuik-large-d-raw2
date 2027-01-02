@@ -3,7 +3,7 @@ import csv, glob, os, re, shutil
 
 O = "C:/Users/nathan/Source/out-tailfac"
 R = f"{O}/raw2/I1326-tailfac-win2"
-VOID = re.compile(r"^(r1/|r28/.*11\.4376)")
+VOID = re.compile(r"^(r1/|r28/.*11\.4376|r38/.*11\.4376_a0\.85)")
 rows = []
 for d in sorted(glob.glob(f"{O}/r[0-9]*"), key=lambda p: int(p.rsplit("r", 1)[1])):
     r = os.path.basename(d)
