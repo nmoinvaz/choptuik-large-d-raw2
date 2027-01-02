@@ -1,0 +1,59 @@
+pass  13 runs of kind tuned
+FAIL  n_e0_J160: J 160, replaced by n_e0_J320 and not judged; bar: n_e0_J320 is judged and finer
+FAIL  n_e0_J240: J 240, replaced by n_e0_J320 and not judged; bar: n_e0_J320 is judged and finer
+FAIL  p_m2_J240: J 240, replaced by p_m2_J320 and not judged; bar: p_m2_J320 is judged and finer
+pass  n_m2_J160: J 160, p -7.4333792185659338370204410929781671452859351892517031574257e-09, disperse below, collapse above, ends share 10 zeros; bar: 8
+pass  n_m2_J160 lo: near solution 2 at 1 zeros, then on solution 1 for 7 half periods (zeros 4 to 10): gap ratio 0.1787, largest 2m/r 0.5329, least distance 5.7e-04; bar: 3 half periods
+pass  n_m2_J160 hi: near solution 2 at 1 zeros, then on solution 1 for 7 half periods (zeros 4 to 10): gap ratio 0.1787, largest 2m/r 0.5329, least distance 5.7e-04; bar: 3 half periods
+pass  n_m2_J160: the ends separate by 99.85 per half period (median of 4 steps), solution 1's growing mode 100.15: -0.31%, bar 2 %
+pass  n_m2_J240: J 240, p -7.3939694708783766711489412399525732188043141469071570817565e-09, disperse below, collapse above, ends share 10 zeros; bar: 8
+pass  n_m2_J240 lo: near solution 2 at 1 zeros, then on solution 1 for 7 half periods (zeros 4 to 10): gap ratio 0.1786, largest 2m/r 0.5328, least distance 6.5e-06; bar: 3 half periods
+pass  n_m2_J240 hi: near solution 2 at 1 zeros, then on solution 1 for 7 half periods (zeros 4 to 10): gap ratio 0.1786, largest 2m/r 0.5328, least distance 7.2e-06; bar: 3 half periods
+pass  n_m2_J240: the ends separate by 100.17 per half period (median of 4 steps), solution 1's growing mode 100.15: +0.01%, bar 2 %
+pass  n_m2e3_J160: J 160, p -1.1475181563476056768334733878406326986856156277313456612778e-05, disperse below, collapse above, ends share 11 zeros; bar: 8
+pass  n_m2e3_J160 lo: near solution 2 at 0 zeros, then on solution 1 for 7 half periods (zeros 5 to 11): gap ratio 0.1785, largest 2m/r 0.5328, least distance 4.9e-04; bar: 3 half periods
+pass  n_m2e3_J160 hi: near solution 2 at 0 zeros, then on solution 1 for 7 half periods (zeros 5 to 11): gap ratio 0.1785, largest 2m/r 0.5328, least distance 4.9e-04; bar: 3 half periods
+pass  n_m2e3_J160: the ends separate by 100.14 per half period (median of 4 steps), solution 1's growing mode 100.15: -0.01%, bar 2 %
+pass  n_m2e3_J240: J 240, p -1.1475147898039207028505602455662348255972944940357659146163e-05, disperse below, collapse above, ends share 11 zeros; bar: 8
+pass  n_m2e3_J240 lo: near solution 2 at 0 zeros, then on solution 1 for 7 half periods (zeros 5 to 11): gap ratio 0.1786, largest 2m/r 0.5328, least distance 2.5e-06; bar: 3 half periods
+pass  n_m2e3_J240 hi: near solution 2 at 0 zeros, then on solution 1 for 7 half periods (zeros 5 to 11): gap ratio 0.1786, largest 2m/r 0.5328, least distance 2.5e-06; bar: 3 half periods
+pass  n_m2e3_J240: the ends separate by 100.16 per half period (median of 4 steps), solution 1's growing mode 100.15: +0.00%, bar 2 %
+pass  n_m2e3_J240_wide: J 240, p -1.1475056812702479030279628808197023094603357195495785158147e-05, disperse below, collapse above, ends share 11 zeros; bar: 8
+pass  n_m2e3_J240_wide lo: near solution 2 at 0 zeros, then on solution 1 for 7 half periods (zeros 5 to 11): gap ratio 0.1786, largest 2m/r 0.5327, least distance 6.5e-04; bar: 3 half periods
+pass  n_m2e3_J240_wide hi: near solution 2 at 0 zeros, then on solution 1 for 7 half periods (zeros 5 to 11): gap ratio 0.1786, largest 2m/r 0.5327, least distance 5.0e-04; bar: 3 half periods
+pass  n_m2e3_J240_wide: the ends separate by 100.13 per half period (median of 4 steps), solution 1's growing mode 100.15: -0.03%, bar 2 %
+pass  n_m3_J160: J 160, p -1.0474018868716072323212541094729375654101469713356408602277e-08, disperse below, collapse above, ends share 10 zeros; bar: 8
+pass  n_m3_J160 lo: near solution 2 at 1 zeros, then on solution 1 for 6 half periods (zeros 5 to 10): gap ratio 0.1785, largest 2m/r 0.5329, least distance 1.5e-03; bar: 3 half periods
+pass  n_m3_J160 hi: near solution 2 at 1 zeros, then on solution 1 for 6 half periods (zeros 5 to 10): gap ratio 0.1785, largest 2m/r 0.5329, least distance 1.5e-03; bar: 3 half periods
+pass  n_m3_J160: the ends separate by 101.23 per half period (median of 3 steps), solution 1's growing mode 100.15: +1.07%, bar 2 %
+pass  n_m3_J240: J 240, p -1.0434564174986383942161159481944361610628994482894492827366e-08, disperse below, collapse above, ends share 10 zeros; bar: 8
+pass  n_m3_J240 lo: near solution 2 at 1 zeros, then on solution 1 for 6 half periods (zeros 5 to 10): gap ratio 0.1789, largest 2m/r 0.5330, least distance 6.9e-03; bar: 3 half periods
+pass  n_m3_J240 hi: near solution 2 at 1 zeros, then on solution 1 for 6 half periods (zeros 5 to 10): gap ratio 0.1789, largest 2m/r 0.5330, least distance 6.9e-03; bar: 3 half periods
+pass  n_m3_J240: the ends separate by 100.54 per half period (median of 3 steps), solution 1's growing mode 100.15: +0.39%, bar 2 %
+pass  p_m2e3_J240: J 240, p -8.5799447409931191653505354813713531054369794893204807896773e-05, disperse below, collapse above, ends share 11 zeros; bar: 8
+pass  p_m2e3_J240 lo: near solution 2 at 0 zeros, then on solution 1 for 7 half periods (zeros 5 to 11): gap ratio 0.1786, largest 2m/r 0.5327, least distance 1.3e-04; bar: 3 half periods
+pass  p_m2e3_J240 hi: near solution 2 at 0 zeros, then on solution 1 for 7 half periods (zeros 5 to 11): gap ratio 0.1786, largest 2m/r 0.5327, least distance 1.3e-04; bar: 3 half periods
+pass  p_m2e3_J240: the ends separate by 100.09 per half period (median of 4 steps), solution 1's growing mode 100.15: -0.06%, bar 2 %
+pass  p_m3_J320: J 320, p -1.499641359007000022651448807694479553808428723192920897102e-08, disperse below, collapse above, ends share 12 zeros; bar: 8
+pass  p_m3_J320 lo: near solution 2 at 1 zeros, then on solution 1 for 3 half periods (zeros 10 to 12): gap ratio 0.1793, largest 2m/r 0.5328, least distance 1.3e-03; bar: 3 half periods
+pass  p_m3_J320 hi: near solution 2 at 1 zeros, then on solution 1 for 3 half periods (zeros 10 to 12): gap ratio 0.1793, largest 2m/r 0.5328, least distance 1.3e-03; bar: 3 half periods
+pass  p_m3_J320: the ends separate by 100.13 per half period (median of 4 steps), solution 1's growing mode 100.15: -0.03%, bar 2 %
+pass  s1_e0_J160: J 160, p 4.3785989262559243779037939051851890945496771855901983935605e-09, disperse below, collapse above, ends share 13 zeros; bar: 8
+pass  s1_e0_J160 lo: near solution 2 at 0 zeros, then on solution 1 for 12 half periods (zeros 2 to 13): gap ratio 0.1786, largest 2m/r 0.5328, least distance 4.0e-04; bar: 3 half periods
+pass  s1_e0_J160 hi: near solution 2 at 0 zeros, then on solution 1 for 12 half periods (zeros 2 to 13): gap ratio 0.1786, largest 2m/r 0.5328, least distance 4.0e-04; bar: 3 half periods
+pass  s1_e0_J160: the ends separate by 100.04 per half period (median of 3 steps), solution 1's growing mode 100.15: -0.11%, bar 2 %
+pass  s1_e0_J160: the strength of a start on solution 1 is 4.38e-09 (bar 3e-5)
+pass  s1_e0_J240: J 240, p -2.1889289319619109012592176581595605291571135443650930208577e-15, disperse below, collapse above, ends share 13 zeros; bar: 8
+pass  s1_e0_J240 lo: near solution 2 at 0 zeros, then on solution 1 for 12 half periods (zeros 2 to 13): gap ratio 0.1786, largest 2m/r 0.5328, least distance 9.5e-08; bar: 3 half periods
+pass  s1_e0_J240 hi: near solution 2 at 0 zeros, then on solution 1 for 12 half periods (zeros 2 to 13): gap ratio 0.1786, largest 2m/r 0.5328, least distance 9.5e-08; bar: 3 half periods
+pass  s1_e0_J240: the ends separate by 100.15 per half period (median of 3 steps), solution 1's growing mode 100.15: -0.01%, bar 2 %
+pass  s1_e0_J240: the strength of a start on solution 1 is -2.19e-15 (bar 3e-5)
+pass  s1_m1_J160: J 160, p -0.0018313609931241855239632927166278716834199667371882176114191, disperse below, collapse above, ends share 13 zeros; bar: 8
+pass  s1_m1_J160 lo: near solution 2 at 0 zeros, then on solution 1 for 12 half periods (zeros 2 to 13): gap ratio 0.1786, largest 2m/r 0.5328, least distance 3.8e-04; bar: 3 half periods
+pass  s1_m1_J160 hi: near solution 2 at 0 zeros, then on solution 1 for 12 half periods (zeros 2 to 13): gap ratio 0.1786, largest 2m/r 0.5328, least distance 3.8e-04; bar: 3 half periods
+pass  s1_m1_J160: the ends separate by 100.08 per half period (median of 3 steps), solution 1's growing mode 100.15: -0.07%, bar 2 %
+pass  s1_m1_J240: J 240, p -0.0018313653938004541640626888637418675862622347841456933191576, disperse below, collapse above, ends share 13 zeros; bar: 8
+pass  s1_m1_J240 lo: near solution 2 at 0 zeros, then on solution 1 for 12 half periods (zeros 2 to 13): gap ratio 0.1786, largest 2m/r 0.5328, least distance 1.1e-06; bar: 3 half periods
+pass  s1_m1_J240 hi: near solution 2 at 0 zeros, then on solution 1 for 12 half periods (zeros 2 to 13): gap ratio 0.1786, largest 2m/r 0.5328, least distance 1.1e-06; bar: 3 half periods
+pass  s1_m1_J240: the ends separate by 100.16 per half period (median of 3 steps), solution 1's growing mode 100.15: +0.00%, bar 2 %
+3 bars missed

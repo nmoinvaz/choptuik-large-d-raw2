@@ -18,13 +18,14 @@ notes/AIM_TUNE_D4.md.
 | `solution3/` | starts on solution 3, not solved |
 | `void/` | rounds that failed for a fault of the method or were replaced, each described in `forecast.md`; not used by any number |
 | `scripts/` | the shell and Python scripts of the runs and side checks; paths in them are those of the machine |
-| `check*.log` | `aim_tune_d4.py check` as committed and with each `--mutate=` |
+| `check*.log`, `c10_*.log` | `aim_tune_d4.py check` as committed and with each `--mutate=`; `c10_*` are on the final tables |
 | `forecast.md` | forecasts written before the runs, and their scores |
 
 Names of runs: `n_m<mode>_e<eps>` is solution 2 minus eps times its growing mode, `p_*` plus,
 `n_e0` with no mode, `s1_*` a start on or next to solution 1
 (the known case), `_J160`, `_J240` the grid.  `_T<name>` holds the end time fixed, `_turned` turns the sign of the
-horizon test (both controls).  `_wide` is data to 1.75 light cones with `--cut=1.1`, the setting of the `p_*` runs.
+horizon test (both controls).  `_wide` is data to 1.75 light cones with `--cut=1.1`, the setting of the `p_*` runs and of
+`n_e0_J320`.
 
 ## Commands
 
@@ -39,6 +40,11 @@ steps are in `runs/r6_p_m3_J320.log` (`scripts/dd320.sh`); a low-memory stop of 
 `scripts/msect.py` went on from its last bracket.  msect.py runs three bisection levels side by side along the serial
 path: `scripts/msect_test/compare.txt` shows it bit-identical to `border` on two cases, and different with its control
 `--mutate=swap`.  Its runs have the key `resumed` in `border.json`, and their bracket rows start where it did.
+
+`n_e0_J320` is `--J=320 --mode=1 --eps=0 --margin=1.75 --cut=1.1`.  The serial bisection
+(`runs/r6_n_e0_J320.log`) was too slow and went on side by side in three steps from the bracket reached: `runs/r7_*`
+(msect.sh), `runs/r8_*` (msect8.sh, a deadline that a file moves) and `runs/r9_*` (msect9.sh, tolerance 1e-31), with
+the brackets in `scripts/r*_starts.txt`.  Its `border.json` lists the steps of the last part only.
 
 `p_*` runs add `--margin=1.75 --cut=1.1`.  `--mid` is the float64 border, which the same command without `--dd`, `--mid=0 --width=1e-6` and `--tol` finds.
 `--dd` needs multidouble and gmpy2.

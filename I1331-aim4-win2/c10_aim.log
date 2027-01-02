@@ -1,0 +1,10 @@
+pass  2 runs of kind aim
+FAIL  n_m2e3_J160_Tearly: J 160, p -1.1471286645828137029341169681843524682161088985850358846738e-05, disperse below, collapse above, ends share 2 zeros; bar: 8
+FAIL  n_m2e3_J160_Tearly lo: near solution 2 at 0 zeros, then on solution 1 for 0 half periods; bar: 3 half periods
+FAIL  n_m2e3_J160_Tearly hi: near solution 2 at 0 zeros, then on solution 1 for 0 half periods; bar: 3 half periods
+FAIL  n_m2e3_J160_Tearly: no step of the difference between 1e-12 and 1e-3
+FAIL  n_m2e3_J160_Tlate: J 160, p -1.1475185452030226262020525502119109839051673429909079603056e-05, disperse below, collapse above, ends share 5 zeros; bar: 8
+FAIL  n_m2e3_J160_Tlate lo: near solution 2 at 0 zeros, then on solution 1 for 0 half periods; bar: 3 half periods
+FAIL  n_m2e3_J160_Tlate hi: near solution 2 at 0 zeros, then on solution 1 for 0 half periods; bar: 3 half periods
+FAIL  n_m2e3_J160_Tlate: no step of the difference between 1e-12 and 1e-3
+8 bars missed

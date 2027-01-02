@@ -1,0 +1,37 @@
+$ solver/matter/aim_tune_d4.py split --refs=C:/Users/nathan/Source/out-aim4/refs240/refs_J240.npz --J=320 --mode=3 --eps=1e-4 --margin=1.75 --cut=1.1 --p=-1.499417084938061e-08,-1.499417084938059e-08
+zero 1: gap 1.325e-01, the states differ by 3.4e-09
+zero 2: gap 2.744e-03, the states differ by 2.1e-08
+zero 3: gap 1.485e-04, the states differ by 2.3e-08
+zero 4: gap 3.437e-04, the states differ by 2.7e-08
+zero 5: gap 1.377e-03, the states differ by 3.5e-06
+lower: late at u 0.137244459, last 2m/r 0.7998
+upper: collapse at u 0.137244454, last 2m/r 0.8000
+no border: the two sides do not end apart
+exit 1
+$ solver/matter/aim_tune_d4.py split --refs=C:/Users/nathan/Source/out-aim4/refs240/refs_J240.npz --J=320 --mode=3 --eps=1e-4 --margin=1.75 --cut=2.2 --p=-1.4996412944778825e-08,-1.4996412944778822e-08
+zero 1: gap 1.325e-01, the states differ by 1.2e-09
+zero 2: gap 2.745e-03, the states differ by 1.2e-08
+zero 3: gap 1.486e-04, the states differ by 1.4e-08
+zero 4: gap 3.445e-04, the states differ by 1.8e-08
+zero 5: gap 1.379e-03, the states differ by 2.6e-06
+zero 6: gap 2.321e-04, the states differ by 3.0e-04
+zero 7: gap 4.204e-05, the states differ by 3.0e-02
+lower: disperse at u 0.137380574, last 2m/r 0.0000
+upper: collapse at u 0.137347586, last 2m/r 0.7998
+a border: one side disperses, the other forms a horizon
+exit 0
+$ solver/matter/aim_tune_d4.py split --refs=C:/Users/nathan/Source/out-aim4/refs240/refs_J240.npz --J=320 --mode=3 --eps=1e-4 --margin=1.75 --cut=2.2 --p=-1.4996412944778825e-08,-1.4996412944778822e-08 --mutate=same
+zero 1: gap 1.325e-01, the states differ by 0.0e+00
+zero 2: gap 2.745e-03, the states differ by 0.0e+00
+zero 3: gap 1.486e-04, the states differ by 0.0e+00
+zero 4: gap 3.445e-04, the states differ by 0.0e+00
+zero 5: gap 1.379e-03, the states differ by 0.0e+00
+zero 6: gap 2.321e-04, the states differ by 0.0e+00
+zero 7: gap 4.204e-05, the states differ by 0.0e+00
+zero 8: gap 7.228e-06, the states differ by 0.0e+00
+zero 9: gap 2.476e-06, the states differ by 0.0e+00
+lower: disperse at u 0.137380574, last 2m/r 0.0000
+upper: disperse at u 0.137380574, last 2m/r 0.0000
+no border: the two sides do not end apart
+exit 1
+00:19

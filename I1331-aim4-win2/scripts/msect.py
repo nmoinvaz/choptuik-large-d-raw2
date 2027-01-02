@@ -7,7 +7,7 @@
 CODE is the folder solver/matter that holds aim_tune_d4.py.  The path through the bisection is the serial one: each level
 takes the midpoint of the bracket that the level above left, and the points off the path are thrown away.  border.json,
 lo.npz and hi.npz are written as `border` writes them.  --until stops the bisection at that clock time and writes the
-final runs from the bracket reached.  --mutate=swap takes the wrong half at the third step (a control for compare).
+final runs from the bracket reached; a file `until` in the run's folder, holding an epoch time, overrides it.  --mutate=swap takes the wrong half at the third step (a control for compare).
 Needs no long double."""
 import json
 import os
@@ -95,7 +95,9 @@ def main(argv):
         ends = [ex.submit(run, p) for p in (lo, hi)]
         first = True
         while True:
-            live = hi - lo > tol and time.time() < until
+            moved = os.path.join(out, "until")
+            stop = float(open(moved).read()) if os.path.exists(moved) else until
+            live = hi - lo > tol and time.time() < stop
             points = tree(lo, hi, 2 if first else depth) if live else []
             jobs = {str(p): ex.submit(run, p) for p in points}
             if first:
