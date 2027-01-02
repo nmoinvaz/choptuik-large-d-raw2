@@ -1,0 +1,7 @@
+on the line: [ 7.66000000e+00 -1.45859307e-04  4.07369247e-04] True lam +4.3269e-04
+step [ 7.66100000e+00 -1.49590659e-04  4.17790507e-04] True
+Traceback (most recent call last):
+  File "track.py", line 13, in <module>
+    while time.time()-t0<tmax:
+          ^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'float' and 'str'

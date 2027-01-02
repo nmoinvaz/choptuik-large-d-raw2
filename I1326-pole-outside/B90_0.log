@@ -1,0 +1,26 @@
+start 3.4454513816537387 True
+D 3.5598 lam -1.6247e-03 amp 1.5384 Rmax 1.510 W/w-1 -0.18672 maxg 0.8300 maxF 3.163 h 0.250 t 5
+D 4.0500 lam -2.6363e-03 amp 1.6203 Rmax 1.515 W/w-1 -0.14343 maxg 0.8683 maxF 2.999 h 0.058 t 13
+D 5.0856 lam -1.0561e-03 amp 2.1260 Rmax 2.447 W/w-1 -0.06634 maxg 0.8991 maxF 3.679 h 0.250 t 20
+D 5.3674 lam -5.8029e-04 amp 2.3039 Rmax 3.015 W/w-1 -0.05150 maxg 0.9138 maxF 3.911 h 0.001 t 38
+D 5.3689 lam -5.7641e-04 amp 2.3117 Rmax 3.059 W/w-1 -0.05122 maxg 0.9145 maxF 3.916 h 0.002 t 42
+D 5.4251 lam -5.0258e-04 amp 2.3495 Rmax 3.211 W/w-1 -0.04871 maxg 0.9184 maxF 3.936 h 0.024 t 46
+D 5.7695 lam -1.7702e-04 amp 2.5929 Rmax 4.474 W/w-1 -0.03670 maxg 0.9415 maxF 3.969 h 0.041 t 55
+D 5.8181 lam -1.3944e-04 amp 2.6842 Rmax 5.155 W/w-1 -0.03558 maxg 0.9464 maxF 3.995 h 0.004 t 67
+D 5.8266 lam -1.2941e-04 amp 2.7464 Rmax 5.659 W/w-1 -0.03562 maxg 0.9482 maxF 4.050 h 0.008 t 74
+D 5.7921 lam -1.3945e-04 amp 2.7722 Rmax 5.912 W/w-1 -0.03666 maxg 0.9477 maxF 4.092 h 0.013 t 80
+D 5.8010 lam -1.3570e-04 amp 2.7890 Rmax 6.068 W/w-1 -0.03652 maxg 0.9482 maxF 4.119 h 0.006 t 88
+D 5.8314 lam -1.2383e-04 amp 2.8442 Rmax 6.485 W/w-1 -0.03598 maxg 0.9497 maxF 4.199 h 0.002 t 96
+D 5.7342 lam -1.5914e-04 amp 2.8798 Rmax 6.692 W/w-1 -0.03866 maxg 0.9467 maxF 4.462 h 0.008 t 104
+D 5.7397 lam -1.5748e-04 amp 2.8993 Rmax 6.826 W/w-1 -0.03858 maxg 0.9468 maxF 4.499 h 0.004 t 111
+D 5.9228 lam -9.7611e-05 amp 2.9300 Rmax 7.221 W/w-1 -0.03409 maxg 0.9527 maxF 4.277 h 0.050 t 115
+D 7.3829 lam -1.9577e-06 amp 3.2449 Rmax 9.449 W/w-1 -0.01219 maxg 0.9795 maxF 3.532 h 0.062 t 124
+bvp.py:61: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.0451438355845777e-17.
+  dz=sl.solve(B,f,overwrite_a=True,overwrite_b=True,check_finite=False); du=dz[:K*d].reshape(K,d); dp=dz[K*d:]
+D 7.3781 lam -1.9654e-06 amp 3.2423 Rmax 9.473 W/w-1 -0.01223 maxg 0.9795 maxF 3.519 h 0.003 t 136
+D 7.2381 lam -2.3233e-06 amp 3.2204 Rmax 9.491 W/w-1 -0.01356 maxg 0.9779 maxF 3.537 h 0.036 t 141
+D 7.1478 lam -2.2278e-06 amp 3.2133 Rmax 9.670 W/w-1 -0.01451 maxg 0.9768 maxF 3.556 h 0.001 t 159
+D 7.1975 lam -1.5439e-06 amp 3.2303 Rmax 9.868 W/w-1 -0.01401 maxg 0.9775 maxF 3.553 h 0.013 t 162
+*** zero near 7.4757: Delta 7.47342856 ok True W/w-1 -0.011486 maxF 3.5307 maxg 0.98072
+D 7.9221 lam +5.1732e-07 amp 3.3879 Rmax 10.599 W/w-1 -0.00827 maxg 0.9848 maxF 3.467 h 0.183 t 169
+D 9.9305 lam +2.2566e-07 amp 3.7027 Rmax 11.435 W/w-1 -0.00154 maxg 0.9945 maxF 2.814 h 0.004 t 188
