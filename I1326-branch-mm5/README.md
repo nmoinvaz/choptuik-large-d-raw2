@@ -10,5 +10,7 @@ not here.
 - scripts/: the shell files that started the runs, and trial scripts.
 - controls/: the tables that the mutated runs wrote. They are meant to be wrong.
 - share_parts/: one part per solution and M of miss_share.py run --keep. r1_void is void: its lists of orders were too
-  costly and the run was stopped. r3 holds r2's finished parts and the ones after them.
+  costly and the run was stopped. r3 holds r2's finished parts and the ones after them. r4 is the run the table is
+  made from; it was stopped after solution 12 at M 17, so 13, 14, 16 to 19 and 30 have no part. The bound at 320 bits
+  was stopped before it wrote a row.
 - proto/: first tries of the solver calls.

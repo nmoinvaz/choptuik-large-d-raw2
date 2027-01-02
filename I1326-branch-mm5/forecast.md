@@ -44,3 +44,18 @@ foreseen; wall time under 10 min (held).
 
 ## Written 2027-01-01 23:27 UTC, before the bound run (6 points, 1 process, machine at load 34)
 - 60 to 100 min; radius 1/L near 1e-15 at every point, norm at half of it below 1.
+
+## Written 2027-01-02 00:23 UTC, before the bound at 320 bits
+- At (5.5, -2.4) 212 bits do not place the root (last Newton step 9.5e-21, radius 1.1e-20). At 320 bits the norm at half the radius is below 0.5 there and at (5.5, 2.4). 30 min.
+
+## Scores, written 2027-01-02 00:35 UTC
+- Scan: 25 min forecast, about 38 taken. One distinct solution at every point (held). Size 3 starts fall to 70% at worst.
+- Bound, first forecast: 40 min, norm below 1 at 30 points: run at 6 points only, about 53 min.
+- Pilot at solution 20: 9 min forecast, 12.4 taken.
+- A: places agree within 1% (held). Wall 25 min forecast, about 80 with the zeros. Zeros within 0.01 of 8, 9, 10: only at M 21.
+- C, first: 0.73 at 15 read 0.720 (within 0.02); 0.78 at 20 read 0.770, not settled; 30 not read.
+- Formula forecast: within 0.02 at 15 (0.018, held); at 20 off by 0.023 (refuted, unsettled); 30 not read.
+- Late line: 9, 10, 11 read 0.63, 0.65, 0.67, not within 0.02 of 0.61, 0.63, 0.65 at every number (off by 0.02 to 0.023).
+- Share table: settled for 2..20 refuted for 2..5 and 20. Within 0.03 of the formula held for every settled one (0.021 at most).
+- Bound at 6 points: radius near 1e-15 refuted (1e-20 to 1e-3); norm below 1 refuted at one point.
+- Bound at 320 bits: not scored, stopped at 00:32 before a row.

@@ -1,2 +1,19 @@
 2027-01-01 23:27:46 start
 (3.5, 1.2): radius 1.8087e-15, norm at half of it 0.2314
+(0.5, -2.4): radius 1.7185e-09, norm at half of it 0.2172
+(5.5, 2.4): radius 3.4065e-19, norm at half of it 0.6389
+(0.5, 2.4): radius 1.4190e-03, norm at half of it 0.2240
+(5.5, -2.4): radius 1.1125e-20, norm at half of it 7.6567
+(3.5, 0.0): radius 6.5406e-16, norm at half of it 0.2202
+radius 1/L in units of each harmonic: 1.11e-20 to 1.42e-03
+norm of I - J^-1 DF at half of it: at most 7.657
+FAIL: not below 1 at 1 points [(5.5, -2.4)]
+exit 1
+2027-01-02 00:20:35
+2027-01-02 00:20:35 far
+(3.5, 1.2): radius 1.8087e-15, norm at half of it 13.8833
+radius 1/L in units of each harmonic: 1.81e-15 to 1.81e-15
+norm of I - J^-1 DF at half of it: at most 13.883
+FAIL: not below 1 at 1 points [(3.5, 1.2)]
+exit 1
+2027-01-02 00:26:08

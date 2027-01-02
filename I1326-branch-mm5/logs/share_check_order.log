@@ -1,0 +1,35 @@
+2027-01-02 00:27:25 start --mutate=order
+planted shares 0 and 0.5 at solution 3: read 0.0000 0.5000 ok
+planted shares 0 and 0.5 at solution 8: read 0.0000 0.5000 ok
+planted shares 0 and 0.5 at solution 15: read 0.0000 0.5000 ok
+planted shares 0 and 0.5 at solution 20: read 0.0000 0.5000 ok
+linearized recursion against differences: 1.1e-89 ok
+solution 5, M 13, orders [44, 48, 52]: 0.6368 0.4622 0.4604; stored last 0.4820 FAIL
+solution 10, M 13, orders [35, 38, 42]: 0.9772 0.9704 0.9622; stored last 0.6371 FAIL
+solution 12, M 17, orders [40, 44, 48]: 0.9790 0.9715 0.9647; stored last 0.6843 FAIL
+solution  M  share  over orders  over M  plain coords  formula  1 - 13.5/omega^2  settled
+       1 17  0.327        0.098   0.000         0.288    0.210             0.076  no (sense 1)
+       2 17  0.397        0.179   0.000         0.314    0.320             0.235  no (sense 1)
+       3 17  0.344        0.089   0.000         0.395    0.394             0.344  no (sense 1)
+       4 17  0.484        0.055   0.000         0.451    0.449             0.423  no (sense 1)
+       5 17  0.483        0.037   0.001         0.508    0.494             0.484  no (sense 1)
+       6 17  0.530        0.019   0.002         0.548    0.530             0.532  yes (sense 1)
+       7 17  0.568        0.016   0.002         0.574    0.560             0.572  yes (sense 1)
+       8 17  0.595        0.016   0.005         0.605    0.587             0.604  yes (sense 1)
+       9 17  0.630        0.011   0.000         0.626    0.609             0.632  yes (sense 1)
+      10 17  0.649        0.006   0.012         0.645    0.629             0.656  yes (sense 1)
+      11 17  0.663        0.008   0.003         0.672    0.647             0.676  yes (sense 1)
+      12 17  0.684        0.001   0.006         0.677    0.663             0.695  yes (sense 1)
+      15 21  0.720        0.008   0.000         0.718    0.702             0.738  yes (sense 1)
+      20 21  0.770        0.006   0.114         0.767    0.747             0.787  no (sense 1)
+solution 6: formula 0.5298, read 0.5303 ok
+solution 7: formula 0.5604, read 0.5680 ok
+solution 8: formula 0.5866, read 0.5948 ok
+solution 9: formula 0.6094, read 0.6301 ok
+solution 10: formula 0.6293, read 0.6487 ok
+solution 11: formula 0.6470, read 0.6635 ok
+solution 12: formula 0.6628, read 0.6843 ok
+solution 15: formula 0.7016, read 0.7199 ok
+FAIL: 3
+exit 1
+2027-01-02 00:27:51
