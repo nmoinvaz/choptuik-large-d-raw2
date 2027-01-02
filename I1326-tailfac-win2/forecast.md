@@ -56,3 +56,9 @@ Written before the values at omega 9.996, 11.4376 and 6.6 above 0.87 exist.  Tim
 Error of the period in per cent, either K form: 10: 0.2; 15: 0.15; 24: 0.1; 33: 0.08; 45: 0.08; 60: 0.3 (its omega, 12.35, lies
 past the last table omega 11.44).  Against tau = 1: +6.3, +4.2, +2.5, +1.72, +1.13, +0.71.
 A guess from an error of 0.05 rad in the angle of tau and the interpolation in omega, not a bound.
+## 04:24 scored: omega 9.996 at 0.87
+(-3.55, -1.42) from J 340 and 360, M 21, against the forecast (-3.885, -1.49): ln misses by +0.33, angle by +0.07.
+## 05:05 scored: step 5 on the table of this time
+With a spline in alpha^2 the misses were 0.15 to 1.07 per cent (the spline gave ln tau = +4 at omega 9.65): forecast FAILED.
+With the weighted cubic of ln R, 10, 15, 24, 33: +0.25, +0.23, +0.16, +0.10 (forecast 0.2, 0.15, 0.1, 0.08: met within a
+factor 1.6); 45, 60: +0.03, -0.04, before the states at omega 11.4376 and 12 are in.
