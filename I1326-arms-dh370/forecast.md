@@ -24,7 +24,7 @@ Cost goes as M^2 J^2 at fixed words. The words go up with J (more integer words)
 - The source's angle stays at -1/4 turn within 0.01.
 - Digits lost at solution 20: about 30 at 1e-20 and 1e-25 (the value of LADDER_LAW.md for J 185).
 
-## Tested from the coordinator (written before any solve)
+## Tested by another agent (written before any solve)
 
 - ln|K| is a line in ell with slope 1.54 from solution 1 to 28 and goes on.
 - The tail factor's ln is -3.4 at 50 and -2.0 at 100, each within 0.15 (a line in ln omega gives -3.0 and -1.3).
