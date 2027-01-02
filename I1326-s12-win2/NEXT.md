@@ -19,6 +19,7 @@ Two detached runners (started with WMI, no terminal), running `detached.py` in o
 D20M121J was started by a session's shell and its runner only waits for it.  If it dies without an `exit` line, the
 runner starts it again from the beginning.  D20M121off and D21M113 are started by their runners.
 D 21 at J 3000 ended at 06:50 UTC: 4.016059976809, -2.7e-8 from J 2700.
+D20M121J ended at 07:23 UTC: PASS, 4.217615688264, -4.0e-10 from J 3400.
 `check_D20M121off.log` is an empty directory on purpose: it stops the old shell from starting that job a second time.
 
 - Log of the runners: `detached.log`.
@@ -41,6 +42,6 @@ If D20M121J or D20M121off fails, D = 20 is not accepted and `notes/PHASE_LEFT.md
 
 1. From the code's root, with R = the raw folder: copy the new logs and states there (`raw_collect.py`), then
    `python3 solver/inner_conv/s12_walk.py low R --write` and `python3 solver/inner_conv/s12_forecast.py score --write`.
-2. In section 6 of `notes/PHASE_LEFT.md` add the two M 121 rows to the table and remove the sentence "The moved start
-   was run at M = 97 and J = 3400."  `note6.py` in out-s12 builds the section from `section6_draft.md` and the CSVs.
+2. In section 6 of `notes/PHASE_LEFT.md` add the moved start's row to the table and change the sentence "The moved
+   start was run at M = 97."  `note6.py` in out-s12 builds the section from `section6_draft.md` and the CSVs.
 3. Not done: harmonic steps at D = 23 to 24.5; the chain solver below D 25.
