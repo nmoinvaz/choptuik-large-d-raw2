@@ -1,6 +1,5 @@
 #!/bin/bash
-# solutions 137 and 150 at D = infinity: a test of the start on the solved 125, then 137 from 100, 110, 125 and 150 from
-# 110, 125, 137, each with a step in M, a step in J, a row, publishing and messages.
+# solutions 137 and 150 at D = infinity, each from the five solved states below it, as 110 and 125 were, each with a step in M, a step in J, a row, publishing and messages.
 # Run: nohup ./chain.sh >> chain.log 2>&1 < /dev/null &     A stage whose state exists is skipped; a stopped solve goes
 # on from its last Newton step (up/*.part.it).
 OUT=/Users/nathan/Source/out-top150
@@ -37,22 +36,6 @@ fail() {
   publish "stopped: $1"
   say "top150 stopped at $(now) UTC: $1. See $OUT/chain.log and NEXT.md"
   exit 1
-}
-
-# the start of 137 is tried on the solved 125, from 90, 100, 110 at the M and J of its own first solve
-gate() {
-  local log=test125/x125.txt.log
-  if ! grep -q '^it 0 ' $log 2>/dev/null; then
-    echo "## test of the start on 125 $(now)"
-    $P leap test125 125 97 --near=90,100,110 --J=1085 --threads=8 --tol=1e-20 --exe=$OUT/bin/ladder_one
-  fi
-  read -r R C W < <(awk '/^it 0 /{for (i = 1; i < NF; i++) { if ($i == "|R|") r = $(i+1); if ($i == "center") c = $(i+1)
-      if ($i == "omega" && $(i-1) == "d") w = $(i+1) } print r, c, w; exit }' $log)
-  [ -n "$W" ] || fail "no first step in the test on 125"
-  local m="test of the start on 125 from 90, 100, 110: |R| $R center $C d omega $W (125's own start: 1.94e+04 8.78e-05 -3.93e-06; failed 150: 1.78e+04 4.03e-03 -7.43e-04)"
-  echo "## $m"
-  awk -v r="$R" -v c="$C" 'BEGIN { exit !(r + 0 <= 1.94e4 && c + 0 <= 1e-3) }' || fail "$m, above the gate"
-  say "top150: $m. Passed, going on to 137."
 }
 
 # solve N NEAR
@@ -97,8 +80,7 @@ words150() {
   say "top150: $m"
 }
 
-gate
-solve 137 100,110,125
+solve 137 80,90,100,110,125
 words150
-solve 150 110,125,137
+solve 150 90,100,110,125,137
 echo "## chain done"

@@ -1,8 +1,9 @@
 # top150: what to do with the result
 
 The solve of 150 straight from 100, 110, 125 failed at its second step (failed150/: fields 5.5e73, too large for the 4
-integer words).  chain.sh now tests the start on the solved 125, solves 137 from 100, 110, 125, then 150 from 110,
-125, 137.
+integer words).  The test of three states on the solved 125 (90, 100, 110) failed the
+gate too: center 2.1e-3.  chain.sh now solves 137 from 80, 90, 100, 110, 125, then 150 from 90, 100, 110, 125, 137:
+five states, as 110 and 125 were solved (center 8.0e-5, 8.8e-5).
 
 1. Compare omega with the dated forecasts: forecast.md here, and t5's own.
 2. The result for n (137, then 150) is omega on line 2 of up/nN_M113.txt.  The steps to M 113 (nN_M113 less nN_M105)
@@ -14,9 +15,8 @@ integer words).  chain.sh now tests the start on the solved 125, solves 137 from
    2>&1 < /dev/null &`.  A finished stage is skipped, a stopped solve goes on from up/*.part.it.  A Newton step that
    grows from one step to the next after the third is divergence: do not rerun it unchanged.
 
-Gate on the test of the start: |R| <= 1.94e4 (125's own start) and center <= 1e-3.  |R| alone does not separate a
-good start from a bad one: the failed start of 150 had 1.78e4.  Its center step was 4.0e-3, against 8.0e-5 (110) and
-8.8e-5 (125).
+Three states against five: the errors of omega and A at the start do not tell them apart, the first center step does.
+|R| does not either: the failed start of 150 had 1.78e4, below 125's 1.94e4.
 
 Code: src/ is solver/inner_conv of commit bfe9cdbf7 (branch wip/i1326-k500: main's ladder plus the iterate saved after
 each step, not merged).  bin/ladder sha256 1ca33ed2f792...; words 8,4; 8 threads at nice 10.

@@ -18,3 +18,7 @@
 - omega(150) = 18.48848, unchanged
 - time: 1500 s a step; test of the start 0.4 h; 137 omega after about 17 steps (7 h), its checks 9 h more; 150 about
   17 h after that; 34 h in all
+
+## 2027-01-02 03:38, before any step at 137
+- the start is now from five states, 80, 90, 100, 110, 125 (omega 17.745091); the forecast of 03:15 stays
+- time: 137 omega about 7 h from now, its checks 9 h more, 150 about 17 h after that
