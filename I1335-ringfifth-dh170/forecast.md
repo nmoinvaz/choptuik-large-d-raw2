@@ -34,3 +34,15 @@ Written 2027-01-01 22:2x UTC. Basis: ring_count_rings.csv, ring_count_ends.csv, 
   fifth pair is there its ray has rotation 4 and its partner rotation between 4 and 4.12 + 0.1.
 - If the fifth pair is found at D 3.08 its end is read from the squared distance with D 3.08 and the next D; with one D
   only a bracket is quoted.
+
+## Added 2027-01-02 03:15 UTC, before any second-grid ring search
+- Bar for the second grid (G2, n0 26 nn 30 nf 22 k 60) against the first (G1), same rings, same D: relative difference of X and
+  of P below 1e-4, of the trace below 1e-3, and the same set of rings (pair 2 absent at D 3.515, present at D 3.507 and 3.45,
+  no pair 3 at D 3.45 in the window net). A ring set that differs, or a trace off by more than 1e-3, is reported as a grid
+  effect, and the end of pair 2 is then quoted with the spread between the grids.
+- Bar for the end of pair 2: fold orders 1 to 3 within 1e-3 of each other (met so far: 3.5087, 3.5086, 3.5086) and the solve at
+  D 3.5095 agrees with the fold, that is, no pair 2 there. If the pair is found at 3.5095, the fold is low by at least 5e-4
+  and the partner zero (3.5102) is the better estimate.
+- Pair 3 at D 3.45: ray turns at the end of each pair of solution 5 are about 3.25, 3.56, 4.23 (m = 0, 1, 2), and the pair 2 ray
+  gains about 5 turns per unit D at D 3.45 with a rising slope. Taking 4.9 ± 0.3 turns at the end of pair 3 puts its end at
+  D 3.37 ± 0.03, below 3.45: absent at 3.45, 80 %.
