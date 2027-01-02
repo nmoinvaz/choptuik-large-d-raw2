@@ -1,0 +1,12 @@
+walk along Re 0.003 and 253320, |Im| <= 8.991028, scalings 1.0 and 0.93, 48 pieces a side, 6 processes; 807 points read
+    point 1: z = 0.003+8.55787i, 20.08 s a point, 21 s in all
+    point 101: z = 0.003+6.31011i, 18.67 s a point, 321 s in all
+    point 201: z = 0.003+3.94528i, 16.52 s a point, 593 s in all
+    point 301: z = 0.003+1.6507i, 12.44 s a point, 837 s in all
+    point 401: z = 579.412+8.99103i, 11.87 s a point, 1111 s in all
+segment right: 4 steps, argument +0.000006, largest step 0.000, scalings differ by at most 0.0e+00
+segment top  : 236 steps, argument -7.507487, largest step 0.461, scalings differ by at most 7.2e-10
+segment left : 389 steps, argument +145.737558, largest step 0.697, scalings differ by at most 9.0e-10
+winding 44.000000: 44 eigenvalues in the rectangle, the list holds 44
+total 1261 s
+PASS walk_J210_M33_p48_line0.003

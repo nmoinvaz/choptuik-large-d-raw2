@@ -1,0 +1,25 @@
+== 19:57:47 n16 J153 M49 A
+series of c to power 153, harmonics +-98, at 350 bits in 19 s
+c and d as 50 x 50 blocks in 143 s
+rounded to double-double in 1 s; largest ball radius 8.3e-48, largest |c| 1, largest |d| 1
+block (153, 49), order 7700, omega 7.343210815543946, arrays in 162 s
+pair1 tj 0.7: lam 0.02089261735618798052 freq 1.05362948111501604854, step 2.3e-20, 37 factorizations, 426 s
+pair1 tj 0.85: lam 0.02089261735618798054 freq 1.05362948111501604860, step 3.6e-20, 39 factorizations, 533 s
+zero tj 0.7: lam -0.00000071305511822264 freq -0.00000000000000000001, step 4.6e-20, 37 factorizations, 586 s
+pair2 tj 0.7: lam 0.56492670764795924413 freq 2.08351020169007537491, step 8.0e-21, 10 factorizations, 179 s
+PASS n16_n16_M49_J153_M49_A, 1888 s, 3.27 GB
+== exit 0
+== 20:29:16 n16 J171 M41 B
+the block (171, 41) is larger than the state (171, 25)
+== exit 1
+== 20:29:17 n15 J145 M57 B
+series of c to power 145, harmonics +-114, at 339 bits in 29 s
+c and d as 58 x 58 blocks in 292 s
+rounded to double-double in 1 s; largest ball radius 1.4e-47, largest |c| 1, largest |d| 1
+block (145, 57), order 8468, omega 7.177616758005577, arrays in 322 s
+pair1 tj 0.7: lam 0.02579323104776689147 freq 1.05564737976142393219, step 4.6e-21, 3 factorizations, 77 s
+zero tj 0.7: lam -0.00000035090350936003 freq 0.00000000000000000000, step 3.1e-21, 4 factorizations, 95 s
+PASS n15_n15_M57_J145_M57_B, 494 s, 3.62 GB
+== exit 0
+== 20:37:32 n18 J169 M49 A
+series of c to power 169, harmonics +-114, at 371 bits in 43 s

@@ -1,0 +1,6 @@
+walk along Re 0.003 and 253320, |Im| <= 8.991028, scalings 1.0 and 0.93, 48 pieces a side, 1 processes; 0 points read
+    point 1: z = 253320+0i, 17.86 s a point, 19 s in all
+    point 101: z = 0.770824+8.99103i, 14.54 s a point, 1361 s in all
+    point 201: z = 0.003+0.0936565i, 15.75 s a point, 3057 s in all
+/Users/nathan/.local/share/uv/python/cpython-3.14.10-macos-aarch64-none/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-6u0jfs9u', '/mp-ua5fnnj6', '/mp-rueeprg5', '/mp-3o7hmw7c', '/mp-c5k84trf', '/mp-zzoca2wi'}
+  warnings.warn(

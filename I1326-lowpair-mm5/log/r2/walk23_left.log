@@ -1,0 +1,20 @@
+walk along Re -0.02 and 253320, |Im| <= 8.991028, scalings 1.0 and 0.93, 48 pieces a side, 6 processes; 0 points read
+    point 1: z = 253320+4.49551i, 19.44 s a point, 20 s in all
+    point 101: z = 0.48+8.99103i, 13.67 s a point, 287 s in all
+    point 201: z = -0.02+0.0936565i, 10.38 s a point, 498 s in all
+    point 301: z = -0.02+5.85353i, 12.04 s a point, 691 s in all
+    point 401: z = 262.298+8.99103i, 12.00 s a point, 884 s in all
+    point 501: z = -0.02+8.21836i, 12.30 s a point, 1081 s in all
+    point 601: z = -0.02+3.48871i, 12.38 s a point, 1285 s in all
+    point 701: z = 845.548+8.99103i, 11.33 s a point, 1476 s in all
+    point 801: z = -0.02+8.81542i, 20.05 s a point, 1741 s in all
+    point 901: z = -0.02+6.47401i, 11.01 s a point, 1944 s in all
+    point 1001: z = -0.02+4.13259i, 10.54 s a point, 2118 s in all
+    point 1101: z = -0.02+1.79118i, 10.98 s a point, 2298 s in all
+    point 1201: z = 751.791+8.99103i, 9.59 s a point, 2467 s in all
+segment right: 4 steps, argument +0.000006, largest step 0.000, scalings differ by at most 0.0e+00
+segment top  : 235 steps, argument -7.464727, largest step 0.502, scalings differ by at most 6.7e-10
+segment left : 395 steps, argument +161.402761, largest step 0.669, scalings differ by at most 7.5e-10
+winding 49.000000: 49 eigenvalues in the rectangle, the list holds 49
+total 2591 s
+PASS walk_J210_M33_p48_line-0.02

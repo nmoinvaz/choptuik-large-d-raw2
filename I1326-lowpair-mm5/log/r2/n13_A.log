@@ -1,0 +1,9 @@
+series of c to power 128, harmonics +-114, at 317 bits in 22 s
+c and d as 50 x 50 blocks in 125 s
+rounded to double-double in 1 s; largest ball radius 2.0e-47, largest |c| 1, largest |d| 1
+block (128, 49), order 6450, omega 6.830716826842501, arrays in 148 s
+pair1 tj 1.0: lam 0.036858073863 freq 1.060553302455, step 1.1e-12, 6 determinants, 39 s
+pair1 tj 0.93: lam 0.036858073863 freq 1.060553302455, step 2.3e-17, 4 determinants, 26 s
+zero tj 1.0: lam 0.000000436647 freq 0.000000000000, step 5.9e-10, 6 determinants, 44 s
+pair2 tj 1.0: lam 0.586414035030 freq 2.094807406445, step 2.8e-11, 6 determinants, 38 s
+PASS n13_n13_M57_J128_M49, 296 s, 0.55 GB
