@@ -53,3 +53,39 @@ At 4.5356 the solution has l 4.317. Going down at the slope seen above, ln K at 
 | M 41 within 0.01 of M 33 at 5.84 l 6.25 (p 0.9) | 0.001 | met |
 | at 5.84 three l within 0.08 at M 33 (p 0.5); within 0.03 (p 0.25) | 0.062 | first met, second missed |
 | ln K 2.51 +- 0.04 at 4.5356 l 4.7 (p 0.6) | 2.285 | missed |
+
+## omega 9.996 and 11.438 (written 03:21 UTC, before any of these solves)
+The solutions there have l 6.197 and 6.405 (sol_l.py), so l 5.3, 5.6, 5.9 are 0.3 to 1.1 below them, where the tail leads:
+the stored solve at omega 9.996, l 5.519 reads 32.6 with tau/source 2.2, which is not K. So the shapes are set above the
+solution by 0.3, 0.6, 0.9: l 6.5, 6.8, 7.1 at omega 9.996 and 6.7, 7.0, 7.3 at 11.438.
+- ln|K| at the middle shape: 4.80 +- 0.05 at 9.996, 5.13 +- 0.05 at 11.438.
+- The three l agree within 0.03: at 9.996 p = 0.6, at 11.438 p = 0.6. The dependence on l ends near omega 8.
+- Turns -0.25 +- 0.01 at both.
+- 33 harmonics against 41 at 11.438 differ by less than 0.02: p = 0.5.
+- The solver runs at these shapes as built: p = 0.6. One solve 10 to 40 min.
+
+## exp(-2 l) (written 03:22 UTC; the pilot at omega 11.438 l 7.3 was running, nothing of it read)
+ln|K| = L - C exp(-2 l), from `low_k.py level` (data/ladder_low_k_level.csv):
+
+| omega | L | C | best exponent |
+|---|---|---|---|
+| 3.0 | 1.714 | 8127 | none (0.05) |
+| 3.5 | 2.115 | 8250 | 0.65 |
+| 4.0 | 2.445 | 6977 | 1.55 |
+| 4.5356 | 2.759 | 5798 | 1.85 |
+| 5.1157 | 3.067 | 5887 | 1.40 |
+| 5.8409 | 3.452 | 9295 | none (0.05): the steps grow, 0.028 then 0.034 |
+| 7.9626 | 4.146 | -7456 | none: ln K falls, 4.202 at l 6.0 to 4.153 at 6.8 |
+
+So the form is good at 4.0 to 5.12 only, and the stored 7.9626 readings already go the other way. The size does not
+follow one power of omega: flat from 4.54 to 5.12, then 1.6 times at 5.84.
+
+What it gives, below the level, at the three shapes (rise of ln K from the first to the last):
+
+| omega | shapes | C of 4.5356 | C as omega^1.89 |
+|---|---|---|---|
+| 9.996 | 6.5, 6.8, 7.1 | 0.013, 0.007, 0.004 (rise 0.009) | 0.054, 0.030, 0.016 (rise 0.038) |
+| 11.438 | 6.7, 7.0, 7.3 | 0.009, 0.005, 0.003 (rise 0.006) | 0.047, 0.026, 0.014 (rise 0.033) |
+
+My own forecast: ln K moves by less than 0.03 over the three shapes at both (p 0.6, as above), and does not rise by the
+omega^1.89 amount (p 0.75).
