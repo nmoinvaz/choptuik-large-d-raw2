@@ -1,0 +1,13 @@
+sol/pr_s5_3.4_G1.txt D 3.4 start period 2.3225806653659960133e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [468, 451, 434, 417, 400, 383, 383, 383, 383, 383, 434, 502, 536, 587, 587, 536, 536, 536, 502, 468]
+  it 0 residual 2.75e-1 (points 2.8e-1 series 3.2e-4) -> 1.66e-1 step 0.250 of 1.71e-1 dh +1.558e-2 period 2.3233595490457925012e+01 next 1.1e-1 dh +1.0e-2  steps 2009 453 s
+  it 1 residual 1.66e-1 (points 1.7e-1 series 1.9e-4) -> 8.97e-2 step 0.500 of 7.11e-2 dh +5.989e-3 period 2.3239584266884852738e+01 next 2.5e-2 dh -6.2e-4  steps 2322 337 s
+  it 2 residual 8.97e-2 (points 9.0e-2 series 8.0e-5) -> 9.63e-2 step 0.250 of 9.27e-2 dh -6.816e-3 period 2.3236176160782993055e+01 next 7.1e-2 dh -5.3e-3  steps 2321 312 s
+  it 3 residual 9.63e-2 (points 9.6e-2 series 6.2e-5) -> 1.13e-1 step 0.500 of 5.89e-2 dh -5.616e-3 period 2.3230559978650452118e+01 next 3.1e-2 dh -3.2e-3  steps 2318 346 s
+  it 4 residual 1.13e-1 (points 1.1e-1 series 3.4e-5) -> 4.64e-2 step 1.000 of 2.35e-2 dh -2.531e-3 period 2.3225497229508236740e+01 next 3.2e-3 dh +8.4e-5  steps 2316 604 s
+  it 5 residual 4.64e-2 (points 4.6e-2 series 3.1e-5) -> 2.16e-3 step 1.000 of 5.85e-3 dh +2.768e-4 period 2.3226050890534222248e+01 next 2.6e-3 dh -1.5e-4  steps 2316 300 s
+  it 6 residual 2.16e-3 (points 2.2e-3 series 3.2e-7) -> 1.77e-4 step 1.000 of 2.52e-3 dh -1.604e-4 period 2.3225730116942232430e+01 next 4.2e-6 dh +7.4e-8  steps 2316 305 s
+  it 7 residual 1.77e-4 (points 1.8e-4 series 1.2e-7) -> 3.10e-8 step 1.000 of 4.71e-6 dh +4.979e-8 period 2.3225730216531281768e+01 next 5.2e-8 dh -3.0e-9  steps 2316 467 s frozen
+       same matrix: residual 7.32e-12 period 2.3225730210490059681e+01 next 2.1e-11
+       same matrix: residual 1.63e-15 period 2.3225730210489701932e+01 next 3.7e-15
+       same matrix: residual 2.77e-19 period 2.3225730210489701812e+01 next 5.3e-19
+SOLVED D 3.4 period 2.32257302104897018123987e+01 sol/s5_3.4_G1.txt 3165 s

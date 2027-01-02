@@ -1,0 +1,13 @@
+sol/pr_s4_3.3_G1.txt D 3.3 start period 1.9169650772858283483e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [366, 366, 366, 383, 417, 468, 536, 536, 536, 536, 502, 502, 468, 451, 434, 434, 400, 400, 383, 366]
+  it 0 residual 3.47e-1 (points 3.5e-1 series 5.1e-4) -> 2.82e-1 step 0.251 of 5.97e-1 dh +1.757e-2 period 1.9178483100648221821e+01 next 3.0e-1 dh +6.7e-3  steps 1994 236 s
+  it 1 residual 2.82e-1 (points 2.8e-1 series 4.4e-4) -> 1.45e-1 step 0.500 of 1.57e-1 dh -4.143e-3 period 1.9174340310570562538e+01 next 1.0e-1 dh -2.9e-3  steps 2190 257 s
+  it 2 residual 1.45e-1 (points 1.5e-1 series 2.3e-4) -> 8.41e-2 step 1.000 of 1.13e-1 dh -2.966e-3 period 1.9168408102124600395e+01 next 1.8e-2 dh -2.1e-5  steps 2184 227 s
+  it 3 residual 8.41e-2 (points 8.4e-2 series 5.8e-5) -> 4.52e-3 step 1.000 of 1.57e-2 dh +5.732e-4 period 1.9169554571703655170e+01 next 7.7e-3 dh -3.1e-4  steps 2224 230 s
+  it 4 residual 4.52e-3 (points 4.5e-3 series 4.7e-6) -> 1.74e-3 step 1.000 of 7.65e-3 dh -3.314e-4 period 1.9168891776135764019e+01 next 6.3e-5 dh -4.2e-7  steps 2224 231 s
+  it 5 residual 1.74e-3 (points 1.7e-3 series 6.6e-7) -> 1.62e-6 step 1.000 of 4.38e-5 dh -3.400e-7 period 1.9168891096127133419e+01 next 2.5e-6 dh -9.2e-8  steps 2224 224 s frozen
+       same matrix: residual 4.59e-9 period 1.9168890912280222822e+01 next 6.6e-9
+       same matrix: residual 6.45e-12 period 1.9168890912387622525e+01 next 1.7e-11
+       same matrix: residual 1.76e-14 period 1.9168890912387042937e+01 next 3.6e-14
+       same matrix: residual 2.67e-17 period 1.9168890912387043662e+01 next 7.4e-17
+       same matrix: residual 6.27e-20 period 1.9168890912387043660e+01 next 1.5e-19
+SOLVED D 3.3 period 1.91688909123870436598108e+01 sol/s4_3.3_G1.txt 1465 s
