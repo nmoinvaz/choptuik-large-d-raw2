@@ -1,0 +1,12 @@
+sol/st_5_3.475_G1.txt D 3.475 start period 2.2551604305931804529e+01 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [451, 434, 417, 400, 383, 383, 366, 366, 366, 383, 434, 502, 536, 536, 536, 536, 536, 502, 468, 468]
+  it 0 residual 5.63e-1 (points 5.6e-1 series 8.0e-4) -> 6.38e-1 step 0.033 of 9.19e0 dh -1.817e-1 period 2.2539747247510099797e+01 next 6.8e0 dh -1.4e-1  steps 1921 565 s
+  it 1 residual 6.38e-1 (points 6.4e-1 series 1.1e-3) -> 6.48e-1 step 0.084 of 3.56e0 dh -2.770e-2 period 2.2535081605335862021e+01 next 3.2e0 dh -2.5e-2  steps 2089 586 s
+  it 2 residual 6.48e-1 (points 6.5e-1 series 1.2e-3) -> 6.90e-1 step 0.065 of 4.61e0 dh -3.112e-2 period 2.2531028031900845586e+01 next 4.3e0 dh -2.9e-2  steps 2098 613 s
+  it 3 residual 6.90e-1 (points 6.9e-1 series 1.3e-3) -> 6.87e-1 step 0.048 of 6.22e0 dh -3.630e-2 period 2.2527526402507603573e+01 next 5.9e0 dh -3.5e-2  steps 2117 654 s
+  it 4 residual 6.87e-1 (points 6.9e-1 series 1.4e-3) -> 7.43e-1 step 0.036 of 8.42e0 dh -4.151e-2 period 2.2524568100118275634e+01 next 8.1e0 dh -4.0e-2  steps 2119 571 s
+  it 5 residual 7.43e-1 (points 7.4e-1 series 1.5e-3) -> 7.67e-1 step 0.024 of 1.24e1 dh -4.860e-2 period 2.2522211498601262656e+01 next 1.2e1 dh -4.8e-2  steps 2122 639 s
+  it 6 residual 7.67e-1 (points 7.7e-1 series 1.6e-3) -> 8.14e-1 step 0.016 of 1.83e1 dh -6.015e-2 period 2.2520240716209288792e+01 next 1.8e1 dh -5.9e-2  steps 2127 543 s
+  it 7 residual 8.14e-1 (points 8.1e-1 series 1.7e-3) -> 8.59e-1 step 0.011 of 2.69e1 dh -8.065e-2 period 2.2518443697664353783e+01 next 2.6e1 dh -8.0e-2  steps 2127 496 s
+  it 8 residual 8.59e-1 (points 8.6e-1 series 1.8e-3) -> 9.17e-1 step 0.008 of 3.87e1 dh -1.152e-1 period 2.2516659377936136521e+01 next 3.8e1 dh -1.1e-1  steps 2173 504 s
+  it 9 residual 9.17e-1 (points 9.2e-1 series 2.3e-3) -> 9.38e-1 step 0.005 of 5.83e1 dh -1.636e-1 period 2.2514976650987724050e+01 next 5.8e1 dh -1.6e-1  steps 2168 509 s
+NOT SOLVED D 3.475 period 2.25149766509877240498614e+01 sol/w5_3.475_G1.txt 5775 s
