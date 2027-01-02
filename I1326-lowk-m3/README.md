@@ -11,5 +11,6 @@ Machine: macbook-air-m3. Issue: https://github.com/nmoinvaz/choptuik-large-d/iss
 - `forecast.md`: the forecasts with their scores.
 - The stored states it started from are in I1326-law-mm5 and I1326-law2-mm5 of choptuik-large-d-raw.
 
-At omega 9.9960 and 11.4376 the solves with J = 332 and 445 only carry the amplitude to the shape. Their powers do not
-reach the range the tail formula covers, so read the ones with J = 480 and more.
+At omega 9.9960 and 11.4376 the reading keeps only powers with S/S0 <= 0.72, and one value needs S/S0 from 0.72 down to
+0.59 or so.  S/S0 at the top power falls as J grows.  The solves with J = 332 and 445, J = 480 at omega 9.9960 and J = 600
+at omega 11.4376 stop at S/S0 0.70 or higher: they hold the state and give no value of ln K.  Take the larger J.
