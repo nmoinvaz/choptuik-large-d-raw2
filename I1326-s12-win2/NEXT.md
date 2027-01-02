@@ -42,6 +42,8 @@ If D20M121J or D20M121off fails, D = 20 is not accepted and `notes/PHASE_LEFT.md
 
 1. From the code's root, with R = the raw folder: copy the new logs and states there (`raw_collect.py`), then
    `python3 solver/inner_conv/s12_walk.py low R --write` and `python3 solver/inner_conv/s12_forecast.py score --write`.
+D21M113 ended at 08:21 UTC: PASS, 4.016059957126, -2.0e-8 from M 105.  Only D20M121off still ran at that time.
+
 2. In section 6 of `notes/PHASE_LEFT.md` add the moved start's row to the table and change the sentence "The moved
    start was run at M = 97."  `note6.py` in out-s12 builds the section from `section6_draft.md` and the CSVs.
 3. Not done: harmonic steps at D = 23 to 24.5; the chain solver below D 25.
