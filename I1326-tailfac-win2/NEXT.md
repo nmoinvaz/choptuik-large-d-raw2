@@ -2,6 +2,8 @@
 
 ## What runs
 
+Nothing since 2027-01-02 10:17 UTC: the walk reached 0.91 and ended. The rest of this section says how to start it.
+
 `walk.py`, started detached through WMI, so it outlives the session that started it. It walks held states up in alpha^2
 in small predicted steps at M 29: omega 11.4376 (J 420 and 460) and omega 12 (J 360 and 420), to 0.91.
 

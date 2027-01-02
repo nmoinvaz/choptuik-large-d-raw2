@@ -9,7 +9,7 @@ stored ones. With tau = 1 they miss by 0.7% to 6%.
 
 | solution | 10 | 15 | 24 | 33 | 45 | 60 |
 |---|---|---|---|---|---|---|
-| period over stored, % | +0.250 | +0.222 | +0.129 | +0.081 | +0.078 | -0.068 |
+| period over stored, % | +0.250 | +0.222 | +0.128 | +0.080 | +0.079 | -0.071 |
 
 - **Solutions 45 and 60** are carried past the table in shape. As top shapes came in they moved between +0.03% and
   +0.12%, and between -0.09% and +0.05%: read them to 0.1%.
@@ -24,7 +24,7 @@ b62fa9589; omega 11.44 above 0.85 from rounds r28, r38 and r40. The committed ta
 
 ## Commits
 
-Branch `wip/i1326-tailfac`, 26 commits before this file:
+Branch `wip/i1326-tailfac`, 27 commits before this file:
 
     f574bb695 inner_conv: solve the tail's factor at a held frequency and shape
     bcc3fa332 inner_conv: keep g with each state and read the factor against the tail
@@ -52,6 +52,7 @@ Branch `wip/i1326-tailfac`, 26 commits before this file:
     aeb2feb9f notes: rewrap a paragraph of the far part's note
     7b1b03e87 inner_conv: add the held shapes at omega 11.44 and 12 to 0.88
     e094504f2 inner_conv: require two J for a value above alpha^2 0.875
+    f51a89fee inner_conv: add the held states at omega 11.44 and 12 to 0.91
 
 ## Commands
 
@@ -76,8 +77,8 @@ From `solver/inner_conv`, `--md=D:/choptuik-lowd28/venv/Lib/site-packages`.
 
 ## Not done
 
-- omega 11.44 above 0.87 and omega 12 above 0.86: `walk.py` is still running at M 29 (see `NEXT.md`). It starts no
-  step after 10:00 UTC, ends a step after 2 h, and needs the worktree while it runs.
+- omega 11.44 and 12 above 0.87: states on the curve reach 0.91 (M 29), but the readings are short or differ between J
+  by over 0.1, so there is no value. The table's row at omega 12, 0.87 (spread 0.16) should not be used.
 - omega 12.4 to 13 and 13.588 at high shapes: no good state.
 - omega 15.45: not run.
 - omega 9.996 at 0.91: J 340 and J 360 differ by 1.1 in ln; cause not found. M 29 not tried there.
