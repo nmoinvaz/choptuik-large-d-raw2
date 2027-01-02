@@ -55,3 +55,12 @@ the 28-vector runs add no kept mode with Re > 0.  About 30 to 80 min a run.
 - l = 9 with 14 vectors: no row above 0 passes; the continuing mode is at -0.0112.  Hit.
 - l = 6 with 14 iterations and three re-checks will not end before the time limit (the re-checks run 14 iterations each).  Its 28-vector
   table already reads the first row below 0 at residual 7e-8.  The same run without re-checks: about 40 min, the same rows.
+
+## 2027-01-02 00:52 UTC: final score
+
+- l = 6, longer run: forecast about 40 min, took 34 min.  Same two kept rates; first row below 0 is -0.513 at residual 7e-8.  Hit.
+- l = 9 and 10 at 28 vectors: same rows above 0, none passing, next row resolved.  Hit (both).
+- Counts: scalar l = 2, 3, 4 and vector, test l = 2, 3, 4 hit.  l = 6 hit (2, one rate 0.213 above the forecast 0.2).  l = 8: forecast 0,
+  found 1.  Miss.
+- x_min forecast (every scalar mode passes at 0.0016 or 0.0008, 50 %): miss.  l = 2 needed 0.0012 and l = 6 a finer spacing.
+- Total time: forecast 6 to 9 h; 8.9 h from 15:58 to 00:50.  Hit.
