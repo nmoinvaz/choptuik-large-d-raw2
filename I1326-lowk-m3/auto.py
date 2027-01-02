@@ -60,8 +60,10 @@ def start(j):
 def finish(j):
     say("done", j[0])
     t = subprocess.run([PY, "-W", "ignore", "low_k.py", "low", target(j)], cwd=CODE, capture_output=True, text=True)
-    with open(f"{O}/readings.txt", "a") as f:
-        f.write(f"# {j[0]} omega {j[1]} l {j[2]} J {j[3]}\n{t.stdout}{t.stderr[-500:]}")
+    head = f"# {j[0]} omega {j[1]} l {j[2]} J {j[3]}\n"
+    if not os.path.exists(f"{O}/readings.txt") or head not in open(f"{O}/readings.txt").read():
+        with open(f"{O}/readings.txt", "a") as f:
+            f.write(head + t.stdout + t.stderr[-500:])
     t = subprocess.run(["/bin/bash", f"{O}/push.sh", f"I1326-lowk-m3: add the solve at omega {float(j[1]):.3f}, l {j[2]}, J {j[3]}"],
                        capture_output=True, text=True)
     say("push", t.returncode, (t.stdout + t.stderr).strip()[-200:])
