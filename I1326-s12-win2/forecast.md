@@ -239,3 +239,28 @@ Forecast: moves by less than 2e-5; 90 to 120 min.
 D 21 at M 105, J 2700 4.016060004051, +1.5e-5 from M 97 (forecast below 2e-5: met).
 ## Checks of D 20 from the J 3400 state, three at once, 2 threads each: J 3800; M 105; start moved by 1e-5 (written 00:38 UTC)
 Forecast: J 3800 moves by -1e-5 to +1e-6; M 105 by less than 3e-5; the moved start returns within 1e-9.  3 to 5 h; 20 GB.
+
+03:09 Scored: D 20 moved start returns (difference 0.0, control exit 1): met.  D 20 at M 105 4.217616809754, +7.4e-5 from M 97
+(forecast below 3e-5: missed).  J 3800 not yet ended.
+## D 20 at M 113, J 3400, from the M 105 state, 4 threads (written 03:09 UTC)
+Forecast: moves by +1e-5 to +3e-5; 2 to 3 h; 9 GB.
+
+03:13 Scored: D 20 at J 3800 4.217542346324, -4.0e-10 from J 3400 (forecast -1e-5 to +1e-6: met).  J is not the limit.
+## D 20 at M 89, J 3400, from the M 97 state, 2 threads, to see how fast the steps in M shrink (written 03:13 UTC)
+Forecast: 4.2172 to 4.2175, that is 1.5 to 4 times the step from 97 to 105; 2 h; 6 GB.
+
+04:13 Scored: D 20 at M 113 4.217615711143, -1.1e-6 from M 105 (forecast +1e-5 to +3e-5: missed, the step is 10 to 30 times smaller and negative).
+## D 20 at M 121, J 3400, from the M 113 state, 4 threads (written 04:13 UTC)
+Forecast: moves by less than 3e-7; 1 to 1.5 h; 10 GB.
+
+04:52 Scored: D 20 at M 89 4.217638787949, +9.6e-5 from M 97 (forecast 4.2172 to 4.2175: missed; the error swings with M).
+## D 22 at M 105, J 2200, from the M 97 state, 2 threads (written 04:52 UTC)
+Forecast: moves by 1e-6 to 2e-5; 1 h; 5 GB.
+
+05:19 Scored: D 20 at M 121 4.217615688664, -2.2e-8 from M 113 (forecast below 3e-7: met; 3912 s).
+## D 20 at M 121: J 3800 from the M 121 state, then the start moved by 1e-5, 4 threads, one after the other (written 05:19 UTC)
+Forecast: J moves by less than 1e-8; the moved start returns within 1e-9; 1 to 1.5 h each; 11 GB.
+
+05:33 Scored: D 22 at M 105 3.837583805554, +2.4e-6 from M 97 (forecast 1e-6 to 2e-5: met; 2444 s).
+## D 21 at M 105, J 3000, from the M 105, J 2700 state, 2 threads (written 05:33 UTC)
+Forecast: moves by less than 2e-6; 1.5 h; 7 GB.

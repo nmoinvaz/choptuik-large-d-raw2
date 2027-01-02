@@ -15,7 +15,7 @@ Python 3.14, numpy 2.5.5, scipy 1.18.1, multidouble 10.7.0.
 - `walk12.log`: the output of every single start.
 - `chain/`: the logs, records and states of the chain solves.
 - `known*.log`: solution 11 at D 30 on the series, with its control.
-- `check_D*.log`: D 20's checks.
+- `check_D*.log`, `det_D*.log`: the checks of D 20, 21 and 22.  `NEXT.md`: the checks that still ran at the last push.
 
 From the code's root, with this folder beside it:
 
