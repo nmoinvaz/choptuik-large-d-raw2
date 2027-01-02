@@ -34,6 +34,13 @@ def alive(j):
         return None
 
 
+def slots():
+    try:
+        return int(open(f"{O}/slots").read())
+    except (OSError, ValueError):
+        return 3
+
+
 def say(*a):
     print(time.strftime("%H:%M:%S", time.gmtime()), *a, flush=True)
 
@@ -74,7 +81,7 @@ def main():
             elif j[0] in started and not alive(j):
                 over.add(j[0])
                 say("failed, not retried:", j[0], "log", j[6])
-            elif j[0] not in started and os.path.exists(j[5]) and sum(bool(alive(x)) for x in JOBS) < 3 and time.time() < STOP:
+            elif j[0] not in started and os.path.exists(j[5]) and sum(bool(alive(x)) for x in JOBS) < slots() and time.time() < STOP:
                 start(j)
                 started.add(j[0])
         live = [alive(j) for j in JOBS if alive(j)]

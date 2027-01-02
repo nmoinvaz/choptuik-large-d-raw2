@@ -13,6 +13,9 @@ pushes the NPZ, `readings.txt` and this file to this folder (`push.sh`). Three s
 | w11.44_e | 11.438 | 6.7 | 800 | h11g.log | done by 06:40 |
 | w11.44_f | 11.438 | 7.0 | 900 | h11h.log | done by 07:00 |
 
+This folder stays in choptuik-large-d-raw2.  New raw folders go to choptuik-large-d-raw3, cloned at
+`~/Source/choptuik-large-d-raw3`.
+
 Runner log: `~/Source/out-lowk/auto.log`. Process id: `auto.pid`.
 
 Restart: `nohup ~/Source/venv-1274/bin/python ~/Source/out-lowk/auto.py >> ~/Source/out-lowk/auto.log 2>&1 &`.
