@@ -2,7 +2,7 @@
 
 Machine: dh370-fedora (Fedora, 12 cores, one thread per job). Issue: https://github.com/nmoinvaz/choptuik-large-d/issues/1326
 
-Code: branch `wip/i1326-arms` at fc4b067e5 (`solver/inner_conv/arms_apart.py`, `plot_arms_apart.py`, notes/ARMS_APART.md). The
+Code: branch `wip/i1326-arms` at ce9d9460b (REPORT_arms.md, `solver/inner_conv/arms_apart.py`, `plot_arms_apart.py`, notes/ARMS_APART.md). The
 tangent run is `ladder` (solver/inner_conv/ladder, release build) with `LADDER_TANGENT=1 LADDER_ROWS=60` and `LADDER_WORDS=F,I`
 from `scripts/run_tan4.sh STATE LOGPREFIX F,I`; it writes `LOGPREFIX_tangent.log` and `LOGPREFIX_time.log` (`time -v`).
 
