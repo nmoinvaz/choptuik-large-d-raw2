@@ -1,0 +1,42 @@
+git 40416cdfc
+2027-01-02 00:12
+== cmp, f64, all 280 b, c 13,145,253 (expect exit 0; from f64_150, not rerun)
+   c  cols            mine          theirs    sum rel  worst (c,b) rel  my ball rad/S
+  13   280 1.420056444e+05 1.420056444e+05  -3.17e-10         7.92e-10        0.0e+00
+ 145   280 3.450547438e+05 3.450547442e+05  -1.27e-09         1.38e-08        0.0e+00
+ 253   280 5.119211640e+05 5.119211724e+05  -1.63e-08         2.23e-07        0.0e+00
+PASS: every contribution within 1e-06 (worst 2.23e-07)
+exit 0
+== cmp, ball, all 280 b (expect exit 0)
+   c  cols            mine          theirs    sum rel  worst (c,b) rel  my ball rad/S
+  13   280 1.420056445e+05 1.420056444e+05   8.78e-10         1.17e-09        6.3e-60
+ 145   280 3.450547438e+05 3.450547442e+05  -1.31e-09         1.50e-08        1.5e-57
+ 253   280 5.119211637e+05 5.119211724e+05  -1.69e-08         2.36e-07        2.2e-56
+PASS: every contribution within 1e-06 (worst 2.36e-07)
+exit 0
+== run + cmp --mutate=weight, b 0,1,50,99,100,101,150,200 (expect exit 1)
+   c  cols            mine          theirs    sum rel  worst (c,b) rel  my ball rad/S
+  13     8 4.377238250e+03 4.002495029e+03   9.36e-02         1.08e-01        0.0e+00
+ 145     8 1.143131065e+04 9.731247378e+03   1.75e-01         1.93e-01        0.0e+00
+ 253     8 1.860629925e+04 1.468413550e+04   2.67e-01         2.82e-01        0.0e+00
+FAIL: a contribution differs from theirs by 2.82e-01 > 1e-06
+exit 1
+== run + cmp --mutate=dropgroup, b 0,1,50,99,100,101,150,200 (expect exit 1)
+   c  cols            mine          theirs    sum rel  worst (c,b) rel  my ball rad/S
+  13     8 4.080778529e+03 4.002495029e+03   1.96e-02         3.08e-02        0.0e+00
+ 145     8 1.006278893e+04 9.731247378e+03   3.41e-02         3.73e-02        0.0e+00
+ 253     8 1.496056281e+04 1.468413550e+04   1.88e-02         2.28e-02        0.0e+00
+FAIL: a contribution differs from theirs by 3.73e-02 > 1e-06
+exit 1
+== ddcheck c 253 b 0 (expect exit 0)
+c 253, b 0, shape 302x302 @ 302x202: max error / bound 4.984e-01, max relative error 6.14e-33
+PASS: every entry within the bound
+exit 0
+== ddcheck --mutate=dropsum (expect exit 1)
+c 253, b 0, shape 302x302 @ 302x202: max error / bound 5.769e+10, max relative error 6.14e-33
+FAIL: a computed entry is off by more than the bound
+exit 1
+== ddcheck --mutate=ddperturb (expect exit 1)
+c 253, b 0, shape 302x302 @ 302x202: max error / bound 2.049e+03, max relative error 2.53e-29
+FAIL: a computed entry is off by more than the bound
+exit 1

@@ -1,0 +1,9 @@
+['c', 'S_float', 'rounding_margin']
+280
+   c         mine f64    their S_float        rel their margin/S
+  13    150223.471974    150223.471800   1.16e-09              0
+ 145    353458.961249    353458.961500  -7.09e-10              0
+ 253    519876.596370    519876.605400  -1.74e-08              0
+13 top b [np.int64(12), np.int64(11), np.int64(10), np.int64(9), np.int64(13), np.int64(8), np.int64(7), np.int64(6)] share of top 1,5,20: 0.011 0.052 0.163 b to 90%: 234
+145 top b [np.int64(144), np.int64(143), np.int64(142), np.int64(141), np.int64(145), np.int64(140), np.int64(139), np.int64(138)] share of top 1,5,20: 0.006 0.029 0.095 b to 90%: 249
+253 top b [np.int64(252), np.int64(251), np.int64(250), np.int64(249), np.int64(253), np.int64(248), np.int64(247), np.int64(246)] share of top 1,5,20: 0.006 0.027 0.092 b to 90%: 246

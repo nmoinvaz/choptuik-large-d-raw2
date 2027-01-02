@@ -1,0 +1,14 @@
+{
+ "S_float": 511921.17236918176,
+ "margin_at_worst_c": 202116.74884898824,
+ "S_plus_margin": 843447.627399317,
+ "worst_c": 253,
+ "smallest_over_c": 142005.64442225808,
+ "groups": 280,
+ "k1": 100,
+ "nc": 150,
+ "classes": {
+  "S_float": "estimate: float64 sums",
+  "S_plus_margin": "first-order rounding bound (no directed rounding, second-order terms left out); the propagators' own error is not in it (that is Z1's)"
+ }
+}

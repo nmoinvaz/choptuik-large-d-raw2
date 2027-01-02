@@ -1,0 +1,9 @@
+pilot columns ['c', 'S_float', 'rounding_margin']
+   c   S exact (ball) ball rad/S | rel error vs exact: theirs f64  mine f64   mine dd | their margin/S margin/theirs err
+  13 142005.644546912    6.3e-60 |  -1.03e-09 -1.19e-09  0.00e+00 |       5.24e-05          5.07e+04
+ 145 345054.743775048    1.5e-57 |   1.23e-09  4.40e-11  0.00e+00 |          0.028          2.27e+07
+ 253 511921.163697777    2.2e-56 |   1.70e-08  6.50e-10  0.00e+00 |          0.395          2.32e+07
+full size: their S_float, margin, and mine (f64, dd) sums
+13 theirs 150223.471800 margin 27.1536 margin/S 0.0001808 mine f64 150223.471974 rel 1.16e-09
+145 theirs 353458.961500 margin 35252.5 margin/S 0.09974 mine f64 353458.961249 rel -7.09e-10
+253 theirs 519876.605400 margin 737545 margin/S 1.419 mine f64 519876.596370 rel -1.74e-08
