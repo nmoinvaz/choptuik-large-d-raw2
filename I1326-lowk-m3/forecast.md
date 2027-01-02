@@ -89,3 +89,9 @@ What it gives, below the level, at the three shapes (rise of ln K from the first
 
 My own forecast: ln K moves by less than 0.03 over the three shapes at both (p 0.6, as above), and does not rise by the
 omega^1.89 amount (p 0.75).
+
+2027-01-02 05:09 UTC, larger J (the J 480/600 solves reach S/S0 0.70 to 1.45 at the top power, so the reading, which
+keeps S/S0 <= 0.72, is empty or has 4 powers).  New solves: omega 9.996 l 6.5 J 600, l 6.8 J 700, l 7.1 J 800; omega 11.438 l 6.7
+J 800, l 7.0 J 900.  Top S/S0 about 0.55 to 0.6.  Time: 10 to 45 min each, 1 thread each, three at once.  Result: ln K at
+omega 9.996 l 6.5 is 4.80 +- 0.05 with turns -0.25 +- 0.01.  The J 480 solve reads 14.0 with turns +0.08 at its 4 top powers:
+if J 600 reads that too, the forecast is refuted.
