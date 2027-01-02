@@ -89,3 +89,11 @@ from 80,90,100,110,125, J = order + 80
 2027-01-02 06:11:47
 solution 130 from [80, 90, 100, 110, 125]: M 105 J 1103 a 0.001737  start omega 17.330467 A 23.971877
    goes on from up/x130.txt.part.it
+   it 12  |R| 6.04e-06  step 1.86e-05  center 3.11e-08  d omega -1.05e-07  19 eliminations over 1086 decades, 1474.2 s  A 23.971875679602253  omega 17.330461398139761  fields to 4.9e+08
+   it 13  |R| 5.67e-12  step 2.24e-11  center 7.97e-14  d omega -6.43e-14  19 eliminations over 1086 decades, 1370.0 s  A 23.971875679602331  omega 17.330461398139697  fields to 4.9e+08
+   it 14  |R| 1.22e-23  step 3.52e-23  center 4.05e-26  d omega -1.33e-25  19 eliminations over 1086 decades, 1306.5 s  A 23.971875679602331  omega 17.330461398139697  fields to 4.9e+08
+   solved to |R| 1.83e-47 
+   16 steps, 23064 s, exit 0, peak 10.10 GB
+solution 130  M 105  J 1103  omega 17.330461398140  A 23.971875679602  off the start by -0.0001 -0.0000 steps
+solution 130  turns 130.27962, less the remainder 0.27870 of the others: number 130.00092
+{"started":true,"status":"working","turn":4826}
