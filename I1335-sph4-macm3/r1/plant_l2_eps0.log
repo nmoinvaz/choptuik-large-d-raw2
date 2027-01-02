@@ -7,3 +7,6 @@
 [    23 s]   flat rate -4: 4 solutions of the reduced equations, 2 of the stored ones, 2 that break a constraint
 [    25 s]   [ok] flat rate -4, planted violation 1: M_t 3.6e-01 M_r 1.0e+00 E_tr 3.6e-01 G_tt 5.6e-01 -> dropped (must be dropped)
 [    26 s]   [ok] flat rate -4, planted violation 2: M_t 1.0e+00 M_r 1.0e+00 E_tr 1.0e+00 G_tt 3.5e-02 -> dropped (must be dropped)
+[  1804 s]   [ok] mode +0.60644 0.6197i: M_t 6.2e-04 M_r 1.4e-04 E_tr 4.6e-04 G_tt 2.2e-04 -> kept (must be kept)
+[  1840 s]   [FAIL] the same with 0 added to K: M_t 6.2e-04 M_r 1.4e-04 E_tr 4.6e-04 G_tt 2.2e-04 -> kept (must be dropped)
+[  1840 s] 1 FAILED

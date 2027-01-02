@@ -1,1 +1,4 @@
 plant  exit 1
+plant --eps=0 exit 1
+plant l 3 --eps=0.03 exit 0
+plant l 2 --eps=0.03 exit 0

@@ -1,0 +1,137 @@
+  N 100 delta 0.04, 1127 steps: 194 eigenvalues, 11 with Re > 0 before sharing
+  N 120 delta 0.04, 1353 steps: 240 eigenvalues, 10 with Re > 0 before sharing
+FAIL D 4 test l 2: above 0 and shared 1: +0.35734+0.3983i; time domain 0: none
+control test 2 drop exit 1
+  N 100 delta 0.04, 2726 steps: 187 eigenvalues, 4 with Re > 0 before sharing
+  N 120 delta 0.04, 3274 steps: 237 eigenvalues, 6 with Re > 0 before sharing
+FAIL D 4 vector l 6: above 0 and shared 1: +0.12636+0.0830i; time domain 1: +0.10973+0.2181i
+control vector 6 notwist exit 1
+  N 100 delta 0.04, 1127 steps: 194 eigenvalues, 11 with Re > 0 before sharing
+  N 120 delta 0.04, 1353 steps: 240 eigenvalues, 10 with Re > 0 before sharing
+ok   D 4 test l 2: above 0 and shared 1: +0.35734+0.3983i; time domain 1: +0.35784+0.3995i
+test 2 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 1127 steps: 193 eigenvalues, 12 with Re > 0 before sharing
+  N 120 delta 0.04, 1353 steps: 239 eigenvalues, 10 with Re > 0 before sharing
+FAIL D 4 vector l 2: above 0 and shared 0: none; time domain 1: +0.31519+0.4481i
+vector 2 100:0.04,120:0.04 exit 1
+  N 100 delta 0.04, 1455 steps: 198 eigenvalues, 14 with Re > 0 before sharing
+  N 120 delta 0.04, 1747 steps: 239 eigenvalues, 9 with Re > 0 before sharing
+FAIL D 4 test l 3: above 0 and shared 1: +0.39941+0.0000i; time domain 1: +0.30540+0.7168i
+test 3 100:0.04,120:0.04 exit 1
+  N 100 delta 0.04, 1455 steps: 195 eigenvalues, 14 with Re > 0 before sharing
+  N 120 delta 0.04, 1747 steps: 239 eigenvalues, 9 with Re > 0 before sharing
+FAIL D 4 vector l 3: above 0 and shared 0: none; time domain 1: +0.27772+0.1392i
+vector 3 100:0.04,120:0.04 exit 1
+  N 100 delta 0.04, 1914 steps: 192 eigenvalues, 7 with Re > 0 before sharing
+  N 120 delta 0.04, 2298 steps: 239 eigenvalues, 6 with Re > 0 before sharing
+ok   D 4 test l 4: above 0 and shared 1: +0.24582+0.5824i; time domain 1: +0.24693+0.5877i
+test 4 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 1914 steps: 193 eigenvalues, 7 with Re > 0 before sharing
+  N 120 delta 0.04, 2298 steps: 238 eigenvalues, 6 with Re > 0 before sharing
+FAIL D 4 vector l 4: above 0 and shared 2: +0.23027+0.6023i +0.14027+0.8164i; time domain 1: +0.22716+0.6038i
+vector 4 100:0.04,120:0.04 exit 1
+  N 100 delta 0.04, 2281 steps: 193 eigenvalues, 9 with Re > 0 before sharing
+  N 120 delta 0.04, 2739 steps: 240 eigenvalues, 8 with Re > 0 before sharing
+ok   D 4 test l 5: above 0 and shared 1: +0.18963+0.2585i; time domain 1: +0.18526+0.2539i
+test 5 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 2281 steps: 195 eigenvalues, 9 with Re > 0 before sharing
+  N 120 delta 0.04, 2739 steps: 240 eigenvalues, 9 with Re > 0 before sharing
+FAIL D 4 vector l 5: above 0 and shared 0: none; time domain 1: +0.17023+0.6117i
+vector 5 100:0.04,120:0.04 exit 1
+  N 100 delta 0.04, 2726 steps: 187 eigenvalues, 4 with Re > 0 before sharing
+  N 120 delta 0.04, 3274 steps: 237 eigenvalues, 6 with Re > 0 before sharing
+ok   D 4 test l 6: above 0 and shared 1: +0.12636+0.0830i; time domain 1: +0.12218+0.0830i
+test 6 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 2726 steps: 192 eigenvalues, 7 with Re > 0 before sharing
+  N 120 delta 0.04, 3274 steps: 237 eigenvalues, 6 with Re > 0 before sharing
+ok   D 4 vector l 6: above 0 and shared 1: +0.11219+0.2216i; time domain 1: +0.10973+0.2181i
+vector 6 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 3108 steps: 188 eigenvalues, 7 with Re > 0 before sharing
+  N 120 delta 0.04, 3733 steps: 237 eigenvalues, 7 with Re > 0 before sharing
+FAIL D 4 test l 7: above 0 and shared 0: none; time domain 1: +0.05754+0.4218i
+test 7 100:0.04,120:0.04 exit 1
+  N 100 delta 0.04, 3108 steps: 188 eigenvalues, 7 with Re > 0 before sharing
+  N 120 delta 0.04, 3733 steps: 238 eigenvalues, 7 with Re > 0 before sharing
+ok   D 4 vector l 7: above 0 and shared 1: +0.05428+0.1642i; time domain 1: +0.04728+0.1612i
+vector 7 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 3546 steps: 186 eigenvalues, 4 with Re > 0 before sharing
+  N 120 delta 0.04, 4259 steps: 236 eigenvalues, 2 with Re > 0 before sharing
+ok   D 4 test l 8: above 0 and shared 0: none; time domain 0: none
+test 8 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 3546 steps: 186 eigenvalues, 3 with Re > 0 before sharing
+  N 120 delta 0.04, 4259 steps: 237 eigenvalues, 2 with Re > 0 before sharing
+ok   D 4 vector l 8: above 0 and shared 0: none; time domain 0: none
+vector 8 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 4369 steps: 180 eigenvalues, 2 with Re > 0 before sharing
+  N 120 delta 0.04, 5248 steps: 236 eigenvalues, 1 with Re > 0 before sharing
+ok   D 4 test l 10: above 0 and shared 0: none; time domain 0: none
+test 10 100:0.04,120:0.04 exit 0
+  N 100 delta 0.04, 4369 steps: 180 eigenvalues, 2 with Re > 0 before sharing
+  N 120 delta 0.04, 5248 steps: 236 eigenvalues, 2 with Re > 0 before sharing
+ok   D 4 vector l 10: above 0 and shared 0: none; time domain 0: none
+vector 10 100:0.04,120:0.04 exit 0
+  N 200 delta 0.04, 2759 steps: 400 eigenvalues, 59 with Re > 0 before sharing
+  N 240 delta 0.1, 5106 steps: 319 eigenvalues, 93 with Re > 0 before sharing
+FAIL D 4 test l 2: above 0 and shared 0: none; time domain 1: +0.35784+0.3995i
+test 2 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 2762 steps: 400 eigenvalues, 62 with Re > 0 before sharing
+  N 240 delta 0.1, 5113 steps: 324 eigenvalues, 97 with Re > 0 before sharing
+FAIL D 4 vector l 2: above 0 and shared 0: none; time domain 1: +0.31519+0.4481i
+vector 2 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 2917 steps: 400 eigenvalues, 88 with Re > 0 before sharing
+  N 240 delta 0.1, 5116 steps: 335 eigenvalues, 114 with Re > 0 before sharing
+FAIL D 4 test l 3: above 0 and shared 0: none; time domain 1: +0.30540+0.7168i
+test 3 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 2917 steps: 400 eigenvalues, 87 with Re > 0 before sharing
+  N 240 delta 0.1, 5129 steps: 337 eigenvalues, 102 with Re > 0 before sharing
+FAIL D 4 vector l 3: above 0 and shared 0: none; time domain 1: +0.27772+0.1392i
+vector 3 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 3837 steps: 399 eigenvalues, 27 with Re > 0 before sharing
+  N 240 delta 0.1, 5109 steps: 321 eigenvalues, 81 with Re > 0 before sharing
+FAIL D 4 test l 4: above 0 and shared 2: +0.08869+0.2074i +0.02722+0.8164i; time domain 1: +0.24693+0.5877i
+test 4 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 3837 steps: 400 eigenvalues, 29 with Re > 0 before sharing
+  N 240 delta 0.1, 5107 steps: 319 eigenvalues, 81 with Re > 0 before sharing
+FAIL D 4 vector l 4: above 0 and shared 0: none; time domain 1: +0.22716+0.6038i
+vector 4 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 4573 steps: 400 eigenvalues, 43 with Re > 0 before sharing
+  N 240 delta 0.1, 5106 steps: 333 eigenvalues, 100 with Re > 0 before sharing
+FAIL D 4 test l 5: above 0 and shared 0: none; time domain 1: +0.18526+0.2539i
+test 5 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 4573 steps: 400 eigenvalues, 41 with Re > 0 before sharing
+  N 240 delta 0.1, 5109 steps: 330 eigenvalues, 98 with Re > 0 before sharing
+FAIL D 4 vector l 5: above 0 and shared 2: +0.26476+0.0000i +0.07668+0.4767i; time domain 1: +0.17023+0.6117i
+vector 5 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 5466 steps: 399 eigenvalues, 12 with Re > 0 before sharing
+  N 240 delta 0.1, 5106 steps: 321 eigenvalues, 71 with Re > 0 before sharing
+FAIL D 4 test l 6: above 0 and shared 0: none; time domain 1: +0.12218+0.0830i
+test 6 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 5466 steps: 398 eigenvalues, 7 with Re > 0 before sharing
+  N 240 delta 0.1, 5103 steps: 319 eigenvalues, 70 with Re > 0 before sharing
+FAIL D 4 vector l 6: above 0 and shared 0: none; time domain 1: +0.10973+0.2181i
+vector 6 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 6232 steps: 400 eigenvalues, 25 with Re > 0 before sharing
+  N 240 delta 0.1, 5111 steps: 332 eigenvalues, 79 with Re > 0 before sharing
+FAIL D 4 test l 7: above 0 and shared 1: +0.02650+0.3234i; time domain 1: +0.05754+0.4218i
+test 7 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 6232 steps: 400 eigenvalues, 22 with Re > 0 before sharing
+  N 240 delta 0.1, 5123 steps: 329 eigenvalues, 82 with Re > 0 before sharing
+FAIL D 4 vector l 7: above 0 and shared 0: none; time domain 1: +0.04728+0.1612i
+vector 7 200:0.04,240:0.1 exit 1
+  N 200 delta 0.04, 7110 steps: 398 eigenvalues, 6 with Re > 0 before sharing
+  N 240 delta 0.1, 5122 steps: 325 eigenvalues, 61 with Re > 0 before sharing
+ok   D 4 test l 8: above 0 and shared 0: none; time domain 0: none
+test 8 200:0.04,240:0.1 exit 0
+  N 200 delta 0.04, 7110 steps: 398 eigenvalues, 7 with Re > 0 before sharing
+  N 240 delta 0.1, 5114 steps: 321 eigenvalues, 59 with Re > 0 before sharing
+ok   D 4 vector l 8: above 0 and shared 0: none; time domain 0: none
+vector 8 200:0.04,240:0.1 exit 0
+  N 200 delta 0.04, 8761 steps: 398 eigenvalues, 5 with Re > 0 before sharing
+  N 240 delta 0.1, 5490 steps: 311 eigenvalues, 44 with Re > 0 before sharing
+ok   D 4 test l 10: above 0 and shared 0: none; time domain 0: none
+test 10 200:0.04,240:0.1 exit 0
+  N 200 delta 0.04, 8761 steps: 398 eigenvalues, 5 with Re > 0 before sharing
+  N 240 delta 0.1, 5490 steps: 310 eigenvalues, 45 with Re > 0 before sharing
+ok   D 4 vector l 10: above 0 and shared 0: none; time domain 0: none
+vector 10 200:0.04,240:0.1 exit 0
+2027-01-01 21:44:30 end

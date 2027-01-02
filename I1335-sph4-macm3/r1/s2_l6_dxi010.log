@@ -1,0 +1,37 @@
+2027-01-01 19:52:56 start
+[    18 s] D 4.000 l 6: N 553 h 0.0100 x_min 0.0040 steps 24628 harmonics 513 coefficient tail 1.4e-06 block 14
+[   226 s]   iter 1: +1.42676+0.359i(1e+00)  +1.42676-0.359i(1e+00)  +1.41660+0.000i(1e+00)  +1.23795+0.816i(1e+00)  +1.20633+0.623i(1e+00)
+[   417 s]   iter 2: +1.28382+0.082i(1e-01)  +1.28382-0.082i(1e-01)  +0.72838+0.816i(5e-01)  +0.35694+0.816i(5e-01)  +0.33905+0.431i(3e-01)
+[   593 s]   iter 3: +1.23566+0.144i(9e-05)  +1.23566-0.144i(9e-05)  +0.30265+0.783i(5e-03)  +0.30265-0.783i(5e-03)  +0.21423+0.675i(3e-02)
+[   770 s]   iter 4: +1.23567+0.144i(5e-08)  +1.23567-0.144i(5e-08)  +0.28813+0.767i(4e-05)  +0.28813-0.767i(4e-05)  +0.21302+0.678i(9e-04)
+[   954 s]   iter 5: +1.23567+0.144i(1e-11)  +1.23567-0.144i(1e-11)  +0.28811+0.767i(8e-07)  +0.28811-0.767i(8e-07)  +0.21324+0.678i(9e-06)
+[  1144 s]   iter 6: +1.23567+0.144i(1e-13)  +1.23567-0.144i(1e-13)  +0.28811+0.767i(2e-08)  +0.28811-0.767i(2e-08)  +0.21324+0.678i(5e-07)
+[  1332 s]   iter 7: +1.23567+0.144i(1e-13)  +1.23567-0.144i(1e-13)  +0.28811+0.767i(1e-09)  +0.28811-0.767i(1e-09)  +0.21324+0.678i(4e-08)
+[  1525 s]   iter 8: +1.23567+0.144i(8e-14)  +1.23567-0.144i(8e-14)  +0.28811+0.767i(1e-10)  +0.28811-0.767i(1e-10)  +0.21324+0.678i(5e-10)
+[  1730 s]   +1.23567 0.1442i res 8.2e-14  M_t 8.4e-01 M_r 4.5e-01 E_tr 8.1e-01 G_tt 9.3e-01
+[  1730 s]   +0.28811 0.7675i res 1.1e-10  M_t 9.2e-01 M_r 7.7e-01 E_tr 7.7e-01 G_tt 9.1e-01
+[  1730 s]   +0.21324 0.6778i res 4.6e-10  M_t 6.8e-05 M_r 6.0e-05 E_tr 4.8e-05 G_tt 4.0e-05
+[  1730 s]   +0.10826 0.2174i res 5.8e-09  M_t 8.9e-05 M_r 2.9e-05 E_tr 6.3e-05 G_tt 5.9e-05
+[  1730 s]   -0.72438 0.1055i res 6.0e-03  M_t 9.3e-01 M_r 8.5e-01 E_tr 7.2e-01 G_tt 9.0e-01
+[  1730 s]   -0.74214 0.4035i res 9.1e-03  M_t 9.3e-01 M_r 8.5e-01 E_tr 7.2e-01 G_tt 9.1e-01
+[  1730 s]   -0.74958 0.5023i res 1.9e-02  M_t 9.3e-01 M_r 8.4e-01 E_tr 7.2e-01 G_tt 9.1e-01
+     1731.24 real      1653.27 user        59.07 sys
+          1854029824  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              132724  page reclaims
+                  45  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              495410  involuntary context switches
+      10037792257237  instructions retired
+       3176565333219  cycles elapsed
+          1825474480  peak memory footprint
+rates exit 0
+2027-01-01 20:21:47 end
