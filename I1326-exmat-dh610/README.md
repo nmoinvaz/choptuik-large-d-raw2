@@ -16,3 +16,11 @@ What is here:
 
 Commands: see the docstring of `cone_matrix.py` (orbit, check, group, chain, sweep, ssum, z1, mult, scheck, interp, close, cost).
 All at `--nc 550 --G 280 --k1 400`, at most 10 processes, nice 10; python-flint 0.9.0, numpy 2.5.4, scipy 1.18.1.
+
+## second_matrices/: the second run (new matrices, class eta_m), logs and small outputs
+
+Folders r1 to r9 of the run, small files only (logs, JSON, scripts, CSV, small npy; no group or chain arrays, which are over 90 MB
+together). r4/groups.sha256 holds the SHA-256 of the 280 group files of the new matrices (DN in double-double, cut 1e-30,
+8 nodes); r6 holds the chains, the float64 sweep (`ssum_f.log`, `scheck_f.log`, `mult.log`) and the double-double sweep logs;
+r9 holds the transport and integral-part measurements of `solver/rt/cone_transport.py` (`r9/repo/*.log` come from that script).
+Code: branch `wip/i1326-exmat` of choptuik-large-d.

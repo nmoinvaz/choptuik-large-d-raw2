@@ -1,0 +1,30 @@
+{
+ "reference": "/home/nathan/Source/out-exmat/r4/groups/g008.npz",
+ "norm_reference": 2.664051627725157,
+ "rows": [
+  {
+   "file": "n8_c8/g008.npz",
+   "norm_change": 2.5554225402402153e-11,
+   "difference": 1.1663117088483275e-10
+  },
+  {
+   "file": "n4_c8/g008.npz",
+   "norm_change": 3.060418585221214e-11,
+   "difference": 5.0868737790376e-10
+  },
+  {
+   "file": "n3_c8/g008.npz",
+   "norm_change": 3.144665638998845e-10,
+   "difference": 4.467071854012255e-09
+  },
+  {
+   "file": "n2_c8/g008.npz",
+   "norm_change": 4.985519211353484e-06,
+   "difference": 1.0090201305305994e-05
+  }
+ ],
+ "worst": 1.0090201305305994e-05,
+ "bar": 1e-08,
+ "expect": "above",
+ "cls": "estimate: a comparison of computed maps, not a bound"
+}

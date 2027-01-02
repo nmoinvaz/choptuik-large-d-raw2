@@ -1,0 +1,10 @@
+r_up(l2) over 13 groups: max 1.350e-02, min 3.678e-03
+a:          1       2       3       5       8      10      15      20      30      50
+Delta 6.8e-04 1.4e-03 2.0e-03 3.4e-03 5.4e-03 6.7e-03 1.0e-02 1.3e-02 2.0e-02 3.2e-02
+cb_a     18.6    9.02    5.07    1.87   0.488    0.21   0.028 0.00408 0.000102 1.02e-07
+W_a    1.0716  1.1434  1.2155  1.3602  1.5790  1.7262  2.0985  2.4777  3.2588  4.9222   (worst start group for a = 30: 48)
+G_a    0.0517  0.0552  0.0587  0.0254  0.0077  0.0036  0.0006  0.0001  0.0000  0.0000
+1 + Lambda_550 = 4.8280
+sum_a G_a: max over start groups 0.283 (group 49); kappa = r_up,max x sum: max 0.0038
+S_transport = 2 x 27.54 x sum G_a = 1.559e+01
+G_a with n = 300 (the degrees of the growth test) above the measured growth g_a (lower bounds) at a = [1, 2, 5, 10, 20, 30] : False

@@ -1,0 +1,20 @@
+{
+ "S_float": 516955.6403986497,
+ "margin_at_worst_c": 736380.589580494,
+ "S_plus_margin": 2074110.4973549393,
+ "worst_c": 253,
+ "smallest_over_c": 147826.15490254087,
+ "groups": 280,
+ "k1": 400,
+ "nc": 550,
+ "eta_S": 0.21566369999999999,
+ "S_rows": 206325.81428324178,
+ "S_rows_plus_margin": 1835367.2423755433,
+ "worst_c_rows": 253,
+ "classes": {
+  "S_float": "estimate: float64 sums",
+  "S_plus_margin": "first-order rounding bound (no directed rounding, second-order terms left out); the propagators' own error is not in it (that is Z1's)",
+  "S_rows": "the same sums with the smaller of the l-infinity and l2 bound of each row (cone_rows.py); the margin of S_plus_margin covers it (l2 of an error is at most its weighted l1)",
+  "eta_S": "the data class of S: sup <= 1 on the ellipse E_eta_S"
+ }
+}

@@ -1,0 +1,22 @@
+== nc 550 
+c 275 frac 0.37 nc 550 cut 1e-13: float64 DN 0.4 s, double-double DN 7.7 s; weighted norm of B 312.3213, of float64 minus double-double 3.008e-05 (relative 9.63e-08)
+PASS
+exit 0
+== nc 550 --mutate=dropterm
+c 275 frac 0.37 nc 550 cut 1e-13: float64 DN 0.4 s, double-double DN 8.0 s; weighted norm of B 312.3213, of float64 minus double-double 1.177e+02 (relative 3.77e-01)
+FAIL the two evaluations differ by more than 1e-4 of B: the double-double DN does not compute the same operator
+exit 1
+== nc 550 --mutate=ak
+c 275 frac 0.37 nc 550 cut 1e-13: float64 DN 0.4 s, double-double DN 7.6 s; weighted norm of B 312.3213, of float64 minus double-double 1.094e+01 (relative 3.50e-02)
+FAIL the two evaluations differ by more than 1e-4 of B: the double-double DN does not compute the same operator
+exit 1
+== nc 550 --mutate=rounded
+c 275 frac 0.37 nc 550 cut 1e-13: float64 DN 0.4 s, double-double DN 7.6 s; weighted norm of B 312.3213, of float64 minus double-double 3.009e-05 (relative 9.64e-08)
+PASS
+exit 0
+== cut 1e-16
+c 275 frac 0.37 nc 550 cut 1e-16: float64 DN 0.4 s, double-double DN 7.6 s; weighted norm of B 312.3213, of float64 minus double-double 1.283e-04 (relative 4.11e-07)
+PASS
+== cut 1e-30
+c 275 frac 0.37 nc 550 cut 1e-30: float64 DN 0.4 s, double-double DN 7.5 s; weighted norm of B 312.3213, of float64 minus double-double 1.285e-04 (relative 4.11e-07)
+PASS

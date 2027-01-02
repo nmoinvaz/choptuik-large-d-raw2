@@ -1,0 +1,18 @@
+{
+ "files": [
+  "n8_c252/g252.npz",
+  "n14_c252/g252.npz",
+  "n20_cut1e-30_c252/g252.npz"
+ ],
+ "differences": [
+  2.3991853317785767e-10,
+  1.0219648825092065e-10,
+  2.5654030460068594e-10
+ ],
+ "largest_difference": 2.5654030460068594e-10,
+ "norm_D": 1.2837477873830893e-09,
+ "ratio": 0.19983699845250874,
+ "norm_U": 1.907163809874417,
+ "expect": "below",
+ "cls": "estimate: the noise is measured on one group"
+}

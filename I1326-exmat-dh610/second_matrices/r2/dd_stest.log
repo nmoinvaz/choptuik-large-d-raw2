@@ -1,0 +1,9 @@
+largest entry error over the sum of the absolute values of its products: 3.85e-29
+PASS
+stest  exit 0
+largest entry error over the sum of the absolute values of its products: 2.87e-13
+FAIL the double-double column is off by more than 1e-27 of its products
+stest --mutate=f64 exit 1
+largest entry error over the sum of the absolute values of its products: 5.79e-01
+FAIL the double-double column is off by more than 1e-27 of its products
+stest --mutate=dropsub exit 1

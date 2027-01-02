@@ -1,0 +1,25 @@
+{
+ "reference": "n20_cut1e-30_c252/g252.npz",
+ "norm_reference": 1.9071638098891368,
+ "rows": [
+  {
+   "file": "n14_c252/g252.npz",
+   "norm_change": 6.929568030500377e-12,
+   "difference": 1.3451403768803615e-10
+  },
+  {
+   "file": "n8_c252/g252.npz",
+   "norm_change": 7.718159444891626e-12,
+   "difference": 5.3585584898898286e-11
+  },
+  {
+   "file": "n4_c252/g252.npz",
+   "norm_change": 4.2800014643518125e-09,
+   "difference": 5.110319307179436e-09
+  }
+ ],
+ "worst": 5.110319307179436e-09,
+ "bar": 1e-08,
+ "expect": "above",
+ "cls": "estimate: a comparison of computed maps, not a bound"
+}

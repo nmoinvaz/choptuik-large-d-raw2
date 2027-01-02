@@ -1,0 +1,33 @@
+{
+ "G": 8,
+ "nc": 100,
+ "k1": 60,
+ "norm_A": 45.110910867219395,
+ "rounding_abs": 0.5677217511361865,
+ "composed": 0.001068567374294986,
+ "inverse_residual": 4.47903424910483e-07,
+ "rows": 4.19683762487033,
+ "outside": 50702839435477.96,
+ "tail": 7.385705982979949e+21,
+ "Z1_admissible_abs": 4.764559823909941,
+ "Z1_admissible_composed": 4.19790664014805,
+ "Z1_with_estimates_abs": 7.385705982979949e+21,
+ "Z1_with_estimates_composed": 7.385705982979949e+21,
+ "relative_D_over_M": 0.00042832940959110027,
+ "growth_marks": [
+  37.38035913678255,
+  30.090595547454065,
+  23.347145377797897,
+  16.40927163103478,
+  11.300100266162168
+ ],
+ "classes": {
+  "rounding_abs": "bound with a margin (composition of the proof, no directed rounding)",
+  "composed": "bound with a margin (same)",
+  "inverse_residual": "bound with a margin",
+  "rows": "first-order bound with a margin",
+  "outside": "estimate (float64 comparison flow and push)",
+  "tail": "estimate (float64 comparison flow)"
+ },
+ "seconds": 5.424269676208496
+}

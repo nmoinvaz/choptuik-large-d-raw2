@@ -1,0 +1,8 @@
+Waiting for no process to match 'r4/run_groups.sh'
+No process matches 'r4/run_groups.sh', after 6h34m at 01:38 UTC
+01:38 groups done
+01:47 chains done
+01:48 dd sweep started
+01:48 pipeline.sh stopped by hand after "dd sweep started" (its default 14 dd + 4 float procs exceeded the 12-process limit); dd sweep restarted with --procs 8, float64 sweep kept at 4 procs
+03:48 S float64 done
+03:49 dd sweep restarted with --procs 14 (26 blocks done; scan4 and aim5 processes ended)

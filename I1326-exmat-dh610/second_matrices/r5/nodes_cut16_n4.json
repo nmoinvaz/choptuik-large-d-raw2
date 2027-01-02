@@ -1,0 +1,15 @@
+{
+ "reference": "n4_c252/g252.npz",
+ "norm_reference": 1.907163818051801,
+ "rows": [
+  {
+   "file": "n4_cut1e-16_c252/g252.npz",
+   "norm_change": 3.3063529691901294e-10,
+   "difference": 3.2023597636538986e-09
+  }
+ ],
+ "worst": 3.2023597636538986e-09,
+ "bar": 1e-08,
+ "expect": "above",
+ "cls": "estimate: a comparison of computed maps, not a bound"
+}

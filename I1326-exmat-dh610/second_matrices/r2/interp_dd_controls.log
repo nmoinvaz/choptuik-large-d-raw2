@@ -1,0 +1,8 @@
+the differences are below the bound by the factor 0.287
+dd cut 1e-30 expect below: exit 0
+FAIL the node-count differences are above the bound by the factor 144
+dd cut 1e-13 expect below: exit 1
+the differences are above the bound by the factor 144
+dd cut 1e-13 expect above: exit 0
+FAIL the node-count differences are inside the bound: the control for the noise did not see noise
+dd cut 1e-30 expect above: exit 1
