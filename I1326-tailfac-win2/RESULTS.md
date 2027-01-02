@@ -9,8 +9,10 @@ stored ones. With tau = 1 they miss by 0.7% to 6%.
 
 | solution | 10 | 15 | 24 | 33 | 45 | 60 |
 |---|---|---|---|---|---|---|
-| period over stored, % | +0.250 | +0.231 | +0.141 | +0.090 | +0.066 | +0.050 |
+| period over stored, % | +0.250 | +0.222 | +0.129 | +0.081 | +0.078 | -0.068 |
 
+- **Solutions 45 and 60** are carried past the table in shape. As top shapes came in they moved between +0.03% and
+  +0.12%, and between -0.09% and +0.05%: read them to 0.1%.
 - **Form.** rho_2 is close to 0.248 omega^1.51, turning 0.55 radians per unit of omega. This is a fit, not a law. It
   misses fitted values by up to 21% and the one blind value (omega 24) by 30%.
 - **rho_2 at omega 28 is not measured** (spread 24 on a size of 23), so `series` and `form` exit 1.
@@ -22,7 +24,7 @@ b62fa9589; omega 11.44 above 0.85 from rounds r28, r38 and r40. The committed ta
 
 ## Commits
 
-Branch `wip/i1326-tailfac`, 24 commits before this report:
+Branch `wip/i1326-tailfac`, 26 commits before this file:
 
     f574bb695 inner_conv: solve the tail's factor at a held frequency and shape
     bcc3fa332 inner_conv: keep g with each state and read the factor against the tail
@@ -48,6 +50,8 @@ Branch `wip/i1326-tailfac`, 24 commits before this report:
     1dd43543c inner_conv: add the held shapes at omega 11.44 and 12 to 0.87
     f67788583 inner_conv: add the held shapes at omega 12 to 0.85
     aeb2feb9f notes: rewrap a paragraph of the far part's note
+    7b1b03e87 inner_conv: add the held shapes at omega 11.44 and 12 to 0.88
+    e094504f2 inner_conv: require two J for a value above alpha^2 0.875
 
 ## Commands
 
@@ -56,7 +60,7 @@ From `solver/inner_conv`, `--md=D:/choptuik-lowd28/venv/Lib/site-packages`.
 | command | exit | decisive line |
 |---|---|---|
 | `tailfac.py check` | 0 | planted, near part, family, agree: PASS |
-| `check --mutate=alpha`, `near`, `family`, `agree` | 1 each | the matching check fails |
+| `check --mutate=alpha`, `near`, `family`, `agree`, `onej` | 1 each | the matching check fails |
 | `tailfac.py series` | 1 | free rho off by 0.167 at omega 28, bar 0.15; the other seven pass |
 | `series --mutate=alpha` | 1 | all eight omega over the bar |
 | `tailfac.py form` | 1 | blind miss 0.70 (omega 28), bar 0.3 |
@@ -72,7 +76,7 @@ From `solver/inner_conv`, `--md=D:/choptuik-lowd28/venv/Lib/site-packages`.
 
 ## Not done
 
-- omega 11.44 above 0.87 and omega 12 above 0.85: `walk.py` is still running at M 29 (see `NEXT.md`). It starts no
+- omega 11.44 above 0.87 and omega 12 above 0.86: `walk.py` is still running at M 29 (see `NEXT.md`). It starts no
   step after 10:00 UTC, ends a step after 2 h, and needs the worktree while it runs.
 - omega 12.4 to 13 and 13.588 at high shapes: no good state.
 - omega 15.45: not run.
@@ -84,6 +88,9 @@ From `solver/inner_conv`, `--md=D:/choptuik-lowd28/venv/Lib/site-packages`.
 
 In `forecast.md`. Missed: omega 9.996 at 0.87 by +0.33 in ln; the first periods run (spline in alpha^2); M 21 passing
 omega 12 at 0.83. Met: omega 12 at 0.83 (-2.784 against -2.78) and 0.85 (-2.980 against -2.93 +- 0.08).
+
+A value above alpha^2 0.875 needs two J since e094504f2. Before it, omega 11.44 at 0.88 stood on one J over 1.26 periods
+and moved solutions 45 and 60 to +0.12% and -0.09% (`data/tailfac_balance.csv` at 7b1b03e87).
 
 ## Notes on how it was run
 
@@ -124,7 +131,7 @@ and phase conditions give these periods, against the stored ones:
 
 | solution | 10 | 15 | 24 | 33 | 45 | 60 |
 |---|---|---|---|---|---|---|
-| with the factor, % | +0.25 | +0.23 | +0.14 | +0.09 | +0.07 | +0.05 |
+| with the factor, % | +0.25 | +0.22 | +0.13 | +0.08 | +0.08 | -0.07 |
 | with factor 1, % | +6.3 | +4.2 | +2.5 | +1.7 | +1.1 | +0.7 |
 
 Details and limits are in `notes/TAILFAC.md` on `wip/i1326-tailfac`.
