@@ -1,0 +1,99 @@
+ok    values.tex is what make_values.py writes
+ok    the figures are what plot_figures.py draws
+ok    every macro of values.tex is used 
+ok    38 macros in values.tex
+ok    App. A's curve, cone and half turns reproduce the first row of limit_second.csv (k/n 0.005, F 65.670)
+ok    the limit step 8/(C^2)'(0)
+ok    (C^2)'(0) = 4.2215 at the limit shape
+ok    the last computed step of omega^2
+ok    the step if the zigzag at S_1 sends a perturbation
+ok    no perturbation from S_1 with period and shape held: the misfit turns by at most 0.19, with one from there by at least 0.38
+ok    the other choices of the higher harmonics
+ok    limit step in the text
+ok    limits of F
+ok    F - 16x - 4 at x = 5
+ok    agreement of the two programs
+ok    range of k/n where F is compared
+ok    crossings
+ok    the fit and the law
+ok    root mean square of the ten misses 0.139%
+ok    where the law fails
+ok    orders
+ok    orders {'1': 60, '2': 45, '3': 45, '4': 45, '5': 45, '6': 45, '7': 42}
+ok    the second branch
+ok    residual
+ok    open rows
+ok    singular point
+ok    growing modes [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21]
+ok    the lowest pairs of Fig. 7
+ok    the rate 2 in every solution
+ok    all other modes swing
+ok    turns from solution to solution 0.960 to 0.996
+ok    numbers above 50
+ok    search off the list
+ok    six solutions at D = 4 and how many at D = infinity
+ok    growing modes at D = 4
+ok    toward three dimensions
+ok    solution 1 near D = 3
+ok    where solutions 3 and 5 leave their lines in Fig. 8 (solution 10 must fail the same test)
+ok    the periods left out of the figure of the scaling law
+ok    even steps
+ok    literature
+ok    known rates
+ok    meetings
+ok    collapses at D = 12
+ok    no climbing solutions
+ok    counts of the list
+ok    1 to 50 and every fifth to 100 are in the table
+ok    the phase numbers of 110 and 125
+ok    the second program
+ok    the misfit turns five times along the edge of the map
+ok    the least misfit farther than 0.2 from the five solutions
+ok    the misfit
+ok    the count at finite D
+ok    false roots
+ok    the second program's start
+ok    the law's limit is open
+ok    withdrawn solves
+ok    the six fields of Fig. 2
+ok    the two copies that leave solution 1
+ok    the eleven modes of solution 6
+ok    the six solutions evolved by a separate program
+ok    collapses that go from solution 2 to solution 1
+ok    the slowly decaying pair that ends on 0 and -1
+ok    the boundary on the light cone
+ok    largest 2m/r
+ok    rough perturbations
+ok    earlier exponents
+ok    the step extrapolated without its limit
+ok    the steps of Fig. 1
+ok    the curves of Fig. 9 are those of the stored harmonics, within 0.014 of a pixel
+ok    from bend to bend of Fig. 9
+ok    which solutions Fig. 9 shows
+ok    what Fig. 9 shows of the field
+ok    solutions 1 and 2 by the program in polar slices
+ok    solutions 5 and 6 by a second method
+ok    the grids of the table of six
+ok    the data file
+ok    powers at the light cone
+ok    rates that are no modes
+ok    why a pair is added
+ok    the scaling law at low D
+ok    the third program
+ok    the table of programs against solutions_all_D.csv
+ok    the six at D = 4
+ok    the repetition and the steps at D = 4
+FAIL  collapses at D = 4 that go from solution 2 to solution 1
+ok    growth of Choptuik's mode in one period
+ok    published period
+ok    in the text: for $k=20$ and 40 read from the lines
+ok    in the text: larger or smaller by about one part in $10^5$
+ok    in the text: $k=1,2,3,\dots$
+ok    in the text: to $10^{-6}$ or better for the others
+ok    in the text: this limit is $1.6439$, as Ecker, Ecker and Grumiller had found by extrapolation from $D\le200$
+ok    in the text: one part in $10^8$
+ok    in the text: by two programs for 8 to 10
+ok    in the text: $1\%$
+ok    every number of two digits or more is covered 
+ok    every reference is cited and defined 
+FAIL: 1
