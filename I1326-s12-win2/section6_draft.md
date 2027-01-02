@@ -38,10 +38,11 @@ times a step in D that was too long ended on another root, at D = 32, 36 and 39.
 sign changes of the field at the center does not tell solutions 9 to 12 apart, and was not used.
 
 **Too few powers look like a failed solve or a wrong period.**  At D = 21, J = 2400 gave 4.016088 and J = 2700 gives
-4.016045.  At D = 24, J = 1420 did not converge and J = 1800 did.  At D = 20, J = 2600 leapt to another root and
-J = 3400 converged.
+4.016045; at M = 105, J = 3000 then moves it by only 2.7×10⁻⁸.  At D = 24, J = 1420 did not converge and J = 1800 did.
+At D = 20, J = 2600 leapt to another root and J = 3400 converged.
 
 **The collocation solver.**  `log_chain.py --exact` converges at D = 30 and 25, within 1.4×10⁻⁸ and 1.3×10⁻⁷ of the
 series (`hp/data/points_log_s12.csv`).  At D = 25.5, 24.75, 24, 20.5 and 20, from predicted starts or series states, it
-did not converge: the steps did not fall, or grew.  Why is not known.  With a loose `--tol` it stops at the first small
-step, far from a solution: at D = 25 two such values differed by 2.6×10⁻⁵.
+did not converge: the steps did not fall, or grew.  Why is not known, and the value at D = 20 therefore rests on the
+series alone.  With a loose `--tol` it stops at the first small step, far from a solution: at D = 25 two such values
+differed by 2.6×10⁻⁵.

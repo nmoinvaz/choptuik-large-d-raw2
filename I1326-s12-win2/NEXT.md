@@ -14,10 +14,11 @@ Two detached runners (started with WMI, no terminal), running `detached.py` in o
 | runner | jobs in order | each job |
 |---|---|---|
 | `detached.py D20M121J D20M121off` | J 3800 at M 121; then the start moved by 1e-5 | 4 threads, about 11 GB, 1.5 to 2 h |
-| `detached.py D21J3000` | D 21 at M 105, J 3000 | 2 threads, about 7 GB, about 2.5 h |
+| `detached.py D21M113` | D 21 at M 113, J 3000 (started 06:51 UTC) | 2 threads, about 7 GB, about 1.5 h |
 
-D20M121J and D21J3000 were started by a session's shell and the runners only wait for them.  If one dies without an
-`exit` line, its runner starts it again from the beginning.  D20M121off is started by its runner.
+D20M121J was started by a session's shell and its runner only waits for it.  If it dies without an `exit` line, the
+runner starts it again from the beginning.  D20M121off and D21M113 are started by their runners.
+D 21 at J 3000 ended at 06:50 UTC: 4.016059976809, -2.7e-8 from J 2700.
 `check_D20M121off.log` is an empty directory on purpose: it stops the old shell from starting that job a second time.
 
 - Log of the runners: `detached.log`.
@@ -33,7 +34,7 @@ The log's line is `PASS:` or `FAIL:`, the period, the period it started from and
 1e-9 for a moved start).  `FAIL` with `exit 1` is a measured step above the bar, not a crash.  A finished check also
 appends a record to `walk12/checks.jsonl`.
 
-Expected: D20M121J within 1e-8 of 4.217615689; D20M121off returns within 1e-9; D21J3000 within 2e-6 of 4.016060004.
+Expected: D20M121J within 1e-8 of 4.217615689; D20M121off returns within 1e-9; D21M113 within 1e-6 of 4.016059977.
 If D20M121J or D20M121off fails, D = 20 is not accepted and `notes/PHASE_LEFT.md` section 6 must say so.
 
 ## What comes next

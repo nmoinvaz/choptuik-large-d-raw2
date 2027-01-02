@@ -17,7 +17,8 @@ CAP = 6 * 3600
 HIDDEN = 0x08000000                                              # no console window
 M121 = O + "/walk12/checks/D20_M121_J3400_a0.036642_off0/states/s12_D20_M121_J3400_a0.036642.txt"
 D21 = O + "/walk12/checks/D21_M105_J2700_a0.036642_off0/states/s12_D21_M105_J2700_a0.036642.txt"
-JOBS = {"D20M121J": (M121, "20", "--J=3800"), "D20M121off": (M121, "20", "--off=1e-5"), "D21J3000": (D21, "21", "--J=3000")}
+JOBS = {"D20M121J": (M121, "20", "--J=3800"), "D20M121off": (M121, "20", "--off=1e-5"), "D21J3000": (D21, "21", "--J=3000"),
+        "D21M113": (O + "/walk12/checks/D21_M105_J3000_a0.036642_off0/states/s12_D21_M105_J3000_a0.036642.txt", "21", "--M=113")}
 
 
 def say(text):
@@ -51,7 +52,7 @@ def wait(pid):
 
 def run(name):
     state, D, option = JOBS[name]
-    env = dict(os.environ, LADDER=O + "/target/release/ladder.exe", OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", THREADS="4", TEMP=O + "/tmp", TMP=O + "/tmp")
+    env = dict(os.environ, LADDER=O + "/target/release/ladder.exe", OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", THREADS="2" if name.startswith("D21") else "4", TEMP=O + "/tmp", TMP=O + "/tmp")
     os.makedirs(O + "/tmp", exist_ok=True)
     with open(f"{O}/det_{name}.log", "w", encoding="utf-8") as log:
         child = subprocess.Popen([PY, "-u", W + "/s12_walk.py", "again", O + "/walk12", state, D, option, "--f64=0"], cwd=W, env=env,

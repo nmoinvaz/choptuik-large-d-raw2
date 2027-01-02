@@ -264,3 +264,7 @@ Forecast: J moves by less than 1e-8; the moved start returns within 1e-9; 1 to 1
 05:33 Scored: D 22 at M 105 3.837583805554, +2.4e-6 from M 97 (forecast 1e-6 to 2e-5: met; 2444 s).
 ## D 21 at M 105, J 3000, from the M 105, J 2700 state, 2 threads (written 05:33 UTC)
 Forecast: moves by less than 2e-6; 1.5 h; 7 GB.
+
+06:51 Scored: D 21 at M 105, J 3000 4.016059976809, -2.7e-8 from J 2700 (forecast below 2e-6: met; 4610 s).
+## D 21 at M 113, J 3000, from the J 3000 state, 2 threads, detached (written 06:51 UTC)
+Forecast: moves by less than 1e-6; 1.5 h; 7 GB.
