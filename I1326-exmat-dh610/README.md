@@ -24,3 +24,7 @@ together). r4/groups.sha256 holds the SHA-256 of the 280 group files of the new 
 8 nodes); r6 holds the chains, the float64 sweep (`ssum_f.log`, `scheck_f.log`, `mult.log`) and the double-double sweep logs;
 r9 holds the transport and integral-part measurements of `solver/rt/cone_transport.py` (`r9/repo/*.log` come from that script).
 Code: branch `wip/i1326-exmat` of choptuik-large-d.
+
+### second_matrices/r6 (2 January 2027)
+
+z1.json: Z1 of the second run's groups (composed 7.19e-4, absolute values first 0.1259; 8763 s). S_float64.json and ssum_f.log: the float64 sweep's S. compare_modes_c253.csv: block 253 made in fast and in default mode, all six stored arrays bit for bit equal (sha256_timing_blocks.txt holds the hashes of the two block files). driver.sh, driver2.sh, driver3.sh and NEXT.md: the detached drivers of the double-double sweep, their log and what to read.

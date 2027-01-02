@@ -1,0 +1,35 @@
+the composition bound Delta(G, b): 8569 s
+and the composed sum: 8627 s
+{
+ "G": 280,
+ "nc": 550,
+ "k1": 400,
+ "norm_A": 45.11109852077494,
+ "rounding_abs": 0.1258513464888607,
+ "composed": 0.000718917704401537,
+ "inverse_residual": 2.8551220356561494e-06,
+ "rows": 1.1253018311161126e-08,
+ "outside": 6.431920329510109e-09,
+ "tail": 2.553367765653602e-05,
+ "Z1_admissible_abs": 0.12585421286391468,
+ "Z1_admissible_composed": 0.0007217840794555043,
+ "Z1_with_estimates_abs": 0.125854219295835,
+ "Z1_with_estimates_composed": 0.0007217905113758338,
+ "relative_D_over_M": 53079406661873.945,
+ "growth_marks": [
+  11.741240258264906,
+  8.245370237810898,
+  6.207538872606837,
+  4.143836236747185,
+  2.2446579914407314
+ ],
+ "classes": {
+  "rounding_abs": "bound with a margin (composition of the proof, no directed rounding)",
+  "composed": "bound with a margin (same)",
+  "inverse_residual": "bound with a margin",
+  "rows": "first-order bound with a margin",
+  "outside": "estimate (float64 comparison flow and push)",
+  "tail": "estimate (float64 comparison flow)"
+ },
+ "seconds": 8762.77585530281
+}
