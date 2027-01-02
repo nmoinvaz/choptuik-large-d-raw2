@@ -1,0 +1,21 @@
+solution 8: J [np.int64(90), np.int64(120), np.int64(160), np.int64(190), np.int64(220)], S/S0 [1.0004, 0.5459, 0.3472, 0.2727, 0.2251]
+mean: ln|tau| = -3.083, -3.317, -3.457, -3.518, -3.556
+   against x^0.25 : limit  -4.6248 slope  1.5335 rms 0.0091
+   against x^0.5  : limit  -3.9883 slope  0.9055 rms 0.0024
+   against x^0.75 : limit  -3.7783 slope  0.7024 rms 0.0088
+   against x      : limit  -3.6752 slope  0.6045 rms 0.0167
+   against 1/J    : limit  -3.8983 slope 72.1399 rms 0.0132
+l: ln|tau| = -3.239, -3.376, -3.549, -3.505, -3.611
+   against x^0.25 : limit  -4.3877 slope  1.1534 rms 0.0327
+   against x^0.5  : limit  -3.9074 slope  0.6788 rms 0.0337
+   against x^0.75 : limit  -3.7491 slope  0.5248 rms 0.0359
+   against x      : limit  -3.6713 slope  0.4501 rms 0.0388
+   against 1/J    : limit  -3.8423 slope 54.3944 rms 0.0322
+n: ln|tau| = -2.948, -3.258, -3.372, -3.531, -3.500
+   against x^0.25 : limit  -4.8196 slope  1.8542 rms 0.0355
+   against x^0.5  : limit  -4.0510 slope  1.0965 rms 0.0319
+   against x^0.75 : limit  -3.7975 slope  0.8518 rms 0.0316
+   against x      : limit  -3.6730 slope  0.7341 rms 0.0342
+   against 1/J    : limit  -3.9406 slope 87.1385 rms 0.0385
+1/(S/S0) against J (J >= 120): slope 0.02611 per power, zero at J = 49.8, rms 0.0033
+local exponent of S/S0 in J: [2.106, 1.573, 1.406, 1.308]

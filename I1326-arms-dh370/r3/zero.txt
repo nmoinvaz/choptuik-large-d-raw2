@@ -1,0 +1,18 @@
+slope 0.911 per sqrt(S/S0); apart = ln_factor_apart, read at the middle of its S/S0 range
+solution  x_apart  apart  apart_to_0  x_tangent  J   tangent  tangent_to_0  spread_l_n  tangent_to_0 - apart_to_0
+    8     0.229   -3.510    -3.946     1.000    90   -3.083    -3.994     0.291    -0.048
+   12     0.324   -3.714    -4.233     1.220   120   -3.244    -4.251     0.220    -0.018
+   16     0.405   -3.786    -4.366     1.283   153   -3.337    -4.369     0.116    -0.003
+   20     0.465   -3.763    -4.384     1.335   185   -3.368    -4.420     0.465    -0.036
+   28     0.548   -3.720    -4.394     1.391   249   -3.342    -4.417     0.161    -0.022
+   36     0.579      nan       nan     1.118   332   -3.323    -4.286     0.441       nan
+
+single tail solves of ladder_law_parts.csv, each taken to zero at the middle of its own S/S0 range; the line in alpha^2 is taken to the solution's alpha^2
+solution rows  at_solution_raw  at_solution_zero  slope_raw  slope_zero  (per unit alpha^2)
+    3    2         -2.337           -2.650       0.11      -0.21
+    5    2         -2.521           -2.892      11.00      10.60
+    8    2         -3.401           -3.841      -4.74      -5.30
+   12    2         -3.906           -4.411     -12.98     -13.44
+   16    2         -3.778           -4.353      -8.27      -8.83
+   20    4         -3.729           -4.360      -6.79      -7.49
+   28    2         -3.728           -4.413      -9.00     -10.20

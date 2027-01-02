@@ -1,0 +1,12 @@
+solution  ell  omega  ln|tau|_0  ln|K|_0
+    8  5.1264   5.8409   -3.989    3.041
+   12  5.4368   6.6483   -4.245    3.448
+   16  5.6471   7.3432   -4.363    3.742
+   20  5.8045   7.9626   -4.414    3.967
+   28  6.0331   9.0488   -4.410    4.296
+   36  6.1974   9.9960   -4.281    4.576
+   50  6.4047  11.4376   -4.005    4.896
+   75  6.6501  13.5909   -3.367    5.278
+ln|K|_0 against ell       over 8..1000: slope  1.4774 intercept  -4.5795 rms 0.0279; misses of the others 
+ln|K|_0 against ln omega  over 8..1000: slope  2.6469 intercept  -1.5614 rms 0.0420; misses of the others 
+ln|K|_0 against omega     over 8..1000: slope  0.2841 intercept   1.6038 rms 0.1291; misses of the others 
