@@ -1,0 +1,15 @@
+== solution 11 D 30.01 M 89 J 860 a 0.0382: exit 0, 143 s  07:13 UTC
+it 0  |R| 1.31e+02  step 3.63e+00  center 1.75e-02  d omega -3.33e-03  104 eliminations over 338 decades, 10.0 s  A 5.613365425548245  omega 2.221333966740865  fields to 2.6e+05  float64 parts
+it 1  |R| 2.75e+00  step 3.14e-01  center 4.86e-02  d omega -1.61e-02  103 eliminations over 335 decades, 9.5 s  A 5.564739731204503  omega 2.205278244140025  fields to 4.5e+04  float64 parts
+it 2  |R| 3.46e+00  step 1.95e-01  center 2.71e-02  d omega 1.59e-02  103 eliminations over 334 decades, 9.2 s  A 5.591859235740730  omega 2.221162488718230  fields to 3.4e+04  float64 parts
+it 3  |R| 1.09e+00  step 7.05e-02  center 4.19e-03  d omega 3.57e-03  103 eliminations over 335 decades, 10.3 s  A 5.596053909019722  omega 2.224731310222212  fields to 3.8e+04  float64 parts
+it 4  |R| 6.30e-02  step 2.99e-03  center 2.07e-04  d omega -7.32e-05  104 eliminations over 337 decades, 10.1 s  A 5.595847409016184  omega 2.224658086522248  fields to 3.8e+04  float64 parts
+it 5  |R| 6.78e-05  step 1.77e-04  center 2.80e-05  d omega 1.63e-05  103 eliminations over 335 decades, 9.1 s  A 5.595875371689403  omega 2.224674356787857  fields to 3.8e+04  float64 parts
+it 6  |R| 1.12e-06  step 9.54e-07  center 1.95e-07  d omega -4.37e-07  103 eliminations over 335 decades, 9.2 s  A 5.595875386191791  omega 2.224673920151878  fields to 3.8e+04  float64 parts
+it 7  |R| 3.99e-11  step 1.83e-08  center 2.42e-09  d omega 3.09e-09  103 eliminations over 335 decades, 10.2 s  A 5.595875388607191  omega 2.224673923239456  fields to 3.8e+04  float64 parts
+it 8  |R| 1.22e-14  step 5.47e-10  center 8.53e-11  d omega 5.77e-11  103 eliminations over 335 decades, 10.4 s  A 5.595875388692522  omega 2.224673923297140  fields to 3.8e+04  float64 parts
+it 9  |R| 1.10e-17  step 7.09e-13  center 1.57e-13  d omega 6.29e-14  45 eliminations over 336 decades, 53.6 s  A 5.595875388692366  omega 2.224673923297202  fields to 3.8e+04
+solved to |R| 2.22e-23
+
+FAIL: solution 11 D 30.01 M 89 J 860 a 0.0382: Delta 2.824317416310, stored at D 30 2.825046587592, difference -7.3e-04 (bar 1e-8), dd on 6 threads, 143 s
+exit 1

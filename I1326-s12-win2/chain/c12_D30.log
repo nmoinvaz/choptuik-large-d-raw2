@@ -1,0 +1,11 @@
+  blocks, 1/condition (bound 1e-12): 0: 3e-12, 1: 8e-08, 2: 7e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 3e-12, 1: 8e-08, 2: 9e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 3e-12, 1: 8e-08, 2: 9e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 3e-12, 1: 8e-08, 2: 9e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 3e-12, 1: 8e-08, 2: 9e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 3e-12, 1: 8e-08, 2: 9e-09 with a shift of 128
+  blocks, 1/condition (bound 1e-12): 0: 3e-12, 1: 8e-08, 2: 9e-09 with a shift of 128
+  Newton floor reached at step 10: step 8.8e-13, max|F| 3.8e-25 to 5.9e-24, a cut of 0.1
+D 30 M 97 N 2x50+78 uend 1.6 u0 0.26 bend n1: Delta 2.9175333073703  start off by -3.1e-04    10 steps (7 LU), last 9e-13, residual 6e-24 (floor 2e-58)  tails N 7e-34 M 1e-12  cone 0.171 to 0.255  1512 s, 6.6 GB  factors 44.5 s (LU 29.0), 3.49 GB and 0.13 of columns, 4 passes to 2e-31 in 29.7 s, small system 228 with condition 4e+16 (bound 4e+27), 228 weak columns in quad-double 5 passes to 5e-63 in 63 s, smallest singular value about 2e-50, residual of the whole system 4e-43, the last of 1 sweeps changed the step by 2e-13, at the cone the last coefficients are 5e-50, 2.8e+00 of that value
+WARNING cone: the last coefficients at the cone are 2.8e+00 times the weakest singular value (5e-50 against 2e-50); the solution may be wrong in its 7th digit or off the solution
+exit 0

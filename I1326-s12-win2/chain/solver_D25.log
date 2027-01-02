@@ -1,0 +1,9 @@
+  blocks, 1/condition (bound 1e-12): 0: 9e-12, 1: 2e-08, 2: 6e-09 with a shift of 136
+  factors 68.4 s (LU 51.1), 6.41 GB and 0.18 of columns, 5 passes to 5e-35 in 38.5 s, small system 244 with condition 3e+16 (bound 4e+27)  233 s
+  the equations not solved for at the cuts leave 1.9e-17
+  the weakest direction: tangent times it is 6.9e-53, from a random right side 7e-53
+  Newton's step here 8.88e-09, dw -5.71e-10, of the right side 1.9e-17 it leaves 1.5e-68  residual of the whole system 2e-47, the last of 1 sweeps changed the step by 2e-10
+ok   the weakest direction: comes back within 9.3e-10 (residual of the whole system 2e-03, the last of 1 sweeps changed the step by 3e-10)
+ok   a smooth change: comes back within 2.2e-09 (residual of the whole system 7e-57, the last of 1 sweeps changed the step by 6e-09)
+ok   a random z: comes back within 1.2e-07 (residual of the whole system 6e-57, the last of 1 sweeps changed the step by 5e-08)
+exit 0
