@@ -2,7 +2,8 @@
 # Solutions 130, 137, 150 at D = infinity, each from the five solved states below it.  A solve that fails is tried with
 # J = order + 80, then with J = order + n - 25 (what 110 and 125 converged with); if both fail, the step in n is halved.
 # Start, and restart after any stop:
-#   cd /Users/nathan/Source/out-top150 && nohup nice -n 10 ./walk.sh >> chain.log 2>&1 < /dev/null &
+#   cd /Users/nathan/Source/out-top150 && nohup ./walk.sh >> chain.log 2>&1 < /dev/null &
+# No nice here: ladder_climb.py starts the solver at nice +10.  In zsh run "setopt nobgnice" first.
 # A solved state is skipped, a stopped solve goes on from its last Newton step (up/*.part.it), a failed try is not
 # repeated (failed/).
 # Stops: 150 done; a step below 4 fails both ways; no new solve after DEADLINE; 24 Newton steps or an overflow end a
@@ -108,6 +109,7 @@ checks() {
 }
 
 mkdir -p failed
+echo "## walk started $(now), pid $$, nice $(ps -o nice= -p $$)"
 reach 130
 reach 137
 checks 137

@@ -24,8 +24,9 @@ solved              walk.sh                                          then
 - The walk ends at "## chain done", or at "## chain stopped: ..." when a step in n below 4 fails with both J, when a
   solver ends without a verdict (killed, out of memory), or when a new solve would start after 2027-01-06 12:00 UTC.
 - To stop it by hand: end walk.sh first, then its python, time and ladder processes.
-- To restart: `cd /Users/nathan/Source/out-top150 && nohup nice -n 10 ./walk.sh >> chain.log 2>&1 < /dev/null &`.
+- To restart: `cd /Users/nathan/Source/out-top150 && nohup ./walk.sh >> chain.log 2>&1 < /dev/null &`.
   Solved states are skipped and a stopped solve goes on from its last step.  Check first that it is not running.
+  No `nice` here: ladder_climb.py starts the solver at nice +10.  In zsh run `setopt nobgnice` first.
 
 ## How to read the result
 
