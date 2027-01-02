@@ -6,7 +6,7 @@ wt=/home/nathan/Source/rawpush.below35
 dst=$wt/I1326-below35-dh370
 mkdir -p $dst
 cd $src
-rsync -a logs sol forecast.md lanes.sh solve.sh walk4.sh walk5.sh stage_raw.sh README.md REPORT.md $dst/ 2>/dev/null || true
+rsync -a logs sol forecast.md lanes.sh solve.sh walk4.sh walk5.sh collect.sh results.csv NEXT.md stage_raw.sh README.md REPORT.md $dst/ 2>/dev/null || true
 mv $dst/logs/done.txt $dst/done_below35.txt 2>/dev/null || true
 cd $wt
 fd -t f -S +90M . $dst

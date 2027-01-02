@@ -71,3 +71,31 @@ Lane E: 3.3 from three states 0.1 apart: residual 2.57 (F13 held a little above 
 F14 part 1 held: s5 D 3.45 G1 start residual 0.1225, solved in 5 steps (0.123 -> 0.061 -> 0.030 -> 2.2e-3 -> ...), 1431 s.
 F15 (second grid, G2 = n0 26 nn 30 nf 22 k 60, written 01:36 UTC): the four G1 states (s4 3.45, 3.4; s5 3.45, 3.4) each solve on G2 from the
   G1 state in 2-4 steps; the period moves by under 3e-9 (s4's G1 period is 6.4e-10 and 2.9e-9 from the stored RT value); G2 time per solve 1.5-2.5 times G1.
+
+## Results 03:03 UTC
+Solution 5 at 3.4 G1: start residual 0.275, 9 Newton steps (three damped, it 2-3 went up 0.090 -> 0.096 -> 0.113), 3165 s; F14 held for the start and for convergence, not for time (2.2 times 3.45's 1431 s).
+F15 part 1: s4 3.45 G2 solved from the G1 state in 3 steps (start residual 3.5e-5), 1633 s, period 18.11361906213086 (stored RT 18.113619062153: -2.2e-11; G1 was -6.4e-10).
+  G1 to G2 moved the period by +6.2e-10: held (under 3e-9).
+F15 part 2 refuted: s5 3.45 G2 (start residual 1.6e-4, 1979 s) is 22.77240835785, G1 was 22.77240904012: moved by -6.8e-7 (3.0e-8 relative). G1 is not an accepted grid for solution 5 here.
+F16 (written 03:03 UTC): s5 3.45 on a third grid, n0 32 nn 30 nf 22 k 60, from the G2 state, will agree with G2 to under 1e-8 in the period (G2 is near converged at the 1e-8 level),
+  and G2 for s5 at 3.4 will differ from its G1 by 1e-6 to 1e-5 (the error grows with falling D).
+
+## Results 03:58 UTC
+F16 part 1 refuted: s5 3.45 on n0 32 nn 30 nf 22 k 60 (G3 here), from the G2 state: 22.77240897104 (3 solves: G1 ...904012, G2 ...835785, n0 32 ...897104), residual 4e-15 after 2 steps, 2298 s.
+  The period moves by 6.8e-7 from G1 to G2 and by +6.1e-7 back from G2 to n0 32, so it is not converging in n0 alone (G1 n0 20 nn 24 nf 18 k 50; G2 n0 26 nn 30 nf 22 k 60).
+F17 (written 03:59 UTC): s5 3.45 on n0 32 nn 36 nf 26 k 64 (nn, nf, k raised) moves the period by more than 1e-8 from the n0 32 nn 30 value, (1e-7 to 1e-6),
+  i.e. the variation of 6e-7 comes from nn/k and not from n0; if it moves by under 1e-8 the variation comes from n0 26 being an odd grid.
+  (s4 3.45, G1 to G2: 6.2e-10, and both within 6.4e-10 of the stored RT value: s4 does not show it.)
+
+## Results 04:20 UTC
+s5 3.4 G2 (n0 26): 23.22573021313, G1 23.22573021049: +2.6e-9 (1.1e-10 relative); 4628 s, three damped steps first (1.2e-2, then back up), so the G2 solve passed through periods 23.225695 and 23.225723 before settling.
+So s5 at 3.4 agrees on two grids to 1e-10, while at 3.45 the n0 26 value sits 6.8e-7 below G1 and n0 32.
+F18 (written 04:21 UTC): s5 3.4 on n0 32 nn 30 nf 22 k 60 from the G2 state agrees with G2 to under 1e-8 in the period; about 80 min on one thread.
+
+## Results 04:57 UTC
+F17 (n0 32 nn 36 nf 26 k 64, s5 3.45): 22.77240896244, 8.6e-9 below the n0 32 nn 30 value (...897104), 6.4e-9 below G1 (...904012): held the second way (under 1e-8): n0 26 (G2, ...835785) is the odd grid, 6.6e-7 below the rest.
+F18 held: s5 3.4 on n0 32 nn 30: 23.22573021313072, G2 ...1305: +2e-13; G1 -2.6e-9. Two grids agree to 1e-14 relative.
+F19 (written 04:58 UTC): s5 3.45 on n0 40 nn 36 nf 26 k 64 from the G4 state, 2 threads: the period moves by under 5e-9 from G4's (n0 converged at the 1e-9 level); time 60-90 min; cap to stop it is 06:10 UTC.
+
+## Result 06:01 UTC
+F19 refuted: s5 3.45 on n0 40 nn 36 nf 26 k 64: 22.77240904040084 (3804 s, 2 threads), +7.8e-9 above n0 32 nn 36, +2.8e-10 above G1. The periods are not ordered in n0 at 1e-8.
