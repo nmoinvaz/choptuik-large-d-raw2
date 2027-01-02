@@ -1,15 +1,15 @@
 # Next for I1326-lowk-m3 (machine macbook-air-m3, written 2027-01-02 06:05 UTC)
 
-## What runs (07:20 UTC)
+## What runs (07:30 UTC)
 
 All detached; none needs a session.  `~/Source/out-lowk/auto.py` (process id in `auto.pid`, log `auto.log`) starts
 the queued solves, reads each finished one into `readings.txt` and pushes it here.  `caffeinate` keeps the machine up.
 
 | folder (under `~/Source/out-lowk/new`) | omega | l | J | log | done, estimate |
 |---|---|---|---|---|---|
-| w10.00_g | 9.996 | 6.5 | 600 | h10i.log | 07:35 |
-| w10.00_h | 9.996 | 6.8 | 700 | h10j.log | 08:15 |
-| w11.44_e (direct.py, then after.sh) | 11.438 | 6.7 | 800 | w11.44_e/direct.log | 08:05 |
+| w10.00_i (from w10.00_f) | 9.996 | 6.42 | 600 | h10k.log | 08:10 |
+| w10.00_h | 9.996 | 6.8 | 700 | h10j.log | 08:20 |
+| w11.44_e (direct.py, then after.sh) | 11.438 | 6.7 | 800 | w11.44_e/direct.log | 08:15 |
 
 This folder stays in choptuik-large-d-raw2.  New raw folders go to choptuik-large-d-raw3, cloned at
 `~/Source/choptuik-large-d-raw3`.
@@ -43,8 +43,9 @@ A good reading at these omega has ln_K flat (slope near 0) and turns_K near -0.2
 
 ## What comes next
 
-1. Compare w10.00_g (l 6.5, walked from l 6.35) with w10.00_e (l 6.5, first walk).  A normal reading near 4.7 means
-   the first walk went to another branch.  13.72 again means the state at l 6.5 is what it is, and the reading fails.
-2. Read w10.00_h (l 6.8).  With l 6.35 and 6.5 it gives the change of ln_K with l at omega 9.996.
-3. Read w11.44_e: ln_K near 5.1 and turns -0.25 would confirm the forecast at 11.438.
-4. Score `forecast.md`.
+1. l 6.5 walked from l 6.35 reads 13.7214, the same digits as from solution 36.  The walk is not at fault.
+2. Read w10.00_i (l 6.42; size is 4.3, against -0.09 at l 6.35 and 9.55 at l 6.5).  About 4.8: what breaks the reading
+   sets in above 6.42.  About 9: the extra grows with the size term, and the formula lacks a term.
+3. Read w10.00_h (l 6.8, size 32).
+4. Read w11.44_e: ln_K near 5.1 and turns -0.25 would confirm the forecast at 11.438.
+5. Score `forecast.md`.
