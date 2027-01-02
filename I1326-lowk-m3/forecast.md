@@ -106,3 +106,23 @@ l 6.5 went to another state, l 6.35 reads 4.8 +- 0.3 with turns -0.25 +- 0.02; i
 l 6.35 reads 4.64 and l 6.5 reads 13.72 from both walks.  Done by 08:05.  If ln K reads 4.8 +- 0.5 here, what breaks
 the reading sets in sharply above 6.42.  If it reads near 9, the extra grows with the size term, and the formula lacks a
 term.  Forecast: 9 +- 2.
+
+## 41 harmonics at omega 9.9960 l 6.5 (08:05 UTC, before the start)
+Start from w10.00_g's J 332 state, solve J 332 and then J 480 with 41 harmonics; done by 08:30.
+Forecast: the top coefficients Y_j0 (j 440 to 479) agree with 33 harmonics to 1e-3 (relative), so the large reading
+at l 6.5 is not truncation (p 0.9).  If they differ by more than 0.1, the l 6.5 readings are void.
+
+## Scores, part 2 (08:07 UTC)
+
+| forecast | result | score |
+|---|---|---|
+| ln K 4.80 +- 0.05 at 9.996, middle shape (l 6.8) | not read yet; 13.72 at l 6.5 | missed at l 6.5 |
+| ln K 5.13 +- 0.05 at 11.438 | 29.76 at l 6.7, J 800 | missed |
+| three l within 0.03 at 9.996 and 11.438 | no shape at l >= 6.5 reads a usable K | not testable |
+| turns -0.25 +- 0.01 | +0.05 at l 6.5, +0.32 at 11.438 | missed |
+| exp(-2 l): 0.013 to 0.054 below the level | no usable pair of shapes; the reading swings 0.25 within a solve | not testable |
+| from l 6.35: 4.8 +- 0.3, turns -0.25 +- 0.02, if the walk was at fault | 4.64, -0.256 | within; but the walk from l 6.35 to 6.5 then gave 13.72 again |
+| l 6.42: 9 +- 2 | 4.80, turns -0.248 | missed |
+
+The 9.996 readings at l 6.35 and 6.42 each arch by 0.25 in ln K over S/S0 0.52 to 0.72, and differ by 0.08 to 0.22 at
+the same S.  The +- of 0.005 there is the spread over fit choices and does not cover that.
