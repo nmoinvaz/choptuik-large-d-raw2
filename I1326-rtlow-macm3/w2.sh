@@ -1,0 +1,1 @@
+cd ~/Source/out-rt; export RAYON_NUM_THREADS=4 VECLIB_MAXIMUM_THREADS=2; mkdir -p w64b; nice -n 10 q/shoot/target/quick/rtshoot walk w64b t4_64.rts w64/D3.9.rts w64/D3.85.rts w64/D3.825.rts --to=3.3 --step=0.1 --max_step=0.1 --min_step=0.005 --order=5; echo "walk rc $?"

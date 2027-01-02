@@ -1,0 +1,1 @@
+cd ~/Source/out-rt && base64 -d -i src.b64 | tar xzf - && cd shoot && export PATH=$HOME/.cargo/bin:$PATH RUSTFLAGS="-C target-cpu=native" CARGO_BUILD_JOBS=4 && nice -n 10 cargo build --release > ../build.log 2>&1; echo "build rc $?" >> ../build.log

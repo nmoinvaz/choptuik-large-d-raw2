@@ -1,0 +1,1 @@
+cd ~/Source/out-rt/qa/shoot && export CARGO_PROFILE_RELEASE_STRIP=false RUSTFLAGS="-C target-cpu=native" CARGO_TARGET_DIR=$HOME/Source/out-rt/qa/t128 && nice -n 15 ~/.cargo/bin/cargo build --profile quick --features all-sizes -j 3; echo "build128 rc $?"

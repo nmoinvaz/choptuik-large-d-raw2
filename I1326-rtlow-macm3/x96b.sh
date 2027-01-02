@@ -1,0 +1,1 @@
+cd ~/Source/out-rt; export RAYON_NUM_THREADS=4 VECLIB_MAXIMUM_THREADS=2; R=q/shoot/target/quick/rtshoot; for k in 140 200; do echo "== order $k"; nice -n 10 $R resid xn96.rts --kc=$k --ks=$k | tail -n 5; done; nice -n 10 $R newton xn96.rts sol2_D8_96.rts --kc=200 --ks=200; echo "sol2b rc $?"

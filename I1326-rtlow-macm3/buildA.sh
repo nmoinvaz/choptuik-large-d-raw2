@@ -1,0 +1,1 @@
+cd ~/Source/out-rt && mkdir -p qa && cd qa && base64 -d -i ../srcA.b64 | tar xf - && cd shoot && export CARGO_PROFILE_RELEASE_STRIP=false RUSTFLAGS="-C target-cpu=native" && nice -n 10 ~/.cargo/bin/cargo build --profile quick -j 4; echo "buildA rc $?"
