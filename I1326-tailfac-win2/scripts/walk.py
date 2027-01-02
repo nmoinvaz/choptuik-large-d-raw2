@@ -16,15 +16,19 @@ CODE = "D:/Worktrees/choptuik-large-d/tailfac/solver/inner_conv"
 sys.path.insert(0, CODE)
 import ladder_climb as lc
 
-THREADS, TOL, PHASE, LEAST, STEP_HOURS = 3, 0.03, 0.08, 0.002, 1.5
+THREADS, TOL, PHASE, LEAST, STEP_HOURS = 3, 0.03, 0.08, 0.002, 2
 DEADLINE = calendar.timegm((2027, 1, 2, 10, 0, 0))  # UTC
 TOP = [0.87, 0.89, 0.9, 0.91]
-# name, omega, J, map scale, start state, targets, the good state before the start (for the predictor)
+# name, omega, J, map scale, start state, targets, a state at a lower shape (for the first predictor), M
 LINES = [
-    ("w11_J420", 11.4376, 420, 0.0042, "r39/w11.4376_a0.85_J420_M21", TOP, "r38/w11.4376_a0.83_J420_M21"),
-    ("w11_J460", 11.4376, 460, 0.0042, "r39/w11.4376_a0.85_J420_M21", [0.85] + TOP, None),
-    ("w12_J360", 12, 360, 0.0048, "r49/w12.0_a0.8_J300_M21", [0.8, 0.83, 0.85] + TOP, None),
-    ("w12_J420", 12, 420, 0.0048, "r49/w12.0_a0.8_J300_M21", [0.8, 0.83, 0.85] + TOP, None),
+    ("w11_J420_M29", 11.4376, 420, 0.0042, "w11_J420/w11.4376_a0.87_J420_M21", TOP,
+     "r39/w11.4376_a0.85_J420_M21", 29),
+    ("w11_J460_M29", 11.4376, 460, 0.0042, "w11_J460/w11.4376_a0.85_J460_M21", [0.85] + TOP,
+     "r38/w11.4376_a0.83_J420_M21", 29),
+    ("w12_J360_M29", 12, 360, 0.0048, "r50/w12.0_a0.83_J300_M29", [0.83, 0.85] + TOP,
+     "w12_J360/w12.0_a0.815_J360_M21", 29),
+    ("w12_J420_M29", 12, 420, 0.0048, "r50/w12.0_a0.83_J300_M29", [0.83, 0.85] + TOP,
+     "w12_J420/w12.0_a0.8_J420_M21", 29),
 ]
 
 
@@ -54,7 +58,7 @@ def say(*words):
 
 
 def states(name):
-    return sorted(glob.glob(f"{O}/{name}/w*_M21.txt.gz"), key=alpha2_of)
+    return sorted(glob.glob(f"{O}/{name}/w*_M*.txt.gz"), key=alpha2_of)
 
 
 def good_states(name):
@@ -62,7 +66,8 @@ def good_states(name):
 
 
 def predict(name, last, before, to):
-    """a start file at alpha^2 `to` on the line through two good states of one J; else the last state itself"""
+    """a start file at alpha^2 `to` on the line through two states of one omega and scale, the lower one padded to the
+    J and M of the upper; else the last state itself"""
     if not before:
         return last
     got = []
@@ -72,8 +77,9 @@ def predict(name, last, before, to):
                 shutil.copyfileobj(f, o)
             got.append(lc.read(f"{tmp}/{i}"))
         (M0, J0, a0, w0, Y0, Z0), (M, J, a, w, Y, Z) = got
-        if (M0, J0, a0, w0) != (M, J, a, w) or alpha2_of(last) - alpha2_of(before) < 1e-9:
+        if (a0, w0) != (a, w) or alpha2_of(last) - alpha2_of(before) < 1e-9:
             return last
+        Y0, Z0 = lc.fit(Y0, M, J), lc.fit(Z0, M, J)
         t = (to - alpha2_of(last)) / (alpha2_of(last) - alpha2_of(before))
         lc.write(f"{tmp}/p", M, J, a, w, Y + t * (Y - Y0), Z + t * (Z - Z0))
         os.makedirs(f"{O}/{name}", exist_ok=True)
@@ -83,15 +89,15 @@ def predict(name, last, before, to):
 
 
 def begin(line, frm, to):
-    name, w, jay, a, start, targets, before = line
+    name, w, jay, a, start, targets, before, M = line
     out = f"{O}/{name}"
     os.makedirs(out, exist_ok=True)
     env = {**os.environ, "LADDER_NUM": "fixed", "LADDER_WORDS": "6,4", "OPENBLAS_NUM_THREADS": "1",
            "OMP_NUM_THREADS": "1"}
-    cmd = [f"{O}/venv/Scripts/python.exe", "-u", "tailfac.py", "chain", out, str(w), str(jay), "21", str(to),
-           f"--a={a}", f"--from={frm}", f"--states={out}/states_w{w}_J{jay}_M21.csv",
+    cmd = [f"{O}/venv/Scripts/python.exe", "-u", "tailfac.py", "chain", out, str(w), str(jay), str(M), str(to),
+           f"--a={a}", f"--from={frm}", f"--states={out}/states_w{w}_J{jay}_M{M}.csv",
            f"--exe={O}/target/release/ladder.exe", f"--threads={THREADS}", "--dw=0.6"]
-    log = open(f"{out}/log_w{w}_J{jay}_M21.txt", "a")
+    log = open(f"{out}/log_w{w}_J{jay}_M{M}.txt", "a")
     say(name, "step to", to, "from", frm[len(O) + 1:])
     return subprocess.Popen(cmd, cwd=CODE, env=env, stdout=log, stderr=log,
                             creationflags=subprocess.IDLE_PRIORITY_CLASS)
@@ -102,7 +108,9 @@ def main():
     for line in LINES:
         ok = good_states(line[0])
         frm = ok[-1] if ok else f"{O}/{line[4]}.txt.gz"
-        before = ok[-2] if len(ok) > 1 else f"{O}/{line[4]}.txt.gz" if ok else line[6] and f"{O}/{line[6]}.txt.gz"
+        pool = [f"{O}/{x}.txt.gz" for x in (line[6], line[4]) if x] + ok
+        lower = [p for p in pool if alpha2_of(p) < alpha2_of(frm) - 1e-9]
+        before = max(lower, key=alpha2_of) if lower else None
         top = alpha2_of(frm) if ok else 0
         work[line[0]] = dict(line=line, frm=frm, before=before, at=alpha2_of(frm),
                              left=[t for t in line[5] if t > top + 1e-9], p=None, to=None, since=0, mid=None)
@@ -115,12 +123,14 @@ def main():
                         continue
                     subprocess.run(["taskkill", "/T", "/F", "/PID", str(q["p"].pid)], capture_output=True)
                     q["p"].wait()
-                target = f"{O}/{name}/w{float(line[1])}_a{q['to']}_J{line[2]}_M21.txt.gz"
+                target = f"{O}/{name}/w{float(line[1])}_a{q['to']}_J{line[2]}_M{line[7]}.txt.gz"
                 made = os.path.exists(target) and os.path.getmtime(target) > q["since"]
                 q["p"] = None
                 if made and good(target):
                     say(name, "good at", q["to"])
-                    q["before"], q["frm"], q["at"] = q["frm"], target, q["to"]
+                    if q["to"] > q["at"] + 1e-9:
+                        q["before"] = q["frm"]
+                    q["frm"], q["at"] = target, q["to"]
                     q["left"] = [t for t in q["left"] if t > q["to"] + 1e-9]
                     q["mid"] = None
                 else:

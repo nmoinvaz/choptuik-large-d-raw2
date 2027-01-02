@@ -62,3 +62,9 @@ A guess from an error of 0.05 rad in the angle of tau and the interpolation in o
 With a spline in alpha^2 the misses were 0.15 to 1.07 per cent (the spline gave ln tau = +4 at omega 9.65): forecast FAILED.
 With the weighted cubic of ln R, 10, 15, 24, 33: +0.25, +0.23, +0.16, +0.10 (forecast 0.2, 0.15, 0.1, 0.08: met within a
 factor 1.6); 45, 60: +0.03, -0.04, before the states at omega 11.4376 and 12 are in.
+
+07:36 UTC, walk.py (running since 07:24): ln|tau| of the far part, from ln R held at its value at omega 9.996 (-1.42)
+and 11.44 (-1.10) and carried to 12 (-0.95): 11.44 at 0.89 -3.41, at 0.90 -3.52; 12 at 0.83 -2.78, at 0.85 -2.93; each
++-0.08.  11.44 reaches 0.89 by 08:20; 12 passes 0.83 by 08:20; 0.91 at 12 is not reached by 09:00.
+07:56 scored so far: 12 at 0.83 (M 29) ln|tau| -2.784 against -2.78: met.  12 did not pass 0.83 with M 21, which the
+forecast did not foresee.  11.44 at 0.87 -3.210.
