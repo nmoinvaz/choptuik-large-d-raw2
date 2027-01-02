@@ -139,3 +139,13 @@ Forecast: at least one of D 4.69 and D 4.7668 is accepted (0.65); both (0.45).
 
 ## 03:18 UTC, score of the G3 reruns
 D 4.69 and D 4.7668 not accepted: G2 solved both, G3 solved neither, with or without full steps. "At least one accepted (0.65)" FAILED.
+
+## 03:39 UTC, remaining scores
+18:42 entry: drift at D 4.69 is 5.0e20, 13 times below D 5's, so no singular point there (held; the wording "times e" was a slip).
+The W solve at D 4.66 from far states (0.6) FAILED.
+20:22 entry: the stall check solves under drop=10 (0.85) HELD, through the at_floor rule (0.4); walk to D 4.5 with no failed solve
+(0.7) FAILED; G3 at D 4.5 not run.
+21:22 entry: no failed step to D 4.5 with --gap=0.01 (0.6) FAILED.
+23:59 entry: D 4.6292 solves under the residual rule (0.6) HELD; walk to D 4.5 before 01:30 (0.35) FAILED; D 4 not reached (0.9) HELD.
+01:27 entry: D 4.7668 accepted (0.6) FAILED; its step is not scored.
+Task forecasts not tested: step 3.125 at D 4.5 and 3.708 at D 4, 13 modes at D 4, last light rings ending at 3.915 after 4.69 turns.
