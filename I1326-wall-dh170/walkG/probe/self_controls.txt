@@ -1,0 +1,4 @@
+self: target 19.76132812499999, start residual 4.66e-05 PASS
+self  rc 0
+self: target 19.76132812499999, start residual 244.0 FAIL
+self --mutate=shift rc 1

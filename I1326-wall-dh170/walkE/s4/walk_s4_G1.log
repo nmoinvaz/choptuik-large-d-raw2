@@ -1,0 +1,48 @@
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period predict /home/nathan/Source/out-wall/walkE/s4/s4_15.025_G1.txt.pre /home/nathan/Source/out-wall/walkE/in4/s4_14.1_G1.txt /home/nathan/Source/out-wall/walkE/in4/s4_14.3_G1.txt /home/nathan/Source/out-wall/walkE/in4/s4_14.425_G1.txt /home/nathan/Source/out-wall/walkE/in4/s4_14.725_G1.txt d=15.02499999999999 cmin=-1.5
+start at D 15.02499999999999 period 3.253175657748407e+00
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period solve /home/nathan/Source/out-wall/walkE/s4/s4_15.025_G1.txt.pre /home/nathan/Source/out-wall/walkE/s4/s4_15.025_G1.txt it=10 max=100
+/home/nathan/Source/out-wall/walkE/s4/s4_15.025_G1.txt.pre D 15.02499999999999 start period 3.2531756577484067281e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [196, 196, 196, 196, 196, 196, 196, 196, 196, 162, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196]
+  it 0 residual 8.01e1 (points 2.5e-6 series 8.0e1) -> 1.50e-2 step 1.000 of 7.79e1 dh +7.216e-4 period 3.2546188705009759107e+00 next 4.0e0 dh -2.7e-3  steps 702 44 s
+  it 1 residual 1.50e-2 (points 3.1e-8 series 1.5e-2) -> 1.82e-2 step 1.000 of 1.87e0 dh -7.271e-4 period 3.2531647503799977016e+00 next 3.0e-2 dh +1.2e-5  steps 701 41 s
+  it 2 residual 1.82e-2 (points 3.1e-8 series 1.8e-2) -> 4.18e-6 step 1.000 of 2.97e-2 dh +1.199e-5 period 3.2531887290760206707e+00 next 3.1e-6 dh +9.2e-10  steps 701 41 s
+  it 3 residual 4.18e-6 (points 7.6e-12 series 4.2e-6) -> 3.64e-14 step 1.000 of 3.13e-6 dh +9.219e-10 period 3.2531887309197233517e+00 next 2.6e-13 dh -3.6e-17  steps 701 38 s frozen
+       same matrix: residual 7.19e-21 period 3.2531887309197232795e+00 next 6.5e-17
+       same matrix: residual 1.79e-24 period 3.2531887309197232795e+00 next 7.6e-17
+  it 4 residual 1.79e-24 (points 1.8e-28 series 1.8e-24) -> 8.94e-25 step 0.500 of 7.61e-17 dh -2.426e-23 period 3.2531887309197232795e+00 next 3.5e-18 dh -4.5e-22  steps 701 40 s frozen
+  it 5 residual 8.94e-25 (points 1.7e-28 series 8.9e-25) -> 8.90e-25 step 0.002 of 3.54e-18 dh -4.521e-22 period 3.2531887309197232795e+00 next 2.3e-17 dh -4.2e-22  steps 701 49 s frozen
+NOT SOLVED D 15.02499999999999 period 3.25318873091972327948265e+00 /home/nathan/Source/out-wall/walkE/s4/s4_15.025_G1.txt 259 s
+# D 15.02499999999999 rc 1 260 s 01:49 UTC
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period predict /home/nathan/Source/out-wall/walkE/s4/s4_15.325_G1.txt.pre /home/nathan/Source/out-wall/walkE/in4/s4_14.3_G1.txt /home/nathan/Source/out-wall/walkE/in4/s4_14.425_G1.txt /home/nathan/Source/out-wall/walkE/in4/s4_14.725_G1.txt /home/nathan/Source/out-wall/walkE/s4/s4_15.025_G1.txt d=15.32499999999999 cmin=-1.5
+start at D 15.32499999999999 period 3.207518473389822e+00
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period solve /home/nathan/Source/out-wall/walkE/s4/s4_15.325_G1.txt.pre /home/nathan/Source/out-wall/walkE/s4/s4_15.325_G1.txt it=10 max=100
+/home/nathan/Source/out-wall/walkE/s4/s4_15.325_G1.txt.pre D 15.32499999999999 start period 3.2075184733898218406e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [196, 196, 196, 196, 196, 196, 196, 196, 196, 162, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196]
+  it 0 residual 1.51e2 (points 3.1e-6 series 1.5e2) -> 5.01e1 step 0.667 of 1.50e2 dh -1.216e-3 period 3.2058952228569099319e+00 next 5.4e1 dh -2.3e-3  steps 698 59 s
+  it 1 residual 5.01e1 (points 1.0e-6 series 5.0e1) -> 3.75e-1 step 1.000 of 4.25e1 dh +2.265e-3 period 3.2104246329547109684e+00 next 2.0e0 dh -6.2e-4  steps 703 71 s
+  it 2 residual 3.75e-1 (points 1.4e-7 series 3.8e-1) -> 3.25e-1 step 1.000 of 9.94e0 dh -1.472e-3 period 3.2074810353541489120e+00 next 3.4e-1 dh +2.7e-5  steps 703 65 s
+  it 3 residual 3.25e-1 (points 9.9e-8 series 3.2e-1) -> 7.74e-5 step 1.000 of 3.40e-1 dh +2.682e-5 period 3.2075346666578366943e+00 next 1.1e-4 dh +1.4e-8  steps 703 58 s
+  it 4 residual 7.74e-5 (points 5.1e-11 series 7.7e-5) -> 1.55e-11 step 1.000 of 1.10e-4 dh +1.391e-8 period 3.2075346944844665948e+00 next 2.0e-10 dh -2.8e-15  steps 703 61 s
+  it 5 residual 1.55e-11 (points 8.8e-17 series 1.5e-11) -> 1.45e-22 step 1.000 of 1.99e-10 dh -2.783e-15 period 3.2075346944844610283e+00 next 3.8e-16 dh -1.4e-22  steps 703 40 s frozen
+       same matrix: residual 1.33e-27 period 3.2075346944844610283e+00 next 5.6e-17
+  it 6 residual 1.33e-27 (points 2.3e-28 series 1.3e-27) -> 5.16e-28 step 1.000 of 5.63e-17 dh -4.495e-22 period 3.2075346944844610283e+00 next 6.7e-18 dh -6.0e-22  steps 703 40 s frozen
+SOLVED D 15.32499999999999 period 3.20753469448446102827272e+00 /home/nathan/Source/out-wall/walkE/s4/s4_15.325_G1.txt 399 s
+# D 15.32499999999999 rc 0 400 s 01:56 UTC
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period predict /home/nathan/Source/out-wall/walkE/s4/s4_15.625_G1.txt.pre /home/nathan/Source/out-wall/walkE/in4/s4_14.425_G1.txt /home/nathan/Source/out-wall/walkE/in4/s4_14.725_G1.txt /home/nathan/Source/out-wall/walkE/s4/s4_15.025_G1.txt /home/nathan/Source/out-wall/walkE/s4/s4_15.325_G1.txt d=15.624999999999991 cmin=-1.5
+start at D 15.624999999999991 period 3.164007243510235e+00
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period solve /home/nathan/Source/out-wall/walkE/s4/s4_15.625_G1.txt.pre /home/nathan/Source/out-wall/walkE/s4/s4_15.625_G1.txt it=10 max=100
+/home/nathan/Source/out-wall/walkE/s4/s4_15.625_G1.txt.pre D 15.624999999999991 start period 3.1640072435102350192e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [196, 196, 196, 196, 196, 196, 196, 196, 162, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196, 196]
+  it 0 residual 1.41e2 (points 3.2e-6 series 1.4e2) -> 3.76e1 step 0.733 of 1.36e2 dh -3.192e-4 period 3.1635390439754007447e+00 next 3.6e1 dh -1.7e-4  steps 703 42 s
+  it 1 residual 3.76e1 (points 8.6e-7 series 3.8e1) -> 4.99e-2 step 1.000 of 3.55e1 dh -1.935e-4 period 3.1631519448821902237e+00 next 1.7e0 dh +3.0e-4  steps 702 39 s
+  it 2 residual 4.99e-2 (points 1.3e-8 series 5.0e-2) -> 4.33e-2 step 1.000 of 5.50e0 dh +4.337e-4 period 3.1640192863711168422e+00 next 4.8e-2 dh +2.5e-6  steps 702 41 s
+  it 3 residual 4.33e-2 (points 9.9e-9 series 4.3e-2) -> 6.11e-7 step 1.000 of 4.78e-2 dh +2.491e-6 period 3.1640242683449903345e+00 next 7.9e-6 dh -2.5e-10  steps 702 40 s
+  it 4 residual 6.11e-7 (points 3.9e-13 series 6.1e-7) -> 8.30e-14 step 1.000 of 7.89e-6 dh -2.485e-10 period 3.1640242678480888379e+00 next 1.1e-13 dh -5.3e-18  steps 702 37 s frozen
+       same matrix: residual 2.41e-21 period 3.1640242678480888273e+00 next 2.2e-16
+       same matrix: residual 4.77e-24 period 3.1640242678480888273e+00 next 7.2e-17
+  it 5 residual 4.77e-24 (points 2.5e-28 series 4.8e-24) -> 4.18e-24 step 0.125 of 7.18e-17 dh +6.582e-22 period 3.1640242678480888273e+00 next 3.5e-17 dh +1.5e-21  steps 702 51 s frozen
+  it 6 residual 4.18e-24 (points 3.8e-28 series 4.2e-24) -> 4.16e-24 step 0.002 of 3.55e-17 dh +1.497e-21 period 3.1640242678480888273e+00 next 9.1e-17 dh -4.5e-22  steps 702 76 s frozen
+NOT SOLVED D 15.624999999999991 period 3.16402426784808882725469e+00 /home/nathan/Source/out-wall/walkE/s4/s4_15.625_G1.txt 333 s
+# D 15.624999999999991 rc 1 335 s 02:02 UTC
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period predict /home/nathan/Source/out-wall/walkE/s4/s4_15.925_G1.txt.pre /home/nathan/Source/out-wall/walkE/in4/s4_14.725_G1.txt /home/nathan/Source/out-wall/walkE/s4/s4_15.025_G1.txt /home/nathan/Source/out-wall/walkE/s4/s4_15.325_G1.txt /home/nathan/Source/out-wall/walkE/s4/s4_15.625_G1.txt d=15.924999999999992 cmin=-1.5
+start at D 15.924999999999992 period 3.122493921862719e+00
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period solve /home/nathan/Source/out-wall/walkE/s4/s4_15.925_G1.txt.pre /home/nathan/Source/out-wall/walkE/s4/s4_15.925_G1.txt it=10 max=100
+/home/nathan/Source/out-wall/walkE/s4/s4_15.925_G1.txt.pre D 15.924999999999992 start period 3.1224939218627194986e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [196, 196, 196, 196, 196, 196, 196, 196, 162, 179, 179, 179, 179, 196, 196, 196, 196, 196, 196, 196]
+  it 0 residual 2.42e2 (points 2.9e-6 series 2.4e2) -> 1.40e2 step 0.422 of 2.37e2 dh -5.843e-4 period 3.1220004157619767986e+00 next 1.4e2 dh -5.1e-4  steps 706 49 s

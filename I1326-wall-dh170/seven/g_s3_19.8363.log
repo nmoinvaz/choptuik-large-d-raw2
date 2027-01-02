@@ -1,0 +1,8 @@
+walkG/s3/s3_19.8363_G1.txt.pre D 19.83632812499999 start period 2.5201551771931297351e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 162, 162]
+  it 0 residual 2.48e4 (points 1.4e-3 series 2.5e4) -> 9.33e3 step 0.500 of 3.14e4 dh +2.981e-2 period 2.5499627244733814700e+00 next 1.2e4 dh +4.2e-2  steps 1071 59 s
+  it 1 residual 9.33e3 (points 5.9e-3 series 9.3e3) -> 6.74e3 step 0.250 of 4.68e4 dh -7.060e-2 period 2.5146637121552371984e+00 next 1.2e4 dh -6.3e-2  steps 1158 57 s
+  it 2 residual 6.74e3 (points 2.5e-2 series 6.7e3) -> 6.50e3 step 0.031 of 8.05e4 dh -2.747e-2 period 2.5129466435106106065e+00 next 7.9e4 dh -2.7e-2  steps 1177 82 s
+EVOLVE blowup at s 0e0 of 5.0603716888458924e-2, big inf
+EVOLVE blowup at s 5.624773469901153e-2 of 5.6713691488112096e-2, big 1.0000001901074239e6
+  it 3 residual 6.50e3 (points 2.6e-2 series 6.5e3) -> 6.41e3 step 0.002 of 4.21e5 dh -2.444e-1 period 2.5110372764482189906e+00 next 2.0e6 dh -1.2e0  steps 1369 95 s
+NOT SOLVED D 19.83632812499999 period 2.51103727644821899058043e+00 seven/g_s3_19.8363.txt 307 s

@@ -1,0 +1,22 @@
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period predict /home/nathan/Source/out-wall/walkG/s3/s3_19.8363_G1.txt.pre /home/nathan/Source/out-wall/walkG/in3/s3_19.1863_G1.txt /home/nathan/Source/out-wall/walkG/in3/s3_19.4863_G1.txt /home/nathan/Source/out-wall/walkG/in3/s3_19.6863_G1.txt /home/nathan/Source/out-wall/walkG/in3/s3_19.7613_G1.txt d=19.83632812499999 cmin=-1.5
+start at D 19.83632812499999 period 2.520155177193130e+00
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period solve /home/nathan/Source/out-wall/walkG/s3/s3_19.8363_G1.txt.pre /home/nathan/Source/out-wall/walkG/s3/s3_19.8363_G1.txt it=20 max=100
+/home/nathan/Source/out-wall/walkG/s3/s3_19.8363_G1.txt.pre D 19.83632812499999 start period 2.5201551771931297351e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 162, 162]
+  it 0 residual 2.48e4 (points 1.4e-3 series 2.5e4) -> 2.47e4 step 0.003 of 3.14e4 dh +2.981e-2 period 2.5203448745527472620e+00 next 3.1e4 dh +3.0e-2  steps 942 54 s
+  it 1 residual 2.47e4 (points 1.4e-3 series 2.5e4) -> 2.47e4 step 0.003 of 3.13e4 dh +3.046e-2 period 2.5205395381095796728e+00 next 3.1e4 dh +3.0e-2  steps 945 41 s
+  it 2 residual 2.47e4 (points 1.4e-3 series 2.5e4) -> 2.46e4 step 0.003 of 3.12e4 dh +3.105e-2 period 2.5207389158779814847e+00 next 3.1e4 dh +3.1e-2  steps 945 41 s
+  it 3 residual 2.46e4 (points 1.4e-3 series 2.5e4) -> 2.45e4 step 0.003 of 3.10e4 dh +3.161e-2 period 2.5209427737674012714e+00 next 3.1e4 dh +3.2e-2  steps 946 41 s
+  it 4 residual 2.45e4 (points 1.4e-3 series 2.5e4) -> 2.44e4 step 0.003 of 3.09e4 dh +3.211e-2 period 2.5211508939380095986e+00 next 3.1e4 dh +3.2e-2  steps 949 41 s
+  it 5 residual 2.44e4 (points 1.4e-3 series 2.4e4) -> 2.44e4 step 0.003 of 3.07e4 dh +3.257e-2 period 2.5213630724216602338e+00 next 3.1e4 dh +3.2e-2  steps 949 41 s
+  it 6 residual 2.44e4 (points 1.4e-3 series 2.4e4) -> 2.43e4 step 0.003 of 3.05e4 dh +3.300e-2 period 2.5215791161135213399e+00 next 3.0e4 dh +3.3e-2  steps 952 41 s
+  it 7 residual 2.43e4 (points 1.4e-3 series 2.4e4) -> 2.42e4 step 0.003 of 3.04e4 dh +3.338e-2 period 2.5217988391522275881e+00 next 3.0e4 dh +3.3e-2  steps 953 40 s
+  it 8 residual 2.42e4 (points 1.4e-3 series 2.4e4) -> 2.41e4 step 0.003 of 3.02e4 dh +3.373e-2 period 2.5220220586171813007e+00 next 3.0e4 dh +3.4e-2  steps 954 40 s
+  it 9 residual 2.41e4 (points 1.4e-3 series 2.4e4) -> 2.40e4 step 0.003 of 3.00e4 dh +3.403e-2 period 2.5222485893713587582e+00 next 3.0e4 dh +3.4e-2  steps 953 40 s
+  it 10 residual 2.40e4 (points 1.4e-3 series 2.4e4) -> 2.40e4 step 0.003 of 2.99e4 dh +3.430e-2 period 2.5224782377522550401e+00 next 3.0e4 dh +3.4e-2  steps 955 41 s
+  it 11 residual 2.40e4 (points 1.4e-3 series 2.4e4) -> 2.39e4 step 0.003 of 2.97e4 dh +3.452e-2 period 2.5227107936399237614e+00 next 3.0e4 dh +3.4e-2  steps 958 41 s
+  it 12 residual 2.39e4 (points 1.4e-3 series 2.4e4) -> 2.38e4 step 0.003 of 2.95e4 dh +3.470e-2 period 2.5229460201722388765e+00 next 2.9e4 dh +3.5e-2  steps 958 41 s
+# D 19.83632812499999 rc -15 585 s 02:48 UTC
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period predict /home/nathan/Source/out-wall/walkG/s3/s3_19.7988_G1.txt.pre /home/nathan/Source/out-wall/walkG/in3/s3_19.1863_G1.txt /home/nathan/Source/out-wall/walkG/in3/s3_19.4863_G1.txt /home/nathan/Source/out-wall/walkG/in3/s3_19.6863_G1.txt /home/nathan/Source/out-wall/walkG/in3/s3_19.7613_G1.txt d=19.798828124999993 cmin=-1.5
+start at D 19.798828124999993 period 2.522479268655560e+00
+$ /home/nathan/Source/out-midcount/prog2/target/release/flow_period solve /home/nathan/Source/out-wall/walkG/s3/s3_19.7988_G1.txt.pre /home/nathan/Source/out-wall/walkG/s3/s3_19.7988_G1.txt it=20 max=100
+/home/nathan/Source/out-wall/walkG/s3/s3_19.7988_G1.txt.pre D 19.798828124999993 start period 2.5224792686555604500e+00 pieces 20 Spec { n0: 20, nn: 24, nf: 18, jn: 4, wn: 0.3, wf: 0.4, x1: 0.2, xs: 0.4, k: 50 } rtol 1e-14 cfl 5 fine 0.45 unknowns [162, 162, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 179, 162, 162]
