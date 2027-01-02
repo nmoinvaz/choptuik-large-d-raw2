@@ -1,0 +1,24 @@
+2027-01-02 15:00 bs
+bs: 20 nodes of group 252 in 527 s on 1 processes
+2027-01-02 15:09 hybrid
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/exmat/solver/rt/cone_group_dd.py", line 288, in <module>
+    cmd_hybrid(a.orbit, a.flt, a.c, a.G, a.nc, a.cut, a.nodes, a.NS, a.out)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exmat/solver/rt/cone_group_dd.py", line 201, in cmd_hybrid
+    bh, bl = window_power_dd(z["h"], z["l"], u, w)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exmat/solver/rt/cone_group_dd.py", line 94, in window_power_dd
+    bh, bl = interp_power_dd(Bh, Bl, u)
+             ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exmat/solver/rt/cone_group_dd.py", line 60, in interp_power_dd
+    Vinv = cone_dd.solve(D(Vh, Vl), cone_dd.eye(J + 1))
+  File "/home/nathan/Worktrees/choptuik-large-d/exmat/solver/rt/cone_dd.py", line 107, in solve
+    return D(*md.dd_solve(A.h, A.l, b.h, b.l))
+              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Source/venv-1236/lib/python3.14/site-packages/multidouble/__init__.py", line 208, in dd_solve
+    return _md.dd_solve(_f64(ah, "ah"), _f64(al, "al"), _f64(bh, "bh"), _f64(bl, "bl"), int(max_steps), str(control))
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dimensionality mismatch:
+ from=2, to=1
+while processing 'bh'

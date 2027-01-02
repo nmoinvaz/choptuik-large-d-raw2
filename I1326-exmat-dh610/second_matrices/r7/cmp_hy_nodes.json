@@ -1,0 +1,23 @@
+{
+ "rows": [
+  {
+   "a": "g252/U_hy8.npz",
+   "b": "g252/U_hy14.npz",
+   "difference": 1.257986084616223e-10
+  },
+  {
+   "a": "g252/U_hy8.npz",
+   "b": "g252/U_hy20.npz",
+   "difference": 5.358556987294335e-11
+  },
+  {
+   "a": "g252/U_hy14.npz",
+   "b": "g252/U_hy20.npz",
+   "difference": 1.3451406652924447e-10
+  }
+ ],
+ "worst": 1.3451406652924447e-10,
+ "bar": 0.001,
+ "expect": "below",
+ "cls": "estimate: a comparison of computed maps, not a bound"
+}

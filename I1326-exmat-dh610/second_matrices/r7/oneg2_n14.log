@@ -1,0 +1,13 @@
+2027-01-02 15:17 hybrid
+hybrid: 14 nodes in 384 s -> /home/nathan/Source/out-exmat/r7/g252/U_hy14.npz
+2027-01-02 15:23 map
+Traceback (most recent call last):
+  File "/home/nathan/Worktrees/choptuik-large-d/exmat/solver/rt/cone_group_dd.py", line 288, in <module>
+    cmd_map(a.orbit, a.flt, a.c, a.G, a.nc, a.cut, a.nodes, a.NS, a.out, a.mode)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exmat/solver/rt/cone_group_dd.py", line 175, in cmd_map
+    Phi, info = substep_dd(L0, sh, sl, delta_d, 1e-36, 1e-34)
+                ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nathan/Worktrees/choptuik-large-d/exmat/solver/rt/cone_group_dd.py", line 134, in substep_dd
+    delta = float(delta_d.h)
+TypeError: only 0-dimensional arrays can be converted to Python scalars
