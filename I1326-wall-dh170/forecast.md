@@ -214,3 +214,12 @@ Fix J scored (04:55 UTC). s5: see the final table. s3 with pieces=35 it=20 KILL=
 (last lam 0.016); 19.7863 (step 0.025) R0 3.2e3, 19 iterations ended at 1.6e3 (newton stopped). Forecast (reaches 19.85: 25 %) missed,
 first-step failure (60 %) came true. R0 fell from 6.2e3 to 3.2e3 when the step went from 0.05 to 0.025, about linear in the step; no 20-piece start at
 the same D was run, so the gain of pieces=35 over 20 (probe at 19.7988: 4.4e3 against 1.3e4) is not confirmed by this walk. s3 stops at 19.7613 in this program.
+
+Final scores (05:15 UTC).
+Fix I (s4 it=20 max=100 from 18.825): reached 19.725 (19.5 by 05:00: yes, at 04:54 19.65 was solved; 20: 15 %, missed). 19.8 (step 0.075, R0 370) ended at 0.21 with
+lam 1 (newton stopped); 19.875 (step 0.15) R0 3.3e3, killed by the walker's R0 rule; 19.95 (step 0.3) R0 5.6e3, killed.
+Fix J, s5 (it=20 from 16.65): reached 17.55 (18 by 05:00: 40 %, missed; 20: missed). Steps of 0.15 solve to the floor in 5 to 10 iterations,
+steps of 0.3 start at R0 1.2e3 to 1.4e3 and are killed. s5 was stopped by the clock at 05:10, not by a wall.
+Goal table (D 20 in 8 hours): s2 70 %: reached. s3 45 %: no, 19.7613. s4 15 %: no, 19.725. s5 10 %: no, 17.55.
+Whole-task forecast "none of bound, tolerance, precision stops the walks": held. "The wall of s2 and s3 is the walker's, not the solution's": held for s2
+(reached 20) and failed for s3 (19.76 is the start's, Fix G).
