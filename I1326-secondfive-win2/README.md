@@ -8,5 +8,6 @@ Starting states: the files flow_period saved (folders I1326-flow-low-mm5, I1326-
 carried starts the grid A ends in I1326-secondsix-win2 (`--from`).
 
 - `runs5/`: one record (`.json`) and one final state (`.state.npz`) per solve.
+- `runs_tau/`: the solve of solution 6 from the stored state with `--tau=1e-5 --block=64`, stopped after 5 steps.
 - `logs/`: what each command printed, its command line first.
 - `stopped/`: records of runs that an earlier rule of the iteration led astray, kept as they ended.

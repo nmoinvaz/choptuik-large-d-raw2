@@ -23,3 +23,11 @@
 ## 22:31 UTC
 - scored: solution 6 from moved starts on grid A: not met. The lower lane crawls (trust radius 1e-5, ratio 0.999); stopped.
 - added, not in the rule: solution 6 grid A from the stored start. I expect a floor or a settled state in 5 to 10 steps, within 1e-7 of 22.3917254830072.
+
+## 22:34 UTC
+- scored: the upper lane of solution 6 failed with a block of 64 as with 41: a missed direction is not the cause.
+- the drift forecast of 1e23 to 1e24 is not scored by the moved lanes (1e13 to 1e19 at states 4e-5 from the period). The stored start will.
+
+## 00:31 UTC
+- scored: solution 6 from the stored start on grid A: not met. It failed at step 12, 9.7e-7 from the period.
+- one variant, with its reason: if directions just above the weak threshold 1e-7 are solved too badly by the float64 matrix, the strong corrections stall and no radius passes. Then --tau=1e-5 converges from the stored start. I give it one chance in four.
